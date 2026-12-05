@@ -1,0 +1,50 @@
+{
+  "cds": "08330103600000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bbd5815fdb939487",
+      "cds": null,
+      "districtCds": "08330100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784901116/sowashcok12mnus/vtogpvfq0oet1knlco6j/2026-27StudentHandbookandAnnualNotifications.pdf",
+      "title": "2026-27 Student Handbook and Annual Notifications",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:33.967Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3fc9f06bf9f8b272",
+      "cds": null,
+      "districtCds": "08330100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1722629889/sowashcok12mnus/mqpegm6exscpqx08wcgk/StudentHandbookandAnnualNotifications.pdf",
+      "title": "Student Handbook and Annual Notifications",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:34.761Z",
+      "kind": "pdf",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7866cb518bc729e4",
+      "cds": null,
+      "districtCds": "08330100000000",
+      "scope": "district",
+      "url": "https://www.sowashco.org/about-us/rights-responsibilities-clone/student-handbook/article-student-handbook",
+      "title": "Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:34.196Z",
+      "kind": "html",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

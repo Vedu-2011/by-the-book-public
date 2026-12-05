@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Label passages · By the Book</title>
+<style>
+  :root {
+    --ink: #1b2a41; --ink-soft: #4b5a70; --paper: #ffffff; --chalk: #eef2f7; --chalk-deep: #dfe6ef;
+    --marker: #ffe066; --marker-soft: #fff3b8; --conflict: #b9561f; --not: #1a6b4f; --unclear: #4b5a70;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--chalk); color: var(--ink); font: 18px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 46rem; margin: 0 auto; padding: 16px 16px 120px; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  h1 { font-size: 1.1rem; margin: 0; }
+  .count { font-weight: 800; font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+  .bar { height: 8px; background: var(--chalk-deep); border-radius: 99px; margin: 10px 0 18px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--not); width: 0; transition: width .2s; }
+  .rule { background: var(--chalk-deep); border-radius: 16px; padding: 14px 16px; font-size: .95rem; }
+  .rule b { display: block; font-size: 1rem; }
+  .rule small { color: var(--ink-soft); }
+  .card { background: var(--paper); border-radius: 20px; padding: 20px; margin-top: 16px; box-shadow: 0 2px 12px rgba(27,42,65,.08); }
+  .meta { color: var(--ink-soft); font-size: .95rem; display: flex; gap: 14px; flex-wrap: wrap; }
+  .meta a { color: var(--ink); }
+  .text { font-family: Georgia, "Iowan Old Style", serif; font-size: 1.3rem; line-height: 1.6; margin: 12px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  .text mark { background: var(--marker); padding: 0 2px; border-radius: 3px; }
+  .q { font-weight: 700; margin: 22px 0 10px; }
+  .buttons { display: grid; gap: 10px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .buttons { grid-template-columns: repeat(3, 1fr); } }
+  button { font: inherit; border: 0; border-radius: 14px; padding: 16px 14px; cursor: pointer; font-weight: 800; }
+  .choice { background: var(--paper); color: var(--ink); box-shadow: 0 1px 6px rgba(27,42,65,.12); font-size: 1.1rem; }
+  .choice kbd { display: inline-block; min-width: 1.6em; margin-right: 8px; border-radius: 6px; background: var(--chalk-deep); font: 700 .9rem system-ui; padding: 2px 6px; }
+  .choice[data-l="conflict"].on { background: var(--conflict); color: #fff; }
+  .choice[data-l="not"].on { background: var(--not); color: #fff; }
+  .choice[data-l="unclear"].on { background: var(--unclear); color: #fff; }
+  .choice.on kbd { background: rgba(255,255,255,.25); color: #fff; }
+  .choice:focus-visible, .nav button:focus-visible, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  .nav { display: flex; justify-content: space-between; align-items: center; margin-top: 18px; gap: 10px; }
+  .nav button { background: var(--chalk-deep); color: var(--ink); padding: 12px 18px; }
+  .nav button:disabled { opacity: .45; cursor: default; }
+  .status { min-height: 1.6em; color: var(--ink-soft); font-size: .95rem; text-align: center; }
+  .status.err { color: var(--conflict); font-weight: 700; }
+  .done { text-align: center; padding: 40px 10px; }
+  .done h2 { font-size: 1.8rem; margin: 0 0 8px; }
+  .hint { color: var(--ink-soft); font-size: .9rem; margin-top: 22px; }
+  @media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Label passages</h1>
+    <span class="count" id="count" aria-live="polite">Loading…</span>
+  </header>
+  <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  <div class="rule" id="rule"></div>
+  <div id="view"></div>
+  <p class="status" id="status" role="status"></p>
+  <p class="hint">Keys: <b>1</b> Conflict · <b>2</b> Not a conflict · <b>3</b> Can't tell · <b>←</b> back · <b>→</b> next.
+    Every answer saves right away. Judge only the words shown; open the handbook if you need more.</p>
+</main>
+<script>
+const TOKEN = "__TOKEN__";
+const LABELS = [
+  { l: "conflict", text: "Conflict", key: "1" },
+  { l: "not", text: "Not a conflict", key: "2" },
+  { l: "unclear", text: "Can't tell", key: "3" },
+];
+let items = [];
+let at = 0;
+let busy = false;
+
+const $ = (id) => document.getElementById(id);
+const decode = (s) => new DOMParser().parseFromString(s, "text/html").documentElement.textContent;
+
+function setStatus(text, err) {
+  $("status").textContent = text;
+  $("status").className = "status" + (err ? " err" : "");
+}
+
+function el(tag, attrs, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (k === "class") e.className = v; else if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else e.setAttribute(k, v);
+  }
+  for (const k of kids) e.append(k);
+  return e;
+}
+
+/** The passage with "recess" highlighted, built from text nodes only (never innerHTML). */
+function passageText(raw) {
+  const p = el("p", { class: "text" });
+  const parts = decode(raw).split(/(recess)/i);
+  for (const part of parts) p.append(/^recess$/i.test(part) ? el("mark", {}, part) : part);
+  return p;
+}
+
+function render() {
+  const done = items.filter((i) => i.label).length;
+  $("count").textContent = `${Math.min(at + 1, items.length)} of ${items.length} · ${done} done`;
+  $("bar").style.width = `${items.length ? (done / items.length) * 100 : 0}%`;
+  const view = $("view");
+  view.replaceChildren();
+  if (at >= items.length) {
+    view.append(el("div", { class: "card done" },
+      el("h2", {}, done === items.length ? `All ${items.length} done. Thank you!` : `${done} of ${items.length} done`),
+      el("p", {}, done === items.length ? "The answers are saved in bench/to-label.csv. You can close this page." : "Go back to finish the ones you skipped."),
+      el("p", {}, el("button", { class: "choice", onclick: () => go(items.findIndex((i) => !i.label) === -1 ? items.length - 1 : items.findIndex((i) => !i.label)) }, "Back to the passages"))));
+    return;
+  }
+  const item = items[at];
+  const meta = el("div", { class: "meta" },
+    el("span", {}, item.schoolYear ? `School year ${item.schoolYear}` : "School year unknown"),
+    el("span", {}, `Page ${item.page}`));
+  if (item.fileUrl && /^https?:\/\//.test(item.fileUrl)) {
+    meta.append(el("a", { href: `${item.fileUrl}#page=${item.page}`, target: "_blank", rel: "noopener noreferrer" }, "Open the handbook"));
+  }
+  const buttons = el("div", { class: "buttons", role: "group", "aria-label": "Your answer" });
+  for (const b of LABELS) {
+    buttons.append(el("button", { class: "choice" + (item.label === b.l ? " on" : ""), "data-l": b.l, "aria-pressed": String(item.label === b.l), onclick: () => answer(b.l) },
+      el("kbd", {}, b.key), b.text));
+  }
+  view.append(el("div", { class: "card" },
+    meta,
+    passageText(item.text),
+    el("p", { class: "q" }, "Does this passage appear to conflict with the rule above?"),
+    buttons,
+    el("div", { class: "nav" },
+      el("button", { onclick: () => go(at - 1), ...(at === 0 ? { disabled: "" } : {}) }, "← Back"),
+      el("button", { onclick: () => go(at + 1) }, item.label ? "Next →" : "Skip →"))));
+}
+
+function go(i) {
+  at = Math.max(0, Math.min(items.length, i));
+  setStatus("");
+  render();
+  window.scrollTo({ top: 0 });
+}
+
+async function answer(label) {
+  if (busy || at >= items.length) return;
+  busy = true;
+  const item = items[at];
+  setStatus("Saving…");
+  try {
+    const res = await fetch(`/api/label?t=${TOKEN}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ passageId: item.passageId, label }) });
+    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "Could not save.");
+    item.label = label;
+    busy = false;
+    go(at + 1);
+    setStatus("Saved.");
+  } catch (e) {
+    busy = false;
+    setStatus(`Not saved: ${e.message} Try again.`, true);
+  }
+}
+
+document.addEventListener("keydown", (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  const b = LABELS.find((x) => x.key === e.key);
+  if (b) { e.preventDefault(); answer(b.l); }
+  else if (e.key === "ArrowLeft") go(at - 1);
+  else if (e.key === "ArrowRight") go(at + 1);
+});
+
+(async () => {
+  try {
+    const res = await fetch(`/api/items?t=${TOKEN}`);
+    if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || "Could not load.");
+    const data = await res.json();
+    items = data.items;
+    at = data.start;
+    $("rule").replaceChildren(...data.rules.flatMap((r) => [el("b", {}, `The rule: ${r.title}`), el("span", {}, r.plain + " "), el("small", {}, r.cite)]));
+    render();
+  } catch (e) {
+    setStatus(`Couldn't load the passages: ${e.message}`, true);
+  }
+})();
+</script>
+</body>
+</html>

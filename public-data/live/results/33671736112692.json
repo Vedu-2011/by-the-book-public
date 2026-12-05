@@ -1,0 +1,36 @@
+{
+  "cds": "33671736112692",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2d4f78dd328d6001",
+      "cds": null,
+      "districtCds": "33671730000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1758252035/psusdus/tpkxxtkg6vnrlmr47jdi/_PSUSD_StudentFamilyHandbook-SP.pdf",
+      "title": "Spanish 25_26 Parent Student Booklet - working.docx - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:48.611Z",
+      "kind": "pdf",
+      "pages": 151,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "bead4f90a0eeb7b8",
+      "cds": null,
+      "districtCds": "33671730000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785194797/psusdus/gjkwe9rozxe0gh8l1g7g/2025-26CYParentCommonHandbook.pdf",
+      "title": "2026-27 CYES Elementary Parent Common Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:48.410Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

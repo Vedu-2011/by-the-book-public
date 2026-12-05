@@ -1,0 +1,22 @@
+{
+  "cds": "041011340042001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0a1baaf0e599f80a",
+      "cds": null,
+      "districtCds": "04101134004",
+      "scope": "district",
+      "url": "http://www.shirland134.org/wp-content/uploads/2025/12/Parent-Student-Handbook-25-26.pdf",
+      "title": "Parent Student Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:53:07.012Z",
+      "kind": "pdf",
+      "pages": 92,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

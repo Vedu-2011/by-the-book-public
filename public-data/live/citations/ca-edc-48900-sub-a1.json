@@ -1,0 +1,210 @@
+{
+  "citationId": "ca-edc-48900-sub-a1",
+  "code": "edc",
+  "section": "48900",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "79c946c2b3584d28",
+      "familyId": "CA-school:30736500000000:30736503030467|chs edit",
+      "title": "CHS Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "30736503030467"
+      ],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e6b1c257e155af52",
+      "familyId": "CA-district:38103890000000:+district:38684780000000:|general-handbook:36 lep el immigrant undocumented",
+      "title": "Student Family Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        54
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "18bc43cd0d340fcf",
+      "familyId": "CA-school:19648810000000:19648816021505|general-handbook:handbook en 07 18 22",
+      "title": "2022-23 Parent Student Handbook - English",
+      "schoolYear": "2022-23",
+      "schoolCds": [
+        "19648816021505"
+      ],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "26dc506462660d75",
+      "familyId": "CA-school:19648810000000:19648816021778|general-handbook:pusdparent pusdparent",
+      "title": "PUSDParentStudentHandbook.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "19648816021778"
+      ],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4d97ec1d4bedf25c",
+      "familyId": "CA-district:34673140000000:|general-handbook",
+      "title": "2025-26 Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        130
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "86eea8993e7ed757",
+      "familyId": "CA-school:30665060000000:30665066028120|general-handbook:pacific drive 25 26pacificdrivefamily",
+      "title": "25-26 Pacific Drive Family Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "30665066028120"
+      ],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0c6ed500d99192a0",
+      "familyId": "CA-district:19646910000000:+school:19646910000000:19646916014831+school:19646910000000:19646916014856+school:19646910000000:19646916014898+school:19646910000000:19646916014906+school:19646910000000:19646916014914+school:19646910000000:19646916014922+school:19646910000000:19646916014930|general-handbook:or guardian updated 26 26 parentandstudent",
+      "title": "2026-2027 Parent or Guardian & Student Handbook (English) - Updated 5.26.26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19646916014831",
+        "19646916014856",
+        "19646916014898",
+        "19646916014906",
+        "19646916014914",
+        "19646916014922",
+        "19646916014930"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "25465dfe1c1a3e64",
+      "familyId": "CA-district:07617880000000:|general-handbook:span 26 20handbook 20span 207 26 20",
+      "title": "Student Handbook 26-27 SPAN-V 7-26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        109
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "27115357f5613930",
+      "familyId": "CA-district:34673140000000:+school:34673140000000:34673140135392+school:34673140000000:34673140135400|2026-27 district handbook",
+      "title": "2026-27 District Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34673140135392",
+        "34673140135400"
+      ],
+      "pages": [
+        135
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4dd18062a1cda8df",
+      "familyId": "CA-district:15634040000000:|duesd conduct policy eg duesd26 27conductpolicyfinaleg5",
+      "title": "DUESD 26-27 Conduct Policy DRAFT (EG) 5-27-26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        17,
+        20,
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "61411075208fe485",
+      "familyId": "CA-school:30736500000000:30736500133389|general-handbook:beacon park ms planner edit",
+      "title": "Beacon Park MS Student Planner / Parent Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30736500133389"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6c2cd216b1a82d4c",
+      "familyId": "CA-school:10621660000000:10621660140764|gca gca handbookdocx",
+      "title": "GCA 2026-27 Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660140764"
+      ],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "795814354cb2cb7a",
+      "familyId": "CA-district:07617880000000:|general-handbook:20handbook 20english 20v",
+      "title": "Student Handbook 26-27 ENGLISH- V 10-26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        104
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a1fcf11bd76e3018",
+      "familyId": "CA-district:19734370000000:|general-handbook",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        53
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b273a67797ac724b",
+      "familyId": "CA-district:07617880000000:|code conduct dm 26 27 edit",
+      "title": "Code of Conduct.DM.26.27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    }
+  ]
+}

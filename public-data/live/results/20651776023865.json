@@ -1,0 +1,22 @@
+{
+  "cds": "20651776023865",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d652a6681dafec5c",
+      "cds": null,
+      "districtCds": "20651770000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/files/t_file_download/v1764165408/ikdsnsprac2w4dgowfwy/2024-25studenthandbookspanish.docx",
+      "title": "2024-25studenthandbookspanish.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:12:39.410Z",
+      "kind": "docx",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

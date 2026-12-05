@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "findingId": "34752830135194:1fb11af2a15870cf:recess-punishment:p9",
+  "findingIds": [
+    "34752830135194:1fb11af2a15870cf:recess-punishment:p9"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "1fb11af2a15870cf",
+    "title": "PVS 26-27 NUSD Site Handbook",
+    "url": "https://resources.finalsite.net/images/v1784660162/natomasunifiedorg/g8jwshdpljgnzpetpjuj/PVS26-27NUSDSiteHandbook.pdf",
+    "fileHash": "c5c84ab208cee6a5a95a0ce1585c0d35534bfc8092a9155d3e8ac2e93f9675f2",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/1fb11af2a15870cf.jsonl"
+  },
+  "page": 9,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "ea2ee7390283"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Students may be assigned detention, loss of recess, or other consequences after three",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Students may be assigned detention, loss of recess, or other consequences after three",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Students may be assigned detention, loss of recess, or other consequences after three",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Students may be assigned detention, loss of recess, or other consequences after three",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "passages": [
+      {
+        "page": 9,
+        "start": 2605,
+        "end": 3269,
+        "why": "except"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "reason",
+        "value": "other",
+        "words": "after three unexcused absences",
+        "page": 9
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0004474,
+    "note": "Saved answer reused. 1 fact(s) returned; 0 kept after the word check, 1 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Students may be assigned detention, loss of recess, or other consequences after three"
+          ],
+          "force": [
+            "Students may be assigned detention, loss of recess, or other consequences after three"
+          ],
+          "reason": [
+            "Students may be assigned detention, loss of recess, or other consequences after three"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "91d8202b4976618868b8af8d373d42f4748e83711dc77637356f8ecef7592f29",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:30.713Z"
+}

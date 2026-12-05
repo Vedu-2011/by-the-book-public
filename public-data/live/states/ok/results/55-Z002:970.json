@@ -1,0 +1,22 @@
+{
+  "cds": "55-Z002:970",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bd23b86c6c6722e9",
+      "cds": null,
+      "districtCds": "55-Z002",
+      "scope": "district",
+      "url": "http://ovca.k12.com/wp-content/uploads/sites/24/2026/08/sy-26-27-parent-student-handbook_8.24.2026.pdf",
+      "title": "Handbook 2026-2027 [PDF]",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:03.917Z",
+      "kind": "pdf",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

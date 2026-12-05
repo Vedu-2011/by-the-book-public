@@ -1,0 +1,50 @@
+{
+  "cds": "37683386039366",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "97a80182db9362cf",
+      "cds": "37683386039366",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.central.sandiegounified.org/UserFiles/Servers/Server_27830208/File/Parents/Parent%20Handbook/Central%20Parent%20Handbook%201.docx",
+      "title": "Parent Handbook- English",
+      "schoolYear": "2014-15",
+      "fetchedAt": "2026-11-26T03:24:28.494Z",
+      "kind": "docx",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3887678d9528b768",
+      "cds": "37683386039366",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.central.sandiegounified.org/UserFiles/Servers/Server_27830208/File/Parents/Parent%20Handbook/Student%20Handbook%20Final.docx",
+      "title": "Student Handbook- English",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:24:29.775Z",
+      "kind": "docx",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "067dc553e25b4036",
+      "cds": "37683386039366",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.central.sandiegounified.org/UserFiles/Servers/Server_27830208/File/Parents/Parent%20Handbook/Central%20Parent%20Handbook%20Final_SPAN%20%2020140904.docx",
+      "title": "Parent Handbook - Spanish",
+      "schoolYear": "2014-15",
+      "fetchedAt": "2026-11-26T03:24:29.115Z",
+      "kind": "docx",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

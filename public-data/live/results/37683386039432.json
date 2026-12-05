@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039432",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6bb04c1cba28b4b5",
+      "cds": "37683386039432",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1O8TpK2xzTlvZH3AZML48EqIeJowQ5tV2Fvt01mWiDuc/edit",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:33.636Z",
+      "kind": "gdoc",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

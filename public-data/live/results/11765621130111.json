@@ -1,0 +1,36 @@
+{
+  "cds": "11765621130111",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a5785775b45fde27",
+      "cds": null,
+      "districtCds": "11765620000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784062502/husdschoolsorg/gdgp5slsbvvawyvvrali/2026-2027HamiltonHighStatePreschoolHandbook.pdf",
+      "title": "2026-2027HamiltonHighStatePreschoolHandbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:31.295Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0b514f284bd31d84",
+      "cds": null,
+      "districtCds": "11765620000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784062555/husdschoolsorg/xlljjsfceunxzek9ko8f/2026-2027HamiltonHighStatePreschoolHandbookSP.pdf",
+      "title": "2026-2027HamiltonHighStatePreschoolHandbookSP.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:31.357Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039515",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e59ce90a4b03ff15",
+      "cds": "37683386039515",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.encanto.sandiegounified.org/UserFiles/Servers/Server_27844180/File/Parent%20Handbook%202024-25.docx.pdf",
+      "title": "Parent Handbook 2024-25.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:24:38.828Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039721",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bd531a19ec0fe568",
+      "cds": "37683386039721",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_27858880/Image/Parent%20Student%20Handbook/2018-19%20ParentStudentHandbookRevised_0%20(1).pdf",
+      "title": "2018-19 ParentStudentHandbookRevised_0 (1).pdf",
+      "schoolYear": "2018-19",
+      "fetchedAt": "2026-11-26T03:24:50.660Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

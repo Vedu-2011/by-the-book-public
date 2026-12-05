@@ -1,0 +1,27 @@
+{
+  "id": "ca:34fe2a02ef00f770:recess-punishment:p11:53e5f74c8a",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "34fe2a02ef00f770",
+  "sourceUrl": "https://docs.google.com/document/d/1YOyezvPikd_0BCG7gFNwrFnceJ-5OXlmVa-Q22PBhuw/edit",
+  "page": 11,
+  "quote": "consequences can include but are not limited to verbal warnings, chats with staff or administration, campus clean up during recess and/or lunch, writing “Raider Rethinks” or “incident reports” in the office, after or before school time outs, working in the cafeteria, repairing what they damaged, recess detention, or other",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "52716546053672:34fe2a02ef00f770:recess-punishment:p11"
+  ],
+  "cds": [
+    "52716546053672"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1YOyezvPikd_0BCG7gFNwrFnceJ-5OXlmVa-Q22PBhuw/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "findingId": "43695266047542:7933698ab48b7544:recess-punishment:p14",
+  "findingIds": [
+    "43695266047542:7933698ab48b7544:recess-punishment:p14"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "7933698ab48b7544",
+    "title": "26-27 LVM Parent and Student Handbook",
+    "url": "https://docs.google.com/document/d/1ipv12k5G2SPkZ-RMldTCR8NHyjuNduRLflnagIv9-x8/edit",
+    "fileHash": "2d8e9325c074f80bddf9e88b1f854966493360f13da27bc0cb8d844fc8a6cb2d",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/7933698ab48b7544.jsonl"
+  },
+  "page": 14,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "e9291be32701"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "taking a time-out from a game",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "restrictions on areas or games allowed at recess",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "can include talking with a supervisor, taking a time-out from a game",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Consequences for students having trouble meeting expectations",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "taking a time-out from a game",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "passages": [
+      {
+        "page": 4,
+        "start": 433,
+        "end": 1311,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001783,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost",
+          "recess_changed"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "taking a time-out from a game",
+            "restrictions on areas or games allowed at recess"
+          ],
+          "force": [
+            "can include talking with a supervisor, taking a time-out from a game"
+          ],
+          "reason": [
+            "Consequences for students having trouble meeting expectations"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "657226a7fd58e580c3a632138d9539275273327c479066c63f5ab0549a589b62",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 8,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "32fc9609ebbd056a294bbadf255447f66ac6053bcda95a249eb2db7517b4090a",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-12-01T08:35:23.917Z"
+}

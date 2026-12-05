@@ -1,0 +1,79 @@
+{
+  "cds": "36750696037212",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "36750696037212:8a0de19ffecc0350:defiance-suspension:p30",
+      "cds": "36750696037212",
+      "docId": "8a0de19ffecc0350",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Failure to comply will be considered a form of defiance and may result in disciplinary action up to and including suspension from school.",
+      "page": 30,
+      "sourceUrl": "https://resources.finalsite.net/images/v1781724201/uplandk12caus/zv8hakunlb16jeqzrfvn/26-27UHSClimateCultureGuidebook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:30.892Z",
+      "lastSeen": "2026-11-29T09:00:30.892Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8a0de19ffecc0350:defiance-suspension:30:Failure to comply will be consid"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "23fb7a9bbb5703b1",
+      "cds": "36750696037212",
+      "districtCds": "36750690000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1758126992/uplandk12caus/y1sdqsnrrll1w8x5ci5d/CabrilloStudentFamilyHandbook3Spanish2025-26.pdf",
+      "title": "Cabrillo Student Family Handbook 3 (Spanish) 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:40.011Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "47bea7e29160d981",
+      "cds": "36750696037212",
+      "districtCds": "36750690000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1753464550/uplandk12caus/wji7cpawq5u6qxgtztfy/CabrilloStudentFamilyHandbook2526.pdf",
+      "title": "Cabrillo Student Family Handbook 25.26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:40.241Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8a0de19ffecc0350",
+      "cds": null,
+      "districtCds": "36750690000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1781724201/uplandk12caus/zv8hakunlb16jeqzrfvn/26-27UHSClimateCultureGuidebook.pdf",
+      "title": "26-27UHSClimateCultureGuidebook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:43.374Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

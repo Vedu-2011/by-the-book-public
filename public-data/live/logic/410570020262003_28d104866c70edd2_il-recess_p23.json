@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "findingId": "410570020262003:28d104866c70edd2:il-recess:p23",
+  "findingIds": [
+    "410570020262003:28d104866c70edd2:il-recess:p23"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "28d104866c70edd2",
+    "title": "Final 26-27 Marine Elementary Student Handbook",
+    "url": "https://docs.google.com/document/d/1p5Q4a3dCFSl3NSyulGukhmG9DbAljV68dEgrBVCXAXo/edit",
+    "fileHash": "44ac183e7acad16cda70ded07e253132813b244ad2d447e5336a5a0c620dca50",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/28d104866c70edd2.jsonl"
+  },
+  "page": 23,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "634d35a105d5"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recess privilege",
+      "page": 23,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Some examples of these alternatives may include",
+      "page": 23,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "an alternative to suspension",
+      "page": 23,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recess privilege",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recess privilege"
+          ],
+          "force": [
+            "Some examples of these alternatives may include"
+          ],
+          "reason": [
+            "an alternative to suspension"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "30acdc5b15efd8644f88444055c175ecdd098462a013e1c71ec23b1884121685",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:03.253Z"
+}

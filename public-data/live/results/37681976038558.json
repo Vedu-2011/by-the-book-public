@@ -1,0 +1,22 @@
+{
+  "cds": "37681976038558",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9d4040ae593fb434",
+      "cds": null,
+      "districtCds": "37681970000000",
+      "scope": "district",
+      "url": "https://www.lmsvschools.org/wp-content/uploads/2026/07/2026-27-Annual-Notification-FINAL.pdf",
+      "title": "Annual Notification 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:08.580Z",
+      "kind": "pdf",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

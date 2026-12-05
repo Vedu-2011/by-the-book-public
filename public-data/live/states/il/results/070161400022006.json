@@ -1,0 +1,36 @@
+{
+  "cds": "070161400022006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "90f3aabbb5bea228",
+      "cds": null,
+      "districtCds": "07016140002",
+      "scope": "district",
+      "url": "https://www.ksd140.org/parent-student-handbook",
+      "title": "Parent-Student Handbook | District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:51:51.443Z",
+      "kind": "html",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fd6f290d8fcacf7f",
+      "cds": null,
+      "districtCds": "07016140002",
+      "scope": "district",
+      "url": "https://www.ksd140.org/files/documents/2024-25%20School%20Year/2024-25Parent-StudentHandbook-final.pdf",
+      "title": "2024-25Parent-StudentHandbook-final.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:51:51.504Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

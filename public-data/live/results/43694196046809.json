@@ -1,0 +1,36 @@
+{
+  "cds": "43694196046809",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "eb8af16b045d75a0",
+      "cds": "43694196046809",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://miller.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Miller Middle School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.289Z",
+      "kind": "html",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f93e3f499b71e9ab",
+      "cds": "43694196046809",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://eisenhower.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Eisenhower Elementary School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.367Z",
+      "kind": "html",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

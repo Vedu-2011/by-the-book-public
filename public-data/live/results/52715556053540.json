@@ -1,0 +1,22 @@
+{
+  "cds": "52715556053540",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b29db772b6bad2c8",
+      "cds": null,
+      "districtCds": "52715550000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/d4dc2671-6e1d-47d7-b677-c133cf24570c/26-27%20Student%20Handbook.docx.pdf",
+      "title": "26-27 Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:37.678Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

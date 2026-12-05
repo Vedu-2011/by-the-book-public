@@ -1,0 +1,50 @@
+{
+  "cds": "41690056044432",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "41690056044432:66e394ca707c3aac:defiance-suspension:p33",
+      "cds": "41690056044432",
+      "docId": "66e394ca707c3aac",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Factors that may affect eligibility are: Disruptive Behavior Suspensions Absence on the day of the event",
+      "page": 33,
+      "sourceUrl": "https://roycloud.rcsdk8.net/parent-hub/school-handbook",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:07.340Z",
+      "lastSeen": "2026-11-29T09:00:07.340Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "66e394ca707c3aac:defiance-suspension:33:Factors that may affect eligibil"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "66e394ca707c3aac",
+      "cds": "41690056044432",
+      "districtCds": "41690050000000",
+      "scope": "school",
+      "url": "https://roycloud.rcsdk8.net/parent-hub/school-handbook",
+      "title": "School Handbook - Roy Cloud School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:05:59.638Z",
+      "kind": "html",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

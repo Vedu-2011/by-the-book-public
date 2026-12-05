@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "findingId": "04614996003198:b45781373de3cc69:recess-punishment:p30",
+  "findingIds": [
+    "04614996003198:b45781373de3cc69:recess-punishment:p30"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "b45781373de3cc69",
+    "title": "Student Handbook",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/bfa612a8-b704-41d6-9151-45287f40c9a2/2026-2027%20Student_Parent%20Handbook%20-3.docx",
+    "fileHash": "84a944fa1513cd21c878cfca0c19d3e008358d8203f71b71150f0c04d3822db3",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/b45781373de3cc69.jsonl"
+  },
+  "page": 30,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "368e61046db1"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Students in grades 1st – 5th may serve detention instead of playing during recess time.",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Students in grades 1st – 5th may serve detention instead of playing during recess time.",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "As an alternative to suspension, and when made available, students may attend school wide detention",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "grades",
+      "value": "1-5",
+      "words": "Students in grades 1st – 5th may serve detention instead of playing during recess time.",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "As an alternative to suspension, and when made available",
+      "page": 30,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": []
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Students in grades 1st – 5th may serve detention instead of playing during recess time.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": []
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "passages": [
+      {
+        "page": 5,
+        "start": 561,
+        "end": 1461,
+        "why": "except"
+      },
+      {
+        "page": 30,
+        "start": 1358,
+        "end": 2258,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "As an alternative to suspension, and when made available",
+        "page": 30
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0005156,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": [
+          1,
+          5
+        ],
+        "words": {
+          "consequence": [
+            "Students in grades 1st – 5th may serve detention instead of playing during recess time."
+          ],
+          "force": [
+            "Students in grades 1st – 5th may serve detention instead of playing during recess time."
+          ],
+          "reason": [
+            "As an alternative to suspension, and when made available, students may attend school wide detention"
+          ],
+          "grades": [
+            "Students in grades 1st – 5th may serve detention instead of playing during recess time."
+          ],
+          "condition": [
+            "As an alternative to suspension, and when made available"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "2110d0dfa9f79330f10328bc04f7f7a03e21bcdbac09d5756650dfa3db53b8ab",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:16.555Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "18640896010698",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "23818f6ba23028f3",
+      "cds": null,
+      "districtCds": "18640890000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/643a10e6-dbe5-4270-95ef-5716e0e97960/2023-2024_Middle-High_Shcool_Student_Handbook.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:13:07.496Z",
+      "kind": "pdf",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

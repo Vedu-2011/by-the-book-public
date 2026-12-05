@@ -1,0 +1,22 @@
+{
+  "cds": "72-E022:972",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cf554a7847460f4b",
+      "cds": null,
+      "districtCds": "72-E022",
+      "scope": "district",
+      "url": "https://www.underthecanopy.org/_files/ugd/30e90c_7ec649211f4746f2ac11931936991a29.pdf",
+      "title": "UTCS Family Handbook SY 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:06:05.258Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

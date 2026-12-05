@@ -1,0 +1,22 @@
+{
+  "cds": "050160270022004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5064ba4fe6888fb5",
+      "cds": null,
+      "districtCds": "05016027002",
+      "scope": "district",
+      "url": "https://www.nb27.org/parents/student-handbook",
+      "title": "Student Handbook - Northbrook School District 27",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:17.033Z",
+      "kind": "html",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

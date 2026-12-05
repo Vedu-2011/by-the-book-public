@@ -1,0 +1,52 @@
+{
+  "cds": "37683386040166",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37683386040166:7afb391794dd25ca:defiance-suspension:p9",
+      "cds": "37683386040166",
+      "docId": "7afb391794dd25ca",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Hurting of another student or staff member, defiance, or property damage will be reported to the principal and consequences will be determined and may include suspension or expulsion.",
+      "page": 9,
+      "sourceUrl": "https://docs.google.com/document/d/11PIjoO6kevuY23m2aAFi5uTINBuIvcEB8Xxa2tozfoc/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:27.325Z",
+      "lastSeen": "2026-11-29T09:00:27.325Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "7afb391794dd25ca:defiance-suspension:9:Hurting of another student or st"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "7afb391794dd25ca",
+      "cds": "37683386040166",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/11PIjoO6kevuY23m2aAFi5uTINBuIvcEB8Xxa2tozfoc/edit",
+      "title": "Parent/Student Handbook 2026_2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:03.889Z",
+      "kind": "gdoc",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

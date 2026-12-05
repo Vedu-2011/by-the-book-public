@@ -1,0 +1,80 @@
+{
+  "cds": "15633886104772",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "15633886104772:a1191e169e69c4e7:defiance-suspension:p9",
+      "cds": "15633886104772",
+      "docId": "a1191e169e69c4e7",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Out of school suspensions or expulsions may only be given when it is determined by the principal that a behavior is disruptive and detrimental to the operation of the school.",
+      "page": 9,
+      "sourceUrl": "https://calienteschooldistrict.org/piute/wp-content/uploads/sites/2/2025/08/CUSD-handbook.docx.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.950Z",
+      "lastSeen": "2026-11-29T09:00:11.952Z",
+      "status": "open",
+      "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a1191e169e69c4e7:defiance-suspension:9:Out of school suspensions or exp"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "a1191e169e69c4e7",
+      "cds": null,
+      "districtCds": "15633880000000",
+      "scope": "district",
+      "url": "https://calienteschooldistrict.org/piute/wp-content/uploads/sites/2/2025/08/CUSD-handbook.docx.pdf",
+      "title": "CUSD handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:27.695Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f2f097bef1c22636",
+      "cds": null,
+      "districtCds": "15633880000000",
+      "scope": "district",
+      "url": "https://calienteschooldistrict.org/html/wp-content/themes/kcsosSchool/assets/bp/Board_Policy_5000/Policy%205020%20Parent%20Rights%20And%20Responsibilities.pdf",
+      "title": "Policy 5020 Parent Rights And Responsibilities",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:27.138Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ac6231a89236e566",
+      "cds": null,
+      "districtCds": "15633880000000",
+      "scope": "district",
+      "url": "https://calienteschooldistrict.org/html/wp-content/themes/kcsosSchool/assets/bp/Board_Policy_5000/Regulation%205020%20Parent%20Rights%20And%20Responsibilities.pdf",
+      "title": "Regulation 5020 Parent Rights And Responsibilities",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:27.435Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

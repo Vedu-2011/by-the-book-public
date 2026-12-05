@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-56445-sub-a",
+  "code": "edc",
+  "section": "56445",
+  "status": "in_force",
+  "changeDate": "1987-07-30",
+  "handbooks": [
+    {
+      "handbookId": "dfbcf498bb02d51d",
+      "familyId": "CA-district:37680560000000:|general-handbook:dmusd edit",
+      "title": "Parent Handbook DMUSD .docx",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    }
+  ]
+}

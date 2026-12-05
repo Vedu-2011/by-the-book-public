@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "findingId": "41690056044556:8407b431f8c9db1a:recess-punishment:p4",
+  "findingIds": [
+    "41690056044556:8407b431f8c9db1a:recess-punishment:p4"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "8407b431f8c9db1a",
+    "title": "Student Handbook - McKinley Institute of Technology",
+    "url": "https://mit.rcsdk8.net/parent-hub/student-handbook",
+    "fileHash": "98809c87097f396e165a00adf2662d5f08cd31f2e51f77c09e9355060c3809ab",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/8407b431f8c9db1a.jsonl"
+  },
+  "page": 4,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "9148c5e943c4"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Disciplinary actions include but are not limited to the following: Warnings After School and/or recess detention",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Disciplinary actions include but are not limited to the following",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "and other violations will result in disciplinary actions",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Disruptive behavior in the classroom or on the playground",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "grade6Exempt",
+      "question": "whether this school's grade 6 is part of a middle school (or a grade 6–12 school) and gets physical education under Section 51222"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 6",
+    "whatHappened": "A student in grade 6 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Disciplinary actions include but are not limited to the following: Warnings After School and/or recess detention",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers",
+      "the provisions of this section do not apply to pupils in grade 6 of a school that maintains grade 6 as part of a middle school or that solely maintains some or all of grades 6 to 12, inclusive, if the grade 6 pupils receive physical education pursuant to the requirements of Section 51222"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 6."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "passages": [
+      {
+        "page": 2,
+        "start": 915,
+        "end": 1815,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.00023060000000000002,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior",
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Disciplinary actions include but are not limited to the following: Warnings After School and/or recess detention"
+          ],
+          "force": [
+            "Disciplinary actions include but are not limited to the following"
+          ],
+          "reason": [
+            "and other violations will result in disciplinary actions",
+            "Disruptive behavior in the classroom or on the playground"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        6,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "e3a6f0188d0383b0858d969594ee06a853e43c6cb6568e2abce7e614bc8d2aab",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "grade6Exempt"
+    ],
+    "cases": 16,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "6a5efa1e8fa21feefe4d148071146c3c0f84b80e23e0adfc06512979c6fb27ef",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:43.850Z"
+}

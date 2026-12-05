@@ -1,0 +1,22 @@
+{
+  "cds": "10620266005763",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ed774daee89f7411",
+      "cds": null,
+      "districtCds": "10620260000000",
+      "scope": "district",
+      "url": "https://www.bigcreekschool.com/wp-content/uploads/2026/05/StudentHandbookandAnnualParentNotice25-26.pdf",
+      "title": "Superintendent",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:05.735Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

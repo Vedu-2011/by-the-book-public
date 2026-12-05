@@ -1,0 +1,78 @@
+{
+  "cds": "43693690126284",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "43693690126284:e51a860d78c2dde5:defiance-suspension:p62",
+      "cds": "43693690126284",
+      "docId": "e51a860d78c2dde5",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Each school shall follow its discipline plan and consider suspension only when other means of correction have not been successful or where the student’s presence would constitute a danger to persons or property or seriously disrupt the educational process.",
+      "page": 62,
+      "sourceUrl": "https://resources.finalsite.net/images/v1786741510/arusdorg/dlew1jl4d5zh74a75qms/ParentHandbookSY2026-2027Englishdocx1.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:58.941Z",
+      "lastSeen": "2026-11-29T08:59:58.959Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e51a860d78c2dde5:defiance-suspension:62:Each school shall follow its dis:school:43693690126284"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "e51a860d78c2dde5",
+      "cds": null,
+      "districtCds": "43693690000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786741510/arusdorg/dlew1jl4d5zh74a75qms/ParentHandbookSY2026-2027Englishdocx1.pdf",
+      "title": "Parent Handbook SY 2026-2027 English.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:08.072Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b591806b5ada1a72",
+      "cds": null,
+      "districtCds": "43693690000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786743902/arusdorg/wh7hnau35sce6qwmcpnp/2026-2027ParentStudentHandbookSpanish-Reviseddocx1.pdf",
+      "title": "2026-2027 Parent Student Handbook Spanish - Revised.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:09.146Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "b93372e3aa38f465",
+      "cds": null,
+      "districtCds": "43693690000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786741722/arusdorg/scj8c4cpaegcm9zczhs2/Viet-PARENTHANDBOOK2026-20278-3-26Bdocx.pdf",
+      "title": "Viet-PARENT HANDBOOK  2026-2027 8-3-26B.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:09.880Z",
+      "kind": "pdf",
+      "pages": 85,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

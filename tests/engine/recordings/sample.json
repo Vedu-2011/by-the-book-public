@@ -1,0 +1,10 @@
+{
+  "reading": {
+    "verdict": "conflict",
+    "quote": "Students who repeatedly disrupt class will sit out at recess.",
+    "isPunishment": true,
+    "gradesNamed": null,
+    "safetyExceptionOnly": false,
+    "why": "The passage makes losing recess a behavior consequence."
+  }
+}

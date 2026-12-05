@@ -1,0 +1,22 @@
+{
+  "cds": "19101990106880",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d397292a232abdcc",
+      "cds": "19101990106880",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://9afe1423-8ddf-47af-92a5-babab133a9fa.filesusr.com/ugd/c7690d_4060728cd5b2408990c857ef8ccd4ac1.pdf",
+      "title": "Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:39.312Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

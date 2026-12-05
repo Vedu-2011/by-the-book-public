@@ -1,0 +1,105 @@
+{
+  "cds": "31669106111959",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "31669106111959:a937ce54dce6ba5c:recess-punishment:p8",
+      "cds": "31669106111959",
+      "docId": "a937ce54dce6ba5c",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Teachers assign natural consequences for poor choices in classrooms, playground, multi-purpose room, on field trips, etc. Consequences may include, but are not limited to: loss of recess privileges, detention,",
+      "page": 8,
+      "sourceUrl": "https://brown.rcsdk8.org/sites/main/files/24-25_brown_student-parent_guidebook.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:57.550Z",
+      "lastSeen": "2026-11-29T08:59:57.555Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Playground and lunch supervisors may assign “time outs”, reflection laps and report to teachers, via “Referral forms,” infractions on the playground and in the cafeteria during recesses and lunch.",
+          "level": "clear"
+        },
+        {
+          "quote": "consequences may include, but are not limited to, one or more of the following: Conflict Resolution, loss of recess privileges, loss of field trip privileges, work service, In-school",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a937ce54dce6ba5c:recess-punishment:8:Playground and lunch supervisors",
+        "a937ce54dce6ba5c:recess-punishment:8:Teachers assign natural conseque",
+        "a937ce54dce6ba5c:recess-punishment:8:consequences may include, but ar"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "31669106111959:a937ce54dce6ba5c:recess-punishment:p13",
+      "cds": "31669106111959",
+      "docId": "a937ce54dce6ba5c",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Students may be assigned to the bench to finish incomplete homework at recess time.",
+      "page": 13,
+      "sourceUrl": "https://brown.rcsdk8.org/sites/main/files/24-25_brown_student-parent_guidebook.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:57.559Z",
+      "lastSeen": "2026-11-29T08:59:57.559Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a937ce54dce6ba5c:recess-punishment:13:Students may be assigned to the "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "a937ce54dce6ba5c",
+      "cds": "31669106111959",
+      "districtCds": "31669100000000",
+      "scope": "school",
+      "url": "https://brown.rcsdk8.org/sites/main/files/24-25_brown_student-parent_guidebook.pdf",
+      "title": "2024-25 student and parent handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-25",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8d0989888627cdb7",
+      "cds": null,
+      "districtCds": "31669100000000",
+      "scope": "district",
+      "url": "https://www.rcsdk8.org/sites/main/files/file-attachments/student_-_parent_handbook_172f18.pdf",
+      "title": "student_-_parent_handbook_172f18.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:10.785Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

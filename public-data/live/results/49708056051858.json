@@ -1,0 +1,50 @@
+{
+  "cds": "49708056051858",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "36aff90c5eecd47f",
+      "cds": null,
+      "districtCds": "49708050000000",
+      "scope": "district",
+      "url": "https://mwusd.org/wp-content/uploads/2026/11/26-27-Parent-Annual-Notice-English.pdf",
+      "title": "2026-2027 Parent Annual Notice (PAN) (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:13.799Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "26c2564e2de90acd",
+      "cds": null,
+      "districtCds": "49708050000000",
+      "scope": "district",
+      "url": "https://mwusd.org/wp-content/uploads/2026/11/26-27-Parent-Annual-Notice-Spanish.pdf",
+      "title": "2026-2027 Parent Annual Notice (PAN) (Spanish)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:13.882Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "a2efa07d76193b7f",
+      "cds": null,
+      "districtCds": "49708050000000",
+      "scope": "district",
+      "url": "https://mwusd.org/wp-content/uploads/2023/07/24-25-Parent-Annual-Notice-PAN-Espanol.pdf",
+      "title": "24 25 Parent Annual Notice PAN (Espanol)",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-25T21:36:15.022Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

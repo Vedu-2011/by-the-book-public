@@ -1,0 +1,22 @@
+{
+  "cds": "40-C039:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f415710c66243ca2",
+      "cds": null,
+      "districtCds": "40-C039",
+      "scope": "district",
+      "url": "https://img1.wsimg.com/blobby/go/d74e24b1-cbb7-41e3-9770-1739ecfb2ac0/downloads/d330218f-1366-4cd4-95f9-cd52f51887e6/Handbook%202026-27docx.pdf?ver=1794843815183",
+      "title": "Handbook 2026-27docx (pdf) Download",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:57.909Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "320460060262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2efe99d2ee2274be",
+      "cds": null,
+      "districtCds": "32046006026",
+      "scope": "district",
+      "url": "https://www.grantparkdragons.org/images/documents/handbooks-policies/ES%20Handbook%202627.pdf",
+      "title": "Grant Park Middle School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:05.132Z",
+      "kind": "pdf",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "340fa3e88bd7eb70",
+      "cds": null,
+      "districtCds": "32046006026",
+      "scope": "district",
+      "url": "https://www.grantparkdragons.org/images/documents/handbooks-policies/HS%20Handbook%202627.pdf",
+      "title": "26/27SY HS Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:05.551Z",
+      "kind": "pdf",
+      "pages": 137,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "108b32dd71691ae8",
+      "cds": null,
+      "districtCds": "32046006026",
+      "scope": "district",
+      "url": "https://www.grantparkdragons.org/images/documents/handbooks-policies/MS%20Handbook%202627.pdf",
+      "title": "26/27SY MS Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:06.473Z",
+      "kind": "pdf",
+      "pages": 119,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

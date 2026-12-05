@@ -1,0 +1,22 @@
+{
+  "cds": "49706236051619",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1ac18830b2ef78af",
+      "cds": null,
+      "districtCds": "49706230000000",
+      "scope": "district",
+      "url": "https://www.bvusd.org/notices",
+      "title": "Bennett Valley School District - ANNUAL NOTICES",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:16.363Z",
+      "kind": "html",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

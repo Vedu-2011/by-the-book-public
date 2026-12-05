@@ -1,0 +1,36 @@
+{
+  "cds": "39103973930195",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "777ac734085ddfaf",
+      "cds": null,
+      "districtCds": "39103970000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1757351511/sjcoeorg/b5ym1fozevrebbnaiobn/25-26StudentHandbook.pdf",
+      "title": "DCA Student Handbook - English (opens in new window/tab)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:25:32.933Z",
+      "kind": "pdf",
+      "pages": 162,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "dce748922dbb1632",
+      "cds": null,
+      "districtCds": "39103970000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1737756181/sjcoeorg/hnnksawioe6qf4sefvnk/24-25DCAStudentHandbookClass17_Spanish.pdf",
+      "title": "DCA Student Handbook Spanish",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:25:32.949Z",
+      "kind": "pdf",
+      "pages": 150,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ca:4d796720d914c4ce:defiance-suspension:p25:a246030766",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "4d796720d914c4ce",
+  "sourceUrl": "https://docs.google.com/document/d/1Y4PO5XtWHyyuL6nMmNKHH-Ic58UF7HGzhKi8k1ccqbo/edit",
+  "page": 25,
+  "quote": "In addition, behaviors that continually impede learning, including but not limited to serious defiance, also warrant referrals and/or suspensions.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "37683386039259:4d796720d914c4ce:defiance-suspension:p25"
+  ],
+  "cds": [
+    "37683386039259"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1Y4PO5XtWHyyuL6nMmNKHH-Ic58UF7HGzhKi8k1ccqbo/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

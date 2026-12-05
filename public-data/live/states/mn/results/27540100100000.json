@@ -1,0 +1,50 @@
+{
+  "cds": "27540100100000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ef644ece966e72d6",
+      "cds": null,
+      "districtCds": "27540100000000",
+      "scope": "district",
+      "url": "https://www.cms.mntm.org/wp-content/uploads/2026/08/Student-Handbook-2026-2027-Google-Docs.pdf",
+      "title": "Student Handbook 2026-2027 - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:14.823Z",
+      "kind": "pdf",
+      "pages": 61,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d21773e0d539c36d",
+      "cds": null,
+      "districtCds": "27540100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1AZTBiJeRQJqJ7HG3tPN5mrDG83x4vROH/edit",
+      "title": "Cougar Kids 2025-2026 Handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:41:15.019Z",
+      "kind": "gdoc",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d1675b24a4bfb003",
+      "cds": null,
+      "districtCds": "27540100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1_HOTseEcchB1dO_86b89ecAlbcxNI4vF/edit",
+      "title": "Cougar Jumpstart 2025-2026 Handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:41:14.846Z",
+      "kind": "gdoc",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

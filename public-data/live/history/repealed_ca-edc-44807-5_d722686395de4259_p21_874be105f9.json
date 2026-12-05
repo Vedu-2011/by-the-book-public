@@ -1,0 +1,45 @@
+{
+  "id": "repealed:ca-edc-44807-5:d722686395de4259:p21:874be105f9",
+  "kind": "repealed-rule",
+  "state": "CA",
+  "ruleId": "ca-edc-44807-5",
+  "docId": "d722686395de4259",
+  "sourceUrl": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/19-20_wes_p_s_handbook_spanish.pdf",
+  "page": 21,
+  "quote": "4.4 RESTRICCIÓN Un maestro/a puede restringir, por el propósito de disciplina, el tiempo un estudiante está permitido de jugar que está debajo de su supervisión (E.C. 44807.5).",
+  "lawStart": "2024-01-01",
+  "findingIds": [],
+  "cds": [],
+  "linkUsed": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/19-20_wes_p_s_handbook_spanish.pdf",
+  "otherLink": false,
+  "copiesSaved": 2,
+  "copies": [
+    {
+      "date": "2019-09-17",
+      "timestamp": "20190917232907",
+      "archiveUrl": "https://web.archive.org/web/20190917232907/https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/19-20_wes_p_s_handbook_spanish.pdf",
+      "picks": [
+        "oldest"
+      ],
+      "mark": "could not read",
+      "note": "Invalid PDF structure. (1048576 bytes saved; the Archive's copy may be cut off)"
+    },
+    {
+      "date": "2020-10-29",
+      "timestamp": "20201029073032",
+      "archiveUrl": "https://web.archive.org/web/20201029073032/https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/19-20_wes_p_s_handbook_spanish.pdf",
+      "picks": [
+        "last-before-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2020-10-29",
+  "lastSeen": "2020-10-29",
+  "thereBeforeLaw": "yes",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

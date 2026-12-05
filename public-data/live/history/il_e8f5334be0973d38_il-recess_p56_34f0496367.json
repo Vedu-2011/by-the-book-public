@@ -1,0 +1,29 @@
+{
+  "id": "il:e8f5334be0973d38:il-recess:p56:34f0496367",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "e8f5334be0973d38",
+  "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+  "page": 56,
+  "quote": "Loss of privileges (recess, activity, Chromebook, etc.)",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "500821600042001:e8f5334be0973d38:il-recess:p56",
+    "500821600042002:e8f5334be0973d38:il-recess:p56"
+  ],
+  "cds": [
+    "500821600042001",
+    "500821600042002"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

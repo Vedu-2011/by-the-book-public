@@ -1,0 +1,42 @@
+{
+  "citationId": "ca-edc-51130",
+  "code": "edc",
+  "section": "51130",
+  "status": "in_force",
+  "changeDate": "2000-01-01",
+  "handbooks": [
+    {
+      "handbookId": "ac6231a89236e566",
+      "familyId": "CA-district:15633880000000:|regulation 5020 rights responsibilities regulation 20 20parent 20rights 20and 20responsibilities",
+      "title": "Regulation 5020 Parent Rights And Responsibilities",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c10a9b27dc8b2829",
+      "familyId": "CA-district:04614240000000:|sending material home with pupils 20 20parent 20rights 20and 20responsibilities",
+      "title": "SENDING MATERIAL HOME WITH PUPILS",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f2f097bef1c22636",
+      "familyId": "CA-district:15633880000000:|policy 5020 rights responsibilities policy 20 20parent 20rights 20and 20responsibilities",
+      "title": "Policy 5020 Parent Rights And Responsibilities",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        2
+      ],
+      "quotes": []
+    }
+  ]
+}

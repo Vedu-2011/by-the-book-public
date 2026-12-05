@@ -1,0 +1,36 @@
+{
+  "cds": "31103143130101",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fc10f1da2d3ff7e4",
+      "cds": null,
+      "districtCds": "31103140000000",
+      "scope": "district",
+      "url": "https://www.placercoe.org/PCOEDocuments/PCOE/Early-Childhood-Education/FCCHEN-HS-Partnership-Handbook.pdf",
+      "title": "PowerPoint Presentation",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:22:35.357Z",
+      "kind": "pdf",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e4621b0aec2efc14",
+      "cds": null,
+      "districtCds": "31103140000000",
+      "scope": "district",
+      "url": "https://www.placercoe.org/PCOEDocuments/PCOE/About/Board-of-Education/Expulsion-Appeal-Handbook.pdf",
+      "title": "Expulsion Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:37.689Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

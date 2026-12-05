@@ -1,0 +1,36 @@
+{
+  "cds": "04755076003172",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5cfcc1cec297b9f9",
+      "cds": "04755076003172",
+      "districtCds": "04755070000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/5ec229b1-46cf-483a-b224-cff2786583c6/Wilson%20Elementary%20Parent%20-%20Student%20Handbook%20-Aug%202026-%20-1-.pdf%20-1.pdf",
+      "title": "Wilson Elementary Parent & Student Handbook [Aug 2026] (1).pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:07.992Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a7eab032ad57f033",
+      "cds": "04755076003172",
+      "districtCds": "04755070000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/bfa2d40e-fb92-4a65-b3d3-b0c642729aac/Final%20Spanish%20Wilson%20Elementary%20Parent%20-%20Student%20Handbook%20-Aug%202026-%20%20-1.pdf",
+      "title": "Final Spanish Wilson Elementary Parent & Student Handbook [Aug 2026]",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:08.579Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

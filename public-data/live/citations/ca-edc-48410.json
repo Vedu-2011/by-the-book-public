@@ -1,0 +1,57 @@
+{
+  "citationId": "ca-edc-48410",
+  "code": "edc",
+  "section": "48410",
+  "status": "in_force",
+  "changeDate": "1993-10-11",
+  "handbooks": [
+    {
+      "handbookId": "d123bb06e8e796d2",
+      "familyId": "CA-school:41690050000000:41690056044424|general-handbook:clifford",
+      "title": "Student & Parent Handbook - Clifford School",
+      "schoolYear": null,
+      "schoolCds": [
+        "41690056044424"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        130
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "69afb1a402f4af70",
+      "familyId": "CA-school:39686270000000:39686270127191|general-handbook:26 27 pshb",
+      "title": "Parent Student Handbook [PDF]",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "39686270127191"
+      ],
+      "pages": [
+        79
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "795814354cb2cb7a",
+      "familyId": "CA-district:07617880000000:|general-handbook:20handbook 20english 20v",
+      "title": "Student Handbook 26-27 ENGLISH- V 10-26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    }
+  ]
+}

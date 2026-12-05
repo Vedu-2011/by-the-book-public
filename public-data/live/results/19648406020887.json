@@ -1,0 +1,22 @@
+{
+  "cds": "19648406020887",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9cb41595bdff3c93",
+      "cds": "19648406020887",
+      "districtCds": "19648400000000",
+      "scope": "school",
+      "url": "https://corvallis.nlmusd.org/student-support/student-handbook",
+      "title": "Student Handbook - Corvallis Middle School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:36.351Z",
+      "kind": "html",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,64 @@
+{
+  "cds": "19649646022529",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19649646022529:d7f7c43c755f713f:recess-punishment:p31",
+      "cds": "19649646022529",
+      "docId": "d7f7c43c755f713f",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Playground infractions could result in an immediate \"time out\" or referral to the recess \"time out",
+      "page": 31,
+      "sourceUrl": "https://docs.google.com/document/d/1Z0_vRz1fCU18qr5HNum85cu5u7W4QUs7qOmFaCyrC6s/edit",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:12.045Z",
+      "lastSeen": "2026-11-29T09:00:12.045Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d7f7c43c755f713f:recess-punishment:31:Playground infractions could res"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "d7f7c43c755f713f",
+      "cds": null,
+      "districtCds": "19649640000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1Z0_vRz1fCU18qr5HNum85cu5u7W4QUs7qOmFaCyrC6s/edit",
+      "title": "Valentine Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:40.495Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "95494355f72bdf8f",
+      "cds": null,
+      "districtCds": "19649640000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1d-RVa6tOINWL21dsRaKv_boAL-995dymC9bctHNYwB0/edit",
+      "title": "The Fox Guide",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:25:41.158Z",
+      "kind": "gdoc",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

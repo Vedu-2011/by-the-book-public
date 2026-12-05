@@ -1,0 +1,22 @@
+{
+  "cds": "43696746101752",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "82f4e919868be574",
+      "cds": "43696746101752",
+      "districtCds": "43696740000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1NLhIS2VrlLO9fJPzaa0NHlEOgMATUHf3o4_7PpLpYKI/edit",
+      "title": "📖2026-2027 Buchser Middle School Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:52.201Z",
+      "kind": "gdoc",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

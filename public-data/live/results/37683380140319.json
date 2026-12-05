@@ -1,0 +1,50 @@
+{
+  "cds": "37683380140319",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9bd2ca49adfeaee1",
+      "cds": "37683380140319",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/17r0OCilLt_5n890ZVm64fcsRfJgCjaKyWOlGHmYcbOE/edit",
+      "title": "26-27 MS Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:54.023Z",
+      "kind": "gdoc",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "afdee4782e0ddb33",
+      "cds": "37683380140319",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1IWlc_Yda7727fiKtl3QDtye1GmtJDNrhRdyqe3lJZs0/edit",
+      "title": "2026-2027 LMEC High School Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:54.381Z",
+      "kind": "gdoc",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1010c36213550f9b",
+      "cds": "37683380140319",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1l6R2xIRSEHiHfc3rvbXy2C6tGYi0tX2iRr_ySaJSKOc/edit",
+      "title": "LMEC Elementary Parent Handbook Elementary 26/27 - Updated 7/14/2026",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:55.767Z",
+      "kind": "gdoc",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

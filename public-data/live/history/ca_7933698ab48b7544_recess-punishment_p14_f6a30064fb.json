@@ -1,0 +1,27 @@
+{
+  "id": "ca:7933698ab48b7544:recess-punishment:p14:f6a30064fb",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "7933698ab48b7544",
+  "sourceUrl": "https://docs.google.com/document/d/1ipv12k5G2SPkZ-RMldTCR8NHyjuNduRLflnagIv9-x8/edit",
+  "page": 14,
+  "quote": "Overly aggressive behavior may result in injuries, time-outs from games or play, restrictions on recess activities, or disciplinary measures.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "43695266047542:7933698ab48b7544:recess-punishment:p14"
+  ],
+  "cds": [
+    "43695266047542"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1ipv12k5G2SPkZ-RMldTCR8NHyjuNduRLflnagIv9-x8/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

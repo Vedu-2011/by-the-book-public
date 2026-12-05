@@ -1,0 +1,66 @@
+{
+  "cds": "07100740114470",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07100740114470:38e0febc02604c1b:defiance-suspension:p93",
+      "cds": "07100740114470",
+      "docId": "38e0febc02604c1b",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Give suspensions from one to five consecutive school days to students when other means of correction fail to bring about good conduct or when the action of that student presents a danger to persons or property or threatens to disrupt the educational process.",
+      "page": 93,
+      "sourceUrl": "https://makingwavesacademy.org/wp-content/uploads/2026/06/Student-Parent-Handbook-2026-27-ENG.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:57.778Z",
+      "lastSeen": "2026-11-29T08:59:57.778Z",
+      "status": "open",
+      "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "38e0febc02604c1b:defiance-suspension:93:Give suspensions from one to fiv"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "38e0febc02604c1b",
+      "cds": "07100740114470",
+      "districtCds": "07100740000000",
+      "scope": "school",
+      "url": "https://makingwavesacademy.org/wp-content/uploads/2026/06/Student-Parent-Handbook-2026-27-ENG.pdf",
+      "title": "Student handbook 2026-27 FINAL",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T19:40:01.526Z",
+      "kind": "pdf",
+      "pages": 154,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5603e5f5a2ad6326",
+      "cds": "07100740114470",
+      "districtCds": "07100740000000",
+      "scope": "school",
+      "url": "https://makingwavesacademy.org/wp-content/uploads/2026/10/MWA-Student-Handbook-2026-2027-SPA-final.docx-1.pdf",
+      "title": "MWA Student Handbook 2026-2027-SPA-final.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T19:40:01.799Z",
+      "kind": "pdf",
+      "pages": 168,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

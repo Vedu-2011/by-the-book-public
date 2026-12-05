@@ -1,0 +1,22 @@
+{
+  "cds": "36677360136069",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f20ac47ed8a64e83",
+      "cds": "36677360136069",
+      "districtCds": "36677360000000",
+      "scope": "school",
+      "url": "https://www.sageoak.education/wp-content/uploads/Sage-Oak-Parent-and-Student-Handbook-1-4.pdf",
+      "title": "Sage Oak Parent and Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:52.268Z",
+      "kind": "pdf",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

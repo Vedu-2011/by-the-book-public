@@ -1,0 +1,79 @@
+{
+  "cds": "47-I001:110",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "47-I001:110:05d500f55a304273:ok-recess:p11",
+      "cds": "47-I001:110",
+      "docId": "05d500f55a304273",
+      "ruleId": "ok-recess",
+      "level": "clear",
+      "quote": "Consequences for continued failure to follow cafeteria rules: ● The students may be removed from the group, recess privilege may be removed and/or cafeteria",
+      "page": 11,
+      "sourceUrl": "https://www.newcastle.k12.ok.us/Downloads/26-27%20ES%20Student%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:33:39.937Z",
+      "lastSeen": "2026-11-28T05:33:39.937Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "05d500f55a304273:ok-recess:11:Consequences for continued failu",
+        "47-I001:110:05d500f55a304273:ok-recess:p11"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "c750ea03df911b08",
+      "cds": null,
+      "districtCds": "47-I001",
+      "scope": "district",
+      "url": "https://www.newcastle.k12.ok.us/Downloads/26-27%20ECC%20Student%20Handbook.pdf",
+      "title": "ECC Student Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:13.804Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "05d500f55a304273",
+      "cds": null,
+      "districtCds": "47-I001",
+      "scope": "district",
+      "url": "https://www.newcastle.k12.ok.us/Downloads/26-27%20ES%20Student%20Handbook.pdf",
+      "title": "26-27 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:13.846Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f065fbfeca8719f1",
+      "cds": null,
+      "districtCds": "47-I001",
+      "scope": "district",
+      "url": "https://www.newcastle.k12.ok.us/Downloads/26-27%20HS%20Student%20Handbook.pdf",
+      "title": "Student Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:15.197Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

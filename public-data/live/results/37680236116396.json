@@ -1,0 +1,58 @@
+{
+  "cds": "37680236116396",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37680236116396:70ad00c4c37bd9ea:recess-punishment:p27",
+      "cds": "37680236116396",
+      "docId": "70ad00c4c37bd9ea",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Behavior Reflection Sheets • Break from recess and lunch recess • Community service at the school site or off school site",
+      "page": 27,
+      "sourceUrl": "https://resources.finalsite.net/images/v1784133819/cvesdorg/nunjpzujucmoe1qgclvj/TMESStudentParentHandbook2026-20271.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.305Z",
+      "lastSeen": "2026-11-29T09:00:14.310Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior",
+          "level": "possible"
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "70ad00c4c37bd9ea:recess-punishment:27:Behavior Reflection Sheets • Bre",
+        "70ad00c4c37bd9ea:recess-punishment:27:Volunteer in TK and Kinder durin"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "70ad00c4c37bd9ea",
+      "cds": "37680236116396",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784133819/cvesdorg/nunjpzujucmoe1qgclvj/TMESStudentParentHandbook2026-20271.pdf",
+      "title": "TMESStudentParentHandbook2026-20271.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:58.324Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

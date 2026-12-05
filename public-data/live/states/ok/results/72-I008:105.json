@@ -1,0 +1,22 @@
+{
+  "cds": "72-I008:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6e8e7b5dd976bc4e",
+      "cds": null,
+      "districtCds": "72-I008",
+      "scope": "district",
+      "url": "https://www.sperry.k12.ok.us/pages/uploaded_files/2026-2027-Secondary%20handbook-FINAL.pdf",
+      "title": "SPERRY PUBLIC SCHOOLS",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:50.132Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

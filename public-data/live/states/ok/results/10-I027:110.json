@@ -1,0 +1,22 @@
+{
+  "cds": "10-I027:110",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0e2c274cc16c2c77",
+      "cds": null,
+      "districtCds": "10-I027",
+      "scope": "district",
+      "url": "https://cdnsm5-ss4.sharpschool.com/UserFiles/Servers/Server_35069/File/Mobile%20Computing%20Handbook%20130926%20(1).pdf",
+      "title": "Mobile Computing Handbook 130926 (1).pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:49.059Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

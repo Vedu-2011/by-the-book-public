@@ -1,0 +1,22 @@
+{
+  "cds": "19647336120158",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a56a3b8188386319",
+      "cds": "19647336120158",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.newwestcharter.org/wp-content/uploads/2026/03/parent-student-handbook-2526.pdf",
+      "title": "Updated 2025-26 Student Parent Handbook (YMC edits) (4900-1688-2261.v3).docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:21:08.525Z",
+      "kind": "pdf",
+      "pages": 209,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

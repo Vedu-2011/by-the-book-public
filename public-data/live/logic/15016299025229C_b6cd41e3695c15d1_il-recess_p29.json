@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "findingId": "15016299025229C:b6cd41e3695c15d1:il-recess:p29",
+  "findingIds": [
+    "15016299025229C:b6cd41e3695c15d1:il-recess:p29"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "b6cd41e3695c15d1",
+    "title": "2026- 2027 AGC Family Handbook - English",
+    "url": "https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+    "fileHash": "1159d770911e3100f7c14528525a529b0f8403baff316a8123cc8478d09078a2",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/b6cd41e3695c15d1.jsonl"
+  },
+  "page": 29,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "e0684ff0e27f"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "except for situations where this is a logical consequence",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "except for situations where this is a logical consequence",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "If you are not responsible, you lose a privilege.",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "passages": [
+      {
+        "page": 29,
+        "start": 1283,
+        "end": 2183,
+        "why": "except"
+      },
+      {
+        "page": 28,
+        "start": 3078,
+        "end": 3830,
+        "why": "except"
+      },
+      {
+        "page": 70,
+        "start": 0,
+        "end": 755,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "logical consequence",
+        "words": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+        "page": 29
+      },
+      {
+        "slot": "condition",
+        "value": "logical consequence",
+        "words": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+        "page": 28
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0006797999999999999,
+    "note": "Saved answer reused. 2 fact(s) returned; 0 kept after the word check, 2 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence."
+          ],
+          "force": [
+            "except for situations where this is a logical consequence"
+          ],
+          "condition": [
+            "except for situations where this is a logical consequence"
+          ],
+          "reason": [
+            "If you are not responsible, you lose a privilege."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "581be7bb19873a8f7e69eafce50fc4a639f8a473d12b3889d1fb57b2f0c47307",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-12-01T08:35:32.801Z"
+}

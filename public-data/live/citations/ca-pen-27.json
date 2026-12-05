@@ -1,0 +1,24 @@
+{
+  "citationId": "ca-pen-27",
+  "code": "pen",
+  "section": "27",
+  "status": "in_force",
+  "changeDate": "1993-10-01",
+  "handbooks": [
+    {
+      "handbookId": "ac85b7d91080ce36",
+      "familyId": "CA-school:30103060000000:30103060134056,30103060165357,30664640140061|general-handbook:ocasa middle 20ocasa 20middle 20school 20student 20parent 20handbook",
+      "title": "26-27 OCASA Middle School Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060134056",
+        "30103060165357",
+        "30664640140061"
+      ],
+      "pages": [
+        10
+      ],
+      "quotes": []
+    }
+  ]
+}

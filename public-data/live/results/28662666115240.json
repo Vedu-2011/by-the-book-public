@@ -1,0 +1,22 @@
+{
+  "cds": "28662666115240",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8f84171ccd011714",
+      "cds": "28662666115240",
+      "districtCds": "28662660000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1KuAylMIv106Z-t5vRrYmyTanY0C-7fV6dHJf9oOoAxw/edit",
+      "title": "Planner 2026-2027 Student Handbook 6-12-26",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:18.401Z",
+      "kind": "gdoc",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

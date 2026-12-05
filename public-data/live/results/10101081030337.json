@@ -1,0 +1,22 @@
+{
+  "cds": "10101081030337",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "69121069286e4e2f",
+      "cds": null,
+      "districtCds": "10101080000000",
+      "scope": "district",
+      "url": "https://policies.fcoe.org/sites/policies/files/2026-03/%5E5020%20AR%202026-03-19%20%28amended%29-%20Parents%20Rights%20and%20Responsibilities.pdf",
+      "title": "^5020 AR 2026-03-19 (amended)- Parents Rights and Responsibilities.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:50.914Z",
+      "kind": "pdf",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

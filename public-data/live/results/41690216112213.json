@@ -1,0 +1,22 @@
+{
+  "cds": "41690216112213",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9c5a5d6d2122e889",
+      "cds": "41690216112213",
+      "districtCds": "41690210000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1UCqgp_AArWF26E_bOe3zoLKO7qyZb_eskgmgtiXVZM8/edit",
+      "title": "SCC Family Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:50.613Z",
+      "kind": "gdoc",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

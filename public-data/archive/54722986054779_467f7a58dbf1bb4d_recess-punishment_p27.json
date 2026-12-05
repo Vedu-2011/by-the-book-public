@@ -1,0 +1,46 @@
+{
+  "findingId": "54722986054779:467f7a58dbf1bb4d:recess-punishment:p27",
+  "cds": "54722986054779",
+  "ruleId": "recess-punishment",
+  "sourceUrl": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+  "quote": "A teacher may restrict for disciplinary purposes the time a pupil under his/her supervision is allowed for recess (E.C.44807.5).",
+  "quoteKey": "a teacher may restrict for disciplinary purposes the time a pupil under his her supervision is allowed for recess e c 44807 5",
+  "publishedFindingIds": [
+    "54722986054779:467f7a58dbf1bb4d:recess-punishment:p27"
+  ],
+  "lawStart": "2024-07-01",
+  "generatedAt": "2026-11-26T19:21:19.433Z",
+  "copies": [
+    {
+      "date": "2026-07-16",
+      "timestamp": "20260716171804",
+      "quotePresent": "unreadable",
+      "archiveUrl": "https://web.archive.org/web/20260716171804/https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+      "note": "Invalid PDF structure. (5242880 bytes saved; the Archive's copy may be cut off)"
+    },
+    {
+      "date": "2026-09-29",
+      "timestamp": "20260929100527",
+      "quotePresent": true,
+      "archiveUrl": "https://web.archive.org/web/20260929100527/https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+      "note": null
+    }
+  ],
+  "summary": {
+    "copies": 2,
+    "readable": 1,
+    "beforeLaw": {
+      "readable": 0,
+      "withQuote": 0
+    },
+    "afterLaw": {
+      "readable": 1,
+      "withQuote": 1
+    },
+    "firstWithQuote": "2026-09-29",
+    "lastWithQuote": "2026-09-29",
+    "daysAfterLawStillThere": 820,
+    "story": "too-few"
+  },
+  "source": "Internet Archive Wayback Machine (web.archive.org)"
+}

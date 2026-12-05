@@ -1,0 +1,50 @@
+{
+  "cds": "26090101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "655adbf99b50d19b",
+      "cds": null,
+      "districtCds": "26090100000000",
+      "scope": "district",
+      "url": "https://wemschools.org/wp-content/uploads/2025/08/25-26-HS-Handbook.pdf",
+      "title": "Board Copy of 25-26 HS Handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:42:12.124Z",
+      "kind": "pdf",
+      "pages": 112,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "99286e0a0601db3a",
+      "cds": null,
+      "districtCds": "26090100000000",
+      "scope": "district",
+      "url": "https://wemschools.org/wp-content/uploads/2026/08/Win-E-Mac-Extra-curricular-Handbook-2026-2027.pdf",
+      "title": "Win-E-Mac Extra-curricular Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:42:13.171Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "857a8a950c587549",
+      "cds": null,
+      "districtCds": "26090100000000",
+      "scope": "district",
+      "url": "https://wemschools.org/wp-content/uploads/2025/08/25-26-Elementary-Handbook.pdf",
+      "title": "Board Copy of 25-26 Elementary Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:42:13.240Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,81 @@
+{
+  "cds": "07617966004600",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07617966004600:01766fd3ff7eb469:defiance-suspension:p51",
+      "cds": "07617966004600",
+      "docId": "01766fd3ff7eb469",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "To give suspensions from one (1) to five (5) days to students when other means of correction fail to bring about good conduct or when the action of that student presents a danger to persons or property or threatens to disrupt the educational process.",
+      "page": 51,
+      "sourceUrl": "https://docs.google.com/document/d/1X2RaI7sNQMqkfqqFK63Qc61lSd4nnkxESFgLGVgwQso/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:05.360Z",
+      "lastSeen": "2026-11-29T09:00:05.360Z",
+      "status": "open",
+      "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "01766fd3ff7eb469:defiance-suspension:51:To give suspensions from one (1)"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "07617966004600:01766fd3ff7eb469:defiance-suspension:p55",
+      "cds": "07617966004600",
+      "docId": "01766fd3ff7eb469",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "3rd Infraction: Parent contact and student detention warning of possible student suspension for defying District policy.",
+      "page": 55,
+      "sourceUrl": "https://docs.google.com/document/d/1X2RaI7sNQMqkfqqFK63Qc61lSd4nnkxESFgLGVgwQso/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:05.749Z",
+      "lastSeen": "2026-11-29T09:00:06.136Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "01766fd3ff7eb469:defiance-suspension:55:warning of possible student susp",
+        "01766fd3ff7eb469:defiance-suspension:55:3rd Infraction: Parent contact a"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "01766fd3ff7eb469",
+      "cds": null,
+      "districtCds": "07617960000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1X2RaI7sNQMqkfqqFK63Qc61lSd4nnkxESFgLGVgwQso/edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:33.425Z",
+      "kind": "gdoc",
+      "pages": 205,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

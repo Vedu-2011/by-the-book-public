@@ -1,0 +1,22 @@
+{
+  "cds": "43697086049290",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "872bef4044c70f5d",
+      "cds": "43697086049290",
+      "districtCds": "43697080000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1lCjcwNledGicCq9PR0MMqY88jZNm6QqLC3iW_QLCx6w/edit",
+      "title": "Alta Vista School Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:24.151Z",
+      "kind": "gdoc",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

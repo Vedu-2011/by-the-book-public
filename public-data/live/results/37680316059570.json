@@ -1,0 +1,36 @@
+{
+  "cds": "37680316059570",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2fa99d0e25cc1c7e",
+      "cds": null,
+      "districtCds": "37680310000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/191938d5-32af-407e-b321-dcbfd3b77312/Annual%20Notification%20of%20Parents-%20Rights%202026-27.pdf",
+      "title": "Annual Notification of Parents' Rights 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:32.225Z",
+      "kind": "pdf",
+      "pages": 58,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "76a7b5c14659ce00",
+      "cds": null,
+      "districtCds": "37680310000000",
+      "scope": "district",
+      "url": "https://coronadousd.net/documents/Parents%20-%20Students/2026.09.03%20DAG%20CUSD%202026-27.pdf",
+      "title": "Discipline Action Guide 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:35.005Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

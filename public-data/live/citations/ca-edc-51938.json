@@ -1,0 +1,3264 @@
+{
+  "citationId": "ca-edc-51938",
+  "code": "edc",
+  "section": "51938",
+  "status": "in_force",
+  "changeDate": "2016-01-01",
+  "handbooks": [
+    {
+      "handbookId": "0e32265174bb73e0",
+      "familyId": "CA-school:37680230000000:37680236037980|annual notification annualnotice",
+      "title": "Annual Notification",
+      "schoolYear": null,
+      "schoolCds": [
+        "37680236037980"
+      ],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1ac18830b2ef78af",
+      "familyId": "CA-district:49706230000000:+school:49706230000000:49706236098248|bennett valley annual notices notices",
+      "title": "Bennett Valley School District - ANNUAL NOTICES",
+      "schoolYear": null,
+      "schoolCds": [
+        "49706236098248"
+      ],
+      "pages": [
+        1
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1f348740316c742a",
+      "familyId": "CA-school:19647330000000:19647331933746|general-handbook:ghc policy tk ghc policy tk",
+      "title": "GHC-Policy-TK-8-Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "19647331933746"
+      ],
+      "pages": [
+        93
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4e70cf9180a296c1",
+      "familyId": "CA-school:49708050000000:49708050105890|annual notice to 3f8f67 1469999e1b3349d1885f2dee769b8f45",
+      "title": "Annual Notice to Parents",
+      "schoolYear": null,
+      "schoolCds": [
+        "49708050105890"
+      ],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "61fc7a265bf50371",
+      "familyId": "CA-district:19647740000000:+school:19647740000000:19647740107912+school:19647740000000:19647740108381+school:19647740000000:19647746020234+school:19647740000000:19647746020242+school:19647740000000:19647746020259+school:19647740000000:19647746020267+school:19647740000000:19647746020275+school:19647740000000:19647746020283+school:19647740000000:19647746020291+school:19647740000000:19647746020309+school:19647740000000:19647746020317+school:19647740000000:19647746116685|general-handbook:parent student handbook lynwood unified school district 0812 rev parent student handbook lynwood unified school district 0812 rev",
+      "title": "2026_Parent_Student_Handbook_Lynwood_Unified_School_District_20260812_Rev.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "19647740107912",
+        "19647740108381",
+        "19647746020234",
+        "19647746020242",
+        "19647746020259",
+        "19647746020267",
+        "19647746020275",
+        "19647746020283",
+        "19647746020291",
+        "19647746020309",
+        "19647746020317",
+        "19647746116685"
+      ],
+      "pages": [
+        11,
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "68083349b0a16323",
+      "familyId": "CA-district:43696410000000:|pausd notice parental legal guardian rights pausd parent annual notices",
+      "title": "PAUSD Notice of Parental and Legal Guardian Rights",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "69121069286e4e2f",
+      "familyId": "CA-district:10101080000000:|5020 19 amended rights responsibilities 5e5020 20ar 26 20 28amended 29 20parents 20rights 20and 20responsibilities",
+      "title": "^5020 AR 2026-03-19 (amended)- Parents Rights and Responsibilities.pdf",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        2
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6f04bc3eec9ea787",
+      "familyId": "CA-school:49709380000000:49709386113039|general-handbook:may word",
+      "title": "Parent Handbook  2026_May_Word.docx",
+      "schoolYear": null,
+      "schoolCds": [
+        "49709386113039"
+      ],
+      "pages": [
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "75f1f21a168c1540",
+      "familyId": "CA-district:30665220000000:+school:30665220000000:30665226028211+school:30665220000000:30665226028229+school:30665220000000:30665226028252+school:30665220000000:30665226028278+school:30665220000000:30665226028294+school:30665220000000:30665226028310+school:30665220000000:30665226028328+school:30665220000000:30665226028336+school:30665220000000:30665226028344+school:30665220000000:30665226028369+school:30665220000000:30665226028377+school:30665220000000:30665226028393+school:30665220000000:30665226028401+school:30665220000000:30665226028427+school:30665220000000:30665226028435+school:30665220000000:30665226028443+school:30665220000000:30665226028484+school:30665220000000:30665226028500+school:30665220000000:30665226028518+school:30665220000000:30665226028526+school:30665220000000:30665226028542+school:30665220000000:30665226028575+school:30665220000000:30665226028583+school:30665220000000:30665226028609+school:30665220000000:30665226028633+school:30665220000000:30665226028641+school:30665220000000:30665226028658+school:30665220000000:30665226028666+school:30665220000000:30665226028682+school:30665220000000:30665226028690+school:30665220000000:30665226028708+school:30665220000000:30665226028716+school:30665220000000:30665226028724+school:30665220000000:30665226028732+school:30665220000000:30665226028765+school:30665220000000:30665226028781+school:30665220000000:30665226028799+school:30665220000000:30665226028815+school:30665220000000:30665226028823+school:30665220000000:30665226085294|general-handbook:in",
+      "title": "in English",
+      "schoolYear": null,
+      "schoolCds": [
+        "30665226028211",
+        "30665226028229",
+        "30665226028252",
+        "30665226028278",
+        "30665226028294",
+        "30665226028310",
+        "30665226028328",
+        "30665226028336",
+        "30665226028344",
+        "30665226028369",
+        "30665226028377",
+        "30665226028393",
+        "30665226028401",
+        "30665226028427",
+        "30665226028435",
+        "30665226028443",
+        "30665226028484",
+        "30665226028500",
+        "30665226028518",
+        "30665226028526",
+        "30665226028542",
+        "30665226028575",
+        "30665226028583",
+        "30665226028609",
+        "30665226028633",
+        "30665226028641",
+        "30665226028658",
+        "30665226028666",
+        "30665226028682",
+        "30665226028690",
+        "30665226028708",
+        "30665226028716",
+        "30665226028724",
+        "30665226028732",
+        "30665226028765",
+        "30665226028781",
+        "30665226028799",
+        "30665226028815",
+        "30665226028823",
+        "30665226085294"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "93886b71a7ce5463",
+      "familyId": "CA-district:19649310000000:+school:19649310000000:19649316022164+school:19649310000000:19649316022172+school:19649310000000:19649316022206|annual notification rosemead annual notification",
+      "title": "Annual Notification - Rosemead School District",
+      "schoolYear": null,
+      "schoolCds": [
+        "19649316022164",
+        "19649316022172",
+        "19649316022206"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9c280950860ab3c8",
+      "familyId": "CA-district:33316250000000:|general-handbook:csd riverside",
+      "title": "Student and Parent Handbook - CSD Riverside",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9cde0746788056b3",
+      "familyId": "CA-school:30103060000000:30103060165266|general-handbook:engagement policy 19",
+      "title": "Parent and Family Engagement Policy",
+      "schoolYear": null,
+      "schoolCds": [
+        "30103060165266"
+      ],
+      "pages": [
+        68
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9de6ee5fb402bf2c",
+      "familyId": "CA-school:37103710000000:37103710124321|general-handbook:hgcs handbook safety plan 26 6a5d2604277c6a6e009bea5a hgcs 20family 20handbook safety 20plan 20 26 20",
+      "title": "HGCS Family Handbook_Safety Plan (7_26).docx",
+      "schoolYear": null,
+      "schoolCds": [
+        "37103710124321"
+      ],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a78918bee412b075",
+      "familyId": "CA-school:19647330000000:19647331933746|general-handbook:ghc policy high ghc policy high",
+      "title": "GHC-Policy-High-School-Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "19647331933746"
+      ],
+      "pages": [
+        91
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ac6231a89236e566",
+      "familyId": "CA-district:15633880000000:|regulation 5020 rights responsibilities regulation 20 20parent 20rights 20and 20responsibilities",
+      "title": "Regulation 5020 Parent Rights And Responsibilities",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        2,
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b30f2b3714a7dad9",
+      "familyId": "CA-district:58727440000000:|annual notification to guardians 3600f456 4de5 41d9 a487 b0d61c6c0c34",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "be3da3604bd3b986",
+      "familyId": "CA-district:01316170000000:|official california deaf edit",
+      "title": "Official California School For The Deaf Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c10a9b27dc8b2829",
+      "familyId": "CA-district:04614240000000:|sending material home with pupils 20 20parent 20rights 20and 20responsibilities",
+      "title": "SENDING MATERIAL HOME WITH PUPILS",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        2,
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cd77dd1e80cbfa79",
+      "familyId": "CA-school:37103710000000:37103710124321|general-handbook:hgcs handbook safety plan 25 686cfebd347b7562819f5711 hgcs 20family 20handbook safety 20plan 20 25",
+      "title": "HGCS Family Handbook_Safety Plan (6_25).docx",
+      "schoolYear": null,
+      "schoolCds": [
+        "37103710124321"
+      ],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f2f097bef1c22636",
+      "familyId": "CA-district:15633880000000:|policy 5020 rights responsibilities policy 20 20parent 20rights 20and 20responsibilities",
+      "title": "Policy 5020 Parent Rights And Responsibilities",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        2
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f7b75c9d7bae653d",
+      "familyId": "CA-school:42104210000000:42104210138396,42692290138370,42693100138362,42693280138388|general-handbook:ogcs inc annual notices ogcs inc annual notices",
+      "title": "OGCS Inc. Student-Parent Handbook and Annual Notices",
+      "schoolYear": null,
+      "schoolCds": [
+        "42104210138396",
+        "42692290138370",
+        "42693100138362",
+        "42693280138388"
+      ],
+      "pages": [
+        48
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "677ed36b5c481fe1",
+      "familyId": "CA-school:43693930000000:43693936046676|general-handbook:microsoft word parentbook cover final",
+      "title": "Microsoft Word - ParentBook_cover_2018-19_final.docx",
+      "schoolYear": "2018-19",
+      "schoolCds": [
+        "43693936046676"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "64d7064296217efb",
+      "familyId": "CA-district:10752340000000:|general-handbook:gpusd gpusd",
+      "title": "2019-2020-GPUSD-Student-Parent-Handbook-English-1.pdf",
+      "schoolYear": "2019-20",
+      "schoolCds": [],
+      "pages": [
+        21,
+        41
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1a9c388175794150",
+      "familyId": "CA-district:56726030000000:|rights rights",
+      "title": "2023-2024-PARENTS-RIGHTS-HANDBOOK-FINAL-ENGLISH.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1b36494528dce8d6",
+      "familyId": "CA-district:43693930000000:+school:43693930000000:43693930106005,43693936046510,43693936046536,43693936046544,43693936046577,43693936046601,43693936046619,43693936046627,43693936046668|general-handbook:handbook with forms handbook with forms",
+      "title": "parent-handbook_2023-24_with-forms-english.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "43693930106005",
+        "43693936046510",
+        "43693936046536",
+        "43693936046544",
+        "43693936046577",
+        "43693936046601",
+        "43693936046619",
+        "43693936046627",
+        "43693936046668"
+      ],
+      "pages": [
+        30,
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20a7cc35e5ffcfe9",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:edit",
+      "title": "Parent Handbook 23-24.doc",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "2b842674d26c8d91",
+      "familyId": "CA-school:33672150000000:33672156032635|general-handbook:d66b1fba 0ab3 4956 a3d9 ae1fe74bd61a",
+      "title": "Parent Student Handbook",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "33672156032635"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f98ba8ef8f299b7a",
+      "familyId": "CA-school:19646830000000:19646836014815|legal notification edit",
+      "title": "Legal Notification Handbook 2023-2024",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "19646836014815"
+      ],
+      "pages": [
+        79
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "06253c9bbce63c96",
+      "familyId": "CA-school:41689730000000:41689736044226|general-handbook:parent student handbook final 96 web",
+      "title": "2024-2025 Parent-Student Handbook (FINAL) - Google Docs",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "41689736044226"
+      ],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "47db2c91c217a2c0",
+      "familyId": "CA-school:33672310000000:33672316109581|microsoft word romoland an annualnotification",
+      "title": "Microsoft Word - Romoland AN 24-25 FINAL 8-15-24",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "33672316109581"
+      ],
+      "pages": [
+        38,
+        39
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4815340ac81b3da4",
+      "familyId": "CA-district:49706800000000:+school:49706800000000:49706800112987|guardian fusd parentguardianhndbk",
+      "title": "2024-2025 Parent Guardian Handbook - FINAL DRAFT.docx",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "49706800112987"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "58ba9bcac2c93cb3",
+      "familyId": "CA-school:19101990000000:19101990128025+school:19101990000000:19101990139170|general-handbook:lashon lashon updated 23",
+      "title": "Lashon Parent Student Handbook 24-25 English",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "19101990128025",
+        "19101990139170"
+      ],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5e9bfd8344966b0e",
+      "familyId": "CA-school:09618380000000:09618380129965|general-handbook:audits appendix",
+      "title": "School Audits:",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "09618380129965"
+      ],
+      "pages": [
+        71
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a2efa07d76193b7f",
+      "familyId": "CA-district:49708050000000:+school:49708050000000:49708056051858,49708056111066|24 25 annual notice pan annual notice pan",
+      "title": "24 25 Parent Annual Notice PAN (Espanol)",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "49708056051858",
+        "49708056111066"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c00cfee1d203f01f",
+      "familyId": "CA-school:56105610000000:56105610121756|general-handbook:copy",
+      "title": "Student and Family Handbook 2024-2025",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "56105610121756"
+      ],
+      "pages": [
+        60
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c41d519755a79121",
+      "familyId": "CA-school:12626790000000:12626790111708|annual notice to annual notice",
+      "title": "Annual Notice to Parents",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "12626790111708"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c6305ce253af6808",
+      "familyId": "CA-district:36677770000000:|general-handbook:final 24 25 handbook 24",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        61,
+        80,
+        81
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c8c026b230d1ca2e",
+      "familyId": "CA-school:05615720000000:05615720165688,34673300142208,34765050108415,39685850122580,39686270129916|general-handbook:npc pci 24 25 final",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "05615720165688",
+        "34673300142208",
+        "34765050108415",
+        "39685850122580",
+        "39686270129916"
+      ],
+      "pages": [
+        65
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e1d3b982d4bb294b",
+      "familyId": "CA-school:37680230000000:37680236037980|annual notification mueller charter annual notice packet final 25",
+      "title": "Annual Notification",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "37680236037980"
+      ],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "088ec2c276a3c2ea",
+      "familyId": "CA-district:44698150000000:+district:44698230000000:+school:44698150000000:44698156049928+school:44698230000000:44698230165977+school:44698230000000:44698234430195+school:44698230000000:44698236060149+school:44698230000000:44698236060156|annual notice to de4cb1 0ea984c8080943729b3bf41fcd9e971f",
+      "title": "Annual Notice to Parents - Spanish 2025-26.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "44698156049928",
+        "44698230165977",
+        "44698234430195",
+        "44698236060149",
+        "44698236060156"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "127c068cb6029d85",
+      "familyId": "CA-school:33103300000000:33103300137851|general-handbook:download 096321 37012a9323fb46e989392a47ed6c09e5",
+      "title": "Download Parent-Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33103300137851"
+      ],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "17fe159e7f3c3026",
+      "familyId": "CA-district:19643110000000:|annual notification right responsibilities guardians 20annual 20notification 20of 20right 20and 20responsibilities 20of 20parents 20and 20guardians",
+      "title": "2025-2026 Annual Notification of Right and Responsibilities of Parents and Guardians - Google Docs",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        29,
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "18c75982bd17bfef",
+      "familyId": "CA-district:37682130000000:|annual notification annual notification 25 26 20english",
+      "title": "Annual Notification 2025 - 2026 (English)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1f5f9c0dcce70468",
+      "familyId": "CA-district:48705730000000:|annual notice to guardian 20annual 20notification 20spanish 201 25",
+      "title": "Annual Notice to Parent(s)/Guardian(s) (Spanish)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        7
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "29c5f48023f70fa8",
+      "familyId": "CA-district:10624300000000:|general-handbook",
+      "title": "ParentStudentHandbook2025-2026English.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "2ed2c8efe9fe680e",
+      "familyId": "CA-school:58105870000000:58105870117242|general-handbook:yes charter academy cod approved 28 25 yes charter academy cod approved 28 25",
+      "title": "YES Charter Academy Parent-Student handbook 2025-26 COD approved 8.28.25.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "58105870117242"
+      ],
+      "pages": [
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "35ab02f66120c602",
+      "familyId": "CA-district:54721160000000:+school:54721160000000:54721166054340|general-handbook",
+      "title": "Student Handbook  2025-26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "54721166054340"
+      ],
+      "pages": [
+        71
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4050cf6a67a1e880",
+      "familyId": "CA-district:36675870000000:|hb with annual notice parent student hb with annual notice eng docx",
+      "title": "2025-2026 Parent Student HB with Annual Notice Eng .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "40b33f2b39f75cb8",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:handbook pppv",
+      "title": "Family Handbook_2025-2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        53
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "43a61c4fba37b99d",
+      "familyId": "CA-district:45737000000000:|scanned image 20handbook",
+      "title": "Scanned Image",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4941a8642ed0e4a9",
+      "familyId": "CA-school:19649070000000:19649071996693|general-handbook:sae sae ver07 28 25",
+      "title": "The SAE 2025-2026 Student + Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19649071996693"
+      ],
+      "pages": [
+        65
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4a039d14b9544795",
+      "familyId": "CA-district:44104470000000:|general-handbook:alternative education alternative education",
+      "title": "2025-2026 Alternative Education Family and Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4d5b8b043e54c965",
+      "familyId": "CA-school:34674390000000:34674390123901|general-handbook:handbook cca edit",
+      "title": "Student-Family Handbook_CCA_2025-26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "34674390123901"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4d97ec1d4bedf25c",
+      "familyId": "CA-district:34673140000000:|general-handbook",
+      "title": "2025-26 Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        15,
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4f11a9449e68bfc0",
+      "familyId": "CA-school:33103300000000:33103300162792|general-handbook:vcps vcps parent student handbook",
+      "title": "VCPS Parent Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33103300162792"
+      ],
+      "pages": [
+        113
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "559721b331536d95",
+      "familyId": "CA-school:37680230000000:37680236111322|general-handbook:discovery charter elementary dcsfamily",
+      "title": "Discovery Charter Elementary School",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37680236111322"
+      ],
+      "pages": [
+        33
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "59f8f08d60d424b3",
+      "familyId": "CA-district:39754990000000:|general-handbook:042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach11421 042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach11421",
+      "title": "042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5e360b250259a1af",
+      "familyId": "CA-school:33671810000000:33671816032478|annual notice antp 2526 english",
+      "title": "Annual Notice English",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33671816032478"
+      ],
+      "pages": [
+        14,
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5e7d47df81d98b5e",
+      "familyId": "CA-school:39686270000000:39686270129890,39686270136028,39686270136135,39686276119309|general-handbook",
+      "title": "Parent-Student Handbook 2025-26.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "39686270129890",
+        "39686270136028",
+        "39686270136135",
+        "39686276119309"
+      ],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6f38f97a8aa0049a",
+      "familyId": "CA-school:43694270000000:43694274330726|general-handbook:english dl student handbook english dl student handbook",
+      "title": "2025-26 English_DL-Student_Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "43694274330726"
+      ],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "750a37840b535d77",
+      "familyId": "CA-school:19647330000000:19647330117846+school:19647330000000:19647336120489|general-handbook:microsoft word 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "title": "Microsoft Word - 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19647330117846",
+        "19647336120489"
+      ],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "777ac734085ddfaf",
+      "familyId": "CA-district:39103970000000:|general-handbook:dca opens in new window tab 25 26student",
+      "title": "DCA Student Handbook - English (opens in new window/tab)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        46,
+        54
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "796732315e5e2922",
+      "familyId": "CA-district:19647740000000:+school:19647740000000:19647740107912+school:19647740000000:19647740108381+school:19647740000000:19647746020234+school:19647740000000:19647746020242+school:19647740000000:19647746020259+school:19647740000000:19647746020267+school:19647740000000:19647746020275+school:19647740000000:19647746020283+school:19647740000000:19647746020291+school:19647740000000:19647746020309+school:19647740000000:19647746020317+school:19647740000000:19647746116685|general-handbook",
+      "title": "2025-2026ParentStudentHandbook.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19647740107912",
+        "19647740108381",
+        "19647746020234",
+        "19647746020242",
+        "19647746020259",
+        "19647746020267",
+        "19647746020275",
+        "19647746020283",
+        "19647746020291",
+        "19647746020309",
+        "19647746020317",
+        "19647746116685"
+      ],
+      "pages": [
+        11,
+        33,
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7e1f8fac9cd69838",
+      "familyId": "CA-school:33672150000000:33672150131359|general-handbook:25 26rusdannualnotification final7 15 25sp",
+      "title": "pARENT hANDBOOK - sPANISH",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672150131359"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "84e589dddb66f33d",
+      "familyId": "CA-school:30666700000000:30666700109066|general-handbook:oceaa 061625",
+      "title": "2025-26 OCEAA Family Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "30666700109066"
+      ],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "87008c449032e4aa",
+      "familyId": "CA-school:37683380000000:37683386119168|general-handbook",
+      "title": "Parent Handbook 2025-26 .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37683386119168"
+      ],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "88f6c7f95c5598dd",
+      "familyId": "CA-district:09619030000000:|annual notification rights lake tahoe unified annual notification parentsstudents rights",
+      "title": "Annual Notification of Parents'/Students' Rights - Lake Tahoe Unified School District",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        7,
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a56a3b8188386319",
+      "familyId": "CA-school:19647330000000:19647336120158|general-handbook:updated ymc edits 4900 1688 2261 2526",
+      "title": "Updated 2025-26 Student Parent Handbook (YMC edits) (4900-1688-2261.v3).docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19647336120158"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bcade437f109cd75",
+      "familyId": "CA-district:48705730000000:|annual notice to guardian 20annual 20notification 20english 20rev 201 25",
+      "title": "Annual Notice to Parent(s)/Guardian(s) (English)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        7
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bd10fe7c380f413c",
+      "familyId": "CA-school:01751010000000:01751016002349|guide edit",
+      "title": "2025-2026 Parent and Student Guide",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "01751016002349"
+      ],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bf7a5e84da4ba613",
+      "familyId": "CA-school:19646670000000:19646671996420|general-handbook:20student 20handbook 25 26",
+      "title": "Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19646671996420"
+      ],
+      "pages": [
+        3,
+        58
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c26717f16357f304",
+      "familyId": "CA-school:33672150000000:33672150131359+school:33672150000000:33672156109011|general-handbook:opens in new window tab 25 26rusdannualnotification",
+      "title": "Parent-Student Handbook (opens in new window/tab)",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672150131359",
+        "33672156109011"
+      ],
+      "pages": [
+        13,
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d26e2543c9f0da7e",
+      "familyId": "CA-district:19646260000000:|microsoft word helus hdbk all grades revised helus 20handbook",
+      "title": "Microsoft Word - HELUS Hdbk All Grades 25-26 (revised 10-25)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        34
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d32bd3a036725c44",
+      "familyId": "CA-school:43694270000000:43694274330726|general-handbook:english aflchs student handbook english aflchs student handbook",
+      "title": "2025-26 English_AFLCHS-Student_Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "43694274330726"
+      ],
+      "pages": [
+        65
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7d05ca61c7fb810",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:usa edit",
+      "title": "USA Parent Handbook 25-26.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e3312373fe6c7154",
+      "familyId": "CA-district:37679910000000:+school:37679910000000:37679910140558|copy annual notification 25 26 annual notification",
+      "title": "Final Copy of 25/26 Annual Notification.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37679910140558"
+      ],
+      "pages": [
+        7,
+        77
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e3d744c0f439a867",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook",
+      "title": "2025-26ParentStudentHandbook-English-3-27-2026.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        89
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ee1de6430465204f",
+      "familyId": "CA-school:56724700000000:56724706055123|general-handbook:mesa union student parent",
+      "title": "2025-26 student and parent handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "56724706055123"
+      ],
+      "pages": [
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f12ff3edc90c3fc6",
+      "familyId": "CA-district:39754990000000:|general-handbook:tracy unified 042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach21421",
+      "title": "Tracy Unified   School District",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        54
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fa5690271b1f804e",
+      "familyId": "CA-district:37679910000000:+school:37679910000000:37679910140558|working sdcoe an template 25 26 annual notification spanish",
+      "title": "Working SDCOE AN Template 2024-25 FINAL Eng .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37679910140558"
+      ],
+      "pages": [
+        6,
+        79
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fa7d687e1f50db45",
+      "familyId": "CA-school:19647330000000:19647330108910,19647330122655,19647330123166,19647330123984+school:19647330000000:19647330135954,19734370134338|general-handbook:isana parent guardian english final",
+      "title": "2025-2026 Parent Handbook (English)",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19647330108910",
+        "19647330122655",
+        "19647330123166",
+        "19647330123984",
+        "19647330135954",
+        "19734370134338"
+      ],
+      "pages": [
+        72
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fd122ee4cfb29b79",
+      "familyId": "CA-district:44698150000000:+district:44698230000000:+school:44698150000000:44698156049928+school:44698230000000:44698230165977+school:44698230000000:44698234430195+school:44698230000000:44698236060149+school:44698230000000:44698236060156|annual notice to de4cb1 2a5c33f822654b17b835efd7dbb82821",
+      "title": "Annual Notice to Parents 2025-26.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "44698156049928",
+        "44698230165977",
+        "44698234430195",
+        "44698236060149",
+        "44698236060156"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fe24781e38bcc632",
+      "familyId": "CA-school:37683380000000:37683380131979|ingenuity annual notices updated edit",
+      "title": "Ingenuity Annual Notices 25/26 Updated 1/8/2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37683380131979"
+      ],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "01d65db56156afaf",
+      "familyId": "CA-school:30736500000000:30736500129155+school:30736500000000:30736500129296+school:30736500000000:30736500135137+school:30736500000000:30736500136689+school:30736500000000:30736500138719+school:30736500000000:30736500141119+school:30736500000000:30736503030467+school:30736500000000:30736506030191+school:30736500000000:30736506068647+school:30736500000000:30736506085344+school:30736500000000:30736506089429+school:30736500000000:30736506089445+school:30736500000000:30736506094718+school:30736500000000:30736506096184+school:30736500000000:30736506096192+school:30736500000000:30736506096200+school:30736500000000:30736506097042+school:30736500000000:30736506098529+school:30736500000000:30736506100317+school:30736500000000:30736506100838+school:30736500000000:30736506102719+school:30736500000000:30736506106850+school:30736500000000:30736506107502+school:30736500000000:30736506108799+school:30736500000000:30736506115455+school:30736500000000:30736506115786+school:30736500000000:30736506120141|annual notification to 26 27 20antp 20final 08 07",
+      "title": "Annual Notification To Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30736500129155",
+        "30736500129296",
+        "30736500135137",
+        "30736500136689",
+        "30736500138719",
+        "30736500141119",
+        "30736503030467",
+        "30736506030191",
+        "30736506068647",
+        "30736506085344",
+        "30736506089429",
+        "30736506089445",
+        "30736506094718",
+        "30736506096184",
+        "30736506096192",
+        "30736506096200",
+        "30736506097042",
+        "30736506098529",
+        "30736506100317",
+        "30736506100838",
+        "30736506102719",
+        "30736506106850",
+        "30736506107502",
+        "30736506108799",
+        "30736506115455",
+        "30736506115786",
+        "30736506120141"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "03eca8ee393f5fd5",
+      "familyId": "CA-district:45699140000000:+school:45699140000000:45699146050124+school:45699140000000:45699146050132|general-handbook:ams cuesd ams 20parent 20handbook",
+      "title": "2026-2027 AMS and CUESD District Handbook - English",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45699146050124",
+        "45699146050132"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "04a59e89330cfa19",
+      "familyId": "CA-school:19647330000000:19647330102335|general-handbook:26",
+      "title": "2026-27 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330102335"
+      ],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0c00f7332480eb47",
+      "familyId": "CA-district:36678190000000:|general-handbook:handbook26 27english",
+      "title": "26-27 Parent Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        54,
+        55
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0c6ed500d99192a0",
+      "familyId": "CA-district:19646910000000:+school:19646910000000:19646916014831+school:19646910000000:19646916014856+school:19646910000000:19646916014898+school:19646910000000:19646916014906+school:19646910000000:19646916014914+school:19646910000000:19646916014922+school:19646910000000:19646916014930|general-handbook:or guardian updated 26 26 parentandstudent",
+      "title": "2026-2027 Parent or Guardian & Student Handbook (English) - Updated 5.26.26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19646916014831",
+        "19646916014856",
+        "19646916014898",
+        "19646916014906",
+        "19646916014914",
+        "19646916014922",
+        "19646916014930"
+      ],
+      "pages": [
+        48
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0d0b6a0493a62553",
+      "familyId": "CA-district:37681890000000:+school:37681890000000:37681896107742|microsoft word annual notification annual notification",
+      "title": "Microsoft Word - Annual Notification Spanish 26-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37681896107742"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "106767cdfda4032c",
+      "familyId": "CA-district:19646670000000:+school:19646670000000:19646670119313+school:19646670000000:19646670133462+school:19646670000000:19646670140970+school:19646670000000:19646671996420+school:19646670000000:19646676014674+school:19646670000000:19646676014682+school:19646670000000:19646676014690+school:19646670000000:19646676014708+school:19646670000000:19646676014716+school:19646670000000:19646676014724+school:19646670000000:19646676014740+school:19646670000000:19646676014757+school:19646670000000:19646676014765+school:19646670000000:19646676108393+school:19646670000000:19646676108401+school:19646670000000:19646676108419+school:19646670000000:19646676108526+school:19646670000000:19646676109276+school:19646670000000:19646676117022|general-handbook:20manual 20del 20estudiante lancsd espa c3 b1ol",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19646670119313",
+        "19646670133462",
+        "19646670140970",
+        "19646671996420",
+        "19646676014674",
+        "19646676014682",
+        "19646676014690",
+        "19646676014708",
+        "19646676014716",
+        "19646676014724",
+        "19646676014740",
+        "19646676014757",
+        "19646676014765",
+        "19646676108393",
+        "19646676108401",
+        "19646676108419",
+        "19646676108526",
+        "19646676109276",
+        "19646676117022"
+      ],
+      "pages": [
+        47,
+        48
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "166a21085c968651",
+      "familyId": "CA-school:37683380000000:37683380118083|general-handbook",
+      "title": "26-27 Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683380118083"
+      ],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "16c592d7f7ed808f",
+      "familyId": "CA-district:55751840000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        11,
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        8,
+        25
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1afcdfa5bbcf9b7c",
+      "familyId": "CA-school:34674390000000:34674390135343|general-handbook:258136 e102d30061c1416a8ccdbf776d17e1b7",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34674390135343"
+      ],
+      "pages": [
+        48
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1bbdd1e3fe795d79",
+      "familyId": "CA-district:49738820000000:|annual notice 04 attachment annual parent notice english 0001",
+      "title": "Parent Annual Notice",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20550638cfdb3b2d",
+      "familyId": "CA-school:37680230000000:37680236037980|mueller board policies mcs board policy manual 08 13",
+      "title": "Mueller Board Policies",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680236037980"
+      ],
+      "pages": [
+        188
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20f0122dbbdc5d7f",
+      "familyId": "CA-school:30103060000000:30103060165266|general-handbook:updated 1129 updated 1129",
+      "title": "26-27 Parent Family Handbook- updated 20261129",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060165266"
+      ],
+      "pages": [
+        70
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "252cdda36c92bdfe",
+      "familyId": "CA-school:37684520000000:37684520128223|general-handbook:28as 09 29",
+      "title": "Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520128223"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "26c2564e2de90acd",
+      "familyId": "CA-district:49708050000000:+school:49708050000000:49708056051858,49708056111066|annual notice pan annual notice",
+      "title": "2026-2027 Parent Annual Notice (PAN) (Spanish)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "49708056051858",
+        "49708056111066"
+      ],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "27115357f5613930",
+      "familyId": "CA-district:34673140000000:+school:34673140000000:34673140135392+school:34673140000000:34673140135400|2026-27 district handbook",
+      "title": "2026-27 District Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34673140135392",
+        "34673140135400"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "2fa99d0e25cc1c7e",
+      "familyId": "CA-district:37680310000000:+school:37680310000000:37680316038053+school:37680310000000:37680316038087|annual notification rights annual 20notification 20of 20parents 20rights 26 27",
+      "title": "Annual Notification of Parents' Rights 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680316038053",
+        "37680316038087"
+      ],
+      "pages": [
+        4,
+        6,
+        7
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "36aff90c5eecd47f",
+      "familyId": "CA-district:49708050000000:+school:49708050000000:49708056051858,49708056111066|annual notice pan annual notice",
+      "title": "2026-2027 Parent Annual Notice (PAN) (English)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "49708056051858",
+        "49708056111066"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "38e0febc02604c1b",
+      "familyId": "CA-school:07100740000000:07100740114470|general-handbook",
+      "title": "Student handbook 2026-27 FINAL",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "07100740114470"
+      ],
+      "pages": [
+        63
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3a281f5099871b09",
+      "familyId": "CA-district:43693930000000:+school:43693930000000:43693930106005,43693936046510,43693936046536,43693936046544,43693936046577,43693936046601,43693936046619,43693936046627,43693936046668+school:43693930000000:43693936046676|general-handbook:guardian",
+      "title": "2026-27 Parent/Guardian Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693930106005",
+        "43693936046510",
+        "43693936046536",
+        "43693936046544",
+        "43693936046577",
+        "43693936046601",
+        "43693936046619",
+        "43693936046627",
+        "43693936046668",
+        "43693936046676"
+      ],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3aa94a0a1899ae27",
+      "familyId": "CA-school:19101990000000:19101990121772,19101990127498|general-handbook:echsl echsl",
+      "title": "DRAFT ECHSL - Parent-Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990121772",
+        "19101990127498"
+      ],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3b44e28260728975",
+      "familyId": "CA-school:04100410000000:04100410129817|general-handbook:annual bccs 20handbook final",
+      "title": "annual\nparent & STudent handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410129817"
+      ],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3ca5eb5c6f7a1ab7",
+      "familyId": "CA-district:30666210000000:+school:30666210000000:30666210102814,30666210118174+school:30666210000000:30666216029755+school:30666210000000:30666216029763+school:30666210000000:30666216029771+school:30666210000000:30666216029789+school:30666210000000:30666216029805+school:30666210000000:30666216029821+school:30666210000000:30666216029862+school:30666210000000:30666216029870+school:30666210000000:30666216029888+school:30666210000000:30666216029896+school:30666210000000:30666216029912+school:30666210000000:30666216029920+school:30666210000000:30666216029938+school:30666210000000:30666216029953+school:30666210000000:30666216029961+school:30666210000000:30666216029979+school:30666210000000:30666216029987+school:30666210000000:30666216071120+school:30666210000000:30666216096333+school:30666210000000:30666216097364+school:30666210000000:30666216107767+school:30666210000000:30666216114565+school:30666210000000:30666216116586|general-handbook:ousd ousdparent englishfinal",
+      "title": "OUSD Parent Handbook 2026-27 English FINAL",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30666210102814",
+        "30666210118174",
+        "30666216029755",
+        "30666216029763",
+        "30666216029771",
+        "30666216029789",
+        "30666216029805",
+        "30666216029821",
+        "30666216029862",
+        "30666216029870",
+        "30666216029888",
+        "30666216029896",
+        "30666216029912",
+        "30666216029920",
+        "30666216029938",
+        "30666216029953",
+        "30666216029961",
+        "30666216029979",
+        "30666216029987",
+        "30666216071120",
+        "30666216096333",
+        "30666216097364",
+        "30666216107767",
+        "30666216114565",
+        "30666216116586"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3fffb261d4ba5395",
+      "familyId": "CA-district:56724700000000:|general-handbook:mesa union mesa union student parent",
+      "title": "2026-27 Mesa Union Student/Parent Handbook - Google Docs",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "412a5127538de6a1",
+      "familyId": "CA-school:19768690000000:19768690128728|finalized da vinci annual notifications da vinci annual notifications final",
+      "title": "Finalized Da Vinci Annual Notifications 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19768690128728"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "419b9e21553fd245",
+      "familyId": "CA-district:56724700000000:|general-handbook:student parent",
+      "title": "2026-27 Student/Parent Handbook (Spanish) - Google Docs",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4464433535951498",
+      "familyId": "CA-district:37682130000000:|meusd annual notifcation meusd 20annual 20notification 26 27 spanish",
+      "title": "MEUSD Annual Notifcation 2026.2027 Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        5,
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "48029e95835b49c7",
+      "familyId": "CA-school:19734450000000:19734450122465+school:19734450000000:19734451933316+school:19734450000000:19734456014138+school:19734450000000:19734456014203+school:19734450000000:19734456014278+school:19734450000000:19734456014302+school:19734450000000:19734456022396|hlpusd handbook english hlpusd handbook english",
+      "title": "HLPUSD_Handbook_English_2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19734450122465",
+        "19734451933316",
+        "19734456014138",
+        "19734456014203",
+        "19734456014278",
+        "19734456014302",
+        "19734456022396"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "487eeeffc9d60c43",
+      "familyId": "CA-district:54721320000000:|handbook 26-27",
+      "title": "HANDBOOK 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        69
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4e8c3655b860738a",
+      "familyId": "CA-district:45699140000000:+school:45699140000000:45699146050124+school:45699140000000:45699146050132|general-handbook:ml cuesd ml 20parent 20handbook",
+      "title": "2026-2027 ML and CUESD District Handbook - English",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45699146050124",
+        "45699146050132"
+      ],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4ffcfb5bba1ce1e9",
+      "familyId": "CA-school:01612590000000:01612590129932|general-handbook:ebia ebia family student handbook clean final",
+      "title": "EBIA Family & Student Handbook 2026–2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "01612590129932"
+      ],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "50040fb763d596dc",
+      "familyId": "CA-district:19646670000000:+school:19646670000000:19646670106070+school:19646670000000:19646670119313+school:19646670000000:19646670133462+school:19646670000000:19646670140970+school:19646670000000:19646671996420+school:19646670000000:19646676014674+school:19646670000000:19646676014682+school:19646670000000:19646676014690+school:19646670000000:19646676014708+school:19646670000000:19646676014716+school:19646670000000:19646676014724+school:19646670000000:19646676014740+school:19646670000000:19646676014757+school:19646670000000:19646676014765+school:19646670000000:19646676108393+school:19646670000000:19646676108401+school:19646670000000:19646676108419+school:19646670000000:19646676108526+school:19646670000000:19646676109276+school:19646670000000:19646676117022|general-handbook:20lancsd 20handbook",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19646670106070",
+        "19646670119313",
+        "19646670133462",
+        "19646670140970",
+        "19646671996420",
+        "19646676014674",
+        "19646676014682",
+        "19646676014690",
+        "19646676014708",
+        "19646676014716",
+        "19646676014724",
+        "19646676014740",
+        "19646676014757",
+        "19646676014765",
+        "19646676108393",
+        "19646676108401",
+        "19646676108419",
+        "19646676108526",
+        "19646676109276",
+        "19646676117022"
+      ],
+      "pages": [
+        42,
+        43
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "512af33d53af1d3c",
+      "familyId": "CA-school:10739650000000:10739650113993+school:10739650000000:10739650125682+school:10739650000000:10739650130690+school:10739650000000:10739651030386+school:10739650000000:10739656005789+school:10739650000000:10739656006654+school:10739650000000:10739656006662+school:10739650000000:10739656006910+school:10739650000000:10739656006944+school:10739650000000:10739656006951+school:10739650000000:10739656112023+school:10739650000000:10739656115521+school:10739650000000:10739656120521|general-handbook:handbookrevised6",
+      "title": "2025-2026 Cover",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10739650113993",
+        "10739650125682",
+        "10739650130690",
+        "10739651030386",
+        "10739656005789",
+        "10739656006654",
+        "10739656006662",
+        "10739656006910",
+        "10739656006944",
+        "10739656006951",
+        "10739656112023",
+        "10739656115521",
+        "10739656120521"
+      ],
+      "pages": [
+        15,
+        70
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "51a51313bb7625a4",
+      "familyId": "CA-school:32669690000000:32669693230083|annual notice to annual 20notice 20to 20parents 26",
+      "title": "Annual Notice to Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "32669693230083"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "52da0786d4e7e0b9",
+      "familyId": "CA-district:30665060000000:+school:30665060000000:30665060102582+school:30665060000000:30665066028005+school:30665060000000:30665066028013+school:30665060000000:30665066028021+school:30665060000000:30665066028039+school:30665060000000:30665066028054+school:30665060000000:30665066028062+school:30665060000000:30665066028088+school:30665060000000:30665066028112+school:30665060000000:30665066028120+school:30665060000000:30665066028138+school:30665060000000:30665066028146+school:30665060000000:30665066028153+school:30665060000000:30665066028161+school:30665060000000:30665066028179+school:30665060000000:30665066028195+school:30665060000000:30665066113617|general-handbook:microsoft word handbook kor 27parent handbookkorfinal6 26",
+      "title": "Microsoft Word - 19-20 Parent Handbook_kor.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30665060102582",
+        "30665066028005",
+        "30665066028013",
+        "30665066028021",
+        "30665066028039",
+        "30665066028054",
+        "30665066028062",
+        "30665066028088",
+        "30665066028112",
+        "30665066028120",
+        "30665066028138",
+        "30665066028146",
+        "30665066028153",
+        "30665066028161",
+        "30665066028179",
+        "30665066028195",
+        "30665066113617"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "53ae49abfc55d651",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:peak prep pleasant valley peak prep pleasant valley",
+      "title": "Peak Prep Pleasant Valley FAMILY HANDBOOK 2026-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5aeff4e6a0f19cb7",
+      "familyId": "CA-district:56725460000000:|general-handbook",
+      "title": "English-2026-2027-Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5c04fef79a1f26f5",
+      "familyId": "CA-district:45701360000000:|annual notification to guardians 26 27 20student 20parent 20handbook",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        21,
+        22
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5cb9aaf7a7967ce1",
+      "familyId": "CA-district:37682130000000:|annual notification 26 27 meusd 20annual 20notification 26 27",
+      "title": "Annual-Notification-26.27 English.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        5,
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "649735131c2f288e",
+      "familyId": "CA-school:27102720000000:27102720168351|general-handbook:983a56 018d9741360e42c7b6a6fe10ba1faf05",
+      "title": "​FAMILY HANDBOOK​​",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "27102720168351"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "64e1133b2aec1262",
+      "familyId": "CA-school:30666700000000:30666700109066|general-handbook",
+      "title": "Handbook (English)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30666700109066"
+      ],
+      "pages": [
+        29
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6892325427cf80d9",
+      "familyId": "CA-district:41688660000000:|copy brssd annual notification brssd annual notification",
+      "title": "Translated copy of BRSSD Annual Notification 2026-27 - Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "69afb1a402f4af70",
+      "familyId": "CA-school:39686270000000:39686270127191|general-handbook:26 27 pshb",
+      "title": "Parent Student Handbook [PDF]",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "39686270127191"
+      ],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6c2cd216b1a82d4c",
+      "familyId": "CA-school:10621660000000:10621660140764|gca gca handbookdocx",
+      "title": "GCA 2026-27 Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660140764"
+      ],
+      "pages": [
+        87
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6c7cfee5b1382ec3",
+      "familyId": "CA-district:45699140000000:+school:45699140000000:45699146050124+school:45699140000000:45699146050132|general-handbook:ah cuesd ah 20parent 20handbook",
+      "title": "2026-2027 AH and CUESD District Handbook - English",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45699146050124",
+        "45699146050132"
+      ],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6ce9754027b38961",
+      "familyId": "CA-school:37681630000000:37681630139402|general-handbook:annual notices a606aa 49681868901840a0b1e0656e8c77d175",
+      "title": "26-27 Parent Student Handbook _ Annual Notices.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37681630139402"
+      ],
+      "pages": [
+        86
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6d02b5f3b633c09b",
+      "familyId": "CA-district:33671240000000:+school:33671240000000:33671240102731+school:33671240000000:33671240108134+school:33671240000000:33671240128868+school:33671240000000:33671246032288+school:33671240000000:33671246032304+school:33671240000000:33671246032312+school:33671240000000:33671246032320+school:33671240000000:33671246032338+school:33671240000000:33671246103501+school:33671240000000:33671246103519+school:33671240000000:33671246104582+school:33671240000000:33671246105514+school:33671240000000:33671246106041+school:33671240000000:33671246106058+school:33671240000000:33671246106066+school:33671240000000:33671246106942+school:33671240000000:33671246106967+school:33671240000000:33671246107080+school:33671240000000:33671246107643+school:33671240000000:33671246107890+school:33671240000000:33671246108674+school:33671240000000:33671246108690+school:33671240000000:33671246108716+school:33671240000000:33671246108724+school:33671240000000:33671246108732+school:33671240000000:33671246109110+school:33671240000000:33671246109508+school:33671240000000:33671246109979+school:33671240000000:33671246110027+school:33671240000000:33671246110928|general-handbook:mvusd handbooks2627",
+      "title": "MVUSD 26-27 Parent/Student Handbook (Spanish)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33671240102731",
+        "33671240108134",
+        "33671240128868",
+        "33671246032288",
+        "33671246032304",
+        "33671246032312",
+        "33671246032320",
+        "33671246032338",
+        "33671246103501",
+        "33671246103519",
+        "33671246104582",
+        "33671246105514",
+        "33671246106041",
+        "33671246106058",
+        "33671246106066",
+        "33671246106942",
+        "33671246106967",
+        "33671246107080",
+        "33671246107643",
+        "33671246107890",
+        "33671246108674",
+        "33671246108690",
+        "33671246108716",
+        "33671246108724",
+        "33671246108732",
+        "33671246109110",
+        "33671246109508",
+        "33671246109979",
+        "33671246110027",
+        "33671246110928"
+      ],
+      "pages": [
+        32,
+        33
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "70cd4974825e4dd7",
+      "familyId": "CA-school:50105040000000:50105040117457,50712660124768|general-handbook:gva student parent gva student parent board approved 0727",
+      "title": "GVA Student_Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50105040117457",
+        "50712660124768"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "71ecec40df07d275",
+      "familyId": "CA-school:19647330000000:19647330122739+school:19647330000000:19647330139089+school:30103060000000:30103060132613+school:30103060000000:30103060137000+school:30664230000000:30664236027379+school:33103300000000:33103300162792|general-handbook:vcps vcps parent student handbook",
+      "title": "VCPS Parent Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330122739",
+        "19647330139089",
+        "30103060132613",
+        "30103060137000",
+        "30664236027379",
+        "33103300162792"
+      ],
+      "pages": [
+        118
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "745b82edb1685c20",
+      "familyId": "CA-school:19647330000000:19647330100743+school:19647330000000:19647336112536|general-handbook",
+      "title": "26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100743",
+        "19647336112536"
+      ],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7505a772b3bda27b",
+      "familyId": "CA-district:33671240000000:+school:33671240000000:33671240102731+school:33671240000000:33671240108134+school:33671240000000:33671240128868+school:33671240000000:33671246032288+school:33671240000000:33671246032304+school:33671240000000:33671246032312+school:33671240000000:33671246032320+school:33671240000000:33671246032338+school:33671240000000:33671246103501+school:33671240000000:33671246103519+school:33671240000000:33671246104582+school:33671240000000:33671246105514+school:33671240000000:33671246106041+school:33671240000000:33671246106058+school:33671240000000:33671246106066+school:33671240000000:33671246106942+school:33671240000000:33671246106967+school:33671240000000:33671246107080+school:33671240000000:33671246107643+school:33671240000000:33671246107890+school:33671240000000:33671246108674+school:33671240000000:33671246108690+school:33671240000000:33671246108716+school:33671240000000:33671246108724+school:33671240000000:33671246108732+school:33671240000000:33671246109110+school:33671240000000:33671246109508+school:33671240000000:33671246109979+school:33671240000000:33671246110027+school:33671240000000:33671246110928|general-handbook:mvusd handbooks2627",
+      "title": "MVUSD 2026 2027 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33671240102731",
+        "33671240108134",
+        "33671240128868",
+        "33671246032288",
+        "33671246032304",
+        "33671246032312",
+        "33671246032320",
+        "33671246032338",
+        "33671246103501",
+        "33671246103519",
+        "33671246104582",
+        "33671246105514",
+        "33671246106041",
+        "33671246106058",
+        "33671246106066",
+        "33671246106942",
+        "33671246106967",
+        "33671246107080",
+        "33671246107643",
+        "33671246107890",
+        "33671246108674",
+        "33671246108690",
+        "33671246108716",
+        "33671246108724",
+        "33671246108732",
+        "33671246109110",
+        "33671246109508",
+        "33671246109979",
+        "33671246110027",
+        "33671246110928"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "795814354cb2cb7a",
+      "familyId": "CA-district:07617880000000:|general-handbook:20handbook 20english 20v",
+      "title": "Student Handbook 26-27 ENGLISH- V 10-26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7a5affeb4284761d",
+      "familyId": "CA-district:37681890000000:+school:37681890000000:37681896107742|microsoft word annual notification annual notification",
+      "title": "Microsoft Word - Annual Notification 26-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37681896107742"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7b043f4cfaab2ba0",
+      "familyId": "CA-district:41689730000000:+school:41689730000000:41689736044200+school:41689730000000:41689736044226+school:41689730000000:41689736044234+school:41689730000000:41689736044259+school:41689730000000:41689736044267|general-handbook",
+      "title": "2026-2027 Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "41689736044200",
+        "41689736044226",
+        "41689736044234",
+        "41689736044259",
+        "41689736044267"
+      ],
+      "pages": [
+        44,
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7cf72caeefec6aa1",
+      "familyId": "CA-district:37683610000000:|general-handbook:handbook website version 20parent 20handbook",
+      "title": "Parent Handbook_Website Version",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        28,
+        29
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7e51e95ebd26b8c5",
+      "familyId": "CA-school:19647330000000:19647330131904|general-handbook",
+      "title": "Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330131904"
+      ],
+      "pages": [
+        92
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7e7d984da179652b",
+      "familyId": "CA-school:04100410000000:04100410430090|redlined butte coe parental notifications m0196484 20butte 20coe 20annual 20parental 20notifications final",
+      "title": "REDLINED Butte COE Parental Notifications 2023  (M0196484.DOCX;4)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410430090"
+      ],
+      "pages": [
+        6,
+        51
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7eacc942a5a91a1b",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook:english english",
+      "title": "2026-27ParentStudentHandbook-English_6-24-2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        88
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7faab0178d50d3c5",
+      "familyId": "CA-school:56725530000000:56725536120620|general-handbook:edit",
+      "title": "Student & Parent Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56725536120620"
+      ],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "835610888450d055",
+      "familyId": "CA-district:41688660000000:|brssd annual notification brssd annual notification",
+      "title": "BRSSD Annual Notification 2026-27 - English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8416675f9c94583f",
+      "familyId": "CA-district:10767780000000:+school:10767780000000:10767786005748+school:10767780000000:10767786006605+school:10767780000000:10767786006613|annual notification annual notification handbook",
+      "title": "2026-27 Annual Notification/Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10767786005748",
+        "10767786006605",
+        "10767786006613"
+      ],
+      "pages": [
+        21,
+        33
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "851bcf933d8fb2cd",
+      "familyId": "CA-district:43694840000000:+school:43694840000000:43694840100990+school:43694840000000:43694846047294+school:43694840000000:43694846047302+school:43694840000000:43694846047310+school:43694840000000:43694846047328+school:43694840000000:43694846047336+school:43694840000000:43694846098214+school:43694840000000:43694846106991+school:43694840000000:43694846111785|general-handbook:gusd revision aug student handbook gilroy unified school district updated 081926",
+      "title": "GUSD Handbook Revision_Aug 2026",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43694840100990",
+        "43694846047294",
+        "43694846047302",
+        "43694846047310",
+        "43694846047328",
+        "43694846047336",
+        "43694846098214",
+        "43694846106991",
+        "43694846111785"
+      ],
+      "pages": [
+        20,
+        103,
+        106
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8565d903a30cb7f4",
+      "familyId": "CA-district:41689730000000:+school:41689730000000:41689736044200+school:41689730000000:41689736044226+school:41689730000000:41689736044234+school:41689730000000:41689736044259+school:41689730000000:41689736044267|general-handbook:handbookfinal",
+      "title": "2026-2027 Parent Student Handbook - Google Docs",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "41689736044200",
+        "41689736044226",
+        "41689736044234",
+        "41689736044259",
+        "41689736044267"
+      ],
+      "pages": [
+        34,
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "87307fd7c262db87",
+      "familyId": "CA-school:34752830000000:34752830108860|general-handbook:wchs 27 wchs",
+      "title": "DRAFT WCHS Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752830108860"
+      ],
+      "pages": [
+        51
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8964c39913858380",
+      "familyId": "CA-school:37680230000000:37680236111322|general-handbook:dcsfamily dcsfamily",
+      "title": "DCSFamilyHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680236111322"
+      ],
+      "pages": [
+        48
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8ae08d3ea8acf4f3",
+      "familyId": "CA-district:12101240000000:|annual notices annual notice",
+      "title": "Annual Notices - Español",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8af0958a602b6909",
+      "familyId": "CA-school:19101990000000:19101996116883+school:19648810000000:19648810136945|general-handbook:odyssey charter schools mam edits clean 4931 0887 2886 ocs ps hanbook gb approved 62326",
+      "title": "2026-2027 Odyssey Charter Schools Parent Student Handbook (MAM edits) CLEAN (4931-0887-2886.v3).docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101996116883",
+        "19648810136945"
+      ],
+      "pages": [
+        111
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8eebe7bfa7622a31",
+      "familyId": "CA-school:36103630000000:36103630115808|general-handbook:nsla nsla 20parent 20student 20handbook 26 27",
+      "title": "NSLA Parent Student Handbook 2026-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36103630115808"
+      ],
+      "pages": [
+        34
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8f026529149bcc06",
+      "familyId": "CA-school:19647330000000:19647330102541+school:19647330000000:19647330120071|general-handbook",
+      "title": "Parent and Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330102541",
+        "19647330120071"
+      ],
+      "pages": [
+        75
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9115a52279df22b0",
+      "familyId": "CA-school:19753090000000:19753090132654,37754160132472+school:49707220000000:49707220139048|general-handbook:calpac appendix calpac appendix",
+      "title": "CalPac-Parent-Student-Handbook-and-Appendix-2026-27-1.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19753090132654",
+        "37754160132472",
+        "49707220139048"
+      ],
+      "pages": [
+        54
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "93d7bcc045650e04",
+      "familyId": "CA-school:04100410000000:04100410430090|general-handbook:annual hs 20handbook final",
+      "title": "2026-2027 Annual Parent & Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410430090"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "953a429abf711d60",
+      "familyId": "CA-school:34752830000000:34752830108860|general-handbook:wcs 27 wcs",
+      "title": "DRAFT WCS K-8 Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752830108860"
+      ],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "964f51a60d9204d2",
+      "familyId": "CA-district:38103890000000:+district:38684780000000:|general-handbook:sfusd",
+      "title": "Student and Family Handbook | SFUSD",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "96d72a2ca03b243d",
+      "familyId": "CA-district:49709120000000:+district:49709200000000:+school:49709120000000:49709126052104+school:49709120000000:49709126052153|2026-2027 handbook spanish",
+      "title": "2026-2027 Handbook Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "49709126052104",
+        "49709126052153"
+      ],
+      "pages": [
+        7,
+        35,
+        85
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "972c9ed883980532",
+      "familyId": "CA-district:15633620000000:|pbvusd annual notice pbvusdannualnotice parent",
+      "title": "PBVUSD Annual Notice/Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9804d211f89d2b4f",
+      "familyId": "CA-school:19101990000000:19101990135582|general-handbook:westbrook academy westbrook academy",
+      "title": "Westbrook Academy Student Parent Handbook 26-27 FINAL.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990135582"
+      ],
+      "pages": [
+        146
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "983a7c262d63e155",
+      "familyId": "CA-district:57726940000000:|general-handbook:ver wusd wusd 20parent 20handbook 26 20",
+      "title": "ENGLISH VER. WUSD Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9aaf0049bac71c47",
+      "familyId": "CA-school:36750770000000:36750773631207|general-handbook:official aae official 20aae 20parent 20student 20handbook 26 27 20 20final",
+      "title": "Official AAE Parent Student Handbook 2026-27 - Final.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36750773631207"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9d4040ae593fb434",
+      "familyId": "CA-district:37681970000000:|annual notification annual notification",
+      "title": "Annual Notification 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        11,
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a1fcf11bd76e3018",
+      "familyId": "CA-district:19734370000000:|general-handbook",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        75
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a2a52a42286d5ae3",
+      "familyId": "CA-district:54719440000000:|general-handbook",
+      "title": "Parent Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        42,
+        43
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a779ef8883cef5d8",
+      "familyId": "CA-school:19647330000000:19647330100669+school:19647330000000:19647330120022+school:19647330000000:19647330124222+school:19647330000000:19647330133694+school:19647330000000:19647330136994+school:19647330000000:19647330137604|general-handbook:org wide policiesv2 26 27 rkes student family handbook org wide policiesv2 combined 0001",
+      "title": "26-27 Student Handbook & Org-Wide Policiesv2.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100669",
+        "19647330120022",
+        "19647330124222",
+        "19647330133694",
+        "19647330136994",
+        "19647330137604"
+      ],
+      "pages": [
+        226
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a79ed3f9b00a9311",
+      "familyId": "CA-district:01611920000000:|antp web edit",
+      "title": "2026-27 ANTP Web Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a8c9f178068e8547",
+      "familyId": "CA-school:01612590000000:01612590128413,01612590130666,01612596117568,07617960132100,07617960132118,41689990134197+school:19101990000000:19101990109660,19101990112128,34674470120469,34674470121467,39685850133678,39685856116594,39685856118921,39686760108647,39686760114876,39686760121541,39686760139865,39686760139923,50710430112292,50711750120212+school:19647330000000:19647330114884+school:19647330000000:19647330120477+school:19647330000000:19647330122614+school:19647330000000:19647330122622+school:19647330000000:19647330122721+school:19647330000000:19647330124792+school:19647330000000:19647330124800+school:19647330000000:19647330126797+school:34103480000000:34103480102343+school:50711670000000:50711670137265|general-handbook:aspire edits aspire",
+      "title": "2026-27 Aspire Student & Family Handbook [EDITS].docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "01612590128413",
+        "01612590130666",
+        "01612596117568",
+        "07617960132100",
+        "07617960132118",
+        "19101990109660",
+        "19101990112128",
+        "19647330114884",
+        "19647330120477",
+        "19647330122614",
+        "19647330122622",
+        "19647330122721",
+        "19647330124792",
+        "19647330124800",
+        "19647330126797",
+        "34103480102343",
+        "34674470120469",
+        "34674470121467",
+        "39685850133678",
+        "39685856116594",
+        "39685856118921",
+        "39686760108647",
+        "39686760114876",
+        "39686760121541",
+        "39686760139865",
+        "39686760139923",
+        "41689990134197",
+        "50710430112292",
+        "50711670137265",
+        "50711750120212"
+      ],
+      "pages": [
+        42
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a95bd79b812d0103",
+      "familyId": "CA-district:43696170000000:+school:43696170000000:43696176048037+school:43696170000000:43696176048045,43696176067227+school:43696170000000:43696176048060+school:43696170000000:43696176048078|districthandbook english districthandbook english",
+      "title": "2026-2027_DistrictHandbook_English.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43696176048037",
+        "43696176048045",
+        "43696176048060",
+        "43696176048078",
+        "43696176067227"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "aaf2a5dd24daf180",
+      "familyId": "CA-school:19647330000000:19647330100669+school:19647330000000:19647330120022+school:19647330000000:19647330124222+school:19647330000000:19647330133694+school:19647330000000:19647330136994+school:19647330000000:19647330137604|general-handbook:org wide policiesv2 26 27 rkhs student family handbook org wide policiesv2 combined 0001",
+      "title": "26-27 Student Handbook & Org-Wide Policiesv2.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100669",
+        "19647330120022",
+        "19647330124222",
+        "19647330133694",
+        "19647330136994",
+        "19647330137604"
+      ],
+      "pages": [
+        230
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ac22812a077fe97d",
+      "familyId": "CA-district:45699710000000:+school:45699710000000:45699710135848|districthandbook",
+      "title": "District Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45699710135848"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "adb4bec8c2bc5661",
+      "familyId": "CA-district:15636690000000:|annual notice to guardians annual notice to guardians",
+      "title": "2026-27 Annual Notice to Parents-Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "afc7e41eeec720f8",
+      "familyId": "CA-district:15634040000000:|microsoft word englishhandbook26 27",
+      "title": "Microsoft Word - Final English Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b6af22d63189ae9a",
+      "familyId": "CA-district:33672150000000:+school:33672150000000:33672150100545+school:33672150000000:33672150111252+school:33672150000000:33672150114181+school:33672150000000:33672150115709+school:33672150000000:33672150131359+school:33672150000000:33672150165209+school:33672150000000:33672153330362+school:33672150000000:33672156032528+school:33672150000000:33672156032536+school:33672150000000:33672156032544+school:33672150000000:33672156032569+school:33672150000000:33672156032577+school:33672150000000:33672156032585+school:33672150000000:33672156032601+school:33672150000000:33672156032619+school:33672150000000:33672156032627+school:33672150000000:33672156032635+school:33672150000000:33672156032650+school:33672150000000:33672156032668+school:33672150000000:33672156032684+school:33672150000000:33672156032692+school:33672150000000:33672156032700+school:33672150000000:33672156032718+school:33672150000000:33672156032726+school:33672150000000:33672156032734+school:33672150000000:33672156032742+school:33672150000000:33672156032775+school:33672150000000:33672156032783+school:33672150000000:33672156099188+school:33672150000000:33672156107957+school:33672150000000:33672156109011+school:33672150000000:33672156112676+school:33672150000000:33672156120075|rusd annual notification 26 27rusdannualnotification final7 26",
+      "title": " 26-27 RUSD Annual Notification",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33672150100545",
+        "33672150111252",
+        "33672150114181",
+        "33672150115709",
+        "33672150131359",
+        "33672150165209",
+        "33672153330362",
+        "33672156032528",
+        "33672156032536",
+        "33672156032544",
+        "33672156032569",
+        "33672156032577",
+        "33672156032585",
+        "33672156032601",
+        "33672156032619",
+        "33672156032627",
+        "33672156032635",
+        "33672156032650",
+        "33672156032668",
+        "33672156032684",
+        "33672156032692",
+        "33672156032700",
+        "33672156032718",
+        "33672156032726",
+        "33672156032734",
+        "33672156032742",
+        "33672156032775",
+        "33672156032783",
+        "33672156099188",
+        "33672156107957",
+        "33672156109011",
+        "33672156112676",
+        "33672156120075"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b7dc79443cd72c5e",
+      "familyId": "CA-school:33103300000000:33103300168344+school:37103710000000:37103710134577+school:37681060000000:37681060137034|general-handbook:asscstudent handbook 062426 asscstudent handbook 062426",
+      "title": "2026-27ASSCStudentParentHandbook_062426.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33103300168344",
+        "37103710134577",
+        "37681060137034"
+      ],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b9e14bac58703f79",
+      "familyId": "CA-district:24657710000000:+school:24657710000000:24657710112615+school:24657710000000:24657710131664+school:24657710000000:24657716025597+school:24657710000000:24657716025605+school:24657710000000:24657716025613+school:24657710000000:24657716025647+school:24657710000000:24657716025662+school:24657710000000:24657716025670+school:24657710000000:24657716025688+school:24657710000000:24657716025696+school:24657710000000:24657716105647+school:24657710000000:24657716107908+school:24657710000000:24657716112288+school:24657710000000:24657716115729|general-handbook:26 27mcsdparent student compressed 26 27mcsdparent student compressed",
+      "title": "26-27MCSDParent_StudentHandbook-Compressed.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "24657710112615",
+        "24657710131664",
+        "24657716025597",
+        "24657716025605",
+        "24657716025613",
+        "24657716025647",
+        "24657716025662",
+        "24657716025670",
+        "24657716025688",
+        "24657716025696",
+        "24657716105647",
+        "24657716107908",
+        "24657716112288",
+        "24657716115729"
+      ],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ba3fdf8e9d55d143",
+      "familyId": "CA-school:45699710000000:45699710135848|7rcahandbook 7rcahandbook",
+      "title": "7RCAHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45699710135848"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bc40bc1d0d474978",
+      "familyId": "CA-district:30666210000000:+school:30666210000000:30666210102814,30666210118174+school:30666210000000:30666216029755+school:30666210000000:30666216029763+school:30666210000000:30666216029771+school:30666210000000:30666216029789+school:30666210000000:30666216029805+school:30666210000000:30666216029821+school:30666210000000:30666216029862+school:30666210000000:30666216029870+school:30666210000000:30666216029888+school:30666210000000:30666216029896+school:30666210000000:30666216029912+school:30666210000000:30666216029920+school:30666210000000:30666216029938+school:30666210000000:30666216029953+school:30666210000000:30666216029961+school:30666210000000:30666216029979+school:30666210000000:30666216029987+school:30666210000000:30666216071120+school:30666210000000:30666216096333+school:30666210000000:30666216097364+school:30666210000000:30666216107767+school:30666210000000:30666216114565+school:30666210000000:30666216116586|general-handbook:ousd ousdparent spanishfinal",
+      "title": "OUSD Parent Handbook 2026-27 Spanish FINAL",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30666210102814",
+        "30666210118174",
+        "30666216029755",
+        "30666216029763",
+        "30666216029771",
+        "30666216029789",
+        "30666216029805",
+        "30666216029821",
+        "30666216029862",
+        "30666216029870",
+        "30666216029888",
+        "30666216029896",
+        "30666216029912",
+        "30666216029920",
+        "30666216029938",
+        "30666216029953",
+        "30666216029961",
+        "30666216029979",
+        "30666216029987",
+        "30666216071120",
+        "30666216096333",
+        "30666216097364",
+        "30666216107767",
+        "30666216114565",
+        "30666216116586"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "be7f71344001f53a",
+      "familyId": "CA-district:19650940000000:|general-handbook:parent student handbook english",
+      "title": "Parent & Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4,
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c2ef4ed254c48622",
+      "familyId": "CA-district:31668030000000:|districthandbook6526 districthandbook6526",
+      "title": "2026-2027DistrictHandbook6526.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c59e50dc5f946760",
+      "familyId": "CA-district:49709120000000:+district:49709200000000:+school:49709120000000:49709126052104+school:49709120000000:49709126052153+school:49709120000000:49709126066385|2026-2027 handbook english",
+      "title": "2026-2027 Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "49709126052104",
+        "49709126052153",
+        "49709126066385"
+      ],
+      "pages": [
+        6,
+        33,
+        73
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cc97cd681af93caf",
+      "familyId": "CA-district:55723630000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        12,
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cee4b615a18b0b80",
+      "familyId": "CA-school:19101990000000:19101990128025+school:19101990000000:19101990139170|general-handbook:lashon as lashon as",
+      "title": "Lashon Parent Student Handbook 2026-2027 as of 6-10-2026.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990128025",
+        "19101990139170"
+      ],
+      "pages": [
+        55
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cfd9a863d34fac4b",
+      "familyId": "CA-school:37683380000000:37683386039457|annual notifications darnall charter annual notifications darnall charter",
+      "title": "Annual Parent Notifications Darnall Charter School",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683386039457"
+      ],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d302500a2806fa01",
+      "familyId": "CA-district:43696170000000:+school:43696170000000:43696176048037+school:43696170000000:43696176048045,43696176067227+school:43696170000000:43696176048060+school:43696170000000:43696176048078|districthandbook spanish districthandbook spanish",
+      "title": "2026-2027_DistrictHandbook_Spanish.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43696176048037",
+        "43696176048045",
+        "43696176048060",
+        "43696176048078",
+        "43696176067227"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d3294f43340dd91b",
+      "familyId": "CA-district:19646000000000:|general-handbook:annual notifications edit",
+      "title": "FINAL 2026-27 Annual Notifications and Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        34
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d38c09446cb0a9b0",
+      "familyId": "CA-district:01751190000000:|general-handbook:26 27 27e0da 3033453b361b4bc0bb8dd93fbe941b4f",
+      "title": "Family Handbook.doc - 26 -27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        27,
+        55
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7805b936a44dbcf",
+      "familyId": "CA-district:15751680000000:+school:15751680000000:15751686009476|annual notice to guardians annual notice to guardians",
+      "title": "Annual Notice to Parents/Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "15751686009476"
+      ],
+      "pages": [
+        7,
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d87971ac0235b13f",
+      "familyId": "CA-school:19647330000000:19647330108910,19647330122655,19647330123166,19647330123984+school:19647330000000:19647330135954,19734370134338|general-handbook:isana parent guardian 256229",
+      "title": "2026-27 Parent Handbook (English)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330108910",
+        "19647330122655",
+        "19647330123166",
+        "19647330123984",
+        "19647330135954",
+        "19734370134338"
+      ],
+      "pages": [
+        75
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "db8a17b692182772",
+      "familyId": "CA-district:48705730000000:|annual notification rev 13 26 20annual 20notification 20english 20rev 208 13 26",
+      "title": "2026-2027 Annual Notification- English REV 8.13.26",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dc4dfd0fa620cdca",
+      "familyId": "CA-school:30667460000000:30667466030829|rights westminster rights",
+      "title": "Parent Rights Handbook - Westminster School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30667466030829"
+      ],
+      "pages": [
+        1,
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dd6626b8ec3dc064",
+      "familyId": "CA-school:19647330000000:19647330133710|general-handbook",
+      "title": "26-27 Student-Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330133710"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e07be800fd0e8801",
+      "familyId": "CA-district:56726030000000:+school:56726030000000:56726036067292|parentsrightshandbookfinal parentsrightshandbookfinal",
+      "title": "2026-2027PARENTSRIGHTSHANDBOOKFINAL-ENG.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56726036067292"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e09745ce258354af",
+      "familyId": "CA-school:19647330000000:19647330100743+school:19647330000000:19647336112536|general-handbook",
+      "title": "26-27 Parent Student Handbook Draft.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100743",
+        "19647336112536"
+      ],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e1c6c0d103089dd3",
+      "familyId": "CA-district:19101990000000:|annual notifications 26 edit",
+      "title": "2026-2027 Annual Notifications Final 5.1.26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e42bb1308dc7b83e",
+      "familyId": "CA-school:04614240000000:04614246113773|general-handbook:student family student family",
+      "title": "Final 26-27 Student_Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04614246113773"
+      ],
+      "pages": [
+        42
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e4b5fee78d738144",
+      "familyId": "CA-district:12101240000000:|annual notices annual notice",
+      "title": "Annual Notices - English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e4e4a49b85a6c32a",
+      "familyId": "CA-district:30665060000000:+school:30665060000000:30665060102582+school:30665060000000:30665066028005+school:30665060000000:30665066028013+school:30665060000000:30665066028021+school:30665060000000:30665066028039+school:30665060000000:30665066028054+school:30665060000000:30665066028062+school:30665060000000:30665066028088+school:30665060000000:30665066028112+school:30665060000000:30665066028120+school:30665060000000:30665066028138+school:30665060000000:30665066028146+school:30665060000000:30665066028153+school:30665060000000:30665066028161+school:30665060000000:30665066028179+school:30665060000000:30665066028195+school:30665060000000:30665066113617|general-handbook:27parent handbookengfinal6 26 27parent handbookengfinal6 26",
+      "title": "2026_27ParentHandbookEngFINAL6_26.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30665060102582",
+        "30665066028005",
+        "30665066028013",
+        "30665066028021",
+        "30665066028039",
+        "30665066028054",
+        "30665066028062",
+        "30665066028088",
+        "30665066028112",
+        "30665066028120",
+        "30665066028138",
+        "30665066028146",
+        "30665066028153",
+        "30665066028161",
+        "30665066028179",
+        "30665066028195",
+        "30665066113617"
+      ],
+      "pages": [
+        7
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e4e9aa2b318a80e3",
+      "familyId": "CA-school:30103060000000:30103060139469|culture guide handbook to be board approved edit",
+      "title": "D) 26-27 Family Culture Guide & Handbook_to be board approved.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060139469"
+      ],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e5dbcff7d200b9b6",
+      "familyId": "CA-school:39686270000000:39686270127191|general-handbook:pshb arabic",
+      "title": "Parent Student Handbook Arabic [PDF]",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "39686270127191"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e63e842cd1e998a9",
+      "familyId": "CA-district:01611920000000:|antp web edit",
+      "title": "2026-27-ANTP English Web",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        41
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7d1d73ae6d5e076",
+      "familyId": "CA-district:27662330000000:|annual notification to guardians 26 27 english notificationtoparentsguardiansofyourrightsandresponsibilities",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        10,
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e89adab653453916",
+      "familyId": "CA-district:40104050000000:|antp antp",
+      "title": "2026-27 ANTP-English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        34
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ee469af24f00dae6",
+      "familyId": "CA-district:19643030000000:|annual notifications bellflower unified annual notifications",
+      "title": "Annual Notifications - Bellflower Unified School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        1
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ef6b8eb2f88bd6e3",
+      "familyId": "CA-school:19646670000000:19646676014674|general-handbook:20lancsd 20handbook",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19646676014674"
+      ],
+      "pages": [
+        42,
+        43
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f0b8c25dc63bc83f",
+      "familyId": "CA-school:37683380000000:37683383730959|general-handbook:assdstudent handbook 062526 assdstudent handbook 062526",
+      "title": "2026-27ASSDStudentParentHandbook_062526.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683383730959"
+      ],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f0e3dc1ef97b8732",
+      "familyId": "CA-district:36678430000000:+school:36678430000000:36678430102558+school:36678430000000:36678430107888+school:36678430000000:36678430110569+school:36678430000000:36678430123851+school:36678430000000:36678430127837+school:36678430000000:36678436036479+school:36678430000000:36678436036487+school:36678430000000:36678436036511+school:36678430000000:36678436036537+school:36678430000000:36678436036545+school:36678430000000:36678436036552+school:36678430000000:36678436036586+school:36678430000000:36678436036594+school:36678430000000:36678436059414+school:36678430000000:36678436059422+school:36678430000000:36678436061881+school:36678430000000:36678436067060+school:36678430000000:36678436108179+school:36678430000000:36678436111132|general-handbook:utd fall26 utd fall26",
+      "title": "2026-2027ParentStudentHandbook-English-UTD-Fall26.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36678430102558",
+        "36678430107888",
+        "36678430110569",
+        "36678430123851",
+        "36678430127837",
+        "36678436036479",
+        "36678436036487",
+        "36678436036511",
+        "36678436036537",
+        "36678436036545",
+        "36678436036552",
+        "36678436036586",
+        "36678436036594",
+        "36678436059414",
+        "36678436059422",
+        "36678436061881",
+        "36678436067060",
+        "36678436108179",
+        "36678436111132"
+      ],
+      "pages": [
+        66,
+        69,
+        81
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f58baaf2fd4c6874",
+      "familyId": "CA-district:34765050000000:+school:34765050000000:34765050106450+school:34765050000000:34765050142380+school:34765050000000:34765056032932+school:34765050000000:34765056033385+school:34765050000000:34765056033419+school:34765050000000:34765056033427+school:34765050000000:34765056033435+school:34765050000000:34765056033443+school:34765050000000:34765056033450+school:34765050000000:34765056033476+school:34765050000000:34765056033492+school:34765050000000:34765056033500+school:34765050000000:34765056033526+school:34765050000000:34765056033559+school:34765050000000:34765056033575+school:34765050000000:34765056033583+school:34765050000000:34765056033609+school:34765050000000:34765056066682+school:34765050000000:34765056105985|general-handbook:20twin 20rivers 20unified 20school 20district 20student 20and 20family 20handbook",
+      "title": "Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34765050106450",
+        "34765050142380",
+        "34765056032932",
+        "34765056033385",
+        "34765056033419",
+        "34765056033427",
+        "34765056033435",
+        "34765056033443",
+        "34765056033450",
+        "34765056033476",
+        "34765056033492",
+        "34765056033500",
+        "34765056033526",
+        "34765056033559",
+        "34765056033575",
+        "34765056033583",
+        "34765056033609",
+        "34765056066682",
+        "34765056105985"
+      ],
+      "pages": [
+        29,
+        41
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f5cae2cbee212ae0",
+      "familyId": "CA-district:36675870000000:|hb with annual notice edit",
+      "title": "2026-2027 Parent Student HB with Annual Notice Eng .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        34,
+        79,
+        81
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f6683c0a77645c53",
+      "familyId": "CA-district:43694840000000:+school:43694840000000:43694840100990+school:43694840000000:43694846047294+school:43694840000000:43694846047302+school:43694840000000:43694846047310+school:43694840000000:43694846047328+school:43694840000000:43694846047336+school:43694840000000:43694846098214+school:43694840000000:43694846106991+school:43694840000000:43694846111785|general-handbook:handbook24 25span final updated08",
+      "title": "Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43694840100990",
+        "43694846047294",
+        "43694846047302",
+        "43694846047310",
+        "43694846047328",
+        "43694846047336",
+        "43694846098214",
+        "43694846106991",
+        "43694846111785"
+      ],
+      "pages": [
+        22,
+        119,
+        121
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fb31b7e3aa3276fc",
+      "familyId": "CA-district:19646830000000:|legal notification year edit",
+      "title": "Legal Notification 2026-27 School Year.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fc1c578df24b3577",
+      "familyId": "CA-district:55724130000000:|annual notification to guardians current",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        15,
+        16
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fccfd569c376464c",
+      "familyId": "CA-district:30665060000000:+school:30665060000000:30665060102582+school:30665060000000:30665066028013+school:30665060000000:30665066028039+school:30665060000000:30665066028088+school:30665060000000:30665066028112+school:30665060000000:30665066028179+school:30665060000000:30665066028195+school:30665060000000:30665066113617|annual notice to guardians 27parent handbookspafinal6 26",
+      "title": "ANNUAL NOTICE TO PARENTS/GUARDIANS",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30665060102582",
+        "30665066028013",
+        "30665066028039",
+        "30665066028088",
+        "30665066028112",
+        "30665066028179",
+        "30665066028195",
+        "30665066113617"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fdce426ce8d6cbc1",
+      "familyId": "CA-district:34739730000000:|attachment annual notice 20attachment 20 26 20annual 20parent 20notice 20 20english 20",
+      "title": "04-2026 Attachment - 2026-2027 Annual Parent Notice - English.doc",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fe4ef56a54507bba",
+      "familyId": "CA-district:43693930000000:+school:43693930000000:43693930106005,43693936046510,43693936046536,43693936046544,43693936046577,43693936046601,43693936046619,43693936046627,43693936046668+school:43693930000000:43693936046676|general-handbook:campbell union",
+      "title": "Campbell Union School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693930106005",
+        "43693936046510",
+        "43693936046536",
+        "43693936046544",
+        "43693936046577",
+        "43693936046601",
+        "43693936046619",
+        "43693936046627",
+        "43693936046668",
+        "43693936046676"
+      ],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    }
+  ]
+}

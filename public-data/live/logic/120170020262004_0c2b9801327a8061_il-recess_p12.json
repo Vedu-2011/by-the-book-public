@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "findingId": "120170020262004:0c2b9801327a8061:il-recess:p12",
+  "findingIds": [
+    "120170020262004:0c2b9801327a8061:il-recess:p12",
+    "120170020262007:0c2b9801327a8061:il-recess:p12"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "0c2b9801327a8061",
+    "title": "LGS Student Handbook (2026-2027)",
+    "url": "https://www.robinsonschools.com/unit2/images/files/lgs-documents//LGS%20Student%20Handbook%20(2026-2027).pdf",
+    "fileHash": "29e0898bfb6c19e591bf5ed86ec437ef4bc7d5cb833dfb3a96a005f1283d8848",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/0c2b9801327a8061.jsonl"
+  },
+  "page": 12,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "052d8b6da032"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "All students will be expected to go outside during the playtime unless the weather is inclement, the student has a medical excuse, or a disciplinary action",
+      "page": 12,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "medical",
+      "words": "Students that cannot participate in PE due to a medical reason are not allowed to participate in recess.",
+      "page": 13,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "force",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "passages": [
+      {
+        "page": 12,
+        "start": 1719,
+        "end": 2619,
+        "why": "unless"
+      },
+      {
+        "page": 12,
+        "start": 3122,
+        "end": 3793,
+        "why": "in accordance with"
+      },
+      {
+        "page": 13,
+        "start": 1268,
+        "end": 2168,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "reason",
+        "value": "medical",
+        "words": "Students that cannot participate in PE due to a medical reason are not allowed to participate in recess.",
+        "page": 13
+      }
+    ],
+    "verdictBefore": "possible",
+    "verdictAfter": "none",
+    "costUsd": 0.0008614,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [],
+        "reasons": [
+          "medical"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "All students will be expected to go outside during the playtime unless the weather is inclement, the student has a medical excuse, or a disciplinary action"
+          ],
+          "reason": [
+            "Students that cannot participate in PE due to a medical reason are not allowed to participate in recess."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "c7484de1152b92c4ccd7a8565f4044f13d006f0a65ac61a82992bea7d4254c12",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "d601f3dc4802bf2f7d08da707f338c13f75b5ed0145149f8476f1185741ae99a",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:00.302Z"
+}

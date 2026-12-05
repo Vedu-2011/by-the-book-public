@@ -1,0 +1,22 @@
+{
+  "cds": "190220610022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a5de973b8d2e21da",
+      "cds": null,
+      "districtCds": "19022061002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1qwekPGXwWzTzqHA26ZFCt_DOkUAMhZuEZSHITQATZkQ/edit",
+      "title": "Darien 61- Parent-Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:55.305Z",
+      "kind": "gdoc",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

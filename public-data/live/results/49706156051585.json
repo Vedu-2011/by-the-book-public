@@ -1,0 +1,36 @@
+{
+  "cds": "49706156051585",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "42f62c03a2ab6ef5",
+      "cds": null,
+      "districtCds": "49706150000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1PTTwr-BdhBN6nBSccWLhVx97hZbQfb-ixjud67QDWGU/edit",
+      "title": "BUSD Parent Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:14.675Z",
+      "kind": "gdoc",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "df4691f9b9e1562e",
+      "cds": null,
+      "districtCds": "49706150000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1pwIqMXfG8vtrD22uQ4Sz_k_FhGguU3PTRGFNpqgN86E/edit",
+      "title": "BUSD Manual de Conducta Estudiantil",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:14.832Z",
+      "kind": "gdoc",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "53717466053789",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0e8949f63372f914",
+      "cds": null,
+      "districtCds": "53717460000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786982432/tcoek12org8/ubfhc39ojgla8knjfjwp/26_27HandbookWebsite.pdf",
+      "title": "26_27HandbookWebsite.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:03.868Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

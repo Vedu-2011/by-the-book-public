@@ -1,0 +1,36 @@
+{
+  "cds": "19647330121848",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "da1006312452b010",
+      "cds": "19647330121848",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "http://www.crownprep.org/wp-content/uploads/2026/11/CPA-Family-Student-Handbook-2026-2027-English.pdf",
+      "title": "CPA Family Student Handbook 2026-2027 (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:41.644Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "490139f77945720f",
+      "cds": "19647330121848",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "http://www.crownprep.org/wp-content/uploads/2026/11/CPA-Family-Student-Handbook-2026-2027-Spanish.pdf",
+      "title": "CPA Family Student Handbook 2026-2027 (Spanish)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:44.899Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

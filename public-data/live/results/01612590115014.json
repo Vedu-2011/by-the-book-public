@@ -1,0 +1,22 @@
+{
+  "cds": "01612590115014",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e7db542ab3477503",
+      "cds": "01612590115014",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://e1.nmcdn.io/assets/kipp/wp-content/uploads/2026/10/KBUS-SY27-Team-and-Family-Handbook.pdf",
+      "title": "KBUS SY27 Team and Family Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:50.299Z",
+      "kind": "pdf",
+      "pages": 128,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

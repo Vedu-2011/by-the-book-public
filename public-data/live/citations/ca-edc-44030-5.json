@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-edc-44030-5",
+  "code": "edc",
+  "section": "44030.5",
+  "status": "in_force",
+  "changeDate": "2014-01-01",
+  "handbooks": [
+    {
+      "handbookId": "ed2876ca970628e9",
+      "familyId": "CA-school:39103970000000:39103973930476|va 26 27vaschoolhandbook final18",
+      "title": "26-27 VA School Handbook Draft",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "39103973930476"
+      ],
+      "pages": [
+        118,
+        122
+      ],
+      "quotes": []
+    }
+  ]
+}

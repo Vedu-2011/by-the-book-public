@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "findingId": "51-I029:105:13103fff3d99410d:ok-recess:p31",
+  "findingIds": [
+    "51-I029:105:13103fff3d99410d:ok-recess:p31"
+  ],
+  "ruleId": "ok-recess",
+  "cardId": "ok-recess",
+  "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+  "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+  "doc": {
+    "id": "13103fff3d99410d",
+    "title": "ELEMENTARY STUDENT HANDBOOK",
+    "url": "https://www.hilldale.k12.ok.us/vimages/shared/vnews/stories/5603fe22e3854/26-27%20Elementary%20Student%20Handbook.pdf",
+    "fileHash": "cb2fe1b412945aa477fbcfb827b05ec00df968f0c98930d7ec311be4ec96e6ce",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/ok/text/13103fff3d99410d.jsonl"
+  },
+  "page": 31,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "3a37b3ee6447"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "2nd Offense: Device confiscated, held for parent/guardian retrieval; loss of recess.",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "The following disciplinary steps will be enforced for violation of this policy",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "The following disciplinary steps will be enforced for violation of this policy",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "2nd Offense: Device confiscated, held for parent/guardian retrieval; loss of recess.",
+    "lawSays": "70 O.S. § 11-103.9(D) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "No student shall be prohibited from participating in recess as a form of discipline.",
+      "as a form of discipline"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "2nd Offense: Device confiscated, held for parent/guardian retrieval; loss of recess."
+          ],
+          "force": [
+            "The following disciplinary steps will be enforced for violation of this policy"
+          ],
+          "reason": [
+            "The following disciplinary steps will be enforced for violation of this policy"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "c91eb42b1d744c653667aab8491c67578d63dbdb2b93249e3c10fc50691e6788",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "1d80463466c2c308",
+  "defenderPromptHash": "157dc17f04e609c0",
+  "checkedAt": "2026-12-03T05:52:12.313Z"
+}

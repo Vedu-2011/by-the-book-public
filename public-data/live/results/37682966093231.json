@@ -1,0 +1,36 @@
+{
+  "cds": "37682966093231",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3582487b9ef46d5e",
+      "cds": "37682966093231",
+      "districtCds": "37682960000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/10uN1dqBQM1z22HF8ypBqlCFqY8DOb8rotMCdqryRZ2o/edit",
+      "title": "2025-2026_SHES Student /Family Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:22:43.884Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "206a0974328d6ca4",
+      "cds": "37682966093231",
+      "districtCds": "37682960000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/16C0chf9Zqdw3eNtVPXUOws3PvGn-Ax9bV6xAwEubNgA/edit",
+      "title": "26-27 SHES Student /Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:45.491Z",
+      "kind": "gdoc",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

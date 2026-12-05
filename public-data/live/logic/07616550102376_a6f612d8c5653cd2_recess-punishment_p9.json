@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "findingId": "07616550102376:a6f612d8c5653cd2:recess-punishment:p9",
+  "findingIds": [
+    "07616550102376:a6f612d8c5653cd2:recess-punishment:p9"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "a6f612d8c5653cd2",
+    "title": "Pioneer Student-Parent Handbook 26-27",
+    "url": "https://docs.google.com/document/d/1h-tBH4ZgoJDa89D1MIgKvPFQm74RpoQk3L1q0aKdbPM/edit",
+    "fileHash": "fd4635f3effed116aaee6d755ec993d6f8a47f1a47f8c5c9233e6ed178b6323b",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/a6f612d8c5653cd2.jsonl"
+  },
+  "page": 9,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "cb00c15e7f8b"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "Restructure Recess (snack recess or lunch recess)",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "As a result of a misbehavior, students may face one or more of the following consequences",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "As a result of a misbehavior, students may face one or more of the following consequences",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "changedIsDenial",
+      "question": "whether recess in a changed or supervised form still counts as being denied recess"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student gets recess only in a changed or supervised form.",
+    "handbookWords": "Restructure Recess (snack recess or lunch recess)",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3.",
+      "This case takes \"yes\" on an open question: whether recess in a changed or supervised form still counts as being denied recess."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "passages": [
+      {
+        "page": 9,
+        "start": 1631,
+        "end": 2531,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.00026199999999999997,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_changed"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Restructure Recess (snack recess or lunch recess)"
+          ],
+          "force": [
+            "As a result of a misbehavior, students may face one or more of the following consequences"
+          ],
+          "reason": [
+            "As a result of a misbehavior, students may face one or more of the following consequences"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "ea8838794b1006d0601e7312c1c05da1b128e2aef20e99518d980d0ff86e9758",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "changedIsDenial"
+    ],
+    "cases": 8,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "72aba355c7283fa7951037cb41d87bf22aa059af8d4e4ef6b2e270649a8d44ed",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:17.812Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "19734370137984",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "793fc1f627eab2d4",
+      "cds": "19734370137984",
+      "districtCds": "19734370000000",
+      "scope": "school",
+      "url": "https://greendot.org/wp-content/uploads/2026/08/FY27_SPM_SPANISH-FINAL.pdf",
+      "title": "26-27 Manuscript FINAL 6.12 SPANISH Version.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:02.881Z",
+      "kind": "pdf",
+      "pages": 247,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

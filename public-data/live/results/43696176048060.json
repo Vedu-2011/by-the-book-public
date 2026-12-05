@@ -1,0 +1,80 @@
+{
+  "cds": "43696176048060",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "43696176048060:a95bd79b812d0103:recess-punishment:p40",
+      "cds": "43696176048060",
+      "docId": "a95bd79b812d0103",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Recess restriction (detention) limits the free time allotted to a student for disciplinary purposes. Students shall not be restricted from eating lunch nor from taking care of personal hygiene needs.",
+      "page": 40,
+      "sourceUrl": "https://resources.finalsite.net/images/v1792447225/mpesdorg/vuhwshhgdtpyfh4vu9ej/2026-2027_DistrictHandbook_English.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:57.861Z",
+      "lastSeen": "2026-11-29T08:59:57.875Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a95bd79b812d0103:recess-punishment:40:RECESS RESTRICTION Recess restri",
+        "a95bd79b812d0103:recess-punishment:40:Recess restriction (detention) l"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "a95bd79b812d0103",
+      "cds": null,
+      "districtCds": "43696170000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1792447225/mpesdorg/vuhwshhgdtpyfh4vu9ej/2026-2027_DistrictHandbook_English.pdf",
+      "title": "2026-2027_DistrictHandbook_English.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T19:40:03.400Z",
+      "kind": "pdf",
+      "pages": 76,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d302500a2806fa01",
+      "cds": null,
+      "districtCds": "43696170000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1792447251/mpesdorg/x5gmrr9jrce8yeuklzdi/2026-2027_DistrictHandbook_Spanish.pdf",
+      "title": "2026-2027_DistrictHandbook_Spanish.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T19:40:03.623Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "3aed93ff6290ebb8",
+      "cds": null,
+      "districtCds": "43696170000000",
+      "scope": "district",
+      "url": "https://www.mpesd.org/for-families/district-handbook",
+      "title": "District Handbook - Mount Pleasant Elementary School District",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:05:59.462Z",
+      "kind": "html",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

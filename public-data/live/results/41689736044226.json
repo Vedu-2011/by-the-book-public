@@ -1,0 +1,50 @@
+{
+  "cds": "41689736044226",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8565d903a30cb7f4",
+      "cds": null,
+      "districtCds": "41689730000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787782087/millbraeschooldistrictorg/sg7mtdkn3wg7iorru9ku/2026-2027ParentStudentHandbookFinal.pdf",
+      "title": "2026-2027 Parent Student Handbook - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:05.371Z",
+      "kind": "pdf",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "06253c9bbce63c96",
+      "cds": "41689736044226",
+      "districtCds": "41689730000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1757428204/millbraeschooldistrictorg/nvnqpnqqhatqyvnwqhtb/2024-2025_Parent-Student_Handbook_FINAL_962024_-_web.pdf",
+      "title": "2024-2025 Parent-Student Handbook (FINAL) - Google Docs",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-25T21:36:05.763Z",
+      "kind": "pdf",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7b043f4cfaab2ba0",
+      "cds": null,
+      "districtCds": "41689730000000",
+      "scope": "district",
+      "url": "https://www.millbraeschooldistrict.org/families/2026-2027-parentstudent-handbook",
+      "title": "2026-2027 Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:07:37.687Z",
+      "kind": "html",
+      "pages": 118,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

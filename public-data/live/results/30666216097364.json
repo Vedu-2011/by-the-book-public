@@ -1,0 +1,50 @@
+{
+  "cds": "30666216097364",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "30666216097364:9442062fb51082e7:recess-punishment:p16",
+      "cds": "30666216097364",
+      "docId": "9442062fb51082e7",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "When students display inappropriate behavior, the following strategies (depending upon individual circumstances) may be used by the teacher and/or principal: • Verbal warnings • Alternative recess/lunch activity",
+      "page": 16,
+      "sourceUrl": "https://docs.google.com/document/d/1Mjzvl2nLMndQvvVsGdRuIRfuiGWlvrPUJX8vB-m1_Zg/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.049Z",
+      "lastSeen": "2026-11-29T09:00:24.049Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9442062fb51082e7:recess-punishment:16:When students display inappropri"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "9442062fb51082e7",
+      "cds": "30666216097364",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1Mjzvl2nLMndQvvVsGdRuIRfuiGWlvrPUJX8vB-m1_Zg/edit",
+      "title": "2026-2027 Anaheim Hills Elementary School Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:42.487Z",
+      "kind": "gdoc",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

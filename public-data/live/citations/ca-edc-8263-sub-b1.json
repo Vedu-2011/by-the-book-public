@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-8263-sub-b1",
+  "code": "edc",
+  "section": "8263",
+  "status": "in_force",
+  "changeDate": "2023-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a3fe57da32a91ca9",
+      "familyId": "CA-district:19648810000000:+school:19648810000000:19648816021752|general-handbook:subsidized parent handbook revised 51921",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "19648816021752"
+      ],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    }
+  ]
+}

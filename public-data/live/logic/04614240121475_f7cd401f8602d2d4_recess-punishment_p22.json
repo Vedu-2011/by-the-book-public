@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "findingId": "04614240121475:f7cd401f8602d2d4:recess-punishment:p22",
+  "findingIds": [
+    "04614240121475:f7cd401f8602d2d4:recess-punishment:p22"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "f7cd401f8602d2d4",
+    "title": "Positive Discipline Handbook",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/38035df9-766a-4b1f-9d99-f28332d065c6/Sherwood%20Positive%20Discipline%20Handbook%202026-2027.pdf",
+    "fileHash": "b367ebdedc698399af23f68caf1ab22872b80da016a9de445d9858b23dc50cfc",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/f7cd401f8602d2d4.jsonl"
+  },
+  "page": 22,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "f4111bb27da1"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Child may be asked to observe others displaying appropriate behavior (not to miss more than five minutes of recess or P.E.).",
+      "page": 22,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Child may be asked to observe others displaying appropriate behavior",
+      "page": 22,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "forbidden",
+      "words": "PE and/or recess will not be lost as a consequence",
+      "page": 15,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    },
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Child may be asked to observe others displaying appropriate behavior (not to miss more than five minutes of recess or P.E.).",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "passages": [
+      {
+        "page": 15,
+        "start": 1080,
+        "end": 1980,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "force",
+        "value": "forbidden",
+        "words": "PE and/or recess will not be lost as a consequence",
+        "page": 15
+      }
+    ],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0004151,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed",
+          "forbidden"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Child may be asked to observe others displaying appropriate behavior (not to miss more than five minutes of recess or P.E.)."
+          ],
+          "force": [
+            "Child may be asked to observe others displaying appropriate behavior",
+            "PE and/or recess will not be lost as a consequence"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "1bcf89f2c1412bf4d3dc77011e8c0713db090535b14f5985e6cc5917aef97007",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force",
+      "reasons"
+    ],
+    "cases": 24,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "0e340d889d7a0610f727c04092afcd1bb378a6734570e6d0b37105e9d90cfa6f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:16.332Z"
+}

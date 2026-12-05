@@ -1,0 +1,51 @@
+{
+  "cds": "19642126010953",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19642126010953:946009b738881f46:recess-punishment:p27",
+      "cds": "19642126010953",
+      "docId": "946009b738881f46",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "consequences may occur: ● Parent Contact ● Time-Out ● Limited/Modified Recess ● After-School Detention/Campus Clean-Up ● On-campus Suspension ● Loss of Activity/Privilege",
+      "page": 27,
+      "sourceUrl": "https://docs.google.com/document/d/11QPYf6rQYXltsFDJY3HbuIfSkdoaLggK7Ua_XNnJXYQ/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.777Z",
+      "lastSeen": "2026-11-29T09:00:11.777Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "946009b738881f46:recess-punishment:27:consequences may occur: ● Parent"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "946009b738881f46",
+      "cds": "19642126010953",
+      "districtCds": "19642120000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/11QPYf6rQYXltsFDJY3HbuIfSkdoaLggK7Ua_XNnJXYQ/edit",
+      "title": "Burbank Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:22.964Z",
+      "kind": "gdoc",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

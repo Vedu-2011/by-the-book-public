@@ -1,0 +1,36 @@
+{
+  "cds": "19734450122465",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "48029e95835b49c7",
+      "cds": "19734450122465",
+      "districtCds": "19734450000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784560551/hlpschoolsorg/pcpkevbbbufe87den4lc/HLPUSD_Handbook_English_2026.pdf",
+      "title": "HLPUSD_Handbook_English_2026.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:29.517Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "34c8b57afd02824c",
+      "cds": "19734450122465",
+      "districtCds": "19734450000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787680164/hlpschoolsorg/d43ggpnr34se4ip8mpkd/Student-ParentHandbook2026-2027.pdf",
+      "title": "Student-ParentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:29.955Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

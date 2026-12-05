@@ -1,0 +1,36 @@
+{
+  "cds": "560990810022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c299c8e684274146",
+      "cds": null,
+      "districtCds": "56099081002",
+      "scope": "district",
+      "url": "https://www.union81.com/wp-content/uploads/2026/09/Parent-Student-Handbook-2026-2027-.docx-2.pdf",
+      "title": "Parent Student Handbook 2026-2027 .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:26.467Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "852bbd1c6fd7c38e",
+      "cds": null,
+      "districtCds": "56099081002",
+      "scope": "district",
+      "url": "https://www.union81.com/wp-content/uploads/2026/08/Parent-Student-Handbook-2025-2026-.docx.pdf",
+      "title": "Parent Student Handbook 2025-2026 .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:53:27.390Z",
+      "kind": "pdf",
+      "pages": 76,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

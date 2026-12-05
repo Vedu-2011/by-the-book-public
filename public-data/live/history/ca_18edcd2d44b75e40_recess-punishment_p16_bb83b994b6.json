@@ -1,0 +1,27 @@
+{
+  "id": "ca:18edcd2d44b75e40:recess-punishment:p16:bb83b994b6",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "18edcd2d44b75e40",
+  "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/646570e3-abf6-4996-a4ac-8b8200e9962b/McKinley%20Parent%20Handbook%202026-2027.pdf",
+  "page": 16,
+  "quote": "2. Major Offenses: Examples include: Physical abuse, Language abuse, Potentially harmful behavior, Defiance of authority. a) Loss of recess/walking recess b) Discuss behavior with Principal/Counselor c) Phone call/note home",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "04755076003156:18edcd2d44b75e40:recess-punishment:p16"
+  ],
+  "cds": [
+    "04755076003156"
+  ],
+  "linkUsed": "https://d16k74nzx9emoe.cloudfront.net/646570e3-abf6-4996-a4ac-8b8200e9962b/McKinley%20Parent%20Handbook%202026-2027.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

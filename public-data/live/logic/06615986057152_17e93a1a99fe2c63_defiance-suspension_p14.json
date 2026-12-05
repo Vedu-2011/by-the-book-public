@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "findingId": "06615986057152:17e93a1a99fe2c63:defiance-suspension:p14",
+  "findingIds": [
+    "06615986057152:17e93a1a99fe2c63:defiance-suspension:p14"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "17e93a1a99fe2c63",
+    "title": "EMS Student Handbook English",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/ff53e349-2ad1-4f24-a77e-edb818710477/Student%20Handbook%20English%202026.27.pdf",
+    "fileHash": "a2fb1d6a373644203cf6aa487bf993e96781005fec7cecae646119b88f3de3de",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/17e93a1a99fe2c63.jsonl"
+  },
+  "page": 14,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "736d0194932a"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "and result in In -School Suspension or Out-of-School Suspension",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "it will be regarded as defiance and result in In -School Suspension or Out-of-School Suspension.",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "If this becomes a chronic behavior, it will be regarded as defiance and result in In -School Suspension or Out-of-School Suspension",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "passages": [
+      {
+        "page": 17,
+        "start": 2801,
+        "end": 3701,
+        "why": "except"
+      },
+      {
+        "page": 18,
+        "start": 2066,
+        "end": 2966,
+        "why": "unless"
+      },
+      {
+        "page": 14,
+        "start": 824,
+        "end": 1724,
+        "why": "definition"
+      },
+      {
+        "page": 18,
+        "start": 1077,
+        "end": 1977,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "none",
+    "verdictAfter": "none",
+    "costUsd": 0,
+    "note": "Not asked: the answer is already none."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "and result in In -School Suspension or Out-of-School Suspension"
+          ],
+          "force": [
+            "it will be regarded as defiance and result in In -School Suspension or Out-of-School Suspension."
+          ],
+          "reason": [
+            "If this becomes a chronic behavior, it will be regarded as defiance and result in In -School Suspension or Out-of-School Suspension"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        4,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "39bfc1ba1cf54d6b0053137255e91f65cf0cc301bb45350cee0e8bc8122b4fb9",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "d3f2e3ce84038239a2e6b9545ca5db91823dd855c5da52bc7055b726d25744a7",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:17.363Z"
+}

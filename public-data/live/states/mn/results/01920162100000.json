@@ -1,0 +1,50 @@
+{
+  "cds": "01920162100000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cd785ac8bfc1faac",
+      "cds": "01920162100000",
+      "districtCds": "01920100000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1786468712/farmingtonk12mnus/dxsha7lxdkkcomo8sam2/2026-2027AkinRoadElementarySchoolHandbook.pdf",
+      "title": "2026-2027 Akin Road Elementary School Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:34.938Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "eb2aad7cb88aaa2e",
+      "cds": "01920162100000",
+      "districtCds": "01920100000000",
+      "scope": "school",
+      "url": "https://ares.farmington.k12.mn.us/ares-families/family-handbook",
+      "title": "Family Handbook - Akin Road Elementary",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:35.011Z",
+      "kind": "html",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d86368156918594a",
+      "cds": null,
+      "districtCds": "01920100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1749365878/farmingtonk12mnus/eqvfqmb3bm8i1hspubhu/KHandbook2021133.pdf",
+      "title": "KHandbook2021133.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:40.534Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

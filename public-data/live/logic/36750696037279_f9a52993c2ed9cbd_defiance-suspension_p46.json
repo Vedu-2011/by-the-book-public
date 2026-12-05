@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "findingId": "36750696037279:f9a52993c2ed9cbd:defiance-suspension:p46",
+  "findingIds": [
+    "36750696037279:f9a52993c2ed9cbd:defiance-suspension:p46"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "f9a52993c2ed9cbd",
+    "title": "Sycamore Student Family Handbook 25.26",
+    "url": "https://docs.google.com/document/d/1DLIjvwbgc3VVNpi6UPvoxqEa1ViRzw-5xAqN7DzELNw/edit",
+    "fileHash": "0ad402d47cf0608b16fb077520f703d207948db29499cf528d7efe69efc1f3cc",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/f9a52993c2ed9cbd.jsonl"
+  },
+  "page": 46,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "38e43d04e378"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "being assigned reflection time, class, or in-house suspension",
+      "page": 46,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "class_removal",
+      "words": "being assigned reflection time, class, or in-house suspension",
+      "page": 46,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "other",
+      "words": "subject to citation/behavior notice",
+      "page": 46,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "other",
+      "words": "being assigned reflection time",
+      "page": 46,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "are subject to citation/behavior notice",
+      "page": 46,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Students who disrupt classroom activities when guest teachers are present",
+      "page": 46,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "being assigned reflection time, class, or in-house suspension",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "passages": [
+      {
+        "page": 43,
+        "start": 1785,
+        "end": 2685,
+        "why": "except"
+      },
+      {
+        "page": 44,
+        "start": 717,
+        "end": 1592,
+        "why": "in accordance with"
+      },
+      {
+        "page": 48,
+        "start": 1472,
+        "end": 2372,
+        "why": "in accordance with"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00044340000000000004,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension",
+          "class_removal",
+          "other"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "being assigned reflection time, class, or in-house suspension",
+            "being assigned reflection time, class, or in-house suspension",
+            "subject to citation/behavior notice",
+            "being assigned reflection time"
+          ],
+          "force": [
+            "are subject to citation/behavior notice"
+          ],
+          "reason": [
+            "Students who disrupt classroom activities when guest teachers are present"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        -1,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "c2c81465822d7bd0817d865cc7c87311363e354bda34da9c73a9a229787f482b",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:34.447Z"
+}

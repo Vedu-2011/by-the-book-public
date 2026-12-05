@@ -1,0 +1,12 @@
+{
+  "dataDate": "2026-11-26",
+  "generatedAt": "2026-11-30T04:45:19.990Z",
+  "benchmarked": true,
+  "aiSpendUsd": 2.7663372999999964,
+  "counts": {
+    "schools": 7680,
+    "handbooksRead": 1294,
+    "handbooksWithConflict": 76,
+    "handbooksFixed": 0
+  }
+}

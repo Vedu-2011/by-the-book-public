@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "findingId": "25800101000000:4219314f2c57a903:mn-recess:p10",
+  "findingIds": [
+    "25800101000000:4219314f2c57a903:mn-recess:p10"
+  ],
+  "ruleId": "mn-recess",
+  "cardId": "mn-recess",
+  "lawFile": "engine/logic/laws/mn-121a-611.md",
+  "lawHash": "1a5265752e38dbd8149cb112952a005bea7c8790873db9e47f51946bf93e4c2a",
+  "doc": {
+    "id": "4219314f2c57a903",
+    "title": "2026-27 Elementary Handbook.pdf",
+    "url": "https://cdnsm5-ss19.sharpschool.com/UserFiles/Servers/Server_659374/File/ECES/2026-27%20Elementary%20Handbook.pdf",
+    "fileHash": "afd6799beb6d08a7f6a4f0e17dbbbf2579e255e53554fcb75b8e5a72037862c1",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/mn/text/4219314f2c57a903.jsonl"
+  },
+  "page": 10,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "562c6bec75a9"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "If students do not follow playground rules, a student may receive a major or a minor discipline report and lose recess privileges.",
+      "page": 10,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "If students do not follow playground rules, a student may receive a major or a minor discipline report and lose recess privileges.",
+      "page": 10,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "If students do not follow playground rules",
+      "page": 10,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "If students do not follow playground rules, a student may receive a major or a minor discipline report and lose recess privileges.",
+    "lawSays": "Minnesota Statutes § 121A.611 does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "\"Recess detention\" as used in this chapter means excluding or excessively delaying a student from participating in a scheduled recess period as a consequence for student behavior",
+      "a student causes or is likely to cause serious physical harm to other students or staff",
+      "the student's parent or guardian specifically consents to the use of recess detention",
+      "for students receiving special education services, the student's individualized education program team has determined that withholding recess is appropriate"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "If students do not follow playground rules, a student may receive a major or a minor discipline report and lose recess privileges."
+          ],
+          "force": [
+            "If students do not follow playground rules, a student may receive a major or a minor discipline report and lose recess privileges."
+          ],
+          "reason": [
+            "If students do not follow playground rules"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "e7c1ee0e436f816b00be98fb12de5abfddb4707bd08fded4a9f1994dc1de69ce",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "0fc5bdec48bc8581",
+  "defenderPromptHash": "0a03db7a6c8465cc",
+  "checkedAt": "2026-12-01T08:35:36.372Z"
+}

@@ -1,0 +1,51 @@
+{
+  "cds": "06000100100000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "06000100100000:93df97531eeb91be:mn-recess:p28",
+      "cds": "06000100100000",
+      "docId": "93df97531eeb91be",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "The student has had 4 or more before-school, recess, or after-school detentions.",
+      "page": 28,
+      "sourceUrl": "https://www.fisher.k12.mn.us/_files/ugd/a8b09d_336b7073478d43ec986f82ead5e8f1ce.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:02.583Z",
+      "lastSeen": "2026-11-28T04:21:02.583Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "93df97531eeb91be:mn-recess:28:The student has had 4 or more be"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "93df97531eeb91be",
+      "cds": null,
+      "districtCds": "06000100000000",
+      "scope": "district",
+      "url": "https://www.fisher.k12.mn.us/_files/ugd/a8b09d_336b7073478d43ec986f82ead5e8f1ce.pdf",
+      "title": "Student Handbook SY27 DRAFT",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:46.350Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

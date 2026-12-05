@@ -1,0 +1,36 @@
+{
+  "cds": "12626790111708",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bc6aba4ab2e9b447",
+      "cds": "12626790111708",
+      "districtCds": "12626790000000",
+      "scope": "school",
+      "url": "https://unionstreetcharter.org/wp-content/uploads/USC-ParentHandbook-final-2026-27-1.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:37.281Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c41d519755a79121",
+      "cds": "12626790111708",
+      "districtCds": "12626790000000",
+      "scope": "school",
+      "url": "https://unionstreetcharter.org/wp-content/uploads/2024-2025-Annual-Parent-Notice-English.pdf",
+      "title": "Annual Notice to Parents",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:26:38.320Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

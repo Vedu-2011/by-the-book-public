@@ -1,0 +1,36 @@
+{
+  "cds": "07617706004501",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e45f0b809aee173d",
+      "cds": null,
+      "districtCds": "07617700000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1noBd8FPbQnbBAGT1S4PTeb2N5KJTWfN6EnlMpqot9Jc/edit",
+      "title": "BASC Parent Handbook 26'-27'",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:23.541Z",
+      "kind": "gdoc",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f03f65d166c7e23e",
+      "cds": null,
+      "districtCds": "07617700000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/15d6BbuB3fSD25BylL_i4oMOgNGu-xRA0IjVwFmxXcqk/edit",
+      "title": "Orinda Annual Notifications 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:22.122Z",
+      "kind": "gdoc",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

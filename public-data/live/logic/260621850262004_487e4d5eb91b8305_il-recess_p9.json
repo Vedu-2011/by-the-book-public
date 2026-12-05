@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "findingId": "260621850262004:487e4d5eb91b8305:il-recess:p9",
+  "findingIds": [
+    "260621850262004:487e4d5eb91b8305:il-recess:p9",
+    "260621850262008:487e4d5eb91b8305:il-recess:p9"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "487e4d5eb91b8305",
+    "title": "Handbook-2026-2027",
+    "url": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+    "fileHash": "e930437617a317aeea1912671d3c5ad787f41c21e6e1d3d5937f9ad4fc116696",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/487e4d5eb91b8305.jsonl"
+  },
+  "page": 9,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "3b1adc97d9fc"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recesses",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Level II consequences",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Level II consequences",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recesses",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recesses"
+          ],
+          "force": [
+            "Level II consequences"
+          ],
+          "reason": [
+            "Level II consequences"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "5243554d23453680474b219fe6a49caa384573327e78b1c08b196891f09fdbed",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:02.340Z"
+}

@@ -1,0 +1,80 @@
+{
+  "cds": "44-I001:105",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "44-I001:105:d6d88efc3dd4c572:ok-recess:p11",
+      "cds": "44-I001:105",
+      "docId": "d6d88efc3dd4c572",
+      "ruleId": "ok-recess",
+      "level": "possible",
+      "quote": "Consequences for Level I behavior may include: (not in sequential order) Warning Alternate recess activity",
+      "page": 11,
+      "sourceUrl": "https://www.ringwood.k12.ok.us/vimages/shared/vnews/stories/6aa0597ec0f7b/Elementary%20Handbook%202026-2027%20%281%29.docx",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:33:49.769Z",
+      "lastSeen": "2026-11-28T05:33:49.769Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d6d88efc3dd4c572:ok-recess:11:Consequences for Level I behavio",
+        "44-I001:105:d6d88efc3dd4c572:ok-recess:p11"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "d6d88efc3dd4c572",
+      "cds": null,
+      "districtCds": "44-I001",
+      "scope": "district",
+      "url": "https://www.ringwood.k12.ok.us/vimages/shared/vnews/stories/6aa0597ec0f7b/Elementary%20Handbook%202026-2027%20%281%29.docx",
+      "title": "2026-2027 Elementary Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:21.544Z",
+      "kind": "docx",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c2beb13959713b06",
+      "cds": null,
+      "districtCds": "44-I001",
+      "scope": "district",
+      "url": "https://www.ringwood.k12.ok.us/vimages/shared/vnews/stories/6abfdc6292cc7/2026-2027%20JH_HS%20Handbook%20%20%281%29.docx",
+      "title": "JH/HS HANDBOOK",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:22.537Z",
+      "kind": "docx",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0e4f8b33203ad21b",
+      "cds": null,
+      "districtCds": "44-I001",
+      "scope": "district",
+      "url": "https://www.ringwood.k12.ok.us/vimages/shared/vnews/stories/66eda4ec1f4a2/Elementary%20Handbook%202025-2026%20(1).docx",
+      "title": "Elementary Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:23.416Z",
+      "kind": "docx",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

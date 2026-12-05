@@ -1,0 +1,36 @@
+{
+  "cds": "19646836110563",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e3042805b12ae17c",
+      "cds": "19646836110563",
+      "districtCds": "19646830000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/13eImi8MxMbAQLeBg9Qi4Ou8GqelMeOUZG_Jv7zHQw1A/edit",
+      "title": "Bay Laurel Elementary Student/Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:12:57.294Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fb31b7e3aa3276fc",
+      "cds": null,
+      "districtCds": "19646830000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1SM7bqC3l9MJqVY6Lcc909R4X47kK6L1A/edit",
+      "title": "Legal Notification 2026-27 School Year.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:19.839Z",
+      "kind": "gdoc",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

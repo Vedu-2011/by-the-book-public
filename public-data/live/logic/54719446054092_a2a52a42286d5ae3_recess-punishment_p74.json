@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "findingId": "54719446054092:a2a52a42286d5ae3:recess-punishment:p74",
+  "findingIds": [
+    "54719446054092:a2a52a42286d5ae3:recess-punishment:p74"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "a2a52a42286d5ae3",
+    "title": "Parent Handbook English",
+    "url": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-English.pdf",
+    "fileHash": "adb9e236511ac4c9f2ed3973b77a54cf199b3ec3d270b1a9c66f6993e330e37d",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/a2a52a42286d5ae3.jsonl"
+  },
+  "page": 74,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "f3a296c98af6"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "A teacher may restrict a student's recess time",
+      "page": 74,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "A teacher may restrict a student's recess time",
+      "page": 74,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "to bring about improved behavior",
+      "page": 74,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "only when he/she believes that this action is the most effective way to bring about improved behavior",
+      "page": 74,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "only when he/she believes that this action is the most effective way to bring about improved behavior",
+      "page": 74,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "A teacher may restrict a student's recess time",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "passages": [
+      {
+        "page": 85,
+        "start": 1446,
+        "end": 2346,
+        "why": "unless"
+      },
+      {
+        "page": 74,
+        "start": 316,
+        "end": 1216,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "only when he/she believes that this action is the most effective way to bring about improved behavior",
+        "page": 74
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0003928,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "A teacher may restrict a student's recess time"
+          ],
+          "force": [
+            "A teacher may restrict a student's recess time"
+          ],
+          "reason": [
+            "to bring about improved behavior"
+          ],
+          "condition": [
+            "only when he/she believes that this action is the most effective way to bring about improved behavior",
+            "only when he/she believes that this action is the most effective way to bring about improved behavior"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "5ca9e794745b6c082d6f9d6b420240799e6afad90fb7699701d2e2affd692efc",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:54.833Z"
+}

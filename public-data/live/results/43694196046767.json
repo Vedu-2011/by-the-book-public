@@ -1,0 +1,22 @@
+{
+  "cds": "43694196046767",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "159b3dfd2b350f0b",
+      "cds": "43694196046767",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://cms.cusdk8.org/about-us/handbook",
+      "title": "CMS Student Handbook - Cupertino Middle School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.354Z",
+      "kind": "html",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

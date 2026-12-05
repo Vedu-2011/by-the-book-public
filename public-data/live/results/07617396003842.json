@@ -1,0 +1,59 @@
+{
+  "cds": "07617396003842",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07617396003842:7d857aab345e5031:recess-punishment:p5",
+      "cds": "07617396003842",
+      "docId": "7d857aab345e5031",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Litterbug club or walking the perimeter during recess ● In office monitoring or restricted access during recess",
+      "page": 5,
+      "sourceUrl": "https://docs.google.com/document/d/1G9IbnQVOwGcilcNdFWvkq5ZFHynustUDYw4cfZc6x6k/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:06.630Z",
+      "lastSeen": "2026-11-29T09:00:06.636Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Placed on behavior contract/alternate lunch or recess schedule",
+          "level": "possible"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "7d857aab345e5031:recess-punishment:5:In office monitoring or restrict",
+        "7d857aab345e5031:recess-punishment:5:Litterbug club or walking the pe",
+        "7d857aab345e5031:recess-punishment:5:Placed on behavior contract/alte"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "7d857aab345e5031",
+      "cds": "07617396003842",
+      "districtCds": "07617390000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1G9IbnQVOwGcilcNdFWvkq5ZFHynustUDYw4cfZc6x6k/edit",
+      "title": "LJE 2025-2026 Parent Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T22:01:09.306Z",
+      "kind": "gdoc",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "34674390123901",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4d5b8b043e54c965",
+      "cds": "34674390123901",
+      "districtCds": "34674390000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1yfK5YMgRh7aofKc6H8bNjeYsiLxD-uIIPpmruzcaglU/edit",
+      "title": "Student-Family Handbook_CCA_2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:28.734Z",
+      "kind": "gdoc",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "58727516056832",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ffef097aac2759a5",
+      "cds": null,
+      "districtCds": "58727510000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/188338fb-57ca-41b9-aebb-2ec7f6aafed7/Revised%20Handbook%202025-2026.pdf",
+      "title": "Wheatland School District Parent Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:35.315Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

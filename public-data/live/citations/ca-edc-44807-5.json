@@ -1,0 +1,43 @@
+{
+  "citationId": "ca-edc-44807-5",
+  "code": "edc",
+  "section": "44807.5",
+  "status": "repealed",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "5162114325a13bd5",
+      "familyId": "CA-school:32669690000000:32669693230083|legislative updates legislative 20updates 20",
+      "title": "Legislative Updates",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "32669693230083"
+      ],
+      "pages": [
+        5
+      ],
+      "quotes": [
+        {
+          "page": 5,
+          "quote": "Education Code section 44807.5"
+        }
+      ]
+    },
+    {
+      "handbookId": "a1fcf11bd76e3018",
+      "familyId": "CA-district:19734370000000:|general-handbook",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        62
+      ],
+      "quotes": [
+        {
+          "page": 62,
+          "quote": "EC § 44807.5"
+        }
+      ]
+    }
+  ]
+}

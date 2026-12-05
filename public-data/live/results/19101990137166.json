@@ -1,0 +1,36 @@
+{
+  "cds": "19101990137166",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "792dd7e98df8b411",
+      "cds": "19101990137166",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://www.soleilacademy.org/s/26-27-Student-and-Family-Handbook-ENG.pdf",
+      "title": "26-27 English Student and Family Handbook FV 6.27.26.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:43.102Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e02cf56f4d38cea8",
+      "cds": "19101990137166",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://www.soleilacademy.org/s/26-27-Student-Family-Handbook-SPA.pdf",
+      "title": "26-27 Parent Student Handbook- SPA.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:44.129Z",
+      "kind": "pdf",
+      "pages": 101,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

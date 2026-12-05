@@ -1,0 +1,52 @@
+{
+  "cds": "37682960102822",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37682960102822:86ad951cf54ef34e:recess-punishment:p19",
+      "cds": "37682960102822",
+      "docId": "86ad951cf54ef34e",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Loss of device for day ● Call home ● Letter of Apology and/or Recess Reflection ● Visit to the principal’s office",
+      "page": 19,
+      "sourceUrl": "https://docs.google.com/document/d/1ERB7309QCCh9LaFOzmkdYNzAa2oEPzXYoIeoYNg2dPc/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.029Z",
+      "lastSeen": "2026-11-29T09:00:25.029Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "86ad951cf54ef34e:recess-punishment:19:Loss of device for day ● Call ho"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "86ad951cf54ef34e",
+      "cds": "37682960102822",
+      "districtCds": "37682960000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ERB7309QCCh9LaFOzmkdYNzAa2oEPzXYoIeoYNg2dPc/edit",
+      "title": "SRES 2026-2027 Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:45.701Z",
+      "kind": "gdoc",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

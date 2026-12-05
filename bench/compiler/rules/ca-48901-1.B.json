@@ -1,0 +1,250 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "docs/law-audit/official/ca-edc-48901-1.md",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48901.1",
+    "read": "2026-11-29",
+    "lawHash": "1701a5714297799f9986e237ec84c07f5d8871ed7826955f867d3f531c434404",
+    "model": "claude-haiku-5-5",
+    "instructions": "B",
+    "promptHash": "42e12e217d094a98",
+    "rounds": 2
+  },
+  "newWords": [
+    {
+      "words": "Except as provided in Section 48910",
+      "need": "The conditions and pupil facts in Section 48910, which are not in this text, so the exception cannot be fully encoded; the unless entry is tested through a yes/no meaning question instead of concrete pupil facts."
+    }
+  ],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ca-48901-1",
+    "cardId": "draft",
+    "title": "Charter school pupil suspension and expulsion limits",
+    "state": "CA",
+    "lawFile": "docs/law-audit/official/ca-edc-48901-1.md",
+    "lawCite": "Education Code 48901.1",
+    "topic": "suspension and expulsion of charter school pupils",
+    "covered": {
+      "grades": [
+        0,
+        12
+      ],
+      "years": [
+        2024,
+        2099
+      ],
+      "words": [
+        "Notwithstanding Section 47610 or any other law, the following provisions apply to charter schools:"
+      ],
+      "unknownYears": [
+        2024,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "k5_suspend_defiance",
+        "action": "suspension",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          0,
+          5
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "shall not be suspended on the basis of having disrupted school activities or otherwise willfully defied the valid authority of supervisors, teachers, administrators, school officials, or other school personnel engaged in the performance of their duties"
+      },
+      {
+        "id": "expel_defiance",
+        "action": "expulsion_recommend",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          0,
+          12
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "those acts shall not constitute grounds for a pupil enrolled in a charter school in kindergarten or any of grades 1 to 12, inclusive, to be recommended for expulsion"
+      },
+      {
+        "id": "g6_8_suspend_defiance",
+        "action": "suspension",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          6,
+          8
+        ],
+        "years": [
+          2024,
+          2028
+        ],
+        "unless": [],
+        "words": "shall not be suspended on the basis of having disrupted school activities or otherwise willfully defied the valid authority of supervisors, teachers, administrators, school officials, or other school personnel engaged in the performance of their duties"
+      },
+      {
+        "id": "g9_12_suspend_defiance",
+        "action": "suspension",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          9,
+          12
+        ],
+        "years": [
+          2024,
+          2028
+        ],
+        "unless": [
+          {
+            "id": "sec48910_exception",
+            "when": [
+              {
+                "meaning": "sec48910_applies"
+              }
+            ],
+            "words": "Except as provided in Section 48910"
+          }
+        ],
+        "words": "shall not be suspended for any of the acts described in paragraph (1)"
+      },
+      {
+        "id": "disclose_no_suspend",
+        "action": "suspension",
+        "behaviors": [
+          "other"
+        ],
+        "grades": [
+          0,
+          12
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "shall not be suspended solely for that disclosure"
+      }
+    ],
+    "meanings": [
+      {
+        "id": "class_removal_is_suspension",
+        "question": "Does removing a pupil from one class (class_removal) count as a suspension under the ban?",
+        "words": "shall not be suspended on the basis of having disrupted school activities",
+        "action": {
+          "from": "class_removal",
+          "as": "suspension"
+        }
+      },
+      {
+        "id": "recess_loss_is_suspension",
+        "question": "Does losing recess (recess_lost) count as a suspension under the ban?",
+        "words": "shall not be suspended on the basis of having disrupted school activities",
+        "action": {
+          "from": "recess_lost",
+          "as": "suspension"
+        }
+      },
+      {
+        "id": "sec48910_applies",
+        "question": "Does the pupil's situation fall under the exception provided in Section 48910?",
+        "words": "Except as provided in Section 48910"
+      },
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "shall not be suspended on the basis of having disrupted school activities or otherwise willfully defied the valid authority of supervisors, teachers, administrators, school officials, or other school personnel engaged in the performance of their duties"
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "shall not be suspended on the basis of having disrupted school activities or otherwise willfully defied the valid authority of supervisors, teachers, administrators, school officials, or other school personnel engaged in the performance of their duties"
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "shall, within five business days, document the actions taken pursuant to subparagraph (A)",
+        "why": "Administrative documentation duty; it does not ban or excuse a consequence against the pupil."
+      },
+      {
+        "words": "The charter school administrator shall, by the end of the fifth business day, also inform the referring certificated or noncertificated employee, verbally or in writing, what actions were taken and, if none, the rationale used for not providing any appropriate or timely in-school interventions or supports.",
+        "why": "Reporting duty owed to staff; it does not restrict a consequence against the pupil."
+      }
+    ]
+  }
+}

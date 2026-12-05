@@ -1,0 +1,51 @@
+{
+  "cds": "54720096054167",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "54720096054167:ff60b293d5a3487e:recess-punishment:p11",
+      "cds": "54720096054167",
+      "docId": "ff60b293d5a3487e",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "teachers may require tardy students to make up any lost instructional time during recess or lunch periods",
+      "page": 11,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/d1cee30d-2c2c-4ce1-822b-d881e2ee4ec0/2024-2025-Student-Parent-Handbook-.docx.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.839Z",
+      "lastSeen": "2026-11-29T09:00:21.839Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ff60b293d5a3487e:recess-punishment:11:teachers may require tardy stude"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "ff60b293d5a3487e",
+      "cds": null,
+      "districtCds": "54720090000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/d1cee30d-2c2c-4ce1-822b-d881e2ee4ec0/2024-2025-Student-Parent-Handbook-.docx.pdf",
+      "title": "2024-2025 Student & Parent Handbook .docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:20:41.207Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

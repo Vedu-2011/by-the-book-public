@@ -1,0 +1,27 @@
+{
+  "id": "il:ef764b4ae3de8259:il-recess:p59:c7e50642ce",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "ef764b4ae3de8259",
+  "sourceUrl": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2026%2027%208_1_26.pdf",
+  "page": 59,
+  "quote": "After three lunch/recess referrals, a lunch/recess detention will be issued.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "060160900022005:ef764b4ae3de8259:il-recess:p59"
+  ],
+  "cds": [
+    "060160900022005"
+  ],
+  "linkUsed": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2026%2027%208_1_26.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

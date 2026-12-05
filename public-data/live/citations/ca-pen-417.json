@@ -1,0 +1,211 @@
+{
+  "citationId": "ca-pen-417",
+  "code": "pen",
+  "section": "417",
+  "status": "in_force",
+  "changeDate": "2011-04-04",
+  "handbooks": [
+    {
+      "handbookId": "b521b23a29900098",
+      "familyId": "CA-school:37684520000000:37684526040653|vista academy vusd span edit",
+      "title": "Vista Academy VUSD-School Handbook    Eng and Span",
+      "schoolYear": null,
+      "schoolCds": [
+        "37684526040653"
+      ],
+      "pages": [
+        59,
+        128
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "18bc43cd0d340fcf",
+      "familyId": "CA-school:19648810000000:19648816021505|general-handbook:handbook en 07 18 22",
+      "title": "2022-23 Parent Student Handbook - English",
+      "schoolYear": "2022-23",
+      "schoolCds": [
+        "19648816021505"
+      ],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "22c8db730aa09d13",
+      "familyId": "CA-school:19648810000000:19648816021505|general-handbook:manual para padres estudiantes pusd handbook sp 07 18 22",
+      "title": "2022-23 Manual para padres y estudiantes: en Español",
+      "schoolYear": "2022-23",
+      "schoolCds": [
+        "19648816021505"
+      ],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "26dc506462660d75",
+      "familyId": "CA-school:19648810000000:19648816021778|general-handbook:pusdparent pusdparent",
+      "title": "PUSDParentStudentHandbook.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "19648816021778"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "24fe5c4dd0296b9c",
+      "familyId": "CA-school:33672070000000:33672070101170|finaldraftcmihandbook25 26guardsman finaldraftcmihandbook25 26guardsman",
+      "title": "FinalDraftCMIHandbook25-26Guardsman.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672070101170"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "503a7f02001d9175",
+      "familyId": "CA-school:19734450000000:19734456014369|hlpusdhandbook hlpusdhandbook",
+      "title": "HLPUSDHandbook2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19734456014369"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bb36f40d5b3e3d4f",
+      "familyId": "CA-school:37684520000000:37684526108708|empresa elementary vusd edit",
+      "title": "Empresa Elementary VUSD 2025-26 School Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37684526108708"
+      ],
+      "pages": [
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dbe1a4fe17291ea1",
+      "familyId": "CA-school:33672070000000:33672070101170|cmihandbook25 26guardsmanspanish cmihandbook25 26guardsmanspanish",
+      "title": "CMIHandbook25-26GuardsmanSpanish.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672070101170"
+      ],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f9484c800127f0da",
+      "familyId": "CA-school:37684520000000:37684526110407|mission meadows elementary vusd update edit",
+      "title": "Mission Meadows Elementary VUSD 2025-26 School Handbook (Update)",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37684526110407"
+      ],
+      "pages": [
+        68
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0eb16fc6f23c2963",
+      "familyId": "CA-school:37684520000000:37684520100933|general-handbook:hannalei edit",
+      "title": "Student Handbook Hannalei 2026-2027 Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520100933"
+      ],
+      "pages": [
+        73
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "48029e95835b49c7",
+      "familyId": "CA-school:19734450000000:19734450122465+school:19734450000000:19734451933316+school:19734450000000:19734456014138+school:19734450000000:19734456014203+school:19734450000000:19734456014278+school:19734450000000:19734456014302+school:19734450000000:19734456022396|hlpusd handbook english hlpusd handbook english",
+      "title": "HLPUSD_Handbook_English_2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19734450122465",
+        "19734451933316",
+        "19734456014138",
+        "19734456014203",
+        "19734456014278",
+        "19734456014302",
+        "19734456022396"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4c172172ad081069",
+      "familyId": "CA-school:37684520000000:37684526110399|breeze hill edit",
+      "title": "BREEZE HILL School Handbook 2026-27 - English",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684526110399"
+      ],
+      "pages": [
+        63
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7395db4464eb6467",
+      "familyId": "CA-school:37684520000000:37684520105882|fho manual para padres estudiantes edit",
+      "title": "FHO-Manual para padres y estudiantes  2026-2027 SPANISH",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520105882"
+      ],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c8ed5f734336abfc",
+      "familyId": "CA-school:37684520000000:37684520100933|general-handbook:hannalei edit",
+      "title": "Student Handbook Hannalei 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520100933"
+      ],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cd80e8e30861f8a5",
+      "familyId": "CA-school:37684520000000:37684526107585|lake elementary vusd lakeelementaryvusd schoolhandbook",
+      "title": "LAKE Elementary VUSD 2026-27 School Handbook - ENGLISH",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684526107585"
+      ],
+      "pages": [
+        58
+      ],
+      "quotes": []
+    }
+  ]
+}

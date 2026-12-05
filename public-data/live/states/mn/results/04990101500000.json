@@ -1,0 +1,36 @@
+{
+  "cds": "04990101500000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ec06505dd9084d74",
+      "cds": null,
+      "districtCds": "04990100000000",
+      "scope": "district",
+      "url": "https://rst6-livesite.rschooltoday.com/sites/leroy.k12.mn.us/files/files/Private_User/ldrees/LeRoy-Ostrander%2026-27%20Student%20Handbook%20Elementary.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:00.624Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7cf2c3dd03d4c7af",
+      "cds": null,
+      "districtCds": "04990100000000",
+      "scope": "district",
+      "url": "https://rst6-livesite.rschooltoday.com/sites/leroy.k12.mn.us/files/files/Private_User/nbergan/2%2026-27%20MS-HS%20Parent%20Student%20handbook.pdf",
+      "title": "MS/HS Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:01.304Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

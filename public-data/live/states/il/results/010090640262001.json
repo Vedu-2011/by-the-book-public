@@ -1,0 +1,36 @@
+{
+  "cds": "010090640262001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fbecdf3dfbdb64b0",
+      "cds": null,
+      "districtCds": "01009064026",
+      "scope": "district",
+      "url": "https://www.virginia64.com/_files/ugd/f37efa_aaff4a90aa3e4094ae3a78e5752424ff.pdf",
+      "title": "2026-27 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:28.372Z",
+      "kind": "pdf",
+      "pages": 57,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8b2f24f282a7d5aa",
+      "cds": null,
+      "districtCds": "01009064026",
+      "scope": "district",
+      "url": "https://www.virginia64.com/_files/ugd/f37efa_fdaec5ce3dca465bb194f68f887c2b35.pdf",
+      "title": "26-27 XC Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:28.759Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

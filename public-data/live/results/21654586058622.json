@@ -1,0 +1,121 @@
+{
+  "cds": "21654586058622",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "21654586058622:8f9cbfc47db53066:defiance-suspension:p18",
+      "cds": "21654586058622",
+      "docId": "8f9cbfc47db53066",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Suspension (1-3);Re-Entry Meeting with Administrator upon return Disruption/Defiance ● Alternatives to Suspension ● Parent notification *No suspensions TK-8 for disruption/defiance",
+      "page": 18,
+      "sourceUrl": "https://docs.google.com/document/d/18WxNJc6blCaW89DdJ1BWL5aSuOl1m7j7DagkIXedqk0/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.130Z",
+      "lastSeen": "2026-11-29T09:00:03.135Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8f9cbfc47db53066:defiance-suspension:18:Suspension (1-3);Re-Entry Meetin"
+      ]
+    },
+    {
+      "id": "21654586058622:8f9cbfc47db53066:defiance-suspension:p19",
+      "cds": "21654586058622",
+      "docId": "8f9cbfc47db53066",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "SRPD Referral ● Suspension (1-3); Re-Entry Meeting with Administrator upon return Disruption/Defiance ● Alternatives to Suspension",
+      "page": 19,
+      "sourceUrl": "https://docs.google.com/document/d/18WxNJc6blCaW89DdJ1BWL5aSuOl1m7j7DagkIXedqk0/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.138Z",
+      "lastSeen": "2026-11-29T09:00:03.143Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8f9cbfc47db53066:defiance-suspension:19:Disruption/Defiance ● Alternativ",
+        "8f9cbfc47db53066:defiance-suspension:19:SRPD Referral ● Suspension (1-3)",
+        "8f9cbfc47db53066:defiance-suspension:19:Suspension (1-3); Re-Entry Meeti"
+      ]
+    },
+    {
+      "id": "21654586058622:8f9cbfc47db53066:defiance-suspension:p20",
+      "cds": "21654586058622",
+      "docId": "8f9cbfc47db53066",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Disruption/Defiance ● Alternatives to Suspension ● Parent meeting (NOTE: teacher suspension permissible under EC 48910) *No suspensions TK-8 for disruption/defiance",
+      "page": 20,
+      "sourceUrl": "https://docs.google.com/document/d/18WxNJc6blCaW89DdJ1BWL5aSuOl1m7j7DagkIXedqk0/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.147Z",
+      "lastSeen": "2026-11-29T09:00:03.167Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Parent meeting (NOTE: teacher suspension permissible under 48910) *No suspensions TK-8 for disruption/defiance",
+          "level": "possible",
+          "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8f9cbfc47db53066:defiance-suspension:20:Suspension (3-5) Disruption/Defi",
+        "8f9cbfc47db53066:defiance-suspension:20:Disruption/Defiance ● Alternativ",
+        "8f9cbfc47db53066:defiance-suspension:20:Parent meeting (NOTE: teacher su",
+        "8f9cbfc47db53066:defiance-suspension:20:(NOTE: teacher suspension permis",
+        "8f9cbfc47db53066:defiance-suspension:20:Suspension (5) Disruption/Defian",
+        "8f9cbfc47db53066:defiance-suspension:20:NOTE: teacher suspension permiss"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "8f9cbfc47db53066",
+      "cds": "21654586058622",
+      "districtCds": "21654580000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/18WxNJc6blCaW89DdJ1BWL5aSuOl1m7j7DagkIXedqk0/edit",
+      "title": "_Davidson Student and Parent Handbook-26-27 (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:03.416Z",
+      "kind": "gdoc",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

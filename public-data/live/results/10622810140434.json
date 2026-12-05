@@ -1,0 +1,36 @@
+{
+  "cds": "10622810140434",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cec053b92e88db7d",
+      "cds": null,
+      "districtCds": "10622810000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1g3LoR8jgu1E455kSFPVa3vQ_rUqBbHtvCL79q6dR1fE/edit",
+      "title": "*LIVE* LOA Handbook 2026-2027_Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:49.114Z",
+      "kind": "gdoc",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "5d00c7f982efd96d",
+      "cds": null,
+      "districtCds": "10622810000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1gsRwRGLw0rVxnE--Z3MY2u6wYhQ6TcqRnN00xUY-b30/edit",
+      "title": "*LIVE* LOA Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:49.223Z",
+      "kind": "gdoc",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

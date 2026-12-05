@@ -1,0 +1,22 @@
+{
+  "cds": "07380100100000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "73800ca4d01f0b72",
+      "cds": null,
+      "districtCds": "07380100000000",
+      "scope": "district",
+      "url": "https://www.isd738.org/requirednotifications",
+      "title": "Holdingford Public Schools - Annual Notifications",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:17.275Z",
+      "kind": "html",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

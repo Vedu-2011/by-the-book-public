@@ -1,0 +1,22 @@
+{
+  "cds": "08340179300000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b224ba5972c1b92d",
+      "cds": null,
+      "districtCds": "08340100000000",
+      "scope": "district",
+      "url": "https://www.stillwaterschools.org/our-district/policies/article/~board/district-handbook",
+      "title": "Suicide Prevention & Mental Health Support | article",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:42.376Z",
+      "kind": "html",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

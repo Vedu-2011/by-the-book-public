@@ -1,0 +1,36 @@
+{
+  "cds": "060161050022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d9f54990b7f5c2a4",
+      "cds": null,
+      "districtCds": "06016105002",
+      "scope": "district",
+      "url": "https://ccsd21.org/wp-content/uploads/2026/11/Parent-Guide-Special-Ed.pdf",
+      "title": "Parent Guide Update - Final-accessible-1.9.26.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:15.307Z",
+      "kind": "pdf",
+      "pages": 195,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "01da668170dab12b",
+      "cds": null,
+      "districtCds": "06016105002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1KuWG2mVo9mVffJa8L_XDZCStIlHF8DyOW--G7VlOPIA/edit",
+      "title": "D105 Student Handbook (updated 11/10/26)",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:38.506Z",
+      "kind": "gdoc",
+      "pages": 154,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

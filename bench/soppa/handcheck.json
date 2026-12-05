@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-05",
+  "foundSeed": 20261203,
+  "notFoundSeed": 20261202,
+  "method": "Seeded hand-check drawn from the original automated scan outcomes before manual overrides. Opened each sampled district page and, for found results, its district-specific list. Inaccessible pages are unverified.",
+  "found": [
+    { "id": 24, "held": true, "note": "The district student data privacy page links to the technology apps and websites page; the linked district list opened with product rows." },
+    { "id": 95, "held": true, "note": "The district page links to SOPPA compliance; the linked district list opened with product rows." },
+    { "id": 54, "held": true, "note": "The district page footer links to SOPPA; the linked district list opened with product rows." },
+    { "id": 75, "held": true, "note": "The district technology services page links to the SOPPA resource database; the linked district list opened with product rows." },
+    { "id": 62, "held": true, "note": "The district technology resources page links to SOPPA agreements; the linked district list opened with product rows." },
+    { "id": 82, "held": null, "note": "The district-specific list opened, but the district source page could not be opened in the manual browser check." },
+    { "id": 63, "held": true, "note": "The district technology page links to data privacy agreements; the linked district list opened." },
+    { "id": 42, "held": false, "note": "The linked page exposed a staff editor interface and did not confirm a public district SOPPA list." }
+  ],
+  "notFound": [
+    { "id": 33, "held": true, "note": "The checked student technology support page exposed no agreement or product list." },
+    { "id": 51, "held": true, "note": "The checked student privacy page exposed no agreement or product list." },
+    { "id": 19, "held": null, "note": "The district digital learning resources page was access-restricted in the manual browser check." },
+    { "id": 100, "held": true, "note": "The checked student privacy information page exposed no district product list." },
+    { "id": 55, "held": null, "note": "Only a general administration page could be checked; the relevant student privacy result could not be confirmed." },
+    { "id": 25, "held": null, "note": "The relevant district registration page could not be opened in the manual browser check." },
+    { "id": 76, "held": true, "note": "The checked SOPPA document page showed no readable agreement or product-list rows." },
+    { "id": 46, "held": true, "note": "The checked SOPPA student privacy page cited the law and linked a policy, but showed no product list." },
+    { "id": 66, "held": true, "note": "The checked student data privacy page exposed navigation but no product or agreement list." },
+    { "id": 96, "held": true, "note": "The checked district quick-links page exposed no product or agreement list." }
+  ],
+  "totals": {
+    "foundConfirmed": 6,
+    "foundUnverified": 1,
+    "notFoundConfirmed": 7,
+    "notFoundUnverified": 3,
+    "falseFound": 1,
+    "falseNotFound": 0
+  },
+  "additionalManualFindings": [
+    { "id": 1, "result": "found", "note": "Manual follow-up found a direct district technology app and website directory after the automated scan missed it; only its first 10 visible entries were parsed." },
+    { "id": 16, "result": "found", "note": "Manual follow-up found the district's direct data privacy agreement list after the automated scan missed it." },
+    { "id": 65, "result": "found", "note": "Manual follow-up found the district's direct approved online resources list after the automated scan missed it." },
+    { "id": 86, "result": "found", "note": "Manual follow-up found the district's direct SOPPA database list after the automated scan missed it." },
+    { "id": 87, "result": "found", "note": "Manual follow-up found a cross-subdomain privacy agreement list after the automated scan missed it." },
+    { "id": 99, "result": "found", "note": "Manual follow-up found the district's direct approved software list after the automated scan missed it." }
+  ]
+}

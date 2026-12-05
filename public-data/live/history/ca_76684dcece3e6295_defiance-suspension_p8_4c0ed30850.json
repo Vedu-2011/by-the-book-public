@@ -1,0 +1,27 @@
+{
+  "id": "ca:76684dcece3e6295:defiance-suspension:p8:4c0ed30850",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "76684dcece3e6295",
+  "sourceUrl": "https://catapultfilemanager-prod.s3.us-west-2.amazonaws.com/11394a49-636d-49dd-b9b1-28390a2c5989/MV_2025-26%20Handbook_Final_2025.07.09.pdf",
+  "page": 8,
+  "quote": "when their behavior significantly disrupts the learning of other students, suspension may be considered",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "04100416069256:76684dcece3e6295:defiance-suspension:p8"
+  ],
+  "cds": [
+    "04100416069256"
+  ],
+  "linkUsed": "https://catapultfilemanager-prod.s3.us-west-2.amazonaws.com/11394a49-636d-49dd-b9b1-28390a2c5989/MV_2025-26%20Handbook_Final_2025.07.09.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

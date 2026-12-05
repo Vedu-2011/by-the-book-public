@@ -1,0 +1,22 @@
+{
+  "cds": "29090103000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8d558e03c46c9260",
+      "cds": "29090103000000",
+      "districtCds": "29090100000000",
+      "scope": "school",
+      "url": "https://parkview.rrps.org/wp-content/uploads/sites/4/2026/08/RR-elementary-handbook-26-27-1.pdf",
+      "title": "RR elementary handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:26.458Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

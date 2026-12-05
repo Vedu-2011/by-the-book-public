@@ -1,0 +1,22 @@
+{
+  "cds": "30666216029938",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fdcbe42c42a5e898",
+      "cds": "30666216029938",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1Zc1YHTbPxBdBXP-16D9iaJzVzhypjcox/edit",
+      "title": "Serrano_Elementary_Student_Parent_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:53.685Z",
+      "kind": "gdoc",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

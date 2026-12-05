@@ -1,0 +1,22 @@
+{
+  "cds": "31750850117879",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fa834f96b9989848",
+      "cds": "31750850117879",
+      "districtCds": "31750850000000",
+      "scope": "school",
+      "url": "https://www.mmcharter.org/_files/ugd/4b8266_4a8bdd27b70344bca0c19f3e45664de7.pdf",
+      "title": "MMCA discipline policy_rev10.30.09.doc.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:37.266Z",
+      "kind": "pdf",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

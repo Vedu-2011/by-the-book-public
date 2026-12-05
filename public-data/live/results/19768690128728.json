@@ -1,0 +1,22 @@
+{
+  "cds": "19768690128728",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "412a5127538de6a1",
+      "cds": "19768690128728",
+      "districtCds": "19768690000000",
+      "scope": "school",
+      "url": "https://www.davincischools.org/wp-content/uploads/2026/07/Da-Vinci-Annual-Notifications-2026-2027_final.pdf",
+      "title": "Finalized Da Vinci Annual Notifications 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:03.878Z",
+      "kind": "pdf",
+      "pages": 110,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

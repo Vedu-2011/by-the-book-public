@@ -1,0 +1,116 @@
+{
+  "citationId": "ca-edc-56040",
+  "code": "edc",
+  "section": "56040",
+  "status": "in_force",
+  "changeDate": "2008-01-01",
+  "handbooks": [
+    {
+      "handbookId": "64d7064296217efb",
+      "familyId": "CA-district:10752340000000:|general-handbook:gpusd gpusd",
+      "title": "2019-2020-GPUSD-Student-Parent-Handbook-English-1.pdf",
+      "schoolYear": "2019-20",
+      "schoolCds": [],
+      "pages": [
+        42
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d652a6681dafec5c",
+      "familyId": "CA-district:20651770000000:|general-handbook",
+      "title": "2024-25studenthandbookspanish.docx",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "777ac734085ddfaf",
+      "familyId": "CA-district:39103970000000:|general-handbook:dca opens in new window tab 25 26student",
+      "title": "DCA Student Handbook - English (opens in new window/tab)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "88f6c7f95c5598dd",
+      "familyId": "CA-district:09619030000000:|annual notification rights lake tahoe unified annual notification parentsstudents rights",
+      "title": "Annual Notification of Parents'/Students' Rights - Lake Tahoe Unified School District",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b9e14bac58703f79",
+      "familyId": "CA-district:24657710000000:+school:24657710000000:24657710112615+school:24657710000000:24657710131664+school:24657710000000:24657716025597+school:24657710000000:24657716025605+school:24657710000000:24657716025613+school:24657710000000:24657716025647+school:24657710000000:24657716025662+school:24657710000000:24657716025670+school:24657710000000:24657716025688+school:24657710000000:24657716025696+school:24657710000000:24657716105647+school:24657710000000:24657716107908+school:24657710000000:24657716112288+school:24657710000000:24657716115729|general-handbook:26 27mcsdparent student compressed 26 27mcsdparent student compressed",
+      "title": "26-27MCSDParent_StudentHandbook-Compressed.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "24657710112615",
+        "24657710131664",
+        "24657716025597",
+        "24657716025605",
+        "24657716025613",
+        "24657716025647",
+        "24657716025662",
+        "24657716025670",
+        "24657716025688",
+        "24657716025696",
+        "24657716105647",
+        "24657716107908",
+        "24657716112288",
+        "24657716115729"
+      ],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c0c47c4636e89029",
+      "familyId": "CA-district:37683530000000:|general-handbook:00 00",
+      "title": "00 - Family Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c37043ba6fc2368a",
+      "familyId": "CA-district:37683530000000:|general-handbook:00 00",
+      "title": "00 - Family Handbook 2026-27- Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        53
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ebfdee02d32f3366",
+      "familyId": "CA-school:54105460000000:54105460124057|general-handbook:edit",
+      "title": "26-27 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "54105460124057"
+      ],
+      "pages": [
+        4,
+        68,
+        69
+      ],
+      "quotes": []
+    }
+  ]
+}

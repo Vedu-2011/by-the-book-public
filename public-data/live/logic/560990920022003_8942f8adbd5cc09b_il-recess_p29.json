@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "findingId": "560990920022003:8942f8adbd5cc09b:il-recess:p29",
+  "findingIds": [
+    "560990920022003:8942f8adbd5cc09b:il-recess:p29",
+    "560990920022004:8942f8adbd5cc09b:il-recess:p29",
+    "560990920022005:8942f8adbd5cc09b:il-recess:p29"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "8942f8adbd5cc09b",
+    "title": "Parent Student Handbook - Will County School District 92",
+    "url": "https://www.d92.org/parents/parent-student-handbook",
+    "fileHash": "2a34fdf37bb02e0914bcfa6ec2a5f8890f7af41edda3c6d307896244b65eae45",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/states/il/text/8942f8adbd5cc09b.jsonl"
+  },
+  "page": 29,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "ffcca5ca7b29"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Lunch detention Recess detention Parent contact",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Repeated verbal reminders to group and/or individuals Specific table assignments Lunch detention Recess detention Parent contact Office intervention",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "DISCIPLINE TERMS Detention - the length, time and location will be determined by each school.",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Lunch detention Recess detention Parent contact",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "passages": [
+      {
+        "page": 6,
+        "start": 525,
+        "end": 1425,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001967,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Lunch detention Recess detention Parent contact"
+          ],
+          "force": [
+            "Repeated verbal reminders to group and/or individuals Specific table assignments Lunch detention Recess detention Parent contact Office intervention"
+          ],
+          "reason": [
+            "DISCIPLINE TERMS Detention - the length, time and location will be determined by each school."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "fcd16358f7963b86f1af008ea0008e2799a0241e3558900c88d7d3ce93274c3c",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 6,
+    "conflictCases": 6
+  },
+  "checkerOutputHash": "5cb9d8e777e2b8606be2916255f730af8dfc550206f6ba372e815b8ed8ed72ba",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:04.861Z"
+}

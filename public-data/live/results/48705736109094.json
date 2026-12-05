@@ -1,0 +1,50 @@
+{
+  "cds": "48705736109094",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bcade437f109cd75",
+      "cds": null,
+      "districtCds": "48705730000000",
+      "scope": "district",
+      "url": "https://www.vacavilleusd.org/UserFiles/Servers/Server_70116628/File/2025-2026%20Annual%20Notification-%20English%20REV%201.3.25.pdf",
+      "title": "Annual Notice to Parent(s)/Guardian(s) (English)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:31.246Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1f5f9c0dcce70468",
+      "cds": null,
+      "districtCds": "48705730000000",
+      "scope": "district",
+      "url": "https://www.vacavilleusd.org/UserFiles/Servers/Server_70116628/File/2025-2026%20Annual%20Notification-%20Spanish%201.3.25.pdf",
+      "title": "Annual Notice to Parent(s)/Guardian(s) (Spanish)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:31.551Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "db8a17b692182772",
+      "cds": null,
+      "districtCds": "48705730000000",
+      "scope": "district",
+      "url": "https://www.vacavilleusd.org/UserFiles/Servers/Server_70116628/File/2026-2027%20Annual%20Notification-%20English%20REV%208.13.26.pdf",
+      "title": "2026-2027 Annual Notification- English REV 8.13.26",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:32.637Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

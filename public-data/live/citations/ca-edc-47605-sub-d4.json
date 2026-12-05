@@ -1,0 +1,86 @@
+{
+  "citationId": "ca-edc-47605-sub-d4",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "0b073cc0267283e0",
+      "familyId": "CA-school:23656150000000:23656150140814|general-handbook:sva parent sva parent handbook23 24",
+      "title": "SVA_ParentHandbook.docx",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "23656150140814"
+      ],
+      "pages": [
+        89,
+        90
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c00cfee1d203f01f",
+      "familyId": "CA-school:56105610000000:56105610121756|general-handbook:copy",
+      "title": "Student and Family Handbook 2024-2025",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "56105610121756"
+      ],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "412a5127538de6a1",
+      "familyId": "CA-school:19768690000000:19768690128728|finalized da vinci annual notifications da vinci annual notifications final",
+      "title": "Finalized Da Vinci Annual Notifications 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19768690128728"
+      ],
+      "pages": [
+        13,
+        103
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5aeff4e6a0f19cb7",
+      "familyId": "CA-district:56725460000000:|general-handbook",
+      "title": "English-2026-2027-Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e1c6c0d103089dd3",
+      "familyId": "CA-district:19101990000000:|annual notifications 26 edit",
+      "title": "2026-2027 Annual Notifications Final 5.1.26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        36,
+        163
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ebfdee02d32f3366",
+      "familyId": "CA-school:54105460000000:54105460124057|general-handbook:edit",
+      "title": "26-27 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "54105460124057"
+      ],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    }
+  ]
+}

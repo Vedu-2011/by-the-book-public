@@ -1,0 +1,101 @@
+{
+  "cds": "06615986057152",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "06615986057152:17e93a1a99fe2c63:defiance-suspension:p14",
+      "cds": "06615986057152",
+      "docId": "17e93a1a99fe2c63",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "If this becomes a chronic behavior, it will be regarded as defiance and result in In -School Suspension or Out-of-School Suspension.",
+      "page": 14,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/ff53e349-2ad1-4f24-a77e-edb818710477/Student%20Handbook%20English%202026.27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:12.332Z",
+      "lastSeen": "2026-11-29T09:00:12.335Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Repeated violations will be considered defiance and may result in disciplinary action, including In-School Suspension (ISS) or Out-of-School Suspension (OSS).",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "17e93a1a99fe2c63:defiance-suspension:14:If this becomes a chronic behavi",
+        "17e93a1a99fe2c63:defiance-suspension:14:Repeated violations will be cons"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "06615986057152:17e93a1a99fe2c63:recess-punishment:p17",
+      "cds": "06615986057152",
+      "docId": "17e93a1a99fe2c63",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Parent notification Recess restrictions/modifications Administrator/Student conference Counselor/Student conference",
+      "page": 17,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/ff53e349-2ad1-4f24-a77e-edb818710477/Student%20Handbook%20English%202026.27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:12.339Z",
+      "lastSeen": "2026-11-29T09:00:12.341Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "17e93a1a99fe2c63:recess-punishment:17:Parent notification Recess restr"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "19ec556ef8435a04",
+      "cds": "06615986057152",
+      "districtCds": "06615980000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/f08589d5-3bf1-4ea9-aedd-b5b5ee9c61d3/EMS%20Student%20Handbook%20Spanish%202026.27.pdf",
+      "title": "EMS Student Handbook Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:19.416Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "17e93a1a99fe2c63",
+      "cds": "06615986057152",
+      "districtCds": "06615980000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ff53e349-2ad1-4f24-a77e-edb818710477/Student%20Handbook%20English%202026.27.pdf",
+      "title": "EMS Student Handbook English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:19.627Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

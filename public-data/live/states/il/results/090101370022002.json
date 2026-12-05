@@ -1,0 +1,66 @@
+{
+  "cds": "090101370022002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "090101370022002:e8e93930035f0af8:il-recess:p24",
+      "cds": "090101370022002",
+      "docId": "e8e93930035f0af8",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "The following is a list of potential disciplinary measures: Lunch (K-8) or Recess (K-5) Restriction",
+      "page": 24,
+      "sourceUrl": "https://docs.google.com/document/d/1DHAQT_M0TBHXekOJ9fNjyvlQncDaZ1MUzR6A3ixjN2c/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.647Z",
+      "lastSeen": "2026-11-29T09:00:35.647Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e8e93930035f0af8:il-recess:24:The following is a list of poten"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "e8e93930035f0af8",
+      "cds": null,
+      "districtCds": "09010137002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1DHAQT_M0TBHXekOJ9fNjyvlQncDaZ1MUzR6A3ixjN2c/edit",
+      "title": "2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:39.246Z",
+      "kind": "gdoc",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "14ae40bd47b93ca9",
+      "cds": null,
+      "districtCds": "09010137002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1gY5R7Q2jHPxCRoNAA6F3Irg31tKaJK6CloRsYstMPys/edit",
+      "title": "Spanish copy of 2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:39.766Z",
+      "kind": "gdoc",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,51 @@
+{
+  "cds": "050160350021001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "050160350021001:02f948fb5195fc21:il-recess:p15",
+      "cds": "050160350021001",
+      "docId": "02f948fb5195fc21",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Incomplete, late or missed homework may require a student to work before or after school, or during recess.",
+      "page": 15,
+      "sourceUrl": "https://docs.google.com/document/d/1MbGTvn6eIuaOcuF44CK2W_4Q_OuyK-fCq2b357C_-ZY/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:38.122Z",
+      "lastSeen": "2026-11-29T09:00:38.122Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "02f948fb5195fc21:il-recess:15:Incomplete, late or missed homew"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "02f948fb5195fc21",
+      "cds": null,
+      "districtCds": "05016035002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1MbGTvn6eIuaOcuF44CK2W_4Q_OuyK-fCq2b357C_-ZY/edit",
+      "title": "Parent-Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:56.266Z",
+      "kind": "gdoc",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

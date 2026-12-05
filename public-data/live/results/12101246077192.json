@@ -1,0 +1,36 @@
+{
+  "cds": "12101246077192",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e4b5fee78d738144",
+      "cds": null,
+      "districtCds": "12101240000000",
+      "scope": "district",
+      "url": "https://hcoe.org/wp-content/uploads/2026-2027-Annual-Parent-Notice-English.pdf",
+      "title": "Annual Notices - English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:11.798Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8ae08d3ea8acf4f3",
+      "cds": null,
+      "districtCds": "12101240000000",
+      "scope": "district",
+      "url": "https://hcoe.org/wp-content/uploads/2026-2027-Annual-Parent-Notice-Spanish.pdf",
+      "title": "Annual Notices - Español",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:12.329Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

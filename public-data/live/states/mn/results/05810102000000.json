@@ -1,0 +1,22 @@
+{
+  "cds": "05810102000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1e94a32a48f6a7fc",
+      "cds": null,
+      "districtCds": "05810100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/files/t_file_download/v1763393543/edgertonpubliccom/tph7qqlfhc9yk4vsywac/2025-26EdgertonPublicSchoolDistrictHandbookMSBA.docx",
+      "title": "2025-26EdgertonPublicSchoolDistrictHandbookMSBA.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:38:24.777Z",
+      "kind": "docx",
+      "pages": 94,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

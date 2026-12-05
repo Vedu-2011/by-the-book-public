@@ -1,0 +1,22 @@
+{
+  "cds": "08618206005425",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "db76ff625cb8fa79",
+      "cds": "08618206005425",
+      "districtCds": "08618200000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ts5Z4ze_U6g-OBoVod6TFR6kaDt-00PGs_qs8IwW-rg/edit",
+      "title": "Mountain Student Handbook 20-21",
+      "schoolYear": "2020-21",
+      "fetchedAt": "2026-11-26T03:20:42.142Z",
+      "kind": "gdoc",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

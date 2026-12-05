@@ -1,0 +1,22 @@
+{
+  "cds": "05000103000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d597754d2a9999e9",
+      "cds": null,
+      "districtCds": "05000100000000",
+      "scope": "district",
+      "url": "https://rst6-livesite.rschooltoday.com/sites/isd500.k12.mn.us/files/files/Private_User/cmaschka/2026-2027%20Elementary%20Handbook%20Final%20reading.pdf",
+      "title": "Elem",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:55.122Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

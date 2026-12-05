@@ -1,0 +1,22 @@
+{
+  "cds": "01751016066500",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2ef4e012033d4095",
+      "cds": "01751016066500",
+      "districtCds": "01751010000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1A0qWv2mBEaj4UkUJANDAHWaE_8zlWDsugtObh_YozFI/edit",
+      "title": "For Community: 26-27 Harvest Park PBIS Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:01:22.979Z",
+      "kind": "gdoc",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,48 @@
+{
+  "citationId": "ca-pen-244-5",
+  "code": "pen",
+  "section": "244.5",
+  "status": "in_force",
+  "changeDate": "2011-04-04",
+  "handbooks": [
+    {
+      "handbookId": "24fe5c4dd0296b9c",
+      "familyId": "CA-school:33672070000000:33672070101170|finaldraftcmihandbook25 26guardsman finaldraftcmihandbook25 26guardsman",
+      "title": "FinalDraftCMIHandbook25-26Guardsman.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672070101170"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7e1f8fac9cd69838",
+      "familyId": "CA-school:33672150000000:33672150131359|general-handbook:25 26rusdannualnotification final7 15 25sp",
+      "title": "pARENT hANDBOOK - sPANISH",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672150131359"
+      ],
+      "pages": [
+        75
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dbe1a4fe17291ea1",
+      "familyId": "CA-school:33672070000000:33672070101170|cmihandbook25 26guardsmanspanish cmihandbook25 26guardsmanspanish",
+      "title": "CMIHandbook25-26GuardsmanSpanish.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672070101170"
+      ],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "56099365U262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4fe676cb38bd1cef",
+      "cds": null,
+      "districtCds": "56099365U26",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1PluOy2L-vmffaNlXgJeFH4w50fGuv7yV4LOs5ynrVyg/edit",
+      "title": "26/27 SPANISH VVSD STUDENT HANDBOOK 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:31.353Z",
+      "kind": "gdoc",
+      "pages": 113,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "ae8bb4d04be89507",
+      "cds": null,
+      "districtCds": "56099365U26",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1snbGg77WDezd7rC1gc3yga0ItxqIiQjmfeUFp7KglA0/edit",
+      "title": "VVSD STUDENT HANDBOOK 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:32.052Z",
+      "kind": "gdoc",
+      "pages": 96,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

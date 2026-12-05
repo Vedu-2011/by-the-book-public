@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-gov-11356",
+  "code": "gov",
+  "section": "11356",
+  "status": "in_force",
+  "changeDate": "2001-01-01",
+  "handbooks": [
+    {
+      "handbookId": "9672d1c08f0bca52",
+      "familyId": "CA-district:44697570000000:|general-handbook:edit",
+      "title": "Parent Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    }
+  ]
+}

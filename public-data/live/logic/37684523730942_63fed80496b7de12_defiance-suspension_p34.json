@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37684523730942:63fed80496b7de12:defiance-suspension:p34",
+  "findingIds": [
+    "37684523730942:63fed80496b7de12:defiance-suspension:p34"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "63fed80496b7de12",
+    "title": "26/27 GPPA Handbook BOD approved 5/11/26",
+    "url": "https://resources.finalsite.net/images/v1784920714/guajomenet/bt47yqrdqrzfxiit8aob/26-27GPPAStudentParentHandbook.pdf",
+    "fileHash": "4b4c6742b6587ccaa571af1671e4e249e5ed5bed74736fe092d6df0586eebc67",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/63fed80496b7de12.jsonl"
+  },
+  "page": 34,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "87aa8b57fe50"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "Same Suspension Defiance Warning Seat reassignment",
+      "page": 34,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Same Suspension Defiance Warning Seat reassignment In-class time out",
+      "page": 34,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Suspension Defiance Warning Seat reassignment",
+      "page": 34,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "class_removal",
+      "words": "Temporary removal from classroom Administrator or designee conference",
+      "page": 34,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Temporary removal from classroom Administrator or designee conference",
+      "page": 34,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Students may be suspended or expelled for any of the following acts when it is determined the student:",
+      "page": 35,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "as_law_allows",
+      "words": "GPA will follow the IDEA, Section 504, and all applicable federal and state laws when imposing any form of discipline on a student identified as an individual with disabilities",
+      "page": 40,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "lawWordsKeepIt",
+      "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "Same Suspension Defiance Warning Seat reassignment",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3.",
+      "This case takes \"yes\" on an open question: whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82
+    ],
+    "passages": [
+      {
+        "page": 35,
+        "start": 703,
+        "end": 1603,
+        "why": "unless"
+      },
+      {
+        "page": 37,
+        "start": 352,
+        "end": 1252,
+        "why": "unless"
+      },
+      {
+        "page": 39,
+        "start": 1601,
+        "end": 2501,
+        "why": "unless"
+      },
+      {
+        "page": 40,
+        "start": 51,
+        "end": 951,
+        "why": "except"
+      },
+      {
+        "page": 44,
+        "start": 154,
+        "end": 1054,
+        "why": "in accordance with"
+      },
+      {
+        "page": 45,
+        "start": 1650,
+        "end": 2550,
+        "why": "unless"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "Students may be suspended or expelled for any of the following acts when it is determined the student:",
+        "page": 35
+      },
+      {
+        "slot": "condition",
+        "value": "as_law_allows",
+        "words": "GPA will follow the IDEA, Section 504, and all applicable federal and state laws when imposing any form of discipline on a student identified as an individual with disabilities",
+        "page": 40
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "possible",
+    "costUsd": 0.0008457,
+    "note": "Saved answer reused. 2 fact(s) returned; 2 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other",
+          "as_law_allows"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Same Suspension Defiance Warning Seat reassignment"
+          ],
+          "force": [
+            "Same Suspension Defiance Warning Seat reassignment In-class time out"
+          ],
+          "reason": [
+            "Suspension Defiance Warning Seat reassignment"
+          ],
+          "condition": [
+            "Students may be suspended or expelled for any of the following acts when it is determined the student:",
+            "GPA will follow the IDEA, Section 504, and all applicable federal and state laws when imposing any form of discipline on a student identified as an individual with disabilities"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "class_removal"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Temporary removal from classroom Administrator or designee conference"
+          ],
+          "force": [
+            "Temporary removal from classroom Administrator or designee conference"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "28bd6b1d301a0b37a66028ce1f5464d56ceb781fa12c026ef620c7f72d935c8c",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "lawWordsKeepIt"
+    ],
+    "cases": 2,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "2379b4053c6678d27fec5114a7025b925eeeefbe5906999ef1a5f30ac0745325",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:40.868Z"
+}

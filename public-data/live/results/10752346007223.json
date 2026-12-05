@@ -1,0 +1,36 @@
+{
+  "cds": "10752346007223",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "64d7064296217efb",
+      "cds": null,
+      "districtCds": "10752340000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1655146673/gpusdorg/ipkzgqi0uecl4gks55ht/2019-2020-GPUSD-Student-Parent-Handbook-English-1.pdf",
+      "title": "2019-2020-GPUSD-Student-Parent-Handbook-English-1.pdf",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:17:57.994Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f1a7ff8ba715fe9c",
+      "cds": null,
+      "districtCds": "10752340000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1655146685/gpusdorg/qihkfroqqnfyiu33m60w/2019-2020-GPUSD-Student-Parent-Handbook-En-Espanol-1.pdf",
+      "title": "2019-2020-GPUSD-Student-Parent-Handbook-En-Espanol-1.pdf",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:17:58.180Z",
+      "kind": "pdf",
+      "pages": 76,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

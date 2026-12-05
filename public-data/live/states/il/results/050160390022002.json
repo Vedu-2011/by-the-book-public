@@ -1,0 +1,22 @@
+{
+  "cds": "050160390022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fcf711013e8ce114",
+      "cds": null,
+      "districtCds": "05016039002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1Zoz7YTKjId1eLvtWI3ykiOXff0m3Bh_dlwF-fxQQMn4/edit",
+      "title": "District 39 Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:50.580Z",
+      "kind": "gdoc",
+      "pages": 83,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

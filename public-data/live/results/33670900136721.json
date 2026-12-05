@@ -1,0 +1,22 @@
+{
+  "cds": "33670900136721",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ad124801e20c7208",
+      "cds": "33670900136721",
+      "districtCds": "33670900000000",
+      "scope": "school",
+      "url": "https://jurupausd.org/schools/DelSolAcademy/Documents/Parent-Student%20Handbook%202025-2026%20Del%20Sol%20English_Spanish.pdf",
+      "title": "Parent-Student Handbook 2025-2026 Del Sol English_Spanish .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:28.548Z",
+      "kind": "pdf",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

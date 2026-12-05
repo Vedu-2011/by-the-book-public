@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039770",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "269cd6cbaf6cac35",
+      "cds": "37683386039770",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1Gqu0tJoD75Hx_TBnuO8Xk7-mzqq1MCC4/edit",
+      "title": "Parent Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:52.216Z",
+      "kind": "gdoc",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

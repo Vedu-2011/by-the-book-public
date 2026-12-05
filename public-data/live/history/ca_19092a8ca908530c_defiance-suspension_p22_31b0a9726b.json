@@ -1,0 +1,27 @@
+{
+  "id": "ca:19092a8ca908530c:defiance-suspension:p22:31b0a9726b",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "19092a8ca908530c",
+  "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/3cb8644c-baae-4c92-97a4-558ec609f640/RHD%202025-2026%20Handbook.docx%20-1.pdf",
+  "page": 22,
+  "quote": "3. Defiance to staff, Disruption of Learning Environment Parent contact/conference, Restorative meeting Parent visitation, possible removal from class, in-school Suspension, Expulsion",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "27661346026496:19092a8ca908530c:defiance-suspension:p22"
+  ],
+  "cds": [
+    "27661346026496"
+  ],
+  "linkUsed": "https://d16k74nzx9emoe.cloudfront.net/3cb8644c-baae-4c92-97a4-558ec609f640/RHD%202025-2026%20Handbook.docx%20-1.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

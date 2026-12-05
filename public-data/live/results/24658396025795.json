@@ -1,0 +1,64 @@
+{
+  "cds": "24658396025795",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "24658396025795:4f2b7a419eaef10e:recess-punishment:p10",
+      "cds": "24658396025795",
+      "docId": "4f2b7a419eaef10e",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "2. Restricted recess and/or lunch play time privileges. 3. Parent contact and after school detention for repeated violations.",
+      "page": 10,
+      "sourceUrl": "https://snelling.k12.ca.us/wp-content/uploads/2020/02/handbook2019..pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:28.843Z",
+      "lastSeen": "2026-11-29T09:00:28.843Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4f2b7a419eaef10e:recess-punishment:10:2. Restricted recess and/or lunc"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "91ae60aa14082610",
+      "cds": null,
+      "districtCds": "24658390000000",
+      "scope": "district",
+      "url": "https://snelling.k12.ca.us/wp-content/uploads/2020/02/Handbook-spanish-2019.pdf",
+      "title": "TABLA DE MATERIAS",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:41.278Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "4f2b7a419eaef10e",
+      "cds": null,
+      "districtCds": "24658390000000",
+      "scope": "district",
+      "url": "https://snelling.k12.ca.us/wp-content/uploads/2020/02/handbook2019..pdf",
+      "title": "English",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:41.733Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

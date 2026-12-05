@@ -1,0 +1,36 @@
+{
+  "cds": "19650946023493",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "be7f71344001f53a",
+      "cds": null,
+      "districtCds": "19650940000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784667033/vbtz7pmtdvaw6stah8g5/Parent_Student_Handbook_2026-27_-English_7-20-26.pdf",
+      "title": "Parent & Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:23.768Z",
+      "kind": "pdf",
+      "pages": 61,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3922a9cdd3f53126",
+      "cds": null,
+      "districtCds": "19650940000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1791926856/kaart1pl4wg36xttsubc/Revised_Parent_Student_Handbook_-_SPANISH_07_07_2026_2.pdf",
+      "title": "Revised_Parent_Student_Handbook_-_SPANISH_07_07_2026_2.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:27:25.169Z",
+      "kind": "pdf",
+      "pages": 62,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

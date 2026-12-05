@@ -1,0 +1,22 @@
+{
+  "cds": "09619780108258",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d356d0e6b74d6d8f",
+      "cds": "09619780108258",
+      "districtCds": "09619780000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/24c4a1ab-3199-44f7-9255-2b647977a9b3/LV%2025-26%20Parent%20Handbook.pdf",
+      "title": "LV 25-26 Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:49.939Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

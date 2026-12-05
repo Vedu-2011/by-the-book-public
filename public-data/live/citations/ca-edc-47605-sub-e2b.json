@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-47605-sub-e2b",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "0b073cc0267283e0",
+      "familyId": "CA-school:23656150000000:23656150140814|general-handbook:sva parent sva parent handbook23 24",
+      "title": "SVA_ParentHandbook.docx",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "23656150140814"
+      ],
+      "pages": [
+        85
+      ],
+      "quotes": []
+    }
+  ]
+}

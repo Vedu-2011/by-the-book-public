@@ -1,0 +1,29 @@
+{
+  "id": "il:77f847d73707b408:il-recess:p27:d7ace82029",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "77f847d73707b408",
+  "sourceUrl": "https://hges.dunlapcusd.net/UserFiles/Servers/Server_2742130/File/About/Handbook/2022-2023StudentHandbookElementary-FINAL.pdf",
+  "page": 27,
+  "quote": "Lunch/Recess/After School Detention Lunch detentions may be assigned by the teachers or the Administration.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "480723230262003:77f847d73707b408:il-recess:p27",
+    "480723230262006:77f847d73707b408:il-recess:p27"
+  ],
+  "cds": [
+    "480723230262003",
+    "480723230262006"
+  ],
+  "linkUsed": "https://hges.dunlapcusd.net/UserFiles/Servers/Server_2742130/File/About/Handbook/2022-2023StudentHandbookElementary-FINAL.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

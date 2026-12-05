@@ -1,0 +1,56 @@
+{
+  "citationId": "ca-gov-54953-2",
+  "code": "gov",
+  "section": "54953.2",
+  "status": "in_force",
+  "changeDate": "2003-01-01",
+  "handbooks": [
+    {
+      "handbookId": "5636dd998e9409f4",
+      "familyId": "CA-district:31668030000000:|annual rights notification dry creek joint elementary annual rights notification",
+      "title": "Annual Parent Rights Notification & District Handbook - Dry Creek Joint Elementary School District",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4d97ec1d4bedf25c",
+      "familyId": "CA-district:34673140000000:|general-handbook",
+      "title": "2025-26 Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        95
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "27115357f5613930",
+      "familyId": "CA-district:34673140000000:+school:34673140000000:34673140135392+school:34673140000000:34673140135400|2026-27 district handbook",
+      "title": "2026-27 District Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34673140135392",
+        "34673140135400"
+      ],
+      "pages": [
+        97
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c2ef4ed254c48622",
+      "familyId": "CA-district:31668030000000:|districthandbook6526 districthandbook6526",
+      "title": "2026-2027DistrictHandbook6526.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        42
+      ],
+      "quotes": []
+    }
+  ]
+}

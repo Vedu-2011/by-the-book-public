@@ -1,0 +1,22 @@
+{
+  "cds": "300910660222001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4fdc988fffe40eb8",
+      "cds": null,
+      "districtCds": "30091066022",
+      "scope": "district",
+      "url": "https://dongolaschool.com/wp-content/uploads/2026/08/26-27-Student-Parent-Handbook.pdf",
+      "title": "Click to view the Student-Parent Handbook for 2026-2027 School Year",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:15.052Z",
+      "kind": "pdf",
+      "pages": 103,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-edc-32282-sub-a2a",
+  "code": "edc",
+  "section": "32282",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "70cd4974825e4dd7",
+      "familyId": "CA-school:50105040000000:50105040117457,50712660124768|general-handbook:gva student parent gva student parent board approved 0727",
+      "title": "GVA Student_Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50105040117457",
+        "50712660124768"
+      ],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    }
+  ]
+}

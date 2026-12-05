@@ -1,0 +1,4 @@
+AcademicYear	AggregateLevel	CountyCode	DistrictCode	SchoolCode	CountyName	DistrictName	SchoolName	CharterYN	ReportingCategory	CumulativeEnrollment	Total Suspensions	Unduplicated Count of Students Suspended (Total)	Unduplicated Count of Students Suspended (Defiance-Only)	Suspension Rate (Total)	Suspension Count Violent Incident (Injury)	Suspension Count Violent Incident (No Injury)	Suspension Count Weapons Possession	Suspension Count Illicit Drug-Related	Suspension Count Defiance-Only	Suspension Count Other Reasons
+2025-26	T	00			State			All	TA	5860974	255399	161212	5972	2.8	49398	150129	6544	32144	8574	8610
+2025-26	S	19	64733	0121079	Sample County	Sample District	Sample School	No 	TA	344	1	1	1	0.3	0	0	0	0	1	0
+2025-26	D	07	61796	0000000	Sample County	Sample District	District Office	All	TA	29737	1556	1072	98	3.6	275	891	37	188	104	61

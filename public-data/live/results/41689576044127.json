@@ -1,0 +1,22 @@
+{
+  "cds": "41689576044127",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "aae81e4a08348512",
+      "cds": "41689576044127",
+      "districtCds": "41689570000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1vkVGVYbxO5gwVriIBfVMkpJA87yqOzua/edit",
+      "title": "Las Lomitas Elementary School Family Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:00.522Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

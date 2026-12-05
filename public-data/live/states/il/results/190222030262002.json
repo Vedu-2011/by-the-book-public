@@ -1,0 +1,22 @@
+{
+  "cds": "190222030262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2ddd740d41f48c56",
+      "cds": "190222030262002",
+      "districtCds": "19022203026",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785784556/naperville203org/yfkan9giabifodhaquqz/EllsworthStudentHandbook2026-2027.pdf",
+      "title": "EllsworthStudentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:15.988Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

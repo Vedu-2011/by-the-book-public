@@ -1,0 +1,22 @@
+{
+  "cds": "37735693731221",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dde3aba8de6564cd",
+      "cds": "37735693731221",
+      "districtCds": "37735690000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1758825984/pacificvieworg/suwqzescdgyow2luqbtg/StudentHandbook2025_261.pdf",
+      "title": "Student Handbook 2025/26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:22:08.858Z",
+      "kind": "pdf",
+      "pages": 121,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

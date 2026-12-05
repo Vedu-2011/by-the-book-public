@@ -1,0 +1,100 @@
+{
+  "id": "ca:fe4ef56a54507bba:defiance-suspension:p13:6d7e796583",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "fe4ef56a54507bba",
+  "sourceUrl": "https://www.campbellusd.org/docs/parent-handbook",
+  "page": 13,
+  "quote": "B= Defiance of authority R= Conference, counseling, referral to PBIS team for tiered interventions, SST, suspension",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "43693930106005:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693930137273:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046510:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046536:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046544:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046577:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046601:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046619:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046627:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046668:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046676:fe4ef56a54507bba:defiance-suspension:p13",
+    "43693936046692:fe4ef56a54507bba:defiance-suspension:p13"
+  ],
+  "cds": [
+    "43693930106005",
+    "43693930137273",
+    "43693936046510",
+    "43693936046536",
+    "43693936046544",
+    "43693936046577",
+    "43693936046601",
+    "43693936046619",
+    "43693936046627",
+    "43693936046668",
+    "43693936046676",
+    "43693936046692"
+  ],
+  "linkUsed": "https://www.campbellusd.org/docs/parent-handbook",
+  "otherLink": false,
+  "copiesSaved": 24,
+  "copies": [
+    {
+      "date": "2021-01-22",
+      "timestamp": "20210122225254",
+      "archiveUrl": "https://web.archive.org/web/20210122225254/https://www.campbellusd.org/docs/parent-handbook/",
+      "picks": [
+        "oldest"
+      ],
+      "mark": "present",
+      "note": null
+    },
+    {
+      "date": "2024-06-17",
+      "timestamp": "20240617012650",
+      "archiveUrl": "https://web.archive.org/web/20240617012650/https://www.campbellusd.org/docs/parent-handbook/",
+      "picks": [
+        "last-before-law"
+      ],
+      "mark": "present",
+      "note": null
+    },
+    {
+      "date": "2024-09-12",
+      "timestamp": "20240912095831",
+      "archiveUrl": "https://web.archive.org/web/20240912095831/https://www.campbellusd.org/docs/parent-handbook",
+      "picks": [
+        "first-after-law"
+      ],
+      "mark": "present",
+      "note": null
+    },
+    {
+      "date": "2025-07-10",
+      "timestamp": "20250710172044",
+      "archiveUrl": "https://web.archive.org/web/20250710172044/https://www.campbellusd.org/docs/parent-handbook/",
+      "picks": [
+        "middle"
+      ],
+      "mark": "present",
+      "note": null
+    },
+    {
+      "date": "2026-08-13",
+      "timestamp": "20260813100711",
+      "archiveUrl": "https://web.archive.org/web/20260813100711/https://www.campbellusd.org/docs/parent-handbook",
+      "picks": [
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2021-01-22",
+  "lastSeen": "2026-08-13",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

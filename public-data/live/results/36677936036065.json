@@ -1,0 +1,36 @@
+{
+  "cds": "36677936036065",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "81a7d8b107ce4aa1",
+      "cds": null,
+      "districtCds": "36677930000000",
+      "scope": "district",
+      "url": "https://www.mtbaldy.k12.ca.us/s/2026-27-Parent-Student-Handbook.pdf",
+      "title": "MT",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:41.737Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f3490318eac78eb3",
+      "cds": null,
+      "districtCds": "36677930000000",
+      "scope": "district",
+      "url": "https://www.mtbaldy.k12.ca.us/s/MBS-ReturntoOn-CampusInstructionParentHandbook-1.pdf",
+      "title": "Return to On-Campus Instruction Plan",
+      "schoolYear": "2020-21",
+      "fetchedAt": "2026-11-26T03:20:42.115Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

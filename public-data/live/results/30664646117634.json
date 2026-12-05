@@ -1,0 +1,22 @@
+{
+  "cds": "30664646117634",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6376311825232db8",
+      "cds": "30664646117634",
+      "districtCds": "30664640000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ebe850f9-058a-4916-8728-e51487914700/26-27%20Elementary%20Discipline%20Handbook.pdf",
+      "title": "26-27 Elementary Discipline Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:37.729Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

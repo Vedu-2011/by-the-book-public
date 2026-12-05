@@ -1,0 +1,22 @@
+{
+  "cds": "36750773631207",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9aaf0049bac71c47",
+      "cds": "36750773631207",
+      "districtCds": "36750770000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/8cb870cb-ff3d-4b7c-81ef-92edba8ecb88/Official%20AAE%20Parent%20Student%20Handbook%202026-27%20-%20Final.docx.pdf",
+      "title": "Official AAE Parent Student Handbook 2026-27 - Final.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:02.605Z",
+      "kind": "pdf",
+      "pages": 99,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

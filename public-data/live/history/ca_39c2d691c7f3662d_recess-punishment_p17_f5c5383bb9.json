@@ -1,0 +1,40 @@
+{
+  "id": "ca:39c2d691c7f3662d:recess-punishment:p17:f5c5383bb9",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "39c2d691c7f3662d",
+  "sourceUrl": "https://www.trusd.org/_files/ugd/2f65fe_b5fd4085c6334167a8ad9bfb08a9ba90.pdf",
+  "page": 17,
+  "quote": "Responses to Repeated Behavior MIstakes may include: 1. Referral to Principal 2. Recess or After school reflection time",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "49709796052310:39c2d691c7f3662d:recess-punishment:p17"
+  ],
+  "cds": [
+    "49709796052310"
+  ],
+  "linkUsed": "https://www.trusd.org/_files/ugd/2f65fe_b5fd4085c6334167a8ad9bfb08a9ba90.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-11-07",
+      "timestamp": "20251107070902",
+      "archiveUrl": "https://web.archive.org/web/20251107070902/https://www.trusd.org/_files/ugd/2f65fe_b5fd4085c6334167a8ad9bfb08a9ba90.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-11-07",
+  "lastSeen": "2025-11-07",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

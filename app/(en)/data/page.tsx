@@ -1,0 +1,110 @@
+import type { Metadata } from "next";
+import { LawCountList } from "@/components/laws";
+import { dataSource, loadAllResults, loadHeadline, loadIndex, loadRules, loadSchools } from "@/lib/ui/data";
+import { lawCounts } from "@/lib/ui/laws";
+import { loadIlResults } from "@/lib/ui/state-data";
+import { formatDate, formatNumber, t, tCount } from "@/lib/ui/i18n";
+
+export function generateMetadata(): Metadata {
+  return { title: t("data.title"), description: t("meta.data") };
+}
+
+interface Download {
+  href: string;
+  title: string;
+  body: string;
+  format: string;
+}
+
+export default function DataPage() {
+  const isSample = dataSource() === "sample";
+  const index = loadIndex();
+  const results = loadAllResults();
+  const headline = loadHeadline();
+  const byLaw = lawCounts(results, loadRules());
+  const findings = results.flatMap((r) => r.findings).filter((f) => f.status !== "hidden").length;
+
+  const downloads: Download[] = [
+    { href: "/data/findings.csv", title: t("data.csvTitle"), body: tCount("data.csvBody", findings), format: "CSV" },
+    {
+      href: "/data/results.json",
+      title: t("data.resultsTitle"),
+      body: tCount("data.resultsBody", results.length),
+      format: "JSON",
+    },
+    {
+      href: "/data/schools.json",
+      title: t("data.schoolsTitle"),
+      body: tCount("data.schoolsBody", loadSchools().length),
+      format: "JSON",
+    },
+    { href: "/data/index.json", title: t("data.indexTitle"), body: t("data.indexBody"), format: "JSON" },
+  ];
+  // Illinois's own files (mock judges couldn't find them), listed only when Illinois has published results.
+  const ilResults = loadIlResults();
+  const ilDownloads: Download[] =
+    ilResults.length === 0
+      ? []
+      : [
+          {
+            href: "/data/il-results.json",
+            title: t("data.ilResultsTitle"),
+            body: tCount("data.resultsBody", ilResults.length),
+            format: "JSON",
+          },
+          { href: "/data/il-schools.json", title: t("data.ilSchoolsTitle"), body: t("data.ilSchoolsBody"), format: "JSON" },
+          { href: "/data/il-index.json", title: t("data.ilIndexTitle"), body: t("data.indexBody"), format: "JSON" },
+          { href: "/data/bench.json", title: t("data.benchTitle"), body: t("data.benchBody"), format: "JSON" },
+        ];
+
+  return (
+    <article className="flex flex-col gap-12">
+      <header>
+        <h1 className="display text-[2.6rem] leading-[1] sm:text-[4rem]">{t("data.title")}</h1>
+        <p className="mt-4 max-w-[48ch] text-[1.35rem] leading-snug font-semibold">{t("data.intro")}</p>
+        {isSample && (
+          <p className="mt-4 max-w-2xl rounded-xl bg-marker-soft px-4 py-3 font-bold">{t("data.sampleNote")}</p>
+        )}
+        {index && <p className="mt-3 text-ink-soft">{t("data.asOf", { date: formatDate(index.dataDate) })}</p>}
+      </header>
+
+      <section aria-labelledby="counts" className="max-w-3xl">
+        <h2 id="counts" className="display text-[1.75rem] leading-tight">
+          {t("data.countsTitle")}
+        </h2>
+        <p className="mt-2 text-[1.15rem] font-semibold">
+          {tCount("map.totals", headline.handbooksRead, { conflict: formatNumber(headline.handbooksWithConflict) })}
+        </p>
+        <LawCountList counts={byLaw} className="mt-4" headingLevel={3} />
+      </section>
+
+      <section aria-labelledby="terms" className="max-w-3xl rounded-md bg-chalk-deep p-5 sm:p-7 ">
+        <h2 id="terms" className="display text-[1.75rem] leading-tight">
+          {t("data.termsTitle")}
+        </h2>
+        <p className="mt-2 max-w-[62ch]">{t("data.termsBody")}</p>
+      </section>
+
+      <ul className="grid gap-x-10 gap-y-12 sm:grid-cols-2">
+        {[...downloads, ...ilDownloads].map((d, i) => (
+          <li
+            key={d.href}
+            className="rule-top flex flex-col gap-2"
+          >
+            <h2 className="display text-[1.6rem] leading-tight">{d.title}</h2>
+            <p className="text-ink-soft">{d.body}</p>
+            <p className="mt-auto pt-3">
+              <a
+                href={d.href}
+                download
+                className={i === 0 ? "btn" : "btn-quiet"}
+              >
+                {t("data.download")} <span className="sr-only">{d.title}</span>
+              </a>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </article>
+  );
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "49707060129981",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c6669ee2f048f99c",
+      "cds": null,
+      "districtCds": "49707060000000",
+      "scope": "district",
+      "url": "https://gusd.com/images/GES%20Student_Parent%20Handbook%2025-26.pdf",
+      "title": "GES Student/Parent Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:44.698Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5e1bd37d7f2f648d",
+      "cds": null,
+      "districtCds": "49707060000000",
+      "scope": "district",
+      "url": "https://gusd.com/PDFs/2025%20-%202026%20GNTA%20Student%20Handbook.pdf",
+      "title": "2025 - 2026 GNTA Student Handbook.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T22:01:04.719Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d746d1bf2a0209cb",
+      "cds": null,
+      "districtCds": "49707060000000",
+      "scope": "district",
+      "url": "https://gusd.com/images/GES%20Parent%20Handbook%20(Spanish)%20-%20GES%20Parent%20Handbook%20(Spanish).pdf",
+      "title": "GES Parent Handbook (Spanish) - GES Parent Handbook (Spanish).pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T22:01:04.983Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

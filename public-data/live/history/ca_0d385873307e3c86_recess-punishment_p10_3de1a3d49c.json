@@ -1,0 +1,27 @@
+{
+  "id": "ca:0d385873307e3c86:recess-punishment:p10:3de1a3d49c",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "0d385873307e3c86",
+  "sourceUrl": "https://docs.google.com/document/d/1RaxN2nhAkoz4r3dh5skiWxEZPildXfCJikbCqJ9AXoM/edit",
+  "page": 10,
+  "quote": "Depending on the severity and frequency of incidents, consequences may include but are not limited to the following: warning, verbal or written apology, parent contact by student, teacher, and/or principal, restriction from playground at recess or at lunch",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "07617136003792:0d385873307e3c86:recess-punishment:p10"
+  ],
+  "cds": [
+    "07617136003792"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1RaxN2nhAkoz4r3dh5skiWxEZPildXfCJikbCqJ9AXoM/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

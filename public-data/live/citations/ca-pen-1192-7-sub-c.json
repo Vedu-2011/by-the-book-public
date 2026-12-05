@@ -1,0 +1,33 @@
+{
+  "citationId": "ca-pen-1192-7-sub-c",
+  "code": "pen",
+  "section": "1192.7",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7ef7ab1305ecb77",
+      "familyId": "CA-district:36676860000000:+school:36676860000000:36676866120422|cjusddistrictvolunteerhandbookapplication cjusddistrictvolunteerhandbookapplication",
+      "title": "CJUSDDistrictVolunteerHandbookApplication2026-271.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36676866120422"
+      ],
+      "pages": [
+        7
+      ],
+      "quotes": []
+    }
+  ]
+}

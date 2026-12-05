@@ -1,0 +1,36 @@
+{
+  "cds": "18750366010763",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "42933ed1c631f002",
+      "cds": "18750366010763",
+      "districtCds": "18750360000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/a8bd6e76-ec18-4ac7-b9eb-46ba1ac355d9/4006%20Code%20of%20Conduct%20for%20Food%20Services%20Revised%205-21-25%20-A.pdf",
+      "title": "Code of Conduct for Food Services",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:11.229Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2df118b34613a559",
+      "cds": "18750366010763",
+      "districtCds": "18750360000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ca39b0a0-6bb6-43dd-b298-6a71d84609d3/7006%20Board%20Ethics%20and%20Code%20of%20Conduct%20Policy%20-A.pdf",
+      "title": "7006. Board Ethics & Code of Conduct",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:11.276Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 2,
+  "id": "recess-punishment",
+  "title": "Recess cannot be denied except for immediate safety threats",
+  "titleEs": "No se puede negar el recreo salvo ante una amenaza inmediata a la seguridad",
+  "status": "on",
+  "jurisdiction": "CA",
+  "kind": "conflict",
+  "law": {
+    "cite": "California Education Code § 49056",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49056.&lawCode=EDC",
+    "textFile": "engine/laws/edc-49056.md",
+    "fetchedAt": "2026-11-28"
+  },
+  "appliesFrom": "2024-25",
+  "scope": {
+    "gradeLow": "TK",
+    "gradeHigh": "6",
+    "charters": true
+  },
+  "find": {
+    "must": [
+      "recess"
+    ],
+    "near": [
+      "lose",
+      "loss",
+      "remove",
+      "removed",
+      "take away",
+      "taken away",
+      "sit out",
+      "withhold",
+      "punishment",
+      "consequence",
+      "behavior",
+      "restriction",
+      "restrict",
+      "restricted",
+      "detention",
+      "bench",
+      "time-out",
+      "time out",
+      "timeout",
+      "make up",
+      "reflection",
+      "privilege",
+      "taking",
+      "disciplinary",
+      "structured"
+    ],
+    "window": 45
+  },
+  "overrides": [
+    "recess will not be taken away",
+    "recess will not be withheld",
+    "recess may be held indoors",
+    "weather",
+    "air quality",
+    "immediate threat to the physical safety",
+    "structured recess",
+    "supervised recess"
+  ],
+  "ignore": [
+    "indoor recess for weather",
+    "indoor recess for air quality",
+    "grades 7",
+    "grades 8",
+    "cannot be recess",
+    "can't be recess",
+    "not recess",
+    "not during recess",
+    "not be held during recess",
+    "not be served during recess",
+    "not take place during recess",
+    "will not lose recess",
+    "will not miss recess",
+    "strict account",
+    "strictly accountable",
+    "as provided in the section",
+    "section below entitled",
+    "see the section entitled"
+  ],
+  "maybeWhenOnly": [
+    {
+      "phrases": [
+        "lunch recess",
+        "lunchtime recess",
+        "lunch time recess",
+        "lunch-recess",
+        "noon recess",
+        "recess at lunch",
+        "recess during lunch",
+        "recess at lunchtime",
+        "recess during lunchtime"
+      ],
+      "note": "The law treats meal time separately from recess; this one is a maybe."
+    }
+  ],
+  "question": "Does this handbook passage say that a pupil loses, misses, sits out, or is otherwise denied recess as a behavior or work consequence, rather than only for an immediate physical-safety threat? Count as denying recess: losing, missing or shortening recess; recess restriction; bench time, detention, reflection time or make-up work during recess. Not a conflict: a list that excludes recess (for example \"not recess\" or \"cannot be recess\"); a statement that recess will not be taken away; rules about conduct, supervision, equipment, dress, phones, food or the schedule at recess; the old rule that teachers hold pupils to account for conduct during recess. If the pupil still gets recess but in a structured or supervised form, answer unclear. A policy that allows restricting recess for discipline is a conflict even when it adds conditions such as a warning first or meeting the pupil's physical needs; set safetyExceptionOnly true only when denial is limited to immediate physical-safety threats.",
+  "plain": {
+    "en": "At a public elementary school (kindergarten to grade 6), staff may not deny a student recess unless the student's taking part is an immediate threat to the physical safety of the student or other students.",
+    "es": "En una escuela primaria pública (de kínder a 6.º grado), el personal no puede negarle el recreo a un alumno, salvo que su participación sea una amenaza inmediata para la seguridad física del alumno o de otros alumnos."
+  },
+  "whatToDo": {
+    "en": "Ask the school to review the quoted handbook sentence against Education Code § 49056.",
+    "es": "Pida a la escuela que revise la frase citada del manual, que parece estar en conflicto con el Código de Educación de California, § 49056."
+  },
+  "effectiveDate": null,
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      {
+        "text": "Repeated misbehavior on the playground results in loss of recess for one day.",
+        "note": "plain loss of recess"
+      },
+      {
+        "text": "e. Bench time: Students will be assigned to bench time during recess, lunch recess, or remain after school.",
+        "note": "bench time during recess"
+      },
+      {
+        "text": "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess providing physical needs are met.",
+        "note": "conditions do not make restriction allowed"
+      },
+      {
+        "text": "● Verbal Warning by the teacher ● Reflection Time within the classroom ● Loss of recess by the teacher ● Parent Contact",
+        "note": "bullet list of consequences"
+      },
+      {
+        "text": "Examples of consequences may be: • Time out at recess or in office for reflection",
+        "gradeLow": "K",
+        "gradeHigh": "8",
+        "note": "the same real sentence at a K-8 school with no grade words: the law covers its K-6 recess, so it stays clear"
+      }
+    ],
+    "negative": [
+      {
+        "text": "● Phone call home ● Loss of privilege (cannot be recess) ● Restoration (give back time) ● Behavior contract",
+        "note": "the list excludes recess"
+      },
+      {
+        "text": "Detention will not be held during recess as a consequence for behavior.",
+        "note": "says recess is not used"
+      },
+      {
+        "text": "10. Recess restriction as provided in the section below entitled \"Recess Restriction\"",
+        "note": "only a cross-reference"
+      },
+      {
+        "text": "Every teacher shall hold students to a strict account for their conduct on the playgrounds, or during recess, and behavior.",
+        "note": "old EC 44807 wording"
+      },
+      {
+        "text": "After a 5th notice, students report to the supervised structured recess during their recesses for the week as a consequence.",
+        "note": "structured recess is only possible"
+      },
+      {
+        "text": "Students who repeatedly misbehave will lose recess for a day.",
+        "gradeLow": "7",
+        "gradeHigh": "8",
+        "note": "a grade 7-8 school is outside TK-6"
+      },
+      {
+        "text": "Examples of consequences may be: • Time out at recess or in office for reflection",
+        "gradeLow": "6",
+        "gradeHigh": "8",
+        "note": "real sentence (doc c1226f5456bcc240) at a grade 6-8 school: only grade 6 is covered, and 49056(c)(2)(C) may leave it out, so possible"
+      },
+      {
+        "text": "Middle School\nExamples of consequences may be: • Time out at recess or in office for reflection",
+        "quote": "Examples of consequences may be: • Time out at recess or in office for reflection",
+        "gradeLow": "K",
+        "gradeHigh": "8",
+        "note": "at a K-8 school under a Middle School heading only grade 6 is covered (49056(c)(2)(B) and (C)), so possible"
+      },
+      {
+        "text": "● 1st major: Loss of Pool party, counseling, parent call, recess and/or restorative consequences",
+        "gradeLow": "K",
+        "gradeHigh": "8",
+        "note": "real sentence (doc 34fe2a02ef00f770) from an 8th grade discipline policy at a K-8 school: possible, 49056(c)(2)(B)"
+      }
+    ]
+  },
+  "maybeWhen": [
+    {
+      "phrases": [
+        "unsafe behavior",
+        "unsafe behaviour",
+        "unsafe conduct",
+        "unsafe play",
+        "being unsafe",
+        "unsafe choices"
+      ],
+      "unless": [
+        "immediate threat",
+        "imminent threat",
+        "immediate danger"
+      ],
+      "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe."
+    },
+    {
+      "phrases": [
+        "loss of pool party"
+      ],
+      "unless": [],
+      "note": "This consequence sits in the handbook's grade 8 discipline policy. At a school with grades above 6, Education Code § 49056(c)(2)(B) covers only kindergarten to grade 6 recess; treat this as a maybe."
+    }
+  ],
+  "maybeWhenOnlyGrades": {
+    "gradeLow": "6",
+    "gradeHigh": "6",
+    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
+  }
+}

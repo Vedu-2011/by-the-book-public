@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "id": "nj-recess",
+  "title": "New Jersey public schools must provide daily recess to grades K–5",
+  "status": "draft",
+  "jurisdiction": "NJ",
+  "kind": "conflict",
+  "law": {
+    "cite": "N.J.S.A. 18A:35-4.31",
+    "url": "https://pub.njleg.gov/bills/2018/PL18/73_.HTM",
+    "textFile": "docs/states/nj.md",
+    "fetchedAt": "2026-11-27"
+  },
+  "appliesFrom": "2018-19",
+  "scope": { "gradeLow": "K", "gradeHigh": "5", "charters": true },
+  "find": {
+    "must": ["recess"],
+    "near": ["deny", "denied", "withhold", "withheld", "loss", "lose", "miss", "sit out", "keep in", "kept inside", "complete work", "unfinished", "homework", "tardy", "tardiness", "late", "discipline", "punishment", "consequence", "code of conduct", "medical", "nurse", "504"],
+    "window": 45,
+    "match": "word"
+  },
+  "needsPunishment": true,
+  "overrides": [],
+  "ignore": [],
+  "question": "For a New Jersey public school student in grades K–5, does this passage expressly say recess is denied for unfinished work, lateness, or a reason other than a district code-of-student-conduct violation? Do not infer that no conduct basis exists merely because the passage is silent. A code-of-conduct violation is an allowed ground. Medical-professional or school-nurse advice and a Section 504 plan have separate statutory treatment, so do not call those clear conflicts without checking the statutory conditions. The statute also limits frequency and calls for restorative activity in specified circumstances. Do not call a school illegal; describe only whether the quoted handbook wording appears to conflict with N.J.S.A. 18A:35-4.31.",
+  "plain": { "en": "New Jersey public schools must provide at least 20 minutes of daily recess for students in kindergarten through grade 5. Recess may be denied as a consequence of a district code-of-student-conduct violation, subject to the law's other limits.", "es": "" },
+  "whatToDo": { "en": "Ask the school to review the quoted handbook rule under N.J.S.A. 18A:35-4.31, including the stated reason and any medical, nurse, or 504-plan condition.", "es": "" },
+  "effectiveDate": "2018-08-10",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      { "text": "Students who do not complete classwork may lose recess.", "note": "unfinished classwork" },
+      { "text": "A student who is late to class will sit out of recess.", "note": "lateness" },
+      { "text": "Recess may be withheld when homework is incomplete.", "note": "homework" },
+      { "text": "Students with no conduct violation may still be denied recess for unfinished work.", "note": "expressly no conduct violation" },
+      { "text": "A student may lose recess because of low grades.", "note": "academic performance" },
+      { "text": "Recess is removed as a consequence for a late assignment.", "note": "late assignment" }
+    ],
+    "negative": [
+      { "text": "Students who violate the district code of student conduct may lose recess.", "note": "code-of-conduct exception" },
+      { "text": "A student may miss recess following advice from the school nurse.", "note": "nurse exception" },
+      { "text": "A student may lose recess under the student's Section 504 plan.", "note": "504 plan" },
+      { "text": "Recess moves indoors during severe weather.", "note": "weather arrangement" },
+      { "text": "Students receive twenty minutes of recess each day.", "note": "required duration" },
+      { "text": "A student may be redirected during recess while continuing to participate.", "note": "no denial" }
+    ]
+  },
+  "maybeWhen": [{ "phrases": ["behavior", "behaviour", "misconduct", "discipline", "conduct"], "unless": ["unfinished work", "homework", "classwork", "late", "tardy", "no conduct violation"], "note": "The passage gives a behavior reason but does not establish whether it is a district code-of-conduct violation or whether statutory limits apply; require human review." }]
+}

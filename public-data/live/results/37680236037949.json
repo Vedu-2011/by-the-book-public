@@ -1,0 +1,22 @@
+{
+  "cds": "37680236037949",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e5cc420f4b382b4a",
+      "cds": "37680236037949",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1747734625/cvesdorg/q32cill4ui0vg2kppxyn/LV2023-24Parent-StudentHandbook.pdf",
+      "title": "Microsoft Word - LV 2023-24 Parent-Student Handbook.docx",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:14:57.825Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48853-5-sub-c",
+  "code": "edc",
+  "section": "48853.5",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "430dcd22563a8ea1",
+      "familyId": "CA-school:56725200000000:56725205630405|general-handbook:voc edit",
+      "title": "VOC Family Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56725205630405"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    }
+  ]
+}

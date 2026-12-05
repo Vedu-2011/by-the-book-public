@@ -1,0 +1,27 @@
+{
+  "id": "il:b7f454d0e3beb8aa:il-recess:p12:00bfbb79b2",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "b7f454d0e3beb8aa",
+  "sourceUrl": "https://www.stewardschool220.org/uploads/9/1/4/6/91461140/steward_handbook_2026-2027.pdf",
+  "page": 12,
+  "quote": "They may have to stay in for recess to make up quizzes, tests, and additional assignmetns.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "470522200022001:b7f454d0e3beb8aa:il-recess:p12"
+  ],
+  "cds": [
+    "470522200022001"
+  ],
+  "linkUsed": "https://www.stewardschool220.org/uploads/9/1/4/6/91461140/steward_handbook_2026-2027.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

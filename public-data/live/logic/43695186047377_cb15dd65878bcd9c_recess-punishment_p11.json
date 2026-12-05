@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "findingId": "43695186047377:cb15dd65878bcd9c:recess-punishment:p11",
+  "findingIds": [
+    "43695186047377:cb15dd65878bcd9c:recess-punishment:p11"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "cb15dd65878bcd9c",
+    "title": "Almond Elementary School - Policies / Handbook",
+    "url": "https://www.almondschool.org/policies-handbook",
+    "fileHash": "4ed1a5ed684a49324ddcef1e56f196fdcd022c9770d91d16e857a5d3c3023f6b",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/cb15dd65878bcd9c.jsonl"
+  },
+  "page": 11,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "8eed236e01f6"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Consequence Options: a. Recess detention",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequence Options: a. Recess detention",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Consequence Options: a. Recess detention",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Consequence Options: a. Recess detention",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "passages": [
+      {
+        "page": 4,
+        "start": 754,
+        "end": 1654,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001487,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Consequence Options: a. Recess detention"
+          ],
+          "force": [
+            "Consequence Options: a. Recess detention"
+          ],
+          "reason": [
+            "Consequence Options: a. Recess detention"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "fb31e7200f5ff3ffbe29d0ab687947597a8da24ad910cf741ac057301d04c042",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 16,
+    "conflictCases": 16
+  },
+  "checkerOutputHash": "e6d28d8538d15ca4fa3891d305717eb9942eafa6b4c3369a3441f3635866f8e5",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:48.114Z"
+}

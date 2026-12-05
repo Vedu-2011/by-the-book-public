@@ -1,0 +1,22 @@
+{
+  "cds": "340491060022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f2323a41ef02e270",
+      "cds": "340491060022001",
+      "districtCds": "34049106002",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1793036872/bannockburnschoolorg/opgh5z1isjcavp0rtyur/FY27ParentHandbook.pdf",
+      "title": "FY27 ParentHandbook .docx (updated 10/23).docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:48:38.787Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

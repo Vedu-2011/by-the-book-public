@@ -1,0 +1,36 @@
+{
+  "cds": "30739246058853",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8204d883c8fa0692",
+      "cds": null,
+      "districtCds": "30739240000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1791334204/losalorg/plkbhezylmtwbmdekx93/EDCCParentHandbook_RevisedOctober2026.pdf",
+      "title": "Extended Day Care Program-Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:12.962Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6c426099ea03f8a6",
+      "cds": null,
+      "districtCds": "30739240000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1593066802/losalorg/xmdyn7khfaqy7vq9hvmp/CommonCoreParentHandbook.pdf",
+      "title": "Microsoft Word - CCSParentHandbook_020411 (1).doc",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:13.273Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

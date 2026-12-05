@@ -1,0 +1,50 @@
+{
+  "cds": "50710506052484",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8e7365291cdf9b70",
+      "cds": null,
+      "districtCds": "50710500000000",
+      "scope": "district",
+      "url": "https://chatom.k12.ca.us/wp-content/uploads/2026/06/Parent-Student-Handbook-2026-2027-EN-1.pdf",
+      "title": "Parent & Student Handbook 2026-2027 EN",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:53.514Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b26f964fc1699d5b",
+      "cds": null,
+      "districtCds": "50710500000000",
+      "scope": "district",
+      "url": "https://chatom.k12.ca.us/wp-content/uploads/2026/06/Parent-Student-Handbook-2026-2027-Spanish-1.pdf",
+      "title": "Parent & Student Handbook 2026-2027 Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:54.230Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "5cf60917361fc5fc",
+      "cds": null,
+      "districtCds": "50710500000000",
+      "scope": "district",
+      "url": "https://chatom.k12.ca.us/wp-content/uploads/2024/03/2023-24-MTV-PARENT-STUDENT-HANDBOOK.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:13:54.624Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

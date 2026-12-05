@@ -1,0 +1,36 @@
+{
+  "cds": "01960171100000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a51c9cdb1910c0c6",
+      "cds": null,
+      "districtCds": "01960100000000",
+      "scope": "district",
+      "url": "https://www.district196.org/about/overview-of-student-rights-and-responsibilities",
+      "title": "Student Rights and Responsibilities - Rosemount-Apple Valley-Eagan ISD 196",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:38:12.910Z",
+      "kind": "html",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "dc87cf925dbe56fe",
+      "cds": null,
+      "districtCds": "01960100000000",
+      "scope": "district",
+      "url": "https://www.district196.org/about/policies/policy/~board/policies/post/50531p-public-notice-annual-notification-of-rights-protection-and-privacy-of-student-records",
+      "title": "505.3.1P - Public Notice – Annual Notification of Rights, Protection and Privacy of Student Records | policy",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:38:12.860Z",
+      "kind": "html",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "findingId": "36678760137935:0f4287d0f3ddc533:defiance-suspension:p67",
+  "findingIds": [
+    "36678760137935:0f4287d0f3ddc533:defiance-suspension:p67"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "0f4287d0f3ddc533",
+    "title": "2026-27 Parent_Student Handbook (08.19.26).docx",
+    "url": "https://savantprepacademy.com/wp-content/uploads/2026/08/2026-27-Parent_Student-Handbook-08.19.26.docx.pdf",
+    "fileHash": "dead444dd4e7a7952151e0b76636a7f413efedaa6f0ac9abc997732f0afb6251",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/0f4287d0f3ddc533.jsonl"
+  },
+  "page": 67,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "8eff53de78e4"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "Occasionally, in-school suspension may be used as a form of a respectful, related consequence",
+      "page": 67,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "in-school suspension may be used as a form of a respectful, related consequence",
+      "page": 67,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "behavior that is posing a serious disruption to the educational process",
+      "page": 67,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "Occasionally, in-school suspension may be used as a form of a respectful, related consequence",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "passages": [
+      {
+        "page": 16,
+        "start": 731,
+        "end": 1631,
+        "why": "except"
+      },
+      {
+        "page": 60,
+        "start": 975,
+        "end": 1875,
+        "why": "unless"
+      },
+      {
+        "page": 61,
+        "start": 1730,
+        "end": 2590,
+        "why": "except"
+      },
+      {
+        "page": 66,
+        "start": 0,
+        "end": 867,
+        "why": "except"
+      },
+      {
+        "page": 66,
+        "start": 981,
+        "end": 1881,
+        "why": "unless"
+      },
+      {
+        "page": 68,
+        "start": 289,
+        "end": 1189,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0007572,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Occasionally, in-school suspension may be used as a form of a respectful, related consequence"
+          ],
+          "force": [
+            "in-school suspension may be used as a form of a respectful, related consequence"
+          ],
+          "reason": [
+            "behavior that is posing a serious disruption to the educational process"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "1d5855aa5e688f582817ce4cce5a0d374c5ba327c8f96bbb0df79c5a4077f3c4",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:32.435Z"
+}

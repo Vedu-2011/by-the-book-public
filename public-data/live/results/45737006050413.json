@@ -1,0 +1,22 @@
+{
+  "cds": "45737006050413",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "43a61c4fba37b99d",
+      "cds": null,
+      "districtCds": "45737000000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/dd397259-2a2b-4d53-91e9-c788957b4842/District%20Handbook.pdf",
+      "title": "Scanned Image",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:47.350Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

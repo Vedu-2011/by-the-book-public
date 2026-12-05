@@ -1,0 +1,22 @@
+{
+  "cds": "500820190262007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "aa4af1f0dbdd2d22",
+      "cds": "500820190262007",
+      "districtCds": "50082019026",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1p0xpU1gq--f2r-LnOHZPLJlqrHtqBtjq_A_W-GTqyvM/edit",
+      "title": "Elementary Student Handbook (LIVE)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:14.461Z",
+      "kind": "gdoc",
+      "pages": 49,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

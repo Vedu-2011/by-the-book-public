@@ -1,0 +1,36 @@
+{
+  "cds": "04820111000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3aff33c718dd07d1",
+      "cds": null,
+      "districtCds": "04820100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1686085221/lfallsk12mnus/jz8cydmy7v5ed0njepk7/610-field-trip-or-extended-travel-behavior-requirements-and-parent-student-permission-liability-waiver.pdf",
+      "title": "610 Field Trip or Extend Travel Behavior Requirement",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:17.444Z",
+      "kind": "pdf",
+      "pages": 1,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "8c6dd30f37e1afa6",
+      "cds": null,
+      "districtCds": "04820100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785787965/lfallsk12mnus/bbgbg6kjcxpvyomcsek5/ActivitiesHandbook2026-2027.pdf",
+      "title": "ActivitiesHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:18.075Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "42692290116921",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4c38f5b2c1127858",
+      "cds": "42692290116921",
+      "districtCds": "42692290000000",
+      "scope": "school",
+      "url": "https://www.sbcselpa.org/wp-content/uploads/2023/08/August-2023-SBCSELPA-Parent-Handbook.pdf",
+      "title": "Microsoft Word - August 2023 SBCSELPA Parent Handbook.doc",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:20:20.657Z",
+      "kind": "pdf",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c526a07aded094b1",
+      "cds": "42692290116921",
+      "districtCds": "42692290000000",
+      "scope": "school",
+      "url": "https://www.manzanitacharterschool.com/_files/ugd/a91599_1b341baa7f0d4f1f8f44e19ba9007d04.pdf",
+      "title": "Parent Handbook rev June 2026 final approved",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:20.911Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "43696740125443",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9c0854e0e0b580e7",
+      "cds": "43696740125443",
+      "districtCds": "43696740000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/15Co6eiGHwCToOWDQ8BPjgCavCVzH6KiZ6cIhO8XJwCc/edit",
+      "title": "2026- 2027 SCCDS Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:52.547Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "de38f9c4cf607496",
+      "cds": null,
+      "districtCds": "43696740000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782925281/santaclarausdorg/qf3ulynqhrpaz4gqbheg/2026-2027MacDonaldHighSchoolFamilyandStudentHandbook.pdf",
+      "title": "EDIT - 2026-2027 MHS Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:01:32.092Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "31669516117493",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8f34c3d4da0b653d",
+      "cds": "31669516117493",
+      "districtCds": "31669510000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1753834415/wpusdk12caus/gqtpcu17sthsasrlbyhm/2025-2026FSSFamilyHandbookEnglishdocx.pdf",
+      "title": "2025-2026 FSS Family Handbook English.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:43.354Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fb134c372eda5a90",
+      "cds": "31669516117493",
+      "districtCds": "31669510000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1754000804/wpusdk12caus/lmajmj0pjn3pkurnaigw/2025-2026FSSFamilyHandbookSpanish2docx.pdf",
+      "title": "2025-2026 FSS Family Handbook Spanish2.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:43.488Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

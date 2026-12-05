@@ -1,0 +1,22 @@
+{
+  "cds": "67-I006:110",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c4706002ed8da9d4",
+      "cds": null,
+      "districtCds": "67-I006",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1S8_wWM8SVAWhZ1hd9LySGUd7zDyTnrNf/edit",
+      "title": "HANDBOOK 2026-2027  HS Contents.doc",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:17.406Z",
+      "kind": "gdoc",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

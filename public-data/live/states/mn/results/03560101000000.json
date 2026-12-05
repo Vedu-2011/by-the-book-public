@@ -1,0 +1,22 @@
+{
+  "cds": "03560101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "44d00e075abd8478",
+      "cds": null,
+      "districtCds": "03560100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/15CMk-QNWXVwIoTR-jpcAXWr15PkEW3-_3b6awVfZnng/edit",
+      "title": "26/27 FINAL Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:16.381Z",
+      "kind": "gdoc",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

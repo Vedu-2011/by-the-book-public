@@ -1,0 +1,27 @@
+{
+  "id": "ca:7d857aab345e5031:recess-punishment:p5:faa77d074b",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "7d857aab345e5031",
+  "sourceUrl": "https://docs.google.com/document/d/1G9IbnQVOwGcilcNdFWvkq5ZFHynustUDYw4cfZc6x6k/edit",
+  "page": 5,
+  "quote": "Litterbug club or walking the perimeter during recess ● In office monitoring or restricted access during recess",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "07617396003842:7d857aab345e5031:recess-punishment:p5"
+  ],
+  "cds": [
+    "07617396003842"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1G9IbnQVOwGcilcNdFWvkq5ZFHynustUDYw4cfZc6x6k/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

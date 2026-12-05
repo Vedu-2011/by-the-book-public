@@ -1,0 +1,40 @@
+{
+  "id": "ca:a2a52a42286d5ae3:recess-punishment:p74:e217614ecc",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "a2a52a42286d5ae3",
+  "sourceUrl": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-English.pdf",
+  "page": 74,
+  "quote": "A teacher may restrict a student's recess time only when he/she believes that this action is the most effective way to bring about improved behavior.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "54719446054092:a2a52a42286d5ae3:recess-punishment:p74"
+  ],
+  "cds": [
+    "54719446054092"
+  ],
+  "linkUsed": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-English.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-01-23",
+      "timestamp": "20260123180843",
+      "archiveUrl": "https://web.archive.org/web/20260123180843/https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-English.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-01-23",
+  "lastSeen": "2026-01-23",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

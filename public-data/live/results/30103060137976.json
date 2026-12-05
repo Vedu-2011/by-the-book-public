@@ -1,0 +1,50 @@
+{
+  "cds": "30103060137976",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "402f431388598472",
+      "cds": "30103060137976",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://tlccharter.org/wp-content/uploads/2026/10/Parent_Student-Handbook-2026-2027.pdf",
+      "title": "Parent/Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:05.618Z",
+      "kind": "pdf",
+      "pages": 50,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d269a21c280e5e87",
+      "cds": "30103060137976",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://tlccharter.org/wp-content/uploads/2026/10/Spanish-Parent_Student-Handbook-2026-2027.pdf",
+      "title": "Spanish Parent_Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:05.814Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "1d1665b0bf76dbfc",
+      "cds": "30103060137976",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://tlccharter.org/wp-content/uploads/2026/10/TLC-_-ELOP-Handbook-2026-27.docx",
+      "title": "ELOP",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:06.888Z",
+      "kind": "docx",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

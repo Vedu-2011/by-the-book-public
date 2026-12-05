@@ -1,0 +1,22 @@
+{
+  "cds": "30103060142224",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0113692a51808231",
+      "cds": "30103060142224",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://crlacapo.org/s/CRLA-Capo-Family-Handbook-25-26-1.pdf",
+      "title": "2025-26 CRLA Family Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:28.375Z",
+      "kind": "pdf",
+      "pages": 63,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

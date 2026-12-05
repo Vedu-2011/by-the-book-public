@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-pen-11161-5",
+  "code": "pen",
+  "section": "11161.5",
+  "status": "in_force",
+  "changeDate": "2005-01-01",
+  "handbooks": [
+    {
+      "handbookId": "85dd6b336be3a829",
+      "familyId": "CA-school:33670330000000:33670336116404|kc 69e947ef4512a2d1e74be7d7 20adventure 20camp 20parent 20handbook",
+      "title": "KC Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33670336116404"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    }
+  ]
+}

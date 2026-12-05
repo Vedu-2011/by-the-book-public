@@ -1,0 +1,2342 @@
+[
+  {
+    "findingId": "01100176002000:57d998abd3dddd2b:defiance-suspension:p19",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01316170131763:be3da3604bd3b986:defiance-suspension:p78",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "01611196090039:585d89b6de17b3cc:recess-punishment:p18",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611430141655:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436056857:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436056865:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090187:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090195:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090211:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090252:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090278:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090286:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090294:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090302:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090310:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436090328:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436097729:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611436105316:8c69e02bafec65d5:recess-punishment:p67",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "01611920111815:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926000905:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926000913:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926000921:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926000947:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926000962:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926000988:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926000996:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001044:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001051:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001093:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001101:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001127:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001135:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001176:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926001192:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926090583:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "01611926104566:e63e842cd1e998a9:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "04614240121475:f7cd401f8602d2d4:recess-punishment:p22",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "04614996003198:b45781373de3cc69:recess-punishment:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "04615230110510:c0fe7b0497e32390:recess-punishment:p18",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "06615986057152:17e93a1a99fe2c63:recess-punishment:p17",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "07616550102376:a6f612d8c5653cd2:recess-punishment:p9",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617136003768:940ab9155dfd387d:recess-punishment:p14",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617136003792:0d385873307e3c86:recess-punishment:p10",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617396003842:7d857aab345e5031:recess-punishment:p5",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617546003958:25ff566791f8d48d:recess-punishment:p20",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "07617546004048:92924e9c22fa11bb:recess-punishment:p5",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617880116863:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617880125435:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886004527:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886004535:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886004543:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886004568:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886004576:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886061162:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886084966:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886098578:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617886109383:b273a67797ac724b:defiance-suspension:p21",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "07617960135434:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617960135434:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617960730325:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617960730325:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004600:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004600:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004659:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004659:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004667:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004667:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004691:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004691:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004733:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004733:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004741:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004741:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004758:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004758:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004766:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004766:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004774:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004774:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004782:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004782:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004808:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004808:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004824:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004824:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004832:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004832:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004840:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004840:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004857:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004857:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004865:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004865:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004873:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004873:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004881:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004881:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004899:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004899:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004907:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004907:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004915:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004915:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004931:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004931:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004956:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004956:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004964:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004964:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004972:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004972:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004980:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004980:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004998:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966004998:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005003:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005003:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005011:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005011:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005037:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005037:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005045:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966005045:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966057210:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966057210:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966061170:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966061170:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966097141:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966097141:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966099717:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966099717:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966112015:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966112015:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966114086:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966114086:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966114094:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966114094:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966119515:01766fd3ff7eb469:defiance-suspension:p51",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "07617966119515:01766fd3ff7eb469:defiance-suspension:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "09737836005623:f52ace3eafc0e66d:recess-punishment:p20",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "10767781030774:f086b6d4bdb43bc5:defiance-suspension:p27",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634040106575:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634040112185:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634040120139:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634040127712:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046009344:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046009351:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046009369:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046009377:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046009393:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046111355:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046115471:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "15634046117915:4dd18062a1cda8df:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "16639586010482:fd3250e02dd08414:defiance-suspension:p52",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "16639586113120:fd3250e02dd08414:defiance-suspension:p52",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "16639900116699:d917f0585ccc6062:recess-punishment:p18",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "16639906010557:d917f0585ccc6062:recess-punishment:p18",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "16639906110233:d917f0585ccc6062:recess-punishment:p18",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "18641136010748:ac72778a476c0031:recess-punishment:p4",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "19101990128025:cee4b615a18b0b80:recess-punishment:p34",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "19101990128025:58ba9bcac2c93cb3:recess-punishment:p30",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "19101990139170:cee4b615a18b0b80:recess-punishment:p34",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "19101990139170:58ba9bcac2c93cb3:recess-punishment:p30",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "19642126010953:946009b738881f46:recess-punishment:p27",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "19647330111518:4d27e8256ab0e292:defiance-suspension:p94",
+    "reason": "crop-overlaps-photo-or-image"
+  },
+  {
+    "findingId": "19649646022529:d7f7c43c755f713f:recess-punishment:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "19650946023527:60d11e550fe0a232:defiance-suspension:p32",
+    "reason": "crop-overlaps-photo-or-image"
+  },
+  {
+    "findingId": "19734456014369:743d50d517a42b8a:recess-punishment:p13",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "21654336024673:1a2d9aa4154893da:recess-punishment:p28",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "21654586058622:8f9cbfc47db53066:defiance-suspension:p18",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "21654586058622:8f9cbfc47db53066:defiance-suspension:p19",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "21654586058622:8f9cbfc47db53066:defiance-suspension:p20",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "22655320125823:2dc7c575f9ab65fa:defiance-suspension:p27",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "24657556025530:bb9d63128afb4822:recess-punishment:p8",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "24657556025530:bb9d63128afb4822:recess-punishment:p21",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "24657556025530:bb9d63128afb4822:recess-punishment:p26",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "27661346026496:19092a8ca908530c:defiance-suspension:p22",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "27661346026496:cf501e5d0e044ba2:defiance-suspension:p23",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "27662336026702:920c7a20cae2b59e:recess-punishment:p16",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "27662336026702:920c7a20cae2b59e:recess-punishment:p17",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "27662336026710:920c7a20cae2b59e:recess-punishment:p16",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "27662336026710:920c7a20cae2b59e:recess-punishment:p17",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "27662336092688:920c7a20cae2b59e:recess-punishment:p16",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "27662336092688:920c7a20cae2b59e:recess-punishment:p17",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "30666216097364:9442062fb51082e7:recess-punishment:p16",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "30736503030467:79c946c2b3584d28:defiance-suspension:p29",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "30736503030467:79c946c2b3584d28:recess-punishment:p43",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "30736503030467:79c946c2b3584d28:defiance-suspension:p47",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "33670820102780:02d595c09d93ddc5:defiance-suspension:p17",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "33670820135251:690e7c311351d9d4:recess-punishment:p11",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "33670826106728:1435c18b9b2cb33b:recess-punishment:p18",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "34765050106450:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765050106450:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765050108795:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765050108795:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765050142380:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765050142380:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765053430634:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765053430634:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056032932:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056032932:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056032940:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056032940:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056032957:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056032957:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033336:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033336:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033351:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033351:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033385:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033385:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033419:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033419:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033419:9ad1a0412c02b9ce:recess-punishment:p13",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033419:9ad1a0412c02b9ce:recess-punishment:p14",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033419:9ad1a0412c02b9ce:recess-punishment:p31",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033419:9ad1a0412c02b9ce:recess-punishment:p32",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033427:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033427:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033435:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033435:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033443:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033443:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033450:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033450:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033476:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033476:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033484:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033484:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033492:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033492:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033500:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033500:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033518:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033518:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033526:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033526:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033542:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033542:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033559:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033559:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033575:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033575:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033583:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033583:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033609:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033609:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033617:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033617:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033633:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056033633:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056066682:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056066682:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056105985:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056105985:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056112064:fb5610dc4b8cfb01:recess-punishment:p45",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "34765056112064:fb5610dc4b8cfb01:recess-punishment:p97",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "36678436067060:0d86f2ff0dccd80b:recess-punishment:p6",
+    "reason": "crop-overlaps-photo-or-image"
+  },
+  {
+    "findingId": "36750696037204:3ef13edbd9cb6e4b:defiance-suspension:p50",
+    "reason": "crop-overlaps-photo-or-image"
+  },
+  {
+    "findingId": "36750696037204:d282d85aff7c596a:defiance-suspension:p50",
+    "reason": "crop-overlaps-photo-or-image"
+  },
+  {
+    "findingId": "36750696037279:f9a52993c2ed9cbd:defiance-suspension:p46",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37103716119119:84775980660c9bb3:recess-punishment:p8",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "37103716119119:84775980660c9bb3:defiance-suspension:p15",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "37680230138073:c55374beaeded82a:defiance-suspension:p63",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37680236037881:cb9655d8e8b52599:recess-punishment:p16",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37680236037881:cb9655d8e8b52599:recess-punishment:p18",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37680236116396:70ad00c4c37bd9ea:recess-punishment:p27",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "37681300139063:c55374beaeded82a:defiance-suspension:p63",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "37682960102822:86ad951cf54ef34e:recess-punishment:p19",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "37683380106799:c55374beaeded82a:defiance-suspension:p63",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37683386039259:4794133f71a3c8f3:defiance-suspension:p13",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37683386039259:4d796720d914c4ce:recess-punishment:p24",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37683386039259:4d796720d914c4ce:defiance-suspension:p25",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37683386039283:d754fb4f04350c53:recess-punishment:p32",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37683386039812:c8f09052ceeaca0e:defiance-suspension:p27",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "37684520128223:252cdda36c92bdfe:recess-punishment:p50",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "37684523730942:63fed80496b7de12:defiance-suspension:p34",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "38103893830361:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "38103893830395:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "38103893830445:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "38103896069561:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "38684780111427:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684780120386:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684780123117:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684780132241:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684780165480:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040695:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040703:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040737:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040752:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040760:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040778:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040828:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040836:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040851:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040877:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040893:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040919:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040943:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040950:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040968:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786040984:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041008:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041016:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041040:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041065:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041073:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041115:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041123:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041131:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041149:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041156:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041206:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041230:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041255:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041271:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041289:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041305:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041321:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041339:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041347:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041362:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041412:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041420:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041438:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041446:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041487:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041503:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041511:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041529:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041545:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041560:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041578:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041586:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041594:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041602:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041610:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041644:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041685:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041701:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786041727:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786059828:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786059844:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786059851:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786059869:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786059885:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786059901:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786059919:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786062020:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786062038:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786062046:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786062053:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786062061:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786062079:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786089569:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786089585:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786089775:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786093488:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786093496:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786097919:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786099154:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786102479:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786104673:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786113245:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786113252:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786113997:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "38684786115901:e6b1c257e155af52:defiance-suspension:p69",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "39685850100560:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850102632:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850108209:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850108217:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850111286:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850111419:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850116608:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850125369:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685850139261:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685853930344:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042055:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042063:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042071:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042097:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042121:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042139:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042147:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042154:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042170:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042188:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042204:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856042295:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856097760:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856098057:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856100341:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856100366:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856104038:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856104426:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856108807:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856108856:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856109839:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856110944:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856111983:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856117675:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "39685856120059:f9579d1ff4426f13:recess-punishment:p6",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "41690056044424:d123bb06e8e796d2:defiance-suspension:p33",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "41690056044432:66e394ca707c3aac:defiance-suspension:p33",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "41690056044556:8407b431f8c9db1a:recess-punishment:p2",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "41690056044556:8407b431f8c9db1a:recess-punishment:p4",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "43695186047377:cb15dd65878bcd9c:recess-punishment:p4",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "43695186047377:cb15dd65878bcd9c:recess-punishment:p11",
+    "reason": "saved copy is HTML, so it has no handbook PDF page positions"
+  },
+  {
+    "findingId": "43695266047542:7933698ab48b7544:recess-punishment:p14",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "43696746048821:55baa7c94c910988:recess-punishment:p4",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "43697086049415:8afc22b791d832e7:recess-punishment:p19",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "44697576049571:9672d1c08f0bca52:recess-punishment:p17",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "47704176050876:228486813df79b47:recess-punishment:p33",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "47704176050876:228486813df79b47:recess-punishment:p34",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "47704176050876:228486813df79b47:recess-punishment:p39",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "47704820118166:d349cf3d3b9d30cc:defiance-suspension:p20",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "47704826050942:d349cf3d3b9d30cc:defiance-suspension:p20",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "48705320122267:b20f6a48fe254dde:defiance-suspension:p16",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "49709530168054:34d41098582da28e:recess-punishment:p24",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "49709530168054:34d41098582da28e:recess-punishment:p25",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "51714236053318:866335e4950f04e0:recess-punishment:p7",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "51714236053318:866335e4950f04e0:defiance-suspension:p9",
+    "reason": "quote was not found word-for-word in any saved PDF"
+  },
+  {
+    "findingId": "52716546053672:34fe2a02ef00f770:recess-punishment:p11",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "52716546053672:34fe2a02ef00f770:recess-punishment:p12",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "52716546053672:34fe2a02ef00f770:recess-punishment:p14",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "56724706055123:ee1de6430465204f:recess-punishment:p23",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "56724706055123:3fffb261d4ba5395:recess-punishment:p24",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "56738746107528:f8138268891d4b96:recess-punishment:p10",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "58105870117242:2ed2c8efe9fe680e:recess-punishment:p35",
+    "reason": "crop-overlaps-photo-or-image"
+  },
+  {
+    "findingId": "010010020262002:fef4571e5a816292:il-recess:p11",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010010020262002:fef4571e5a816292:il-recess:p16",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010010020262002:fef4571e5a816292:il-recess:p28",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010010020262002:e0cf4487d65646a0:il-recess:p11",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010010020262002:e0cf4487d65646a0:il-recess:p16",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010010020262002:e0cf4487d65646a0:il-recess:p28",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010011720222004:d5bcc14e090c121d:il-recess:p34",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010011720222006:d5bcc14e090c121d:il-recess:p34",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010011720222009:d5bcc14e090c121d:il-recess:p34",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010011720222016:d5bcc14e090c121d:il-recess:p34",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010011720222017:d5bcc14e090c121d:il-recess:p34",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010011720223004:d5bcc14e090c121d:il-recess:p34",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010011720223005:d5bcc14e090c121d:il-recess:p34",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010090150260007:1ced40ebbe8aa1fb:il-recess:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "010090150262003:1ced40ebbe8aa1fb:il-recess:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "030680030262003:5cde458c31393f6f:il-recess:p16",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160310022002:67b048af9c1a1f81:il-recess:p84",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160350021001:02f948fb5195fc21:il-recess:p15",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160350022001:02f948fb5195fc21:il-recess:p15",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160350022002:02f948fb5195fc21:il-recess:p15",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160570022002:c4f3933165c99973:il-recess:p75",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160570022002:c4f3933165c99973:il-recess:p76",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160570022005:c4f3933165c99973:il-recess:p75",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160570022005:c4f3933165c99973:il-recess:p76",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160570022008:c4f3933165c99973:il-recess:p75",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160570022008:c4f3933165c99973:il-recess:p76",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160735022002:d4b97cab5e227dbc:il-recess:p15",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160735022002:d4b97cab5e227dbc:il-recess:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160735022002:91bb89e625ef3523:il-recess:p18",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160735022003:d4b97cab5e227dbc:il-recess:p15",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160735022003:d4b97cab5e227dbc:il-recess:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160735022003:91bb89e625ef3523:il-recess:p18",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160740022003:129eba31fe215909:il-recess:p50",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "050160740022004:129eba31fe215909:il-recess:p50",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "060160900022005:ef764b4ae3de8259:il-recess:p58",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "060160900022005:ef764b4ae3de8259:il-recess:p59",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "060160900022005:9b47accb12b4f04d:il-recess:p58",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022001:7177e49bccb7c392:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022001:7177e49bccb7c392:il-recess:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022001:7177e49bccb7c392:il-recess:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022001:7177e49bccb7c392:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022001:7177e49bccb7c392:il-recess:p33",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022002:7177e49bccb7c392:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022002:7177e49bccb7c392:il-recess:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022002:7177e49bccb7c392:il-recess:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022002:7177e49bccb7c392:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022002:7177e49bccb7c392:il-recess:p33",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022007:7177e49bccb7c392:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022007:7177e49bccb7c392:il-recess:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022007:7177e49bccb7c392:il-recess:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022007:7177e49bccb7c392:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022007:7177e49bccb7c392:il-recess:p33",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022008:7177e49bccb7c392:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022008:7177e49bccb7c392:il-recess:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022008:7177e49bccb7c392:il-recess:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022008:7177e49bccb7c392:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022008:7177e49bccb7c392:il-recess:p33",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022010:7177e49bccb7c392:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022010:7177e49bccb7c392:il-recess:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022010:7177e49bccb7c392:il-recess:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022010:7177e49bccb7c392:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022010:7177e49bccb7c392:il-recess:p33",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022012:7177e49bccb7c392:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022012:7177e49bccb7c392:il-recess:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022012:7177e49bccb7c392:il-recess:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022012:7177e49bccb7c392:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022012:7177e49bccb7c392:il-recess:p33",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022013:7177e49bccb7c392:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022013:7177e49bccb7c392:il-recess:p30",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022013:7177e49bccb7c392:il-recess:p31",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022013:7177e49bccb7c392:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161350022013:7177e49bccb7c392:il-recess:p33",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "070161720022001:2e08acd381a823ee:il-recess:p67",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "080083990262001:48152606cbd8af59:il-recess:p15",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "090101370022001:e8e93930035f0af8:il-recess:p24",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "090101370022002:e8e93930035f0af8:il-recess:p24",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "090101370022006:e8e93930035f0af8:il-recess:p24",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "090101370022007:e8e93930035f0af8:il-recess:p24",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "090101370023003:e8e93930035f0af8:il-recess:p24",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "120170020262004:0c2b9801327a8061:il-recess:p12",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "120170020262007:0c2b9801327a8061:il-recess:p12",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "120170030262002:37265a0b073ea311:il-recess:p22",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "130140570022001:4ebf76cf35608845:il-recess:p28",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "15016299025229C:b6cd41e3695c15d1:il-recess:p28",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "15016299025229C:b6cd41e3695c15d1:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "15016299025230C:f290a69cb7d7b915:il-recess:p16",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "170534290042002:4249086da993febd:il-recess:p62",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "170534290042004:4249086da993febd:il-recess:p62",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "170534290042005:4249086da993febd:il-recess:p62",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "170540610042001:37cf19c2a7bacd68:il-recess:p36",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "170540920042001:38186d725f89c5ff:il-recess:p44",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "190222030261011:57f2b6e360f77cc7:il-recess:p8",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "190222030261011:57f2b6e360f77cc7:il-recess:p21",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "210281150042001:5ee09217ad5e8a14:il-recess:p26",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "210281150042001:5ee09217ad5e8a14:il-recess:p27",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "240470900042001:0245fd6453bffed2:il-recess:p17",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "240470900042001:0245fd6453bffed2:il-recess:p18",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "260621850262004:487e4d5eb91b8305:il-recess:p8",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "260621850262004:487e4d5eb91b8305:il-recess:p9",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "260621850262008:487e4d5eb91b8305:il-recess:p8",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "260621850262008:487e4d5eb91b8305:il-recess:p9",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "300730050022001:bd31b92e9ec33bd2:il-recess:p36",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "34049900025201C:13399a0250367603:il-recess:p19",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "350501240021001:a430b90d0061acdb:il-recess:p19",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "350501240022003:a430b90d0061acdb:il-recess:p19",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "350501500022001:09ab5d35b1fecf45:il-recess:p54",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "350501500022001:09ab5d35b1fecf45:il-recess:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "390741000262003:52b92677c4df8950:il-recess:p40",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "410570020262003:28d104866c70edd2:il-recess:p23",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "410570020262004:218e425a36c9c73b:il-recess:p23",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "410570020262005:39a9c073b51bfd48:il-recess:p23",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "410570020262008:75bbea67c4cf74db:il-recess:p22",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "410570020262008:75bbea67c4cf74db:il-recess:p23",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "470522200022001:b7f454d0e3beb8aa:il-recess:p12",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "470522200022001:b7f454d0e3beb8aa:il-recess:p38",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "470712690042002:c05d5a5313fde87a:il-recess:p20",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "470980020262005:9c4faa6bfd473ded:il-recess:p5",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480720660022001:651aaa328bdc497c:il-recess:p59",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262002:add2af50b9f265a6:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262002:add2af50b9f265a6:il-recess:p38",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262002:be7f3071c559a4a2:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262002:be7f3071c559a4a2:il-recess:p37",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262003:add2af50b9f265a6:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262003:add2af50b9f265a6:il-recess:p38",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262003:be7f3071c559a4a2:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262003:be7f3071c559a4a2:il-recess:p37",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262003:77f847d73707b408:il-recess:p27",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262004:add2af50b9f265a6:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262004:add2af50b9f265a6:il-recess:p38",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262004:be7f3071c559a4a2:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262004:be7f3071c559a4a2:il-recess:p37",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262005:add2af50b9f265a6:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262005:add2af50b9f265a6:il-recess:p38",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262005:be7f3071c559a4a2:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262005:be7f3071c559a4a2:il-recess:p37",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262006:add2af50b9f265a6:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262006:add2af50b9f265a6:il-recess:p38",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262006:be7f3071c559a4a2:il-recess:p4",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262006:be7f3071c559a4a2:il-recess:p37",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "480723230262006:77f847d73707b408:il-recess:p27",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "500821600042001:e8f5334be0973d38:il-recess:p54",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "500821600042001:e8f5334be0973d38:il-recess:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "500821600042001:e8f5334be0973d38:il-recess:p56",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "500821600042002:e8f5334be0973d38:il-recess:p54",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "500821600042002:e8f5334be0973d38:il-recess:p55",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "500821600042002:e8f5334be0973d38:il-recess:p56",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "531020020042001:5a785c6cd812f691:il-recess:p27",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "560990920022003:8e186a232f1f714f:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "560990920022003:8942f8adbd5cc09b:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "560990920022004:8e186a232f1f714f:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "560990920022004:8942f8adbd5cc09b:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "560990920022005:8e186a232f1f714f:il-recess:p32",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "560990920022005:8942f8adbd5cc09b:il-recess:p29",
+    "reason": "no saved PDF copy was found"
+  },
+  {
+    "findingId": "deadlaw:311b63f90e4eff48:p54",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "deadlaw:cdf7852bcabe3fa2:p53",
+    "reason": "quote-not-found-word-for-word"
+  },
+  {
+    "findingId": "deadlaw:d10a0acd1e113210:p54",
+    "reason": "quote-not-found-word-for-word"
+  }
+]

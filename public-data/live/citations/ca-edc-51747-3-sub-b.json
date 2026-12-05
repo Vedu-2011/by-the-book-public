@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-51747-3-sub-b",
+  "code": "edc",
+  "section": "51747.3",
+  "status": "in_force",
+  "changeDate": "2021-07-09",
+  "handbooks": [
+    {
+      "handbookId": "88ac35c90b9920b7",
+      "familyId": "CA-school:19647330000000:19647336119531|general-handbook:student parent",
+      "title": "26-27 Student-Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647336119531"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    }
+  ]
+}

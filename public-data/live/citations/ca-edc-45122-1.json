@@ -1,0 +1,62 @@
+{
+  "citationId": "ca-edc-45122-1",
+  "code": "edc",
+  "section": "45122.1",
+  "status": "in_force",
+  "changeDate": "1997-09-30",
+  "handbooks": [
+    {
+      "handbookId": "40b33f2b39f75cb8",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:handbook pppv",
+      "title": "Family Handbook_2025-2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        35,
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "53ae49abfc55d651",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:peak prep pleasant valley peak prep pleasant valley",
+      "title": "Peak Prep Pleasant Valley FAMILY HANDBOOK 2026-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "70cd4974825e4dd7",
+      "familyId": "CA-school:50105040000000:50105040117457,50712660124768|general-handbook:gva student parent gva student parent board approved 0727",
+      "title": "GVA Student_Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50105040117457",
+        "50712660124768"
+      ],
+      "pages": [
+        28,
+        40
+      ],
+      "quotes": []
+    }
+  ]
+}

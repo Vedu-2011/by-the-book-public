@@ -1,0 +1,36 @@
+{
+  "cds": "36678506107155",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "905645a6fc3c094e",
+      "cds": null,
+      "districtCds": "36678500000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1769102625/rialtok12caus/umqv3aqgd84vwzzebj6e/FamilyInformationHandbook-2024-Spanish.pdf",
+      "title": "FamilyInformationHandbook-2024-Spanish.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:20.563Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "47956aa6183edfad",
+      "cds": "36678506107155",
+      "districtCds": "36678500000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1781733524/lv82puzpfg0ihrqt2cvh/Hughbanks_Parent_and_Scholar_Handbook_2025-2026_8_2025.pdf",
+      "title": "Hughbanks Parent and Scholar Handbook 2025-2026 8 2025",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:23:22.583Z",
+      "kind": "pdf",
+      "pages": 95,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

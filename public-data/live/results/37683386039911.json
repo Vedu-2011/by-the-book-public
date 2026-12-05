@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039911",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cf5c26c1acff4f86",
+      "cds": "37683386039911",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/14q0K9zLLC9t7JoUs-DWyz09ECLrfxWKhKX-QBmaVY1A/edit",
+      "title": "Longfellow Student and Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:09.497Z",
+      "kind": "gdoc",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

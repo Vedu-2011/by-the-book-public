@@ -1,0 +1,36 @@
+{
+  "cds": "37683380131979",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "08428a4035d7272e",
+      "cds": "37683380131979",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1726597170/ingenuitycharterorg/g1iazhh6qkpdaoeubljv/Spanish24_25-ICSParent_StudentHandbook.pdf",
+      "title": "24/25 - ICS Parent_StudentHandbook.docx - Google Docs",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:18:40.295Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "fe24781e38bcc632",
+      "cds": "37683380131979",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1mlhND9rNfKEW4ZNn3wzyAbuZBf1ptqKFWKFQHl8FniY/edit",
+      "title": "Ingenuity Annual Notices 25/26 Updated 1/8/2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:18:38.376Z",
+      "kind": "gdoc",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

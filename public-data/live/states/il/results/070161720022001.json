@@ -1,0 +1,60 @@
+{
+  "cds": "070161720022001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "070161720022001:2e08acd381a823ee:il-recess:p67",
+      "cds": "070161720022001",
+      "docId": "2e08acd381a823ee",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "At the discretion of the issuer, the teacher may assign an alternative consequence to be served with them when the student is not in class (before school, lunch, recess).",
+      "page": 67,
+      "sourceUrl": "https://resources.finalsite.net/images/v1788280540/sandridgesd172org/imcbcuhdwbrnwtodz3nl/2026-2027StudentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.719Z",
+      "lastSeen": "2026-11-29T09:00:35.722Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Students who receive lunch detention may not have recess.",
+          "level": "possible",
+          "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "2e08acd381a823ee:il-recess:67:Students who receive lunch deten",
+        "2e08acd381a823ee:il-recess:67:At the discretion of the issuer,"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "2e08acd381a823ee",
+      "cds": "070161720022001",
+      "districtCds": "07016172002",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1788280540/sandridgesd172org/imcbcuhdwbrnwtodz3nl/2026-2027StudentHandbook.pdf",
+      "title": "2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:51.297Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

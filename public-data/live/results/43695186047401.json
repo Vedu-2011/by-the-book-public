@@ -1,0 +1,36 @@
+{
+  "cds": "43695186047401",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3da41cc0d3dc3179",
+      "cds": "43695186047401",
+      "districtCds": "43695180000000",
+      "scope": "school",
+      "url": "https://www.covingtonschool.org/217513_2",
+      "title": "Covington Elementary School - Policies / Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:21.269Z",
+      "kind": "html",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7c10ff951af60f3e",
+      "cds": "43695186047401",
+      "districtCds": "43695180000000",
+      "scope": "school",
+      "url": "https://www.covingtonschool.org/policies-handbook",
+      "title": "Covington Elementary School - Policies / Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.279Z",
+      "kind": "html",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

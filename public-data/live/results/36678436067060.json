@@ -1,0 +1,78 @@
+{
+  "cds": "36678436067060",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "36678436067060:0d86f2ff0dccd80b:recess-punishment:p6",
+      "cds": "36678436067060",
+      "docId": "0d86f2ff0dccd80b",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students who do not meet behavior expectations at school may receive one of the following consequences: ● Alternative Recess ● Parent contact or conference",
+      "page": 6,
+      "sourceUrl": "https://resources.finalsite.net/images/v1787008075/redlandsusdnet/zzqx3midaoygo75y6cwz/KingsburyParentStudentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.926Z",
+      "lastSeen": "2026-11-29T09:00:25.926Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0d86f2ff0dccd80b:recess-punishment:6:Students who do not meet behavio"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "f0e3dc1ef97b8732",
+      "cds": null,
+      "districtCds": "36678430000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790807798/redlandsusdnet/yjrscxlyzbhvalhlo5vv/2026-2027ParentStudentHandbook-English-UTD-Fall26.pdf",
+      "title": "2026-2027ParentStudentHandbook-English-UTD-Fall26.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:10.856Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ec2162852b8af6d8",
+      "cds": null,
+      "districtCds": "36678430000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789494315/redlandsusdnet/fivy0tldndmjjnzvdhws/2025-2026ParentStudentHandbook-Spanish.pdf",
+      "title": "2025-2026ParentStudentHandbook-Spanish.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:11.280Z",
+      "kind": "pdf",
+      "pages": 119,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "0d86f2ff0dccd80b",
+      "cds": "36678436067060",
+      "districtCds": "36678430000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787008075/redlandsusdnet/zzqx3midaoygo75y6cwz/KingsburyParentStudentHandbook.pdf",
+      "title": "Kingsbury 26-27 Parent Student Handbook.doc",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:14.199Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

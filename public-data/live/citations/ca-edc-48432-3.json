@@ -1,0 +1,64 @@
+{
+  "citationId": "ca-edc-48432-3",
+  "code": "edc",
+  "section": "48432.3",
+  "status": "in_force",
+  "changeDate": "2014-01-01",
+  "handbooks": [
+    {
+      "handbookId": "74a27e331c13fe14",
+      "familyId": "CA-district:02100250000000:+district:02613330000000:+school:02613330000000:02613330137125|acoe acusd addendum annual parental notification",
+      "title": "ACOE/ACUSD addendum 26-27",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "02613330137125"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "851bcf933d8fb2cd",
+      "familyId": "CA-district:43694840000000:+school:43694840000000:43694840100990+school:43694840000000:43694846047294+school:43694840000000:43694846047302+school:43694840000000:43694846047310+school:43694840000000:43694846047328+school:43694840000000:43694846047336+school:43694840000000:43694846098214+school:43694840000000:43694846106991+school:43694840000000:43694846111785|general-handbook:gusd revision aug student handbook gilroy unified school district updated 081926",
+      "title": "GUSD Handbook Revision_Aug 2026",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43694840100990",
+        "43694846047294",
+        "43694846047302",
+        "43694846047310",
+        "43694846047328",
+        "43694846047336",
+        "43694846098214",
+        "43694846106991",
+        "43694846111785"
+      ],
+      "pages": [
+        119
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f6683c0a77645c53",
+      "familyId": "CA-district:43694840000000:+school:43694840000000:43694840100990+school:43694840000000:43694846047294+school:43694840000000:43694846047302+school:43694840000000:43694846047310+school:43694840000000:43694846047328+school:43694840000000:43694846047336+school:43694840000000:43694846098214+school:43694840000000:43694846106991+school:43694840000000:43694846111785|general-handbook:handbook24 25span final updated08",
+      "title": "Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43694840100990",
+        "43694846047294",
+        "43694846047302",
+        "43694846047310",
+        "43694846047328",
+        "43694846047336",
+        "43694846098214",
+        "43694846106991",
+        "43694846111785"
+      ],
+      "pages": [
+        136
+      ],
+      "quotes": []
+    }
+  ]
+}

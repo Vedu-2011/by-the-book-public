@@ -1,0 +1,37 @@
+{
+  "frozenAt": "2026-11-29T08:27:51.515Z",
+  "prompts": {
+    "A": "934b7c8b0ed6f34a",
+    "B": "42e12e217d094a98"
+  },
+  "runs": [
+    {
+      "variant": "A",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "variant": "B",
+      "model": "claude-haiku-5-5"
+    },
+    {
+      "variant": "B",
+      "model": "claude-sonnet-5-5",
+      "only": [
+        "ca-49056"
+      ]
+    }
+  ],
+  "laws": [
+    "ca-49056",
+    "ca-48900",
+    "il-27-715",
+    "mn-121a-611",
+    "ca-48901-1",
+    "ca-48900-5",
+    "ca-48910",
+    "ca-51222",
+    "ct-10-221o",
+    "ca-49056-older",
+    "ca-49056-changed"
+  ]
+}

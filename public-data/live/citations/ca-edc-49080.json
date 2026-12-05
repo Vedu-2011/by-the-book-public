@@ -1,0 +1,69 @@
+{
+  "citationId": "ca-edc-49080",
+  "code": "edc",
+  "section": "49080",
+  "status": "in_force",
+  "changeDate": "1999-07-07",
+  "handbooks": [
+    {
+      "handbookId": "6f972257494674dd",
+      "familyId": "CA-school:34674470000000:34674470114983,34674470132399|general-handbook:student parent handbook 02 11",
+      "title": "Student & Parent Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "34674470114983",
+        "34674470132399"
+      ],
+      "pages": [
+        80
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c6305ce253af6808",
+      "familyId": "CA-district:36677770000000:|general-handbook:final 24 25 handbook 24",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        78
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7eacc942a5a91a1b",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook:english english",
+      "title": "2026-27ParentStudentHandbook-English_6-24-2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e89adab653453916",
+      "familyId": "CA-district:40104050000000:|antp antp",
+      "title": "2026-27 ANTP-English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        55
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ea4b6ff37a821cf4",
+      "familyId": "CA-district:36738900000000:|23 24 revisions 17 23 20parent guardian 20and 20pupil 20notification 20handbook",
+      "title": "23.24 Handbook Revisions 4.17.23 .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        59
+      ],
+      "quotes": []
+    }
+  ]
+}

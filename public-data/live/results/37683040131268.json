@@ -1,0 +1,22 @@
+{
+  "cds": "37683040131268",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f24ddd78717347f2",
+      "cds": "37683040131268",
+      "districtCds": "37683040000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1JzITcnIj0mSlHGzymzfyiMsnSPL1F9WaueDl9sTDZxU/edit",
+      "title": "RCMS Parent/Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:06.133Z",
+      "kind": "gdoc",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,66 @@
+{
+  "cds": "56725536055404",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "56725536055404:51aa2246df6189c2:defiance-suspension:p4",
+      "cds": "56725536055404",
+      "docId": "51aa2246df6189c2",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
+      "page": 4,
+      "sourceUrl": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.940Z",
+      "lastSeen": "2026-11-29T09:00:24.940Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "51aa2246df6189c2:defiance-suspension:4:if a child exhibits disruptive b"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "51aa2246df6189c2",
+      "cds": null,
+      "districtCds": "56725530000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
+      "title": "Microsoft Word - Parent Handbook 18-19",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:38.445Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "74e853c39bf72769",
+      "cds": null,
+      "districtCds": "56725530000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790963727/pleasantvalleysdorg/yxfc9hawaoev7a9fcl8e/26-27ChildCareParentHandbookSPA.pdf",
+      "title": "26-27ChildCareParentHandbookSPA.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:38.560Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

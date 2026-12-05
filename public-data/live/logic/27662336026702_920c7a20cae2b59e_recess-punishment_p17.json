@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "findingId": "27662336026702:920c7a20cae2b59e:recess-punishment:p17",
+  "findingIds": [
+    "27662336026702:920c7a20cae2b59e:recess-punishment:p17",
+    "27662336026710:920c7a20cae2b59e:recess-punishment:p17",
+    "27662336092688:920c7a20cae2b59e:recess-punishment:p17"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "920c7a20cae2b59e",
+    "title": "Washington Union School Handbook-26/27",
+    "url": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+    "fileHash": "8859afa4d8a80665c7a9a52427381121df97efc893b68c1f1257952f5c8c80f1",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/920c7a20cae2b59e.jsonl"
+  },
+  "page": 17,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "260de868a1e2"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "will lose one day of recess",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "will lose one day of recess",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "If a student receives three warnings within five school days",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "breaks a school rule in Category I",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "will lose one day of recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "will lose one day of recess"
+          ],
+          "force": [
+            "will lose one day of recess"
+          ],
+          "condition": [
+            "If a student receives three warnings within five school days"
+          ],
+          "reason": [
+            "breaks a school rule in Category I"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "290b2fa10edc9668731cc42e523dc385c9a65586148afb7bfec17adbd0c1ab3f",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:27.225Z"
+}

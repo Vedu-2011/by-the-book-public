@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "findingId": "31669106111959:a937ce54dce6ba5c:recess-punishment:p8",
+  "findingIds": [
+    "31669106111959:a937ce54dce6ba5c:recess-punishment:p8"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "a937ce54dce6ba5c",
+    "title": "2024-25 student and parent handbook",
+    "url": "https://brown.rcsdk8.org/sites/main/files/24-25_brown_student-parent_guidebook.pdf",
+    "fileHash": "74c36240dbc8058afc7a1d68e3d7ca2be3af2e105b5e6389f0f5bc8e030a6533",
+    "schoolYear": "2024-25",
+    "textFile": "$DATA_DIR/text/a937ce54dce6ba5c.jsonl"
+  },
+  "page": 8,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "729d0e23e713"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Consequences may include, but are not limited to: loss of recess privileges, detention,",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences may include, but are not limited to: loss of recess privileges, detention,",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Teachers assign natural consequences for poor choices in classrooms, playground, multi-purpose room, on field trips, etc.",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Consequences may include, but are not limited to: loss of recess privileges, detention,",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "passages": [
+      {
+        "page": 20,
+        "start": 437,
+        "end": 1337,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00020820000000000002,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Consequences may include, but are not limited to: loss of recess privileges, detention,"
+          ],
+          "force": [
+            "Consequences may include, but are not limited to: loss of recess privileges, detention,"
+          ],
+          "reason": [
+            "Teachers assign natural consequences for poor choices in classrooms, playground, multi-purpose room, on field trips, etc."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2024,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "fc991cc5712405600e6b3346722a29356a10b6f9bbd130b17eb6100578841e4c",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:28.881Z"
+}

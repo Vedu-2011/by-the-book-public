@@ -1,0 +1,51 @@
+{
+  "cds": "04755076003156",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04755076003156:18edcd2d44b75e40:recess-punishment:p16",
+      "cds": "04755076003156",
+      "docId": "18edcd2d44b75e40",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "2. Major Offenses: Examples include: Physical abuse, Language abuse, Potentially harmful behavior, Defiance of authority. a) Loss of recess/walking recess b) Discuss behavior with Principal/Counselor c) Phone call/note home",
+      "page": 16,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/646570e3-abf6-4996-a4ac-8b8200e9962b/McKinley%20Parent%20Handbook%202026-2027.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:18.017Z",
+      "lastSeen": "2026-11-29T09:00:18.017Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "18edcd2d44b75e40:recess-punishment:16:2. Major Offenses: Examples incl"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "18edcd2d44b75e40",
+      "cds": "04755076003156",
+      "districtCds": "04755070000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/646570e3-abf6-4996-a4ac-8b8200e9962b/McKinley%20Parent%20Handbook%202026-2027.pdf",
+      "title": "12.B - Handbooks.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:05.518Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

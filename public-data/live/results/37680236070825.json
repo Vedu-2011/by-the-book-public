@@ -1,0 +1,36 @@
+{
+  "cds": "37680236070825",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "62674f480f6175a1",
+      "cds": "37680236070825",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1B2tFvLrYH1uoPOO_k1j0fJ9dUOQGFwTVnjKnSni8328/edit",
+      "title": "25-26 Los Altos Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:58.169Z",
+      "kind": "gdoc",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "40006735a4fa6ce3",
+      "cds": "37680236070825",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/15lbKb2lR2b9CHQmpCQ0lgz4dRTfOyINGZv4o6zihg40/edit",
+      "title": "25-26 Los Altos Parent Handbook (Spanish)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:57.956Z",
+      "kind": "gdoc",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

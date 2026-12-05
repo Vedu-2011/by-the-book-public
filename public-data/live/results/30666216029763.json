@@ -1,0 +1,22 @@
+{
+  "cds": "30666216029763",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "51f6da29a667b61a",
+      "cds": "30666216029763",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1oBVB4blo6oXCBA-EeMmu3KkBzoz7xLzwhzbDlirJKlM/edit",
+      "title": "2026-2027  Crescent Welcome and Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:45.793Z",
+      "kind": "gdoc",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

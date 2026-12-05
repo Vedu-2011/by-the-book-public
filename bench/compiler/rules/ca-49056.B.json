@@ -1,0 +1,209 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "engine/logic/laws/edc-49056.md",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49056",
+    "read": "2026-11-28",
+    "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+    "model": "claude-haiku-5-5",
+    "instructions": "B",
+    "promptHash": "42e12e217d094a98",
+    "rounds": 2
+  },
+  "newWords": [],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ca-49056",
+    "cardId": "draft",
+    "title": "Recess for public elementary school pupils",
+    "state": "CA",
+    "lawFile": "engine/logic/laws/edc-49056.md",
+    "lawCite": "Section 49056",
+    "topic": "recess",
+    "covered": {
+      "grades": [
+        0,
+        6
+      ],
+      "years": [
+        2024,
+        2099
+      ],
+      "words": [
+        "Commencing with the 2024–25 school year",
+        "“Public elementary school” means a school that is operated by a school district or county office of education, or a charter school that maintains kindergarten or any of grades 1 to 6, inclusive."
+      ],
+      "unknownYears": [
+        2024,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "deny_recess",
+        "action": "recess_lost",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "safety_threat_exception",
+            "when": [
+              {
+                "behavior": [
+                  "safety_threat"
+                ]
+              }
+            ],
+            "words": "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+          },
+          {
+            "id": "serious_harm_immediate_exception",
+            "when": [
+              {
+                "behavior": [
+                  "serious_harm"
+                ],
+                "meaning": "serious_harm_is_immediate_threat"
+              }
+            ],
+            "words": "poses an immediate threat to the physical safety of the pupil"
+          }
+        ],
+        "words": "A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers."
+      }
+    ],
+    "meanings": [
+      {
+        "id": "serious_harm_is_immediate_threat",
+        "question": "Does a pupil's serious_harm behavior (causing, or being likely to cause, serious physical harm) count as posing an immediate threat to physical safety?",
+        "words": "poses an immediate threat to the physical safety of the pupil"
+      },
+      {
+        "id": "unlabeled_noon_break_is_recess",
+        "question": "Is a lunch or noon break that is not called recess treated as recess under this statute?",
+        "words": "separate and distinct from physical education courses and meal times",
+        "action": {
+          "from": "lunch_recess_lost",
+          "as": "recess_lost"
+        }
+      },
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers."
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers."
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "Recess shall be at least 30 minutes on regular instructional days and at least 15 minutes on early release days and may be provided in one or more periods.",
+        "why": "A duty on recess length, not a ban on a consequence against a pupil."
+      },
+      {
+        "words": "The requirement pursuant to subparagraph (A) does not apply to days in which there is a field trip or other educational program.",
+        "why": "Exception to the recess-length duty, not to a ban on consequences."
+      },
+      {
+        "words": "Recess shall be held outdoors whenever the weather and air quality permits.",
+        "why": "A duty on recess location, not a ban on a consequence against a pupil."
+      },
+      {
+        "words": "If outdoor space is not sufficient, recess may be held indoors.",
+        "why": "A permission about location, not a ban on a consequence against a pupil."
+      },
+      {
+        "words": "(3) Recess shall comply with a pupil’s individualized education program or pupil’s plan pursuant to Section 504 of the federal Rehabilitation Act of 1973 (29 U.S.C. Sec. 794).",
+        "why": "A duty (shall) to follow a pupil's IEP or Section 504 plan when providing recess; it does not itself ban a specific consequence, so it is not encoded as a forbids rule."
+      },
+      {
+        "words": "school staff members shall make all reasonable efforts to resolve such threats and minimize exclusion from recess to the greatest extent practicable.",
+        "why": "A duty on staff conduct after a denial, not a ban on a consequence itself."
+      },
+      {
+        "words": "School staff members are encouraged to use other means of correction",
+        "why": "Encouragement, not a duty, ban or exception."
+      },
+      {
+        "words": "This section does not prohibit a public elementary school from providing pupils with a snack during recess.",
+        "why": "Scope clarification about snacks, not a ban on a consequence against a pupil."
+      },
+      {
+        "words": "the provisions of this section do not apply to pupils in grade 6 of a school that maintains grade 6 as part of a middle school or that solely maintains some or all of grades 6 to 12, inclusive, if the grade 6 pupils receive physical education pursuant to the requirements of Section 51222.",
+        "why": "Coverage exception for grade 6 pupils; grades 0 to 6 are kept in covered, so this carve-out is not encoded and may narrow coverage in practice."
+      }
+    ]
+  }
+}

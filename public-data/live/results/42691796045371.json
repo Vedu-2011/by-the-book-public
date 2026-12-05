@@ -1,0 +1,36 @@
+{
+  "cds": "42691796045371",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fb89728850e14374",
+      "cds": null,
+      "districtCds": "42691790000000",
+      "scope": "district",
+      "url": "https://www.collegeschooldistrict.org/s/2026-27-CESD-Parent_Student-Handbook.pdf",
+      "title": "Student/Parent Handbook 2026-27 (PDF)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:14.092Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "789128706782421e",
+      "cds": null,
+      "districtCds": "42691790000000",
+      "scope": "district",
+      "url": "https://www.collegeschooldistrict.org/s/2024-25-Student_Parent_Handbook-1.pdf",
+      "title": "nt Parent Handbook ‘24-25 (PDF)",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:14:16.330Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

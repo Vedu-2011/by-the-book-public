@@ -1,0 +1,36 @@
+{
+  "id": "repealed:ca-edc-44807-5:06a79c94ebfeb3c7:p50:ec2b27f281",
+  "kind": "repealed-rule",
+  "state": "CA",
+  "ruleId": "ca-edc-44807-5",
+  "docId": "06a79c94ebfeb3c7",
+  "sourceUrl": "https://resources.finalsite.net/images/v1754276788/sequoiaunionorg/ipqsuu4okqssxffkllvu/TranslatedcopyofStudentHandbook2025-26.pdf",
+  "page": 50,
+  "quote": "EDUCACIÓN 32280-32288 Planes de seguridad escolar 35146 Sesiones cerradas 35291 Reglas 35291.5-35291.7 Reglas de disciplina adoptadas por la escuela 37223 Clases de fin de semana 44807.5 Restricción del recreo 48900-48926 Suspensión y expulsión 48980-48985 Notificación a los padres/tutores 49000-49001 Prohibición del castigo corporal 49330-49335 Objetos lesivos CIVIL CÓDIGO 1714.1 Responsabilidad de los padres por la mala conducta del niño CÓDIGO",
+  "lawStart": "2024-01-01",
+  "findingIds": [],
+  "cds": [],
+  "linkUsed": "https://resources.finalsite.net/images/v1754276788/sequoiaunionorg/ipqsuu4okqssxffkllvu/TranslatedcopyofStudentHandbook2025-26.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-11-18",
+      "timestamp": "20251118042955",
+      "archiveUrl": "https://web.archive.org/web/20251118042955/https://resources.finalsite.net/images/v1754276788/sequoiaunionorg/ipqsuu4okqssxffkllvu/TranslatedcopyofStudentHandbook2025-26.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-11-18",
+  "lastSeen": "2025-11-18",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

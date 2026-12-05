@@ -1,0 +1,50 @@
+{
+  "cds": "00060373500000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "470dafae8eda2a8b",
+      "cds": null,
+      "districtCds": "00060300000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784667494/ssppsorg/k32gw6fpkgwqynmq17hq/Handbook-StudentActivities2026-27_1.pdf",
+      "title": "Handbook-StudentActivities2026-27_1.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:41.513Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ce15fc0f990a68f2",
+      "cds": null,
+      "districtCds": "00060300000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782140373/ssppsorg/udkhhxev1ljpeh2w8edz/StudentRightsandResponsibilitiesHandbook.pdf",
+      "title": "StudentRightsandResponsibilitiesHandbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:41.580Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "790c41245a49015a",
+      "cds": null,
+      "districtCds": "00060300000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782242474/ssppsorg/vgoumgncidtelxfec7wu/KidsChoiceFamilyHandbook.pdf",
+      "title": "KidsChoiceFamilyHandbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:42.141Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

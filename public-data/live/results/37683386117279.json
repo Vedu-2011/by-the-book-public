@@ -1,0 +1,36 @@
+{
+  "cds": "37683386117279",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e210aeec1f2accb6",
+      "cds": "37683386117279",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://cdn.prod.website-files.com/5c2e4a3de319b4e946b4d29f/60073373ed361c1ff88833c9_FamilyHandbook.pdf",
+      "title": "Family Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:14.986Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a0396aeec696204a",
+      "cds": "37683386117279",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://cdn.prod.website-files.com/5c2e4a3de319b4e946b4d29f/643598cf3fa6991e71babfc1_Scanned%20Documents.pdf",
+      "title": "Scanned Documents",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:15.002Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ca:a95bd79b812d0103:recess-punishment:p40:6bbd387542",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "a95bd79b812d0103",
+  "sourceUrl": "https://resources.finalsite.net/images/v1792447225/mpesdorg/vuhwshhgdtpyfh4vu9ej/2026-2027_DistrictHandbook_English.pdf",
+  "page": 40,
+  "quote": "Recess restriction (detention) limits the free time allotted to a student for disciplinary purposes. Students shall not be restricted from eating lunch nor from taking care of personal hygiene needs.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "43696176048045:a95bd79b812d0103:recess-punishment:p40",
+    "43696176048060:a95bd79b812d0103:recess-punishment:p40",
+    "43696176048078:a95bd79b812d0103:recess-punishment:p40",
+    "43696176067227:a95bd79b812d0103:recess-punishment:p40"
+  ],
+  "cds": [
+    "43696176048045",
+    "43696176048060",
+    "43696176048078",
+    "43696176067227"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1792447225/mpesdorg/vuhwshhgdtpyfh4vu9ej/2026-2027_DistrictHandbook_English.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

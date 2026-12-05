@@ -1,0 +1,22 @@
+{
+  "cds": "41810701000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8e6584930ea12e50",
+      "cds": "41810701000000",
+      "districtCds": "41810700000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1oLnWz-Ah9-M6sH0sCjwUyPCk2b7cJTJJXPo-SJe84Fk/edit",
+      "title": "Family Handbook 27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:11.591Z",
+      "kind": "gdoc",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

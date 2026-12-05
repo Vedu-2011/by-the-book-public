@@ -1,0 +1,50 @@
+{
+  "cds": "37683386039978",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37683386039978:8956cde19eb86074:recess-punishment:p5",
+      "cds": "37683386039978",
+      "docId": "8956cde19eb86074",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students who continue to be tardy will make up time at recess or after school.",
+      "page": 5,
+      "sourceUrl": "https://www.mckinley.sandiegounified.org/UserFiles/Servers/Server_27930652/File/about/policies/Parentstudent%20handbook%20McKinley%201314%20re.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:27.907Z",
+      "lastSeen": "2026-11-29T09:00:27.907Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8956cde19eb86074:recess-punishment:5:Students who continue to be tard"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "8956cde19eb86074",
+      "cds": "37683386039978",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.mckinley.sandiegounified.org/UserFiles/Servers/Server_27930652/File/about/policies/Parentstudent%20handbook%20McKinley%201314%20re.pdf",
+      "title": "San Diego City Schools",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:02.899Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,51 @@
+{
+  "citationId": "ca-gov-54956-9-sub-b1",
+  "code": "gov",
+  "section": "54956.9",
+  "status": "in_force",
+  "changeDate": "2022-01-01",
+  "handbooks": [
+    {
+      "handbookId": "4fc0b43c4b932e95",
+      "familyId": "CA-school:19101990000000:19101990128025+school:19101990000000:19101990139170|general-handbook:lashon academy charter",
+      "title": "Family Handbook – Lashon Academy Charter School",
+      "schoolYear": null,
+      "schoolCds": [
+        "19101990128025",
+        "19101990139170"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "58ba9bcac2c93cb3",
+      "familyId": "CA-school:19101990000000:19101990128025+school:19101990000000:19101990139170|general-handbook:lashon lashon updated 23",
+      "title": "Lashon Parent Student Handbook 24-25 English",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "19101990128025",
+        "19101990139170"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cee4b615a18b0b80",
+      "familyId": "CA-school:19101990000000:19101990128025+school:19101990000000:19101990139170|general-handbook:lashon as lashon as",
+      "title": "Lashon Parent Student Handbook 2026-2027 as of 6-10-2026.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990128025",
+        "19101990139170"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    }
+  ]
+}

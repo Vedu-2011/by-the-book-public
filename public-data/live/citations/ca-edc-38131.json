@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-38131",
+  "code": "edc",
+  "section": "38131",
+  "status": "in_force",
+  "changeDate": "2007-01-01",
+  "handbooks": [
+    {
+      "handbookId": "7aeacdfe90f683e3",
+      "familyId": "CA-district:31669280000000:|useoffacilityhandbookrev7 25 useoffacilityhandbookrev7 25",
+      "title": "UseofFacilityHandbookRev7-1-25.pdf",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    }
+  ]
+}

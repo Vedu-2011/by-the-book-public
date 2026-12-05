@@ -1,0 +1,71 @@
+{
+  "cds": "42890701000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "42890701000000:4cc61aa4a5ca00bd:mn-recess:p7",
+      "cds": "42890701000000",
+      "docId": "4cc61aa4a5ca00bd",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "Student Behavior Report Reflection Form at Lunch Walking Recess on Path PEACE Talk/Apology (if needed)",
+      "page": 7,
+      "sourceUrl": "https://www.ohmcs.org/s/OHMCS-Student-Conduct-Policy-1.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:02.929Z",
+      "lastSeen": "2026-11-28T04:21:02.930Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Student Behavior Report Walking Recess on Sidewalk PEACE Talk/Apology (if needed)",
+          "level": "possible"
+        }
+      ],
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4cc61aa4a5ca00bd:mn-recess:7:Student Behavior Report Walking ",
+        "4cc61aa4a5ca00bd:mn-recess:7:Student Behavior Report Reflecti"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "4cc61aa4a5ca00bd",
+      "cds": "42890701000000",
+      "districtCds": "42890700000000",
+      "scope": "school",
+      "url": "https://www.ohmcs.org/s/OHMCS-Student-Conduct-Policy-1.pdf",
+      "title": "OHMCS Student Code of Conduct Policy",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:22.839Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "16fc9794584b8860",
+      "cds": "42890701000000",
+      "districtCds": "42890700000000",
+      "scope": "school",
+      "url": "https://www.ohmcs.org/s/2025_2026-OHMCS-Parent-Student-Handbook.pdf",
+      "title": "OHMCS Parent/Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:41:23.344Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

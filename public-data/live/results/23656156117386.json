@@ -1,0 +1,22 @@
+{
+  "cds": "23656156117386",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a7b66f38ced6e4ae",
+      "cds": "23656156117386",
+      "districtCds": "23656150000000",
+      "scope": "school",
+      "url": "https://www.treeoflifeschool.net/s/Family-Handbook-2025-26.docx",
+      "title": "Family Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:10.923Z",
+      "kind": "docx",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

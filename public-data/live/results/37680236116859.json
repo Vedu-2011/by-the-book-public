@@ -1,0 +1,22 @@
+{
+  "cds": "37680236116859",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bf00cd89ef5f8435",
+      "cds": "37680236116859",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784305970/cvesdorg/cg06kvlpf4mhbmgxom9p/ParentHandbook20262027.pdf",
+      "title": "Chula Vista Elementary School District",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:55.810Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

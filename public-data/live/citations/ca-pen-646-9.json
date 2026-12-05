@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-pen-646-9",
+  "code": "pen",
+  "section": "646.9",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "789128706782421e",
+      "familyId": "CA-district:42691790000000:|general-handbook:nt student parent handbook",
+      "title": "nt Parent Handbook ‘24-25 (PDF)",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e63e842cd1e998a9",
+      "familyId": "CA-district:01611920000000:|antp web edit",
+      "title": "2026-27-ANTP English Web",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        22
+      ],
+      "quotes": []
+    }
+  ]
+}

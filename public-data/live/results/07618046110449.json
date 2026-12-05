@@ -1,0 +1,147 @@
+{
+  "cds": "07618046110449",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07618046110449:e8a7cd9abf862b1a:defiance-suspension:p10",
+      "cds": "07618046110449",
+      "docId": "e8a7cd9abf862b1a",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "any disruption of school activities or otherwise willful defiance of the valid authority of supervisors, teachers, administrators, school officials, or other school personnel engaged in the performance of their duties can also lead to suspension",
+      "page": 10,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/89a07a8c-df6c-4186-b881-967c2f71eeb6/Handbook%202025-2026.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.208Z",
+      "lastSeen": "2026-11-29T09:00:03.208Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e8a7cd9abf862b1a:defiance-suspension:10:any disruption of school activit"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "07618046110449:e8a7cd9abf862b1a:recess-punishment:p27",
+      "cds": "07618046110449",
+      "docId": "e8a7cd9abf862b1a",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Example consequences that may be used when school rules have been violated include: a. Denial of a Privilege: Lost privileges may include loss of playtime during recess,",
+      "page": 27,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/89a07a8c-df6c-4186-b881-967c2f71eeb6/Handbook%202025-2026.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.212Z",
+      "lastSeen": "2026-11-29T09:00:03.218Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Level 3 - Notification of parents, increase in loss of privilege or partial loss of recess, possible referral to Student Study Team, SCIP counselor or School Psychologist",
+          "level": "clear"
+        },
+        {
+          "quote": "e. Bench time: Students will be assigned to bench time during recess, lunch recess, or remain after school for a specified amount of time.",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e8a7cd9abf862b1a:recess-punishment:27:Level 3 - Notification of parent",
+        "e8a7cd9abf862b1a:recess-punishment:27:Example consequences that may be",
+        "e8a7cd9abf862b1a:recess-punishment:27:Bench time: Students will be ass",
+        "e8a7cd9abf862b1a:recess-punishment:27:e. Bench time: Students will be "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "07618046110449:3a055a60ff7a93a4:defiance-suspension:p39",
+      "cds": "07618046110449",
+      "docId": "3a055a60ff7a93a4",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "any disruption of school activities or otherwise willful defiance of the valid authority of supervisors, teachers, administrators, school officials, or other school personnel engaged in the performance of their duties can also lead to suspension",
+      "page": 39,
+      "sourceUrl": "https://docs.google.com/document/d/1fdUiWnq5HJkXs7YG65vemHMpvQV0B4jsK6Blsl2tPKA/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.239Z",
+      "lastSeen": "2026-11-29T09:00:03.241Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "3a055a60ff7a93a4:defiance-suspension:39:any disruption of school activit:school:07618046110449"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "4afc935a8524e432",
+      "cds": null,
+      "districtCds": "07618040000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/636bcd49-e10a-47e9-885a-e01800ca502c/26-27%20CSPP%20Handbook.pdf",
+      "title": "26-27 CSPP Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:15.307Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e8a7cd9abf862b1a",
+      "cds": "07618046110449",
+      "districtCds": "07618040000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/89a07a8c-df6c-4186-b881-967c2f71eeb6/Handbook%202025-2026.pdf",
+      "title": "Sycamore Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:15.898Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3a055a60ff7a93a4",
+      "cds": null,
+      "districtCds": "07618040000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1fdUiWnq5HJkXs7YG65vemHMpvQV0B4jsK6Blsl2tPKA/edit",
+      "title": "Annual Parents' Rights and Responsibilities Notice 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:15.346Z",
+      "kind": "gdoc",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

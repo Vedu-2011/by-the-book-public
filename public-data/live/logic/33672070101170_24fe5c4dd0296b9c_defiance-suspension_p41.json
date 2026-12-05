@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "findingId": "33672070101170:24fe5c4dd0296b9c:defiance-suspension:p41",
+  "findingIds": [
+    "33672070101170:24fe5c4dd0296b9c:defiance-suspension:p41"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "24fe5c4dd0296b9c",
+    "title": "FinalDraftCMIHandbook25-26Guardsman.pdf",
+    "url": "https://resources.finalsite.net/images/v1759244223/puhsdorg/lkdfsot6r2owpbvngp4c/FinalDraftCMIHandbook25-26Guardsman.pdf",
+    "fileHash": "d21d581cdf69d82adbea9b1eee92109d6e256acf71e6e4993586788259dc093c",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/24fe5c4dd0296b9c.jsonl"
+  },
+  "page": 41,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "2a40a6452903"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "Suspension for defiance EC § 48901.5, 48900 (k)",
+      "page": 41,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Suspension for defiance EC § 48901.5, 48900 (k)",
+      "page": 41,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "√ Suspension for defiance EC § 48901.5, 48900 (k).",
+      "page": 41,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 5",
+    "whatHappened": "A student in grade 5 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "Suspension for defiance EC § 48901.5, 48900 (k)",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 5."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "passages": [
+      {
+        "page": 35,
+        "start": 0,
+        "end": 660,
+        "why": "unless"
+      },
+      {
+        "page": 36,
+        "start": 812,
+        "end": 1676,
+        "why": "except"
+      },
+      {
+        "page": 42,
+        "start": 178,
+        "end": 1078,
+        "why": "except"
+      },
+      {
+        "page": 41,
+        "start": 498,
+        "end": 1398,
+        "why": "grade heading"
+      },
+      {
+        "page": 35,
+        "start": 977,
+        "end": 1877,
+        "why": "definition"
+      },
+      {
+        "page": 38,
+        "start": 729,
+        "end": 1581,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0005983,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Suspension for defiance EC § 48901.5, 48900 (k)"
+          ],
+          "reason": [
+            "Suspension for defiance EC § 48901.5, 48900 (k)"
+          ],
+          "force": [
+            "√ Suspension for defiance EC § 48901.5, 48900 (k)."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        5,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "d005f09723c2b5b0626c48315a078fa59542de587e2426010a59c4adffa1aa92",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-12-01T08:35:13.351Z"
+}

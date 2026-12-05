@@ -1,0 +1,22 @@
+{
+  "cds": "67-I003:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3377c3011d030655",
+      "cds": null,
+      "districtCds": "67-I003",
+      "scope": "district",
+      "url": "https://cdnsm5-ss7.sharpschool.com/UserFiles/Servers/Server_518160/Image/Student%20Handbook%20(1).pdf",
+      "title": "Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:33.143Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

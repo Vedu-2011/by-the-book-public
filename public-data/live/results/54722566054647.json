@@ -1,0 +1,36 @@
+{
+  "cds": "54722566054647",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "931c31634f9b0c73",
+      "cds": null,
+      "districtCds": "54722560000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1754322610/vusdorg/atc6zkihodazyo597prd/Parent-Student-Handbook-2025-2026.pdf",
+      "title": "FINAL DRAFT_25-26_VUSD-DistrictDirectory.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:15.360Z",
+      "kind": "pdf",
+      "pages": 181,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "22c9972b5cc5238b",
+      "cds": null,
+      "districtCds": "54722560000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786579273/vusdorg/uzpw6scg5krrkaivbqmg/Parent-Student-Handbook-2025-2026-251120.pdf",
+      "title": "ENG_2026-27_VUSD-DistrictDirectory.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:15.526Z",
+      "kind": "pdf",
+      "pages": 85,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

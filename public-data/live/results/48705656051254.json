@@ -1,0 +1,22 @@
+{
+  "cds": "48705656051254",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a3d5006c4794a770",
+      "cds": "48705656051254",
+      "districtCds": "48705650000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1786642490/travisusdorg/klo6xa0kvn2uqhbvemyh/CenterElementaryStudentHandbook2026-2027.pdf",
+      "title": "Center Elementary Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:21.822Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

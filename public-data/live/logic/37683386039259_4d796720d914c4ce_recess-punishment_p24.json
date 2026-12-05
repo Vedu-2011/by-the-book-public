@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37683386039259:4d796720d914c4ce:recess-punishment:p24",
+  "findingIds": [
+    "37683386039259:4d796720d914c4ce:recess-punishment:p24"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "4d796720d914c4ce",
+    "title": "*2026-2027 Parent Birney Handbook",
+    "url": "https://docs.google.com/document/d/1Y4PO5XtWHyyuL6nMmNKHH-Ic58UF7HGzhKi8k1ccqbo/edit",
+    "fileHash": "93d616bf891186a4af2fbc33486f722d13c719e26ed9841b6a650db3aa553e00",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/4d796720d914c4ce.jsonl"
+  },
+  "page": 24,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "f869d072b2e0"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "If unable to correct their behavior, a reflection slip will be required at the next recess.",
+      "page": 24,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "If unable to correct their behavior, a reflection slip will be required at the next recess.",
+      "page": 24,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "If unable to correct their behavior, a reflection slip will be required at the next recess.",
+      "page": 24,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "If unable to correct their behavior, a reflection slip will be required at the next recess.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passages": [
+      {
+        "page": 26,
+        "start": 0,
+        "end": 826,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001475,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "If unable to correct their behavior, a reflection slip will be required at the next recess."
+          ],
+          "force": [
+            "If unable to correct their behavior, a reflection slip will be required at the next recess."
+          ],
+          "reason": [
+            "If unable to correct their behavior, a reflection slip will be required at the next recess."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "5f8250068168825848e61548ca09a8c3369a852d63988ce37b2e98928d591580",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-12-01T08:35:19.741Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "510840010262001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e169496d6cd7f9d8",
+      "cds": null,
+      "districtCds": "51084001026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1sDD-aV_NA2-Mz-Smyy2sPW6p5Z7MHlxpoeVj0r3z0mo/edit",
+      "title": "SportsHandbook2026_27docx(1)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:23.764Z",
+      "kind": "gdoc",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

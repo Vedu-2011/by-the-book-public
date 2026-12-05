@@ -1,0 +1,22 @@
+{
+  "cds": "61-E020:972",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cddd0b3234599035",
+      "cds": null,
+      "districtCds": "61-E020",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1QtAmpsjiupqAvyAaTnJzwP_58FoUzC0N/edit",
+      "title": "CLA - 2023-2024 Student Handbook 7.6.23.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:04:48.957Z",
+      "kind": "gdoc",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

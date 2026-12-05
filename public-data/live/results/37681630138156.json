@@ -1,0 +1,22 @@
+{
+  "cds": "37681630138156",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "36f9dd2b7f542452",
+      "cds": "37681630138156",
+      "districtCds": "37681630000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/16rlsfIIwgUnY5PLfmXMKAjmYlGrZ7ARq00_OkpOyigY/edit",
+      "title": "JCS Mountain Oaks Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:06.478Z",
+      "kind": "gdoc",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "45699716050249",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ac22812a077fe97d",
+      "cds": null,
+      "districtCds": "45699710000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784743215/eesdnet/jrzurvy21ybucnxfaisg/DistrictHandbook2026-27.pdf",
+      "title": "District Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:33.309Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

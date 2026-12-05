@@ -1,0 +1,36 @@
+{
+  "cds": "37683386039697",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ccf465ed1562c50a",
+      "cds": "37683386039697",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.green.sandiegounified.org/UserFiles/Servers/Server_27851701/File/23-24%20Green%20Parent%20Handbook.pdf",
+      "title": "Green Parent Handbook 23-24",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:24:46.909Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e4b3075df7bf7b46",
+      "cds": "37683386039697",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.green.sandiegounified.org/UserFiles/Servers/Server_27851701/File/Green%20Parent%20Handbook%2023-24.pdf",
+      "title": "Green Parent Handbook 23-24",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:24:47.661Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

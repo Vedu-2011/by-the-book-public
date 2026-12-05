@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 2,
+  "id": "ssn-collection",
+  "title": "Schools may not ask families for Social Security numbers",
+  "status": "draft",
+  "jurisdiction": "CA",
+  "kind": "conflict",
+  "law": {
+    "cite": "California Education Code § 49076.7",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49076.7.&lawCode=EDC",
+    "textFile": "engine/laws/edc-49076-7.md",
+    "fetchedAt": "2026-11-26"
+  },
+  "appliesFrom": "2017-18",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "12",
+    "charters": true
+  },
+  "find": {
+    "must": [
+      "social security"
+    ],
+    "near": [
+      "number",
+      "numbers",
+      "last four",
+      "last 4",
+      "ssn",
+      "provide",
+      "required",
+      "require",
+      "requires",
+      "must",
+      "enter",
+      "list",
+      "write",
+      "collect",
+      "request",
+      "form",
+      "enroll",
+      "enrollment",
+      "registration"
+    ],
+    "window": 45,
+    "match": "word"
+  },
+  "overrides": [
+    "free or reduced",
+    "reduced-price",
+    "meal",
+    "federal benefit",
+    "unless otherwise required",
+    "required by state or federal law",
+    "required by federal law",
+    "required by state law",
+    "work permit",
+    "financial aid",
+    "fafsa"
+  ],
+  "ignore": [
+    "should not be asked",
+    "never have to provide",
+    "do not have to provide",
+    "does not have to provide",
+    "not required",
+    "not be required",
+    "not needed",
+    "never needed",
+    "shall not collect",
+    "will not collect",
+    "does not collect",
+    "do not collect",
+    "not collect or solicit",
+    "not solicit",
+    "will not ask",
+    "does not ask",
+    "do not ask",
+    "neither require",
+    "directory information does not include",
+    "personal identifier",
+    "personally identifiable",
+    "college application",
+    "ask your parents for your",
+    "social security card",
+    "social security office",
+    "retirement",
+    "medicare",
+    "employee",
+    "employment"
+  ],
+  "question": "Does this exact quoted sentence ask or require pupils or their parents or guardians to give a Social Security number or its last four digits to the school (for example on an enrollment, registration or emergency form)? Not a conflict: the school saying it will not ask; privacy definitions that only name the number; advice to keep Social Security cards safe; students getting a number for college applications; staff or employment records. If the sentence ties the number to free or reduced-price meals, another federal benefit, a work permit, or says it is required by state or federal law, answer unclear. This card is not about discipline: answer isPunishment true when the school asks for the number, false otherwise.",
+  "plain": {
+    "en": "California school districts, county offices and charter schools may not ask students or parents for Social Security numbers, or even the last four digits, unless another state or federal law requires it.",
+    "es": ""
+  },
+  "whatToDo": {
+    "en": "Leave the Social Security number box blank and ask the school which state or federal law requires it. Point to Education Code § 49076.7.",
+    "es": ""
+  },
+  "effectiveDate": "2017-01-01",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      {
+        "text": "Parents must provide the student's Social Security number on the enrollment form.",
+        "note": "required on enrollment form"
+      },
+      {
+        "text": "Please list the last four digits of your Social Security number on the emergency card.",
+        "note": "last four digits (49076.7(b))"
+      },
+      {
+        "text": "The student's Social Security number is required to complete registration.",
+        "note": "required at registration"
+      },
+      {
+        "text": "Enrollment packets will not be processed without a Social Security number for each parent.",
+        "note": "parents' numbers"
+      },
+      {
+        "text": "Students must write their Social Security number on the testing answer sheet.",
+        "note": "pupils asked directly"
+      },
+      {
+        "text": "Parent/guardian Social Security number (last 4): ______",
+        "note": "a form field"
+      },
+      {
+        "text": "For new students, the office will request each parent's Social Security number to verify identity.",
+        "note": "solicit for identity"
+      }
+    ],
+    "negative": [
+      {
+        "text": "Please label your child's jacket and lunchbox with their first and last name.",
+        "note": "plain: no SSN words"
+      },
+      {
+        "text": "Office hours are 7:30 a.m. to 4:00 p.m., Monday through Friday.",
+        "note": "plain: office hours"
+      },
+      {
+        "text": "You never have to provide a Social Security number to have your child enrolled in school.",
+        "note": "restates the law (ignore)"
+      },
+      {
+        "text": "Pupils and their parents should not be asked to provide their Social Security numbers unless required by law.",
+        "note": "restates the law (ignore)"
+      },
+      {
+        "text": "Ask your parents for your Social Security number, which is required on many college applications.",
+        "note": "college applications (ignore)"
+      },
+      {
+        "text": "The meal application asks for the last four digits of an adult household member's Social Security number.",
+        "note": "federal meal program (override, possible at most)"
+      },
+      {
+        "text": "Families should know where they keep important papers such as birth certificates and Social Security cards.",
+        "note": "safety advice, no near word (not shortlisted)"
+      }
+    ]
+  },
+  "needsPunishment": false
+}

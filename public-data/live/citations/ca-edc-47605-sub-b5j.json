@@ -1,0 +1,76 @@
+{
+  "citationId": "ca-edc-47605-sub-b5j",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "6f972257494674dd",
+      "familyId": "CA-school:34674470000000:34674470114983,34674470132399|general-handbook:student parent handbook 02 11",
+      "title": "Student & Parent Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "34674470114983",
+        "34674470132399"
+      ],
+      "pages": [
+        74
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "87008c449032e4aa",
+      "familyId": "CA-school:37683380000000:37683386119168|general-handbook",
+      "title": "Parent Handbook 2025-26 .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37683386119168"
+      ],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c89adbe431e06446",
+      "familyId": "CA-school:34674470000000:34674470114983,34674470132399|general-handbook:handbook",
+      "title": "Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "34674470114983",
+        "34674470132399"
+      ],
+      "pages": [
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a8ff1cc7712a4623",
+      "familyId": "CA-school:10767780000000:10767781030774|general-handbook:carter carter woodson student handbook final",
+      "title": "Carter G",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10767781030774"
+      ],
+      "pages": [
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f086b6d4bdb43bc5",
+      "familyId": "CA-school:10767780000000:10767781030774|general-handbook:dubois dubois student handbook",
+      "title": "W.E.B DuBois",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10767781030774"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    }
+  ]
+}

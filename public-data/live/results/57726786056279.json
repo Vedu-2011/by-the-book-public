@@ -1,0 +1,22 @@
+{
+  "cds": "57726786056279",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "708bb1431d70b841",
+      "cds": "57726786056279",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://pioneer.djusd.net/UserFiles/Servers/Server_1996642/File/Family%20Handbook%2019-20v1.pdf",
+      "title": "VERIFICATION OF HANDBOOK DISCUSSION",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:15:20.461Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

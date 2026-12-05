@@ -1,0 +1,22 @@
+{
+  "cds": "37735516099352",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5a94b82054a1dd80",
+      "cds": "37735516099352",
+      "districtCds": "37735510000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1UVBEWsffxTUs55Ax58CZcFOoHf11HI6U3yh1iYCfRZ4/edit",
+      "title": "Kelly Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:44.998Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "citationId": "ca-edc-47605-sub-e2a",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "cf96b7b8f218b8e2",
+      "familyId": "CA-school:10621660000000:10621660140038|general-handbook:wscs revised 25 wscs revised 25",
+      "title": "WSCS Parent Handbook-Final-Revised 06-24-25",
+      "schoolYear": null,
+      "schoolCds": [
+        "10621660140038"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8af0958a602b6909",
+      "familyId": "CA-school:19101990000000:19101996116883+school:19648810000000:19648810136945|general-handbook:odyssey charter schools mam edits clean 4931 0887 2886 ocs ps hanbook gb approved 62326",
+      "title": "2026-2027 Odyssey Charter Schools Parent Student Handbook (MAM edits) CLEAN (4931-0887-2886.v3).docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101996116883",
+        "19648810136945"
+      ],
+      "pages": [
+        72
+      ],
+      "quotes": []
+    }
+  ]
+}

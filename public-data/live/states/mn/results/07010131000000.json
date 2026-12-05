@@ -1,0 +1,65 @@
+{
+  "cds": "07010131000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07010131000000:84683a4558ce2141:mn-recess:p23",
+      "cds": "07010131000000",
+      "docId": "84683a4558ce2141",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "Recess may be withheld if: 1) A student causes, or is likely to cause harm to other students or staff.",
+      "page": 23,
+      "sourceUrl": "https://docs.google.com/document/d/1BdphYTSkFf7kdYxCcPB60EFTIOvnO1ZIc5yeIuiz-ZM/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:01.186Z",
+      "lastSeen": "2026-11-28T04:21:01.186Z",
+      "status": "open",
+      "note": "The passage may describe the serious-harm exception, but does not state the law's full threshold; treat it as a possible issue for human review.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "84683a4558ce2141:mn-recess:23:Recess may be withheld if: 1) A "
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "84683a4558ce2141",
+      "cds": null,
+      "districtCds": "07010100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1BdphYTSkFf7kdYxCcPB60EFTIOvnO1ZIc5yeIuiz-ZM/edit",
+      "title": "2026-27 LES Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:08.457Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c0895146a5553e24",
+      "cds": null,
+      "districtCds": "07010100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1SNxCt37wyYedSExepsTrPixe4JVKyz76jlnligwdWDk/edit",
+      "title": "2026-2027 BVS Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:10.407Z",
+      "kind": "gdoc",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

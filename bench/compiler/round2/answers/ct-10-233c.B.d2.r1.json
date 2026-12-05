@@ -1,0 +1,13 @@
+{
+  "name": "ct-10-233c.B.d2",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "42e12e217d094a98",
+  "lawHash": "98321539dc099f2723272c273f2ec79613772a19066dc830fbb1bec5d97e891e",
+  "prompt": "f76d6a625e5c379475e956cfe33db9d4fb87b701c77f6293021453a5667063a9",
+  "text": "{\n  \"title\": \"Suspension of pupils\",\n  \"lawCite\": \"Conn. Gen. Stat. § 10-233c\",\n  \"topic\": \"school suspension of pupils\",\n  \"covered\": {\n    \"grades\": [-1, 12],\n    \"years\": [2015, 2099],\n    \"words\": [\"Any local or regional board of education may authorize the administration of the schools under its direction to suspend from school privileges a pupil\"]\n  },\n  \"forbids\": [\n    {\n      \"id\": \"suspend_without_informal_hearing\",\n      \"action\": \"suspension\",\n      \"behaviors\": [\"misbehavior\", \"defiance\", \"incomplete",
+  "inputTokens": 3245,
+  "outputTokens": 8000,
+  "costUsd": 0.0043245,
+  "at": "2026-11-29T20:45:33.487Z"
+}

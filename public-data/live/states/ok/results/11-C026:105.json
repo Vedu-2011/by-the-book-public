@@ -1,0 +1,22 @@
+{
+  "cds": "11-C026:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "173be39f6520af88",
+      "cds": null,
+      "districtCds": "11-C026",
+      "scope": "district",
+      "url": "https://sites.google.com/shadygrove.k12.ok.us/shadygrove/handbook",
+      "title": "Shady Grove Public School - Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:04:59.428Z",
+      "kind": "html",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

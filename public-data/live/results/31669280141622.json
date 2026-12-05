@@ -1,0 +1,22 @@
+{
+  "cds": "31669280141622",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7001736203346a4a",
+      "cds": "31669280141622",
+      "districtCds": "31669280000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1yn_c1-umW1aXZEidqK4M_jVm7hRbch5z3fNZfo2525E/edit",
+      "title": "PCI CB Parent-Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:08.488Z",
+      "kind": "gdoc",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

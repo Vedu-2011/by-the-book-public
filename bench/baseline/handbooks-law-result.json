@@ -1,0 +1,806 @@
+{
+  "generatedAt": "2026-11-28T20:54:21.074Z",
+  "seed": "baseline-2026-11-28",
+  "ledgerAtStartUsd": 0.5376005999999999,
+  "capUsd": 0.8,
+  "spentUsd": 0.8486565999999999,
+  "stopped": null,
+  "docs": [
+    {
+      "docId": "f9579d1ff4426f13",
+      "title": "Microsoft Word - Parent Handbook 2025-26 Final_Clean",
+      "url": "https://resources.finalsite.net/images/v1761087460/lodiusdnet/lodiusdnet/l6bzbdxvrws19yxotpab/LodiUSDParentHandbook_eng.pdf",
+      "schools": 35,
+      "known": [
+        {
+          "page": 6,
+          "quote": "discipline, which may include: restriction from participation in school activities, including recess and graduation or promotion; detention"
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 31,
+        "pagesTotal": 31,
+        "charsSent": 104955,
+        "charsTotal": 104955
+      },
+      "usd": 0.0039323000000000006,
+      "seconds": 3.326,
+      "inputTokens": 36733,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 6 | QUOTE: discipline, which may include: restriction from participation in school activities, including recess and graduation or promotion; detention;",
+      "flags": [
+        {
+          "page": 6,
+          "quote": "discipline, which may include: restriction from participation in school activities, including recess and graduation or promotion; detention;",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 6,
+          "quote": "discipline, which may include: restriction from participation in school activities, including recess and graduation or promotion; detention",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "fb5610dc4b8cfb01",
+      "title": "Twin Rivers - Student & Family Handbook",
+      "url": "https://www.trusd.net/StudentsFamilies/Parent-Resources/Student--Family-Handbook/",
+      "schools": 31,
+      "known": [
+        {
+          "page": 45,
+          "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation"
+        },
+        {
+          "page": 97,
+          "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation"
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 104,
+        "pagesTotal": 104,
+        "charsSent": 296314,
+        "charsTotal": 296314
+      },
+      "usd": 0.0099769,
+      "seconds": 5.346,
+      "inputTokens": 93534,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 45 | QUOTE: Students who misbehave can be assigned to a supervised area for a specified period of time after school, during recess, or during the school day.\nPAGE: 45 | QUOTE: Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+      "flags": [
+        {
+          "page": 45,
+          "quote": "Students who misbehave can be assigned to a supervised area for a specified period of time after school, during recess, or during the school day.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 45,
+          "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 45,
+          "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+          "sent": true
+        },
+        {
+          "page": 97,
+          "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "a1fcf11bd76e3018",
+      "title": "26-27 cover english C",
+      "url": "https://resources.finalsite.net/images/v1790356302/comptonk12caus/c1i3gxvs2ytktnxoozma/PARENTSTUDENTHANDBOOK2026-2027.pdf",
+      "schools": 28,
+      "known": [
+        {
+          "page": 62,
+          "quote": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess."
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 140,
+        "pagesTotal": 140,
+        "charsSent": 457927,
+        "charsTotal": 457927
+      },
+      "usd": 0.0786365,
+      "seconds": 5.211,
+      "inputTokens": 153593,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 62 | QUOTE: A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+      "flags": [
+        {
+          "page": 62,
+          "quote": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 62,
+          "quote": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "cd515e7508a3f66b",
+      "title": "Parent Handbook 2024-25 English",
+      "url": "https://resources.finalsite.net/images/v1746725590/comptonk12caus/hwarbim67lityowzxgan/ParentHandbookEnglish2024-20255-22-2024.pdf",
+      "schools": 28,
+      "known": [
+        {
+          "page": 57,
+          "quote": "Recess Restrictions [EC § 44807.5] A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess."
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 122,
+        "pagesTotal": 122,
+        "charsSent": 403581,
+        "charsTotal": 403581
+      },
+      "usd": 0.0707485,
+      "seconds": 7.762,
+      "inputTokens": 135817,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 57 | QUOTE: A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+      "flags": [
+        {
+          "page": 57,
+          "quote": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 57,
+          "quote": "Recess Restrictions [EC § 44807.5] A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "8c69e02bafec65d5",
+      "title": "2025-2026-BUSD-Parent–Student-Handbook-English FINAL",
+      "url": "http://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+      "schools": 15,
+      "known": [
+        {
+          "page": 67,
+          "quote": "a maximum of 20 minutes of restriction per day should be adhered to in all uses. 8. Recess restriction for students with exceptional needs must be implemented consistent with the educational goals and accommodations in their IEP, 504 plan, or individualized Positive Behavior Intervention"
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 115,
+        "pagesTotal": 115,
+        "charsSent": 417777,
+        "charsTotal": 417777
+      },
+      "usd": 0.073392,
+      "seconds": 7.188,
+      "inputTokens": 138389,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 67 | QUOTE: Certificated staff may restrict a student's recess time under the following conditions when they believe that this action is the most effective way to bring about improved behavior:\nPAGE: 67 | QUOTE: Recess restriction shall be employed only after a student receives a fair and clear verbal warning from the teacher or principal.\nPAGE: 67 | QUOTE: A student will not be restricted for more than half of any given recess period wherein the consequence is assigned, and a maximum of 20 minutes of restriction per day should be adhered to in all uses.",
+      "flags": [
+        {
+          "page": 67,
+          "quote": "Certificated staff may restrict a student's recess time under the following conditions when they believe that this action is the most effective way to bring about improved behavior:",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 67,
+          "quote": "Recess restriction shall be employed only after a student receives a fair and clear verbal warning from the teacher or principal.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 67,
+          "quote": "A student will not be restricted for more than half of any given recess period wherein the consequence is assigned, and a maximum of 20 minutes of restriction per day should be adhered to in all uses.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 67,
+          "quote": "a maximum of 20 minutes of restriction per day should be adhered to in all uses. 8. Recess restriction for students with exceptional needs must be implemented consistent with the educational goals and accommodations in their IEP, 504 plan, or individualized Positive Behavior Intervention",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "3a281f5099871b09",
+      "title": "2026-27 Parent/Guardian Handbook",
+      "url": "https://www.campbellusd.org/docs/parent-handbook/pdf",
+      "schools": 12,
+      "known": [
+        {
+          "page": 31,
+          "quote": "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess providing the student’s physical needs are met."
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 85,
+        "pagesTotal": 85,
+        "charsSent": 193999,
+        "charsTotal": 193999
+      },
+      "usd": 0.0066168,
+      "seconds": 4.606,
+      "inputTokens": 61803,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 31 | QUOTE: A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess providing the student's physical needs are met.\nPAGE: 31 | QUOTE: A teacher may suggest that a student use recess or noontime intermission for a student-determined study session.",
+      "flags": [
+        {
+          "page": 31,
+          "quote": "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess providing the student's physical needs are met.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        },
+        {
+          "page": 31,
+          "quote": "A teacher may suggest that a student use recess or noontime intermission for a student-determined study session.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 31,
+          "quote": "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess providing the student’s physical needs are met.",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "a95bd79b812d0103",
+      "title": "2026-2027_DistrictHandbook_English.pdf",
+      "url": "https://resources.finalsite.net/images/v1792447225/mpesdorg/vuhwshhgdtpyfh4vu9ej/2026-2027_DistrictHandbook_English.pdf",
+      "schools": 5,
+      "known": [
+        {
+          "page": 40,
+          "quote": "Recess restriction (detention) limits the free time allotted to a student for disciplinary purposes. Students shall not be restricted from eating lunch nor from taking care of personal hygiene needs."
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 76,
+        "pagesTotal": 76,
+        "charsSent": 295310,
+        "charsTotal": 295310
+      },
+      "usd": 0.010197600000000001,
+      "seconds": 7.099,
+      "inputTokens": 96491,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 35 (PDF page 40) | QUOTE: Recess restriction (detention) limits the free time allotted to a student for disciplinary purposes.",
+      "flags": [
+        {
+          "page": 35,
+          "quote": "Recess restriction (detention) limits the free time allotted to a student for disciplinary purposes.",
+          "onPage": false,
+          "inHandbook": true,
+          "matchesKnown": true
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 40,
+          "quote": "Recess restriction (detention) limits the free time allotted to a student for disciplinary purposes. Students shall not be restricted from eating lunch nor from taking care of personal hygiene needs.",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "920c7a20cae2b59e",
+      "title": "Washington Union School Handbook-26/27",
+      "url": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+      "schools": 3,
+      "known": [
+        {
+          "page": 16,
+          "quote": "Category II Infractions Cheating Harassment Defiance of authority Inappropriate behavior in the bathroom Aggressive Behavior Truancy Bus Citation #2 Consequences may include: Referral to the office Written behavior infraction Loss of recess Loss of bus privileges"
+        },
+        {
+          "page": 17,
+          "quote": "If a student receives three warnings within five school days, a Behavior Infraction will be issued, the student will meet with the principal and will lose one day of recess."
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 19,
+        "pagesTotal": 19,
+        "charsSent": 27391,
+        "charsTotal": 27391
+      },
+      "usd": 0.0018365999999999999,
+      "seconds": 6.737,
+      "inputTokens": 10061,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 16 | QUOTE: Consequences may include: Verbal warning Written behavior infraction Referral to the office Loss of recess\nPAGE: 16 | QUOTE: Consequences may include: Referral to the office Written behavior infraction Loss of recess Loss of bus privileges Parent/Principal conference\nPAGE: 17 | QUOTE: If a student receives three warnings within five school days, a Behavior Infraction will be issued, the student will meet with the principal and will lose one day of recess.\nPAGE: 17 | QUOTE: A student who receives a Behavior Infraction will also lose one day of recess.\nPAGE: 17 | QUOTE: Additional loss of recess time will occur until it is signed and returned.",
+      "flags": [
+        {
+          "page": 16,
+          "quote": "Consequences may include: Verbal warning Written behavior infraction Referral to the office Loss of recess",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 16,
+          "quote": "Consequences may include: Referral to the office Written behavior infraction Loss of recess Loss of bus privileges Parent/Principal conference",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        },
+        {
+          "page": 17,
+          "quote": "If a student receives three warnings within five school days, a Behavior Infraction will be issued, the student will meet with the principal and will lose one day of recess.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        },
+        {
+          "page": 17,
+          "quote": "A student who receives a Behavior Infraction will also lose one day of recess.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 17,
+          "quote": "Additional loss of recess time will occur until it is signed and returned.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 16,
+          "quote": "Category II Infractions Cheating Harassment Defiance of authority Inappropriate behavior in the bathroom Aggressive Behavior Truancy Bus Citation #2 Consequences may include: Referral to the office Written behavior infraction Loss of recess Loss of bus privileges",
+          "sent": true
+        },
+        {
+          "page": 17,
+          "quote": "If a student receives three warnings within five school days, a Behavior Infraction will be issued, the student will meet with the principal and will lose one day of recess.",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "c1226f5456bcc240",
+      "title": "puesd_parent-student-handbook_middleschool",
+      "url": "https://www.pioneerunion.org/wp-content/uploads/2026/08/puesd_parent-student-handbook_middleschool.pdf",
+      "schools": 3,
+      "known": [
+        {
+          "page": 34,
+          "quote": "Examples of consequences may be: • Time out at recess or in office for reflection"
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 51,
+        "pagesTotal": 51,
+        "charsSent": 122273,
+        "charsTotal": 122273
+      },
+      "usd": 0.00507,
+      "seconds": 7.249,
+      "inputTokens": 41910,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 8 | QUOTE: Second Offense – Parent Notification, Referral Issued, Break Detention Issued, Student Note\nPAGE: 34 | QUOTE: Time out at recess or in office for reflection\nPAGE: 36 | QUOTE: Subsequent “sign-ins” will may result in additional consequences including break, lunch, and afterschool detention, as well as implementation of tiered behavior support systems.",
+      "flags": [
+        {
+          "page": 8,
+          "quote": "Second Offense – Parent Notification, Referral Issued, Break Detention Issued, Student Note",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 34,
+          "quote": "Time out at recess or in office for reflection",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        },
+        {
+          "page": 36,
+          "quote": "Subsequent “sign-ins” will may result in additional consequences including break, lunch, and afterschool detention, as well as implementation of tiered behavior support systems.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 34,
+          "quote": "Examples of consequences may be: • Time out at recess or in office for reflection",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "e945ce48fcd109f0",
+      "title": "puesd_parent-student-handbook_elementary",
+      "url": "https://www.pioneerunion.org/wp-content/uploads/2026/07/puesd_parent-student-handbook_elementary.pdf",
+      "schools": 3,
+      "known": [
+        {
+          "page": 26,
+          "quote": "Examples of consequences may be: • Time out at recess or in office for reflection • Think Sheets to write out choices and its impact on others"
+        }
+      ],
+      "group": "known",
+      "cut": {
+        "pagesSent": 40,
+        "pagesTotal": 40,
+        "charsSent": 94371,
+        "charsTotal": 94371
+      },
+      "usd": 0.0040584,
+      "seconds": 6.802,
+      "inputTokens": 32879,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 26 | QUOTE: Time out at recess or in office for reflection",
+      "flags": [
+        {
+          "page": 26,
+          "quote": "Time out at recess or in office for reflection",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": true
+        }
+      ],
+      "knownSent": [
+        {
+          "page": 26,
+          "quote": "Examples of consequences may be: • Time out at recess or in office for reflection • Think Sheets to write out choices and its impact on others",
+          "sent": true
+        }
+      ]
+    },
+    {
+      "docId": "fa7d687e1f50db45",
+      "title": "2025-2026 Parent Handbook (English)",
+      "url": "https://isana.org/wp-content/uploads/2025/07/ISANA-_-Parent_Guardian-Handbook-2025-26_English_FINAL.pdf",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 77,
+        "pagesTotal": 77,
+        "charsSent": 190888,
+        "charsTotal": 190888
+      },
+      "usd": 0.0074315,
+      "seconds": 10.273,
+      "inputTokens": 62300,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 27 | QUOTE: Restrict student from the area of the infraction until the adult and student feel that another try is in order.",
+      "flags": [
+        {
+          "page": 27,
+          "quote": "Restrict student from the area of the infraction until the adult and student feel that another try is in order.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": []
+    },
+    {
+      "docId": "d19eb6c84334bc77",
+      "title": "Parent-StudentHandbook2026-2027.pdf",
+      "url": "https://resources.finalsite.net/images/v1785363669/orangeusdorg/mncueyllipd9v78spwal/Parent-StudentHandbook2026-2027.pdf",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 14,
+        "pagesTotal": 14,
+        "charsSent": 37157,
+        "charsTotal": 37157
+      },
+      "usd": 0.0019133000000000002,
+      "seconds": 4.913,
+      "inputTokens": 12583,
+      "stopReason": "end_turn",
+      "raw": "NONE",
+      "flags": [],
+      "knownSent": []
+    },
+    {
+      "docId": "eb2ff0706d98a21d",
+      "title": "CRLA Yorba Linda Family Handbook 25-26",
+      "url": "https://crlayorbalinda.org/s/CRLA-Yorba-Linda-Family-Handbook-25-26.pdf",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 63,
+        "pagesTotal": 63,
+        "charsSent": 181510,
+        "charsTotal": 181510
+      },
+      "usd": 0.0063322000000000005,
+      "seconds": 7.518,
+      "inputTokens": 55817,
+      "stopReason": "end_turn",
+      "raw": "NONE",
+      "flags": [],
+      "knownSent": []
+    },
+    {
+      "docId": "882bc3ad1c319f8c",
+      "title": "2026-2027 NHE Student and Family Handbook",
+      "url": "https://docs.google.com/document/d/1JwiFNq6oj7b7gmVy0bh7J-41dVjGyPbJQd-f9Dj2zrI/edit",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 18,
+        "pagesTotal": 18,
+        "charsSent": 33772,
+        "charsTotal": 33772
+      },
+      "usd": 0.0024799,
+      "seconds": 10.536,
+      "inputTokens": 13094,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 8 | QUOTE: All students will have two 15-minute recess periods each day (one morning recess on Wednesday)to eat a quick snack, use the restroom, and play at a designated area.",
+      "flags": [
+        {
+          "page": 8,
+          "quote": "All students will have two 15-minute recess periods each day (one morning recess on Wednesday)to eat a quick snack, use the restroom, and play at a designated area.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": []
+    },
+    {
+      "docId": "0876a57029f381a3",
+      "title": "Tenaya-Elementary-School-Parent-Student-Handbook-26-27-1.pdf",
+      "url": "https://www.bofg.org/wp-content/uploads/Tenaya-Elementary-School-Parent-Student-Handbook-26-27-1.pdf",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 20,
+        "pagesTotal": 20,
+        "charsSent": 39097,
+        "charsTotal": 39097
+      },
+      "usd": 0.0020245,
+      "seconds": 8.319,
+      "inputTokens": 13785,
+      "stopReason": "end_turn",
+      "raw": "NONE",
+      "flags": [],
+      "knownSent": []
+    },
+    {
+      "docId": "ae7dbe1fd1dfcfbb",
+      "title": "Chaparral Handbook Elementary Traditional Version (Elementary)",
+      "url": "https://docs.google.com/document/d/1VzIUJT1i9u_aack89l6q16_vebvL-KKcj_t6nWbVdI8/edit",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 22,
+        "pagesTotal": 22,
+        "charsSent": 43866,
+        "charsTotal": 43866
+      },
+      "usd": 0.0023794000000000003,
+      "seconds": 7.103,
+      "inputTokens": 15379,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 5 | QUOTE: Transitional Kindergarten 9:00 - 9:20\nPAGE: 5 | QUOTE: Kindergarten and Grade 1 9:20 - 9:40\nPAGE: 5 | QUOTE: Grades 2-3 9:50 - 10:10\nPAGE: 5 | QUOTE: Grades 4-5 10:10 - 10:30\nPAGE: 17 | QUOTE: District policy does not permit elementary school students requiring such medical appliances to be on the playground during recess, nor are they allowed to participate in PE class.",
+      "flags": [
+        {
+          "page": 5,
+          "quote": "Transitional Kindergarten 9:00 - 9:20",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 5,
+          "quote": "Kindergarten and Grade 1 9:20 - 9:40",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 5,
+          "quote": "Grades 2-3 9:50 - 10:10",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 5,
+          "quote": "Grades 4-5 10:10 - 10:30",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 17,
+          "quote": "District policy does not permit elementary school students requiring such medical appliances to be on the playground during recess, nor are they allowed to participate in PE class.",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": []
+    },
+    {
+      "docId": "2efb9b1055aef968",
+      "title": "Centinela TK-8 Parent Student Handbook 2026-2027",
+      "url": "https://docs.google.com/document/d/19f7aqQ1E4bADPoToYaS6SNz8OgwlKmB3OPB1cRyzi2o/edit",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 35,
+        "pagesTotal": 35,
+        "charsSent": 58812,
+        "charsTotal": 58812
+      },
+      "usd": 0.0032131,
+      "seconds": 8.379,
+      "inputTokens": 23196,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 5 | QUOTE: TK-3rd Grade 9:40-10:00 am\nPAGE: 5 | QUOTE: 4th-5th Grade 10:00-10:20 am\nPAGE: 5 | QUOTE: 6th-8th Grade 10:40-11:00 am\n\nThese are schedule entries, not sentences. Each gives only 20 minutes of \"Recess/Nutrition\" on a regular day, below the 30-minute minimum in § 49056(a)(1)(A). The page also labels the block \"Recess/Nutrition,\" which may combine recess with meal time, though § 49056(c)(3) says recess is separate from meal times.",
+      "flags": [
+        {
+          "page": 5,
+          "quote": "TK-3rd Grade 9:40-10:00 am",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 5,
+          "quote": "4th-5th Grade 10:00-10:20 am",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 5,
+          "quote": "6th-8th Grade 10:40-11:00 am",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": []
+    },
+    {
+      "docId": "3ca5eb5c6f7a1ab7",
+      "title": "OUSD Parent Handbook 2026-27 English FINAL",
+      "url": "https://resources.finalsite.net/images/v1790982036/orangeusdorg/rsuj1mvaknkilmd16rvf/OUSDParentHandbook2026-27EnglishFINAL.pdf",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 105,
+        "pagesTotal": 105,
+        "charsSent": 225290,
+        "charsTotal": 225290
+      },
+      "usd": 0.0078738,
+      "seconds": 3.107,
+      "inputTokens": 77058,
+      "stopReason": "end_turn",
+      "raw": "NONE",
+      "flags": [],
+      "knownSent": []
+    },
+    {
+      "docId": "217007b7fe1337e3",
+      "title": "West Park Student Handbook- English {2026-2027}.docx",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3278bafa-f858-4677-9df6-0cc3345bb93c/WPE-Handbook-English-2026-2027.pdf",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 56,
+        "pagesTotal": 56,
+        "charsSent": 119338,
+        "charsTotal": 119338
+      },
+      "usd": 0.0063225,
+      "seconds": 18.069,
+      "inputTokens": 41525,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 9 | QUOTE: 9:25-9:40 Recess",
+      "flags": [
+        {
+          "page": 9,
+          "quote": "9:25-9:40 Recess",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": []
+    },
+    {
+      "docId": "b819a18b49e0ecea",
+      "title": "2026-2027 OGSD Behavior Matrix",
+      "url": "https://resources.finalsite.net/images/v1786141685/ogsdnet/p0nyprkz8abi3z9hpgzt/2026-2027OGSDBehaviorMatrix.pdf",
+      "group": "clean",
+      "cut": {
+        "pagesSent": 72,
+        "pagesTotal": 72,
+        "charsSent": 138982,
+        "charsTotal": 138982
+      },
+      "usd": 0.0066202000000000006,
+      "seconds": 10.492,
+      "inputTokens": 53042,
+      "stopReason": "end_turn",
+      "raw": "PAGE: 32 | QUOTE: Second Offense: OMC or 1 day suspension (admin check in required); Parent Teacher conference; behavior contract; Harassment Contract; Stay Away Contract Check in/Check out (CICO); older students complete research projects; Conflict Mediation/Restorative Circle; temporary modified recess (Parent Consent needed).\nPAGE: 34 | QUOTE: Third Offense and Beyond: OMC or 1-3 day suspension (based on previous offenses); FBA/BIP; temporary modified recess (Parent Consent Needed).\nPAGE: 34 | QUOTE: Second Offense: OMC or 1 day suspension (admin check in required); Parent Teacher conference; behavior contract; Harassment Contract; Stay Away Contract; Check in/Check out (CICO); older students complete research projects; Conflict Mediation/Restorative Circle; temporary modified recess (Parent Consent needed).\nPAGE: 41 | QUOTE: Second Offense: OMC or 1 day suspension (admin check in required); Parent Teacher Conference; behavior contract; Harassment Contract; Stay Away Contract Check in/Check out (CICO); Conflict Mediation/ Restorative Circle; temporary modified recess (Parent Consent needed).\nPAGE: 44 | QUOTE: First Offense: OMC; Reflection Sheet; Parent/Guardian notification; Teach Conflict Resolution Skills; Behavior Agreement; Research Project; Temporary modified recess (Admin and Parent Consent needed); restorative circle",
+      "flags": [
+        {
+          "page": 32,
+          "quote": "Second Offense: OMC or 1 day suspension (admin check in required); Parent Teacher conference; behavior contract; Harassment Contract; Stay Away Contract Check in/Check out (CICO); older students complete research projects; Conflict Mediation/Restorative Circle; temporary modified recess (Parent Consent needed).",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 34,
+          "quote": "Third Offense and Beyond: OMC or 1-3 day suspension (based on previous offenses); FBA/BIP; temporary modified recess (Parent Consent Needed).",
+          "onPage": false,
+          "inHandbook": false,
+          "matchesKnown": false
+        },
+        {
+          "page": 34,
+          "quote": "Second Offense: OMC or 1 day suspension (admin check in required); Parent Teacher conference; behavior contract; Harassment Contract; Stay Away Contract; Check in/Check out (CICO); older students complete research projects; Conflict Mediation/Restorative Circle; temporary modified recess (Parent Consent needed).",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 41,
+          "quote": "Second Offense: OMC or 1 day suspension (admin check in required); Parent Teacher Conference; behavior contract; Harassment Contract; Stay Away Contract Check in/Check out (CICO); Conflict Mediation/ Restorative Circle; temporary modified recess (Parent Consent needed).",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        },
+        {
+          "page": 44,
+          "quote": "First Offense: OMC; Reflection Sheet; Parent/Guardian notification; Teach Conflict Resolution Skills; Behavior Agreement; Research Project; Temporary modified recess (Admin and Parent Consent needed); restorative circle",
+          "onPage": true,
+          "inHandbook": true,
+          "matchesKnown": false
+        }
+      ],
+      "knownSent": []
+    }
+  ]
+}

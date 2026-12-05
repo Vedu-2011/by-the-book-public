@@ -1,0 +1,50 @@
+{
+  "cds": "050160150043001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2849d416fe4a41a3",
+      "cds": null,
+      "districtCds": "05016015004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1j6y2JxsIyKYngqaUI06xPu_zLlSB1zOPorcWpO406PQ/edit",
+      "title": "D15 Parent/Student Handbook 2026-27 - SPANISH",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:13.326Z",
+      "kind": "gdoc",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "7a13faef3252b85c",
+      "cds": null,
+      "districtCds": "05016015004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1NHLewnVeiZrMNPR3tSxdcxk7GBDwWreorJADO8qNz8Q/edit",
+      "title": "D15 Parent/Student Handbook 2026-27 - ENGLISH",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:13.767Z",
+      "kind": "gdoc",
+      "pages": 90,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e48a60983eedc350",
+      "cds": null,
+      "districtCds": "05016015004",
+      "scope": "district",
+      "url": "https://www.ccsd15.net/our-district/departments/communications/parent-handbook",
+      "title": "Parent/Student Handbook - Community Consolidated School District 15",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:14.493Z",
+      "kind": "html",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

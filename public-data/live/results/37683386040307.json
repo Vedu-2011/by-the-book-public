@@ -1,0 +1,22 @@
+{
+  "cds": "37683386040307",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "922be3789687c16c",
+      "cds": "37683386040307",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1smQd3UPZhMYAw_d5OcRpYPHjDibuxNvkOTF1A4jtTRk/edit",
+      "title": "Student Handbook.doc",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:13.370Z",
+      "kind": "gdoc",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

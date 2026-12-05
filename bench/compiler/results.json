@@ -1,0 +1,499 @@
+[
+  {
+    "lawId": "ca-49056",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 0,
+    "ab": {
+      "same": false,
+      "count": 98
+    },
+    "aSecond": {
+      "same": false,
+      "count": 168
+    },
+    "aHand": {
+      "same": false,
+      "count": 228
+    },
+    "bHand": {
+      "same": false,
+      "count": 130
+    },
+    "cases": 10,
+    "mutations": {
+      "total": 5,
+      "caught": 5,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 2,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(3) Recess shall comply with a pupil’s individualized education program or pupil’s plan pursuant to Section 504 of the federal Rehabilitation Act of 1973 (29 U.S.C."
+        ],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(3) Recess shall comply with a pupil’s individualized education program or pupil’s plan pursuant to Section 504 of the federal Rehabilitation Act of 1973 (29 U.S.C."
+        ],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ca-48900",
+    "status": "needs a person: a compilation failed a code check",
+    "newWords": 3,
+    "ab": {
+      "same": false,
+      "count": 1390
+    },
+    "aSecond": null,
+    "aHand": {
+      "same": false,
+      "count": 742
+    },
+    "bHand": {
+      "same": false,
+      "count": 986
+    },
+    "cases": 46,
+    "mutations": {
+      "total": 18,
+      "caught": 17,
+      "sameMeaning": 1
+    },
+    "rounds": {
+      "A": 2,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": false,
+        "parseError": "JSON: Expected ',' or ']' after array element in JSON at position 5818 (line 24 column 304)",
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      },
+      "B": {
+        "parsed": false,
+        "parseError": "no JSON object in the answer",
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "il-27-715",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 0,
+    "ab": {
+      "same": false,
+      "count": 144
+    },
+    "aSecond": null,
+    "aHand": {
+      "same": false,
+      "count": 324
+    },
+    "bHand": {
+      "same": false,
+      "count": 228
+    },
+    "cases": 10,
+    "mutations": {
+      "total": 5,
+      "caught": 5,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 2,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(c) Play time shall be considered clock hours for the purposes of Section 10-19.05.",
+          "For any school day less than 5 clock hours in length, the total time allotted for play each school day must be at least one-tenth of a day of attendance for the student pursuant to Section 10-19.05."
+        ],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "For any school day less than 5 clock hours in length, the total time allotted for play each school day must be at least one-tenth of a day of attendance for the student pursuant to Section 10-19.05."
+        ],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "mn-121a-611",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 0,
+    "ab": {
+      "same": false,
+      "count": 1708
+    },
+    "aSecond": null,
+    "aHand": {
+      "same": false,
+      "count": 4200
+    },
+    "bHand": {
+      "same": false,
+      "count": 4200
+    },
+    "cases": 25,
+    "mutations": {
+      "total": 11,
+      "caught": 11,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 1,
+      "B": 1
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ca-48901-1",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 1,
+    "ab": {
+      "same": false,
+      "count": 180
+    },
+    "aSecond": null,
+    "aHand": null,
+    "bHand": null,
+    "cases": 41,
+    "mutations": {
+      "total": 15,
+      "caught": 15,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 1,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      },
+      "B": {
+        "parsed": false,
+        "parseError": "forbids.3.unless.0.when: Too small: expected array to have >=1 items",
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ca-48900-5",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 1,
+    "ab": {
+      "same": false,
+      "count": 196
+    },
+    "aSecond": null,
+    "aHand": null,
+    "bHand": null,
+    "cases": 7,
+    "mutations": {
+      "total": 6,
+      "caught": 4,
+      "sameMeaning": 2
+    },
+    "rounds": {
+      "A": 1,
+      "B": 1
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ca-48910",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 1,
+    "ab": {
+      "same": false,
+      "count": 336
+    },
+    "aSecond": null,
+    "aHand": null,
+    "bHand": null,
+    "cases": 8,
+    "mutations": {
+      "total": 8,
+      "caught": 6,
+      "sameMeaning": 2
+    },
+    "rounds": {
+      "A": 1,
+      "B": 1
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ca-51222",
+    "status": "draft: needs new words, cannot be checked yet",
+    "newWords": 1,
+    "ab": {
+      "same": true,
+      "count": 0
+    },
+    "aSecond": null,
+    "aHand": null,
+    "bHand": null,
+    "cases": 0,
+    "mutations": {
+      "total": 2,
+      "caught": 0,
+      "sameMeaning": 2
+    },
+    "rounds": {
+      "A": 2,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(2) A complainant not satisfied with the decision of a school district or county superintendent of schools may appeal the decision to the department pursuant to Chapter 5.1 (commencing with Section 4600) of Division 1 of Title 5 of the California Code of Regulations and shall receive a written appeal decision within 60 days of the department’s receipt of the appeal."
+        ],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "A pupil who is excused from physical education classes to enroll in driver training shall attend upon a minimum of 7,000 minutes of physical education instruction during such school year.",
+          "(b) The governing board of each school district that maintains a high school and that elects to exempt pupils from required attendance in physical education courses pursuant to paragraph (1) or (2) or both of subdivision (b) of Section 51241 shall offer those pupils so exempted a variety of elective physical education courses of not less than 400 minutes each 10 schooldays.",
+          "(2) A complainant not satisfied with the decision of a school district or county superintendent of schools may appeal the decision to the department pursuant to Chapter 5.1 (commencing with Section 4600) of Division 1 of Title 5 of the California Code of Regulations and shall receive a written appeal decision within 60 days of the department’s receipt of the appeal.",
+          "However, nothing in this subdivision shall restrict or expand the existing right of any party to seek relief from noncompliance with this section pursuant to a writ of mandate."
+        ],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ct-10-221o",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 2,
+    "ab": {
+      "same": false,
+      "count": 308
+    },
+    "aSecond": null,
+    "aHand": null,
+    "bHand": null,
+    "cases": 14,
+    "mutations": {
+      "total": 6,
+      "caught": 6,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 1,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      },
+      "B": {
+        "parsed": false,
+        "parseError": "forbids.0.unless.1.when: Too small: expected array to have >=1 items",
+        "wordMisses": [],
+        "coverageGaps": [],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ok-11-103-9",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 1,
+    "ab": {
+      "same": false,
+      "count": 84
+    },
+    "aSecond": null,
+    "aHand": {
+      "same": false,
+      "count": 252
+    },
+    "bHand": {
+      "same": false,
+      "count": 276
+    },
+    "cases": 8,
+    "mutations": {
+      "total": 4,
+      "caught": 4,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 2,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "emergency is hereby declared to exist, by reason whereof this act shall take effect and be in full force from and"
+        ],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "emergency is hereby declared to exist, by reason whereof this act shall take effect and be in full force from and"
+        ],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ca-49056-older",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 0,
+    "ab": {
+      "same": false,
+      "count": 168
+    },
+    "aSecond": null,
+    "aHand": null,
+    "bHand": null,
+    "cases": 8,
+    "mutations": {
+      "total": 5,
+      "caught": 5,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 2,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(3) Recess shall comply with a pupil’s individualized education program or pupil’s plan pursuant to Section 504 of the federal Rehabilitation Act of 1973 (29 U.S.C."
+        ],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(3) Recess shall comply with a pupil’s individualized education program or pupil’s plan pursuant to Section 504 of the federal Rehabilitation Act of 1973 (29 U.S.C."
+        ],
+        "shape": []
+      }
+    }
+  },
+  {
+    "lawId": "ca-49056-changed",
+    "status": "needs a person: the two compilations differ",
+    "newWords": 1,
+    "ab": {
+      "same": false,
+      "count": 168
+    },
+    "aSecond": null,
+    "aHand": null,
+    "bHand": null,
+    "cases": 11,
+    "mutations": {
+      "total": 6,
+      "caught": 6,
+      "sameMeaning": 0
+    },
+    "rounds": {
+      "A": 2,
+      "B": 2
+    },
+    "firstTry": {
+      "A": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(3) Recess shall comply with a pupil’s individualized education program or pupil’s plan pursuant to Section 504 of the federal Rehabilitation Act of 1973 (29 U.S.C."
+        ],
+        "shape": []
+      },
+      "B": {
+        "parsed": true,
+        "wordMisses": [],
+        "coverageGaps": [
+          "(3) Recess shall comply with a pupil’s individualized education program or pupil’s plan pursuant to Section 504 of the federal Rehabilitation Act of 1973 (29 U.S.C."
+        ],
+        "shape": []
+      }
+    }
+  }
+]

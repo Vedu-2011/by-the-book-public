@@ -1,0 +1,78 @@
+{
+  "cds": "120170030262002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "120170030262002:37265a0b073ea311:il-recess:p22",
+      "cds": "120170030262002",
+      "docId": "37265a0b073ea311",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Take away studentʼs favorite activity outside during recess.",
+      "page": 22,
+      "sourceUrl": "https://www.palestinecusd3.net/_files/ugd/8a68f1_04e7b967f9fa40d6a4b27386b2046248.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:40.260Z",
+      "lastSeen": "2026-11-29T09:00:40.260Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "37265a0b073ea311:il-recess:22:Take away studentʼs favorite act"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "936401287c522f8a",
+      "cds": null,
+      "districtCds": "12017003026",
+      "scope": "district",
+      "url": "https://www.palestinecusd3.net/_files/ugd/2f5b74_4ad65707cd29462d89dd53b450256765.pdf",
+      "title": "2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:25.363Z",
+      "kind": "pdf",
+      "pages": 75,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "37265a0b073ea311",
+      "cds": null,
+      "districtCds": "12017003026",
+      "scope": "district",
+      "url": "https://www.palestinecusd3.net/_files/ugd/8a68f1_04e7b967f9fa40d6a4b27386b2046248.pdf",
+      "title": "PALESTINE GRADE SCHOOL Student Handbook 26.27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:25.407Z",
+      "kind": "pdf",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f6187eece449012a",
+      "cds": null,
+      "districtCds": "12017003026",
+      "scope": "district",
+      "url": "https://www.palestinecusd3.net/_files/ugd/f2c46e_aea6bc3b2cd9495db0c39a7d56d82b89.pdf",
+      "title": "Palestine CUSD #3 One to One Device Student and Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:27.342Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "il:67b048af9c1a1f81:il-recess:p84:d3bfb377cb",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "67b048af9c1a1f81",
+  "sourceUrl": "https://resources.finalsite.net/images/v1792604144/district31net/n4fvaupzyc4slwty9pie/2026-2027HandbookFamily2.pdf",
+  "page": 84,
+  "quote": "A student who is given a detention must spend time with a teacher or administrator during the lunch/recess period.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "050160310022002:67b048af9c1a1f81:il-recess:p84"
+  ],
+  "cds": [
+    "050160310022002"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1792604144/district31net/n4fvaupzyc4slwty9pie/2026-2027HandbookFamily2.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

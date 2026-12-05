@@ -1,0 +1,36 @@
+{
+  "cds": "00810101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f23e78dc49f6bee6",
+      "cds": null,
+      "districtCds": "00810100000000",
+      "scope": "district",
+      "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/46/2026/09/29012021/2026-2027-Handboo.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:14.044Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "eb7de04b044325d0",
+      "cds": null,
+      "districtCds": "00810100000000",
+      "scope": "district",
+      "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/46/2025/11/26192703/Daycare-Parent-Handbook-November-2025.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:14.807Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

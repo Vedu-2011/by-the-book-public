@@ -1,0 +1,86 @@
+{
+  "cds": "01612596118608",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "01612596118608:67a252e9383c6362:recess-punishment:p26",
+      "cds": "01612596118608",
+      "docId": "67a252e9383c6362",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "conference with parents, loss of recess privileges for 2-4 weeks and community service (depending on severity of incident and student’s level of reflection)",
+      "page": 26,
+      "sourceUrl": "https://resources.finalsite.net/images/v1785793155/efcpsorg/qsrnhbbkw9uy5ydktkdp/FamilyHandbookASCEND2025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:06.821Z",
+      "lastSeen": "2026-11-29T09:00:06.821Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "67a252e9383c6362:recess-punishment:26:conference with parents, loss of"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "01612596118608:67a252e9383c6362:recess-punishment:p27",
+      "cds": "01612596118608",
+      "docId": "67a252e9383c6362",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "loss of recess privileges for 1-2 weeks (depending on severity of incident), sexual harassment learning module to be completed during recess hours",
+      "page": 27,
+      "sourceUrl": "https://resources.finalsite.net/images/v1785793155/efcpsorg/qsrnhbbkw9uy5ydktkdp/FamilyHandbookASCEND2025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:06.823Z",
+      "lastSeen": "2026-11-29T09:00:06.831Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "2. Second offense: 5-day suspension, conference with parents, loss of recess privileges for 2-4 weeks (depending on severity of incident)",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "67a252e9383c6362:recess-punishment:27:loss of recess privileges for 1-",
+        "67a252e9383c6362:recess-punishment:27:2. Second offense: 5-day suspens"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "67a252e9383c6362",
+      "cds": "01612596118608",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785793155/efcpsorg/qsrnhbbkw9uy5ydktkdp/FamilyHandbookASCEND2025-26.pdf",
+      "title": "Family Handbook ASCEND 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T22:02:06.944Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

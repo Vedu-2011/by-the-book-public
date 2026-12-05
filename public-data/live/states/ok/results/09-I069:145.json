@@ -1,0 +1,36 @@
+{
+  "cds": "09-I069:145",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9790adcdcff20d56",
+      "cds": null,
+      "districtCds": "09-I069",
+      "scope": "district",
+      "url": "https://sites.google.com/mustangps.org/mpsstudenthandbook",
+      "title": "MPS Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:11.506Z",
+      "kind": "html",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3cd5fbbebe47148e",
+      "cds": null,
+      "districtCds": "09-I069",
+      "scope": "district",
+      "url": "https://www.mustangps.org/families-students/bronco-club/~board/bronco-club/post/bronco-club-handbook-24-25",
+      "title": "Bronco Club - Mustang Public Schools",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:11.698Z",
+      "kind": "html",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

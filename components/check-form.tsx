@@ -1,0 +1,346 @@
+"use client";
+
+import { useSearchParams } from "next/navigation";
+import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { CheckProgress } from "@/components/check-progress";
+import { CheckResult } from "@/components/check-result";
+import type { Finding, RuleCard } from "@/lib/schema";
+import type { LogicEvent, LogicSummaryEvent } from "@/engine/check/logic";
+import { isWordFileName, type CheckError, type CheckStreamEvent } from "@/lib/ui/check";
+import {
+  nextProgress,
+  type CheckedLaw,
+  type CheckExample,
+  type ExampleKind,
+  type ProgressSoFar,
+} from "@/lib/ui/check-view";
+import { useT } from "@/lib/ui/use-lang";
+
+const MAX_UPLOAD_MB = 4;
+
+type View =
+  | { kind: "idle" }
+  | { kind: "running"; progress: ProgressSoFar; example: CheckExample | null }
+  | {
+      kind: "result";
+      findings: Finding[];
+      pagesRead: number;
+      rules: Record<string, RuleCard>;
+      scanned?: boolean;
+      pageLimit?: number | null;
+      /** When the result came back = when the file was read. */
+      checkedAt: string;
+      link: string | null;
+      /** Set when this was one of the published examples (answered from the statewide read, not read just now). */
+      example: CheckExample | null;
+      /** The logic check's events, drawn under their findings as they arrive (docs/LOGIC.md "Live check events"). */
+      logic: LogicEvent[];
+      logicSummary: LogicSummaryEvent | null;
+      /** The stream has ended (no more logic events will come). */
+      done: boolean;
+    }
+  | { kind: "error"; error: CheckError };
+
+async function* readEvents(res: Response): AsyncGenerator<CheckStreamEvent> {
+  const reader = res.body!.getReader();
+  const decoder = new TextDecoder();
+  let buffer = "";
+  for (;;) {
+    const { done, value } = await reader.read();
+    buffer += decoder.decode(value ?? new Uint8Array(), { stream: !done });
+    const lines = buffer.split("\n");
+    buffer = lines.pop() ?? "";
+    for (const line of lines) if (line.trim()) yield JSON.parse(line) as CheckStreamEvent;
+    if (done) break;
+  }
+  if (buffer.trim()) yield JSON.parse(buffer) as CheckStreamEvent;
+}
+
+export interface CheckFormProps {
+  initialUrl?: string;
+  /** /check?example=clear (the /judges page): runs that published example once, with no typing. */
+  autoExample?: ExampleKind;
+  /** Real handbooks from the published data, one per kind of answer. */
+  examples: CheckExample[];
+  /** The laws the check looks for (listed when nothing is found). */
+  laws: CheckedLaw[];
+}
+
+/** The home-page search sends pasted handbook links here as /check?url=…; this fills them in. */
+export function CheckFormFromSearch(props: Omit<CheckFormProps, "initialUrl">) {
+  const search = useSearchParams();
+  const fromSearch = search.get("url") ?? "";
+  const example = search.get("example");
+  return (
+    <CheckForm
+      {...props}
+      initialUrl={/^https?:\/\//i.test(fromSearch) ? fromSearch.slice(0, 2000) : ""}
+      autoExample={example === "clear" || example === "clean" || example === "maybe" ? example : undefined}
+    />
+  );
+}
+
+export function CheckForm({ initialUrl = "", autoExample, examples, laws }: CheckFormProps) {
+  const { t } = useT();
+  const urlId = useId();
+  const fileId = useId();
+  const fileHelpId = useId();
+  const resultRef = useRef<HTMLDivElement>(null);
+  const urlRef = useRef<HTMLInputElement>(null);
+  const fileRef = useRef<HTMLInputElement>(null);
+  const [url, setUrl] = useState(initialUrl);
+  const [file, setFile] = useState<File | null>(null);
+  const [view, setView] = useState<View>({ kind: "idle" });
+  const running = view.kind === "running";
+
+  /** Drops the chosen PDF so the link box works again. */
+  function clearFile() {
+    setFile(null);
+    if (fileRef.current) fileRef.current.value = "";
+  }
+
+  async function run(link: string, upload: File | null, example: CheckExample | null = null) {
+    if (!upload && !link.trim()) return setView({ kind: "error", error: "bad_url" });
+    // A file we can't take is let go right away, so the visitor can paste a link instead.
+    if (upload && isWordFileName(upload.name)) {
+      clearFile();
+      return setView({ kind: "error", error: "word_file" });
+    }
+    if (upload && upload.size > MAX_UPLOAD_MB * 1024 * 1024) {
+      clearFile();
+      return setView({ kind: "error", error: "too_big" });
+    }
+    let progress = nextProgress(null, { stage: "fetching" });
+    setView({ kind: "running", progress, example });
+    // On a phone the steps would be below the fold: bring them up (instantly, so reduced motion is respected).
+    requestAnimationFrame(() => resultRef.current?.scrollIntoView({ block: "start" }));
+    try {
+      let body: BodyInit;
+      const headers: HeadersInit = {};
+      if (upload) {
+        const form = new FormData();
+        form.append("file", upload);
+        form.append("logic", "true");
+        body = form;
+      } else {
+        body = JSON.stringify({ url: link.trim(), logic: true });
+        headers["Content-Type"] = "application/json";
+      }
+      const res = await fetch("/api/check", { method: "POST", body, headers });
+      if (!res.ok || !res.body) {
+        const err = (await res.json().catch(() => null)) as { error?: CheckError } | null;
+        return setView({ kind: "error", error: err?.error ?? (res.status === 413 ? "too_big" : "failed") });
+      }
+      for await (const e of readEvents(res)) {
+        if (e.type === "progress") {
+          progress = nextProgress(progress, e);
+          setView({ kind: "running", progress, example });
+        } else if (e.type === "result") {
+          setView({
+            kind: "result",
+            findings: e.findings,
+            pagesRead: e.pagesRead,
+            rules: e.rules,
+            scanned: e.scanned,
+            pageLimit: e.pageLimit,
+            // A saved example is an answer from the statewide read: its date is the day that file was read, not today.
+            checkedAt: example?.doc?.fetchedAt ?? new Date().toISOString(),
+            link: upload ? null : link.trim(),
+            example,
+            logic: [],
+            logicSummary: null,
+            done: false,
+          });
+        } else if (e.type === "logic") {
+          setView((v) => (v.kind === "result" ? { ...v, logic: [...v.logic, e] } : v));
+        } else if (e.type === "logic-summary") {
+          setView((v) => (v.kind === "result" ? { ...v, logicSummary: e } : v));
+        } else if (e.type === "error") {
+          // An error after the answer keeps the answer on screen.
+          const error = e.error;
+          setView((v) => (v.kind === "result" ? { ...v, done: true } : { kind: "error", error }));
+        }
+      }
+      setView((v) => (v.kind === "result" ? { ...v, done: true } : v));
+    } catch {
+      // A broken stream after the answer keeps the answer; before it, it is an error.
+      setView((v) => (v.kind === "result" ? { ...v, done: true } : { kind: "error", error: "failed" }));
+    } finally {
+      requestAnimationFrame(() => resultRef.current?.focus());
+    }
+  }
+
+  function onSubmit(event: FormEvent) {
+    event.preventDefault();
+    void run(url, file);
+  }
+
+  function tryExample(example: CheckExample) {
+    clearFile();
+    setUrl(example.url);
+    void run(example.url, null, example);
+  }
+
+  // Only a published example runs by itself (answered from the saved results, no AI call); never a pasted link.
+  const autoRan = useRef(false);
+  useEffect(() => {
+    if (autoRan.current || !autoExample) return;
+    const example = examples.find((e) => e.kind === autoExample);
+    if (!example) return;
+    // Started from a timer (not inside the effect body); cleared if the effect is torn down before it fires.
+    const timer = setTimeout(() => {
+      autoRan.current = true;
+      tryExample(example);
+    }, 0);
+    return () => clearTimeout(timer);
+    // Runs once on arrival; tryExample is a plain function of this render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoExample, examples]);
+
+  function again() {
+    setView({ kind: "idle" });
+    setUrl("");
+    clearFile();
+    requestAnimationFrame(() => urlRef.current?.focus());
+  }
+
+  return (
+    <div className="flex flex-col gap-10">
+      <div className="flex max-w-3xl flex-col gap-6">
+        <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
+          <label htmlFor={urlId} className="block text-[1.15rem] font-bold">
+            {t("check.urlLabel")}
+          </label>
+          <div className="flex flex-col gap-3 sm:flex-row">
+            <input
+              ref={urlRef}
+              id={urlId}
+              type="url"
+              inputMode="url"
+              value={url}
+              onChange={(e) => setUrl(e.target.value)}
+              placeholder="https://"
+              disabled={running || file !== null}
+              autoComplete="off"
+              className="min-w-0 flex-1 rounded-[4px] bg-paper px-5 py-4 text-lg text-ink shadow-[inset_0_0_0_2px_var(--ink)] disabled:opacity-60"
+            />
+            <button
+              type="submit"
+              disabled={running}
+              className="btn shrink-0 px-8 py-4 text-lg"
+            >
+              {running ? t("check.running") : t("check.submit")}
+            </button>
+          </div>
+          <details className="text-[0.98rem]" open={file !== null || undefined}>
+            <summary className="cursor-pointer font-semibold text-ink underline decoration-ink-soft/60 underline-offset-4">
+              {t("check.uploadToggle")}
+            </summary>
+            <div className="mt-3">
+              <label htmlFor={fileId} className="block font-bold">
+                {t("check.fileLabel")}
+              </label>
+              <p id={fileHelpId} className="text-[0.95rem] text-ink-soft">
+                {t("check.fileHelp", { mb: MAX_UPLOAD_MB })}
+              </p>
+              <input
+                ref={fileRef}
+                id={fileId}
+                type="file"
+                accept="application/pdf,.pdf"
+                aria-describedby={fileHelpId}
+                disabled={running}
+                onChange={(e) => setFile(e.target.files?.[0] ?? null)}
+                className="mt-2 block w-full text-[0.95rem] file:mr-3 file:rounded-[4px] file:border-0 file:bg-paper file:px-4 file:py-2.5 file:font-semibold file:text-ink file:"
+              />
+              {file && !running && (
+                <button
+                  type="button"
+                  onClick={clearFile}
+                  className="mt-2 font-semibold text-ink underline underline-offset-4"
+                >
+                  {t("check.removeFile")}
+                </button>
+              )}
+            </div>
+          </details>
+          <p className="text-[0.95rem] text-ink-soft">{t("check.privacy")}</p>
+        </form>
+
+        {/* The examples are for starting; once a check runs, the answer takes their place. */}
+        {examples.length > 0 && (view.kind === "idle" || view.kind === "error") && (
+          <div>
+            <p className="font-semibold">{t("check.examplesTitle")}</p>
+            <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+              {examples.map((example) => (
+                <li key={example.kind}>
+                  <button
+                    type="button"
+                    disabled={running}
+                    onClick={() => tryExample(example)}
+                    className="flex h-full w-full flex-col items-start gap-1 rounded-xl bg-paper px-4 py-3.5 text-left hover:bg-marker-soft disabled:opacity-60"
+                  >
+                    <span className="font-bold">{example.schoolName}</span>
+                    <span className="text-[0.92rem] text-ink-soft">{example.district}</span>
+                    <span
+                      className={`mt-1 tag ${
+                        example.kind === "clear"
+                          ? "bg-ink text-marker"
+                          : example.kind === "maybe"
+                            ? "bg-marker-soft text-ink"
+                            : "bg-chalk-deep text-ink"
+                      }`}
+                    >
+                      {t(`check.example.${example.kind}`)}
+                    </span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+
+      <div ref={resultRef} tabIndex={-1} className="scroll-mt-4 outline-none">
+        {/* A published example is answered from saved results in about a second: no step-by-step card for it. */}
+        {view.kind === "running" &&
+          (view.example ? (
+            <p role="status" className="text-[1.1rem] font-semibold">
+              {t("check.openingSaved")}
+            </p>
+          ) : (
+            <CheckProgress progress={view.progress} />
+          ))}
+
+        {view.kind === "error" && (
+          <div
+            role="alert"
+            data-testid="check-error"
+            className="flex max-w-2xl flex-col gap-2 rounded-md bg-chalk-deep p-5 sm:p-7 "
+          >
+            <h2 className="display text-[1.5rem] leading-tight">{t(`check.errorTitles.${view.error}`)}</h2>
+            <p>{t(`check.errors.${view.error}`)}</p>
+          </div>
+        )}
+
+        {view.kind === "result" && (
+          <CheckResult
+            findings={view.findings}
+            rules={view.rules}
+            pagesRead={view.pagesRead}
+            scanned={view.scanned ?? false}
+            pageLimit={view.pageLimit ?? null}
+            checkedAt={view.checkedAt}
+            laws={laws}
+            link={view.link}
+            savedDoc={view.example?.doc ?? null}
+            logic={view.logic}
+            logicSummary={view.logicSummary}
+            logicDone={view.done}
+            onAgain={again}
+          />
+        )}
+      </div>
+    </div>
+  );
+}

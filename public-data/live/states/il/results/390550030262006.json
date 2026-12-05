@@ -1,0 +1,50 @@
+{
+  "cds": "390550030262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "037234838376bb7f",
+      "cds": null,
+      "districtCds": "39055003026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1768572805/mtzschoolsorg/toofvtma57h9svh68vok/26-27HSStudentCoursePlanningHandbookFINAL.pdf",
+      "title": "26-27HSStudentCoursePlanningHandbookFINAL.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:27.610Z",
+      "kind": "pdf",
+      "pages": 82,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a71670c5a8e4b2ab",
+      "cds": null,
+      "districtCds": "39055003026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1780517434/mtzschoolsorg/fp3ltbmbq2hfiuysak4x/2026-2027DistrictHandbook-FINAL.pdf",
+      "title": "2026-2027DistrictHandbook-FINAL.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:27.750Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5cd8d12eccd37688",
+      "cds": null,
+      "districtCds": "39055003026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782241417/mtzschoolsorg/ebk2szkhxplonsuawomf/6A32026-27esphandbook-FINAL.pdf",
+      "title": "6A32026-27esphandbook-FINAL.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:51:27.944Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

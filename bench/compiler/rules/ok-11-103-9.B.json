@@ -1,0 +1,168 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1481%20ENR.PDF",
+    "read": "2026-11-29",
+    "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+    "model": "claude-haiku-5-5",
+    "instructions": "B",
+    "promptHash": "42e12e217d094a98",
+    "rounds": 2
+  },
+  "newWords": [],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ok-11-103-9",
+    "cardId": "draft",
+    "title": "Public elementary school recess requirement",
+    "state": "OK",
+    "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+    "lawCite": "Section 1, subsection D (statute text as provided; no citation given)",
+    "topic": "recess",
+    "covered": {
+      "grades": [
+        0,
+        5
+      ],
+      "years": [
+        2026,
+        2099
+      ],
+      "words": [
+        "full-day kindergarten and grades one through five"
+      ],
+      "unknownYears": [
+        2026,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "no_recess_discipline",
+        "action": "recess_lost",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [],
+        "words": "No student shall be prohibited from participating in recess as a form of discipline."
+      }
+    ],
+    "meanings": [
+      {
+        "id": "m_shortened_is_prohibited",
+        "question": "Does a consequence that keeps the pupil in recess but in a changed or supervised form count as being prohibited from participating in recess?",
+        "words": "prohibited from participating in recess",
+        "action": {
+          "from": "recess_changed",
+          "as": "recess_lost"
+        }
+      },
+      {
+        "id": "m_safety_removal_is_discipline",
+        "question": "Does removing a pupil from recess because of a safety concern, rather than to punish, count as a form of discipline?",
+        "words": "as a form of discipline"
+      },
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "No student shall be prohibited from participating in recess as a form of discipline."
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "No student shall be prohibited from participating in recess as a form of discipline."
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "The Board shall require, as a condition of accreditation, that public elementary schools provide to students in full-day kindergarten and grades one through five, in addition to the requirements of subsections B and C of this section, forty (40) minutes of recess per school day, which may be divided into two recess periods of twenty (20) minutes each.",
+        "why": "Imposes a duty on the Board and schools to provide recess time; it does not ban or excuse a consequence against a pupil."
+      },
+      {
+        "words": "Recess shall consist of supervised, unstructured time for play.",
+        "why": "Defines what recess must be; it is a duty on schools about the form of recess, not a ban on a pupil consequence."
+      },
+      {
+        "words": "This act shall become effective July 1, 2026.",
+        "why": "Effective-date provision; it sets when the rules apply and creates no pupil-facing duty, ban or exception."
+      },
+      {
+        "words": "this act shall take effect and be in full force from and after its passage and approval.",
+        "why": "Emergency clause on the act's effective timing; it creates no pupil-facing duty, ban or exception."
+      },
+      {
+        "words": "emergency is hereby declared to exist, by reason whereof this act shall take effect and be in full force from and",
+        "why": "Emergency clause on the act's effective timing; it creates no pupil-facing duty, ban or exception."
+      }
+    ]
+  }
+}

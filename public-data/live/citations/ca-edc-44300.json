@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-44300",
+  "code": "edc",
+  "section": "44300",
+  "status": "in_force",
+  "changeDate": "2024-06-29",
+  "handbooks": [
+    {
+      "handbookId": "35ab02f66120c602",
+      "familyId": "CA-district:54721160000000:+school:54721160000000:54721166054340|general-handbook",
+      "title": "Student Handbook  2025-26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "54721166054340"
+      ],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    }
+  ]
+}

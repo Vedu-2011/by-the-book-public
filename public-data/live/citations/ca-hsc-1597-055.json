@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-hsc-1597-055",
+  "code": "hsc",
+  "section": "1597.055",
+  "status": "in_force",
+  "changeDate": "2016-01-01",
+  "handbooks": [
+    {
+      "handbookId": "6c93c7ef6d64e578",
+      "familyId": "CA-school:19642120000000:19642126010938|kennedy 20kennedy 20family 20handbook 20final 20",
+      "title": "26-27 KENNEDY Family-School Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19642126010938"
+      ],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    }
+  ]
+}

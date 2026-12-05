@@ -1,0 +1,27 @@
+{
+  "id": "il:48152606cbd8af59:il-recess:p15:14b47967ff",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "48152606cbd8af59",
+  "sourceUrl": "https://content.myconnectsuite.com/api/documents/b6175578b69f4c7794553089385715c4.pdf",
+  "page": 15,
+  "quote": "If a student doesn’t have his/her work completed the teacher may direct the student to stay in the classroom to study.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "080083990262001:48152606cbd8af59:il-recess:p15"
+  ],
+  "cds": [
+    "080083990262001"
+  ],
+  "linkUsed": "https://content.myconnectsuite.com/api/documents/b6175578b69f4c7794553089385715c4.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

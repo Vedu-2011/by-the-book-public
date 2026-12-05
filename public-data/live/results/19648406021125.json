@@ -1,0 +1,22 @@
+{
+  "cds": "19648406021125",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7a92f55e9538b11d",
+      "cds": "19648406021125",
+      "districtCds": "19648400000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784223982/nlmusdorg/tvg1xvqmu1nsmibibciy/BMSHandbook2026-2027.pdf",
+      "title": "BMSHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:03.038Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

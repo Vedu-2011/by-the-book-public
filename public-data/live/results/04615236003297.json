@@ -1,0 +1,36 @@
+{
+  "cds": "04615236003297",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "37b75ba9a5ad10b5",
+      "cds": "04615236003297",
+      "districtCds": "04615230000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/12xlt9SPP-lW9LfU_52hIackEkp1K1mJTcBXuekxhLxs/edit",
+      "title": "26-27 Palermo Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:11.934Z",
+      "kind": "gdoc",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2468231f1620d00e",
+      "cds": null,
+      "districtCds": "04615230000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/32752d65-cedd-4637-82e7-0d4b7cd51010/Early%20Childhood%20Parent_Handbook%2026-27.docx.pdf",
+      "title": "Early Childhood Parent_Handbook 26-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:14.426Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

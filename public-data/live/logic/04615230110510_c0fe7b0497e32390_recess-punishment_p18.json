@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "findingId": "04615230110510:c0fe7b0497e32390:recess-punishment:p18",
+  "findingIds": [
+    "04615230110510:c0fe7b0497e32390:recess-punishment:p18"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "c0fe7b0497e32390",
+    "title": "2026/27 G.H. Handbook English/Spanish",
+    "url": "https://docs.google.com/document/d/1I1Yy4t2qbAm7TkBxjlit2-pwB6sKYp9johJN1Pce_Vc/edit",
+    "fileHash": "848fb202809090e5f99a9460cb677d01423e51a2496e4f7a3e0085493f2ec381",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/c0fe7b0497e32390.jsonl"
+  },
+  "page": 18,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "c62c3c0f00a3"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "Consequences may include lunch detention, after school detention, Parent Conference, supported recess",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "lunch_recess_lost",
+      "words": "Consequences may include lunch detention",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences may include lunch detention, after school detention, Parent Conference, supported recess",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "appropriate consequences may be assigned based on the nature and severity of the behavior",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "changedIsDenial",
+      "question": "whether recess in a changed or supervised form still counts as being denied recess"
+    },
+    {
+      "id": "lunchIsRecess",
+      "question": "whether the lunch or noon break named here includes recess time"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 4",
+    "whatHappened": "A student in grade 4 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student gets recess only in a changed or supervised form.",
+    "handbookWords": "Consequences may include lunch detention, after school detention, Parent Conference, supported recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 4.",
+      "This case takes \"yes\" on an open question: whether recess in a changed or supervised form still counts as being denied recess."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_changed",
+          "lunch_recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Consequences may include lunch detention, after school detention, Parent Conference, supported recess",
+            "Consequences may include lunch detention"
+          ],
+          "force": [
+            "Consequences may include lunch detention, after school detention, Parent Conference, supported recess"
+          ],
+          "reason": [
+            "appropriate consequences may be assigned based on the nature and severity of the behavior"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        4,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "61f033bdd53f06597a1d47e0831e9ed2bf39d67fc3e7017a9eb57319c3750482",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "changedIsDenial",
+      "lunchIsRecess"
+    ],
+    "cases": 16,
+    "conflictCases": 12
+  },
+  "checkerOutputHash": "e062642922d587debf28f1e5c7153397a3094447108ec778e9ae235b15fecd41",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:16.858Z"
+}

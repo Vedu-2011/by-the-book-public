@@ -1,0 +1,22 @@
+{
+  "cds": "19101990140798",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f42058c261a6a389",
+      "cds": "19101990140798",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://www.bpacompton.org/_files/ugd/db2a16_fad2be3894bc4036b352d4a38424cf38.pdf",
+      "title": "Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:12.502Z",
+      "kind": "pdf",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

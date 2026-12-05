@@ -1,0 +1,22 @@
+{
+  "cds": "37683616040406",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7cf72caeefec6aa1",
+      "cds": null,
+      "districtCds": "37683610000000",
+      "scope": "district",
+      "url": "https://www.santeesd.net/UserFiles/Servers/Server_27050313/File/Parent%20Resources/Parent%20Handbooks/2026%2027%20Parent%20Handbook.pdf",
+      "title": "Parent Handbook_Website Version",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:20.845Z",
+      "kind": "pdf",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

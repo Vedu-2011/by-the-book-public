@@ -1,0 +1,64 @@
+{
+  "cds": "02790167900000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "02790167900000:7264947063fe3e7b:mn-recess:p2",
+      "cds": "02790167900000",
+      "docId": "7264947063fe3e7b",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "Recess detention &mdash;students serve a detention during all or part of their recess.",
+      "page": 2,
+      "sourceUrl": "https://pb.osseoschools.org/student-life/handbook",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:20:59.745Z",
+      "lastSeen": "2026-11-28T04:20:59.745Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "7264947063fe3e7b:mn-recess:2:Recess detention &mdash;students"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "d35e7093fdb73c57",
+      "cds": "02790167900000",
+      "districtCds": "02790100000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1788360837/district279org/xxi8wbtyza6dmvpk4ulj/26-27ElementaryParentHandbook1.pdf",
+      "title": "26-27 Elementary Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:12.981Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7264947063fe3e7b",
+      "cds": "02790167900000",
+      "districtCds": "02790100000000",
+      "scope": "school",
+      "url": "https://pb.osseoschools.org/student-life/handbook",
+      "title": "Osseo Area Schools - District 279: Handbook & Supply Lists - Park Brook Elementary",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:38:13.495Z",
+      "kind": "html",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-11-28T08:14:20.168Z",
+  "rows": [
+    {
+      "ruleId": "recess-punishment",
+      "state": "CA",
+      "word": "recess",
+      "handbooksRead": 1380,
+      "handbooksWithWord": 719,
+      "handbooksClear": 75,
+      "pagesWithWord": 1985,
+      "pagesClear": 95,
+      "clearHandbooks": 76,
+      "clearWithoutWord": 1,
+      "handbooksWithoutText": 0
+    },
+    {
+      "ruleId": "defiance-suspension",
+      "state": "CA",
+      "word": "defiance",
+      "handbooksRead": 1380,
+      "handbooksWithWord": 349,
+      "handbooksClear": 37,
+      "pagesWithWord": 535,
+      "pagesClear": 29,
+      "clearHandbooks": 45,
+      "clearWithoutWord": 8,
+      "handbooksWithoutText": 0
+    },
+    {
+      "ruleId": "il-recess",
+      "state": "IL",
+      "word": "recess",
+      "handbooksRead": 403,
+      "handbooksWithWord": 210,
+      "handbooksClear": 42,
+      "pagesWithWord": 612,
+      "pagesClear": 58,
+      "clearHandbooks": 42,
+      "clearWithoutWord": 0,
+      "handbooksWithoutText": 0
+    }
+  ]
+}

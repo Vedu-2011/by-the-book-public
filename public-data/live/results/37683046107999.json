@@ -1,0 +1,22 @@
+{
+  "cds": "37683046107999",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b4d68d0cd9fed8b8",
+      "cds": "37683046107999",
+      "districtCds": "37683040000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1VN2Zmrv95Ju9F685d2nHPCxgYm0dmerqErLK8awA4Qs/edit",
+      "title": "Mt. Woodson Elementary Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:06.043Z",
+      "kind": "gdoc",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

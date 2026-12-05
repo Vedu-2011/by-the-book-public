@@ -1,0 +1,29 @@
+{
+  "id": "il:1ced40ebbe8aa1fb:il-recess:p55:536c14cd8b",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "1ced40ebbe8aa1fb",
+  "sourceUrl": "https://www.beardstown.com/vimages/shared/vnews/stories/58bec9ffdaf48/26.27%20Beardstown%20District%20Handbook%20.pdf",
+  "page": 55,
+  "quote": "Teacher issued detention before/after school/during recess",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "010090150260007:1ced40ebbe8aa1fb:il-recess:p55",
+    "010090150262003:1ced40ebbe8aa1fb:il-recess:p55"
+  ],
+  "cds": [
+    "010090150260007",
+    "010090150262003"
+  ],
+  "linkUsed": "https://www.beardstown.com/vimages/shared/vnews/stories/58bec9ffdaf48/26.27%20Beardstown%20District%20Handbook%20.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

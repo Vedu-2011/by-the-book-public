@@ -1,0 +1,76 @@
+{
+  "citationId": "ca-hsc-1596-792",
+  "code": "hsc",
+  "section": "1596.792",
+  "status": "in_force",
+  "changeDate": "2023-07-10",
+  "handbooks": [
+    {
+      "handbookId": "527c02fa9bbf75cb",
+      "familyId": "CA-district:36738900000000:|board policy 1312 20 bp 20uniform 20complaint 20procedures",
+      "title": "Board Policy",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        88
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "59f8f08d60d424b3",
+      "familyId": "CA-district:39754990000000:|general-handbook:042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach11421 042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach11421",
+      "title": "042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        82
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f12ff3edc90c3fc6",
+      "familyId": "CA-district:39754990000000:|general-handbook:tracy unified 042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach21421",
+      "title": "Tracy Unified   School District",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        66
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cc97cd681af93caf",
+      "familyId": "CA-district:55723630000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e89adab653453916",
+      "familyId": "CA-district:40104050000000:|antp antp",
+      "title": "2026-27 ANTP-English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        68,
+        84
+      ],
+      "quotes": []
+    }
+  ]
+}

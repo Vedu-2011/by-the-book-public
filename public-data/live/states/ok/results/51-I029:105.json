@@ -1,0 +1,65 @@
+{
+  "cds": "51-I029:105",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "51-I029:105:13103fff3d99410d:ok-recess:p31",
+      "cds": "51-I029:105",
+      "docId": "13103fff3d99410d",
+      "ruleId": "ok-recess",
+      "level": "clear",
+      "quote": "2nd Offense: Device confiscated, held for parent/guardian retrieval; loss of recess.",
+      "page": 31,
+      "sourceUrl": "https://www.hilldale.k12.ok.us/vimages/shared/vnews/stories/5603fe22e3854/26-27%20Elementary%20Student%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:32:45.875Z",
+      "lastSeen": "2026-11-28T05:32:45.875Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "13103fff3d99410d:ok-recess:31:2nd Offense: Device confiscated,",
+        "51-I029:105:13103fff3d99410d:ok-recess:p31"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "13103fff3d99410d",
+      "cds": null,
+      "districtCds": "51-I029",
+      "scope": "district",
+      "url": "https://www.hilldale.k12.ok.us/vimages/shared/vnews/stories/5603fe22e3854/26-27%20Elementary%20Student%20Handbook.pdf",
+      "title": "ELEMENTARY STUDENT HANDBOOK",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:59.794Z",
+      "kind": "pdf",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "baf7a3deff2adfe0",
+      "cds": null,
+      "districtCds": "51-I029",
+      "scope": "district",
+      "url": "https://www.hilldale.k12.ok.us/vimages/shared/vnews/stories/5603fe22e3854/Hilldale%20Learning%20Academy%20Handbook%202026-2027%20%20(3).pdf",
+      "title": "Hilldale Learning Academy Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:00.551Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

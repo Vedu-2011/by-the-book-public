@@ -1,0 +1,61 @@
+{
+  "findingId": "34765056033419:9ad1a0412c02b9ce:recess-punishment:p13",
+  "cds": "34765056033419",
+  "ruleId": "recess-punishment",
+  "sourceUrl": "https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+  "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+  "quoteKey": "students receiving office referrals may be excluded from participating in activities assemblies and may lose recess and other privileges",
+  "publishedFindingIds": [
+    "34765056033419:9ad1a0412c02b9ce:recess-punishment:p13",
+    "34765056033419:9ad1a0412c02b9ce:recess-punishment:p31"
+  ],
+  "lawStart": "2024-07-01",
+  "generatedAt": "2026-11-26T19:21:19.433Z",
+  "copies": [
+    {
+      "date": "2025-10-11",
+      "timestamp": "20251011224133",
+      "quotePresent": "unreadable",
+      "archiveUrl": "https://web.archive.org/web/20251011224133/https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "note": "never mentions \"recess\": a link list or a different page, not the handbook text"
+    },
+    {
+      "date": "2026-01-12",
+      "timestamp": "20260112095304",
+      "quotePresent": "unreadable",
+      "archiveUrl": "https://web.archive.org/web/20260112095304/https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "note": "never mentions \"recess\": a link list or a different page, not the handbook text"
+    },
+    {
+      "date": "2026-04-10",
+      "timestamp": "20260410164618",
+      "quotePresent": "unreadable",
+      "archiveUrl": "https://web.archive.org/web/20260410164618/https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "note": "never mentions \"recess\": a link list or a different page, not the handbook text"
+    },
+    {
+      "date": "2026-08-13",
+      "timestamp": "20260813095916",
+      "quotePresent": true,
+      "archiveUrl": "https://web.archive.org/web/20260813095916/https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "note": null
+    }
+  ],
+  "summary": {
+    "copies": 4,
+    "readable": 1,
+    "beforeLaw": {
+      "readable": 0,
+      "withQuote": 0
+    },
+    "afterLaw": {
+      "readable": 1,
+      "withQuote": 1
+    },
+    "firstWithQuote": "2026-08-13",
+    "lastWithQuote": "2026-08-13",
+    "daysAfterLawStillThere": 773,
+    "story": "too-few"
+  },
+  "source": "Internet Archive Wayback Machine (web.archive.org)"
+}

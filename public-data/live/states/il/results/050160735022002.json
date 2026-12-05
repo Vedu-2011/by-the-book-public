@@ -1,0 +1,135 @@
+{
+  "cds": "050160735022002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "050160735022002:d4b97cab5e227dbc:il-recess:p15",
+      "cds": "050160735022002",
+      "docId": "d4b97cab5e227dbc",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+      "page": 15,
+      "sourceUrl": "https://www.sd735.org/handbook",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:36.512Z",
+      "lastSeen": "2026-11-29T09:00:36.512Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d4b97cab5e227dbc:il-recess:15:Loss of privileges (i.e., recess"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "050160735022002:d4b97cab5e227dbc:il-recess:p55",
+      "cds": "050160735022002",
+      "docId": "d4b97cab5e227dbc",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+      "page": 55,
+      "sourceUrl": "https://www.sd735.org/handbook",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:36.526Z",
+      "lastSeen": "2026-11-29T09:00:36.526Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d4b97cab5e227dbc:il-recess:55:Loss of privileges (i.e., recess"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "050160735022002:91bb89e625ef3523:il-recess:p18",
+      "cds": "050160735022002",
+      "docId": "91bb89e625ef3523",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+      "page": 18,
+      "sourceUrl": "https://www.sd735.org/handbook/files/documents/PRINT_2627.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:36.539Z",
+      "lastSeen": "2026-11-29T09:00:36.539Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "91bb89e625ef3523:il-recess:18:Loss of privileges (i.e., recess"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "d9f54990b7f5c2a4",
+      "cds": null,
+      "districtCds": "05016073502",
+      "scope": "district",
+      "url": "https://ccsd21.org/wp-content/uploads/2026/11/Parent-Guide-Special-Ed.pdf",
+      "title": "Parent Guide Update - Final-accessible-1.9.26.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:15.307Z",
+      "kind": "pdf",
+      "pages": 195,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d4b97cab5e227dbc",
+      "cds": null,
+      "districtCds": "05016073502",
+      "scope": "district",
+      "url": "https://www.sd735.org/handbook",
+      "title": "2026-2027 | Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:00.131Z",
+      "kind": "html",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "91bb89e625ef3523",
+      "cds": null,
+      "districtCds": "05016073502",
+      "scope": "district",
+      "url": "https://www.sd735.org/handbook/files/documents/PRINT_2627.pdf",
+      "title": "2026-2027 | Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:00.386Z",
+      "kind": "pdf",
+      "pages": 103,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

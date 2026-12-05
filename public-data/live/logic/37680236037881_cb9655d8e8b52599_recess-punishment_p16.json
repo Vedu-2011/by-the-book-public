@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37680236037881:cb9655d8e8b52599:recess-punishment:p16",
+  "findingIds": [
+    "37680236037881:cb9655d8e8b52599:recess-punishment:p16"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "cb9655d8e8b52599",
+    "title": "Parent and Student Handbook 2023-24.docx",
+    "url": "https://docs.google.com/document/d/1HdCAYlNkwT2Cl1YQlETO-XFV2LOK92u2/edit",
+    "fileHash": "abbdef2dd612567437ebeb9237db95ae3fbbf81c3fcc8b6a975dfec98e961a51",
+    "schoolYear": "2024-25",
+    "textFile": "$DATA_DIR/text/cb9655d8e8b52599.jsonl"
+  },
+  "page": 16,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "2558d687457d"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recess",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences may include but are not limited to",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "The above steps will be enforced for recurring problems in a progressive manner.",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "The above steps will be enforced for recurring problems in a progressive manner.",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "passages": [
+      {
+        "page": 16,
+        "start": 0,
+        "end": 719,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001467,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recess"
+          ],
+          "force": [
+            "Consequences may include but are not limited to"
+          ],
+          "reason": [
+            "The above steps will be enforced for recurring problems in a progressive manner."
+          ],
+          "condition": [
+            "The above steps will be enforced for recurring problems in a progressive manner."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2024,
+      "schoolGrades": [
+        -1,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "244e0c4b9fd9108d7b0dfca21494ff1f3af8de5a9e3834dc7b848d4d4b5a480b",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:36.069Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "31669106116099",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8d0989888627cdb7",
+      "cds": null,
+      "districtCds": "31669100000000",
+      "scope": "district",
+      "url": "https://www.rcsdk8.org/sites/main/files/file-attachments/student_-_parent_handbook_172f18.pdf",
+      "title": "student_-_parent_handbook_172f18.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:10.785Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

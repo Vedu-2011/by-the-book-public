@@ -1,0 +1,36 @@
+{
+  "cds": "050160640042001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6852f86d65c51949",
+      "cds": null,
+      "districtCds": "05016064004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1VcwhqKUMBXLbyH1Dzdvn-ZMIRHD8LpYUzeyqqBP8JoU/edit",
+      "title": "FINAL D64 Student-Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:49.557Z",
+      "kind": "gdoc",
+      "pages": 70,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e9468a23edb8edff",
+      "cds": null,
+      "districtCds": "05016064004",
+      "scope": "district",
+      "url": "https://www.d64.org/health-services/files/Health%20Services/D64%20Handbook%20Health%20Services%2026-27.pdf",
+      "title": "FINAL D64 Student-Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:49.901Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

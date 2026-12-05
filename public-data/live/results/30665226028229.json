@@ -1,0 +1,50 @@
+{
+  "cds": "30665226028229",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "30665226028229:75f1f21a168c1540:defiance-suspension:p10",
+      "cds": "30665226028229",
+      "docId": "75f1f21a168c1540",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Students who participate in organized disruption of school activities by leaving campus may also be subject to such consequences as loss of privileges, suspension, or expulsion as per Education Code 48900(k).",
+      "page": 10,
+      "sourceUrl": "https://ggusd.us/assets/files/departments/PIO/Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.899Z",
+      "lastSeen": "2026-11-29T09:00:16.899Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "75f1f21a168c1540:defiance-suspension:10:Students who participate in orga"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "75f1f21a168c1540",
+      "cds": null,
+      "districtCds": "30665220000000",
+      "scope": "district",
+      "url": "https://ggusd.us/assets/files/departments/PIO/Parent-Student-Handbook-English.pdf",
+      "title": "in English",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:17:03.584Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

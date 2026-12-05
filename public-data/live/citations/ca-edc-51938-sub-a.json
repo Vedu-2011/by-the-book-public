@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-51938-sub-a",
+  "code": "edc",
+  "section": "51938",
+  "status": "in_force",
+  "changeDate": "2016-01-01",
+  "handbooks": [
+    {
+      "handbookId": "0e14123cd08dc666",
+      "familyId": "CA-school:37683380000000:37683380126730|general-handbook:kavod edit",
+      "title": "KAVOD FAMILY HANDBOOK",
+      "schoolYear": null,
+      "schoolCds": [
+        "37683380126730"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    }
+  ]
+}

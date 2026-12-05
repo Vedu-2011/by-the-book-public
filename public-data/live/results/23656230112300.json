@@ -1,0 +1,36 @@
+{
+  "cds": "23656230112300",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c1832a02dc833754",
+      "cds": "23656230112300",
+      "districtCds": "23656230000000",
+      "scope": "school",
+      "url": "https://lavidaschool.org/wp-content/uploads/2018/01/Parent-handbook-26-27.pdf",
+      "title": "La Vida Independent Study",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:57.292Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ed0baa27be13b9fa",
+      "cds": "23656230112300",
+      "districtCds": "23656230000000",
+      "scope": "school",
+      "url": "https://lavidaschool.org/wp-content/uploads/2018/01/La-Vida-High_School_Handbook-2026-27.pdf",
+      "title": "High School Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:57.804Z",
+      "kind": "pdf",
+      "pages": 55,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "findingId": "34752830102277:ab1e2b5d5fd7df53:recess-punishment:p18",
+  "findingIds": [
+    "34752830102277:ab1e2b5d5fd7df53:recess-punishment:p18"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "ab1e2b5d5fd7df53",
+    "title": "Revised 26-27 NUSD Site Handbook-Revised",
+    "url": "https://resources.finalsite.net/images/v1785537670/natomasunifiedorg/tq2mpqsyy7keqdnjhria/26-27NUSDSiteHandbook_1.pdf",
+    "fileHash": "1614b42bd7dacf22e727799cbcf424990070f7fdaeeb283aab65845d83d91b8b",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/ab1e2b5d5fd7df53.jsonl"
+  },
+  "page": 18,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "d21f0dc686fe"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "loss of recess",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Tier 1 Procedure and Related Consequences ● Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Tier 1 Procedure and Related Consequences",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "loss of recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passages": [
+      {
+        "page": 3,
+        "start": 1171,
+        "end": 1772,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001424,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "loss of recess"
+          ],
+          "force": [
+            "Tier 1 Procedure and Related Consequences ● Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess"
+          ],
+          "reason": [
+            "Tier 1 Procedure and Related Consequences"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "b8c00a740a50dfa79c61410744defc0375e4c0450fc1649a95cf291c8b1ebc30",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:30.569Z"
+}

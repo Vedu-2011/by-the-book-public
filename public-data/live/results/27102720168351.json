@@ -1,0 +1,22 @@
+{
+  "cds": "27102720168351",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "649735131c2f288e",
+      "cds": "27102720168351",
+      "districtCds": "27102720000000",
+      "scope": "school",
+      "url": "https://www.bigsurcharterschool.org/_files/ugd/983a56_018d9741360e42c7b6a6fe10ba1faf05.pdf",
+      "title": "​FAMILY HANDBOOK​​",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:06.798Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

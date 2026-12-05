@@ -1,0 +1,36 @@
+{
+  "cds": "40380701000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1554cf51b744b9b6",
+      "cds": "40380701000000",
+      "districtCds": "40380700000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ch8lF9Xcwg0SzvWC78VOz2tQeqBMajpP/edit",
+      "title": "Copy of Sp.Copy of Family Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:32.650Z",
+      "kind": "gdoc",
+      "pages": 55,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "bd68c52068102f90",
+      "cds": "40380701000000",
+      "districtCds": "40380700000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1x0kE8o-hMiO5l_V4h-CHWsK7ThesdVWx/edit",
+      "title": "Family Handbook 2026-2027  .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:33.398Z",
+      "kind": "gdoc",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

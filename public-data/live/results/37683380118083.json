@@ -1,0 +1,36 @@
+{
+  "cds": "37683380118083",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "166a21085c968651",
+      "cds": "37683380118083",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://innovationsacademy.org/wp-ia/wp-content/uploads/2026/08/26-27-FINAL-Family-Handbook-V.6.pdf",
+      "title": "26-27 Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:42.459Z",
+      "kind": "pdf",
+      "pages": 105,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2f4156f0f388915b",
+      "cds": "37683380118083",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://innovationsacademy.org/parents/family-resources-and-notifications/forms/",
+      "title": "Forms & Handbooks - Innovations Academy",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:43.277Z",
+      "kind": "html",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

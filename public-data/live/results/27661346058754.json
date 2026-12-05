@@ -1,0 +1,36 @@
+{
+  "cds": "27661346058754",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "adfd97fd3921090c",
+      "cds": "27661346058754",
+      "districtCds": "27661340000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/4e295034-d5ab-40a8-b479-0d5bca1fcc10/PGMS%20Student-Parent%20Handbook%2026-27.pdf",
+      "title": "PGMS Student-Parent Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:27.329Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "35d952124635ae02",
+      "cds": "27661346058754",
+      "districtCds": "27661340000000",
+      "scope": "school",
+      "url": "https://pgmiddle.pgusd.org/documents/Parents/PGMS-Student-Parent-Handbook-24-25-v1.0.pdf",
+      "title": "PGMS Student-Parent Handbook 24-25 v1.0 - Google Docs",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:22:27.574Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

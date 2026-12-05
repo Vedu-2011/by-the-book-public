@@ -1,0 +1,50 @@
+{
+  "cds": "500821150022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dda8597da07a61dc",
+      "cds": null,
+      "districtCds": "50082115002",
+      "scope": "district",
+      "url": "https://www.wssd115.org/vimages/shared/vnews/stories/6a1f090fe4160/26-27%20elem%20handbook.pdf",
+      "title": "26-27 elem handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:57.492Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6baa5bf664090624",
+      "cds": null,
+      "districtCds": "50082115002",
+      "scope": "district",
+      "url": "https://www.wssd115.org/vimages/shared/vnews/stories/6a1f090fe4160/26-27%20middle%20school%20handbook.pdf",
+      "title": "26-27 middle school handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:57.605Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cdfd7582c819d9be",
+      "cds": null,
+      "districtCds": "50082115002",
+      "scope": "district",
+      "url": "https://www.wssd115.org/vimages/shared/vnews/stories/685ad3e9bda8d/25-26%20School%20handbook%20with%20TOC.pdf",
+      "title": "Parent & Student Resources - Student Handbook - 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:53:57.629Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

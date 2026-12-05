@@ -1,0 +1,22 @@
+{
+  "cds": "45752676050579",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "82e1dd89c5eaf064",
+      "cds": null,
+      "districtCds": "45752670000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1791492148/gatewayschoolsorg/p7a9ask36syqjvsm8wt9/AnnualNotificationtoParents2026-2027.pdf",
+      "title": "Annual Notification to Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:17:00.889Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crawl Live</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --sea: #0B1A24;
+    --sea-2: #10222F;
+    --land: #16303F;
+    --land-hi: #1B3A4C;
+    --paper: #E9EFF3;
+    --muted: #8BA3B3;
+    --waiting: #475B69;
+    --reading: #6CB8FF;
+    --found: #5ED39A;
+    --blocked: #F2B44C;
+    --nothing: #34495A;
+    --num: "Barlow Condensed", "Arial Narrow", sans-serif;
+    --text: "Atkinson Hyperlegible", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--sea); color: var(--paper); font-family: var(--text); }
+  body { overflow: hidden; }
+  .stage {
+    height: 100vh; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(460px, 0.85fr);
+    gap: clamp(24px, 3vw, 64px); padding: clamp(20px, 3vh, 48px) clamp(20px, 3vw, 64px);
+  }
+  /* The map: the one loud thing on the page. */
+  .map { position: relative; min-height: 0; display: flex; flex-direction: column; }
+  .map-box { position: relative; flex: 1; min-height: 0; }
+  .map-box svg, .map-box canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .map-box path { fill: var(--land); stroke: var(--sea); stroke-width: 1.1; stroke-linejoin: round; }
+  .legend { display: flex; flex-wrap: wrap; gap: 10px 28px; padding-top: 16px; color: var(--muted); font-size: 17px; }
+  .legend span { display: inline-flex; align-items: center; gap: 9px; }
+  .legend b { color: var(--paper); font-family: var(--num); font-weight: 500; font-size: 21px; font-variant-numeric: tabular-nums; letter-spacing: 0.01em; }
+  .swatch { width: 11px; height: 11px; border-radius: 50%; }
+
+  .panel { min-height: 0; display: flex; flex-direction: column; }
+  .lede { margin: 0; font-size: 19px; line-height: 1.45; color: var(--muted); max-width: 34ch; }
+  .lede strong { color: var(--paper); font-weight: 700; }
+  .status { display: inline-flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 16px; color: var(--muted); }
+  .status i { width: 9px; height: 9px; border-radius: 50%; background: var(--found); }
+  .status.stopped i { background: var(--blocked); }
+  .status.done i { background: var(--reading); }
+
+  .count { margin-top: clamp(16px, 4vh, 48px); }
+  .count .big {
+    font-family: var(--num); font-weight: 600; font-size: clamp(96px, 15vh, 176px); line-height: 0.86;
+    font-variant-numeric: tabular-nums; letter-spacing: -0.01em;
+  }
+  .count .of { font-size: 24px; color: var(--muted); margin-top: 10px; }
+  .count .of b { color: var(--paper); font-weight: 400; font-family: var(--num); font-size: 30px; font-variant-numeric: tabular-nums; }
+  .bar { margin-top: 22px; height: 8px; border-radius: 4px; background: var(--sea-2); overflow: hidden; }
+  .bar > div { height: 100%; width: 0; background: var(--reading); border-radius: 4px; transition: width 900ms ease-out; }
+
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 32px; margin-top: clamp(18px, 3.5vh, 40px); }
+  .stat .n { font-family: var(--num); font-weight: 500; font-size: 42px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stat .l { margin-top: 6px; font-size: 16px; line-height: 1.35; color: var(--muted); }
+
+  .feed { margin-top: clamp(18px, 3.5vh, 40px); flex: 1; min-height: 0; overflow: hidden; position: relative;
+    background: var(--sea-2); border-radius: 14px; padding: 8px 20px; }
+  .feed::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 70px; pointer-events: none;
+    background: linear-gradient(to bottom, rgba(16, 34, 47, 0), var(--sea-2)); }
+  .feed ol { list-style: none; margin: 0; padding: 0; }
+  .feed li { display: grid; grid-template-columns: 12px 1fr auto; gap: 4px 14px; padding: 12px 0; align-items: baseline; }
+  .feed .dot { width: 9px; height: 9px; border-radius: 50%; transform: translateY(-1px); }
+  .feed .dot.ring { background: transparent !important; box-shadow: inset 0 0 0 1.5px var(--muted); }
+  .feed .t { font-size: 17px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .feed .w { grid-column: 2 / 4; font-size: 15px; color: var(--muted); }
+  .feed .ago { font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .feed li.new { animation: arrive 700ms ease-out; }
+  @keyframes arrive { from { opacity: 0; } to { opacity: 1; } }
+  .problem { margin-top: 16px; padding: 14px 18px; border-radius: 12px; background: rgba(242, 180, 76, 0.12); color: var(--paper); font-size: 16px; display: none; }
+  .problem.show { display: block; }
+
+  @media (max-width: 1000px) {
+    body { overflow: auto; }
+    .stage { height: auto; grid-template-columns: 1fr; }
+    .map-box { height: auto; aspect-ratio: 6 / 7; flex: none; }
+    .feed { max-height: 60vh; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bar > div { transition: none; }
+    .feed li.new { animation: none; }
+  }
+</style>
+</head>
+<body>
+<main class="stage">
+  <section class="map" aria-label="Map of California schools">
+    <div class="map-box"><svg id="counties" role="img" aria-label="California counties"></svg><canvas id="dots" aria-hidden="true"></canvas></div>
+    <div class="legend" id="legend"></div>
+  </section>
+  <section class="panel">
+    <p class="lede">By the Book is visiting every California school website that teaches TK–6, looking for the <strong>family handbook</strong>.</p>
+    <div class="status" id="status"><i></i><span>Connecting…</span></div>
+    <div class="problem" id="problem" role="alert"></div>
+    <div class="count">
+      <div class="big" id="big">–</div>
+      <div class="of" id="of">&nbsp;</div>
+      <div class="bar"><div id="bar"></div></div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="feed" aria-live="polite"><ol id="feed"></ol></div>
+  </section>
+</main>
+<script>
+(() => {
+  const css = getComputedStyle(document.documentElement);
+  const COLORS = ["--waiting", "--reading", "--found", "--blocked", "--nothing"].map((v) => css.getPropertyValue(v).trim());
+  const NAMES = ["Waiting", "Being read now", "Handbook link found", "Turned us away", "Nothing found"];
+  const TONE = { found: COLORS[2], blocked: COLORS[3], nothing: COLORS[4], info: COLORS[1], file: COLORS[2] };
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  const fmt = (n) => Math.round(n).toLocaleString("en-US");
+  const rgb = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const RGB = COLORS.map(rgb);
+
+  let geo = null, dots = [], codes = "", from = [], changedAt = [], seenFeed = new Set();
+  const svg = document.getElementById("counties");
+  const canvas = document.getElementById("dots");
+  const ctx = canvas.getContext("2d");
+  let view = { s: 1, ox: 0, oy: 0 };
+
+  function layout() {
+    if (!geo) return;
+    const box = canvas.parentElement.getBoundingClientRect();
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(box.width * dpr);
+    canvas.height = Math.round(box.height * dpr);
+    const s = Math.min(box.width / geo.width, box.height / geo.height);
+    view = { s: s * dpr, ox: ((box.width - geo.width * s) / 2) * dpr, oy: ((box.height - geo.height * s) / 2) * dpr };
+  }
+
+  function draw(now) {
+    if (!geo) return requestAnimationFrame(draw);
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    const r = Math.max(1.3, 1.55 * view.s);
+    const pulse = reduced.matches ? 0.5 : (Math.sin(now / 520) + 1) / 2;
+    for (let i = 0; i < dots.length; i++) {
+      const p = dots[i];
+      if (!p) continue;
+      const code = codes.charCodeAt(i) - 48;
+      if (!(code >= 0)) continue;
+      const x = view.ox + p[0] * view.s, y = view.oy + p[1] * view.s;
+      const t = reduced.matches ? 1 : Math.min(1, (now - (changedAt[i] || 0)) / 700);
+      const a = RGB[from[i] ?? code], b = RGB[code];
+      const c = a.map((v, k) => Math.round(v + (b[k] - v) * t));
+      if (code === 1) { // being read now: a slow breathing ring
+        ctx.beginPath();
+        ctx.arc(x, y, r * (2.2 + pulse * 2.2), 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(${b.join(",")},${0.55 - pulse * 0.35})`;
+        ctx.lineWidth = Math.max(1, view.s * 0.6);
+        ctx.stroke();
+      } else if (code === 2) {
+        ctx.beginPath();
+        ctx.arc(x, y, r * 2.1, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${c.join(",")},0.14)`;
+        ctx.fill();
+      }
+      ctx.beginPath();
+      ctx.arc(x, y, code === 4 ? r * 0.8 : r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgb(${c.join(",")})`;
+      ctx.fill();
+    }
+    requestAnimationFrame(draw);
+  }
+
+  function ago(ms) {
+    const s = Math.max(0, Math.round(ms / 1000));
+    if (s < 60) return `${s} s ago`;
+    const m = Math.round(s / 60);
+    return m < 60 ? `${m} min ago` : `${Math.floor(m / 60)} h ${m % 60} min ago`;
+  }
+  function duration(min) {
+    if (min == null) return "Working it out";
+    if (min < 1) return "Under a minute";
+    const h = Math.floor(min / 60), m = Math.round(min % 60);
+    return h ? `About ${h} h ${String(m).padStart(2, "0")} min` : `About ${m} min`;
+  }
+
+  function render(st) {
+    const now = Date.now();
+    // dot changes start a short color fade
+    for (let i = 0; i < st.codes.length; i++) {
+      const next = st.codes.charCodeAt(i) - 48;
+      const prev = codes ? codes.charCodeAt(i) - 48 : next;
+      if (prev !== next) { from[i] = prev; changedAt[i] = performance.now(); }
+    }
+    codes = st.codes;
+
+    const status = document.getElementById("status");
+    const quietMin = st.lastLogAt ? Math.round((now - st.lastLogAt) / 60000) : null;
+    status.className = "status" + (st.phase === "finished" ? " done" : st.running ? "" : " stopped");
+    status.lastElementChild.textContent =
+      st.phase === "finished" ? "Crawl finished" :
+      st.phase === "failed" ? "The crawl stopped with an error (see the feed)" :
+      st.running ? (st.phase === "downloading" ? "Live: downloading the picked handbooks" : "Live") :
+      st.lastLogAt ? `Crawl not running: run.log hasn't changed for ${quietMin} min` : "Crawl not running: no run.log yet";
+
+    const downloading = st.phase === "downloading";
+    const done = downloading ? st.files.done : st.sitesDone;
+    const total = downloading ? st.files.toTry : st.sitesTotal;
+    document.getElementById("big").textContent = total ? fmt(done) : "–";
+    document.getElementById("of").innerHTML = total
+      ? `of <b>${fmt(total)}</b> ${downloading ? "picked files downloaded" : "school websites"}`
+      : "Waiting for a crawl to start";
+    document.getElementById("bar").style.width = total ? `${(100 * done) / total}%` : "0";
+
+    const stats = downloading
+      ? [[fmt(st.files.read), "handbooks read so far"], [fmt(st.files.chosen), "files picked in all"],
+         [fmt(st.pagesPerMinute), "pages saved in the last minute"], [fmt(st.sitesWithLinks), "websites with handbook links"]]
+      : [[fmt(st.pagesRead), "web pages read"], [fmt(st.sitesWithLinks), "websites with handbook links"],
+         [st.sitesPerMinute ? st.sitesPerMinute.toFixed(1) : "–", "websites a minute, over the last 10 minutes"],
+         st.running
+           ? [duration(st.minutesLeft).replace("About ", "≈ "), "left at this pace, then the picked files download"]
+           : ["–", st.phase === "finished" ? "crawl finished" : "time left (the crawl isn't running)"]];
+    document.getElementById("stats").innerHTML = stats.map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+
+    const counts = [0, 0, 0, 0, 0];
+    for (let i = 0; i < st.codes.length; i++) if (dots[i]) counts[st.codes.charCodeAt(i) - 48]++;
+    document.getElementById("legend").innerHTML = [2, 1, 3, 4, 0]
+      .map((k) => `<span><i class="swatch" style="background:${COLORS[k]}"></i>${NAMES[k]} <b>${fmt(counts[k])}</b></span>`).join("");
+
+    const feed = document.getElementById("feed");
+    feed.replaceChildren(...st.feed.map((f) => {
+      const id = `${f.at}|${f.title}|${f.text}`;
+      const li = document.createElement("li");
+      if (seenFeed.size && !seenFeed.has(id)) li.className = "new";
+      const dot = document.createElement("i"); dot.className = f.tone === "nothing" ? "dot ring" : "dot"; dot.style.background = TONE[f.tone];
+      const t = document.createElement("span"); t.className = "t"; t.textContent = f.title;
+      const a = document.createElement("span"); a.className = "ago"; a.textContent = ago(now - f.at);
+      const w = document.createElement("span"); w.className = "w"; w.textContent = f.text;
+      li.append(dot, t, a, w);
+      return li;
+    }));
+    seenFeed = new Set(st.feed.map((f) => `${f.at}|${f.title}|${f.text}`));
+  }
+
+  const problem = document.getElementById("problem");
+  async function tick() {
+    try {
+      const res = await fetch("/api/state", { cache: "no-store" });
+      const st = await res.json();
+      if (!res.ok) throw new Error(st.error || "The server couldn't read the crawl files.");
+      problem.classList.remove("show");
+      render(st);
+    } catch (err) {
+      problem.textContent = `Can't get the crawl status. Is "npm run crawl:live" still running in a terminal? (${err.message})`;
+      problem.classList.add("show");
+    }
+  }
+
+  fetch("/api/map").then((r) => r.json()).then((m) => {
+    geo = m.geo; dots = m.dots;
+    svg.setAttribute("viewBox", `0 0 ${geo.width} ${geo.height}`);
+    svg.innerHTML = geo.counties.map((c) => `<path d="${c.d}"><title>${c.name}</title></path>`).join("");
+    layout();
+    tick();
+    setInterval(tick, 1000);
+    requestAnimationFrame(draw);
+  }).catch(() => {
+    problem.textContent = "Can't load the map. Start the page with: npm run crawl:live";
+    problem.classList.add("show");
+  });
+  addEventListener("resize", layout);
+})();
+</script>
+</body>
+</html>

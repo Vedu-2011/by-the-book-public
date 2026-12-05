@@ -1,0 +1,43 @@
+{
+  "citationId": "ca-hsc-11007",
+  "code": "hsc",
+  "section": "11007",
+  "status": "in_force",
+  "changeDate": "1987-09-26",
+  "handbooks": [
+    {
+      "handbookId": "57d998abd3dddd2b",
+      "familyId": "CA-school:01100170000000:01100176001788,01100176002000,01612590111476,01612590115592,01612596118608|general-handbook:lazear 25 26lazearfamily",
+      "title": "25-26 LAZEAR FAMILY HANDBOOK.English",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "01100176001788",
+        "01100176002000",
+        "01612590111476",
+        "01612590115592",
+        "01612596118608"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "67a252e9383c6362",
+      "familyId": "CA-school:01100170000000:01100176001788,01100176002000,01612590111476,01612590115592,01612596118608+school:01100170000000:01100176002000|general-handbook:ascend handbookascend",
+      "title": "Family Handbook ASCEND 2025-26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "01100176001788",
+        "01100176002000",
+        "01612590111476",
+        "01612590115592",
+        "01612596118608"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    }
+  ]
+}

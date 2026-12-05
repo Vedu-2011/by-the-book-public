@@ -1,0 +1,129 @@
+{
+  "citationId": "ca-edc-49431",
+  "code": "edc",
+  "section": "49431",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "010887302c501ac1",
+      "familyId": "CA-district:27738250000000:|nmcusd procurement code conduct purchasingcodeofconduct",
+      "title": "2024-25 NMCUSD Procurement Code of Conduct.docx",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        161
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c82d2c5fb3e50b2c",
+      "familyId": "CA-school:50755640000000:50755640107979|general-handbook:notification finalparent",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "50755640107979"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "2d3edd5838076a23",
+      "familyId": "CA-district:30667460000000:+school:30667460000000:30667460119925+school:30667460000000:30667466030712+school:30667460000000:30667466030720+school:30667460000000:30667466030738+school:30667460000000:30667466030753+school:30667460000000:30667466030761+school:30667460000000:30667466030787+school:30667460000000:30667466030795+school:30667460000000:30667466030811+school:30667460000000:30667466030837+school:30667460000000:30667466030852+school:30667460000000:30667466030860+school:30667460000000:30667466030878+school:30667460000000:30667466030886+school:30667460000000:30667466030928|general-handbook:esp r2 espfamily englishr2",
+      "title": "ESP Family Handbook 2026_2027 - ENGLISH (R2)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30667460119925",
+        "30667466030712",
+        "30667466030720",
+        "30667466030738",
+        "30667466030753",
+        "30667466030761",
+        "30667466030787",
+        "30667466030795",
+        "30667466030811",
+        "30667466030837",
+        "30667466030852",
+        "30667466030860",
+        "30667466030878",
+        "30667466030886",
+        "30667466030928"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "45e5d34773fc043f",
+      "familyId": "CA-district:50755640000000:+school:50755640000000:50755640107979+school:50755640000000:50755646052880+school:50755640000000:50755646052898|general-handbook:notification english",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50755640107979",
+        "50755646052880",
+        "50755646052898"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5162114325a13bd5",
+      "familyId": "CA-school:32669690000000:32669693230083|legislative updates legislative 20updates 20",
+      "title": "Legislative Updates",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "32669693230083"
+      ],
+      "pages": [
+        1
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7926f2f309ebfb49",
+      "familyId": "CA-district:12755150000000:|general-handbook:handbook26 271",
+      "title": "Eng Parent Handbook 26-27 .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        13,
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e51a860d78c2dde5",
+      "familyId": "CA-district:43693690000000:+school:43693690000000:43693690107748+school:43693690000000:43693696046221+school:43693690000000:43693696046247+school:43693690000000:43693696046270+school:43693690000000:43693696046304+school:43693690000000:43693696089270|general-handbook:sy handbooksy englishdocx1",
+      "title": "Parent Handbook SY 2026-2027 English.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693690107748",
+        "43693696046221",
+        "43693696046247",
+        "43693696046270",
+        "43693696046304",
+        "43693696089270"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    }
+  ]
+}

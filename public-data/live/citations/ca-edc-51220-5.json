@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-51220-5",
+  "code": "edc",
+  "section": "51220.5",
+  "status": "in_force",
+  "changeDate": "1994-01-01",
+  "handbooks": [
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        130
+      ],
+      "quotes": []
+    }
+  ]
+}

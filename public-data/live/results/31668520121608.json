@@ -1,0 +1,22 @@
+{
+  "cds": "31668520121608",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4827a2243fd66f1f",
+      "cds": "31668520121608",
+      "districtCds": "31668520000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1aygO-dk6X9WIjdMvcTLM7eUOIB-Vy5qrh_gDUlLrzC8/edit",
+      "title": "Harvest Ridge Homestudy Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:11.526Z",
+      "kind": "gdoc",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

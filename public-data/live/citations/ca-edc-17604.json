@@ -1,0 +1,33 @@
+{
+  "citationId": "ca-edc-17604",
+  "code": "edc",
+  "section": "17604",
+  "status": "in_force",
+  "changeDate": "1997-01-01",
+  "handbooks": [
+    {
+      "handbookId": "e89adab653453916",
+      "familyId": "CA-district:40104050000000:|antp antp",
+      "title": "2026-27 ANTP-English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fd3250e02dd08414",
+      "familyId": "CA-district:16639580000000:+school:16639580000000:16639586113120|general-handbook:edit",
+      "title": "2026/2027 Parent-Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "16639586113120"
+      ],
+      "pages": [
+        86
+      ],
+      "quotes": []
+    }
+  ]
+}

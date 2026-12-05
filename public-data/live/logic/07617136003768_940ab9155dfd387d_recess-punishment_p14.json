@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "findingId": "07617136003768:940ab9155dfd387d:recess-punishment:p14",
+  "findingIds": [
+    "07617136003768:940ab9155dfd387d:recess-punishment:p14"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "940ab9155dfd387d",
+    "title": "Stanley Middle School Handbook 2026-27",
+    "url": "https://docs.google.com/document/d/141lWOqN1CP134IqD-t9mBD6K8WQUHhyHVt8plamnZTs/edit",
+    "fileHash": "77311810802ceb4f40d24906f2b6fe95e7a575506db78e47caf11f93b74c08f9",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/940ab9155dfd387d.jsonl"
+  },
+  "page": 14,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "561bd26e8737"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "restriction from playground at recess or at lunch",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "consequences may include but are not limited to the following",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "consequences may include but are not limited to the following",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Depending on the severity and frequency of incidents",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "grade6Exempt",
+      "question": "whether this school's grade 6 is part of a middle school (or a grade 6–12 school) and gets physical education under Section 51222"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 6",
+    "whatHappened": "A student in grade 6 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "restriction from playground at recess or at lunch",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers",
+      "the provisions of this section do not apply to pupils in grade 6 of a school that maintains grade 6 as part of a middle school or that solely maintains some or all of grades 6 to 12, inclusive, if the grade 6 pupils receive physical education pursuant to the requirements of Section 51222"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 6."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "restriction from playground at recess or at lunch"
+          ],
+          "force": [
+            "consequences may include but are not limited to the following"
+          ],
+          "reason": [
+            "consequences may include but are not limited to the following"
+          ],
+          "condition": [
+            "Depending on the severity and frequency of incidents"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        6,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "a8eac12c7a4f2bdc50f53df9f80642ce5f81f10b7db21ac5b065c731ac8cb97c",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "grade6Exempt"
+    ],
+    "cases": 4,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "8107a2b57f8b9a9914df367bbfbbd9a54cd1e145a24d66495fbabc3e2a00c52a",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:18.031Z"
+}

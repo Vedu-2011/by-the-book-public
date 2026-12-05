@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039440",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "319b57cfc176d19e",
+      "cds": "37683386039440",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.curie.sandiegounified.org/UserFiles/Servers/Server_27837428/File/Parents/Parent%20Handbook/2019%20Parent%20Handbook%20Complete.pdf",
+      "title": "SAN DIEGO CITY SCHOOLS",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:24:33.997Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

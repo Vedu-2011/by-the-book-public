@@ -1,0 +1,115 @@
+{
+  "cds": "37680236037881",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37680236037881:cb9655d8e8b52599:recess-punishment:p16",
+      "cds": "37680236037881",
+      "docId": "cb9655d8e8b52599",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Consequences may include but are not limited to: ● Loss of recess ● Loss of privileges ● Apology note ● Sent to another room ● Afterschool detention",
+      "page": 16,
+      "sourceUrl": "https://docs.google.com/document/d/1HdCAYlNkwT2Cl1YQlETO-XFV2LOK92u2/edit",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.218Z",
+      "lastSeen": "2026-11-29T09:00:14.218Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cb9655d8e8b52599:recess-punishment:16:Consequences may include but are"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "37680236037881:cb9655d8e8b52599:recess-punishment:p18",
+      "cds": "37680236037881",
+      "docId": "cb9655d8e8b52599",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Recess Detention ● Correction and conference with student ● Student reflection ● Parent notification ● Loss of recess (may be placed in Buddy Room)",
+      "page": 18,
+      "sourceUrl": "https://docs.google.com/document/d/1HdCAYlNkwT2Cl1YQlETO-XFV2LOK92u2/edit",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.220Z",
+      "lastSeen": "2026-11-29T09:00:14.226Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Recess detention (days to be determined by Principal) ● Parent conference ● Loss of recess ● Community Service",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cb9655d8e8b52599:recess-punishment:18:Recess Detention ● Correction an",
+        "cb9655d8e8b52599:recess-punishment:18:● Loss of recess (may be placed ",
+        "cb9655d8e8b52599:recess-punishment:18:Recess detention (days to be det"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "cb9655d8e8b52599",
+      "cds": "37680236037881",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1HdCAYlNkwT2Cl1YQlETO-XFV2LOK92u2/edit",
+      "title": "Parent and Student Handbook 2023-24.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:14:56.157Z",
+      "kind": "gdoc",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fc084f13ef65cfb9",
+      "cds": "37680236037881",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1746797392/cvesdorg/dhhnpuwcpkvag3dtowop/ibparenthandbook.pdf",
+      "title": "IB Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:14:56.852Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "069d8061832a1e50",
+      "cds": "37680236037881",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1746797394/cvesdorg/jqxpkfebxaqfugxkmx1l/ibspanishparenthandbook.pdf",
+      "title": "IB Spanish Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:14:56.905Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

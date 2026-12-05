@@ -1,0 +1,45 @@
+{
+  "cds": "99000010100001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "99000010100001-recess-punishment-1",
+      "cds": "99000010100001",
+      "docId": "a1b2c3d4e5f60718",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Third playground warning: the student will sit out the next recess on the bench by the office.",
+      "page": 9,
+      "sourceUrl": "https://maple-hollow-elementary.example.org/files/handbook-2025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-11-20",
+      "status": "open"
+    }
+  ],
+  "docs": [
+    {
+      "id": "a1b2c3d4e5f60718",
+      "cds": "99000010100001",
+      "districtCds": "9900001",
+      "scope": "school",
+      "url": "https://maple-hollow-elementary.example.org/files/handbook-2025-26.pdf",
+      "title": "Student and Family Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-20T17:00:00Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-20T17:05:00Z"
+}

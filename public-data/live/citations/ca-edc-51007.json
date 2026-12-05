@@ -1,0 +1,164 @@
+{
+  "citationId": "ca-edc-51007",
+  "code": "edc",
+  "section": "51007",
+  "status": "in_force",
+  "changeDate": "2012-01-01",
+  "handbooks": [
+    {
+      "handbookId": "b30f2b3714a7dad9",
+      "familyId": "CA-district:58727440000000:|annual notification to guardians 3600f456 4de5 41d9 a487 b0d61c6c0c34",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1b36494528dce8d6",
+      "familyId": "CA-district:43693930000000:+school:43693930000000:43693930106005,43693936046510,43693936046536,43693936046544,43693936046577,43693936046601,43693936046619,43693936046627,43693936046668|general-handbook:handbook with forms handbook with forms",
+      "title": "parent-handbook_2023-24_with-forms-english.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "43693930106005",
+        "43693936046510",
+        "43693936046536",
+        "43693936046544",
+        "43693936046577",
+        "43693936046601",
+        "43693936046619",
+        "43693936046627",
+        "43693936046668"
+      ],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5e360b250259a1af",
+      "familyId": "CA-school:33671810000000:33671816032478|annual notice antp 2526 english",
+      "title": "Annual Notice English",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33671816032478"
+      ],
+      "pages": [
+        22
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "16c592d7f7ed808f",
+      "familyId": "CA-district:55751840000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3a281f5099871b09",
+      "familyId": "CA-district:43693930000000:+school:43693930000000:43693930106005,43693936046510,43693936046536,43693936046544,43693936046577,43693936046601,43693936046619,43693936046627,43693936046668+school:43693930000000:43693936046676|general-handbook:guardian",
+      "title": "2026-27 Parent/Guardian Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693930106005",
+        "43693936046510",
+        "43693936046536",
+        "43693936046544",
+        "43693936046577",
+        "43693936046601",
+        "43693936046619",
+        "43693936046627",
+        "43693936046668",
+        "43693936046676"
+      ],
+      "pages": [
+        79
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4e64b6fc236a9ef0",
+      "familyId": "CA-district:43694350000000:|general-handbook:esdhandbook26 27",
+      "title": "Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        69
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5c04fef79a1f26f5",
+      "familyId": "CA-district:45701360000000:|annual notification to guardians 26 27 20student 20parent 20handbook",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a6e3b19ad0b9bf16",
+      "familyId": "CA-district:43694350000000:|general-handbook:chapter overview",
+      "title": "Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cc97cd681af93caf",
+      "familyId": "CA-district:55723630000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7d1d73ae6d5e076",
+      "familyId": "CA-district:27662330000000:|annual notification to guardians 26 27 english notificationtoparentsguardiansofyourrightsandresponsibilities",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fe4ef56a54507bba",
+      "familyId": "CA-district:43693930000000:+school:43693930000000:43693930106005,43693936046510,43693936046536,43693936046544,43693936046577,43693936046601,43693936046619,43693936046627,43693936046668+school:43693930000000:43693936046676|general-handbook:campbell union",
+      "title": "Campbell Union School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693930106005",
+        "43693936046510",
+        "43693936046536",
+        "43693936046544",
+        "43693936046577",
+        "43693936046601",
+        "43693936046619",
+        "43693936046627",
+        "43693936046668",
+        "43693936046676"
+      ],
+      "pages": [
+        62
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "34765050108415",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7001736203346a4a",
+      "cds": "34765050108415",
+      "districtCds": "34765050000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1yn_c1-umW1aXZEidqK4M_jVm7hRbch5z3fNZfo2525E/edit",
+      "title": "PCI CB Parent-Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:08.488Z",
+      "kind": "gdoc",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8b158fe163230638",
+      "cds": "34765050108415",
+      "districtCds": "34765050000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1o2cl5nnm72TyB57Fx1RUGRRqryLhDF9L9XoC8ToFLv8/edit",
+      "title": "PCI NCB Parent-Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:03.596Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c8c026b230d1ca2e",
+      "cds": "34765050108415",
+      "districtCds": "34765050000000",
+      "scope": "school",
+      "url": "https://pacificcharters.org/wp-content/uploads/NPC-PCI-Parent-Student-Handbook-24-25_Final.pdf",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:22:03.622Z",
+      "kind": "pdf",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,51 @@
+{
+  "cds": "030680030262003",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "030680030262003:5cde458c31393f6f:il-recess:p16",
+      "cds": "030680030262003",
+      "docId": "5cde458c31393f6f",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Loss of recess • After School Detention • Rote writing • Supervised Study",
+      "page": 16,
+      "sourceUrl": "https://resources.finalsite.net/images/v1784237616/hillsboroschoolsnet/ehx0e5vn2ekpd18gzmis/26-27HillsboroElementarySchoolHandbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:38.367Z",
+      "lastSeen": "2026-11-29T09:00:38.367Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "5cde458c31393f6f:il-recess:16:Loss of recess • After School De"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "5cde458c31393f6f",
+      "cds": "030680030262003",
+      "districtCds": "03068003026",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784237616/hillsboroschoolsnet/ehx0e5vn2ekpd18gzmis/26-27HillsboroElementarySchoolHandbook.pdf",
+      "title": "Hillsboro Elementary Schools",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:20.027Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

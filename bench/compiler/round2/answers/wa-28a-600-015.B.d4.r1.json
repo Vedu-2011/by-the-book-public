@@ -1,0 +1,13 @@
+{
+  "name": "wa-28a-600-015.B.d4",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "42e12e217d094a98",
+  "lawHash": "a35dc13a4eaa2f0b99b16009b559de3b2d84ebef911c5cd33a2723ae859a24a8",
+  "prompt": "b46d3b4d90f582a4004c0f39766119a0c30a6f25d428fbf7ec0d2c34dd7a2d5c",
+  "text": "",
+  "inputTokens": 2283,
+  "outputTokens": 8000,
+  "costUsd": 0.0042283,
+  "at": "2026-11-29T20:38:10.221Z"
+}

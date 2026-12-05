@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "findingId": "36750696037246:294b2fe80508bce8:defiance-suspension:p51",
+  "findingIds": [
+    "36750696037246:294b2fe80508bce8:defiance-suspension:p51"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "294b2fe80508bce8",
+    "title": "Magnolia Student Family Handbook 26-27",
+    "url": "https://mag.upland.k12.ca.us/uploaded/photos/Magnolia/Documents/Magnolia_Student_Family_Handbook_26-27_.pdf",
+    "fileHash": "1b73c6393d9c8171f5b44be27209195e8d4e9ab1fd9c77f7d0ce868d1830da4f",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/294b2fe80508bce8.jsonl"
+  },
+  "page": 51,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "c65d41c0c0be"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension.",
+      "page": 51,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "class_removal",
+      "words": "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension.",
+      "page": 51,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "other",
+      "words": "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension.",
+      "page": 51,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension.",
+      "page": 51,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Students who disrupt classroom activities when guest teachers are present",
+      "page": 51,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "No student will be suspended or expelled unless the act is related to a school activity or school attendance.",
+      "page": 46,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension.",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "passages": [
+      {
+        "page": 44,
+        "start": 53,
+        "end": 953,
+        "why": "except"
+      },
+      {
+        "page": 44,
+        "start": 1887,
+        "end": 2787,
+        "why": "in accordance with"
+      },
+      {
+        "page": 46,
+        "start": 488,
+        "end": 1388,
+        "why": "unless"
+      },
+      {
+        "page": 56,
+        "start": 1362,
+        "end": 2028,
+        "why": "in accordance with"
+      },
+      {
+        "page": 4,
+        "start": 1435,
+        "end": 2174,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "No student will be suspended or expelled unless the act is related to a school activity or school attendance.",
+        "page": 46
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00067,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension",
+          "class_removal",
+          "other"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension.",
+            "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension.",
+            "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension."
+          ],
+          "force": [
+            "Students who disrupt classroom activities when guest teachers are present are subject to behavior notice, loss of privileges, class, or in-house suspension."
+          ],
+          "reason": [
+            "Students who disrupt classroom activities when guest teachers are present"
+          ],
+          "condition": [
+            "No student will be suspended or expelled unless the act is related to a school activity or school attendance."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "2cc03183aad344303a3fd5484af5ad1f449cf5d8d0e2a2f7d81c8ee28afdd5c1",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:33.915Z"
+}

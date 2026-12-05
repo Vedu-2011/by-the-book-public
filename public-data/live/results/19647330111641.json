@@ -1,0 +1,22 @@
+{
+  "cds": "19647330111641",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "977058b91f2ae44a",
+      "cds": "19647330111641",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://allianceouchiodonovan.org/wp-content/uploads/sites/54/2026/10/Ouchi-2026-27-Family-Scholar-Handbook-Template-vFinal.pdf",
+      "title": "Ouchi 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:00.099Z",
+      "kind": "pdf",
+      "pages": 118,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

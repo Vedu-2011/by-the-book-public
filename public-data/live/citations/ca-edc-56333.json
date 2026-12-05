@@ -1,0 +1,33 @@
+{
+  "citationId": "ca-edc-56333",
+  "code": "edc",
+  "section": "56333",
+  "status": "in_force",
+  "changeDate": "2022-01-01",
+  "handbooks": [
+    {
+      "handbookId": "6e008ecd52cc7ed2",
+      "familyId": "CA-district:12768020000000:|eligibility criteria eligibility criteria special education",
+      "title": "Eligibility Criteria Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cfd9a863d34fac4b",
+      "familyId": "CA-school:37683380000000:37683386039457|annual notifications darnall charter annual notifications darnall charter",
+      "title": "Annual Parent Notifications Darnall Charter School",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683386039457"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    }
+  ]
+}

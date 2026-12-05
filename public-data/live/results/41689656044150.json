@@ -1,0 +1,36 @@
+{
+  "cds": "41689656044150",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bab662ad7b292aac",
+      "cds": null,
+      "districtCds": "41689650000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1R1u4slxHHyXhBZxOxuSj8_tw5-McZySiiijtqcimvKQ/edit",
+      "title": "MPCSD Complaint Procedures Handbook (last revised August 2019)",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:08.203Z",
+      "kind": "gdoc",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "655f84f5fe44f414",
+      "cds": null,
+      "districtCds": "41689650000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1QqYPTGRdS5nHKxXORRJHGZkfd0lDg5T5SCO7sSxc-Q0/edit",
+      "title": "Copy of *NEW* Otter Family & Student Handbook 2026-27 *revised*",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:01:13.520Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

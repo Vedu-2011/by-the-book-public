@@ -1,0 +1,39 @@
+:root { color-scheme: light; font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #182e35; background: #f1f6f3; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+.shell { width: min(850px, calc(100% - 32px)); margin: 0 auto; padding: 28px 0 34px; }
+.top, .progress-label, .meta, .actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.top { margin-bottom: 25px; }
+.eyebrow { margin: 0 0 5px; color: #34765e; font-size: .74rem; font-weight: 800; letter-spacing: .13em; }
+h1 { margin: 0; font-size: clamp(1.7rem, 6vw, 2.5rem); letter-spacing: -.04em; }
+#saved-status { color: #40645a; font-size: .9rem; text-align: right; }
+.progress-area { margin-bottom: 14px; }
+.progress-label { margin-bottom: 8px; color: #52696d; font-size: .88rem; }
+progress { display: block; width: 100%; height: 8px; border: 0; border-radius: 99px; overflow: hidden; accent-color: #34765e; }
+progress::-webkit-progress-bar { background: #dbe8df; border-radius: 99px; }
+progress::-webkit-progress-value { background: #34765e; border-radius: 99px; }
+.card { padding: clamp(20px, 5vw, 40px); border-radius: 22px; background: #fff; box-shadow: 0 12px 36px #24433e12; }
+.meta { justify-content: flex-start; flex-wrap: wrap; color: #35765f; font-size: .83rem; font-weight: 750; }
+h2 { margin: 9px 0 12px; font-size: clamp(1.25rem, 4vw, 1.8rem); letter-spacing: -.025em; }
+.question { color: #445d61; line-height: 1.55; }
+blockquote { margin: 22px 0 12px; padding: 19px 20px; border-left: 5px solid #80b49a; border-radius: 0 12px 12px 0; background: #f2f7f3; font-size: 1.08rem; line-height: 1.7; white-space: pre-wrap; }
+.source-line, .law-cite { color: #536a6d; font-size: .9rem; }
+a { color: #22694f; font-weight: 700; }
+details { margin: 20px 0 25px; padding: 14px 16px; border-radius: 12px; background: #f5f7f4; }
+summary { cursor: pointer; font-weight: 750; }
+.law-text { line-height: 1.65; white-space: pre-wrap; }
+fieldset { margin: 0; padding: 0; border: 0; }
+legend, .note-label { display: block; margin-bottom: 10px; font-weight: 750; }
+.answers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+button { min-height: 49px; padding: 10px 12px; border: 0; border-radius: 12px; background: #edf4ef; color: #203d36; font: inherit; font-weight: 700; cursor: pointer; }
+button:hover, button.selected { background: #d3eadd; outline: 2px solid #428866; }
+button:disabled { cursor: not-allowed; opacity: .48; }
+kbd { display: inline-grid; width: 23px; height: 23px; place-items: center; margin-right: 4px; border-radius: 6px; background: #fff; font: inherit; font-size: .8rem; }
+.note-label { margin-top: 23px; }
+textarea { width: 100%; resize: vertical; padding: 12px 14px; border: 1px solid #cbdad1; border-radius: 10px; color: inherit; font: inherit; }
+.actions { justify-content: flex-end; margin-top: 16px; }
+.actions .quiet { margin-right: auto; background: transparent; }
+.actions .primary { min-width: 125px; background: #245f49; color: white; }
+footer { padding: 17px 4px 4px; color: #627774; text-align: center; font-size: .82rem; }
+#error { color: #9b3027; font-weight: 700; }
+@media (max-width: 560px) { .shell { width: min(100% - 20px, 850px); padding-top: 18px; } .top { align-items: flex-start; flex-direction: column; gap: 8px; } #saved-status { text-align: left; } .answers { grid-template-columns: 1fr; } .answers button { text-align: left; } .card { border-radius: 17px; } }

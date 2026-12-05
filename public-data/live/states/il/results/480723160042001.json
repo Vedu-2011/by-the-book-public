@@ -1,0 +1,22 @@
+{
+  "cds": "480723160042001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bc8fe7ef0d00108a",
+      "cds": null,
+      "districtCds": "48072316004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1n7ner0AA3pH2j9qBgfslZEcGWSwSPcJ_RRUuwR8WGSA/edit",
+      "title": "LW 2026-2027 Activities Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:01.509Z",
+      "kind": "gdoc",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

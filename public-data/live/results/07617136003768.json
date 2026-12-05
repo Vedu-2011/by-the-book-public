@@ -1,0 +1,52 @@
+{
+  "cds": "07617136003768",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07617136003768:940ab9155dfd387d:recess-punishment:p14",
+      "cds": "07617136003768",
+      "docId": "940ab9155dfd387d",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "consequences may include but are not limited to the following: warning, verbal or written apology, parent contact by student, teacher, and/or principal, restriction from playground at recess or at lunch",
+      "page": 14,
+      "sourceUrl": "https://docs.google.com/document/d/141lWOqN1CP134IqD-t9mBD6K8WQUHhyHVt8plamnZTs/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.341Z",
+      "lastSeen": "2026-11-29T09:00:00.341Z",
+      "status": "open",
+      "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "940ab9155dfd387d:recess-punishment:14:consequences may include but are"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "940ab9155dfd387d",
+      "cds": "07617136003768",
+      "districtCds": "07617130000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/141lWOqN1CP134IqD-t9mBD6K8WQUHhyHVt8plamnZTs/edit",
+      "title": "Stanley Middle School Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:53.243Z",
+      "kind": "gdoc",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

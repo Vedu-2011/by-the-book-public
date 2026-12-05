@@ -1,0 +1,36 @@
+{
+  "cds": "19642796011340",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "087650b4df2f2a94",
+      "cds": null,
+      "districtCds": "19642790000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1723493179/azusaorg/mmfapncspj9ajtumpopg/TransportationHandbook2024v3.pdf",
+      "title": "TransportationHandbook2024v3.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:12:55.366Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a93edbf1787e20a8",
+      "cds": null,
+      "districtCds": "19642790000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1723672997/azusaorg/zntyalv2hi2qz6ew7ya9/SPTransportationHandbook2024v42.pdf",
+      "title": "SPTransportationHandbook2024v42.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:12:55.755Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

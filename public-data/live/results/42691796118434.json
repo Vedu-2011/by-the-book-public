@@ -1,0 +1,132 @@
+{
+  "cds": "42691796118434",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "42691796118434:0160bb554b58f37a:recess-punishment:p8",
+      "cds": "42691796118434",
+      "docId": "0160bb554b58f37a",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "4-6 Student may lose lunch or recess time for each additional tardy",
+      "page": 8,
+      "sourceUrl": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_student___family_handbook_25-01-21.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:29.463Z",
+      "lastSeen": "2026-11-29T09:00:29.463Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0160bb554b58f37a:recess-punishment:8:4-6 Student may lose lunch or re"
+      ]
+    },
+    {
+      "id": "42691796118434:a0268c0fdf6084e1:recess-punishment:p8",
+      "cds": "42691796118434",
+      "docId": "a0268c0fdf6084e1",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "4-6 Student may lose lunch or recess time for each additional tardy",
+      "page": 8,
+      "sourceUrl": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_student___family_handbook_26-08-25.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:29.469Z",
+      "lastSeen": "2026-11-29T09:00:29.469Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a0268c0fdf6084e1:recess-punishment:8:4-6 Student may lose lunch or re"
+      ]
+    },
+    {
+      "id": "42691796118434:206f3511eaeba001:recess-punishment:p12",
+      "cds": "42691796118434",
+      "docId": "206f3511eaeba001",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "15 minute Community Service or Detention (lunch or recess)",
+      "page": 12,
+      "sourceUrl": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_handbook_final.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:29.475Z",
+      "lastSeen": "2026-11-29T09:00:29.475Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "206f3511eaeba001:recess-punishment:12:15 minute Community Service or D"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "0160bb554b58f37a",
+      "cds": "42691796118434",
+      "districtCds": "42691790000000",
+      "scope": "school",
+      "url": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_student___family_handbook_25-01-21.pdf",
+      "title": "SYVCS Student & Family Handbook 25-01-21",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:01.794Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a0268c0fdf6084e1",
+      "cds": "42691796118434",
+      "districtCds": "42691790000000",
+      "scope": "school",
+      "url": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_student___family_handbook_26-08-25.pdf",
+      "title": "SYVCS Student & Family Handbook 26-08-25",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:01.843Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "206f3511eaeba001",
+      "cds": "42691796118434",
+      "districtCds": "42691790000000",
+      "scope": "school",
+      "url": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_handbook_final.pdf",
+      "title": "Santa Ynez Valley Charter School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:02.108Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-01",
+  "sampleHash": "327115e6968042c03909183c691df166f2a5aa7871d048087c4008c4f8af678f",
+  "decisions": [
+    {
+      "id": 42,
+      "result": "not found where I looked",
+      "reason": "Manual browser check reached a staff editor interface and did not confirm that the linked district-specific list was publicly readable. Keep excluded from found totals unless a later public-site check confirms access."
+    },
+    {
+      "id": 16,
+      "result": "found",
+      "pageUrl": "https://www.troy30c.org/departments/technology",
+      "listUrl": "https://sdpc.a4l.org/district_listing.php?districtID=6518",
+      "reason": "Manual official-site check found a direct DPA link and the linked district-specific resource table remained readable."
+    },
+    {
+      "id": 86,
+      "result": "found",
+      "pageUrl": "https://www.urs86.org/technology-soppa",
+      "listUrl": "https://sdpc.a4l.org/district_listing.php?districtID=5795",
+      "reason": "Manual official-site check found a direct SOPPA database link and the linked district-specific resource table remained readable."
+    },
+    {
+      "id": 99,
+      "result": "found",
+      "pageUrl": "https://www.olchs.org/about-us/district-information/student-online-personal-protection-act-soppa",
+      "listUrl": "https://sdpc.a4l.org/district_listing.php?districtID=5887",
+      "reason": "Manual official-site check found a direct approved-software list link and the linked district-specific resource table remained readable."
+    },
+    {
+      "id": 65,
+      "result": "found",
+      "pageUrl": "https://bths201.org/home-district-201/student-online-personal-protection-act-soppa/",
+      "listUrl": "https://sdpc.a4l.org/district_listing.php?districtID=6461",
+      "reason": "Manual official-site check found a direct approved-online-resources link and the linked district-specific resource table remained readable."
+    },
+    {
+      "id": 1,
+      "result": "found",
+      "pageUrl": "https://www.d23.org/StudentOnlineDataPrivacy.aspx",
+      "listUrl": "https://edprivacy.educationframework.com/Districts/main.aspx?districtid=30068",
+      "vendorsComplete": false,
+      "reason": "Manual official-site check found an approved app and website list in district navigation and confirmed the linked 310-item district technology list is readable."
+    },
+    {
+      "id": 87,
+      "result": "found",
+      "pageUrl": "https://staffportal.geneseoschools.org/technology/",
+      "listUrl": "https://sdpc.a4l.org/district_listing.php?districtID=6178",
+      "reason": "Manual official-site check found the SOPPA page's direct All Privacy Agreements SDPC link and the district-specific resource table is readable."
+    }
+  ]
+}

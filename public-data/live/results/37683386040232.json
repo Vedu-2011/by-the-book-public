@@ -1,0 +1,22 @@
+{
+  "cds": "37683386040232",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d0aec51d51f26f94",
+      "cds": "37683386040232",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://torreypines.sandiegounified.org/UserFiles/Servers/Server_27963424/File/General%20Info/Policies%20and%20Procedures/Birthdays/TPES_Handbook_18-19.pdf",
+      "title": "Policies and Procedures",
+      "schoolYear": "2018-19",
+      "fetchedAt": "2026-11-26T03:24:07.215Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

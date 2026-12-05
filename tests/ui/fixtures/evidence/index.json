@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-11-28T12:00:00.000Z",
+  "rows": [
+    {
+      "findingId": "43693936046536:3a281f5099871b09:recess-punishment:p31",
+      "id": "43693936046536",
+      "ruleId": "recess-punishment",
+      "handbookUrl": "https://example.org/made-up-handbook.pdf",
+      "page": 31,
+      "pageCount": 85,
+      "image": "/evidence/made-up/capri-p31.webp",
+      "width": 1400,
+      "height": 520,
+      "boxes": [
+        { "x": 0.04, "y": 0.41, "w": 0.92, "h": 0.07 },
+        { "x": 0.04, "y": 0.48, "w": 0.6, "h": 0.07 }
+      ],
+      "fileHash": "made-up-hash-for-tests",
+      "dateRead": "2026-11-25"
+    },
+    {
+      "findingId": "made-up:two-pages",
+      "id": "00000000000000",
+      "ruleId": "recess-punishment",
+      "handbookUrl": "https://example.org/other.pdf",
+      "page": 9,
+      "image": "/evidence/made-up/two-p9.webp",
+      "width": 1400,
+      "height": 400,
+      "boxes": [{ "x": 0.1, "y": 0.8, "w": 0.8, "h": 0.1 }],
+      "fileHash": "made-up",
+      "dateRead": "2026-11-25"
+    },
+    {
+      "findingId": "made-up:two-pages",
+      "id": "00000000000000",
+      "ruleId": "recess-punishment",
+      "handbookUrl": "https://example.org/other.pdf",
+      "page": 8,
+      "image": "/evidence/made-up/two-p8.webp",
+      "width": 1400,
+      "height": 400,
+      "boxes": [{ "x": 0.1, "y": 0.1, "w": 0.8, "h": 0.1 }],
+      "fileHash": "made-up",
+      "dateRead": "2026-11-25"
+    }
+  ]
+}

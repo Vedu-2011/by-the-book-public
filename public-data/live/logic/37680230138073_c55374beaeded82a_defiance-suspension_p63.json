@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37680230138073:c55374beaeded82a:defiance-suspension:p63",
+  "findingIds": [
+    "37680230138073:c55374beaeded82a:defiance-suspension:p63",
+    "37681300139063:c55374beaeded82a:defiance-suspension:p63",
+    "37683380106799:c55374beaeded82a:defiance-suspension:p63"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "c55374beaeded82a",
+    "title": "2026-2027 Parent-Student Handbook",
+    "url": "https://docs.google.com/document/d/1c7YBL4zd3O7okG1Pz4F8TCA6LWI1BPDb099oUkCNo2s/edit",
+    "fileHash": "dd51905a02cd3f414dd9a70841b84b66b86d6ee2c533d101a54d8a5d2c51ccc1",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/c55374beaeded82a.jsonl"
+  },
+  "page": 63,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "2997dc6fe15b"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "A third violation will result in suspension for one day for defiance.",
+      "page": 63,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "A third violation will result in suspension for one day for defiance.",
+      "page": 63,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "A third violation will result in suspension for one day for defiance.",
+      "page": 63,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this happens: the student is suspended from school.",
+    "handbookWords": "A third violation will result in suspension for one day for defiance.",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "passages": [
+      {
+        "page": 63,
+        "start": 1074,
+        "end": 1974,
+        "why": "except"
+      },
+      {
+        "page": 61,
+        "start": 851,
+        "end": 1751,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0003093,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "A third violation will result in suspension for one day for defiance."
+          ],
+          "force": [
+            "A third violation will result in suspension for one day for defiance."
+          ],
+          "reason": [
+            "A third violation will result in suspension for one day for defiance."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "d9929bd2233e5ab219e2c8e76c1064191f269800c7deaf5b0328bfaeff0621b2",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:35.925Z"
+}

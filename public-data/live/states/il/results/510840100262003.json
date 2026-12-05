@@ -1,0 +1,36 @@
+{
+  "cds": "510840100262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3a40ea0a5bf2f6d9",
+      "cds": null,
+      "districtCds": "51084010026",
+      "scope": "district",
+      "url": "https://www.auburn.k12.il.us/vimages/shared/vnews/stories/4c6e9319eb2b5/2026-2027%20MS%20Handbook.pdf",
+      "title": "2026-2027 Handbook for Jostens",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:20.446Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "84b9cc5ab974a767",
+      "cds": null,
+      "districtCds": "51084010026",
+      "scope": "district",
+      "url": "https://www.auburn.k12.il.us/vimages/shared/vnews/stories/4c6e9319eb2b5/Handbook%2026-27%20School%20Year%20Jr%20.High.pdf",
+      "title": "Handbook 26-27 School Year",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:21.287Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

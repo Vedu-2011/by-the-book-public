@@ -1,0 +1,36 @@
+{
+  "cds": "37680236037931",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f6d7969d0b5bcff1",
+      "cds": "37680236037931",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784157521/cvesdorg/sepebllolsz686doebs5/RiceParentHandbook2026-2027.pdf",
+      "title": "RiceParentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:58.948Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "127d74eecc33957a",
+      "cds": "37680236037931",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784406078/cvesdorg/pqdouabucpz5ufnpmtam/RiceSpanishParentHandbook26-27.pdf",
+      "title": "RiceSpanishParentHandbook26-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:59.048Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

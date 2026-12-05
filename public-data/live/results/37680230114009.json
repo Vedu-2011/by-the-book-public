@@ -1,0 +1,22 @@
+{
+  "cds": "37680230114009",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "91e6b6ba192f19c4",
+      "cds": "37680230114009",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1747660578/cvesdorg/afkfukkxn1uhptrolqyi/ParentHandbookdox.pdf",
+      "title": "WOLF CANYON ELEMENTARY SCHOOL",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:00.071Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

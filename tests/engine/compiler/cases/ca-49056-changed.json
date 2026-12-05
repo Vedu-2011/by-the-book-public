@@ -1,0 +1,171 @@
+{
+  "lawId": "ca-49056-changed",
+  "rule": "bench/compiler/rules/ca-49056-changed.A.json",
+  "cases": [
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: not allowed",
+      "expect": "always",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "safety_threat"
+      },
+      "target": "a4A.unless.threat[0]: exception",
+      "expect": "never",
+      "sentence": "A grade 3 student was an immediate threat to someone's physical safety, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": true,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A.unless.consent[0]: exception",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger (a parent agreed), in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: top grade",
+      "expect": "always",
+      "sentence": "A grade 6 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 0,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: lowest grade",
+      "expect": "always",
+      "sentence": "A kindergarten student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2024,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: first year",
+      "expect": "always",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2024-25 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: last year",
+      "expect": "always",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2099-00 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 7,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: grade above",
+      "expect": "never",
+      "sentence": "A grade 7 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: grade below",
+      "expect": "never",
+      "sentence": "A TK student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2023,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2023-24 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "recess_changed",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a4A: another consequence",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and gets recess only in a changed or supervised form. The law allows this."
+    }
+  ]
+}

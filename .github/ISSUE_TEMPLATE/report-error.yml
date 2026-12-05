@@ -1,0 +1,32 @@
+name: Report an error in a finding
+description: Tell us about a possibly incorrect or outdated published finding.
+title: "Finding report: "
+labels: [finding-review]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include student names, records, or other private information."
+  - type: input
+    id: school
+    attributes:
+      label: School or district
+      description: Include the state and public school/district name.
+    validations:
+      required: true
+  - type: input
+    id: finding
+    attributes:
+      label: Finding link or handbook page
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: What seems wrong?
+      description: Explain whether the quote, page, handbook date, or law match needs review.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public source link

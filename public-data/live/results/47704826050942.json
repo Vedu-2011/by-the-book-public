@@ -1,0 +1,92 @@
+{
+  "cds": "47704826050942",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "47704826050942:d349cf3d3b9d30cc:recess-punishment:p19",
+      "cds": "47704826050942",
+      "docId": "d349cf3d3b9d30cc",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "3. blue: Structured Activity for recess with a Behavior Action Plan 4. Orange: Formal Time Out",
+      "page": 19,
+      "sourceUrl": "https://www.weedelementaryschool.com/wp-content/uploads/2026/08/CUB-Handbook-26-27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:34.248Z",
+      "lastSeen": "2026-11-29T09:00:34.248Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d349cf3d3b9d30cc:recess-punishment:19:3. blue: Structured Activity for"
+      ]
+    },
+    {
+      "id": "47704826050942:d349cf3d3b9d30cc:defiance-suspension:p20",
+      "cds": "47704826050942",
+      "docId": "d349cf3d3b9d30cc",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Suspension CLASS DISRUPTION (failure to follow classroom rules, after classroom levels followed by teacher) (E.C. 48900 k.)",
+      "page": 20,
+      "sourceUrl": "https://www.weedelementaryschool.com/wp-content/uploads/2026/08/CUB-Handbook-26-27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:34.252Z",
+      "lastSeen": "2026-11-29T09:00:34.252Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d349cf3d3b9d30cc:defiance-suspension:20:Suspension CLASS DISRUPTION (fai"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "d349cf3d3b9d30cc",
+      "cds": null,
+      "districtCds": "47704820000000",
+      "scope": "district",
+      "url": "https://www.weedelementaryschool.com/wp-content/uploads/2026/08/CUB-Handbook-26-27.pdf",
+      "title": "Cub Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:27.545Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "851c37d51f14b584",
+      "cds": null,
+      "districtCds": "47704820000000",
+      "scope": "district",
+      "url": "https://www.weedelementaryschool.com/download/141/parents-page-downloads/544/20-21-cub-power-handbook.pdf",
+      "title": "Download",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:27:27.487Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

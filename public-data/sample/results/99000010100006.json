@@ -1,0 +1,45 @@
+{
+  "cds": "99000010100006",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "99000010100006-recess-punishment-1",
+      "cds": "99000010100006",
+      "docId": "e5f6071829304152",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Consequences for not following lunch rules include losing recess for one day.",
+      "page": 6,
+      "sourceUrl": "https://saffron-valley-elementary.example.org/files/handbook-2024-25.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-09-02",
+      "lastSeen": "2026-10-15",
+      "status": "fixed"
+    }
+  ],
+  "docs": [
+    {
+      "id": "e5f6071829304152",
+      "cds": "99000010100006",
+      "districtCds": "9900001",
+      "scope": "school",
+      "url": "https://saffron-valley-elementary.example.org/files/handbook-2024-25.pdf",
+      "title": "Student and Family Handbook 2024-25",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-20T17:00:00Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-20T17:10:00Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "01612596066450",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7c1f11ebc3d84ced",
+      "cds": "01612596066450",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1wPi5G69dLZd6O4kZqBS-0Mo9aOLWnfSj/edit",
+      "title": "MS MPA (6-8) Handbook 26-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:25.824Z",
+      "kind": "gdoc",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "45701360106013",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "45701360106013:1d2e881fe026eca1:defiance-suspension:p30",
+      "cds": "45701360106013",
+      "docId": "1d2e881fe026eca1",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Specific alternatives that are used to address disruptive behavior may include suspension from class or school.",
+      "page": 30,
+      "sourceUrl": "https://www.uprep.net/pdf/document%20download/Student%20Parent%20Handbook%202026-27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:30.910Z",
+      "lastSeen": "2026-11-29T09:00:30.914Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "1d2e881fe026eca1:defiance-suspension:30:Specific alternatives that are u"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "1d2e881fe026eca1",
+      "cds": "45701360106013",
+      "districtCds": "45701360000000",
+      "scope": "school",
+      "url": "https://www.uprep.net/pdf/document%20download/Student%20Parent%20Handbook%202026-27.pdf",
+      "title": "Student-Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:45.133Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

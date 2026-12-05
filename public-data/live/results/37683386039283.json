@@ -1,0 +1,66 @@
+{
+  "cds": "37683386039283",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37683386039283:d754fb4f04350c53:recess-punishment:p32",
+      "cds": "37683386039283",
+      "docId": "d754fb4f04350c53",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "The child may be sent to the “fence” area during recess/lunch playtime for a “time out”.",
+      "page": 32,
+      "sourceUrl": "https://docs.google.com/document/d/14nG_wTOxS_2ImaxPq2uHD7MD0hy4eRHr/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:27.475Z",
+      "lastSeen": "2026-11-29T09:00:27.475Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d754fb4f04350c53:recess-punishment:32:The child may be sent to the “fe"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "478722b714a34bca",
+      "cds": "37683386039283",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1_Dn8Kfl1gY4eEtcRi6cqs3tEudY6LmlX/edit",
+      "title": "family handbook Spanish.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:16.890Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "d754fb4f04350c53",
+      "cds": "37683386039283",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/14nG_wTOxS_2ImaxPq2uHD7MD0hy4eRHr/edit",
+      "title": "2026 - 2027 | Burbank Parent Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:17.917Z",
+      "kind": "gdoc",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

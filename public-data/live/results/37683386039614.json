@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039614",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3610868077805a64",
+      "cds": "37683386039614",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.freese.sandiegounified.org/UserFiles/Servers/Server_27850652/File/Students/School%20Rules%20and%20Handbook/Attendance/pp6166.pdf",
+      "title": "Microsoft Word - 4A5ABA6A-269B-08E8C3.doc",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:24:44.059Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

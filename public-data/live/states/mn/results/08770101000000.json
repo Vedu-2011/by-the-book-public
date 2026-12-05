@@ -1,0 +1,22 @@
+{
+  "cds": "08770101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4fa59d174b08f40f",
+      "cds": null,
+      "districtCds": "08770100000000",
+      "scope": "district",
+      "url": "http://www.bhmschools.org/sites/default/files/downloads/Early%20Childhood%20Parent%20Handbook%2025-26%20%281%29_0.pdf",
+      "title": "Early Childhood Parent Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:38:09.201Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

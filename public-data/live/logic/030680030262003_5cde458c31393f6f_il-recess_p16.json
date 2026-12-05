@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "findingId": "030680030262003:5cde458c31393f6f:il-recess:p16",
+  "findingIds": [
+    "030680030262003:5cde458c31393f6f:il-recess:p16"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "5cde458c31393f6f",
+    "title": "Hillsboro Elementary Schools",
+    "url": "https://resources.finalsite.net/images/v1784237616/hillsboroschoolsnet/ehx0e5vn2ekpd18gzmis/26-27HillsboroElementarySchoolHandbook.pdf",
+    "fileHash": "379b9832e06ceb32ba9b7637a49aa2d7925f0a65f72fdee2f37c875bd0a96209",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/5cde458c31393f6f.jsonl"
+  },
+  "page": 16,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "bf6492848d03"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recess",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "The above list of disciplinary measures is a range of options that will not always be applicable in every",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "The above list of disciplinary measures is a range of options that will not always be applicable in every",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recess",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passages": [
+      {
+        "page": 21,
+        "start": 1959,
+        "end": 2779,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001651,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recess"
+          ],
+          "force": [
+            "The above list of disciplinary measures is a range of options that will not always be applicable in every"
+          ],
+          "reason": [
+            "The above list of disciplinary measures is a range of options that will not always be applicable in every"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "79a75002d4a1c973b7be561b253a9b0ff85bcedfa46d255d7b27b04780cda195",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:28:58.368Z"
+}

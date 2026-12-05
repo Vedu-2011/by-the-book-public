@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-69475",
+  "code": "edc",
+  "section": "69475",
+  "status": "in_force",
+  "changeDate": "2022-06-30",
+  "handbooks": [
+    {
+      "handbookId": "e89adab653453916",
+      "familyId": "CA-district:40104050000000:|antp antp",
+      "title": "2026-27 ANTP-English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    }
+  ]
+}

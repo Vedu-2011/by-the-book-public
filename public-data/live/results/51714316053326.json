@@ -1,0 +1,50 @@
+{
+  "cds": "51714316053326",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "51714316053326:a992f44d7fb99517:recess-punishment:p17",
+      "cds": "51714316053326",
+      "docId": "a992f44d7fb99517",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Less severe infractions may result in disciplinary actions such as: • Loss of recess • Lunch or after-school detention",
+      "page": 17,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/de407691-8901-48a4-a9a6-af25a9d9132c/PARENT%20-%20STUDENT%20HANDBOOK%20202526%20with%20ELOP.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.821Z",
+      "lastSeen": "2026-11-29T09:00:24.821Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a992f44d7fb99517:recess-punishment:17:Less severe infractions may resu"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "a992f44d7fb99517",
+      "cds": null,
+      "districtCds": "51714310000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/de407691-8901-48a4-a9a6-af25a9d9132c/PARENT%20-%20STUDENT%20HANDBOOK%20202526%20with%20ELOP.pdf",
+      "title": "here",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:25.152Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

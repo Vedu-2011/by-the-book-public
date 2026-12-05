@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "findingId": "19647336120471:00b02ba029204e46:defiance-suspension:p38",
+  "findingIds": [
+    "19647336120471:00b02ba029204e46:defiance-suspension:p38"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "00b02ba029204e46",
+    "title": "PUENTE Parent-Student Handbook 2025-26",
+    "url": "https://www.puente.org/wp-content/uploads/2025/10/25-26-puente-parent-student-handbook-rev-bm.pdf",
+    "fileHash": "08c61fdb5e03003850e83a0174c6ad62f4e81a780947429efe8e88b547017e4d",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/00b02ba029204e46.jsonl"
+  },
+  "page": 38,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "4dd9841394cf"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "Suspension is intended to remove the student from his/her classmates and school environment",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "The length of the suspension is determined by the principal, not to exceed two days.",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "giving the student time to reflect on his/her disruptive behavior",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "Suspension is intended to remove the student from his/her classmates and school environment",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "passages": [
+      {
+        "page": 38,
+        "start": 1156,
+        "end": 2056,
+        "why": "unless"
+      },
+      {
+        "page": 39,
+        "start": 0,
+        "end": 563,
+        "why": "except"
+      },
+      {
+        "page": 40,
+        "start": 1124,
+        "end": 2024,
+        "why": "except"
+      },
+      {
+        "page": 40,
+        "start": 2251,
+        "end": 3151,
+        "why": "except"
+      },
+      {
+        "page": 41,
+        "start": 2654,
+        "end": 3554,
+        "why": "except"
+      },
+      {
+        "page": 39,
+        "start": 781,
+        "end": 1681,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0020245000000000003,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Suspension is intended to remove the student from his/her classmates and school environment"
+          ],
+          "force": [
+            "The length of the suspension is determined by the principal, not to exceed two days."
+          ],
+          "reason": [
+            "giving the student time to reflect on his/her disruptive behavior"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "28fe3318082524bb22fc22b1ea9301120d8d8125b742a2eb977ef46f7128d65f",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:23.635Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "08610100200000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "61b4eeb4cd6c801b",
+      "cds": null,
+      "districtCds": "08610100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1691436368/winonak12mnus/lvewpvczsynsi1rovibe/WAPSK12StudentHandbook.pdf",
+      "title": "WAPS K-12 Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:34.860Z",
+      "kind": "pdf",
+      "pages": 68,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

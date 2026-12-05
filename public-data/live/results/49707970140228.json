@@ -1,0 +1,22 @@
+{
+  "cds": "49707970140228",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "09de068b6fc3c2ef",
+      "cds": null,
+      "districtCds": "49707970000000",
+      "scope": "district",
+      "url": "https://libertyesd.ss20.sharpschool.com/UserFiles/Servers/Server_399030/File/Documents/Handbook%2026_27.pdf",
+      "title": "Student/Parent Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:56.857Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

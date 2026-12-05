@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-33548",
+  "code": "edc",
+  "section": "33548",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "9804d211f89d2b4f",
+      "familyId": "CA-school:19101990000000:19101990135582|general-handbook:westbrook academy westbrook academy",
+      "title": "Westbrook Academy Student Parent Handbook 26-27 FINAL.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990135582"
+      ],
+      "pages": [
+        214
+      ],
+      "quotes": []
+    }
+  ]
+}

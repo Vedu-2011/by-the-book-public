@@ -1,0 +1,36 @@
+{
+  "cds": "041013200262005",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d416d34d8ea02ebb",
+      "cds": null,
+      "districtCds": "04101320026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1780870768/sb320org7/am1el8dryxc5hns3mkxj/CertifiedHandbook.pdf",
+      "title": "CertifiedHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:52.179Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1a53b3ed0c8e713f",
+      "cds": null,
+      "districtCds": "04101320026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1780870768/sb320org7/clnwcsxuaiqa6lvc4h56/NoncertifiedHandbook.pdf",
+      "title": "NoncertifiedHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:52.232Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

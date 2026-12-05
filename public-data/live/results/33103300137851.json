@@ -1,0 +1,22 @@
+{
+  "cds": "33103300137851",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "127c068cb6029d85",
+      "cds": "33103300137851",
+      "districtCds": "33103300000000",
+      "scope": "school",
+      "url": "https://www.jlpaa.org/_files/ugd/096321_37012a9323fb46e989392a47ed6c09e5.pdf",
+      "title": "Download Parent-Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:14.242Z",
+      "kind": "pdf",
+      "pages": 90,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

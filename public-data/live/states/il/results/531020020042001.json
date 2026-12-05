@@ -1,0 +1,51 @@
+{
+  "cds": "531020020042001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "531020020042001:5a785c6cd812f691:il-recess:p27",
+      "cds": "531020020042001",
+      "docId": "5a785c6cd812f691",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Consequences can include but are not limited to the following depending upon the severity of the offense: ● Loss of recess privileges",
+      "page": 27,
+      "sourceUrl": "https://docs.google.com/document/d/1fbwzcu9CJPIU6GHTE-DZRMSvyXQfaodCiTu_u3DE90s/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:40.694Z",
+      "lastSeen": "2026-11-29T09:00:40.694Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "5a785c6cd812f691:il-recess:27:Consequences can include but are"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "5a785c6cd812f691",
+      "cds": null,
+      "districtCds": "53102002004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1fbwzcu9CJPIU6GHTE-DZRMSvyXQfaodCiTu_u3DE90s/edit",
+      "title": "SY 25-26 RGS Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:52:41.666Z",
+      "kind": "gdoc",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "43697086049407",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4bb490fb5abaebc1",
+      "cds": "43697086049407",
+      "districtCds": "43697080000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1AM0c1hLPOec9g5I6uSYRXNgQ-B1jiEsATgvxb-ITvb0/edit",
+      "title": "Noddin Parent Student Handbook - 2019-20.docx",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-25T21:37:25.403Z",
+      "kind": "gdoc",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "bd8a9c24fdd1112e",
+      "cds": "43697086049407",
+      "districtCds": "43697080000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1EAWTEoUw_iq7AMzIH5C9SHiFo7_ffgFKqT3ortdFits/edit",
+      "title": "[26/27] Noddin Parent Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:37:25.475Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

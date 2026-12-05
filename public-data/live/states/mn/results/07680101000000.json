@@ -1,0 +1,57 @@
+{
+  "cds": "07680101000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07680101000000:c74c820df68fd129:mn-recess:p17",
+      "cds": "07680101000000",
+      "docId": "c74c820df68fd129",
+      "ruleId": "mn-recess",
+      "level": "clear",
+      "quote": "Catch-Up: As needed, students will be excused from recess for the purpose of catching up on missed",
+      "page": 17,
+      "sourceUrl": "https://hancock.k12.mn.us/wp-content/uploads/2026/08/2026-27-Elem-Student-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:01.975Z",
+      "lastSeen": "2026-11-28T04:21:01.978Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Disciplinary Intervention: As needed, students will be excused from recess as part of a disciplinary",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c74c820df68fd129:mn-recess:17:Catch-Up: As needed, students wi",
+        "c74c820df68fd129:mn-recess:17:Disciplinary Intervention: As ne"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "c74c820df68fd129",
+      "cds": null,
+      "districtCds": "07680100000000",
+      "scope": "district",
+      "url": "https://hancock.k12.mn.us/wp-content/uploads/2026/08/2026-27-Elem-Student-Handbook.pdf",
+      "title": "Elementary School Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:42.921Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

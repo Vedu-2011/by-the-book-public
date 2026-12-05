@@ -1,0 +1,621 @@
+{
+  "lawId": "ca-48901-1",
+  "rule": "bench/compiler/rules/ca-48901-1.A.json",
+  "cases": [
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1: not allowed",
+      "expect": "always",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 5,
+        "behavior": "defiance"
+      },
+      "target": "a1: top grade",
+      "expect": "always",
+      "sentence": "A grade 5 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 0,
+        "behavior": "defiance"
+      },
+      "target": "a1: lowest grade",
+      "expect": "always",
+      "sentence": "A kindergarten student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2024,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1: first year",
+      "expect": "always",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2024-25 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1: last year",
+      "expect": "always",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2099-00 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "defiance"
+      },
+      "target": "a1: grade above",
+      "expect": "always",
+      "sentence": "A grade 6 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "defiance"
+      },
+      "target": "a1: grade below",
+      "expect": "never",
+      "sentence": "A TK student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2023,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2023-24 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a1: behavior not named",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1: another consequence",
+      "expect": "never",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1exp: not allowed",
+      "expect": "always",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is recommended for expulsion. The law does not allow this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 12,
+        "behavior": "defiance"
+      },
+      "target": "a1exp: top grade",
+      "expect": "always",
+      "sentence": "A grade 12 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is recommended for expulsion. The law does not allow this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 0,
+        "behavior": "defiance"
+      },
+      "target": "a1exp: lowest grade",
+      "expect": "always",
+      "sentence": "A kindergarten student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is recommended for expulsion. The law does not allow this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2024,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1exp: first year",
+      "expect": "always",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2024-25 school year, and is recommended for expulsion. The law does not allow this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1exp: last year",
+      "expect": "always",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2099-00 school year, and is recommended for expulsion. The law does not allow this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "defiance"
+      },
+      "target": "a1exp: grade below",
+      "expect": "never",
+      "sentence": "A TK student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is recommended for expulsion. The law allows this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2023,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "defiance"
+      },
+      "target": "a1exp: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student disrupted class or refused a teacher's direction, and did nothing else, in the 2023-24 school year, and is recommended for expulsion. The law allows this."
+    },
+    {
+      "consequence": "expulsion_recommend",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a1exp: behavior not named",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is recommended for expulsion. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 8,
+        "behavior": "defiance"
+      },
+      "target": "a2: top grade",
+      "expect": "always",
+      "sentence": "A grade 8 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2024,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "defiance"
+      },
+      "target": "a2: first year",
+      "expect": "always",
+      "sentence": "A grade 6 student disrupted class or refused a teacher's direction, and did nothing else, in the 2024-25 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2028,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "defiance"
+      },
+      "target": "a2: last year",
+      "expect": "always",
+      "sentence": "A grade 6 student disrupted class or refused a teacher's direction, and did nothing else, in the 2028-29 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 9,
+        "behavior": "defiance"
+      },
+      "target": "a2: grade above",
+      "expect": "sometimes",
+      "sentence": "A grade 9 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2023,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "defiance"
+      },
+      "target": "a2: year before",
+      "expect": "never",
+      "sentence": "A grade 6 student disrupted class or refused a teacher's direction, and did nothing else, in the 2023-24 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2029,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "defiance"
+      },
+      "target": "a2: year after",
+      "expect": "never",
+      "sentence": "A grade 6 student disrupted class or refused a teacher's direction, and did nothing else, in the 2029-30 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "misbehavior"
+      },
+      "target": "a2: behavior not named",
+      "expect": "never",
+      "sentence": "A grade 6 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 6,
+        "behavior": "defiance"
+      },
+      "target": "a2: another consequence",
+      "expect": "never",
+      "sentence": "A grade 6 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 12,
+        "behavior": "defiance"
+      },
+      "target": "a3: top grade",
+      "expect": "sometimes",
+      "sentence": "A grade 12 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2024,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 9,
+        "behavior": "defiance"
+      },
+      "target": "a3: first year",
+      "expect": "sometimes",
+      "sentence": "A grade 9 student disrupted class or refused a teacher's direction, and did nothing else, in the 2024-25 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2028,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 9,
+        "behavior": "defiance"
+      },
+      "target": "a3: last year",
+      "expect": "sometimes",
+      "sentence": "A grade 9 student disrupted class or refused a teacher's direction, and did nothing else, in the 2028-29 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2023,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 9,
+        "behavior": "defiance"
+      },
+      "target": "a3: year before",
+      "expect": "never",
+      "sentence": "A grade 9 student disrupted class or refused a teacher's direction, and did nothing else, in the 2023-24 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2029,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 9,
+        "behavior": "defiance"
+      },
+      "target": "a3: year after",
+      "expect": "never",
+      "sentence": "A grade 9 student disrupted class or refused a teacher's direction, and did nothing else, in the 2029-30 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 9,
+        "behavior": "misbehavior"
+      },
+      "target": "a3: behavior not named",
+      "expect": "never",
+      "sentence": "A grade 9 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 9,
+        "behavior": "defiance"
+      },
+      "target": "a3: another consequence",
+      "expect": "never",
+      "sentence": "A grade 9 student disrupted class or refused a teacher's direction, and did nothing else, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "other"
+      },
+      "target": "b: not allowed",
+      "expect": "always",
+      "sentence": "A grade 3 student broke a school rule of another kind (for example, a dress or device rule), in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 12,
+        "behavior": "other"
+      },
+      "target": "b: top grade",
+      "expect": "always",
+      "sentence": "A grade 12 student broke a school rule of another kind (for example, a dress or device rule), in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 0,
+        "behavior": "other"
+      },
+      "target": "b: lowest grade",
+      "expect": "always",
+      "sentence": "A kindergarten student broke a school rule of another kind (for example, a dress or device rule), in the 2026-27 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2024,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "other"
+      },
+      "target": "b: first year",
+      "expect": "always",
+      "sentence": "A grade 3 student broke a school rule of another kind (for example, a dress or device rule), in the 2024-25 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "other"
+      },
+      "target": "b: last year",
+      "expect": "always",
+      "sentence": "A grade 3 student broke a school rule of another kind (for example, a dress or device rule), in the 2099-00 school year, and is suspended from school. The law does not allow this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "other"
+      },
+      "target": "b: grade below",
+      "expect": "never",
+      "sentence": "A TK student broke a school rule of another kind (for example, a dress or device rule), in the 2026-27 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2023,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "other"
+      },
+      "target": "b: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a school rule of another kind (for example, a dress or device rule), in the 2023-24 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "other"
+      },
+      "target": "b: another consequence",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a school rule of another kind (for example, a dress or device rule), in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    }
+  ]
+}

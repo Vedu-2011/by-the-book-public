@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "findingId": "04100416069256:76684dcece3e6295:defiance-suspension:p8",
+  "findingIds": [
+    "04100416069256:76684dcece3e6295:defiance-suspension:p8"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "76684dcece3e6295",
+    "title": "Microsoft Word - MV_2025-26 Handbook_Final_2025.07.09",
+    "url": "https://catapultfilemanager-prod.s3.us-west-2.amazonaws.com/11394a49-636d-49dd-b9b1-28390a2c5989/MV_2025-26%20Handbook_Final_2025.07.09.pdf",
+    "fileHash": "ba675f85b30a101b1861b26754732bdc43c5ef02e1bf8ea0f074cef773e3928e",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/76684dcece3e6295.jsonl"
+  },
+  "page": 8,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "51b92c155dfe"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "suspension is sometimes considered for serious incidents or cases involving severe behavior",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "suspension may be considered",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "safety_threat",
+      "words": "behavior that is unsafe for them or others",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "when their behavior significantly disrupts the learning of other students",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "suspension is sometimes considered for serious incidents or cases involving severe behavior",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "safety_threat",
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "suspension is sometimes considered for serious incidents or cases involving severe behavior"
+          ],
+          "force": [
+            "suspension may be considered"
+          ],
+          "reason": [
+            "behavior that is unsafe for them or others",
+            "when their behavior significantly disrupts the learning of other students"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "64e4b5270874a56ddcecc96831674b4567007d23cbd3481fcd3c67be5f140ee7",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-12-01T08:35:01.726Z"
+}

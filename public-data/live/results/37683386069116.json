@@ -1,0 +1,22 @@
+{
+  "cds": "37683386069116",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3fcafa090815a54f",
+      "cds": "37683386069116",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1bidDy20mgeZ3W_iKKDAJ-TJG0Q9XSFP0/edit",
+      "title": "MRE Student Handbook 23-24.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:25:04.373Z",
+      "kind": "gdoc",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "findingId": "56105610121756:c00cfee1d203f01f:recess-punishment:p31",
+  "findingIds": [
+    "56105610121756:c00cfee1d203f01f:recess-punishment:p31"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "c00cfee1d203f01f",
+    "title": "Student and Family Handbook 2024-2025",
+    "url": "https://bridgescharter.org/wp-content/uploads/2024/06/Family-Handbook-2024-2025-Final-Copy.pdf",
+    "fileHash": "51bed7e3f91c4d8632e824b58ddae02edcaa6f5a16fd154512070e2a89a7354e",
+    "schoolYear": "2024-25",
+    "textFile": "$DATA_DIR/text/c00cfee1d203f01f.jsonl"
+  },
+  "page": 31,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "f853acf8b2d7"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school during which time they work on homework.",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school during which time they work on homework.",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school during which time they work on homework.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "passages": [
+      {
+        "page": 15,
+        "start": 1654,
+        "end": 2177,
+        "why": "unless"
+      },
+      {
+        "page": 89,
+        "start": 569,
+        "end": 1469,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001995,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school during which time they work on homework."
+          ],
+          "force": [
+            "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school"
+          ],
+          "reason": [
+            "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school during which time they work on homework."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2024,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "e87606b943dd1c173d05412a99491708b2b26ab7ea801ddbc8d536890c7d098e",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:55.580Z"
+}

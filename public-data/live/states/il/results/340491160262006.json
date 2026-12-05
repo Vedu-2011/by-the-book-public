@@ -1,0 +1,22 @@
+{
+  "cds": "340491160262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3ea4cd3f2642a494",
+      "cds": null,
+      "districtCds": "34049116026",
+      "scope": "district",
+      "url": "https://www.rlas-116.org/district-information/student-handbook",
+      "title": "Student Handbook - Round Lake Cusd 116",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:47.538Z",
+      "kind": "html",
+      "pages": 88,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

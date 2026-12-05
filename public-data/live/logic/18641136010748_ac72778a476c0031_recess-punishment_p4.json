@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "findingId": "18641136010748:ac72778a476c0031:recess-punishment:p4",
+  "findingIds": [
+    "18641136010748:ac72778a476c0031:recess-punishment:p4"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "ac72778a476c0031",
+    "title": "2025-26 Student Handbook",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/6c24f447-5717-4dac-b891-cd5bf0675e16/Student%20Handbook%20%202025-26.pdf",
+    "fileHash": "9f885ccee6e0ef3cad25aa83f87aa1d2cf1233e5ed05e63621011d0cf42af38c",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/ac72778a476c0031.jsonl"
+  },
+  "page": 4,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "a800d85a17d3"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes, the time a pupil is allowed for recess.",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "defines_only",
+      "words": "Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes, the time a pupil is allowed for recess.",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "as_law_allows",
+      "words": "Ed Code 44807 authorizes a teacher to restrict",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "none",
+    "verdictAfter": "none",
+    "costUsd": 0,
+    "note": "Not asked: the answer is already none."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "defines_only"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "as_law_allows"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes, the time a pupil is allowed for recess."
+          ],
+          "force": [
+            "Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes, the time a pupil is allowed for recess."
+          ],
+          "reason": [
+            "Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes"
+          ],
+          "condition": [
+            "Ed Code 44807 authorizes a teacher to restrict"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "8e43d31404a5864de01eab42f78d021a6487e8ed137a8513c75f66588f6283b9",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 8,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "2467ab9f3448504bf55784af215558cc6e9cf7b96456b8ece2806fecc0b97bab",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:21.669Z"
+}

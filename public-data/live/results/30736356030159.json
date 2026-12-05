@@ -1,0 +1,22 @@
+{
+  "cds": "30736356030159",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "492083204432accb",
+      "cds": null,
+      "districtCds": "30736350000000",
+      "scope": "district",
+      "url": "https://www.svusd.org/uploaded/Elem_Schools/Linda_Vista/Documents/2023-24/Linda_Vista_Parent_Handbook_23-24.pdf",
+      "title": "Linda Vista Parent Handbook 23-24",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:25:53.474Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

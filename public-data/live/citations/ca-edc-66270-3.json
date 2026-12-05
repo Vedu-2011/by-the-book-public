@@ -1,0 +1,66 @@
+{
+  "citationId": "ca-edc-66270-3",
+  "code": "edc",
+  "section": "66270.3",
+  "status": "in_force",
+  "changeDate": "2022-01-01",
+  "handbooks": [
+    {
+      "handbookId": "1a9c388175794150",
+      "familyId": "CA-district:56726030000000:|rights rights",
+      "title": "2023-2024-PARENTS-RIGHTS-HANDBOOK-FINAL-ENGLISH.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "17fe159e7f3c3026",
+      "familyId": "CA-district:19643110000000:|annual notification right responsibilities guardians 20annual 20notification 20of 20right 20and 20responsibilities 20of 20parents 20and 20guardians",
+      "title": "2025-2026 Annual Notification of Right and Responsibilities of Parents and Guardians - Google Docs",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5aeff4e6a0f19cb7",
+      "familyId": "CA-district:56725460000000:|general-handbook",
+      "title": "English-2026-2027-Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a1fcf11bd76e3018",
+      "familyId": "CA-district:19734370000000:|general-handbook",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e07be800fd0e8801",
+      "familyId": "CA-district:56726030000000:+school:56726030000000:56726036067292|parentsrightshandbookfinal parentsrightshandbookfinal",
+      "title": "2026-2027PARENTSRIGHTSHANDBOOKFINAL-ENG.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56726036067292"
+      ],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    }
+  ]
+}

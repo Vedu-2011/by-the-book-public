@@ -1,0 +1,36 @@
+{
+  "cds": "050160650042005",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "99b624008f549bcd",
+      "cds": "050160650042005",
+      "districtCds": "05016065004",
+      "scope": "school",
+      "url": "https://dewey.district65.net/families-students/student-handbook",
+      "title": "Student Handbook - Dewey Elementary",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:13.862Z",
+      "kind": "html",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "982c128a2ea36434",
+      "cds": null,
+      "districtCds": "05016065004",
+      "scope": "district",
+      "url": "https://www.district65.net/families/be-informed/student-handbook",
+      "title": "Student Handbook - Evanston-Skokie School District 65",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:13.865Z",
+      "kind": "html",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "21800108000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dc5f941cda54cb09",
+      "cds": null,
+      "districtCds": "21800100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1717189240/maccrayk12mnus/lk5hoq5t56uart7po0oj/Activities_Handbook_1-31-20.pdf",
+      "title": "Activities_Handbook 1-31-20",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:03.586Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

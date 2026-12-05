@@ -1,0 +1,50 @@
+{
+  "cds": "15016299025230C",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "15016299025230C:f290a69cb7d7b915:il-recess:p16",
+      "cds": "15016299025230C",
+      "docId": "f290a69cb7d7b915",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "No restrictions may be placed on physical activity or recess activities as a behavior consequence unless a logical consequence or restorative conversation is taking",
+      "page": 16,
+      "sourceUrl": "https://www.northwesternsettlement.org/_files/ugd/371147_28d27119f7a747fa82dc474bed42a0bd.pdf",
+      "schoolYear": "2023-24",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:40.840Z",
+      "lastSeen": "2026-11-29T09:00:40.840Z",
+      "status": "open",
+      "handbookYear": "2023-24",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f290a69cb7d7b915:il-recess:16:No restrictions may be placed on"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "f290a69cb7d7b915",
+      "cds": "15016299025230C",
+      "districtCds": "15016299025",
+      "scope": "school",
+      "url": "https://www.northwesternsettlement.org/_files/ugd/371147_28d27119f7a747fa82dc474bed42a0bd.pdf",
+      "title": "Copy of Rowe Code of Conduct SY 2023 - 2024",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T22:52:51.004Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

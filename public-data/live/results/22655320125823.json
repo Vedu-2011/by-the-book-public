@@ -1,0 +1,52 @@
+{
+  "cds": "22655320125823",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "22655320125823:2dc7c575f9ab65fa:defiance-suspension:p27",
+      "cds": "22655320125823",
+      "docId": "2dc7c575f9ab65fa",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Suspensions will be considered when behavior is disruptive and detrimental to the operation of the school.",
+      "page": 27,
+      "sourceUrl": "https://docs.google.com/document/d/1S9xNXrxsTGPzjmqWv9wr2rXTm09Jpyi6yI8rafrh8Gc/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:28.657Z",
+      "lastSeen": "2026-11-29T09:00:28.659Z",
+      "status": "open",
+      "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "2dc7c575f9ab65fa:defiance-suspension:27:Suspensions will be considered w"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "2dc7c575f9ab65fa",
+      "cds": "22655320125823",
+      "districtCds": "22655320000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1S9xNXrxsTGPzjmqWv9wr2rXTm09Jpyi6yI8rafrh8Gc/edit",
+      "title": "Parent/Guardian/Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:30.734Z",
+      "kind": "gdoc",
+      "pages": 50,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "43694356105787",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5779bd28def0c9a3",
+      "cds": null,
+      "districtCds": "43694350000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1788455984/evergreen/h13h8eaybtx0v2bsbuds/ESDHandbook26-27Spanish.pdf",
+      "title": "ESDHandbook26-27Spanish.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:34.775Z",
+      "kind": "pdf",
+      "pages": 95,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "4e64b6fc236a9ef0",
+      "cds": null,
+      "districtCds": "43694350000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1793285091/evergreen/tctxpd2bmphfhvm3tl2g/ESDHandbook26-27.pdf",
+      "title": "Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:01:00.569Z",
+      "kind": "pdf",
+      "pages": 94,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a6e3b19ad0b9bf16",
+      "cds": null,
+      "districtCds": "43694350000000",
+      "scope": "district",
+      "url": "https://www.eesd.org/departments/educational-services/parent-handbook/chapter-1-overview",
+      "title": "Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:05:59.293Z",
+      "kind": "html",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

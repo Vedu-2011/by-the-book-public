@@ -1,0 +1,64 @@
+{
+  "cds": "120170020262004",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "120170020262004:0c2b9801327a8061:il-recess:p12",
+      "cds": "120170020262004",
+      "docId": "0c2b9801327a8061",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "unless the weather is inclement, the student has a medical excuse, or a disciplinary action",
+      "page": 12,
+      "sourceUrl": "https://www.robinsonschools.com/unit2/images/files/lgs-documents//LGS%20Student%20Handbook%20(2026-2027).pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:40.743Z",
+      "lastSeen": "2026-11-29T09:00:40.743Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0c2b9801327a8061:il-recess:12:unless the weather is inclement,"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "0c2b9801327a8061",
+      "cds": null,
+      "districtCds": "12017002026",
+      "scope": "district",
+      "url": "https://www.robinsonschools.com/unit2/images/files/lgs-documents//LGS%20Student%20Handbook%20(2026-2027).pdf",
+      "title": "LGS Student Handbook (2026-2027)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:48.787Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8fc2604a2fa1fdfa",
+      "cds": null,
+      "districtCds": "12017002026",
+      "scope": "district",
+      "url": "https://www.robinsonschools.com/unit2/images/files/nms-documents//NMS%20Student%20Handbook%20(2026-2027).pdf",
+      "title": "Entire Handbook 2026 updated",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:49.195Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

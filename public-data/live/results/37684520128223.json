@@ -1,0 +1,52 @@
+{
+  "cds": "37684520128223",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37684520128223:252cdda36c92bdfe:recess-punishment:p50",
+      "cds": "37684520128223",
+      "docId": "252cdda36c92bdfe",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "No show to Detention (Recess/After School) Detention reassigned plus additional detention assigned",
+      "page": 50,
+      "sourceUrl": "https://irp.cdn-website.com/ed640fb7/files/uploaded/Family+Handbook+2026-2027+%28as+of+09.2026%29.pdf.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.131Z",
+      "lastSeen": "2026-11-29T09:00:11.131Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "252cdda36c92bdfe:recess-punishment:50:No show to Detention (Recess/Aft"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "252cdda36c92bdfe",
+      "cds": "37684520128223",
+      "districtCds": "37684520000000",
+      "scope": "school",
+      "url": "https://irp.cdn-website.com/ed640fb7/files/uploaded/Family+Handbook+2026-2027+%28as+of+09.2026%29.pdf.pdf",
+      "title": "Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:00.470Z",
+      "kind": "pdf",
+      "pages": 137,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "19647331933746",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1f348740316c742a",
+      "cds": "19647331933746",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785858901/ghchscom/qm8jna8n9sczygeggqr2/GHC-Policy-TK-8-Parent-Student-Handbook-English.pdf",
+      "title": "GHC-Policy-TK-8-Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:17:54.683Z",
+      "kind": "pdf",
+      "pages": 122,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a78918bee412b075",
+      "cds": "19647331933746",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785858924/ghchscom/ihv6adhbqmm73zqvobu4/GHC-Policy-High-School-Parent-Student-Handbook-English.pdf",
+      "title": "GHC-Policy-High-School-Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:17:55.117Z",
+      "kind": "pdf",
+      "pages": 128,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "27cd999a2f627bfe",
+      "cds": "19647331933746",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.ghctk12.com/news/details/~board/parent-student-handbook/post",
+      "title": "Parent Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:17:55.690Z",
+      "kind": "html",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

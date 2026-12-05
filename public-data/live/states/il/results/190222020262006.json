@@ -1,0 +1,22 @@
+{
+  "cds": "190222020262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "77ffa10947c14853",
+      "cds": null,
+      "districtCds": "19022202026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1B5IYL7jW0ofdl40o-SnLLvP2SmCmDEuU/edit",
+      "title": "2024-2-27 Board Code of Conduct Version.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:01.758Z",
+      "kind": "gdoc",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

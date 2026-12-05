@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "findingId": "42691796118434:a0268c0fdf6084e1:recess-punishment:p8",
+  "findingIds": [
+    "42691796118434:a0268c0fdf6084e1:recess-punishment:p8"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "a0268c0fdf6084e1",
+    "title": "SYVCS Student & Family Handbook 26-08-25",
+    "url": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_student___family_handbook_26-08-25.pdf",
+    "fileHash": "ee16efa6d7fb73f45339ce56963715d69e2068080172e1242f5d9ec44c97753b",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/a0268c0fdf6084e1.jsonl"
+  },
+  "page": 8,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "1636073d9f59"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Student may lose lunch or recess time for each additional tardy",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Student may lose lunch or recess time for each additional tardy",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "School Actions for Unexcused Tardies",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Student may lose lunch or recess time for each additional tardy",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "passages": [
+      {
+        "page": 8,
+        "start": 1338,
+        "end": 2238,
+        "why": "unless"
+      },
+      {
+        "page": 9,
+        "start": 2765,
+        "end": 3533,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00041820000000000003,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Student may lose lunch or recess time for each additional tardy"
+          ],
+          "force": [
+            "Student may lose lunch or recess time for each additional tardy"
+          ],
+          "reason": [
+            "School Actions for Unexcused Tardies"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "a735f90cd753bc2e27b9421a91a2380d11c4c69d8c63e01ba40d09f70a03e2e2",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 16,
+    "conflictCases": 16
+  },
+  "checkerOutputHash": "e6d28d8538d15ca4fa3891d305717eb9942eafa6b4c3369a3441f3635866f8e5",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:44.860Z"
+}

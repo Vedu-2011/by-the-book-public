@@ -1,0 +1,1288 @@
+{
+  "site": {
+    "name": "By the Book",
+    "tagline": "Manuales escolares públicos, revisados según la ley estatal.",
+    "skip": "Ir al contenido principal",
+    "navMethod": "Cómo revisamos",
+    "navMethodShort": "Método",
+    "navHome": "Buscar una escuela",
+    "navHomeShort": "Escuelas",
+    "footer": "By the Book lee manuales públicos y muestra dónde una regla parece estar en conflicto con la ley estatal. Esto no es asesoría legal.",
+    "loading": "Cargando…",
+    "navData": "Datos",
+    "navDataShort": "Datos",
+    "navMap": "Mapa",
+    "navMapShort": "Mapa",
+    "navCheck": "Revisar un manual",
+    "navCheckShort": "Revisar",
+    "langLabel": "Idioma",
+    "langEn": "English",
+    "langEs": "Español",
+    "navLabel": "Principal",
+    "footerNavLabel": "Más páginas",
+    "judgesLink": "Para jueces: 60 segundos"
+  },
+  "banner": {
+    "sample": "Datos de ejemplo. Estas escuelas y citas son inventadas para mostrar cómo funciona el sitio. Pronto habrá resultados reales.",
+    "unchecked": "Estos resultados aún se están revisando. Todavía no hemos hecho nuestra prueba de precisión, así que tome cada resultado solo como una posibilidad.",
+    "uncheckedLink": "Cómo hacemos las pruebas"
+  },
+  "home": {
+    "title": "¿El manual de la escuela de su hijo cumple con la ley estatal?",
+    "read": {
+      "one": "Se leyó {n} manual.",
+      "other": "Se leyeron {n} manuales."
+    },
+    "conflict": {
+      "one": "{n} tiene una regla que parece estar en conflicto con la ley estatal.",
+      "other": "{n} tienen una regla que parece estar en conflicto con la ley estatal."
+    },
+    "fixed": {
+      "one": "{n} manual ya no incluye su regla.",
+      "other": "{n} manuales ya no incluyen su regla."
+    },
+    "dataDate": "Cifras basadas en datos revisados el {date}.",
+    "searchLabel": "Buscar una escuela",
+    "searchHint": "Escriba el nombre de una escuela, un distrito o una ciudad.",
+    "searchPlaceholder": "Escuela, distrito o ciudad",
+    "searchNone": "No encontramos ninguna escuela que coincida con «{q}». Pruebe con menos letras o con el nombre de la ciudad.",
+    "searchCount": {
+      "one": "{n} escuela",
+      "other": "{n} escuelas"
+    },
+    "howTitle": "Cómo funciona",
+    "how1Title": "Buscamos el manual",
+    "how1Body": "Recopilamos el manual que cada escuela o distrito publica en su propio sitio web.",
+    "how2Title": "La IA lee; el código decide",
+    "how2Body": "La IA lee solo los pocos fragmentos que podrían ser relevantes. Luego, un código sencillo comprueba que la cita aparezca de verdad y que la ley corresponda.",
+    "how3Title": "Usted puede comprobarlo",
+    "how3Body": "Cada resultado muestra la oración exacta, la página, un enlace al archivo de la escuela y el texto de la ley al lado.",
+    "methodLink": "Vea exactamente cómo revisamos",
+    "searchLoading": "Cargando la lista de escuelas…",
+    "searchFailed": "No se pudo cargar la lista de escuelas. Revise su conexión y vuelva a cargar la página.",
+    "proofTitle": "Una cita, palabra por palabra",
+    "proofPageOf": "Página {page} de {pages}",
+    "proofOpenFile": "Abrir el manual",
+    "searchLinkHint": "Parece que pegó un enlace a un manual, no el nombre de una escuela.",
+    "searchLinkButton": "Revisar este manual",
+    "pendingTest": "Nuestra prueba de precisión aún no se ha aprobado; tome estos resultados solo como posibilidades.",
+    "historyLine": "Las copias guardadas muestran esta oración en la página desde {from} hasta {to}.",
+    "historyLink": "Ver las {n} copias guardadas",
+    "headline": {
+      "one": "{n} manual escolar imprime una regla que parece estar en conflicto con la ley estatal.",
+      "other": "{n} manuales escolares imprimen una regla que parece estar en conflicto con la ley estatal."
+    },
+    "forWhom": "Para familias que leen un manual escolar sin un abogado.",
+    "subline": "Leímos {read} manuales de {states}. Cada resultado muestra la frase, la página y la ley.",
+    "phoneLine": "{read} manuales leídos · {conflict} parecen estar en conflicto.",
+    "tileRead": "Manuales leídos",
+    "tileConflict": "Parecen estar en conflicto",
+    "tileQuotes": "Citas encontradas palabra por palabra en nuestra prueba",
+    "ofN": "{a} de {b}",
+    "phoneLaw": "La ley ({cite}):",
+    "restrictLine": "Aquí, “restringir” significa recortar el tiempo de recreo de un estudiante.",
+    "restrictLaw": "Lo que dice la ley para cada alumno, en inglés: “shall not be denied recess” (no se le negará el recreo).",
+    "proofEyebrow": "Un resultado que usted puede comprobar",
+    "proofMeta": "{school}, {district} · página {page} · archivo leído el {date}",
+    "proofPosted": "Esto es lo que dice el manual publicado, no lo que hace la escuela.",
+    "proofOpenPdf": "Abra el PDF de la escuela en la página {page}",
+    "proofCheckYourself": "Compruébelo usted mismo",
+    "proofSeeAll": "Vea todos los resultados",
+    "proofLawSays": "Lo que dice {cite}, según lo leímos el {date}",
+    "pictureAlt": "Página {page} del manual, con esta frase marcada: {quote}",
+    "pictureZoom": "(abre la imagen en tamaño completo)",
+    "checkTitle": "Pegue el enlace de cualquier manual para revisarlo en vivo",
+    "checkLabel": "Enlace del manual",
+    "checkPlaceholder": "https://… el PDF del manual de una escuela",
+    "checkButton": "Revisarlo",
+    "checkTry": "Pruebe un ejemplo:",
+    "checkSampleClear": "Un manual con un resultado",
+    "checkSampleClean": "Un manual sin resultados",
+    "stripTitle": "Un chatbot común junto a By the Book",
+    "stripUs": "By the Book",
+    "stripChatbot": "Chatbot común, con el texto de la ley",
+    "stripFound": "Encontró la frase conocida",
+    "stripFlags": "Manuales sin problema marcados por error",
+    "stripQuotes": "Citas encontradas palabra por palabra",
+    "stripCost": "Costo de IA por manual",
+    "stripNote": "Los mismos {n} manuales para ambos: {known} con una frase conocida sobre el recreo y {clean} sin ella. Solo la ley del recreo.",
+    "stripLine": "Un chatbot también puede encontrar la frase. Pero también marca escuelas sin problema. Nosotros solo mostramos lo que cualquiera puede comprobar en la página de la propia escuela.",
+    "stripMore": "Vea la prueba completa",
+    "rulesTitle": "Las reglas que revisamos",
+    "rulesRule": "Regla",
+    "rulesCite": "Ley",
+    "rulesState": "Estado",
+    "rulesStatus": "Estado de la regla",
+    "rulesFound": "Manuales encontrados",
+    "rulesOn": "Activa",
+    "rulesDraft": "Borrador",
+    "rulesDraftCount": "aún sin contar",
+    "searchTitle": "Busque una escuela",
+    "statesJoin": " y ",
+    "headlinePhone": {
+      "one": "{n} manual parece estar en conflicto con la ley estatal.",
+      "other": "{n} manuales parecen estar en conflicto con la ley estatal."
+    },
+    "stripMeasure": "Qué medimos",
+    "shareLine": "Cerca de 1 de cada {oneIn} de estas frases aparece con las mismas palabras, o casi las mismas, en más de un distrito.",
+    "shareCount": "({n} de {of} hallazgos claros, en nuestros datos.)",
+    "fromStates": {
+      "one": "un estado, {list}",
+      "other": "{word} estados: {list}"
+    },
+    "numberWord": {
+      "2": "dos",
+      "3": "tres",
+      "4": "cuatro",
+      "5": "cinco",
+      "6": "seis"
+    }
+  },
+  "school": {
+    "grades": "Grados {low} a {high}",
+    "charter": "Escuela autónoma (charter)",
+    "fromDistrict": "Del manual del distrito",
+    "ownHandbook": "Del manual propio de la escuela.",
+    "districtHandbook": "Del manual de {district} que usa esta escuela.",
+    "level": {
+      "clear": "Coincidencia clara",
+      "possible": "Posible coincidencia"
+    },
+    "levelHelp": {
+      "clear": "Todas nuestras comprobaciones coinciden en que esta oración corresponde a la regla de abajo.",
+      "possible": "No pudimos confirmar algunas comprobaciones, así que tómelo como una posibilidad."
+    },
+    "quoteLabel": "Lo que dice el manual",
+    "page": "Página {page}",
+    "openFile": "Abrir el archivo de la escuela",
+    "readOn": "Leído el {date}",
+    "year": "Año escolar {year}",
+    "yearUnknown": "El manual no indica el año escolar",
+    "lawLabel": "La ley",
+    "lawLink": "Leer {cite}",
+    "meaningLabel": "Qué significa",
+    "whatToDoLabel": "Qué puede hacer",
+    "notAdvice": "Esto no es asesoría legal.",
+    "conflictLine": "Este texto del manual parece estar en conflicto con {cite}.",
+    "fixedTitle": "Se corrigió",
+    "fixedBody": "Vimos esta regla por primera vez el {first}. Ya no aparecía cuando volvimos a revisar el {last}.",
+    "fixedSeenOn": "Ya no aparece en la copia más reciente que leímos el {date}.",
+    "fixedBodySeen": "Vimos esta regla por primera vez el {first}. Una copia más reciente del manual que leímos el {gone} ya no la incluye.",
+    "checkedAgain": "Revisado de nuevo el {date}.",
+    "sourceMissing": "El enlace de la escuela ahora indica que no se encontró el archivo. Eso no significa que la regla haya cambiado: esta es la copia que leímos.",
+    "fixedCardLabel": "La regla anterior",
+    "noneTitle": "No encontramos nada",
+    "noneBody": "Leímos el manual de esta escuela y, hasta ahora, no encontramos ninguna regla que parezca estar en conflicto con las leyes que revisamos.",
+    "noHandbookTitle": "No encontramos un manual",
+    "noHandbookBody": "No encontramos un manual en el sitio web de esta escuela o de su distrito. Quizás esté publicado con otro nombre.",
+    "unreadableTitle": "Aún no podemos leer este manual",
+    "unreadableBody": "El manual es una imagen escaneada, así que todavía no podemos leer su texto.",
+    "docsLabel": "Manuales que revisamos",
+    "checkedOn": "Revisado el {date}",
+    "dtRecheck": "Revisado de nuevo",
+    "back": "Buscar otra escuela",
+    "notFoundTitle": "No tenemos esa escuela",
+    "notFoundBody": "Es posible que el enlace sea antiguo o tenga un error. Busque la escuela por su nombre.",
+    "dtPage": "Página",
+    "dtYear": "Año escolar",
+    "dtRead": "Fecha de lectura",
+    "dtSource": "Fuente",
+    "docScanned": "Imagen escaneada, sin texto todavía",
+    "ruleLink": "Más sobre esta regla",
+    "summary": {
+      "one": "Una oración del manual de esta escuela parece estar en conflicto con la ley estatal.",
+      "other": "{n} oraciones de los manuales de esta escuela parecen estar en conflicto con la ley estatal."
+    },
+    "findingsLabel": "Lo que encontramos",
+    "summaryMaybe": {
+      "one": "Una oración del manual de esta escuela podría estar en conflicto con la ley estatal. No pudimos confirmarlo; tómelo como una posibilidad.",
+      "other": "{n} oraciones de los manuales de esta escuela podrían estar en conflicto con la ley estatal. No pudimos confirmarlas; tómelas como posibilidades."
+    },
+    "compareLaw": "Comparar con la ley",
+    "newestRead": "Del manual de {year}, el más reciente que pudimos leer.",
+    "handbookYear": "Del manual de {year}.",
+    "alsoOnPage": {
+      "one": "+{n} oración más en esta página",
+      "other": "+{n} oraciones más en esta página"
+    },
+    "alsoIn": "La misma oración también aparece en {list}.",
+    "alsoInItem": "{title}, página {page}"
+  },
+  "rule": {
+    "lawLabel": "La ley",
+    "unofficial": "Copia no oficial de {cite}",
+    "lawTextLabel": "Texto de la ley (en inglés)",
+    "lawTextComing": "Pronto publicaremos aquí el texto oficial de la ley, después de guardarlo desde el sitio web del estado.",
+    "plainLabel": "En palabras sencillas",
+    "appliesFrom": "Revisamos manuales de {year} en adelante, de escuelas que enseñan los grados {low} a {high}.",
+    "countsLabel": "Lo que encontramos hasta ahora",
+    "countClear": {
+      "one": "{n} resultado claro",
+      "other": "{n} resultados claros"
+    },
+    "countPossible": {
+      "one": "{n} posible resultado",
+      "other": "{n} posibles resultados"
+    },
+    "countFixed": {
+      "one": "{n} corregido",
+      "other": "{n} corregidos"
+    },
+    "whatToDoLabel": "Qué puede hacer",
+    "draft": "Aún se está revisando. Los resultados de esta regla todavía no han aprobado nuestra prueba de precisión.",
+    "official": "Leer {cite} en el sitio web del estado",
+    "lawFetched": "Guardado el {date} desde la fuente enlazada abajo.",
+    "handbooksClear": {
+      "one": "{n} manual tiene una coincidencia clara con esta regla.",
+      "other": "{n} manuales tienen una coincidencia clara con esta regla."
+    },
+    "perSchoolNote": "El conteo de abajo es por escuela: un manual del distrito puede corresponder a muchas escuelas.",
+    "sourceNoteLabel": "De dónde viene esta copia de la ley",
+    "keyPart": "La parte que reviso"
+  },
+  "method": {
+    "title": "Cómo revisamos",
+    "intro": "La IA lee y propone. El código decide. Cuando no podemos saberlo, lo decimos.",
+    "stepsTitle": "Del sitio web al resultado",
+    "steps": [
+      "Empezamos con la lista pública del estado de las escuelas que enseñan alguno de los grados TK a 6.",
+      "Visitamos los sitios web de cada escuela y distrito y buscamos enlaces que parezcan ser manuales.",
+      "Descargamos cada archivo una vez y convertimos sus páginas en texto. Marcamos las páginas escaneadas como «aún no se pueden leer».",
+      "El código selecciona los pocos fragmentos que podrían ser relevantes para cada ley.",
+      "Un modelo pequeño de IA lee solo esos fragmentos y completa un formulario breve.",
+      "El código comprueba el formulario: la cita debe aparecer en el manual, los grados y el año escolar deben corresponder a la ley, nada cercano debe decir lo contrario, y la cita no puede incluir un correo electrónico ni un número de teléfono.",
+      "El resultado es «Claro» solo si se aprueban todas las comprobaciones. Si no podemos confirmar algunas, es «Posible»."
+    ],
+    "decideTitle": "Claro o posible",
+    "decideBody": "Solo los resultados claros se suman a las cifras de la página principal. Los resultados posibles se muestran como posibles.",
+    "doubleConfirmed": "Los números de la página principal cuentan solo los hallazgos que dos lectores de IA separados, que no vieron la respuesta del sistema, confirmaron los dos: {n} hoy. Un hallazgo que no confirmaron los dos se muestra como posible.",
+    "testTitle": "La prueba de precisión",
+    "testIlTitle": "Illinois: {law}",
+    "testPending": "Aún no se ha aprobado.",
+    "costTitle": "Cuánto cuesta",
+    "costBody": "El presupuesto de IA de todo el proyecto es {budget}.",
+    "privacyTitle": "Lo que nunca publicamos",
+    "privacyBody": "No publicamos nombres de estudiantes ni del personal, correos electrónicos ni números de teléfono. Solo mostramos la oración señalada y un poco de contexto, nunca el manual completo. Siempre incluimos un enlace al archivo de la escuela.",
+    "creditsTitle": "Herramientas que usamos",
+    "creditsBody": "Todas las bibliotecas, fuentes de datos y herramientas de IA que usamos aparecen en el archivo de créditos del proyecto.",
+    "limitsTitle": "Lo que esto no puede hacer",
+    "limits": [
+      "Solo vemos los manuales que una escuela o distrito publica en su sitio web. Muchas escuelas los publican con otro nombre o no los publican.",
+      "Los manuales escaneados son imágenes de páginas; todavía no podemos leer su texto.",
+      "Algunos sitios web bloquean las visitas automáticas. Respetamos ese bloqueo y los marcamos como «no se pudieron leer».",
+      "Solo revisamos las leyes que ya hemos documentado. Si no encontramos nada en una escuela, aún podría tener reglas que todavía no revisamos.",
+      "La IA puede interpretar mal un fragmento. Por eso el código vuelve a comprobar cada resultado, hacemos una prueba de precisión y enumeramos cada error.",
+      "Un manual puede estar desactualizado: lo que dice no siempre refleja lo que pasa en la escuela.",
+      "Esto no es asesoría legal."
+    ],
+    "coverageTitle": "Cuántas escuelas pudimos revisar",
+    "coverageBody": "Cifras del proceso de recopilación, con fecha {date}. Cada escuela se cuenta una vez.",
+    "coverageSample": "Estas cifras aparecerán cuando publiquemos datos reales. Los datos de ejemplo no incluyen cifras de cobertura.",
+    "coveragePending": "Las cifras de cobertura aparecerán aquí cuando termine la primera ejecución.",
+    "coverageCols": {
+      "county": "Condado",
+      "tried": "Escuelas intentadas",
+      "withCandidate": "Se encontró un enlace a un manual",
+      "readableSchool": "Se leyó el manual de la escuela",
+      "readableDistrict": "Solo se leyó el del distrito",
+      "scanned": "Escaneado",
+      "none": "No se encontró",
+      "blocked": "El sitio nos bloqueó",
+      "total": "Total"
+    },
+    "testDone": "Ya se realizó la prueba de precisión con estos datos.",
+    "costAsOf": "Cifras al {date}.",
+    "counts": {
+      "one": "Hasta ahora: se leyó {n} manual; {conflict} tiene una regla que parece estar en conflicto con la ley estatal.",
+      "other": "Hasta ahora: se leyeron {n} manuales; {conflict} tienen una regla que parece estar en conflicto con la ley estatal."
+    },
+    "tocLabel": "En esta página",
+    "countsFixed": {
+      "one": "{n} ya no incluye su regla.",
+      "other": "{n} ya no incluyen su regla."
+    },
+    "testBodyPending": "Comparamos {frozen} fragmentos ocultos con dos claves de respuestas hechas por lectores de IA (Claude y Codex). Vedhanth, quien creó este sitio, etiquetó {practice} de los fragmentos de práctica. La prueba aún no se ha aprobado, así que tome cada resultado solo como una posibilidad.",
+    "testTableCaption": "Con qué frecuencia fue correcta una coincidencia clara, según cada clave de respuestas",
+    "testColKey": "Clave de respuestas",
+    "testColPassages": "Fragmentos evaluados",
+    "testColPrecision": "Coincidencias claras que fueron correctas",
+    "testKeyPerson": "Etiquetas de Vedhanth, quien creó este sitio",
+    "testKeyAi": "Clave de respuestas de IA {i}",
+    "testGroupFrozen": "Fragmentos ocultos",
+    "testGroupDev": "Fragmentos de práctica",
+    "testPrecision": "{pct} ({right} de {of})",
+    "coverageAllCounties": "Todos los condados",
+    "coverageEachCounty": {
+      "one": "Ver {n} condado",
+      "other": "Ver los {n} condados"
+    },
+    "costCa": "Gasto de IA en leer los manuales de California hasta ahora: {spent}.",
+    "costIl": "Gasto de IA en leer los manuales de Illinois hasta ahora: {spent}.",
+    "keyPersonBlind": "Hecha por Vedhanth sin ver las respuestas del sistema.",
+    "keyPersonNotBlind": "Hecha por Vedhanth después de ver las respuestas del sistema.",
+    "keyMadeBy": "Hecha por:",
+    "keyPassages": "{n} pasajes",
+    "testDefianceTitle": "La prueba propia de la ley sobre desafío a la autoridad",
+    "rangeLow": "Con una prueba tan pequeña, la tasa real podría ser tan baja como {pct}.",
+    "rangeHigh": "Con una prueba tan pequeña, la tasa real todavía podría llegar a cerca de {pct}.",
+    "costState": "Gasto de IA en leer los manuales de {state} hasta ahora: {spent}."
+  },
+  "notFound": {
+    "title": "No encontramos la página",
+    "body": "Esta página no existe. Empiece por la búsqueda de escuelas.",
+    "home": "Ir a la búsqueda de escuelas"
+  },
+  "note": {
+    "label": "Una nota que puede enviar",
+    "help": "Cópiela y envíela usted mismo, por ejemplo, a la oficina de la escuela. Nosotros no enviamos nada.",
+    "body": "Hola:\n\nEstaba leyendo el manual de {school}, «{title}». En la página {page} dice:\n\n«{quote}»\n\nEste texto parece estar en conflicto con {cite}: {lawUrl}\n\n¿Podrían decirme si esta regla sigue vigente y si actualizarán el manual?\n\nEl manual: {fileUrl}\n\nGracias.",
+    "untitled": "manual del estudiante",
+    "copy": "Copiar la nota",
+    "copied": "Copiado.",
+    "copyFailed": "No se pudo copiar. Seleccione el texto y cópielo a mano."
+  },
+  "report": {
+    "title": "Informar de un error",
+    "help": "¿Encontró un error o cambió el manual? Cuéntenos en pocas palabras. Por favor, no incluya nombres, correos electrónicos ni números de teléfono.",
+    "label": "¿Qué está mal?",
+    "counter": "{n} de {max} caracteres",
+    "send": "Enviar informe",
+    "sending": "Enviando…",
+    "thanks": "Gracias. Su nota quedó guardada.",
+    "errors": {
+      "bad_request": "Algo salió mal con el formulario. Vuelva a cargar la página e inténtelo otra vez.",
+      "empty": "Escriba unas palabras primero.",
+      "too_long": "Por favor, escriba menos de 500 caracteres.",
+      "personal": "Quite los correos electrónicos y los números de teléfono y vuelva a enviarlo.",
+      "limit": "Por hoy ya no podemos recibir más informes. Gracias. Inténtelo de nuevo mañana.",
+      "unavailable": "No pudimos guardarlo en este momento. Inténtelo más tarde."
+    }
+  },
+  "district": {
+    "county": "{county}",
+    "summarySchools": {
+      "one": "Incluimos {n} escuela de este distrito que enseña de TK a 6.",
+      "other": "Incluimos {n} escuelas de este distrito que enseñan de TK a 6."
+    },
+    "summaryConflict": {
+      "one": "{n} tiene texto en su manual que parece estar en conflicto con la ley estatal.",
+      "other": "{n} tienen texto en sus manuales que parece estar en conflicto con la ley estatal."
+    },
+    "handbooksTitle": "Manuales que leímos",
+    "noHandbooks": "Aún no encontramos un manual para este distrito o sus escuelas.",
+    "scopeDistrict": "Manual del distrito; cuenta para todas las escuelas de aquí",
+    "scopeSchool": "Manual de una escuela",
+    "schoolsTitle": "Escuelas",
+    "notFoundTitle": "No tenemos ese distrito",
+    "notFoundBody": "Es posible que el enlace sea antiguo o tenga un error. Busque una escuela de ese distrito.",
+    "sharedTitle": "La oración que comparten estas escuelas",
+    "sharedOne": "Aparece en el manual de una escuela de aquí.",
+    "sharedMany": "Aparece en los manuales de {n} de las {total} escuelas de aquí.",
+    "summaryMaybe": {
+      "one": "{n} tiene texto en su manual que podría estar en conflicto con la ley estatal. Tómelo solo como una posibilidad.",
+      "other": "{n} tienen texto en sus manuales que podría estar en conflicto con la ley estatal. Tómelos solo como posibilidades."
+    },
+    "summaryMoreMaybe": {
+      "one": "{n} más podría estarlo; tómela como una posibilidad.",
+      "other": "{n} más podrían estarlo; tómelas como posibilidades."
+    },
+    "sharedMaybeTitle": "Una oración que podría estar en conflicto"
+  },
+  "status": {
+    "clear": "Parece estar en conflicto",
+    "possible": "Posible conflicto",
+    "fixed": "Corregido",
+    "none_found": "No encontramos nada",
+    "no_handbook": "No encontramos un manual",
+    "unreadable": "Aún no se puede leer",
+    "not_checked": "Aún no se ha revisado"
+  },
+  "data": {
+    "title": "Descargar los datos",
+    "intro": "Todo lo que muestra el sitio sobre las escuelas de California, en archivos que usted puede abrir.",
+    "sampleNote": "Por ahora, estos archivos contienen datos de ejemplo inventados. Los datos reales los reemplazarán cuando se publiquen.",
+    "asOf": "Datos revisados el {date}.",
+    "csvTitle": "Resultados (CSV)",
+    "csvBody": {
+      "one": "{n} resultado, una fila, con la cita, página, enlace y fechas. Se abre en cualquier hoja de cálculo.",
+      "other": "{n} resultados, una fila por cada uno, con la cita, página, enlace y fechas. Se abre en cualquier hoja de cálculo."
+    },
+    "resultsTitle": "Resultados por escuela (JSON)",
+    "resultsBody": {
+      "one": "Resultados de {n} escuela, con los manuales que leímos.",
+      "other": "Resultados de {n} escuelas, con los manuales que leímos."
+    },
+    "schoolsTitle": "Lista de escuelas (JSON)",
+    "schoolsBody": {
+      "one": "{n} escuela de la lista pública del estado.",
+      "other": "{n} escuelas de la lista pública del estado."
+    },
+    "indexTitle": "Resumen (JSON)",
+    "indexBody": "La fecha de los datos, si se realizó la prueba de precisión y el costo de IA hasta ahora.",
+    "download": "Descargar",
+    "termsTitle": "Uso de estos datos",
+    "termsBody": "Cada resultado es una oración que parece estar en conflicto con la ley estatal; no es una conclusión legal. Cítela junto con el enlace al archivo de la escuela y la fecha en que la leímos. Esto no es asesoría legal.",
+    "countsTitle": "Lo que encontramos hasta ahora",
+    "ilResultsTitle": "Resultados de Illinois por escuela (JSON)",
+    "ilSchoolsTitle": "Lista de escuelas de Illinois (JSON)",
+    "ilSchoolsBody": "La lista pública de escuelas de Illinois, tal como la usamos.",
+    "ilIndexTitle": "Resumen de Illinois (JSON)",
+    "benchTitle": "Pruebas de precisión (JSON)",
+    "benchBody": "Las hojas de resultados de las pruebas de precisión de California e Illinois."
+  },
+  "map": {
+    "title": "California, condado por condado",
+    "intro": "Cada condado tiene un color según la proporción de manuales leídos que contienen una regla que parece estar en conflicto con la ley estatal. Toque un condado para ver sus cifras y escuelas.",
+    "countiesRead": {
+      "one": "Hasta ahora se leyeron manuales en {n} de los 58 condados.",
+      "other": "Hasta ahora se leyeron manuales en {n} de los 58 condados."
+    },
+    "sampleNote": "Las escuelas de ejemplo están en un condado inventado, así que todos los condados reales aparecerán como «aún no leído» hasta que publiquemos resultados reales.",
+    "legendLabel": "Clave del mapa",
+    "legendNotRead": "Aún no leído",
+    "legend0": "Leído, no encontramos nada",
+    "legend1": "Hasta 10 %",
+    "legend2": "Hasta 25 %",
+    "legend3": "Hasta 50 %",
+    "legend4": "Más del 50 %",
+    "mapLabel": "Mapa de los 58 condados de California. Cada condado es un botón.",
+    "labelNotRead": "{county}: aún no leído",
+    "labelRead": {
+      "one": "{county}: se leyó {n} manual; {clear} tiene una regla que parece estar en conflicto ({share})",
+      "other": "{county}: se leyeron {n} manuales; {clear} tienen una regla que parece estar en conflicto ({share})"
+    },
+    "pick": "Toque o seleccione un condado en el mapa para ver sus cifras y escuelas.",
+    "panelSchools": "Escuelas que enseñan alguno de los grados TK a 6: {n}",
+    "panelRead": "Manuales leídos: {n}",
+    "panelClear": "Con una regla que parece estar en conflicto con la ley estatal: {n}",
+    "panelShare": "Eso representa {share} de los manuales que leímos aquí.",
+    "panelNotRead": "Aún no hemos leído ningún manual de aquí.",
+    "panelSchoolsTitle": "Escuelas",
+    "panelMore": "Y {n} más. Use la búsqueda para encontrarlas.",
+    "panelNoSchools": "Aún no hay escuelas en la lista.",
+    "tableTitle": "Las mismas cifras en una tabla",
+    "colCounty": "Condado",
+    "colSchools": "Escuelas",
+    "colRead": "Manuales leídos",
+    "colClear": "Parecen estar en conflicto",
+    "colShare": "Proporción",
+    "notReadShort": "Aún no leído",
+    "totals": {
+      "one": "Hasta ahora se leyó {n} manual. {conflict} tiene una regla que parece estar en conflicto con la ley estatal.",
+      "other": "Hasta ahora se leyeron {n} manuales. {conflict} tienen una regla que parece estar en conflicto con la ley estatal."
+    },
+    "unlinked": {
+      "one": "{n} de esos manuales aún no está enlazado a una página de escuela, así que no cuenta en el mapa.",
+      "other": "{n} de esos manuales aún no están enlazados a una página de escuela, así que no cuentan en el mapa."
+    }
+  },
+  "check": {
+    "title": "Revisar cualquier manual",
+    "intro": "Pegue el enlace a un manual escolar o suba un archivo PDF. Lo leemos igual que leemos cada manual de California y le mostramos las oraciones exactas que encontramos, junto a la ley.",
+    "introMore": "Tarda alrededor de un minuto. Puede revisar 3 manuales al día.",
+    "methodLink": "Cómo funciona la revisión",
+    "urlLabel": "Enlace al manual",
+    "fileLabel": "O suba un PDF",
+    "fileHelp": "Solo PDF, hasta {mb} MB. Si el archivo es más grande, pegue el enlace.",
+    "privacy": "Qué pasa con su archivo: lo leemos una vez para revisarlo y no guardamos ni el archivo ni el enlace.",
+    "submit": "Revisar este manual",
+    "running": "Revisando…",
+    "progressTitle": "Revisando su manual",
+    "count": "{done} de {total}",
+    "stage": {
+      "fetching": "Obteniendo el archivo",
+      "reading": "Leyendo las páginas",
+      "shortlisting": "Buscando fragmentos que podrían ser relevantes",
+      "checking": "Revisando cada fragmento"
+    },
+    "state": {
+      "done": "listo",
+      "now": "en curso",
+      "later": "en espera"
+    },
+    "found": {
+      "one": "{n} fragmento parece estar en conflicto con la ley de California",
+      "other": "{n} fragmentos parecen estar en conflicto con la ley de California"
+    },
+    "noneTitle": "No encontramos nada de las leyes que revisamos",
+    "noneBody": "Eso no demuestra que el manual cumpla todas las leyes: por ahora solo revisamos estas reglas.",
+    "pagesRead": {
+      "one": "Leímos {n} página.",
+      "other": "Leímos {n} páginas."
+    },
+    "californiaLaw": "Esta revisión usa la ley de California. Otros estados tienen reglas distintas.",
+    "errors": {
+      "bad_url": "Ese enlace no parece llevar a una página web pública. Pegue el enlace completo, que empiece con https://",
+      "bad_file": "Ese archivo no es un PDF que podamos leer. Pruebe con el enlace al manual.",
+      "too_big": "El archivo es demasiado grande para subirlo aquí. Pegue el enlace al manual.",
+      "limit": "Por hoy ya hicimos todas las revisiones que podemos. Inténtelo de nuevo mañana. Todavía puede buscar cualquier escuela de California desde la página principal.",
+      "failed": "No pudimos leer ese manual. Es posible que el sitio bloquee las visitas automáticas o que el archivo sea una imagen escaneada. Pruebe con otro enlace o con un PDF.",
+      "unavailable": "La revisión no está disponible en este momento. Inténtelo más tarde.",
+      "word_file": "Ese es un archivo de Word. Guarde el manual como PDF (Archivo → Guardar como → PDF) y suba ese archivo.",
+      "private": "El sitio pide iniciar sesión, bloqueó nuestra visita o el enlace no funciona. Abra el enlace usted mismo: si funciona, descargue el PDF y súbalo aquí.",
+      "not_handbook": "Abrimos el enlace, pero no encontramos el texto de un manual. Busque un enlace que termine en .pdf, o la página web del manual, y péguelo aquí.",
+      "slow": "El sitio de la escuela tardó en responder. Inténtelo de nuevo en unos minutos o descargue el PDF y súbalo aquí."
+    },
+    "errorTitles": {
+      "bad_url": "Ese enlace no funcionó",
+      "bad_file": "Ese archivo no es un PDF",
+      "word_file": "Ese archivo es de Word",
+      "too_big": "El archivo es demasiado grande",
+      "limit": "Por hoy ya no hay más revisiones",
+      "failed": "No pudimos revisar ese manual",
+      "unavailable": "La revisión está pausada ahora",
+      "private": "Ese manual no es público",
+      "not_handbook": "No podemos leer un manual desde ese enlace",
+      "slow": "Tardó demasiado"
+    },
+    "openFile": "Abrir el archivo que revisó",
+    "previewCaption": "Esto es lo que recibirá: la oración exacta, la página y el texto de la ley al lado.",
+    "uploadToggle": "O suba un PDF",
+    "examplesTitle": "O pruebe con un manual real que ya leímos:",
+    "example": {
+      "clear": "Tiene una coincidencia clara",
+      "clean": "No encontramos nada",
+      "maybe": "Una posible coincidencia"
+    },
+    "step": {
+      "readingNow": "Leyendo la página {done} de {total}",
+      "readingDone": {
+        "one": "Se leyó {n} página",
+        "other": "Se leyeron {n} páginas"
+      },
+      "shortlistDone": {
+        "one": "Encontramos {n} fragmento para revisar de cerca",
+        "other": "Encontramos {n} fragmentos para revisar de cerca"
+      },
+      "shortlistNone": "Ningún fragmento necesitó una revisión más detallada",
+      "checkingNow": "Revisando el fragmento {done} de {total}",
+      "checkingDone": {
+        "one": "Se revisó {n} fragmento",
+        "other": "Se revisaron {n} fragmentos"
+      }
+    },
+    "stageNow": "Ahora: {step}",
+    "foundMaybe": {
+      "one": "{n} fragmento podría estar en conflicto con la ley de California",
+      "other": "{n} fragmentos podrían estar en conflicto con la ley de California"
+    },
+    "alsoMaybe": {
+      "one": "Además, hay {n} posible coincidencia; es solo una posibilidad.",
+      "other": "Además, hay {n} posibles coincidencias; son solo posibilidades."
+    },
+    "lawsChecked": "Leyes revisadas",
+    "scannedTitle": "No pudimos leer el texto de este archivo",
+    "scannedBody": "Parece una imagen escaneada de las páginas, así que no había texto que revisar. Si la escuela tiene una versión de texto (un PDF donde se puedan seleccionar las palabras, o una página web), pegue ese enlace.",
+    "pageLimit": "Leímos las primeras {n} páginas de este manual.",
+    "again": "Revisar otro manual",
+    "copy": "Copiar este resultado",
+    "copied": "Copiado. Péguelo en un correo o un mensaje.",
+    "copyFailed": "No se pudo copiar. Seleccione el texto de abajo y cópielo.",
+    "copyNothingKept": "No guardamos información sobre usted ni sobre esta revisión.",
+    "share": {
+      "head": "Revisión de By the Book, {date}",
+      "link": "Manual: {url}",
+      "pages": {
+        "one": "Páginas leídas: {n}",
+        "other": "Páginas leídas: {n}"
+      },
+      "none": "No encontramos nada que parezca estar en conflicto con las leyes revisadas ({laws}). Eso no demuestra que el manual cumpla todas las leyes.",
+      "page": "Página {page}",
+      "maybe": "Es una posible coincidencia, no una coincidencia clara.",
+      "law": "Este texto del manual parece estar en conflicto con {cite}: {url}",
+      "foot": "Esto no es asesoría legal. Revisado con By the Book: {url}"
+    },
+    "removeFile": "Quitar este archivo y usar un enlace",
+    "openingSaved": "Abriendo la respuesta guardada de nuestra lectura estatal…",
+    "fromStatewide": "De nuestra lectura estatal del {date}."
+  },
+  "history": {
+    "title": "La misma oración, guardada a lo largo de los años",
+    "everyCopy": "Internet Archive guardó esta página {n} veces. La oración aparece en todas las copias: antes de que la ley entrara en vigor el {date} y en cada copia posterior.",
+    "someCopies": "Internet Archive guardó esta página {n} veces y pudimos leer {r} de esas copias. La oración aparece en {b} de {br} copias legibles anteriores a la entrada en vigor de la ley, el {date}, y en {a} de {ar} copias posteriores.",
+    "removed": "Internet Archive guardó esta página {n} veces. La oración aparece en copias desde {first} hasta {last}, pero no en la copia más reciente que pudimos leer.",
+    "lawMark": "La ley entró en vigor el {date}",
+    "present": "La oración aparece",
+    "absent": "No encontramos la oración",
+    "unreadable": "No se pudo leer esta copia",
+    "chartLabel": "Cronología de las copias guardadas. Las mismas fechas aparecen en la lista de abajo.",
+    "list": {
+      "one": "Ver la copia guardada",
+      "other": "Ver las {n} copias guardadas"
+    },
+    "open": "Abrir la copia guardada el {date}",
+    "credit": "Copias guardadas: Internet Archive Wayback Machine (web.archive.org). Revisamos cada copia para buscar la oración exacta, palabra por palabra. No usamos IA."
+  },
+  "timeRow": {
+    "title": "Copias guardadas de este manual",
+    "mark": "{date}: {what}",
+    "there": "está",
+    "not-there": "no está",
+    "unreadable": "no se pudo leer",
+    "earliest": "La copia más antigua que encontramos: {date}.",
+    "beforeLaw": "La frase ya estaba antes de que la ley entrara en vigor el {date}.",
+    "otherLink": "Estas copias son de otro enlace de manual de la misma escuela.",
+    "credit": "Copias del Internet Archive, cada una revisada palabra por palabra, sin IA."
+  },
+  "meta": {
+    "check": "Pegue el enlace a cualquier manual escolar de California. La revisión usa la ley de California y, en aproximadamente un minuto, muestra la cita exacta y la página.",
+    "map": "Cada condado de California: cuántos manuales escolares se leyeron y cuántos tienen una regla que parece estar en conflicto con la ley estatal.",
+    "method": "Cómo By the Book encuentra los manuales, qué hace la IA, cómo verificamos cada cita con el archivo de la escuela y con qué frecuencia acierta.",
+    "data": "Descargue cada resultado como hoja de cálculo o JSON: cada escuela, cada manual leído y cada oración que parece estar en conflicto con la ley estatal.",
+    "school": "Lo que dice el manual de {school} ({district}), comparado con la ley de California, con la cita exacta y un enlace al archivo de la escuela.",
+    "district": "Todos los manuales escolares de {district}, comparados con la ley de California, con la cita exacta y un enlace al archivo de cada escuela."
+  },
+  "story": {
+    "title": "La historia",
+    "description": "By the Book en once pasos: una oración, la ley, cómo se revisó, las copias guardadas, las cifras de California, la segunda ley de California, una regla derogada todavía impresa, Illinois, cómo funciona, con qué frecuencia acierta y qué sigue.",
+    "deckLabel": "Historia en once pasos. Use las flechas del teclado o los botones para avanzar.",
+    "ilTitle": "El siguiente estado: Illinois tiene su propia ley sobre el recreo",
+    "ilSoon": "Illinois: próximamente",
+    "prev": "Paso anterior",
+    "next": "Paso siguiente",
+    "counter": "{i} de {n}",
+    "hint": "Use las flechas para avanzar. Pulse H para ocultar estos botones.",
+    "exit": "Volver al sitio",
+    "s1Title": "Una oración en un manual escolar de California, hoy",
+    "s1Caption": "{school}, {district}. {page}.",
+    "s2Title": "Desde {date}, la ley estatal establece:",
+    "s4Title": "Todos los manuales públicos que pude encontrar",
+    "s4Map": "Mapa de los condados de California, coloreados según la proporción de manuales leídos que tienen una coincidencia clara. Los condados con rayas aún no tienen manuales leídos.",
+    "s5Title": "Cómo funciona",
+    "s5Tagline": "La IA lee y sugiere. El código decide. Un verificador confirma que cada cita aparezca en el archivo de la escuela. Si no puede saberlo, lo dice.",
+    "by": {
+      "code": "Código",
+      "ai": "IA"
+    },
+    "how": {
+      "find": "Buscar",
+      "findBody": {
+        "one": "escuela en la lista del estado",
+        "other": "escuelas en la lista del estado"
+      },
+      "read": "Leer",
+      "readBody": {
+        "one": "manual descargado y leído",
+        "other": "manuales descargados y leídos"
+      },
+      "shortlist": "Seleccionar",
+      "shortlistBody": "El código selecciona solo las oraciones relacionadas con la ley, como las que mencionan el recreo.",
+      "ai": "La IA lee",
+      "aiBody": "Un modelo de IA lee solo esas oraciones y señala si alguna podría estar en conflicto. Ese es el costo total de IA hasta ahora.",
+      "prove": "Comprobar",
+      "proveBody": "El código confirma que la cita exacta esté en esa página del archivo de la escuela. Si no está, se descarta el resultado.",
+      "result": "Resultado",
+      "resultBody": {
+        "one": "manual con una regla que parece estar en conflicto",
+        "other": "manuales con una regla que parece estar en conflicto"
+      }
+    },
+    "lessThanCent": "menos de $0.01",
+    "s6Title": "Con qué frecuencia acierta",
+    "s6Right": "{right} de {of}",
+    "s6RightLabel": "coincidencias claras fueron correctas",
+    "s7Title": "El recreo es solo el comienzo",
+    "stage": {
+      "now": "Revisada",
+      "testing": "En evaluación",
+      "next": "Próximamente"
+    },
+    "ending": "Las reglas que afectan a los niños deben cumplir la ley. Ahora cualquiera puede revisar.",
+    "methodLink": "La historia en once pasos (hecha para el video)"
+  },
+  "og": {
+    "source": "Página {page} de {title}",
+    "lawFooter": "Comparar con {cite}. Esto no es asesoría legal.",
+    "schoolClear": "El manual de {school} contiene un texto que parece estar en conflicto con la ley estatal.",
+    "schoolMaybe": "El manual de {school} contiene un texto que podría estar en conflicto con la ley estatal.",
+    "statusFooter": "{status}. Manuales escolares de California, revisados según la ley estatal.",
+    "altHome": "By the Book: manuales escolares públicos, revisados según la ley estatal.",
+    "altSchool": "Un manual escolar, revisado con la ley de California.",
+    "altCalifornia": "By the Book: manuales escolares de California, revisados según la ley de California.",
+    "altIllinois": "By the Book: manuales escolares de Illinois, revisados según la ley de Illinois.",
+    "altIllinoisSchool": "Un manual escolar de Illinois, revisado según la ley de Illinois.",
+    "ilFooter": "Manuales escolares de Illinois, revisados según la ley de Illinois.",
+    "ilStatusFooter": "{status}. Manuales escolares de Illinois, revisados según la ley de Illinois."
+  },
+  "docTitle": {
+    "kind": {
+      "annualNotice": "Aviso anual a los padres",
+      "conduct": "Código de conducta",
+      "family": "Manual para familias",
+      "parentStudent": "Manual para padres y estudiantes",
+      "parent": "Manual para padres",
+      "student": "Manual del estudiante",
+      "handbook": "Manual escolar"
+    },
+    "withYear": "{kind} {year}",
+    "spanish": "{title} (en español)",
+    "fileLabel": "Archivo"
+  },
+  "laws": {
+    "groupCount": {
+      "one": "{n} oración para revisar",
+      "other": "{n} oraciones para revisar"
+    },
+    "aboutLink": "Acerca de esta ley",
+    "checkTitle": "Leyes que revisamos",
+    "checkIntro": "Leemos el manual de esta escuela para cada ley de abajo. Las leyes que dicen «Próximamente» aún están en fase de prueba, así que todavía no mostramos sus resultados.",
+    "state": {
+      "nothing": "No encontramos nada",
+      "notForSchool": "No se aplica a esta escuela",
+      "soon": "Próximamente"
+    },
+    "byLawTitle": "Por ley",
+    "byLawCount": {
+      "one": "{n} manual con una coincidencia clara",
+      "other": "{n} manuales con una coincidencia clara"
+    },
+    "byLawNote": "Un mismo manual puede coincidir con más de una ley, así que la suma puede superar el total.",
+    "short": {
+      "recess-punishment": "Las escuelas primarias (kínder a 6.º grado) no pueden negar el recreo, salvo ante una amenaza inmediata a la seguridad física",
+      "il-recess": "El tiempo de juego (kínder a 5.º grado) no se puede retener como medida disciplinaria, salvo ante una amenaza inmediata a la seguridad",
+      "defiance-suspension": "No se suspende de la escuela por interrumpir actividades ni por desafío intencional",
+      "pupil-fees": "Las clases y actividades escolares deben ser gratis",
+      "ssn-collection": "Las escuelas no pueden pedir el número de Seguro Social",
+      "immigration-questions": "Las escuelas no pueden pedir datos de ciudadanía o inmigración",
+      "mn-recess": "Retención durante el recreo, solo en casos limitados",
+      "ok-recess": "El recreo (kínder a 5.º grado) no se puede quitar como castigo"
+    },
+    "line": {
+      "recess-punishment": "En una escuela primaria pública (kínder a 6.º grado), el personal no puede negarle el recreo a un alumno, salvo que su participación sea una amenaza inmediata para la seguridad física de ese alumno o de otros alumnos.",
+      "il-recess": "Las escuelas públicas de Illinois no pueden retener el tiempo de juego (kínder a 5.º grado) como medida disciplinaria o castigo, salvo que la participación del alumno sea una amenaza inmediata para la seguridad de ese alumno o de otras personas.",
+      "mn-recess": "Una escuela de Minnesota no puede dejar a un alumno sin recreo como castigo, salvo que el alumno cause o pueda causar un daño físico grave, que el padre o tutor lo autorice expresamente, o que el equipo del IEP de un alumno de educación especial decida que es adecuado; nunca puede quitar el recreo por tareas sin terminar.",
+      "ok-recess": "En las escuelas primarias públicas de Oklahoma (kínder de día completo a 5.º grado), a ningún alumno se le puede impedir el recreo como forma de castigo."
+    },
+    "nextTitle": "Lo que revisaré después",
+    "nextIntro": "Estas leyes ya están documentadas y aún se están poniendo a prueba, así que el sitio todavía no muestra sus resultados.",
+    "groupElsewhere": {
+      "one": "+ {n} más en otra ley de esta página",
+      "other": "+ {n} más en otras leyes de esta página"
+    },
+    "gradeNoteOne": "Esta ley cubre los grados {lawFrom} a {lawTo}; esta escuela tiene el grado {from}.",
+    "gradeNoteMany": "Esta ley cubre los grados {lawFrom} a {lawTo}; esta escuela tiene los grados {from} a {to} de esos, y la ley solo cubre esos grados.",
+    "gradeNoteSix": "En esta escuela la ley solo cubre el recreo de 6.º grado, y quizás ni eso: en una escuela intermedia (middle school) excluye el 6.º grado cuando esos alumnos reciben educación física según la § 51222.",
+    "gradeNoteRecessAbove": "En esta escuela la ley solo cubre el recreo de kínder a 6.º grado. No cubre los grados 7 a {schoolTo}."
+  },
+  "states": {
+    "CA": "California",
+    "IL": "Illinois",
+    "MN": "Minnesota",
+    "CT": "Connecticut",
+    "label": "Estado",
+    "byStateTitle": "Por estado",
+    "read": {
+      "one": "Se leyó {n} manual",
+      "other": "Se leyeron {n} manuales"
+    },
+    "mapConflict": {
+      "one": "{n} parece estar en conflicto",
+      "other": "{n} parecen estar en conflicto"
+    },
+    "OK": "Oklahoma",
+    "NJ": "Nueva Jersey",
+    "TN": "Tennessee",
+    "WV": "Virginia Occidental",
+    "twoReadersCheck": "Hay pocos hallazgos en {state}, así que, para cada coincidencia clara, envié el pasaje citado a dos lectores de IA distintos que no vieron mi respuesta. Una coincidencia solo sigue siendo clara si ambos lectores la confirmaron. Las otras oraciones que se muestran de la misma página no las leyeron por separado.",
+    "censusCounts": {
+      "one": "Dos lectores revisaron {checked} de mis hallazgos claros; ambos respaldaron {n} de ellos.",
+      "other": "Dos lectores revisaron {checked} de mis hallazgos claros; ambos respaldaron {n} de ellos."
+    }
+  },
+  "il": {
+    "metaDescription": "Manuales escolares de Illinois, revisados según la ley de Illinois sobre la pérdida del recreo.",
+    "intro": "Illinois tiene su propia ley sobre la pérdida del recreo. Estoy leyendo los manuales de las escuelas primarias de Illinois y comparándolos con esa ley, igual que hago con los de California.",
+    "soonBody": "Todavía estoy probando qué tan bien puede leer el sistema los manuales de Illinois. Hasta que esa prueba se apruebe, no mostraré citas ni conteos de Illinois.",
+    "soonSchool": "Todavía estoy probando qué tan bien puede leer el sistema los manuales de Illinois, así que aún no se muestran los resultados de esta escuela.",
+    "lawTitle": "La ley de Illinois que reviso",
+    "slipHeading": "Qué dice {cite}",
+    "read": {
+      "one": "Leí {n} manual de Illinois.",
+      "other": "Leí {n} manuales de Illinois."
+    },
+    "conflict": {
+      "one": "{n} tiene una regla que parece estar en conflicto con la ley de Illinois.",
+      "other": "{n} tienen una regla que parece estar en conflicto con la ley de Illinois."
+    },
+    "summary": {
+      "one": "Una oración del manual de esta escuela parece estar en conflicto con la ley de Illinois.",
+      "other": "{n} oraciones de los manuales de esta escuela parecen estar en conflicto con la ley de Illinois."
+    },
+    "noneBody": "Leí el manual de esta escuela y no encontré nada que parezca estar en conflicto con la ley de Illinois que reviso.",
+    "back": "Volver a Illinois",
+    "metaSchool": "{school} ({district}): su manual, revisado según la ley de Illinois.",
+    "metaDistrict": "Escuelas y manuales de {district}, Illinois.",
+    "countyLine": "Condado de {county}",
+    "districtSchools": {
+      "one": "{n} escuela primaria",
+      "other": "{n} escuelas primarias"
+    },
+    "schoolsTitle": "Escuelas de este distrito",
+    "countiesRead": {
+      "one": "Manuales leídos hasta ahora en {n} de los {total} condados de Illinois.",
+      "other": "Manuales leídos hasta ahora en {n} de los {total} condados de Illinois."
+    },
+    "lawFetched": "Guardado el {date} desde la fuente enlazada arriba.",
+    "legislative": {
+      "title": "Por distrito legislativo estatal",
+      "intro": "Cada escuela de Illinois está en un distrito de la Cámara de Representantes y en un distrito del Senado de Illinois. Abra un distrito para ver sus escuelas.",
+      "house": "Cámara de Representantes de Illinois",
+      "senate": "Senado de Illinois",
+      "houseName": "Distrito {n} de la Cámara",
+      "senateName": "Distrito {n} del Senado",
+      "districts": {
+        "one": "{n} distrito",
+        "other": "{n} distritos"
+      },
+      "schoolsCount": {
+        "one": "{n} escuela",
+        "other": "{n} escuelas"
+      },
+      "overlap": "Un manual puede servir a escuelas de más de un distrito, así que la suma de los distritos puede ser mayor que el total del estado.",
+      "sourceDistricts": "Límites de los distritos:",
+      "sourceSchools": "Ubicación de las escuelas:",
+      "placed": "{placed} de las {total} escuelas de Illinois del directorio (escuelas públicas con algún grado de kínder a 5.º) están ubicadas en un distrito; {notPlaced} no se pudieron ubicar.",
+      "metaDistrict": "Escuelas y manuales de {district}, Illinois."
+    }
+  },
+  "baseline": {
+    "title": "Comparado con las opciones sencillas",
+    "intro": "¿Una familia obtendría la misma respuesta al buscar una palabra en un manual o al preguntarle a un chatbot de IA? Probé ambas opciones. Aquí está cada fila de esa prueba, incluso cuando una opción sencilla empata o da un mejor resultado.",
+    "searchTitle": "Buscar una palabra",
+    "searchCols": {
+      "law": "Ley",
+      "word": "Palabra",
+      "handbooks": "Manuales que contienen la palabra",
+      "handbooksClear": "De esos, con una coincidencia clara",
+      "pages": "Páginas que contienen la palabra",
+      "pagesClear": "De esas, con una coincidencia clara"
+    },
+    "searchSentence": {
+      "one": "Al buscar «{word}», una familia abriría {opened} manuales para encontrar el {n} que parece estar en conflicto con la ley.",
+      "other": "Al buscar «{word}», una familia abriría {opened} manuales para encontrar los {n} que parecen estar en conflicto con la ley."
+    },
+    "passagesTitle": "Los mismos fragmentos, revisados por una IA sencilla",
+    "passagesBody": "Estos son los fragmentos ocultos de la prueba de precisión. La IA sencilla usa el mismo modelo ({model}), sin una ficha de ley ni comprobaciones de código. Respondió sí, no o no se puede determinar, y citó la oración.",
+    "setCaption": "{law}, {state}: {n} fragmentos ocultos",
+    "systems": {
+      "by-the-book": "By the Book",
+      "plain-ai": "IA sencilla",
+      "plain-ai-with-law": "IA sencilla con el texto de la ley"
+    },
+    "passageCols": {
+      "system": "Quién respondió",
+      "key": "Clave de respuestas",
+      "right": "Coincidencias claras correctas",
+      "decided": "Decisiones claras",
+      "quotes": "Citas que no coinciden palabra por palabra"
+    },
+    "passageSentence": "{system}: {right} de {calls} decisiones claras fueron correctas, según {key}.",
+    "passageSentenceNone": "{system} no tomó ninguna decisión clara, según {key}.",
+    "passageQuotes": {
+      "one": "{n} cita no coincidió palabra por palabra con el fragmento.",
+      "other": "{n} citas no coincidieron palabra por palabra con el fragmento."
+    },
+    "notMeasured": "sin medir",
+    "handbooksTitle": "Manuales completos",
+    "handbooksBody": "Cada sistema leyó los mismos {n} manuales completos. Algunos contienen una oración que ya conozco. Los demás no la tienen (se eligieron al azar con la semilla {seed}).",
+    "handbookCols": {
+      "system": "Quién lo leyó",
+      "found": "Encontró la oración conocida",
+      "onPage": "La cita estaba en la página indicada",
+      "flags": "Marcó manuales que no la contienen",
+      "usd": "Costo por manual",
+      "seconds": "Tiempo por manual"
+    },
+    "handbookSentence": "{system} encontró {found} de {ofKnown} oraciones conocidas. {onPage} de sus {given} citas aparecieron en la página indicada. Marcó {flags} de los {ofClean} manuales que no contienen ninguna, a {usd} y {seconds} por manual.",
+    "of": "{a} de {b}",
+    "fileLine": "Datos de baseline.json, generados el {date}. Modelo: {model}."
+  },
+  "practice": {
+    "title": "Lo que muestran los datos del estado",
+    "caption": "Datos del estado. No demuestran que este manual haya causado una suspensión.",
+    "handbookSays": "El manual dice",
+    "stateCounted": "El estado contó",
+    "count": {
+      "one": "{n} suspensión solo por desafío intencional",
+      "other": "{n} suspensiones solo por desafío intencional"
+    },
+    "students": {
+      "one": "{n} estudiante suspendido solo por desafío intencional",
+      "other": "{n} estudiantes suspendidos solo por desafío intencional"
+    },
+    "enrolled": "{n} estudiantes inscritos durante el año",
+    "year": "Año escolar {year}",
+    "schoolLevel": "En {name}",
+    "districtLevel": "En todo el distrito, {name}",
+    "definition": "Definición del estado: {text}",
+    "source": "Fuente: {name}, consultada el {date}.",
+    "sourceLink": "Archivo de datos del estado {i}"
+  },
+  "judges": {
+    "title": "By the Book en 60 segundos",
+    "metaDescription": "Cuatro demostraciones de un clic y las cifras principales, cada una enlazada al archivo de origen.",
+    "intro": "Cuatro demostraciones, un clic cada una y sin escribir. Cada cifra enlaza al archivo de origen.",
+    "numbersTitle": "Las cifras",
+    "read": {
+      "one": "manual leído",
+      "other": "manuales leídos"
+    },
+    "conflict": {
+      "one": "manual contiene texto que parece estar en conflicto con una ley estatal",
+      "other": "manuales contienen texto que parece estar en conflicto con una ley estatal"
+    },
+    "byState": "California {ca} · Illinois {il}",
+    "rightLabel": {
+      "one": "coincidencia clara correcta en fragmentos de prueba ocultos ({n} comprobación con clave de respuestas)",
+      "other": "coincidencias claras correctas en fragmentos de prueba ocultos: el menor resultado de {n} comprobaciones con clave de respuestas"
+    },
+    "rightRow": "{state}, {key}:",
+    "copies": {
+      "one": "copia guardada de una página del manual",
+      "other": "copias guardadas de una página del manual"
+    },
+    "copiesSince": "La misma oración, desde {year}",
+    "fromFile": "Fuente",
+    "demosTitle": "Pruébelo: tres clics",
+    "open": "Abrir",
+    "demo1Title": "Una oración, {n} copias guardadas",
+    "demo1Body": "{school}, {district}. La oración del manual, la ley al lado y cada copia guardada por Internet Archive.",
+    "demo2Title": "La página de una escuela y sus pruebas",
+    "demo2Body": "{school}. Una segunda ley: la cita exacta, la página {page}, un enlace al archivo de la escuela y el texto de la ley.",
+    "demo3Title": "Revise un manual usted mismo",
+    "demo3Body": "El verificador en vivo lee el manual de {school}, un archivo que ya está en este sitio. Se inicia al abrir la página.",
+    "moreTitle": "Si tiene más tiempo",
+    "moreStory": "La historia, paso a paso",
+    "moreTest": "Cómo lo probé",
+    "moreData": "Todos los datos",
+    "dataDate": "Datos del {date}.",
+    "rightFigure": "{right} de {of}",
+    "byStateItem": "{state} {n}",
+    "advocateTitle": "Lo que dijo una defensora",
+    "advocateIntro": "Cassie Creswell revisó algunos hallazgos de Illinois y compartió este comentario, en inglés:",
+    "advocateQuote": "This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level.",
+    "advocateCredit": "Cassie Creswell, directora ejecutiva, Illinois Families for Public Schools (citada con su permiso, 30 de noviembre de 2026)."
+  },
+  "repealed": {
+    "title": "Todavía imprimen una regla derogada",
+    "metaDescription": "Manuales escolares de California que todavía imprimen una regla sobre el recreo que el estado derogó: cada uno con su página, la cita y la ley.",
+    "headline": {
+      "one": "{n} manual de California, que usan {schools}, todavía imprime una regla sobre el recreo que el estado derogó.",
+      "other": "{n} manuales de California, que usan {schools}, todavía imprimen una regla sobre el recreo que el estado derogó."
+    },
+    "schools": {
+      "one": "{n} escuela",
+      "other": "{n} escuelas"
+    },
+    "printing": {
+      "one": "{n} de ellos enuncia la regla antigua.",
+      "other": "{n} de ellos enuncian la regla antigua."
+    },
+    "listOnly": {
+      "one": "{n} solo menciona el número de sección en una lista de referencias legales.",
+      "other": "{n} solo mencionan el número de sección en una lista de referencias legales."
+    },
+    "afterRepeal": {
+      "one": "{n} es un manual de un año escolar que empezó después de la derogación.",
+      "other": "{n} son manuales de un año escolar que empezó después de la derogación."
+    },
+    "scanned": "De {n} manuales de California que leímos.",
+    "fileLink": "Ver el archivo de datos",
+    "oldRuleTitle": "Qué decía la regla antigua",
+    "oldRuleIntro": "{old} permitía que la junta escolar autorizara a los maestros a recortar el recreo de un estudiante como disciplina. Así lo describe el resumen oficial del proyecto de ley (en inglés):",
+    "digestSource": "Resumen del Consejo Legislativo sobre SB 291 (oficial)",
+    "billTitle": "La ley que la derogó",
+    "billBody": "{bill} derogó {old} y agregó {new}. Las palabras de la ley (en inglés):",
+    "since": "Derogada desde el {date}.",
+    "sinceWhy": "La ley no tenía cláusula de urgencia, así que, según la Constitución de California (Artículo IV, Sección 8(c)(2)), entró en vigor el 1 de enero siguiente a su firma.",
+    "billLink": "Leer la ley en leginfo",
+    "newRuleLink": "Qué dice la ley ahora",
+    "listTitle": {
+      "one": "El manual",
+      "other": "Los {n} manuales"
+    },
+    "listIntro": "Para cada uno: quién lo usa, el año escolar, la página, las palabras exactas, el día en que lo leímos y un enlace al archivo de la escuela. Primero van los que enuncian la regla antigua; los demás solo mencionan su número de sección.",
+    "mayUpdated": "Es posible que este manual se haya actualizado después de la fecha indicada.",
+    "notAdvice": "Esto no es asesoría legal.",
+    "statesRule": "Enuncia la regla antigua",
+    "listsOnly": "Solo menciona el número de sección",
+    "usedBy": {
+      "one": "Lo usa {n} escuela",
+      "other": "Lo usan {n} escuelas"
+    },
+    "andMore": "y {n} más",
+    "year": "Manual {year}",
+    "yearUnknown": "No indica el año escolar",
+    "newerUnread": "El mismo sitio tiene un manual más nuevo que no pudimos leer.",
+    "openFile": "Abrir el archivo de la escuela",
+    "otherTitle": "Otros estados",
+    "otherLine": {
+      "one": "Illinois: buscamos el número de sección antiguo {old} en {scanned} manuales. {n} todavía lo imprime.",
+      "other": "Illinois: buscamos el número de sección antiguo {old} en {scanned} manuales. {n} todavía lo imprimen."
+    },
+    "renumbered": "Esa ley recibió un número nuevo ({new}); no fue derogada.",
+    "otherLink": "La ley",
+    "noteTitle": "Todavía imprime una regla derogada",
+    "noteSchool": {
+      "one": "{n} manual que usa esta escuela todavía imprime {old}, una regla sobre el recreo que el estado derogó el {date}.",
+      "other": "{n} manuales que usa esta escuela todavía imprimen {old}, una regla sobre el recreo que el estado derogó el {date}."
+    },
+    "noteDistrict": {
+      "one": "{n} manual que se usa en este distrito todavía imprime {old}, una regla sobre el recreo que el estado derogó el {date}.",
+      "other": "{n} manuales que se usan en este distrito todavía imprimen {old}, una regla sobre el recreo que el estado derogó el {date}."
+    },
+    "noteLink": "Ver la página y las palabras exactas",
+    "homeLine": {
+      "one": "Además: {n} manual, que usan {schools}, todavía imprime una regla sobre el recreo que el estado derogó.",
+      "other": "Además: {n} manuales, que usan {schools}, todavía imprimen una regla sobre el recreo que el estado derogó."
+    },
+    "homeLink": "Verlos",
+    "judgesTitle": "Una regla derogada, todavía impresa",
+    "judgesBody": {
+      "one": "{n} manual, que usan {schools}, todavía imprime una regla sobre el recreo que el estado derogó el {date}. Página, cita y enlace de cada uno.",
+      "other": "{n} manuales, que usan {schools}, todavía imprimen una regla sobre el recreo que el estado derogó el {date}. Página, cita y enlace de cada uno."
+    }
+  },
+  "howChecked": {
+    "title": "Cómo se revisó",
+    "handbook": "El manual dice",
+    "law": "La ley dice",
+    "testCase": "Caso de prueba",
+    "excuse": "Lo que buscamos que podría justificarlo",
+    "pagesSearched": "Páginas revisadas: {pages} ({n} páginas).",
+    "nothingFound": "No se encontró nada.",
+    "again": "Revíselo usted mismo",
+    "sameAnswer": "La misma respuesta, sin IA.",
+    "twoCheckers": "Dos revisores separados deben estar de acuerdo antes de mostrar esto.",
+    "showCommand": "Mostrar el comando (para quienes programan)"
+  },
+  "checkLogic": {
+    "title": "Cómo funcionó la revisión lógica",
+    "answer": {
+      "clear": "Revisión lógica: esto parece estar en conflicto con la ley.",
+      "possible": "Revisión lógica: esto podría estar en conflicto con la ley. Depende de algo que el manual no dice.",
+      "none": "Revisión lógica: no se encontró conflicto."
+    },
+    "verdict": {
+      "clear": "parece estar en conflicto",
+      "possible": "podría estar en conflicto",
+      "none": "sin conflicto"
+    },
+    "differs": "La primera lectura dijo “{today}”; la revisión lógica dice “{logic}”. La respuesta de arriba es de la primera lectura.",
+    "facts": "Lo que dice el manual, palabra por palabra",
+    "fromDefender": "encontrado al buscar una excepción",
+    "notStated": "El manual no dice: {list}.",
+    "slot": {
+      "consequence": "Qué pasa",
+      "force": "Debe o puede",
+      "reason": "Para qué es",
+      "condition": "Algún límite",
+      "grades": "Grados"
+    },
+    "cases": "Estudiantes inventados probados",
+    "casesLine": {
+      "one": "Se probó {n} estudiante inventado. La ley no permite lo que dice el manual en {conflict} de ellos.",
+      "other": "Se probaron {n} estudiantes inventados. La ley no permite lo que dice el manual en {conflict} de ellos."
+    },
+    "settle": "Qué lo resolvería",
+    "testCase": "Caso de prueba",
+    "excuse": "Lo que buscamos que podría justificarlo",
+    "pagesSearched": {
+      "one": "Se buscó en {n} página.",
+      "other": "Se buscó en {n} páginas."
+    },
+    "nothingFound": "No se encontró nada.",
+    "excuseChanged": "Lo que encontramos cambió la respuesta de “{before}” a “{after}”.",
+    "checkers": "Verificadores",
+    "bothLive": "Dos verificadores separados (TypeScript y el solucionador Z3) lo resolvieron ahora mismo y dieron la misma respuesta.",
+    "bothSaved": "Dos verificadores separados (TypeScript y el solucionador Z3) dieron la misma respuesta cuando se revisó este manual para el sitio.",
+    "differ": "Los dos verificadores dieron respuestas distintas: TypeScript dice “{ts}”, Z3 dice “{z3}”.",
+    "oneLive": "Aquí solo funcionó un verificador: TypeScript. El segundo verificador, Z3, no se usó para esta respuesta.",
+    "oneSaved": "Solo se muestra la respuesta del verificador TypeScript. Z3 dio otra respuesta cuando se revisó para el sitio.",
+    "why": "Por qué:",
+    "timeBoth": "TypeScript tardó {ts} ms, Z3 tardó {z3} ms.",
+    "timeOne": "TypeScript tardó {ts} ms.",
+    "rerun": "Repítelo tú mismo sin IA (para quienes programan)",
+    "running": {
+      "one": "Revisando la lógica, un pasaje a la vez… {n} listo.",
+      "other": "Revisando la lógica, un pasaje a la vez… {n} listos."
+    },
+    "summary": "La revisión lógica se hizo en {checked} de {passages} pasajes.",
+    "summaryOne": "En esta revisión solo funcionó un verificador (TypeScript).",
+    "cost": "Costo de IA de la revisión lógica: ${usd}."
+  },
+  "sameWords": {
+    "line": "Las mismas palabras aparecen en {n} manuales de {m} distritos",
+    "lineOneDistrict": "Las mismas palabras aparecen en {n} manuales de 1 distrito"
+  },
+  "family": {
+    "title": "Las mismas palabras en {n} manuales",
+    "heading": "Las mismas palabras en {n} manuales de {m} distritos",
+    "headingOneDistrict": "Las mismas palabras en {n} manuales de 1 distrito",
+    "lead": "Una frase de un hallazgo y cada manual de nuestros datos que imprime las mismas palabras o casi las mismas.",
+    "wordingTitle": "La redacción más común",
+    "earliest": "El año escolar más antiguo en nuestros datos: {year}.",
+    "searchLead": "Una coincidencia de texto es una pista para buscar. No muestra quién lo escribió primero ni por qué está ahí.",
+    "membersTitle": "Cada manual con estas palabras",
+    "membersBody": "Las palabras de cada manual. Las palabras marcadas son donde difiere de la redacción más común.",
+    "andMore": "y {n} más",
+    "noYear": "no indica el año escolar",
+    "differs": "(difiere de la redacción más común)"
+  },
+  "twoWays": {
+    "title": "Dos maneras de decidir",
+    "todayTitle": "La decisión de hoy",
+    "todayBody": "La IA lee un pasaje y responde la pregunta de la regla; el código comprueba que cada cita está en la página. Esto es lo que muestra el sitio.",
+    "logicTitle": "La revisión lógica",
+    "logicBody": "La IA solo saca datos pequeños del pasaje, cada uno con sus palabras exactas. El código escribe la ley como lógica y prueba cada caso que el manual deja abierto; un segundo revisor (el solucionador Z3) debe dar la misma respuesta. Cualquiera puede repetirlo sin IA.",
+    "tableIntro": "Las dos maneras, en pasajes ocultos, comparadas con dos claves de respuestas. Ninguna persona etiquetó estos pasajes: las claves las hicieron lectores de IA (Claude, Codex y una IA de planificación, también Claude) que no vieron ninguna de las dos respuestas. Cada celda: respuestas «claro» acertadas / respuestas «claro» · conflictos detectados · alertas falsas.",
+    "tableNote": "Los porcentajes entre paréntesis muestran cuán alta o baja podría ser la tasa real, con una prueba tan pequeña.",
+    "colSet": "Pasajes",
+    "colKey": "Clave de respuestas",
+    "worseTitle": "Dónde la revisión lógica es peor",
+    "bothTitle": "Si un hallazgo se mostrara solo cuando las dos maneras dicen «claro», los manuales con un hallazgo claro serían:",
+    "bothRow": "{law}: {today} hoy → {both}",
+    "bothNote": "El sitio todavía muestra la decisión de hoy. Esta regla se eligió después de ver estos resultados, así que primero se probará con un conjunto nuevo.",
+    "set": {
+      "ca-recess-hidden-100": "Recreo en California",
+      "defiance": "Desafío en California",
+      "defiance2": "Desafío en California, segundo conjunto",
+      "il": "Recreo en Illinois",
+      "mn2": "Recreo en Minnesota (borrador)"
+    },
+    "key": {
+      "codex": "Codex",
+      "planner": "Planificador (Claude)",
+      "claude": "Claude"
+    },
+    "rule": {
+      "recess-punishment": "Recreo en California",
+      "defiance-suspension": "Desafío en California",
+      "il-recess": "Recreo en Illinois"
+    }
+  },
+  "findingNote": {
+    "twoReaders": "Dos lectores distintos no estuvieron ambos de acuerdo en que esto está en conflicto con la ley. Tómelo como una posibilidad.",
+    "busSuspension": "La oración trata de la conducta en el autobús escolar, así que «suspensión» puede significar no poder usar el autobús, no la suspensión de la escuela; hace falta que una persona la lea. Tómelo como una posibilidad.",
+    "generalStandard": "La oración fija una norma general sobre cuándo se puede suspender, no una lista de motivos que nombre la interrupción o el desafío; hace falta que una persona la lea. Tómelo como una posibilidad.",
+    "gradeSixOnly": "El 6.º grado es el único grado de esta escuela que cubre la ley. El Código de Educación § 49056(c)(2)(C) excluye el 6.º grado en una escuela intermedia (middle school), o en una escuela con solo algunos de los grados 6 a 12, cuando esos alumnos de 6.º grado reciben educación física según el Código de Educación § 51222. El manual no dice cuál es el caso; tómelo como una posibilidad.",
+    "flattenedTable": "La suspensión aparece antes de la fila sobre desafío o interrupción, sin nada que las una, como en una tabla aplanada donde podría pertenecer a otra fila; tómelo como una posibilidad.",
+    "unsafeBehavior": "El manual quita el recreo por «conducta insegura», algo más amplio que la excepción de la ley para una amenaza inmediata a la seguridad; tómelo como una posibilidad.",
+    "gradeEightPolicy": "Esta consecuencia está en la política de disciplina de 8.º grado del manual. En una escuela con grados por encima de 6.º, el Código de Educación § 49056(c)(2)(B) solo cubre el recreo de kínder a 6.º grado; tómelo como una posibilidad.",
+    "seriousDisruption": "La suspensión es por una conducta que «causa una interrupción grave», lo que puede describir otros actos y no la interrupción o el desafío en sí; tómelo como una posibilidad.",
+    "mealTime": "La ley trata la hora de comer aparte del recreo; esto es solo una posibilidad.",
+    "mnHarmThreshold": "Puede que el pasaje describa la excepción por daño físico grave, pero no dice todo lo que exige la ley para usarla; tómelo como un posible problema que una persona debe revisar."
+  },
+  "selfChecks": {
+    "title": "Cómo nos revisamos a nosotros mismos",
+    "lead": "Cada revisión que el sitio se hace a sí mismo, con el número que obtuvo hoy. Las que fallan se muestran tan claramente como las que pasan.",
+    "metaDescription": "Las revisiones internas de By the Book: dos verificadores, repeticiones sin IA, pruebas trampa, mismas palabras con la misma respuesta, el compilador de leyes y la revisión censal, con cada número leído de un archivo.",
+    "rebuilding": "Se está rehaciendo: el archivo se hizo con hallazgos anteriores, así que no se muestra ningún número hasta que se vuelva a hacer.",
+    "inProgress": "En curso: todavía no hay resultado.",
+    "noNumber": "No hay un número guardado: ejecútelo usted mismo.",
+    "openFile": "Abrir el archivo",
+    "noneFail": "Nada falló.",
+    "linkFromMethod": "Cómo nos revisamos: cada revisión interna y su número",
+    "checkersTitle": "Dos verificadores deben coincidir",
+    "checkersWhat": "Un código sencillo y un solucionador aparte (Z3) calculan cada uno la respuesta con los mismos datos y la ley escrita como lógica.",
+    "checkersNumber": "La misma respuesta en {agree} de {total} pasajes de prueba.",
+    "checkersFail": "No coinciden en {n} pasajes.",
+    "checkersLink": "Dos maneras de decidir",
+    "replayTitle": "Cualquiera puede repetir un hallazgo sin IA",
+    "replayWhat": "Un hallazgo con el panel «Cómo se revisó» tiene un archivo de revisión guardado. Un comando repite la lógica con sus datos guardados, sin IA.",
+    "replayNumber": "{files} archivos de revisión con el texto actual de la ley. Juntos cubren {findings} hallazgos publicados, porque una oración puede aparecer en varias escuelas.",
+    "replayStale": "No todo pasa: otros {n} archivos de revisión se hicieron con un texto anterior de la ley. Sus hallazgos no muestran el panel hasta que se vuelvan a hacer.",
+    "trapTitle": "Pruebas trampa",
+    "trapWhat": "Oraciones de manual inventadas para engañar al sistema, cada una con su respuesta correcta escrita de antemano.",
+    "trapNumber": "Pasan {passed} de {total}.",
+    "trapFails": "Fallan:",
+    "sameTitle": "Mismas palabras, misma respuesta",
+    "sameWhat": "Cuando la misma oración aparece en varios manuales, las respuestas deben coincidir (mismo estado, ley y grados).",
+    "sameNumber": "Coinciden {agree} de {checked} grupos.",
+    "sameFail": "{n} grupos no coinciden.",
+    "compilerTitle": "El compilador de leyes y la repetición con cambio de ley",
+    "compilerWhat": "El compilador convierte el texto oficial de una ley en lógica dos veces, con dos instrucciones distintas. La repetición vuelve a revisar páginas publicadas con un texto anterior y con el texto actual de una ley, sin IA.",
+    "compilerNumber": "Los dos borradores coincidieron por completo en {agree} de {laws} leyes. Los hallazgos del sitio no usan estos borradores.",
+    "compilerFail": "Donde los borradores no coinciden, la ley queda marcada para que una persona la lea.",
+    "replayLine": {
+      "one": "Repetición: en las {pages} páginas, los dos verificadores dieron la misma respuesta ({agree} de {pages}). Con el texto anterior de la ley, {n} respuesta sería distinta de la de hoy.",
+      "other": "Repetición: en las {pages} páginas, los dos verificadores dieron la misma respuesta ({agree} de {pages}). Con el texto anterior de la ley, {n} respuestas serían distintas de las de hoy."
+    },
+    "resultsFile": "Resultados del compilador",
+    "replayFile": "Resultados de la repetición",
+    "reproduceTitle": "Un comando repite los números de prueba publicados",
+    "reproduceWhat": "Rehace las respuestas de prueba guardadas, la comparación con la búsqueda de palabras, el buscador de reglas derogadas, las pruebas trampa y el verificador de números a partir de archivos guardados, sin IA, y dice PASS o FAIL para cada uno.",
+    "censusTitle": "Revisión censal",
+    "censusWhat": "Cada hallazgo claro entra en un solo conjunto con tres veces más pasajes de otro tipo, mezclados. Dos lectores de IA (Claude y Codex), que no son abogados, etiquetan todo sin ver las respuestas del sistema.",
+    "censusNumber": "Ambos lectores de IA coinciden con el sistema en {confirmed} de {of} hallazgos claros.",
+    "censusFail": "{n} no recibieron eso de ambos lectores. La revisión censal es un control del sistema, no parte de su decisión, así que no cambia los hallazgos publicados.",
+    "censusApplied": "{n} no recibieron eso de los dos lectores. Ahora se muestran como posibles y no se cuentan en el titular.",
+    "badgePass": "Pasa",
+    "badgeFail": "No todo pasa",
+    "badgeNone": "Aún sin número",
+    "summary": "Hoy: {pass} pasan · {fail} no pasan del todo · {none} aún no tienen número.",
+    "headlineConfirmed": "El titular cuenta solo los hallazgos que los dos lectores de IA confirmaron sin ver la respuesta del sistema: {n} hoy."
+  },
+  "mn": {
+    "metaDescription": "Manuales escolares de Minnesota, revisados según la ley de Minnesota sobre dejar a un alumno sin recreo como castigo.",
+    "intro": "Minnesota tiene su propia ley sobre dejar a un alumno sin recreo como castigo: una escuela solo puede hacerlo en unos pocos casos, y nunca por tareas sin terminar. Estoy leyendo los manuales de las escuelas primarias de Minnesota y comparándolos con esa ley, igual que hago con los de California.",
+    "soonBody": "Todavía estoy probando qué tan bien puede leer el sistema los manuales de Minnesota. Hasta que esa prueba se apruebe, no mostraré citas ni conteos de Minnesota.",
+    "soonSchool": "Todavía estoy probando qué tan bien puede leer el sistema los manuales de Minnesota, así que aún no se muestran los resultados de esta escuela.",
+    "lawTitle": "La ley de Minnesota que reviso",
+    "slipHeading": "Qué dice {cite}",
+    "read": {
+      "one": "Leí {n} manual de Minnesota.",
+      "other": "Leí {n} manuales de Minnesota."
+    },
+    "conflict": {
+      "one": "{n} tiene una regla que parece estar en conflicto con la ley de Minnesota.",
+      "other": "{n} tienen una regla que parece estar en conflicto con la ley de Minnesota."
+    },
+    "summary": {
+      "one": "Una oración del manual de esta escuela parece estar en conflicto con la ley de Minnesota.",
+      "other": "{n} oraciones de los manuales de esta escuela parecen estar en conflicto con la ley de Minnesota."
+    },
+    "noneBody": "Leí el manual de esta escuela y no encontré nada que parezca estar en conflicto con la ley de Minnesota que reviso.",
+    "back": "Volver a Minnesota",
+    "metaSchool": "{school} ({district}): su manual, revisado según la ley de Minnesota.",
+    "metaDistrict": "Escuelas y manuales de {district}, Minnesota.",
+    "countyLine": "Condado de {county}",
+    "districtSchools": {
+      "one": "{n} escuela",
+      "other": "{n} escuelas"
+    },
+    "schoolsTitle": "Escuelas de este distrito",
+    "lawFetched": "Guardado el {date} desde la fuente enlazada arriba."
+  },
+  "ok": {
+    "metaDescription": "Manuales escolares de Oklahoma, revisados según la ley de Oklahoma sobre la pérdida del recreo.",
+    "intro": "Oklahoma tiene una ley de 2026 que dice que a ningún alumno se le puede quitar el recreo como castigo, en kínder de día completo y en los grados 1 a 5 de las escuelas primarias públicas. Estoy leyendo los manuales de Oklahoma del año escolar 2026–27 en adelante y comparándolos con esa ley, igual que hago con los de California.",
+    "soonBody": "Todavía estoy probando qué tan bien puede leer el sistema los manuales de Oklahoma. Hasta que esa prueba se apruebe, no mostraré citas ni conteos de Oklahoma.",
+    "soonSchool": "Todavía estoy probando qué tan bien puede leer el sistema los manuales de Oklahoma, así que aún no se muestran los resultados de esta escuela.",
+    "lawTitle": "La ley de Oklahoma que reviso",
+    "slipHeading": "Qué dice {cite}",
+    "read": {
+      "one": "Leí {n} manual de Oklahoma.",
+      "other": "Leí {n} manuales de Oklahoma."
+    },
+    "conflict": {
+      "one": "{n} tiene una regla que parece estar en conflicto con la ley de Oklahoma.",
+      "other": "{n} tienen una regla que parece estar en conflicto con la ley de Oklahoma."
+    },
+    "summary": {
+      "one": "Una oración del manual de esta escuela parece estar en conflicto con la ley de Oklahoma.",
+      "other": "{n} oraciones de los manuales de esta escuela parecen estar en conflicto con la ley de Oklahoma."
+    },
+    "noneBody": "Leí el manual de esta escuela y no encontré nada que parezca estar en conflicto con la ley de Oklahoma que reviso.",
+    "back": "Volver a Oklahoma",
+    "metaSchool": "{school} ({district}): su manual, revisado según la ley de Oklahoma.",
+    "metaDistrict": "Escuelas y manuales de {district}, Oklahoma.",
+    "countyLine": "Condado de {county}",
+    "districtSchools": {
+      "one": "{n} escuela",
+      "other": "{n} escuelas"
+    },
+    "schoolsTitle": "Escuelas de este distrito",
+    "lawFetched": "Guardado el {date} desde la fuente enlazada arriba."
+  }
+}

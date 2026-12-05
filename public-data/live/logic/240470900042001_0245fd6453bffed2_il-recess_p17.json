@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "findingId": "240470900042001:0245fd6453bffed2:il-recess:p17",
+  "findingIds": [
+    "240470900042001:0245fd6453bffed2:il-recess:p17"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "0245fd6453bffed2",
+    "title": "Parent-Student Handbook 2025-2026",
+    "url": "https://lisbon.k12.il.us/wp-content/uploads/2025/09/student-parent-handbook-2025-2026.pdf",
+    "fileHash": "a9807f28a116117ec4737f770972693e2a0eae4e8728353bfba7da27785da2e0",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/states/il/text/0245fd6453bffed2.jsonl"
+  },
+  "page": 17,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "d49e44337776"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "have a student stay in from recess, PE, or music",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "a teacher may find it necessary to have a student stay in",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "incomplete_work",
+      "words": "to complete the assigned work if not turned in",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 did not finish a schoolwork assignment.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "have a student stay in from recess, PE, or music",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "passages": [
+      {
+        "page": 18,
+        "start": 694,
+        "end": 1594,
+        "why": "except"
+      },
+      {
+        "page": 20,
+        "start": 251,
+        "end": 1151,
+        "why": "unless"
+      },
+      {
+        "page": 33,
+        "start": 976,
+        "end": 1876,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00037470000000000005,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "incomplete_work"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "have a student stay in from recess, PE, or music"
+          ],
+          "force": [
+            "a teacher may find it necessary to have a student stay in"
+          ],
+          "reason": [
+            "to complete the assigned work if not turned in"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "09c53d4d17da49323f80b83dc472521b995752bb22bc429539dc85d57ed32793",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:01.989Z"
+}

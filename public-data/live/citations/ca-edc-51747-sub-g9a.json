@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-edc-51747-sub-g9a",
+  "code": "edc",
+  "section": "51747",
+  "status": "in_force",
+  "changeDate": "2024-06-29",
+  "handbooks": [
+    {
+      "handbookId": "750a37840b535d77",
+      "familyId": "CA-school:19647330000000:19647330117846+school:19647330000000:19647336120489|general-handbook:microsoft word 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "title": "Microsoft Word - 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19647330117846",
+        "19647336120489"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    }
+  ]
+}

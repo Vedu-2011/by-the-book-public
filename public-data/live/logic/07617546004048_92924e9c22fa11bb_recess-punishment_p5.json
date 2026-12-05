@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "findingId": "07617546004048:92924e9c22fa11bb:recess-punishment:p5",
+  "findingIds": [
+    "07617546004048:92924e9c22fa11bb:recess-punishment:p5"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "92924e9c22fa11bb",
+    "title": "Parent-FamilyHandbook2627.docx",
+    "url": "https://resources.finalsite.net/files/t_file_download/v1786985375/mdusdorg/vjgnghujvzympkjlafnz/Parent-FamilyHandbook2627.docx",
+    "fileHash": "b85091c75dfd1acbe598369030a6ba825a37d80f701b8d73455963be16f0e792",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/92924e9c22fa11bb.jsonl"
+  },
+  "page": 5,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "fa8cca1e5ba2"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Continued disruption will result in a loss of recess privileges where students will \"practice\" following cafeteria rules.",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Continued disruption will result in a loss of recess privileges",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Students who are disruptive in the cafeteria",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Continued disruption will result in a loss of recess privileges",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "Continued disruption will result in a loss of recess privileges where students will \"practice\" following cafeteria rules.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "passages": [
+      {
+        "page": 2,
+        "start": 1143,
+        "end": 2043,
+        "why": "unless"
+      },
+      {
+        "page": 21,
+        "start": 1343,
+        "end": 2243,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00028010000000000003,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Continued disruption will result in a loss of recess privileges where students will \"practice\" following cafeteria rules."
+          ],
+          "force": [
+            "Continued disruption will result in a loss of recess privileges"
+          ],
+          "reason": [
+            "Students who are disruptive in the cafeteria"
+          ],
+          "condition": [
+            "Continued disruption will result in a loss of recess privileges"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "b1a79fb46d22011f5d40284dac1eed99d1240e40ba5075cdd7f680be2519ccfc",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:18.849Z"
+}

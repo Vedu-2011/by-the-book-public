@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-39831-3-sub-a4",
+  "code": "edc",
+  "section": "39831.3",
+  "status": "in_force",
+  "changeDate": "2017-01-01",
+  "handbooks": [
+    {
+      "handbookId": "087650b4df2f2a94",
+      "familyId": "CA-district:19642790000000:|transportationhandbook transportationhandbook",
+      "title": "TransportationHandbook2024v3.pdf",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    }
+  ]
+}

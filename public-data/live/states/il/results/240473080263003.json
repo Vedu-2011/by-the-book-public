@@ -1,0 +1,22 @@
+{
+  "cds": "240473080263003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cd6df3bd6ce699bd",
+      "cds": null,
+      "districtCds": "24047308026",
+      "scope": "district",
+      "url": "https://www.sd308.org/Departments-and-Programs/Student-Services/Student-Rights-and-Responsibilities/",
+      "title": "SD308 - Student Rights and Responsibilities",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:59.998Z",
+      "kind": "html",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

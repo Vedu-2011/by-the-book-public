@@ -1,0 +1,36 @@
+{
+  "cds": "19647330120030",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c87a0a80907514f7",
+      "cds": "19647330120030",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.crma4.org/wp-content/uploads/sites/37/2026/01/2025-26-Parent-Scholar-Handbook-English.pdf",
+      "title": "2025-26 Parent-Scholar Handbook (English)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:39.408Z",
+      "kind": "pdf",
+      "pages": 105,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "063ecba3b6c7fd9a",
+      "cds": "19647330120030",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.crma4.org/wp-content/uploads/sites/37/2026/01/2025-26-Parent-Scholar-Handbook-Spanish.pdf",
+      "title": "2025-26 Parent-Scholar Handbook (Spanish)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:39.431Z",
+      "kind": "pdf",
+      "pages": 111,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

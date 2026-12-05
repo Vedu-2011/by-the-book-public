@@ -1,0 +1,22 @@
+{
+  "cds": "37683386061972",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f34dfaa99d4998fd",
+      "cds": "37683386061972",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://pershing.sandiegounified.org/UserFiles/Servers/Server_27942939/File/Pershing%20Student%20Planner%202021-22%20full%2016%20pgs%20rev%209-23.pdf",
+      "title": "Pershing's Student Handbook 2021-2022.",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:24:00.067Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

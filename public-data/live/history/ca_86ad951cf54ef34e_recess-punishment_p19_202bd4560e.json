@@ -1,0 +1,27 @@
+{
+  "id": "ca:86ad951cf54ef34e:recess-punishment:p19:202bd4560e",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "86ad951cf54ef34e",
+  "sourceUrl": "https://docs.google.com/document/d/1ERB7309QCCh9LaFOzmkdYNzAa2oEPzXYoIeoYNg2dPc/edit",
+  "page": 19,
+  "quote": "Loss of device for day ● Call home ● Letter of Apology and/or Recess Reflection ● Visit to the principal’s office",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "37682960102822:86ad951cf54ef34e:recess-punishment:p19"
+  ],
+  "cds": [
+    "37682960102822"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1ERB7309QCCh9LaFOzmkdYNzAa2oEPzXYoIeoYNg2dPc/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-221-51-sub-ab",
+  "code": "edc",
+  "section": "221.51",
+  "status": "in_force",
+  "changeDate": "2019-01-01",
+  "handbooks": [
+    {
+      "handbookId": "e3d744c0f439a867",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook",
+      "title": "2025-26ParentStudentHandbook-English-3-27-2026.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        89
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7eacc942a5a91a1b",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook:english english",
+      "title": "2026-27ParentStudentHandbook-English_6-24-2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        88
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "cds": "44697576049571",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "44697576049571:9672d1c08f0bca52:recess-punishment:p17",
+      "cds": "44697576049571",
+      "docId": "9672d1c08f0bca52",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "These include (but are not limited to) conferences, counseling, recess restriction, in-school suspension, and/or student student teams.",
+      "page": 17,
+      "sourceUrl": "https://docs.google.com/document/d/1JmzllGm03sqzu1JP-5Vym5_3ehw4ojdhO2MVi39u0vE/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:18.562Z",
+      "lastSeen": "2026-11-29T09:00:18.562Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9672d1c08f0bca52:recess-punishment:17:These include (but are not limit"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "9672d1c08f0bca52",
+      "cds": null,
+      "districtCds": "44697570000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1JmzllGm03sqzu1JP-5Vym5_3ehw4ojdhO2MVi39u0vE/edit",
+      "title": "Parent Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:32.865Z",
+      "kind": "gdoc",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "50773c66bdd0b244",
+      "cds": null,
+      "districtCds": "44697570000000",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/5226bbd49ed74c959369ccd81327c7a3.pdf",
+      "title": "LIVE OAK SCHOOL DISTRICT",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:33.372Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "37681630139402",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6ce9754027b38961",
+      "cds": "37681630139402",
+      "districtCds": "37681630000000",
+      "scope": "school",
+      "url": "https://www.bestacademycs.com/_files/ugd/a606aa_49681868901840a0b1e0656e8c77d175.pdf",
+      "title": "26-27 Parent Student Handbook _ Annual Notices.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:03.240Z",
+      "kind": "pdf",
+      "pages": 138,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cf6eefae3b921b7b",
+      "cds": "37681630139402",
+      "districtCds": "37681630000000",
+      "scope": "school",
+      "url": "https://www.bestacademycs.com/_files/ugd/a606aa_f15ebb6fb7a542dc934e988bab80e366.pdf",
+      "title": "Spanish MANUAL PARA PADRES Y ALUMNOS",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:04.172Z",
+      "kind": "pdf",
+      "pages": 169,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

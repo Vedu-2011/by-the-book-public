@@ -1,0 +1,36 @@
+{
+  "cds": "33669856031603",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7da608f58004d029",
+      "cds": "33669856031603",
+      "districtCds": "33669850000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1791916036/banningk12caus/by7o27q0bz5phzdxqhlj/Cabazonparenthandbook26-27spanish1docx1.pdf",
+      "title": "Cabazon parent handbook 26-27 spanish (1).docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:56.718Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "d8bc5a2910c283a0",
+      "cds": "33669856031603",
+      "districtCds": "33669850000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1791916038/banningk12caus/watllmidasvd5ssvyuzz/26_27CabazonStudentParentHandbookdocx.pdf",
+      "title": "26/27 Cabazon Student Parent Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:56.734Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

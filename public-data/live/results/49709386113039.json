@@ -1,0 +1,36 @@
+{
+  "cds": "49709386113039",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6f04bc3eec9ea787",
+      "cds": "49709386113039",
+      "districtCds": "49709380000000",
+      "scope": "school",
+      "url": "https://sebastopolcharter.org/documents/parent-handbook-rev-may-2026.pdf/",
+      "title": "Parent Handbook  2026_May_Word.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:57.176Z",
+      "kind": "pdf",
+      "pages": 111,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b1e1e075cac253c2",
+      "cds": "49709386113039",
+      "districtCds": "49709380000000",
+      "scope": "school",
+      "url": "https://sebastopolcharter.org/documents/three-streams-parent-handbook.pdf/",
+      "title": "three-streams-parent-handbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:57.590Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

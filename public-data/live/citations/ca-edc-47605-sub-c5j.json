@@ -1,0 +1,92 @@
+{
+  "citationId": "ca-edc-47605-sub-c5j",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "559721b331536d95",
+      "familyId": "CA-school:37680230000000:37680236111322|general-handbook:discovery charter elementary dcsfamily",
+      "title": "Discovery Charter Elementary School",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37680236111322"
+      ],
+      "pages": [
+        53
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20550638cfdb3b2d",
+      "familyId": "CA-school:37680230000000:37680236037980|mueller board policies mcs board policy manual 08 13",
+      "title": "Mueller Board Policies",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680236037980"
+      ],
+      "pages": [
+        78
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "377cf7496a6c9c2a",
+      "familyId": "CA-school:01612590000000:01612590130633,01612590134015|general-handbook:lcps engligh lcps engligh",
+      "title": "LCPS-Family-Handbook-ENGLIGH-2026-27-FINAL.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "01612590130633",
+        "01612590134015"
+      ],
+      "pages": [
+        93
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "661fca7f09bc363b",
+      "familyId": "CA-school:30103060000000:30103060134056,30103060165357,30664640140061|general-handbook:ocasa tustin parent student handbook ocasa tustin parent student handbook",
+      "title": "OCASA_Tustin_Parent_Student_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060134056",
+        "30103060165357",
+        "30664640140061"
+      ],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "82c2f5a96f3ea524",
+      "familyId": "CA-school:30103060000000:30103060134056,30103060165357,30664640140061|general-handbook:ocasa ln parent student handbook ocasa ln parent student handbook",
+      "title": "OCASA_LN_Parent_Student_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060134056",
+        "30103060165357",
+        "30664640140061"
+      ],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8a880fe4455d4114",
+      "familyId": "CA-school:04100410000000:04100410141085|general-handbook:acs acs 26 20parent student 20handbook 20",
+      "title": "ACS 2026-2027 Parent/Student Handbook .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410141085"
+      ],
+      "pages": [
+        107
+      ],
+      "quotes": []
+    }
+  ]
+}

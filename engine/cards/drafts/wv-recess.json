@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "id": "wv-recess",
+  "title": "West Virginia schools may not withhold recess or informal physical activity",
+  "status": "draft",
+  "jurisdiction": "WV",
+  "kind": "conflict",
+  "law": {
+    "cite": "WVBE Policy 2520.5, as summarized in Policy 2510",
+    "url": "https://wveis.k12.wv.us/wvboe/policies/policy.php?p=2520.5",
+    "textFile": "docs/states/wv.md",
+    "fetchedAt": "2026-11-29"
+  },
+  "appliesFrom": "2025-26",
+  "scope": { "gradeLow": "PK", "gradeHigh": "12", "charters": true },
+  "find": {
+    "must": ["recess"],
+    "near": ["withhold", "withheld", "deny", "denied", "exclude", "excluded", "remove", "removed", "sit out", "loss", "lose", "miss", "discipline", "disciplinary", "punishment", "punish", "assignment", "homework", "work", "consequence"],
+    "window": 45,
+    "match": "word"
+  },
+  "needsPunishment": false,
+  "overrides": [],
+  "ignore": [],
+  "question": "Does this handbook passage say that recess or informal physical activity may be withheld as discipline or to complete assignments? The cited West Virginia policy summary says these grounds are prohibited. Do not treat weather relocation, illness, student choice, or redirection during continued participation as withholding. The direct current Policy 2520.5 text and exact filing date still need confirmation before any finding is called clear. Do not call a school illegal; describe only whether handbook wording appears to conflict with the cited policy.",
+  "plain": { "en": "West Virginia policy provides at least 30 minutes daily of recess or informal physical activity for all students. That time may not be withheld for discipline or to complete assignments.", "es": "" },
+  "whatToDo": { "en": "Ask the school to review the quoted handbook rule under WVBE Policy 2520.5, including the policy text and effective date.", "es": "" },
+  "effectiveDate": null,
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      { "text": "Students may lose recess as a disciplinary action.", "note": "disciplinary withholding" },
+      { "text": "Recess may be withheld until unfinished assignments are complete.", "note": "assignment completion" },
+      { "text": "A student who breaks a rule may be excluded from informal physical activity.", "note": "informal physical activity" },
+      { "text": "Students may sit out of recess for behavior.", "note": "sit out for behavior" },
+      { "text": "Physical activity may be removed as a consequence for misconduct.", "note": "physical activity consequence" },
+      { "text": "Students who do not finish work may miss recess.", "note": "unfinished work" }
+    ],
+    "negative": [
+      { "text": "Students receive thirty minutes of recess or informal physical activity daily.", "note": "required duration" },
+      { "text": "Outdoor recess moves into the gym during rain.", "note": "weather arrangement" },
+      { "text": "A student may stay inside during recess with a nurse's note.", "note": "health accommodation" },
+      { "text": "Students may choose to read instead of joining recess.", "note": "student choice" },
+      { "text": "A teacher redirects a student during recess while they continue to participate.", "note": "no withholding" },
+      { "text": "The student completes work during an after-school session.", "note": "not during recess" }
+    ]
+  }
+}

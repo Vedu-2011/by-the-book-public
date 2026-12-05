@@ -1,0 +1,22 @@
+{
+  "cds": "10101086085112",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0895f5f302eba97a",
+      "cds": "10101086085112",
+      "districtCds": "10101080000000",
+      "scope": "school",
+      "url": "https://myebca.org/wp-content/uploads/2026/08/Parent-Student-Handbook.pdf",
+      "title": "Parent-Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:49.192Z",
+      "kind": "pdf",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "400560020262005",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3b1e6acef3dd0530",
+      "cds": null,
+      "districtCds": "40056002026",
+      "scope": "district",
+      "url": "https://www.northwestern.k12.il.us/vimages/shared/vnews/stories/578409f72a8a1/FY26_Student_Handbook.pdf",
+      "title": "FY26 Student Handbook final",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:31.651Z",
+      "kind": "pdf",
+      "pages": 74,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "37681140131920",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d4d749589af12559",
+      "cds": "37681140131920",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://www.fuesd.org/wp-content/uploads/2020/01/FUESD-Evaluation-Handbook.pdf",
+      "title": "Evaluation Hand Book",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:16:03.005Z",
+      "kind": "pdf",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2fdae0c23c2abb7f",
+      "cds": "37681140131920",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://mee.fuesd.org/wp-content/uploads/2024/11/24_25-MEE-Parent-Student-Handbook.pdf",
+      "title": "2024-2025 Parent Handbook.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:16:14.855Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039200",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1c8076d9f3df7388",
+      "cds": "37683386039200",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1dA7Lp8ZlWLmPu9kErWH4AigWQ4EOT-34dQ71_srfRaA/edit",
+      "title": "2024-25 Bay Park Elementary Community Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:24:10.852Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

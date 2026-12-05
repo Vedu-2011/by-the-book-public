@@ -1,0 +1,35 @@
+{
+  "id": "il:e8e93930035f0af8:il-recess:p24:4d608bd7d4",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "e8e93930035f0af8",
+  "sourceUrl": "https://docs.google.com/document/d/1DHAQT_M0TBHXekOJ9fNjyvlQncDaZ1MUzR6A3ixjN2c/edit",
+  "page": 24,
+  "quote": "The following is a list of potential disciplinary measures: Lunch (K-8) or Recess (K-5) Restriction",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "090101370022001:e8e93930035f0af8:il-recess:p24",
+    "090101370022002:e8e93930035f0af8:il-recess:p24",
+    "090101370022006:e8e93930035f0af8:il-recess:p24",
+    "090101370022007:e8e93930035f0af8:il-recess:p24",
+    "090101370023003:e8e93930035f0af8:il-recess:p24"
+  ],
+  "cds": [
+    "090101370022001",
+    "090101370022002",
+    "090101370022006",
+    "090101370022007",
+    "090101370023003"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1DHAQT_M0TBHXekOJ9fNjyvlQncDaZ1MUzR6A3ixjN2c/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "19101990121772",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3aa94a0a1899ae27",
+      "cds": "19101990121772",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://ecsonline.org/wp-content/uploads/2026/10/ECHSL-Parent-Student-Handbook-2026-27.pdf",
+      "title": "DRAFT ECHSL - Parent-Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:32.942Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

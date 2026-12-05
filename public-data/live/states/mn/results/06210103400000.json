@@ -1,0 +1,50 @@
+{
+  "cds": "06210103400000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c85f44f0ffca10b5",
+      "cds": null,
+      "districtCds": "06210100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1JRcaiLHjkP0r6HcIc4r_SE56W9PgUcghEdPxGKfwdio/edit",
+      "title": "Edgewood Handbook 2026-27 (NEW)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:17.970Z",
+      "kind": "gdoc",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "bff1e9a4ed1ef3cd",
+      "cds": null,
+      "districtCds": "06210100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787772707/moundsviewschoolsorg/oskodv8qwovyppi6xtff/2026-27ElementaryHandbook-English.pdf",
+      "title": "2026-27 Elementary Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:18.367Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fb6eb34f8b7f8b2f",
+      "cds": null,
+      "districtCds": "06210100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/14g6xWuychKN4wilun6ZO0L8xah0dRXmx/edit",
+      "title": "Student Handbook.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:18.415Z",
+      "kind": "gdoc",
+      "pages": 75,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ca:c381ef7cfa15e67e:defiance-suspension:p4:94ed96efa8",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "c381ef7cfa15e67e",
+  "sourceUrl": "https://midwayschooldistrict.org/wp-content/uploads/2026/07/26-27-Handbook-Updated-1.pdf",
+  "page": 4,
+  "quote": "Suspension for willful defiance of authority and regulations.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "15636696009781:c381ef7cfa15e67e:defiance-suspension:p4"
+  ],
+  "cds": [
+    "15636696009781"
+  ],
+  "linkUsed": "https://midwayschooldistrict.org/wp-content/uploads/2026/07/26-27-Handbook-Updated-1.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

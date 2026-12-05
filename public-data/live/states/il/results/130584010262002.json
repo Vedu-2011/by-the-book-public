@@ -1,0 +1,22 @@
+{
+  "cds": "130584010262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ec2a99b8b1df69e8",
+      "cds": null,
+      "districtCds": "13058401026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1A1wFkQrRu94buN41rFcbgr2ZKX-9gCveyVPIy_6zELI/edit",
+      "title": "SC Handbook  2026/27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:09.254Z",
+      "kind": "gdoc",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

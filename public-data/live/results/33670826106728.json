@@ -1,0 +1,51 @@
+{
+  "cds": "33670826106728",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "33670826106728:1435c18b9b2cb33b:recess-punishment:p18",
+      "cds": "33670826106728",
+      "docId": "1435c18b9b2cb33b",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school.",
+      "page": 18,
+      "sourceUrl": "https://docs.google.com/document/d/19NndgQMiI3xgaw6KW4OhjTXzasYOQ_YDRIKC4JT2lCo/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:18.317Z",
+      "lastSeen": "2026-11-29T09:00:18.317Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "1435c18b9b2cb33b:recess-punishment:18:Interventions include: peer medi"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "1435c18b9b2cb33b",
+      "cds": "33670826106728",
+      "districtCds": "33670820000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/19NndgQMiI3xgaw6KW4OhjTXzasYOQ_YDRIKC4JT2lCo/edit",
+      "title": "26/27 VV Parent student handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:21.814Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

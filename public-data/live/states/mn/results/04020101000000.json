@@ -1,0 +1,64 @@
+{
+  "cds": "04020101000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04020101000000:4f9e700039b4a06d:mn-recess:p49",
+      "cds": "04020101000000",
+      "docId": "4f9e700039b4a06d",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "The school district must require school staff to make a reasonable attempt to notify a parent or guardian within 24 hours of using recess detention.",
+      "page": 49,
+      "sourceUrl": "https://docs.google.com/document/d/138DvCavposOtH6BZX7Px55CxTQsaWGQJpisp5wRUSYQ/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:00.372Z",
+      "lastSeen": "2026-11-28T04:21:00.372Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4f9e700039b4a06d:mn-recess:49:The school district must require"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "4f9e700039b4a06d",
+      "cds": null,
+      "districtCds": "04020100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/138DvCavposOtH6BZX7Px55CxTQsaWGQJpisp5wRUSYQ/edit",
+      "title": "Student Handbook - 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:38:40.887Z",
+      "kind": "gdoc",
+      "pages": 95,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "17fa86ff45e4f341",
+      "cds": null,
+      "districtCds": "04020100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1q_gtMmjxm6V94_lp2VMyICl-x3c2yZ7thmfYDLQat5Q/edit",
+      "title": "Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:38:41.372Z",
+      "kind": "gdoc",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "36750510139188",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a5f92942ff0458c3",
+      "cds": "36750510139188",
+      "districtCds": "36750510000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ciC2m_5pi-YZ7Hfxf5vyC4zUWnVgVRyXyeedgMgS8_c/edit",
+      "title": "Parent-Student Handbook Updated 12-25",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:17:58.737Z",
+      "kind": "gdoc",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "340491020042005",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "32117033c8fb78d3",
+      "cds": null,
+      "districtCds": "34049102004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/17mnXDb6iiKTBZcd7Oz3kn-SlV0X2GvnqaYOEcK_oV58/edit",
+      "title": "2022-2023 Early Childhood Parent Handbook",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T22:49:32.570Z",
+      "kind": "gdoc",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

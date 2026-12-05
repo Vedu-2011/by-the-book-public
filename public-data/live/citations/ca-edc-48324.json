@@ -1,0 +1,236 @@
+{
+  "citationId": "ca-edc-48324",
+  "code": "edc",
+  "section": "48324",
+  "status": "in_force",
+  "changeDate": "1982-06-30",
+  "handbooks": [
+    {
+      "handbookId": "a50c62d3f4f3ce0f",
+      "familyId": "CA-district:21102150000000:|attendance review board sarbhandbook4",
+      "title": "School Attendance Review Board Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        14,
+        29,
+        106,
+        118
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "467f7a58dbf1bb4d",
+      "familyId": "CA-school:54722980000000:54722986054779|general-handbook:student handbook 25 26 edition updated",
+      "title": "Parent-Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "54722986054779"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "91cacbdea6adb643",
+      "familyId": "CA-district:33670900000000:+school:33670900000000:33670906032163+school:33670900000000:33670906032171+school:33670900000000:33670906032189+school:33670900000000:33670906032205+school:33670900000000:33670906032213+school:33670900000000:33670906032221+school:33670900000000:33670906032239+school:33670900000000:33670906032247+school:33670900000000:33670906106835+school:33670900000000:33670906106843+school:33670900000000:33670906111280+school:33670900000000:33670906113518|hb 20hb 20en 20",
+      "title": "Parent HB En 25-26 .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33670906032163",
+        "33670906032171",
+        "33670906032189",
+        "33670906032205",
+        "33670906032213",
+        "33670906032221",
+        "33670906032239",
+        "33670906032247",
+        "33670906106835",
+        "33670906106843",
+        "33670906111280",
+        "33670906113518"
+      ],
+      "pages": [
+        22
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c89adbe431e06446",
+      "familyId": "CA-school:34674470000000:34674470114983,34674470132399|general-handbook:handbook",
+      "title": "Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "34674470114983",
+        "34674470132399"
+      ],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "195d99e02d1b4e04",
+      "familyId": "CA-school:50755640000000:50755646100390|studentconductcode7 12spanish studentconductcode7 12spanish",
+      "title": "StudentConductCode7-12Spanish2026-27_1.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50755646100390"
+      ],
+      "pages": [
+        5,
+        36,
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "52da0786d4e7e0b9",
+      "familyId": "CA-district:30665060000000:+school:30665060000000:30665060102582+school:30665060000000:30665066028005+school:30665060000000:30665066028013+school:30665060000000:30665066028021+school:30665060000000:30665066028039+school:30665060000000:30665066028054+school:30665060000000:30665066028062+school:30665060000000:30665066028088+school:30665060000000:30665066028112+school:30665060000000:30665066028120+school:30665060000000:30665066028138+school:30665060000000:30665066028146+school:30665060000000:30665066028153+school:30665060000000:30665066028161+school:30665060000000:30665066028179+school:30665060000000:30665066028195+school:30665060000000:30665066113617|general-handbook:microsoft word handbook kor 27parent handbookkorfinal6 26",
+      "title": "Microsoft Word - 19-20 Parent Handbook_kor.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30665060102582",
+        "30665066028005",
+        "30665066028013",
+        "30665066028021",
+        "30665066028039",
+        "30665066028054",
+        "30665066028062",
+        "30665066028088",
+        "30665066028112",
+        "30665066028120",
+        "30665066028138",
+        "30665066028146",
+        "30665066028153",
+        "30665066028161",
+        "30665066028179",
+        "30665066028195",
+        "30665066113617"
+      ],
+      "pages": [
+        63
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6cf6fa9ee0e86480",
+      "familyId": "CA-district:50755640000000:+school:50755640000000:50755646052898|studentconductcodetk 6english",
+      "title": "STUDENT",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50755646052898"
+      ],
+      "pages": [
+        5,
+        34
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "82207b208a8133a3",
+      "familyId": "CA-school:50755640000000:50755646100390|studentconductcode7 12english studentconductcode7 12english",
+      "title": "StudentConductCode7-12English2026-27_1.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50755646100390"
+      ],
+      "pages": [
+        5,
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "866335e4950f04e0",
+      "familyId": "CA-district:51714230000000:|general-handbook:20student 20handbook 26 27 20update",
+      "title": "Parent/Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9ba626201c3f5763",
+      "familyId": "CA-district:50712170000000:|general-handbook:26 27parent handbookaugust10update",
+      "title": "DRAFT of 2026-2027 Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        90
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a1fcf11bd76e3018",
+      "familyId": "CA-district:19734370000000:|general-handbook",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c19b032ed932a08f",
+      "familyId": "CA-school:33670900000000:33670906105837|general-handbook:ih ih 20parent 20handbook",
+      "title": "IH parent.student handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33670906105837"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c59e50dc5f946760",
+      "familyId": "CA-district:49709120000000:+district:49709200000000:+school:49709120000000:49709126052104+school:49709120000000:49709126052153+school:49709120000000:49709126066385|2026-2027 handbook english",
+      "title": "2026-2027 Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "49709126052104",
+        "49709126052153",
+        "49709126066385"
+      ],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e4e4a49b85a6c32a",
+      "familyId": "CA-district:30665060000000:+school:30665060000000:30665060102582+school:30665060000000:30665066028005+school:30665060000000:30665066028013+school:30665060000000:30665066028021+school:30665060000000:30665066028039+school:30665060000000:30665066028054+school:30665060000000:30665066028062+school:30665060000000:30665066028088+school:30665060000000:30665066028112+school:30665060000000:30665066028120+school:30665060000000:30665066028138+school:30665060000000:30665066028146+school:30665060000000:30665066028153+school:30665060000000:30665066028161+school:30665060000000:30665066028179+school:30665060000000:30665066028195+school:30665060000000:30665066113617|general-handbook:27parent handbookengfinal6 26 27parent handbookengfinal6 26",
+      "title": "2026_27ParentHandbookEngFINAL6_26.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30665060102582",
+        "30665066028005",
+        "30665066028013",
+        "30665066028021",
+        "30665066028039",
+        "30665066028054",
+        "30665066028062",
+        "30665066028088",
+        "30665066028112",
+        "30665066028120",
+        "30665066028138",
+        "30665066028146",
+        "30665066028153",
+        "30665066028161",
+        "30665066028179",
+        "30665066028195",
+        "30665066113617"
+      ],
+      "pages": [
+        58
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "findingId": "531020020042001:5a785c6cd812f691:il-recess:p27",
+  "findingIds": [
+    "531020020042001:5a785c6cd812f691:il-recess:p27"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "5a785c6cd812f691",
+    "title": "SY 25-26 RGS Handbook",
+    "url": "https://docs.google.com/document/d/1fbwzcu9CJPIU6GHTE-DZRMSvyXQfaodCiTu_u3DE90s/edit",
+    "fileHash": "35b7f45f3251004277e6416749bc526f1137968f97abbfe65a8a100f3dca5a2f",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/states/il/text/5a785c6cd812f691.jsonl"
+  },
+  "page": 27,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "42e6b3a8eeeb"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recess privileges",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences can include but are not limited to the following depending upon the severity of the offense",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Consequences can include but are not limited to the following depending upon the severity of the offense",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recess privileges",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "passages": [
+      {
+        "page": 31,
+        "start": 340,
+        "end": 1240,
+        "why": "except"
+      },
+      {
+        "page": 27,
+        "start": 1222,
+        "end": 2122,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00041620000000000003,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recess privileges"
+          ],
+          "force": [
+            "Consequences can include but are not limited to the following depending upon the severity of the offense"
+          ],
+          "reason": [
+            "Consequences can include but are not limited to the following depending upon the severity of the offense"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        -1,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "491d8fee4c0bbfeaa230b7895baa78ce583658602b0002c07dc2591d713dec74",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:04.638Z"
+}

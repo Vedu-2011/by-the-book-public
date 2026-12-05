@@ -1,0 +1,36 @@
+{
+  "cds": "130140030262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a58803025cb49934",
+      "cds": null,
+      "districtCds": "13014003026",
+      "scope": "district",
+      "url": "https://www.wesclin.org/vimages/shared/vnews/stories/4fe370a8b212d/Middle%20School%20Handbook%202026-2027%20Final.pdf",
+      "title": "2026-2027 Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:42.112Z",
+      "kind": "pdf",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8dceb187fc88e20b",
+      "cds": null,
+      "districtCds": "13014003026",
+      "scope": "district",
+      "url": "https://www.wesclin.org/vimages/shared/vnews/stories/4fe364d8afe8a/240%20AP1-%20Administrative%20Procedure-%20Code%20of%20Conduct%20for%20Extracurricular%20Activities.docx",
+      "title": "7.240-AP1 Administrative Procedure Code of Conduct for Extracurricular Activities",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:53:44.226Z",
+      "kind": "docx",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "00220101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "90d16aad04ae219a",
+      "cds": "00220101000000",
+      "districtCds": "00220100000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1757889947/dlschoolsnet/bqvdyjkctpwvcc9qz1iu/25-26MiddleSchoolStudentHandbook.pdf",
+      "title": "25-26MiddleSchoolStudentHandbook.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:38:13.856Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

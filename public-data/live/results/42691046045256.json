@@ -1,0 +1,22 @@
+{
+  "cds": "42691046045256",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "614967ff28a95822",
+      "cds": null,
+      "districtCds": "42691040000000",
+      "scope": "district",
+      "url": "https://ballardschool.org/wp-content/uploads/2022/10/Parent_Student-Handbook-Ballard.pdf",
+      "title": "Parent/Student Handbook Ballard",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T03:12:55.860Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

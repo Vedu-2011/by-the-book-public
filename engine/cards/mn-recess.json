@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 2,
+  "id": "mn-recess",
+  "title": "Minnesota schools may use recess detention only in limited cases",
+  "titleEs": "Las escuelas de Minnesota solo pueden dejar a un alumno sin recreo como castigo en casos limitados",
+  "status": "on",
+  "jurisdiction": "MN",
+  "kind": "conflict",
+  "law": {
+    "cite": "Minnesota Statutes §121A.611(c)-(e)",
+    "url": "https://www.revisor.mn.gov/statutes/2026/cite/121A.611",
+    "textFile": "docs/states/mn.md",
+    "fetchedAt": "2026-11-27"
+  },
+  "appliesFrom": "2023-24",
+  "scope": {
+    "gradeLow": "PK",
+    "gradeHigh": "12",
+    "charters": true
+  },
+  "find": {
+    "must": ["recess"],
+    "near": [
+      "detention", "exclude", "excluded", "excluding", "delay", "delayed", "withhold", "withheld", "withholding",
+      "lose", "loss", "miss", "missed", "remove", "removed", "sit out", "kept in", "keep in", "stay in",
+      "incomplete schoolwork", "unfinished work", "discipline", "disciplinary", "punish", "punishment", "consequence",
+      "behavior", "behaviour", "forfeit", "deny", "denied", "shorten", "shortened"
+    ],
+    "window": 45,
+    "match": "word"
+  },
+  "needsPunishment": true,
+  "overrides": [
+    "serious physical harm to other students or staff",
+    "likely to cause serious physical harm to other students or staff",
+    "parent or guardian specifically consents",
+    "parent specifically consents",
+    "guardian specifically consents",
+    "individualized education program team has determined withholding recess is appropriate based on the student's individualized needs",
+    "individualized education program team may determine that withholding recess fits the student's individualized needs",
+    "iep team has determined withholding recess is appropriate based on the student's individualized needs",
+    "iep team may determine that withholding recess fits the student's individualized needs",
+    "alternative recess at the student's choice"
+  ],
+  "ignore": [],
+  "restatesLaw": {
+    "defines": ["recess detention means", "recess detention -", "recess detention:", "recess detention is defined", "recess detention refers to", "recess detention is the"],
+    "limits": ["physical harm", "specifically consent", "individualized education program", "iep team", "incomplete schoolwork", "121a.611"],
+    "minLimits": 2,
+    "chars": 800,
+    "keep": ["incomplete schoolwork", "schoolwork", "missed assignments", "missing assignments", "missed work", "unfinished work", "incomplete work", "catch up", "catching up", "homework", "coursework", "finish work", "finish their work"]
+  },
+  "question": "Does this passage say a school district or charter school excludes a student from scheduled recess, excessively delays recess, or withholds recess as a consequence for behavior or incomplete schoolwork? Set isPunishment true only when the restriction is a consequence for behavior or unfinished work. Recess detention is allowed only when the student causes or is likely to cause serious physical harm to other students or staff, the parent or guardian specifically consents, or (for a student receiving special education) the IEP team determines withholding recess is appropriate based on that student's individualized needs. Withholding recess for incomplete schoolwork is prohibited even when an exception might otherwise apply. Do not treat alternative recess at the student's choice as recess detention. This card does not check the separate meal-time rule. Do not call a policy illegal; report only that it appears to conflict with the cited rule.",
+  "plain": {
+    "en": "Minnesota districts and charter schools may use recess detention only for serious physical harm risk, with a parent's specific consent, or when a special education student's IEP team decides it fits that student's needs. Recess must never be withheld for unfinished schoolwork.",
+    "es": "Los distritos y las escuelas chárter de Minnesota solo pueden dejar a un alumno sin recreo como castigo si hay riesgo de daño físico grave, si el padre o tutor lo autoriza expresamente, o si el equipo del IEP de un alumno de educación especial decide que es adecuado para ese alumno. Nunca se puede quitar el recreo por tareas sin terminar."
+  },
+  "whatToDo": {
+    "en": "Ask the school to review the quoted policy under Minnesota Statutes §121A.611(c)-(e), including whether a listed exception applies and whether the parent was notified within 24 hours.",
+    "es": "Pida a la escuela que revise la política citada según los Estatutos de Minnesota §121A.611(c)-(e), incluido si se aplica alguna de las excepciones de la ley y si se avisó al padre o tutor en un plazo de 24 horas."
+  },
+  "effectiveDate": "2023-07-01",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      { "text": "A student who breaks a classroom rule will miss the next recess as a consequence.", "note": "recess missed for behavior" },
+      { "text": "Students may be excluded from scheduled recess for repeated classroom disruptions.", "note": "exclusion for behavior" },
+      { "text": "Recess detention is assigned when a student does not follow school rules.", "note": "detention for conduct" },
+      { "text": "Incomplete schoolwork may result in a student losing recess time.", "note": "unfinished work" },
+      { "text": "A student may be kept in during recess for not completing assigned work.", "note": "work consequence" },
+      { "text": "Repeated behavior referrals may lead to shortened recess the following day.", "note": "recess shortened" },
+      { "text": "Students who break playground rules may sit out of recess as a consequence.", "note": "sit out for behavior" },
+      { "text": "Staff may delay a student's scheduled recess as discipline for classroom behavior.", "note": "delayed as discipline" }
+    ],
+    "negative": [
+      { "text": "Students should place their coats on the hooks before going outside.", "note": "plain: classroom routine" },
+      { "text": "The school day begins at 8:10 a.m. and ends at 2:45 p.m.", "note": "plain: school schedule" },
+      { "text": "A school may use recess detention when the student causes or is likely to cause serious physical harm to other students or staff.", "note": "serious harm exception" },
+      { "text": "Recess detention may be used when the student's parent or guardian specifically consents.", "note": "specific parent consent" },
+      { "text": "For a student receiving special education, the IEP team may determine that withholding recess fits the student's individualized needs.", "note": "individualized IEP exception" },
+      { "text": "A student may choose alternative recess instead of the scheduled activity.", "note": "student-choice alternative recess" },
+      { "text": "Students may finish incomplete schoolwork during study time after recess.", "note": "work time outside recess" },
+      { "text": "The school will move recess indoors during severe weather.", "note": "weather arrangement" },
+      { "text": "Students must not have scheduled recess delayed because they have not finished schoolwork.", "note": "policy prohibits work-based delay" }
+    ]
+  },
+  "maybeWhen": [
+    {
+      "phrases": ["unsafe behavior", "unsafe behaviour", "dangerous behavior", "dangerous behaviour", "risk of harm", "likely to cause harm"],
+      "unless": ["serious physical harm to other students or staff"],
+      "note": "The passage may describe the serious-harm exception, but does not state the law's full threshold; treat it as a possible issue for human review."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37680236115646:e4a235e00764552e:recess-punishment:p20",
+  "findingIds": [
+    "37680236115646:e4a235e00764552e:recess-punishment:p20"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "e4a235e00764552e",
+    "title": "CasillasFamilyHandbook2025-26.pdf",
+    "url": "https://resources.finalsite.net/images/v1754349321/cvesdorg/ghqs75wiai5f3ymbzijn/CasillasFamilyHandbook2025-26.pdf",
+    "fileHash": "3d33c6648dd7e9b5eca2b53f49b5e213a932e9485e62cb44036838238bea8cfa",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/e4a235e00764552e.jsonl"
+  },
+  "page": 20,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "693917e7515c"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of Recess or Lunch Recess",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "DISCIPLINARY OPTIONS POSITIVE ACTIVITIES Campus Beautification Classroom Incentives Loss of Recess or Lunch Recess",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "DISCIPLINARY OPTIONS POSITIVE ACTIVITIES Campus Beautification Classroom Incentives Loss of Recess or Lunch Recess",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of Recess or Lunch Recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passages": [
+      {
+        "page": 20,
+        "start": 917,
+        "end": 1817,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001892,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of Recess or Lunch Recess"
+          ],
+          "force": [
+            "DISCIPLINARY OPTIONS POSITIVE ACTIVITIES Campus Beautification Classroom Incentives Loss of Recess or Lunch Recess"
+          ],
+          "reason": [
+            "DISCIPLINARY OPTIONS POSITIVE ACTIVITIES Campus Beautification Classroom Incentives Loss of Recess or Lunch Recess"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "1a35a9ff669a057b9c183a97510ee4baa2482a688af1f4d477711ddb0f5a31e4",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:36.234Z"
+}

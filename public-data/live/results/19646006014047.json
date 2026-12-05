@@ -1,0 +1,22 @@
+{
+  "cds": "19646006014047",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d3294f43340dd91b",
+      "cds": null,
+      "districtCds": "19646000000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1W8b6yjM04qIBzZphH5Lbzz871AbhBL86bDlWFnYid6M/edit",
+      "title": "FINAL 2026-27 Annual Notifications and Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:11.781Z",
+      "kind": "gdoc",
+      "pages": 111,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

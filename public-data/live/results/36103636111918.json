@@ -1,0 +1,22 @@
+{
+  "cds": "36103636111918",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "740287e12ea4e57a",
+      "cds": "36103636111918",
+      "districtCds": "36103630000000",
+      "scope": "school",
+      "url": "https://dtpacademy.com/wp-content/uploads/2026/07/dtpa-parent-scholar-handbook-2026-2027-board-approved.pdf",
+      "title": "2026-2027 DTPA PARENT SCHOLAR HANDBOOK PDF",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:27.305Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

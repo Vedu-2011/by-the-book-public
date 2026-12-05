@@ -1,0 +1,31 @@
+{
+  "id": "ca:c55374beaeded82a:defiance-suspension:p63:99607eec93",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "c55374beaeded82a",
+  "sourceUrl": "https://docs.google.com/document/d/1c7YBL4zd3O7okG1Pz4F8TCA6LWI1BPDb099oUkCNo2s/edit",
+  "page": 63,
+  "quote": "A third violation will result in suspension for one day for defiance.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "37680230138073:c55374beaeded82a:defiance-suspension:p63",
+    "37681300139063:c55374beaeded82a:defiance-suspension:p63",
+    "37683380106799:c55374beaeded82a:defiance-suspension:p63"
+  ],
+  "cds": [
+    "37680230138073",
+    "37681300139063",
+    "37683380106799"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1c7YBL4zd3O7okG1Pz4F8TCA6LWI1BPDb099oUkCNo2s/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

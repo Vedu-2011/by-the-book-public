@@ -1,0 +1,51 @@
+{
+  "citationId": "ca-edc-47605-sub-e",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "b77c101bb76394bd",
+      "familyId": "CA-district:42104210000000:|charter petition charter school petition handbook",
+      "title": "Charter school petition handbook 2021",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        9,
+        12,
+        16,
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b8b2deec68260255",
+      "familyId": "CA-school:09100900000000:09100900136036+school:31669280000000:31669280121418+school:31669510000000:31669510135871|scholar scholar 1001",
+      "title": "Family / Scholar Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "09100900136036",
+        "31669280121418",
+        "31669510135871"
+      ],
+      "pages": [
+        108
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ac25a2169a2eb182",
+      "familyId": "CA-school:33751920000000:33751926112551|general-handbook:parent student parent student",
+      "title": "2026-2027 Parent_StudentHandbook .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33751926112551"
+      ],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    }
+  ]
+}

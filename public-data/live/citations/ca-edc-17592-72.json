@@ -1,0 +1,227 @@
+{
+  "citationId": "ca-edc-17592-72",
+  "code": "edc",
+  "section": "17592.72",
+  "status": "in_force",
+  "changeDate": "2007-01-01",
+  "handbooks": [
+    {
+      "handbookId": "02fb0ae4b5ffd337",
+      "familyId": "CA-district:49709120000000:+district:49709200000000:+school:49709120000000:49709126052104+school:49709120000000:49709126052153+school:49709120000000:49709126052161+school:49709120000000:49709126066385|srcscomplaintprocedureshandbookintro srcscomplaintprocedureshandbookintro",
+      "title": "SRCSCOMPLAINTPROCEDURESHANDBOOKINTRO.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "49709126052104",
+        "49709126052153",
+        "49709126052161",
+        "49709126066385"
+      ],
+      "pages": [
+        39,
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bab662ad7b292aac",
+      "familyId": "CA-district:41689650000000:|mpcsd complaint procedures last revised august edit",
+      "title": "MPCSD Complaint Procedures Handbook (last revised August 2019)",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        27,
+        32
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "23d1dca8b6bdfcdf",
+      "familyId": "CA-district:51713810000000:|general-handbook:franklin parent student handbook",
+      "title": "FRANKLIN SCHOOL HANDBOOK",
+      "schoolYear": "2022-23",
+      "schoolCds": [],
+      "pages": [
+        69
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "39b15109e635de92",
+      "familyId": "CA-district:43694500000000:|general-handbook:fmsd 25 26 fmsdparent handbook25 26",
+      "title": "FMSD Parent Handbook 25 - 26 - ENGLISH - Final",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4d97ec1d4bedf25c",
+      "familyId": "CA-district:34673140000000:|general-handbook",
+      "title": "2025-26 Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        122
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "91cacbdea6adb643",
+      "familyId": "CA-district:33670900000000:+school:33670900000000:33670906032163+school:33670900000000:33670906032171+school:33670900000000:33670906032189+school:33670900000000:33670906032205+school:33670900000000:33670906032213+school:33670900000000:33670906032221+school:33670900000000:33670906032239+school:33670900000000:33670906032247+school:33670900000000:33670906106835+school:33670900000000:33670906106843+school:33670900000000:33670906111280+school:33670900000000:33670906113518|hb 20hb 20en 20",
+      "title": "Parent HB En 25-26 .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33670906032163",
+        "33670906032171",
+        "33670906032189",
+        "33670906032205",
+        "33670906032213",
+        "33670906032221",
+        "33670906032239",
+        "33670906032247",
+        "33670906106835",
+        "33670906106843",
+        "33670906111280",
+        "33670906113518"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bf7a5e84da4ba613",
+      "familyId": "CA-school:19646670000000:19646671996420|general-handbook:20student 20handbook 25 26",
+      "title": "Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19646671996420"
+      ],
+      "pages": [
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0c6ed500d99192a0",
+      "familyId": "CA-district:19646910000000:+school:19646910000000:19646916014831+school:19646910000000:19646916014856+school:19646910000000:19646916014898+school:19646910000000:19646916014906+school:19646910000000:19646916014914+school:19646910000000:19646916014922+school:19646910000000:19646916014930|general-handbook:or guardian updated 26 26 parentandstudent",
+      "title": "2026-2027 Parent or Guardian & Student Handbook (English) - Updated 5.26.26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19646916014831",
+        "19646916014856",
+        "19646916014898",
+        "19646916014906",
+        "19646916014914",
+        "19646916014922",
+        "19646916014930"
+      ],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0cc7787e111cedd9",
+      "familyId": "CA-district:51713810000000:|general-handbook:parent student handbook edit",
+      "title": "Parent_Student_Handbook_2026-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        73
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        55
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "22b74cef4fca2c79",
+      "familyId": "CA-district:54755310000000:|general-handbook:dinuba unified dusdparent handbook26 27english",
+      "title": "Dinuba Unified School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "27115357f5613930",
+      "familyId": "CA-district:34673140000000:+school:34673140000000:34673140135392+school:34673140000000:34673140135400|2026-27 district handbook",
+      "title": "2026-27 District Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34673140135392",
+        "34673140135400"
+      ],
+      "pages": [
+        127
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "607cc6b47a0d097c",
+      "familyId": "CA-school:19647330000000:19647330122242|general-handbook:76c149 c2317965792141a58e4a58b3921261e8",
+      "title": "Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330122242"
+      ],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6cf0091b4213f639",
+      "familyId": "CA-district:10622400000000:+school:10622400000000:10622400113142,10622400114587,10622406006704,10622406006712,10622406006720,10622406114805|general-handbook:kecsd kecsd parent student handbook",
+      "title": "KECSD Parent Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10622400113142",
+        "10622400114587",
+        "10622406006704",
+        "10622406006712",
+        "10622406006720",
+        "10622406114805"
+      ],
+      "pages": [
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a2a52a42286d5ae3",
+      "familyId": "CA-district:54719440000000:|general-handbook",
+      "title": "Parent Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        65
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "be7f71344001f53a",
+      "familyId": "CA-district:19650940000000:|general-handbook:parent student handbook english",
+      "title": "Parent & Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        60
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+// /es/ok: the English Oklahoma page, rendered in Spanish.
+import Page, { generateMetadata as englishMetadata } from "@/app/(en)/ok/page";
+import { setLang } from "@/lib/ui/i18n";
+
+export function generateMetadata() {
+  setLang("es");
+  return englishMetadata();
+}
+
+export default function SpanishOklahomaPage() {
+  setLang("es");
+  return <Page />;
+}

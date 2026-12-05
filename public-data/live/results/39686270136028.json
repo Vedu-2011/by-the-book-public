@@ -1,0 +1,22 @@
+{
+  "cds": "39686270136028",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5e7d47df81d98b5e",
+      "cds": "39686270136028",
+      "districtCds": "39686270000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1755029222/njesdnet/nswhixvh1q7o1l9dkndn/ParentStudentHandbook2025-26PDF.pdf",
+      "title": "Parent-Student Handbook 2025-26.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:05.756Z",
+      "kind": "pdf",
+      "pages": 57,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

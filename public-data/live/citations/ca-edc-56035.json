@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-56035",
+  "code": "edc",
+  "section": "56035",
+  "status": "in_force",
+  "changeDate": "1993-10-08",
+  "handbooks": [
+    {
+      "handbookId": "5aeff4e6a0f19cb7",
+      "familyId": "CA-district:56725460000000:|general-handbook",
+      "title": "English-2026-2027-Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "10625396007413",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b0b64cbae1045ae5",
+      "cds": null,
+      "districtCds": "10625390000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/179afaaa-6473-4063-8880-40b2b44a68e8/WPCA-Handbook-Spanish-2026-2027.pdf",
+      "title": "Spanish - WPC_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:31.016Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "a10ded7f3ace1ca4",
+      "cds": null,
+      "districtCds": "10625390000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/1871bfee-071d-4685-98a4-a38000fd6fb1/WPCA-Handbook-English-2026-2027.pdf",
+      "title": "WPC_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:32.049Z",
+      "kind": "pdf",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "217007b7fe1337e3",
+      "cds": null,
+      "districtCds": "10625390000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3278bafa-f858-4677-9df6-0cc3345bb93c/WPE-Handbook-English-2026-2027.pdf",
+      "title": "West Park Student Handbook- English {2026-2027}.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:32.237Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

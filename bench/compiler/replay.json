@@ -1,0 +1,124 @@
+{
+  "pages": 132,
+  "runs": [
+    {
+      "variant": "A",
+      "differences": [
+        "recess_lost · TK, grade 7–12 · misbehavior, defiance, incomplete_work, serious_harm, medical, other · years 2024–2099: always vs never"
+      ],
+      "differenceCount": 84,
+      "ms": 17010,
+      "msTs": 99,
+      "msZ3": 16911,
+      "checkersAgree": 132,
+      "changed": [
+        {
+          "findingId": "52716546053672:34fe2a02ef00f770:recess-punishment:p14",
+          "older": "clear",
+          "current": "none",
+          "published": "none"
+        }
+      ]
+    },
+    {
+      "variant": "B",
+      "differences": [
+        "recess_changed · TK–12 · misbehavior, defiance, incomplete_work, serious_harm, medical, other · years 2024–2099: sometimes vs never",
+        "lunch_recess_lost · kindergarten–6 · misbehavior, defiance, incomplete_work, serious_harm, medical, other · years 2024–2099: never vs sometimes",
+        "recess_lost · kindergarten–6 · serious_harm · years 2024–2099: always vs sometimes",
+        "recess_lost · TK, grade 7–12 · misbehavior, defiance, incomplete_work, serious_harm, medical, other · years 2024–2099: always vs never"
+      ],
+      "differenceCount": 350,
+      "ms": 22167,
+      "msTs": 147,
+      "msZ3": 22020,
+      "checkersAgree": 132,
+      "changed": [
+        {
+          "findingId": "01611196090039:585d89b6de17b3cc:recess-punishment:p18",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "07616550102376:a6f612d8c5653cd2:recess-punishment:p9",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "09737836005623:f52ace3eafc0e66d:recess-punishment:p20",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "10622400113142:6cf0091b4213f639:recess-punishment:p46",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "30665300134221:4264a51178d36e19:recess-punishment:p24",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "30666216097364:9442062fb51082e7:recess-punishment:p16",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "36678436036552:5632c4151538df8b:recess-punishment:p13",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "36678436067060:0d86f2ff0dccd80b:recess-punishment:p6",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "47704176050876:228486813df79b47:recess-punishment:p33",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "47704176050876:228486813df79b47:recess-punishment:p39",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "47704820118166:d349cf3d3b9d30cc:recess-punishment:p19",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "51714236053318:866335e4950f04e0:recess-punishment:p7",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        },
+        {
+          "findingId": "52716546053672:34fe2a02ef00f770:recess-punishment:p14",
+          "older": "clear",
+          "current": "none",
+          "published": "none"
+        },
+        {
+          "findingId": "56738746107528:f8138268891d4b96:recess-punishment:p10",
+          "older": "possible",
+          "current": "none",
+          "published": "possible"
+        }
+      ]
+    }
+  ]
+}

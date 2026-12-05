@@ -1,0 +1,9 @@
+# California pupil fees — Education Code §§ 49010–49011
+
+- Official texts: [§ 49010](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49010.&lawCode=EDC) and [§ 49011](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49011.&lawCode=EDC)
+- Read status: not re-opened in Chrome on November 29, 2026. The official LegInfo text view returned an access error. The existing project law note `docs/laws/pupil-fees.md` records a prior Chrome reading from November 26; the current page and amendment history still need a fresh official check.
+- Effective date shown in the official history line: January 1, 2013 (Stats. 2012, ch. 776). Section 49010(b) also ties the definition to the state constitutional free-school guarantee and *Hartzell v. Connell* (1984).
+- Applies to pupils in public schools, including charter and alternative schools; no grade restriction is stated.
+- Exact words (23): “A pupil enrolled in a public school shall not be required to pay a pupil fee for participation in an educational activity.”
+- Exceptions / boundaries: voluntary donations and voluntary fundraising are allowed. Section 49011(e) leaves charges otherwise allowed by law untouched, without listing them. Optional purchases are not required fees. A fee-waiver policy does not make an otherwise prohibited pupil fee permissible. Activities include curricular and extracurricular activities, whether elective or compulsory.
+- Wording that could matter: required payment/deposit/purchase for a class, course, lab, uniform, supplies, materials, or extracurricular activity; or withholding activity participation for failure to pay such a fee. Wording not enough: voluntary contributions, optional purchases, child-care services outside the educational day, or a fee whose legal basis and relationship to an educational activity are not identified. Unnamed “all fees” conditions remain manual review.

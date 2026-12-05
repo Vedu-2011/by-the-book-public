@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-60900-2",
+  "code": "edc",
+  "section": "60900.2",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "5162114325a13bd5",
+      "familyId": "CA-school:32669690000000:32669693230083|legislative updates legislative 20updates 20",
+      "title": "Legislative Updates",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "32669693230083"
+      ],
+      "pages": [
+        3
+      ],
+      "quotes": []
+    }
+  ]
+}

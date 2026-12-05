@@ -1,0 +1,36 @@
+{
+  "cds": "21654586024772",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7d8f8377abfa32f8",
+      "cds": "21654586024772",
+      "districtCds": "21654580000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1mu43uMcJRapFSI9rDRLCOQRuvhDOvEh9huoSTO4Krrs/edit",
+      "title": "2025 -2026  Student Family Handbook -- SPANISH",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:05.905Z",
+      "kind": "gdoc",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "2ad99f6d28556184",
+      "cds": "21654586024772",
+      "districtCds": "21654580000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1UqQkQiEcPZr12dhG6F_W30ZafeLGxa4dkWCjA_mqt8Y/edit",
+      "title": "25-26 Student Family Handbook -- ENGLISH",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:08.705Z",
+      "kind": "gdoc",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

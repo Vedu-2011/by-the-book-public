@@ -1,0 +1,22 @@
+{
+  "cds": "19649316022206",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "93886b71a7ce5463",
+      "cds": null,
+      "districtCds": "19649310000000",
+      "scope": "district",
+      "url": "https://www.rosemead.k12.ca.us/our-district/departments/student-support-services-department/annual-notification",
+      "title": "Annual Notification - Rosemead School District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:50.554Z",
+      "kind": "html",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

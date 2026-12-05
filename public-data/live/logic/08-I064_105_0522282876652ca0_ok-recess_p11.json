@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "findingId": "08-I064:105:0522282876652ca0:ok-recess:p11",
+  "findingIds": [
+    "08-I064:105:0522282876652ca0:ok-recess:p11"
+  ],
+  "ruleId": "ok-recess",
+  "cardId": "ok-recess",
+  "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+  "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+  "doc": {
+    "id": "0522282876652ca0",
+    "title": "CES HANDBOOK UPDATED 2026-2027 0nline.doc",
+    "url": "https://docs.google.com/document/d/1UNZXiShfqoqOsZmcxWVzJd1UHfnvrqDC/edit",
+    "fileHash": "876ba92b3e79a2ce1c06c62133cb667c59303570260b3526b1995751d7356b77",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/ok/text/0522282876652ca0.jsonl"
+  },
+  "page": 11,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "8eac03040154"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "6 Corporal punishment 7 No recesses 8 Financial restitution",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "6 Corporal punishment 7 No recesses 8 Financial restitution 9 In-School Detention",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Other appropriate disciplinary action as needed Discipline",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "lunch_recess_lost",
+      "words": "11 Lunch Detention 12 Referral to counselor",
+      "page": 11,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "10 Involvement with local authorities 11 Lunch Detention 12 Referral to counselor",
+      "page": 11,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Other appropriate disciplinary action as needed Discipline",
+      "page": 11,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "6 Corporal punishment 7 No recesses 8 Financial restitution",
+    "lawSays": "70 O.S. § 11-103.9(D) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "No student shall be prohibited from participating in recess as a form of discipline.",
+      "as a form of discipline"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "passages": [
+      {
+        "page": 16,
+        "start": 193,
+        "end": 1093,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00018860000000000003,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "6 Corporal punishment 7 No recesses 8 Financial restitution"
+          ],
+          "force": [
+            "6 Corporal punishment 7 No recesses 8 Financial restitution 9 In-School Detention"
+          ],
+          "reason": [
+            "Other appropriate disciplinary action as needed Discipline"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "lunch_recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "11 Lunch Detention 12 Referral to counselor"
+          ],
+          "force": [
+            "10 Involvement with local authorities 11 Lunch Detention 12 Referral to counselor"
+          ],
+          "reason": [
+            "Other appropriate disciplinary action as needed Discipline"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "121d3bb8954bd05a0d3d3a2be239f397ccf4254441540741466f11dff414c114",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "1d80463466c2c308",
+  "defenderPromptHash": "157dc17f04e609c0",
+  "checkedAt": "2026-12-03T05:52:12.162Z"
+}

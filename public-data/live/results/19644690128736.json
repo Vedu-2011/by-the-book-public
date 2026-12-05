@@ -1,0 +1,50 @@
+{
+  "cds": "19644690128736",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "72388937747bbe88",
+      "cds": "19644690128736",
+      "districtCds": "19644690000000",
+      "scope": "school",
+      "url": "https://ofyoflschools.org/wp-content/uploads/2026/10/2026.27_OFL-BP_HBK_Final_es.pdf",
+      "title": "OFL-BP Handbook 23-24.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:17.599Z",
+      "kind": "pdf",
+      "pages": 200,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "4832da9a3403567d",
+      "cds": "19644690128736",
+      "districtCds": "19644690000000",
+      "scope": "school",
+      "url": "https://ofyoflschools.org/wp-content/uploads/2026/10/2026.27_OFL-BP_HBK_Final-compressed.pdf",
+      "title": "English Handbook (PDF) (opens in a new tab)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:17.827Z",
+      "kind": "pdf",
+      "pages": 200,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fd9bf10e7b7cf64b",
+      "cds": "19644690128736",
+      "districtCds": "19644690000000",
+      "scope": "school",
+      "url": "https://ofyoflschools.org/wp-content/uploads/2026/10/2026.27_OFL-C_HBK_Final_es.pdf",
+      "title": "OFL-CAPO Handbook 23-24.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:19.582Z",
+      "kind": "pdf",
+      "pages": 199,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "30664646109474",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "13733465a8b8d227",
+      "cds": "30664646109474",
+      "districtCds": "30664640000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1P8Cw5RBfzUNEHcMybIi76X0SbJeS0_I-s3nChKC_Ajk/edit",
+      "title": "Proc.Hand_parent.updated.1.3.20",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:41.573Z",
+      "kind": "gdoc",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

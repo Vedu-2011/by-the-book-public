@@ -1,0 +1,47 @@
+{
+  "citationId": "ca-edc-51747-sub-c7",
+  "code": "edc",
+  "section": "51747",
+  "status": "in_force",
+  "changeDate": "2024-06-29",
+  "handbooks": [
+    {
+      "handbookId": "1932ce14676b5b59",
+      "familyId": "CA-school:27738250000000:27738256026447|selpa procedural revised may published edit",
+      "title": "SELPA Procedural Handbook, Revised May 2026 (Published).docx",
+      "schoolYear": null,
+      "schoolCds": [
+        "27738256026447"
+      ],
+      "pages": [
+        344
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7cd5e1753ea9673e",
+      "familyId": "CA-district:39754990000000:|general-handbook:tracy charter tracycharterstudent",
+      "title": "2026-27 Tracy Charter School Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a8dad8b5d43b4c66",
+      "familyId": "CA-school:37684520000000:37684520124917,37684523730942|general-handbook:glc 26 27glcstudent",
+      "title": "2026-2027 GLC Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520124917",
+        "37684523730942"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    }
+  ]
+}

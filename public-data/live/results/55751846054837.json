@@ -1,0 +1,36 @@
+{
+  "cds": "55751846054837",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0876a57029f381a3",
+      "cds": null,
+      "districtCds": "55751840000000",
+      "scope": "district",
+      "url": "https://www.bofg.org/wp-content/uploads/Tenaya-Elementary-School-Parent-Student-Handbook-26-27-1.pdf",
+      "title": "Tenaya-Elementary-School-Parent-Student-Handbook-26-27-1.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:10.694Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "16c592d7f7ed808f",
+      "cds": null,
+      "districtCds": "55751840000000",
+      "scope": "district",
+      "url": "https://www.bofg.org/wp-content/uploads/ANTP_2026.pdf",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:10.819Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

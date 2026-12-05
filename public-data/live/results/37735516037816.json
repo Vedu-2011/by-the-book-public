@@ -1,0 +1,22 @@
+{
+  "cds": "37735516037816",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5da898091dec06a0",
+      "cds": "37735516037816",
+      "districtCds": "37735510000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/18_l-1kcOJWv9uTj7QPf5skaBegUcyiuO0s5bk38Jyek/edit",
+      "title": "VMS Student Handbook 26/27",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:45.560Z",
+      "kind": "gdoc",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

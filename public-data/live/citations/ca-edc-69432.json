@@ -1,0 +1,43 @@
+{
+  "citationId": "ca-edc-69432",
+  "code": "edc",
+  "section": "69432",
+  "status": "in_force",
+  "changeDate": "2026-07-13",
+  "handbooks": [
+    {
+      "handbookId": "503a7f02001d9175",
+      "familyId": "CA-school:19734450000000:19734456014369|hlpusdhandbook hlpusdhandbook",
+      "title": "HLPUSDHandbook2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19734456014369"
+      ],
+      "pages": [
+        17,
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "48029e95835b49c7",
+      "familyId": "CA-school:19734450000000:19734450122465+school:19734450000000:19734451933316+school:19734450000000:19734456014138+school:19734450000000:19734456014203+school:19734450000000:19734456014278+school:19734450000000:19734456014302+school:19734450000000:19734456022396|hlpusd handbook english hlpusd handbook english",
+      "title": "HLPUSD_Handbook_English_2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19734450122465",
+        "19734451933316",
+        "19734456014138",
+        "19734456014203",
+        "19734456014278",
+        "19734456014302",
+        "19734456022396"
+      ],
+      "pages": [
+        17,
+        18
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "480720620022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "13d883836cccee57",
+      "cds": null,
+      "districtCds": "48072062002",
+      "scope": "district",
+      "url": "https://www.pv62.com/uploads/3/8/5/3/38533755/student_handbook_2026-2027_-_google_docs.pdf",
+      "title": "Student Handbook 2026-2027 - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:36.874Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

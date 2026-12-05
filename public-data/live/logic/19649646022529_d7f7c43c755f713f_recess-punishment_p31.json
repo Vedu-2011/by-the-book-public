@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "findingId": "19649646022529:d7f7c43c755f713f:recess-punishment:p31",
+  "findingIds": [
+    "19649646022529:d7f7c43c755f713f:recess-punishment:p31"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "d7f7c43c755f713f",
+    "title": "Valentine Student Handbook",
+    "url": "https://docs.google.com/document/d/1Z0_vRz1fCU18qr5HNum85cu5u7W4QUs7qOmFaCyrC6s/edit",
+    "fileHash": "22f2da5b2d20449d9b711529ef0051984543e62b8c4911ec921b62a8eb8922c0",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/d7f7c43c755f713f.jsonl"
+  },
+  "page": 31,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "9af683eba3d2"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Playground infractions could result in an immediate \"time out\" or referral to the recess \"time out",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Playground infractions could result in an immediate \"time out\" or referral to the recess \"time out",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Consequences for misbehavior may include the following",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Playground infractions could result in an immediate \"time out\" or referral to the recess \"time out",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "passages": [
+      {
+        "page": 32,
+        "start": 1406,
+        "end": 2306,
+        "why": "except"
+      },
+      {
+        "page": 26,
+        "start": 0,
+        "end": 704,
+        "why": "grade heading"
+      },
+      {
+        "page": 38,
+        "start": 2162,
+        "end": 3062,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00029,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Playground infractions could result in an immediate \"time out\" or referral to the recess \"time out"
+          ],
+          "force": [
+            "Playground infractions could result in an immediate \"time out\" or referral to the recess \"time out"
+          ],
+          "reason": [
+            "Consequences for misbehavior may include the following"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "c7aded2a0ef32aa4630bca956cbbecf7fd91d64510b34cfb5bfeecb42ca54856",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 16,
+    "conflictCases": 16
+  },
+  "checkerOutputHash": "e6d28d8538d15ca4fa3891d305717eb9942eafa6b4c3369a3441f3635866f8e5",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:24.184Z"
+}

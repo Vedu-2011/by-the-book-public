@@ -1,0 +1,36 @@
+{
+  "cds": "34674470132399",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c89adbe431e06446",
+      "cds": "34674470132399",
+      "districtCds": "34674470000000",
+      "scope": "school",
+      "url": "https://goldenvalleycharter.org/files/galleries/ParentHandbook_2025_2026.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:17:56.454Z",
+      "kind": "pdf",
+      "pages": 129,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6f972257494674dd",
+      "cds": "34674470132399",
+      "districtCds": "34674470000000",
+      "scope": "school",
+      "url": "https://goldenvalleycharter.org/files/galleries/Student_Parent_Handbook_2026_02_11.pdf",
+      "title": "Student & Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:17:57.664Z",
+      "kind": "pdf",
+      "pages": 142,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

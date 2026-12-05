@@ -1,0 +1,22 @@
+{
+  "cds": "10625470135103",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "313c81e3b8825caa",
+      "cds": "10625470135103",
+      "districtCds": "10625470000000",
+      "scope": "school",
+      "url": "https://cdn.shopify.com/s/files/1/0555/2075/5775/files/Parent_Student_Handbook_2026-2027-_YV_-_8.04.2026.pdf?v=1786040380",
+      "title": "Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:48.484Z",
+      "kind": "pdf",
+      "pages": 84,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

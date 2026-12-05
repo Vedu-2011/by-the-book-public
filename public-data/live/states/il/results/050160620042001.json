@@ -1,0 +1,50 @@
+{
+  "cds": "050160620042001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0637305cd1ddbba1",
+      "cds": null,
+      "districtCds": "05016062004",
+      "scope": "district",
+      "url": "https://chippewa.d62.org/school-story/code-of-conduct",
+      "title": "Code of Conduct - Chippewa Middle School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:48.625Z",
+      "kind": "html",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b70695f83e9aa0a8",
+      "cds": null,
+      "districtCds": "05016062004",
+      "scope": "district",
+      "url": "https://iroquois.d62.org/school-story/code-of-conduct",
+      "title": "Code of Conduct - Iroquois Community School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:48.688Z",
+      "kind": "html",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9241b5647a05eba6",
+      "cds": null,
+      "districtCds": "05016062004",
+      "scope": "district",
+      "url": "https://www.d62.org/our-story/student-handbook/student-handbook",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:48.722Z",
+      "kind": "html",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "01611196090013",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "21969e587c374025",
+      "cds": "01611196090013",
+      "districtCds": "01611190000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/15J0GQH-8jMMS7ZmgaAiHRLUz7qEWhArmxlwAc2WTK8k/edit",
+      "title": "Edison Family Student Handbook 2023-24",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-25T21:35:01.253Z",
+      "kind": "gdoc",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e3da1776cad0bd47",
+      "cds": "01611196090013",
+      "districtCds": "01611190000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1FHFfrdNpkkT68JWQH_bfP-rx8Eujf0JcreX_V2VVdZA/edit",
+      "title": "Edison Family Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:01.291Z",
+      "kind": "gdoc",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

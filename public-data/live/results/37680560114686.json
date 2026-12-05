@@ -1,0 +1,22 @@
+{
+  "cds": "37680560114686",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dfbcf498bb02d51d",
+      "cds": null,
+      "districtCds": "37680560000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1rlpVB6tl9RRtGje8DZLCNUdSqkGGDxfN/edit",
+      "title": "Parent Handbook DMUSD .docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:24.013Z",
+      "kind": "gdoc",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

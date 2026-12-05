@@ -1,0 +1,49 @@
+{
+  "id": "ca:467f7a58dbf1bb4d:defiance-suspension:p34:61bbdfa87c",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "467f7a58dbf1bb4d",
+  "sourceUrl": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+  "page": 34,
+  "quote": "The student will be suspended from school for defiance (may be off or on-campus suspension) for one day",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "54722986054779:467f7a58dbf1bb4d:defiance-suspension:p34"
+  ],
+  "cds": [
+    "54722986054779"
+  ],
+  "linkUsed": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+  "otherLink": false,
+  "copiesSaved": 2,
+  "copies": [
+    {
+      "date": "2026-07-16",
+      "timestamp": "20260716171804",
+      "archiveUrl": "https://web.archive.org/web/20260716171804/https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law"
+      ],
+      "mark": "could not read",
+      "note": "Invalid PDF structure. (5242880 bytes saved; the Archive's copy may be cut off)"
+    },
+    {
+      "date": "2026-09-29",
+      "timestamp": "20260929100527",
+      "archiveUrl": "https://web.archive.org/web/20260929100527/https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+      "picks": [
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-09-29",
+  "lastSeen": "2026-09-29",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

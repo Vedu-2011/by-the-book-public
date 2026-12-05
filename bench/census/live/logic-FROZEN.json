@@ -1,0 +1,46 @@
+{
+  "frozenAt": "2026-11-29T20:00:34.563Z",
+  "model": "claude-haiku-5-5",
+  "v2Commit": "c1bef1a86",
+  "rules": {
+    "ca-recess": {
+      "factPrompt": "aa17f588913e10df",
+      "defenderPrompt": "8938e5d0c5b1a641",
+      "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+      "ruleHash": "bd98eed4ab56b645"
+    },
+    "ca-defiance": {
+      "factPrompt": "9696bcd7807b9ec1",
+      "defenderPrompt": "ee2292880acd366b",
+      "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+      "ruleHash": "3a50ed376c70406f"
+    },
+    "il-recess": {
+      "factPrompt": "02512e9553ecc243",
+      "defenderPrompt": "81eadb1f31e044dd",
+      "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+      "ruleHash": "2e2ca321daa88364"
+    },
+    "mn-recess": {
+      "factPrompt": "0fc5bdec48bc8581",
+      "defenderPrompt": "0a03db7a6c8465cc",
+      "lawHash": "9bfffc45ce054755e481dd293c5392e9b435c15812c60ca99cfd2496790eeda5",
+      "ruleHash": "19398dde980a3b63"
+    }
+  },
+  "code": {
+    "engine/reader/facts.ts": "a839a2ce747e3f2e",
+    "engine/logic/check.ts": "f5d82e947e859b06",
+    "engine/logic/facts.ts": "1d19180d5926fe61",
+    "engine/logic/defender.ts": "dbab495cacd12032",
+    "engine/logic/v2.ts": "604a064eceb6bae4",
+    "engine/logic/z3check.ts": "cfd7e9c6e778706c",
+    "engine/logic/rule.ts": "a3d279424cfa52bc",
+    "engine/logic/vocab.ts": "d942b9fe88bdc8c2",
+    "engine/decide/logic.ts": "5a5c7f108be41bd1",
+    "scripts/logic.ts": "ee598ed38dae6a04",
+    "scripts/logic-census.ts": "40fa58a454d5b987",
+    "scripts/logic-data.ts": "073366037493e435"
+  },
+  "censusSet": "369a52170b2de614"
+}

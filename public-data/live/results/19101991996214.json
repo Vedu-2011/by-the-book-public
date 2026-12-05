@@ -1,0 +1,36 @@
+{
+  "cds": "19101991996214",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e1c6c0d103089dd3",
+      "cds": null,
+      "districtCds": "19101990000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1_qDYbmr3MujMWMuGfNwuL3oi0bH5qiK1/edit",
+      "title": "2026-2027 Annual Notifications Final 5.1.26.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:39.928Z",
+      "kind": "gdoc",
+      "pages": 193,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4e4da1c6002e6f1b",
+      "cds": null,
+      "districtCds": "19101990000000",
+      "scope": "district",
+      "url": "https://www.lacoe.edu/content/dam/lacoeedu/documents/generalcounsel/immigrant-relations/immigration-relations/supporting-schools---newcomers/Unaccompanied%20Minor%20Sponsor-Handbook.pdf",
+      "title": "Unaccompanied Minor Sponsor-Handbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:40.861Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

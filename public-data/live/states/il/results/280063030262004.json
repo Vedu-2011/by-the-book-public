@@ -1,0 +1,36 @@
+{
+  "cds": "280063030262004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "efaedfaabbfc654b",
+      "cds": "280063030262004",
+      "districtCds": "28006303026",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ItWqjGPY4BDJ5GfDFJuWNY0T14v5ktzwbMbRA6ErAok/edit",
+      "title": "26-27 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:53.587Z",
+      "kind": "gdoc",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b8d367051a27b997",
+      "cds": "280063030262004",
+      "districtCds": "28006303026",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1sMPFONRVgf3hwxBJu2JapVZiTB6V12GsvNiE2J4yqn0/edit",
+      "title": "*25-26 Student Handbook - WEBSITE",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:54.349Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

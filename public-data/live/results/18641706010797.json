@@ -1,0 +1,22 @@
+{
+  "cds": "18641706010797",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f8381869997ab0d1",
+      "cds": null,
+      "districtCds": "18641700000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/2b39aa29-f104-4f19-a441-e138f0fc418d/Richmond%20School%2025-26%20handbook.pdf",
+      "title": "Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:23:24.584Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

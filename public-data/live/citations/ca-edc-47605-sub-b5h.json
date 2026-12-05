@@ -1,0 +1,63 @@
+{
+  "citationId": "ca-edc-47605-sub-b5h",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "63fed80496b7de12",
+      "familyId": "CA-school:37684520000000:37684520124917,37684523730942|general-handbook:gppa bod approved 26 27gppastudent",
+      "title": "26/27 GPPA Handbook BOD approved 5/11/26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520124917",
+        "37684523730942"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a8ff1cc7712a4623",
+      "familyId": "CA-school:10767780000000:10767781030774|general-handbook:carter carter woodson student handbook final",
+      "title": "Carter G",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10767781030774"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ede7fa9e26af30da",
+      "familyId": "CA-school:37684520000000:37684520124917,37684523730942|general-handbook:gpa bod approved 26 27gpastudent",
+      "title": "26/27 GPA Handbook BOD approved 5/11/26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520124917",
+        "37684523730942"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f086b6d4bdb43bc5",
+      "familyId": "CA-school:10767780000000:10767781030774|general-handbook:dubois dubois student handbook",
+      "title": "W.E.B DuBois",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10767781030774"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    }
+  ]
+}

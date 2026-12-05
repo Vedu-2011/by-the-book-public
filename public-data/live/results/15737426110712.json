@@ -1,0 +1,22 @@
+{
+  "cds": "15737426110712",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1203e1108fa76139",
+      "cds": "15737426110712",
+      "districtCds": "15737420000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1y3y-IKKgAq5i_ZFuAYZsZ1F7-lhUfREtqKYDFAdtJz4/edit",
+      "title": "Gateway Parent/Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:25:47.281Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "37680236038004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b545f1bdc14c057c",
+      "cds": "37680236038004",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1753132994/cvesdorg/lzjqgtbxj82zidbje37y/ParentHandbook25-26.pdf",
+      "title": "Chula Vista Elementary School District",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:59.152Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4b7dd962bd1f45ad",
+      "cds": "37680236038004",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1753133158/cvesdorg/utknhubad4ljd5pzvbkm/Parenthandbook25-26Spanish.pdf",
+      "title": "Distrito Escolar Primario de Chula Vista",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:59.181Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,32 @@
+{
+  "citationId": "ca-edc-233-5",
+  "code": "edc",
+  "section": "233.5",
+  "status": "in_force",
+  "changeDate": "1999-01-01",
+  "handbooks": [
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        10,
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "528939ca23152264",
+      "familyId": "CA-district:04733790000000:|general-handbook:revised 20revised 20parent 20handbook 26 20",
+      "title": "Final Revised 11-12-2026 Parent Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    }
+  ]
+}

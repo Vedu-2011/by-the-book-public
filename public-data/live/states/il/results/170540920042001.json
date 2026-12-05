@@ -1,0 +1,52 @@
+{
+  "cds": "170540920042001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "170540920042001:38186d725f89c5ff:il-recess:p44",
+      "cds": "170540920042001",
+      "docId": "38186d725f89c5ff",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "2nd Mistake - Potential of loss of “free time” minutes. Students will receive all required “free play” minutes required daily.",
+      "page": 44,
+      "sourceUrl": "https://www.wlb92.org/UserFiles/Servers/Server_24501338/File/HANDBOOK%202026-2027.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:41.903Z",
+      "lastSeen": "2026-11-29T09:00:41.903Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "38186d725f89c5ff:il-recess:44:2nd Mistake - Potential of loss "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "38186d725f89c5ff",
+      "cds": null,
+      "districtCds": "17054092004",
+      "scope": "district",
+      "url": "https://www.wlb92.org/UserFiles/Servers/Server_24501338/File/HANDBOOK%202026-2027.pdf",
+      "title": "HANDBOOK 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:51.867Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

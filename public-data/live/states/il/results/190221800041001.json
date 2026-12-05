@@ -1,0 +1,22 @@
+{
+  "cds": "190221800041001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4e13f10804c91eff",
+      "cds": null,
+      "districtCds": "19022180004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1kHlyz8azHZCI4HJgjL7ocmxgphV-fnrSIMad8AcRWfk/edit",
+      "title": "2026-2027 Student Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:14.628Z",
+      "kind": "gdoc",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

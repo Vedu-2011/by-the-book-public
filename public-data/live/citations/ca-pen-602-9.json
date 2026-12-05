@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-pen-602-9",
+  "code": "pen",
+  "section": "602.9",
+  "status": "in_force",
+  "changeDate": "2011-01-01",
+  "handbooks": [
+    {
+      "handbookId": "db76ff625cb8fa79",
+      "familyId": "CA-school:08618200000000:08618206005425|general-handbook:mountain edit",
+      "title": "Mountain Student Handbook 20-21",
+      "schoolYear": "2020-21",
+      "schoolCds": [
+        "08618206005425"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    }
+  ]
+}

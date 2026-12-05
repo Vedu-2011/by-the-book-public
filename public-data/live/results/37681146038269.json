@@ -1,0 +1,50 @@
+{
+  "cds": "37681146038269",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d4d749589af12559",
+      "cds": "37681146038269",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://www.fuesd.org/wp-content/uploads/2020/01/FUESD-Evaluation-Handbook.pdf",
+      "title": "Evaluation Hand Book",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:16:03.005Z",
+      "kind": "pdf",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b7036ed98b350b67",
+      "cds": "37681146038269",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://lap.fuesd.org/wp-content/uploads/2026/08/26-27-LAP-Student_Parent-Handbook-.docx.pdf",
+      "title": "26-27 LAP Student/Parent Handbook .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:03.211Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "016794d83280273f",
+      "cds": "37681146038269",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://lap.fuesd.org/wp-content/uploads/2026/08/26-27-Spanish-LAP-Handbook-.docx.pdf",
+      "title": "26-27 (Spanish) LAP Handbook .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:03.239Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

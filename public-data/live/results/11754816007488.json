@@ -1,0 +1,22 @@
+{
+  "cds": "11754816007488",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c69a9dacacc5f4ad",
+      "cds": null,
+      "districtCds": "11754810000000",
+      "scope": "district",
+      "url": "https://www.orlandusd.net/documents/ZZZ_Documents%20prior%20to%207-1-2020/Complete%20Section%20504%20Handbook.pdf",
+      "title": "Section 504 Plan",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:21:58.816Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "510840110262001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e4cdc32332865057",
+      "cds": null,
+      "districtCds": "51084011026",
+      "scope": "district",
+      "url": "https://www.pawneeschools.com/vimages/shared/vnews/stories/641c941213d7a/2026-27%20Pawnee%20District%20Student%20Handbook.docx.pdf",
+      "title": "2026-27 Pawnee District Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:27.760Z",
+      "kind": "pdf",
+      "pages": 55,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "430392e4c8552f95",
+      "cds": null,
+      "districtCds": "51084011026",
+      "scope": "district",
+      "url": "https://www.pawneeschools.com/vimages/shared/vnews/stories/6a553d161483d/2026-2027%20Extra-Curricular%20Handbook.pdf",
+      "title": "2026-2027 Extra-Curricular Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:28.155Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,79 @@
+{
+  "cds": "240470900042001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "240470900042001:0245fd6453bffed2:il-recess:p17",
+      "cds": "240470900042001",
+      "docId": "0245fd6453bffed2",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "a teacher may find it necessary to have a student stay in from recess, PE, or music to complete the assigned work if not turned in",
+      "page": 17,
+      "sourceUrl": "https://lisbon.k12.il.us/wp-content/uploads/2025/09/student-parent-handbook-2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:38.446Z",
+      "lastSeen": "2026-11-29T09:00:38.446Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0245fd6453bffed2:il-recess:17:a teacher may find it necessary "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "240470900042001:0245fd6453bffed2:il-recess:p18",
+      "cds": "240470900042001",
+      "docId": "0245fd6453bffed2",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Students may be required to stay in at noon or other recess time to",
+      "page": 18,
+      "sourceUrl": "https://lisbon.k12.il.us/wp-content/uploads/2025/09/student-parent-handbook-2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:38.449Z",
+      "lastSeen": "2026-11-29T09:00:38.449Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0245fd6453bffed2:il-recess:18:Students may be required to stay"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "0245fd6453bffed2",
+      "cds": null,
+      "districtCds": "24047090004",
+      "scope": "district",
+      "url": "https://lisbon.k12.il.us/wp-content/uploads/2025/09/student-parent-handbook-2025-2026.pdf",
+      "title": "Parent-Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:26.689Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

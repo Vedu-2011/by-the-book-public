@@ -1,0 +1,36 @@
+{
+  "cds": "08570101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1712fb6ffbe894cc",
+      "cds": null,
+      "districtCds": "08570100000000",
+      "scope": "district",
+      "url": "https://rst6-livesite.rschooltoday.com/sites/lewalt.k12.mn.us/files/files/Private_User/cmaschka/2026_2027%20HS%20Student%20Handbook%20(1).pdf",
+      "title": "RESPECT",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:16.618Z",
+      "kind": "pdf",
+      "pages": 53,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a35b2a7c985cb7aa",
+      "cds": null,
+      "districtCds": "08570100000000",
+      "scope": "district",
+      "url": "https://rst6-livesite.rschooltoday.com/sites/lewalt.k12.mn.us/files/files/Private_User/cmaschka/26-27%20PK-5%20Elementary%20Parent%20-%20Student%20Handbook%20(1).pdf",
+      "title": "Table of Contents",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:16.685Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

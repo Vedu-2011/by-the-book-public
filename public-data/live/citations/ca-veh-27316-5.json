@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-veh-27316-5",
+  "code": "veh",
+  "section": "27316.5",
+  "status": "in_force",
+  "changeDate": "2018-01-01",
+  "handbooks": [
+    {
+      "handbookId": "7cf72caeefec6aa1",
+      "familyId": "CA-district:37683610000000:|general-handbook:handbook website version 20parent 20handbook",
+      "title": "Parent Handbook_Website Version",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        63
+      ],
+      "quotes": []
+    }
+  ]
+}

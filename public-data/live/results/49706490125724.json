@@ -1,0 +1,36 @@
+{
+  "cds": "49706490125724",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "92ff7830f51a6336",
+      "cds": null,
+      "districtCds": "49706490000000",
+      "scope": "district",
+      "url": "https://img1.wsimg.com/blobby/go/83f84bf2-db30-4e93-85c7-376e6fb3db9d/downloads/777f5e5f-a943-4a64-8ffc-3bacccf3bd8d/2026-2027%20Parent%20handbook%20(English)%20v2.pdf?ver=1794867472776",
+      "title": "2026-2027 Parent handbook ENG.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:18.316Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ac702c4831c3cf0e",
+      "cds": null,
+      "districtCds": "49706490000000",
+      "scope": "district",
+      "url": "https://img1.wsimg.com/blobby/go/83f84bf2-db30-4e93-85c7-376e6fb3db9d/downloads/7c0f41fe-987c-4630-9be9-4e24e67239aa/2026-2027%20Parent%20handbook%20(Spanish)%20v2.pdf?ver=1794867472776",
+      "title": "2026-2027 Parent handbook SPAN .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:18.329Z",
+      "kind": "pdf",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

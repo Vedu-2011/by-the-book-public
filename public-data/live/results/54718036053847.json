@@ -1,0 +1,22 @@
+{
+  "cds": "54718036053847",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "48b62147e1cce117",
+      "cds": null,
+      "districtCds": "54718030000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785264092/alpaughusdorg/xxqcjvz8jukvgafkb6fl/StudentParentHandbook2026-27.pdf",
+      "title": "StudentParentHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:46.998Z",
+      "kind": "pdf",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

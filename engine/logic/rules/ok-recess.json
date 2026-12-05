@@ -1,0 +1,176 @@
+{
+  "id": "ok-recess",
+  "cardId": "ok-recess",
+  "title": "Oklahoma: no student kept from recess as a form of discipline (full-day kindergarten to grade 5, no exception)",
+  "state": "OK",
+  "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+  "lawCite": "70 O.S. § 11-103.9(D)",
+  "topic": "recess being taken away, shortened, delayed or changed as a consequence (or detention or make-up work during recess)",
+  "covered": {
+    "grades": [
+      0,
+      5
+    ],
+    "years": [
+      2026,
+      2099
+    ],
+    "unknownYears": [
+      2025,
+      2027
+    ],
+    "words": [
+      "public elementary schools provide to students in full-day kindergarten and grades one through five"
+    ],
+    "datesFrom": [
+      {
+        "file": "engine/logic/laws/ok-70-11-103-9.md",
+        "words": "SECTION 2. This act shall become effective July 1, 2026."
+      }
+    ]
+  },
+  "reasonMeans": {
+    "misbehavior": [
+      "misbehavior",
+      "defiance",
+      "safety_threat",
+      "serious_harm"
+    ],
+    "defiance": [
+      "defiance"
+    ],
+    "incomplete_work": [
+      "incomplete_work"
+    ],
+    "safety_threat": [
+      "safety_threat"
+    ],
+    "serious_harm": [
+      "serious_harm"
+    ],
+    "medical": [
+      "medical"
+    ],
+    "other": [
+      "other"
+    ]
+  },
+  "conditionMeans": {
+    "safety_threat_only": {
+      "behavior": [
+        "safety_threat"
+      ]
+    },
+    "serious_harm_only": {
+      "behavior": [
+        "serious_harm"
+      ]
+    },
+    "parent_consent": {
+      "consent": true
+    },
+    "iep_team": {
+      "specialEd": true,
+      "iep": true
+    },
+    "student_choice": {
+      "choice": true
+    },
+    "as_law_allows": {
+      "meaning": "lawWordsKeepIt"
+    },
+    "other": {}
+  },
+  "forbids": [
+    {
+      "id": "D",
+      "action": "recess_lost",
+      "behaviors": [
+        "misbehavior",
+        "defiance",
+        "incomplete_work",
+        "safety_threat",
+        "serious_harm",
+        "other"
+      ],
+      "unless": [
+        {
+          "id": "notDiscipline",
+          "when": [
+            {
+              "choice": true
+            },
+            {
+              "behavior": [
+                "other"
+              ],
+              "meaning": "otherIsNotDiscipline"
+            }
+          ],
+          "words": "as a form of discipline"
+        }
+      ],
+      "words": "No student shall be prohibited from participating in recess as a form of discipline."
+    }
+  ],
+  "meanings": [
+    {
+      "id": "changedIsDenial",
+      "question": "whether recess in a changed or supervised form, not chosen by the student, still keeps the student from participating in recess",
+      "words": "Recess shall consist of supervised, unstructured time for play.",
+      "action": {
+        "from": "recess_changed",
+        "as": "recess_lost",
+        "notWhen": {
+          "choice": true
+        }
+      }
+    },
+    {
+      "id": "lunchIsRecess",
+      "question": "whether the lunch or noon break named here is one of the recess periods",
+      "words": "forty (40) minutes of recess per school day, which may be divided into two recess periods",
+      "action": {
+        "from": "lunch_recess_lost",
+        "as": "recess_lost"
+      }
+    },
+    {
+      "id": "otherIsNotDiscipline",
+      "question": "whether a consequence the handbook gives for a reason it does not call misbehavior (weather, a schedule, a student's request) is a form of discipline",
+      "words": "as a form of discipline"
+    },
+    {
+      "id": "lawWordsKeepIt",
+      "question": "whether the handbook's own words \"as the law allows\" (or \"in accordance with state law\") still leave this consequence in place",
+      "words": "No student shall be prohibited from participating in recess as a form of discipline."
+    }
+  ],
+  "restates": {
+    "forces": [
+      "forbidden",
+      "defines_only"
+    ],
+    "words": [
+      "No student shall be prohibited from participating in recess"
+    ]
+  },
+  "notEncoded": [
+    {
+      "words": "forty (40) minutes of recess per school day",
+      "why": "The daily recess length is a separate duty; a handbook schedule is not checked here."
+    },
+    {
+      "words": "full-day kindergarten",
+      "why": "The fact reader has no slot for full-day versus half-day kindergarten, so kindergarten (grade 0) counts as covered; a rule naming only half-day kindergarten would be read too widely."
+    },
+    {
+      "words": "as a form of discipline",
+      "why": "Encoded three ways: behavior 'medical' is left out of the clause (staying in for an injury or illness is not discipline); a recess the student chooses to skip is not discipline (the clause's exception); and a reason the handbook gives only as 'other' is an open question (meaning otherIsNotDiscipline), tried both ways. The sentence has no exception for safety."
+    },
+    {
+      "words": "SECTION 3. It being immediately necessary for the preservation of the public peace, health, or safety, an emergency is hereby declared to exist",
+      "why": "The emergency clause and section 2 both make 2026-27 the first school year covered (approved April 22, 2026; effective July 1, 2026), so the rule starts at 2026."
+    }
+  ]
+}

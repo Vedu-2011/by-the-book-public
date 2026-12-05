@@ -1,0 +1,36 @@
+{
+  "cds": "15751686009476",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "34cd8ecc3917ba24",
+      "cds": "15751686009476",
+      "districtCds": "15751680000000",
+      "scope": "school",
+      "url": "https://wsos-cdn.s3.us-west-2.amazonaws.com/uploads/sites/60/Student-Handbook.pdf",
+      "title": "FRAZIER PARK",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:15:41.369Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d7805b936a44dbcf",
+      "cds": null,
+      "districtCds": "15751680000000",
+      "scope": "district",
+      "url": "https://www.el-tejon.k12.ca.us/wp-content/uploads/sites/55/2026/08/Annual-Notice-to-Parent-Guardians.pdf",
+      "title": "Annual Notice to Parents/Guardians",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:41.437Z",
+      "kind": "pdf",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

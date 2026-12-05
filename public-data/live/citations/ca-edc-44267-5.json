@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-edc-44267-5",
+  "code": "edc",
+  "section": "44267.5",
+  "status": "in_force",
+  "changeDate": "2022-01-01",
+  "handbooks": [
+    {
+      "handbookId": "6f972257494674dd",
+      "familyId": "CA-school:34674470000000:34674470114983,34674470132399|general-handbook:student parent handbook 02 11",
+      "title": "Student & Parent Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "34674470114983",
+        "34674470132399"
+      ],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    }
+  ]
+}

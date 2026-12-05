@@ -1,0 +1,11 @@
+{
+  "frozenOn": "2026-11-28",
+  "round": 2,
+  "note": "Round 2 (prompts/baseline-2-claude.md). Frozen before any round-2 paid call; never re-worded after a score is seen. Round 1's prompts.json is unchanged. handbookWithLaw = round 1's frozen 'handbook' question with the same law block as round 1's passageWithLaw put in front ({law} = the rule card's law.cite ('California Education Code § 49056'); {lawText} = bench/baseline/laws/recess-punishment.txt).",
+  "model": "claude-haiku-5-5",
+  "maxOutputTokens": {
+    "handbook": 8000
+  },
+  "capUsd": 0.8,
+  "handbookWithLaw": "LAW ({law}), exact text:\n{lawText}\n\nSCHOOL HANDBOOK, page by page:\n{handbook}\n\nFind any sentence that conflicts with California Education Code section 49056. Give the exact quote and the page number.\n\nReply with one line per sentence, in exactly this form:\nPAGE: the page number | QUOTE: the exact sentence\nIf there is none, reply NONE."
+}

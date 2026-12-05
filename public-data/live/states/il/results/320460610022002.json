@@ -1,0 +1,36 @@
+{
+  "cds": "320460610022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2c5217e14f3bb514",
+      "cds": null,
+      "districtCds": "32046061002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1737517130/bradleyschoolscom/gy1rp7nmsokbykehqxl4/BSD61DeviceHandbook.pdf",
+      "title": "BSD61DeviceHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:04.795Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e3e20c069b32eee4",
+      "cds": null,
+      "districtCds": "32046061002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1724424078/bradleyschoolscom/samiasezce1ghflsn0ki/2024-25BradleySchoolDistrictStudentHandbook.pdf",
+      "title": "083491_8144",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:49:04.049Z",
+      "kind": "pdf",
+      "pages": 144,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "36678506114938",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "905645a6fc3c094e",
+      "cds": null,
+      "districtCds": "36678500000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1769102625/rialtok12caus/umqv3aqgd84vwzzebj6e/FamilyInformationHandbook-2024-Spanish.pdf",
+      "title": "FamilyInformationHandbook-2024-Spanish.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:20.563Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "ce8d31dbf2aceffb",
+      "cds": "36678506114938",
+      "districtCds": "36678500000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1775067196/rialtok12caus/wid581zexfw3pirdwpgg/25-26Tier1CurtisElementaryLiteracyAcademyPBISParentHandbook.pdf",
+      "title": "25-26 Tier 1 Curtis Elementary Literacy Academy PBIS Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:23:21.974Z",
+      "kind": "pdf",
+      "pages": 53,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

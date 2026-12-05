@@ -1,0 +1,50 @@
+{
+  "cds": "19648570125377",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "94a3eb3b8eaa9fda",
+      "cds": "19648570125377",
+      "districtCds": "19648570000000",
+      "scope": "school",
+      "url": "https://www.tpaa.org/wp-content/uploads/2026/09/26-27-TPAA-Student-Handbook.pdf",
+      "title": "TPAA Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:07.274Z",
+      "kind": "pdf",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "905e0f2dedf5596a",
+      "cds": "19648570125377",
+      "districtCds": "19648570000000",
+      "scope": "school",
+      "url": "https://www.tpaa.org/wp-content/uploads/2025/06/2026-2027-Elementary-School-Handbook-TPAA.pdf",
+      "title": "2026-2027 Student Handbook - TPAA ES.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:06.923Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4c7fb8e5c87c2ac2",
+      "cds": "19648570125377",
+      "districtCds": "19648570000000",
+      "scope": "school",
+      "url": "https://www.tpaa.org/wp-content/uploads/2025/06/26-27-Middle-High-School-Course-Description-Handbook.pdf",
+      "title": "26-27 Course Description Handbook_Final .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:08.363Z",
+      "kind": "pdf",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

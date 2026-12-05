@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "findingId": "06615986057152:17e93a1a99fe2c63:recess-punishment:p17",
+  "findingIds": [
+    "06615986057152:17e93a1a99fe2c63:recess-punishment:p17"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "17e93a1a99fe2c63",
+    "title": "EMS Student Handbook English",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/ff53e349-2ad1-4f24-a77e-edb818710477/Student%20Handbook%20English%202026.27.pdf",
+    "fileHash": "a2fb1d6a373644203cf6aa487bf993e96781005fec7cecae646119b88f3de3de",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/17e93a1a99fe2c63.jsonl"
+  },
+  "page": 17,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "45d836cff300"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Parent notification Recess restrictions/modifications Administrator/Student conference",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Parent notification Recess restrictions/modifications Administrator/Student conference",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 4",
+    "whatHappened": "A student in grade 4 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Parent notification Recess restrictions/modifications Administrator/Student conference",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 4."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "passages": [
+      {
+        "page": 17,
+        "start": 2801,
+        "end": 3701,
+        "why": "except"
+      },
+      {
+        "page": 9,
+        "start": 1210,
+        "end": 2110,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0002915,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Parent notification Recess restrictions/modifications Administrator/Student conference"
+          ],
+          "force": [
+            "Parent notification Recess restrictions/modifications Administrator/Student conference"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        4,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "3e6e6d9163eecfc3df6c976ecd7ca9806fb4e4c36f6d4f1c626693b043fdc491",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons"
+    ],
+    "cases": 12,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "3e6c63b56d649308b2bae22f23f60088325c328b55469ac68008cce5f6558b2d",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-12-01T08:35:02.775Z"
+}

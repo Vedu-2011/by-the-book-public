@@ -1,0 +1,36 @@
+{
+  "cds": "340491030022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4eac33e7a725ce3a",
+      "cds": null,
+      "districtCds": "34049103002",
+      "scope": "district",
+      "url": "https://www.d103.org/families/student-handbook/handbook-overview",
+      "title": "Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:37.246Z",
+      "kind": "html",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "733a5f094d723d4b",
+      "cds": null,
+      "districtCds": "34049103002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/18EQ743ALFiEk1TUyNOxvLNfwDOn_1b6mSLHm-w6fJLo/edit",
+      "title": "103 Club Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:37.859Z",
+      "kind": "gdoc",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 2,
+  "id": "ct-recess",
+  "title": "Connecticut elementary students cannot lose exercise time for unfinished work or grades",
+  "status": "draft",
+  "jurisdiction": "CT",
+  "kind": "conflict",
+  "law": {
+    "cite": "Conn. Gen. Stat. § 10-221o(a)-(b)",
+    "url": "https://www.cga.ct.gov/2025/pub/chap_170.htm",
+    "textFile": "engine/laws/ct-10-221o.md",
+    "fetchedAt": "2026-11-27"
+  },
+  "appliesFrom": "2022-23",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "8",
+    "charters": true
+  },
+  "find": {
+    "must": ["recess"],
+    "near": [
+      "incomplete work", "unfinished work", "incomplete schoolwork", "unfinished schoolwork", "homework", "classwork", "waiver",
+      "assignment", "work on time", "late work", "academic performance", "academic achievement", "grades", "test scores",
+      "detention", "exclude", "excluded", "withhold", "withheld", "withholding", "lose", "loss", "miss", "missed",
+      "remove", "removed", "keep in", "kept in", "sit out", "deny", "denied", "shorten", "shortened", "restrict",
+      "restriction", "discipline", "disciplinary", "punish", "punishment", "consequence", "behavior", "behaviour"
+    ],
+    "window": 45,
+    "match": "word"
+  },
+  "needsPunishment": true,
+  "overrides": [
+    "poses a danger to the health or safety of other students",
+    "poses a danger to the health or safety of school personnel",
+    "period devoted to physical exercise that is the shortest in duration",
+    "only once during a school week"
+  ],
+  "ignore": [],
+  "question": "Does this passage say a Connecticut public elementary school withholds or restricts recess as discipline because a student did not complete work on time or because of academic performance? Those reasons are prohibited. For other behavior discipline, set isPunishment true only when the passage makes the restriction a consequence; do not call a one-time behavior restriction a clear conflict without checking the responsible board or governing council policy and the statute's exceptions. The policy must allow a restriction when a student endangers other students or school personnel, and may allow restricting the shortest exercise period when the student still participates for at least twenty minutes that day; absent the danger exception, restriction may be allowed only once per school week. Distinguish restricting participation from redirecting behavior during exercise. The statute covers elementary-school students but does not give a numeric grade span; this draft uses NCES elementary schools and includes charter schools because they are subject to public-school laws, but a charter-specific statutory waiver may affect the result. Do not call a school illegal; say only that the handbook text appears to conflict with the cited law.",
+  "plain": {
+    "en": "Connecticut public elementary schools must not take away required exercise time because a student did not finish work on time or because of academic performance. Other behavior restrictions depend on the board policy and the statute's safety, period-length and weekly limits.",
+    "es": ""
+  },
+  "whatToDo": {
+    "en": "Ask the school to review the quoted policy under Conn. Gen. Stat. § 10-221o(b), including the reason for the restriction, the responsible board or governing council policy, the daily exercise schedule and whether the student still received at least twenty minutes of exercise. For a charter school, ask whether an approved statutory waiver applies.",
+    "es": ""
+  },
+  "effectiveDate": "2022-07-01",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      { "text": "A student who does not finish assigned work may lose recess.", "note": "unfinished work" },
+      { "text": "Students may be kept in during recess when homework is incomplete.", "note": "incomplete homework" },
+      { "text": "Recess may be withheld if a student does not complete classwork on time.", "note": "classwork not completed on time" },
+      { "text": "A student may miss recess as a consequence for late assignments.", "note": "late assignments" },
+      { "text": "Students with low grades may be denied recess as discipline.", "note": "academic performance" },
+      { "text": "A student's recess may be shortened because of poor test scores.", "note": "test performance" },
+      { "text": "Students may sit out of recess for failing to complete their work on time.", "note": "work completed late" }
+    ],
+    "negative": [
+      { "text": "Students should put their coats on before going outside.", "note": "plain: classroom routine" },
+      { "text": "The school day begins at 8:10 a.m. and ends at 2:45 p.m.", "note": "plain: school schedule" },
+      { "text": "A school employee may restrict exercise when a student poses a danger to the health or safety of other students.", "note": "statutory safety case" },
+      { "text": "A student may lose the shortest exercise period when at least twenty minutes of exercise remains that day.", "note": "shortest period with twenty minutes remaining" },
+      { "text": "A student may be restricted from recess only once during a school week.", "note": "weekly limit" },
+      { "text": "During severe weather, recess takes place indoors instead.", "note": "weather change" },
+      { "text": "During recess, staff may redirect a student's behavior while the student continues participating.", "note": "redirection without restriction" },
+      { "text": "Repeated disruptive behavior may result in a recess restriction.", "note": "behavior restriction needs policy context" }
+    ]
+  },
+  "maybeWhen": [
+    {
+      "phrases": ["behavior", "behaviour", "misconduct", "disruption", "as discipline", "as punishment", "for breaking rules", "for rule violations", "waiver"],
+      "unless": ["unfinished work", "incomplete work", "homework", "classwork", "academic performance", "grades", "test scores", "more than once", "twice a week", "twice during a school week"],
+      "note": "The passage ties a recess restriction to behavior, but does not give enough detail to check the board policy and § 10-221o(b)'s weekly and exercise-period limits; treat it as a possible issue for human review."
+    }
+  ]
+}

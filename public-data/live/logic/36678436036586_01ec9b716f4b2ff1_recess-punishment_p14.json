@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "findingId": "36678436036586:01ec9b716f4b2ff1:recess-punishment:p14",
+  "findingIds": [
+    "36678436036586:01ec9b716f4b2ff1:recess-punishment:p14"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "01ec9b716f4b2ff1",
+    "title": "SmileyParentStudentHandbook2024-2025_v3updatedJanuary2025.pdf",
+    "url": "https://resources.finalsite.net/images/v1737503993/redlandsusdnet/rs4p5hochewi6fgiuahw/SmileyParentStudentHandbook2024-2025_v3updatedJanuary2025.pdf",
+    "fileHash": "61645265ecb2828c974efde3c6467a50a6703e83c235b1add4b034ad0844d877",
+    "schoolYear": "2024-25",
+    "textFile": "$DATA_DIR/text/01ec9b716f4b2ff1.jsonl"
+  },
+  "page": 14,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "ffdc8f8e393c"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recess by the teacher",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "The following are examples of potential consequences",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "The following are examples of potential consequences",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recess by the teacher",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "passages": [
+      {
+        "page": 18,
+        "start": 444,
+        "end": 1344,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001629,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recess by the teacher"
+          ],
+          "force": [
+            "The following are examples of potential consequences"
+          ],
+          "reason": [
+            "The following are examples of potential consequences"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2024,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "bb62c162c8a263fcc2729dc8c5653617bfe57a3a7f9c7c0771e92090a9c33666",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:31.906Z"
+}

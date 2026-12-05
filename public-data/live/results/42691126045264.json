@@ -1,0 +1,79 @@
+{
+  "cds": "42691126045264",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "42691126045264:809d3f37f9cd9d41:recess-punishment:p19",
+      "cds": "42691126045264",
+      "docId": "809d3f37f9cd9d41",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”. 2. Classroom Detention – assigned as part of a classroom teacher’s discipline plan. Detentions may be assigned at recess, during lunch, or after school.",
+      "page": 19,
+      "sourceUrl": "https://blochmanusd.org/wp-content/uploads/Enrollment/Handbook%2026-27%20and%20Cover.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.239Z",
+      "lastSeen": "2026-11-29T09:00:11.239Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "809d3f37f9cd9d41:recess-punishment:19:students who violate any playgro"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "b951a62489f1d08b",
+      "cds": null,
+      "districtCds": "42691120000000",
+      "scope": "district",
+      "url": "http://www.blochmanusd.org/wp-content/uploads/AfterSchool%26Summer/25-26/25.26%20ELOP%20Parent%20Handbook.pdf",
+      "title": "ELOP Parent Handbook - Google Docs",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:08.605Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2b434910dfcef670",
+      "cds": null,
+      "districtCds": "42691120000000",
+      "scope": "district",
+      "url": "https://blochmanusd.org/wp-content/uploads/Enrollment/Handbook%2026-27_Spanish.pdf",
+      "title": "2026 - 2027 Student Handbook SP",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:08.290Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "809d3f37f9cd9d41",
+      "cds": null,
+      "districtCds": "42691120000000",
+      "scope": "district",
+      "url": "https://blochmanusd.org/wp-content/uploads/Enrollment/Handbook%2026-27%20and%20Cover.pdf",
+      "title": "2026 - 2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:08.451Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-48349",
+  "code": "edc",
+  "section": "48349",
+  "status": "in_force",
+  "changeDate": "2023-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a444d71adc68919c",
+      "familyId": "CA-school:37683380000000:37683383731189|scholar scholar 20handbook 26",
+      "title": "DRAFT Scholar Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683383731189"
+      ],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bd0c58b893fb0486",
+      "familyId": "CA-school:37683380000000:37683383731189|scholar 20scholar 20handbook 26",
+      "title": "FINAL Scholar Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683383731189"
+      ],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    }
+  ]
+}

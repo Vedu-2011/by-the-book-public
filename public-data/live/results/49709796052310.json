@@ -1,0 +1,79 @@
+{
+  "cds": "49709796052310",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "49709796052310:39c2d691c7f3662d:recess-punishment:p17",
+      "cds": "49709796052310",
+      "docId": "39c2d691c7f3662d",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Responses to Repeated Behavior MIstakes may include: 1. Referral to Principal 2. Recess or After school reflection time",
+      "page": 17,
+      "sourceUrl": "https://www.trusd.org/_files/ugd/2f65fe_b5fd4085c6334167a8ad9bfb08a9ba90.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.269Z",
+      "lastSeen": "2026-11-29T09:00:03.269Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "39c2d691c7f3662d:recess-punishment:17:Responses to Repeated Behavior M"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "39c2d691c7f3662d",
+      "cds": null,
+      "districtCds": "49709790000000",
+      "scope": "district",
+      "url": "https://www.trusd.org/_files/ugd/2f65fe_b5fd4085c6334167a8ad9bfb08a9ba90.pdf",
+      "title": "Two Rock Parent-Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:23.521Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c58b4cbb18002926",
+      "cds": null,
+      "districtCds": "49709790000000",
+      "scope": "district",
+      "url": "https://www.trusd.org/_files/ugd/2f65fe_be6e00b0ef1c454f898f2e0dc2452049.pdf",
+      "title": "Two Rock Parent-Student Handbook 2025-2026 (Spanish)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:23.729Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "f565cf52d888fb3c",
+      "cds": null,
+      "districtCds": "49709790000000",
+      "scope": "district",
+      "url": "https://www.trusd.org/_files/ugd/2f65fe_e853fa17bbfb424baa837ed6bedbd4e5.pdf",
+      "title": "Homework Handbook 19-20",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-25T21:37:23.838Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

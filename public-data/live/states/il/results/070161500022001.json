@@ -1,0 +1,22 @@
+{
+  "cds": "070161500022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f8c6e63370007d58",
+      "cds": null,
+      "districtCds": "07016150002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1NmJFmE1zdxInxELyg3uHYX6N7K19KGh06mtV1E57x6s/edit",
+      "title": "26-27 Student Handbook.",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:53.637Z",
+      "kind": "gdoc",
+      "pages": 83,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

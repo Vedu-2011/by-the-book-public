@@ -1,0 +1,50 @@
+{
+  "cds": "050160340042004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b72ef515320b2bd1",
+      "cds": null,
+      "districtCds": "05016034004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1R_fRLB3xneAw_zFWEoyQu65QOZLAuv5DKtHQ5dsAUyY/edit",
+      "title": "Glenview 34 Student Handbook for 2026-2027 - PUBLIC",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:03.561Z",
+      "kind": "gdoc",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2e2680b37581d31a",
+      "cds": null,
+      "districtCds": "05016034004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1h9JsRmF-Ad-6OFo84GHNoC9KIvVZBa87wjenBT38YfQ/edit",
+      "title": "Glenview District 34 Middle School Handbook: 26 - 27 {Final}",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:03.599Z",
+      "kind": "gdoc",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "90909722782356f4",
+      "cds": null,
+      "districtCds": "05016034004",
+      "scope": "district",
+      "url": "https://www.glenview34.org/for-students-and-families/handbook",
+      "title": "Handbooks - Glenview School District 34",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:03.600Z",
+      "kind": "html",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

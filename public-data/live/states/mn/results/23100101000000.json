@@ -1,0 +1,36 @@
+{
+  "cds": "23100101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "07047093b64897b0",
+      "cds": null,
+      "districtCds": "23100100000000",
+      "scope": "district",
+      "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/391/2026/09/03203309/26-27-Elementary-Student-Handbook.docx-2.pdf",
+      "title": "26-27 Elementary Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:30.074Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2822eee86e7f424f",
+      "cds": null,
+      "districtCds": "23100100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1lCsXDVOlT1FrLdJVYORZ3Mg1AN0AyAqbxVGD6EjGsiM/edit",
+      "title": "Project Ed.21 Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:30.816Z",
+      "kind": "gdoc",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

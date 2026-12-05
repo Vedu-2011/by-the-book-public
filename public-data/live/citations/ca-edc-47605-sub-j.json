@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-47605-sub-j",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "93d7bcc045650e04",
+      "familyId": "CA-school:04100410000000:04100410430090|general-handbook:annual hs 20handbook final",
+      "title": "2026-2027 Annual Parent & Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410430090"
+      ],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    }
+  ]
+}

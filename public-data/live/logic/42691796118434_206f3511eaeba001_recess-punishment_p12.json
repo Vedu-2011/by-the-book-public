@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "findingId": "42691796118434:206f3511eaeba001:recess-punishment:p12",
+  "findingIds": [
+    "42691796118434:206f3511eaeba001:recess-punishment:p12"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "206f3511eaeba001",
+    "title": "Santa Ynez Valley Charter School",
+    "url": "https://www.syvcs.org/uploads/8/9/2/1/8921362/syvcs_handbook_final.pdf",
+    "fileHash": "b4aac6a4ba4d9f6f7ff43e2645c3bd0e5d5cf8f026374e0faab4d1ed014ef794",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/206f3511eaeba001.jsonl"
+  },
+  "page": 12,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "0499f3a3d4d5"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "15 minute Community Service or Detention (lunch or recess)",
+      "page": 12,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "30 minute Community Service or Detention (lunch or recess)",
+      "page": 12,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Written Warning 15 minute Community Service or Detention (lunch or recess)",
+      "why": "words are not in the passage",
+      "from": "reader"
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Parent Notification #2 Written Warning",
+      "why": "words are not in the passage",
+      "from": "reader"
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Level 1 Disciplinary Notice 30 minute Community Service or Detention (lunch or recess)",
+      "why": "words are not in the passage",
+      "from": "reader"
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Parent Notification #3 Level 1 Disciplinary Notice",
+      "why": "words are not in the passage",
+      "from": "reader"
+    }
+  ],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "force",
+        "reason",
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "force",
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    },
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "15 minute Community Service or Detention (lunch or recess)",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say whether this must or may happen; this case takes \"may happen\".",
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "passages": [
+      {
+        "page": 16,
+        "start": 1450,
+        "end": 2216,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0001476,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "15 minute Community Service or Detention (lunch or recess)"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "30 minute Community Service or Detention (lunch or recess)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "63311769fdaf5d8b55b57b2a6479f0745dea83848409391e10bfc164d319b78d",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force",
+      "reasons"
+    ],
+    "cases": 96,
+    "conflictCases": 32
+  },
+  "checkerOutputHash": "3c3ab9465fdc5d6a5ab5e52b2402ab1c9047da0d82d308ac2c003dc8c10fcd24",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:45.807Z"
+}

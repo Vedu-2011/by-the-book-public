@@ -1,0 +1,22 @@
+{
+  "cds": "37754160138651",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5b106b12670119b5",
+      "cds": "37754160138651",
+      "districtCds": "37754160000000",
+      "scope": "school",
+      "url": "https://sdma.elev8schools.org/wp-content/uploads/sites/6/2026/01/SDMA_UCP-Annual-Notice-2026.pdf",
+      "title": "SDMA_UCP Annual Notice 2026.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:44.158Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

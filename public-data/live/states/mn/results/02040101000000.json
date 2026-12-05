@@ -1,0 +1,22 @@
+{
+  "cds": "02040101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c5f7db3f36bf67e5",
+      "cds": null,
+      "districtCds": "02040100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/11UyOHQqYRje-aV6EaEEV-zgNcxhR8qanDDyI0ExKZ0w/edit",
+      "title": "ES Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:57.252Z",
+      "kind": "gdoc",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

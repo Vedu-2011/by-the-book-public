@@ -1,0 +1,22 @@
+{
+  "cds": "48705656111652",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "666c5aa2877100de",
+      "cds": "48705656111652",
+      "districtCds": "48705650000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1750805322/travisusdorg/eg42lcbg914za5dhwcmd/FoxboroStudentParentHandbook2025-26.pdf",
+      "title": "FoxboroStudentParentHandbook2025-26.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:37:22.780Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

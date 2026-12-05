@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "findingId": "050160570022002:c4f3933165c99973:il-recess:p75",
+  "findingIds": [
+    "050160570022002:c4f3933165c99973:il-recess:p75",
+    "050160570022005:c4f3933165c99973:il-recess:p75",
+    "050160570022008:c4f3933165c99973:il-recess:p75"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "c4f3933165c99973",
+    "title": "District Handbook 2026-2027",
+    "url": "https://docs.google.com/document/d/1TIy6r1Qd8mnnVFdNINgTuGUQnROXO_upo0UEKYShabE/edit",
+    "fileHash": "c83a2656d2b0170656ad844c94b1e63450dc4eb3b11520cea185403b8bba3a94",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/c4f3933165c99973.jsonl"
+  },
+  "page": 75,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "328a7e9aca5e"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Detention – lunch, recess (6-8 only), before school, after school, or Saturday",
+      "page": 75,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Detention – lunch, recess (6-8 only), before school, after school, or Saturday",
+      "page": 75,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "cause of behavior, and strategy to prevent recurrence",
+      "page": 75,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "grades",
+      "value": "6-8",
+      "words": "recess (6-8 only)",
+      "page": 75,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition"
+      ]
+    }
+  ],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "passages": [
+      {
+        "page": 32,
+        "start": 40,
+        "end": 940,
+        "why": "in accordance with"
+      },
+      {
+        "page": 75,
+        "start": 0,
+        "end": 580,
+        "why": "definition"
+      },
+      {
+        "page": 76,
+        "start": 0,
+        "end": 477,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "none",
+    "verdictAfter": "none",
+    "costUsd": 0,
+    "note": "Not asked: the answer is already none."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": [
+          6,
+          8
+        ],
+        "words": {
+          "consequence": [
+            "Detention – lunch, recess (6-8 only), before school, after school, or Saturday"
+          ],
+          "force": [
+            "Detention – lunch, recess (6-8 only), before school, after school, or Saturday"
+          ],
+          "reason": [
+            "cause of behavior, and strategy to prevent recurrence"
+          ],
+          "grades": [
+            "recess (6-8 only)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "fea5ce9538e5d47d3b52146d6e0ff4d5fb681e04e42c589f462a85006d266430",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "76592359860bd94f8add71cc1bf149444984d415d3900326243824b15313f8d8",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-12-01T08:35:31.203Z"
+}

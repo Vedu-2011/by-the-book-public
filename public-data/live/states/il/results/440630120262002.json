@@ -1,0 +1,36 @@
+{
+  "cds": "440630120262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8fe0c2a30ec51ef6",
+      "cds": null,
+      "districtCds": "44063012026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1FreqSvGFka4H_4115Hfwt9doMM46Tdd9YxaXo4agZSk/edit",
+      "title": "2627 Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:43.305Z",
+      "kind": "gdoc",
+      "pages": 96,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cf7c28a2f1bcd31b",
+      "cds": null,
+      "districtCds": "44063012026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1yo2HM-KcAZ9l265h5AyLUIi6gueK-PyjaevEK-NW7-w/edit",
+      "title": "District 12 Extra-Curricular Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:51:43.949Z",
+      "kind": "gdoc",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

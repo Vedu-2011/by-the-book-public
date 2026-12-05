@@ -1,0 +1,59 @@
+{
+  "citationId": "ca-edc-47607",
+  "code": "edc",
+  "section": "47607",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "b77c101bb76394bd",
+      "familyId": "CA-district:42104210000000:|charter petition charter school petition handbook",
+      "title": "Charter school petition handbook 2021",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        4,
+        6,
+        14,
+        15,
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "adb4bec8c2bc5661",
+      "familyId": "CA-district:15636690000000:|annual notice to guardians annual notice to guardians",
+      "title": "2026-27 Annual Notice to Parents-Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        3
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "afc7e41eeec720f8",
+      "familyId": "CA-district:15634040000000:|microsoft word englishhandbook26 27",
+      "title": "Microsoft Word - Final English Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7805b936a44dbcf",
+      "familyId": "CA-district:15751680000000:+school:15751680000000:15751686009476|annual notice to guardians annual notice to guardians",
+      "title": "Annual Notice to Parents/Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "15751686009476"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    }
+  ]
+}

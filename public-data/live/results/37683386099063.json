@@ -1,0 +1,22 @@
+{
+  "cds": "37683386099063",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "47f5595afc8c4d3a",
+      "cds": "37683386099063",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ghb77ajcPfh_1hrsSbtybyRga6qoRsd5SEpCH5smYrM/edit",
+      "title": "Final Draft 26-27 Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:39.958Z",
+      "kind": "gdoc",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

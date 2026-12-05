@@ -1,0 +1,22 @@
+{
+  "cds": "43104390106534",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "be22adc616938a43",
+      "cds": "43104390106534",
+      "districtCds": "43104390000000",
+      "scope": "school",
+      "url": "https://www.bullischarterschool.com/_files/ugd/70fbcc_8584b855a7a749c5b894d5a35e0c147a.pdf",
+      "title": "26-27 BCS Family/Student Handbook_draft v1 - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:13.216Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

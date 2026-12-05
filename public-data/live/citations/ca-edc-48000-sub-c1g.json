@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48000-sub-c1g",
+  "code": "edc",
+  "section": "48000",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "6c2cd216b1a82d4c",
+      "familyId": "CA-school:10621660000000:10621660140764|gca gca handbookdocx",
+      "title": "GCA 2026-27 Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660140764"
+      ],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    }
+  ]
+}

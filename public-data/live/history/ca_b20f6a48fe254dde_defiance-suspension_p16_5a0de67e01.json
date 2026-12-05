@@ -1,0 +1,27 @@
+{
+  "id": "ca:b20f6a48fe254dde:defiance-suspension:p16:5a0de67e01",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "b20f6a48fe254dde",
+  "sourceUrl": "https://docs.google.com/document/d/1mL-YA_Oms63wd1KpGQ-CmKcRXM9W-TNvJrUIkDjTy4E/edit",
+  "page": 16,
+  "quote": "Refusal to relinquish the device to a staff member may result in home suspension for defiance of authority.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "48705320122267:b20f6a48fe254dde:defiance-suspension:p16"
+  ],
+  "cds": [
+    "48705320122267"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1mL-YA_Oms63wd1KpGQ-CmKcRXM9W-TNvJrUIkDjTy4E/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

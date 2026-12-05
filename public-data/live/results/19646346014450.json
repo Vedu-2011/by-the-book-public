@@ -1,0 +1,22 @@
+{
+  "cds": "19646346014450",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2efb9b1055aef968",
+      "cds": "19646346014450",
+      "districtCds": "19646340000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/19f7aqQ1E4bADPoToYaS6SNz8OgwlKmB3OPB1cRyzi2o/edit",
+      "title": "Centinela TK-8 Parent Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:40.741Z",
+      "kind": "gdoc",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "340490370022003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9ba14bc2a7df7d34",
+      "cds": null,
+      "districtCds": "34049037002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785354546/gavin37org/aneesuf9fc5217ud0rdg/2026-2027GavinDistrict37StudentParent_GuardianHandbookdocx.pdf",
+      "title": "2026-2027 Gavin District 37 Student & Parent/Guardian Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:43.332Z",
+      "kind": "pdf",
+      "pages": 74,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5414639d8fb4ef5f",
+      "cds": null,
+      "districtCds": "34049037002",
+      "scope": "district",
+      "url": "https://www.isbe.net/Documents/Dyslexia-Handbook.pdf",
+      "title": "The Illinois Dyslexia Handbook 2026",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:41.318Z",
+      "kind": "pdf",
+      "pages": 184,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

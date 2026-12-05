@@ -1,0 +1,22 @@
+{
+  "cds": "31669516085252",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1656a7e2c986cad9",
+      "cds": "31669516085252",
+      "districtCds": "31669510000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1UtMATB5n748nYFCyktKiN4EiFIUWiDcKlSU6xysrQy8/edit",
+      "title": "CCC Parent/Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:43.274Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

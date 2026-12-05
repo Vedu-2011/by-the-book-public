@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-edc-32281-sub-a",
+  "code": "edc",
+  "section": "32281",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "27115357f5613930",
+      "familyId": "CA-district:34673140000000:+school:34673140000000:34673140135392+school:34673140000000:34673140135400|2026-27 district handbook",
+      "title": "2026-27 District Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34673140135392",
+        "34673140135400"
+      ],
+      "pages": [
+        101
+      ],
+      "quotes": []
+    }
+  ]
+}

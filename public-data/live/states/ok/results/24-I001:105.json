@@ -1,0 +1,36 @@
+{
+  "cds": "24-I001:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1e76be6ff81e75cd",
+      "cds": null,
+      "districtCds": "24-I001",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1MaGPppLwoUIGeh1mRcAcwEcA8wkckwrW/edit",
+      "title": "Elementary Handbook.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:52.697Z",
+      "kind": "gdoc",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b2ed73d24372548b",
+      "cds": null,
+      "districtCds": "24-I001",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1Zn4RM4RywzO6aGz-yeRd9M3uUlwZoMzI/edit",
+      "title": "2026-2027 JH-HS Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:53.738Z",
+      "kind": "gdoc",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

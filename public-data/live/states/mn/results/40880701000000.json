@@ -1,0 +1,36 @@
+{
+  "cds": "40880701000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "88d0b754c35c8372",
+      "cds": "40880701000000",
+      "districtCds": "40880700000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1734121310/urbanacademymnorg/r44p3w9fh9zw85letiaq/UACSParentHandbook.pdf",
+      "title": "Urban Academy Charter School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:42:11.982Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "08818906eb4df5ca",
+      "cds": "40880701000000",
+      "districtCds": "40880700000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1734121310/urbanacademymnorg/nlnon4o9tpts2u1srgcj/UACSStudentHandbook.pdf",
+      "title": "RIGHTS",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:42:11.951Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

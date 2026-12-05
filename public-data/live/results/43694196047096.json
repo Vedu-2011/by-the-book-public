@@ -1,0 +1,36 @@
+{
+  "cds": "43694196047096",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "eb8af16b045d75a0",
+      "cds": "43694196047096",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://miller.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Miller Middle School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.289Z",
+      "kind": "html",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "93ddd9425053e863",
+      "cds": "43694196047096",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://hyde.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Hyde Middle School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.370Z",
+      "kind": "html",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

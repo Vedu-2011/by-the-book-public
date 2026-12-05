@@ -1,0 +1,64 @@
+{
+  "citationId": "ca-pen-417-27-sub-b",
+  "code": "pen",
+  "section": "417.27",
+  "status": "in_force",
+  "changeDate": "2000-01-01",
+  "handbooks": [
+    {
+      "handbookId": "86eea8993e7ed757",
+      "familyId": "CA-school:30665060000000:30665066028120|general-handbook:pacific drive 25 26pacificdrivefamily",
+      "title": "25-26 Pacific Drive Family Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "30665066028120"
+      ],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "adfd93f3af056695",
+      "familyId": "CA-school:30665060000000:30665066028146|general-handbook:richman richmanparent student handbook26 27",
+      "title": "Richman Parent/Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30665066028146"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e4e4a49b85a6c32a",
+      "familyId": "CA-district:30665060000000:+school:30665060000000:30665060102582+school:30665060000000:30665066028005+school:30665060000000:30665066028013+school:30665060000000:30665066028021+school:30665060000000:30665066028039+school:30665060000000:30665066028054+school:30665060000000:30665066028062+school:30665060000000:30665066028088+school:30665060000000:30665066028112+school:30665060000000:30665066028120+school:30665060000000:30665066028138+school:30665060000000:30665066028146+school:30665060000000:30665066028153+school:30665060000000:30665066028161+school:30665060000000:30665066028179+school:30665060000000:30665066028195+school:30665060000000:30665066113617|general-handbook:27parent handbookengfinal6 26 27parent handbookengfinal6 26",
+      "title": "2026_27ParentHandbookEngFINAL6_26.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30665060102582",
+        "30665066028005",
+        "30665066028013",
+        "30665066028021",
+        "30665066028039",
+        "30665066028054",
+        "30665066028062",
+        "30665066028088",
+        "30665066028112",
+        "30665066028120",
+        "30665066028138",
+        "30665066028146",
+        "30665066028153",
+        "30665066028161",
+        "30665066028179",
+        "30665066028195",
+        "30665066113617"
+      ],
+      "pages": [
+        2
+      ],
+      "quotes": []
+    }
+  ]
+}

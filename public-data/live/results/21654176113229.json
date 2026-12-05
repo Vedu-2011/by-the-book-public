@@ -1,0 +1,36 @@
+{
+  "cds": "21654176113229",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7d816d3e96c74d5a",
+      "cds": "21654176113229",
+      "districtCds": "21654170000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1znQpWYbwkqoMzRHs9Ie7BiPW8Pjx8EqU9HbX6yj_eOc/edit",
+      "title": "NCS Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:17.636Z",
+      "kind": "gdoc",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "443ad1493034d603",
+      "cds": "21654176113229",
+      "districtCds": "21654170000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/12-SpQFJKN7X5FfCDn1knvh-lezMLZMkOPSMzH7M6cVo/edit",
+      "title": "Middle School Handbook (6-11-25)",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:18.313Z",
+      "kind": "gdoc",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

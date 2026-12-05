@@ -1,0 +1,27 @@
+{
+  "row": {
+    "system": "by-the-book",
+    "foundKnown": 10,
+    "ofKnown": 10,
+    "quoteOnPage": 12,
+    "quotesGiven": 12,
+    "flagsOnClean": 0,
+    "ofClean": 10,
+    "usd": 0.0007379187586848626,
+    "seconds": 6.3726
+  },
+  "method": {
+    "recordedCalls": 43,
+    "recordedCallsKnown": 38,
+    "recordedCallsClean": 5,
+    "usdPerCall": 0.0003432180272952849,
+    "secondsPerCallMedianLedgerGap": 2.964
+  },
+  "scale": {
+    "usd": 2.8637586999999964,
+    "caUsd": 2.7663372999999964,
+    "ilUsd": 0.09742139999999995,
+    "handbooks": 1682,
+    "usdPerHandbook": 0.0017025913793103427
+  }
+}

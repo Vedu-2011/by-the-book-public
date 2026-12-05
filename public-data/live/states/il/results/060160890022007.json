@@ -1,0 +1,22 @@
+{
+  "cds": "060160890022007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8d7a78db3b7c1afc",
+      "cds": null,
+      "districtCds": "06016089002",
+      "scope": "district",
+      "url": "https://www.maywood89.org/wp-content/uploads/2026/07/SY26-27-Parent-Student-Handbook_7.15.26.pdf",
+      "title": "HERE",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:05.400Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

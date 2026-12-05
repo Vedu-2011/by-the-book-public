@@ -1,0 +1,22 @@
+{
+  "cds": "410570110263006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3990a7c1885d6c4b",
+      "cds": null,
+      "districtCds": "41057011026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1mi-tIRhTPg4xQrclyiVmNIVPnK0BWR-zQBO3Ew1OMBw/edit",
+      "title": "ACUSD #11 Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:48:35.411Z",
+      "kind": "gdoc",
+      "pages": 120,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

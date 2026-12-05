@@ -1,0 +1,22 @@
+{
+  "cds": "07617546004063",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "aa085bbcfb4807ea",
+      "cds": "07617546004063",
+      "districtCds": "07617540000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1rcLdzHAPshNcB7OpFGL_x0xhKlycuwjqilPbTR5CV8c/edit",
+      "title": "MDUSD - Foothill MS Parent/Student Device Use and Agreement Handbook",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-25T21:36:04.089Z",
+      "kind": "gdoc",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

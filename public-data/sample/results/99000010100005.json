@@ -1,0 +1,22 @@
+{
+  "cds": "99000010100005",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d4e5f60718293041",
+      "cds": "99000010100005",
+      "districtCds": "9900001",
+      "scope": "school",
+      "url": "https://lantern-hill-elementary.example.org/files/handbook-2025-26.pdf",
+      "title": "Student and Family Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-20T17:00:00Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-20T17:09:00Z"
+}

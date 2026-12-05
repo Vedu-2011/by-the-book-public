@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48915-sub-a4",
+  "code": "edc",
+  "section": "48915",
+  "status": "in_force",
+  "changeDate": "2013-01-01",
+  "handbooks": [
+    {
+      "handbookId": "dbe1a4fe17291ea1",
+      "familyId": "CA-school:33672070000000:33672070101170|cmihandbook25 26guardsmanspanish cmihandbook25 26guardsmanspanish",
+      "title": "CMIHandbook25-26GuardsmanSpanish.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672070101170"
+      ],
+      "pages": [
+        41
+      ],
+      "quotes": []
+    }
+  ]
+}

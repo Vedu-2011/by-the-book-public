@@ -1,0 +1,60 @@
+{
+  "id": "il:b6cd41e3695c15d1:il-recess:p28:9c1412f299",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "b6cd41e3695c15d1",
+  "sourceUrl": "https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+  "page": 28,
+  "quote": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "15016299025229C:b6cd41e3695c15d1:il-recess:p28",
+    "15016299025229C:b6cd41e3695c15d1:il-recess:p29"
+  ],
+  "cds": [
+    "15016299025229C"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+  "otherLink": false,
+  "copiesSaved": 3,
+  "copies": [
+    {
+      "date": "2025-01-18",
+      "timestamp": "20250118123851",
+      "archiveUrl": "https://web.archive.org/web/20250118123851/https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+      "picks": [
+        "oldest"
+      ],
+      "mark": "could not read",
+      "note": "almost no text (137 characters): a link list or a page built by script (1978579 bytes saved; the Archive's copy may be cut off)"
+    },
+    {
+      "date": "2025-07-13",
+      "timestamp": "20250713062944",
+      "archiveUrl": "https://web.archive.org/web/20250713062944/https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+      "picks": [
+        "last-before-law"
+      ],
+      "mark": "could not read",
+      "note": "almost no text (195 characters): a link list or a page built by script (1931349 bytes saved; the Archive's copy may be cut off)"
+    },
+    {
+      "date": "2026-07-19",
+      "timestamp": "20260719233142",
+      "archiveUrl": "https://web.archive.org/web/20260719233142/https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+      "picks": [
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "could not read",
+      "note": "almost no text (190 characters): a link list or a page built by script (2053801 bytes saved; the Archive's copy may be cut off)"
+    }
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "could not read",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

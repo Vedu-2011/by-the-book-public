@@ -1,0 +1,50 @@
+{
+  "cds": "70-C009:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7dfae170a43a7ab3",
+      "cds": null,
+      "districtCds": "70-C009",
+      "scope": "district",
+      "url": "https://optima.k12.ok.us/wp-content/uploads/accessibility/docs/optima-student-handbook-2026-2027/optima-student-handbook-2026-2027.pdf",
+      "title": "Optima Public Schools Student Handbook 2026-2027 - Optima Public School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:28.430Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f73c1edf601d76cc",
+      "cds": null,
+      "districtCds": "70-C009",
+      "scope": "district",
+      "url": "https://optima.k12.ok.us/wp-content/uploads/accessibility/docs/optima-student-handbook-2026-2027/",
+      "title": "Optima Public Schools Student Handbook 2026-2027 - Optima Public School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:28.430Z",
+      "kind": "html",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b3867d991d7f8cff",
+      "cds": null,
+      "districtCds": "70-C009",
+      "scope": "district",
+      "url": "https://optima.k12.ok.us/wp-content/uploads/accessibility/docs/2023-2024-warriors-handbook/2023-2024_warriors_handbook.pdf",
+      "title": "Optima Public Schools Student Handbook 2023-2024 - Optima Public School",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-28T05:05:29.824Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

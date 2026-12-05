@@ -1,0 +1,50 @@
+{
+  "cds": "04615316113765",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04615316113765:2a1afe2ad446bff8:recess-punishment:p9",
+      "cds": "04615316113765",
+      "docId": "2a1afe2ad446bff8",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students who commit a rule infraction during recess or lunch time will be assigned a special task or sit out the rest of recess.",
+      "page": 9,
+      "sourceUrl": "https://paradisecccs.org/wp-content/uploads/2025/06/2024_Student_Handbook_Childrens_Community_Charter_School_board-approved-20240509.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.590Z",
+      "lastSeen": "2026-11-29T09:00:24.592Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "2a1afe2ad446bff8:recess-punishment:9:Students who commit a rule infra"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "2a1afe2ad446bff8",
+      "cds": "04615316113765",
+      "districtCds": "04615310000000",
+      "scope": "school",
+      "url": "https://paradisecccs.org/wp-content/uploads/2025/06/2024_Student_Handbook_Childrens_Community_Charter_School_board-approved-20240509.pdf",
+      "title": "Normal.dotm",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:21.686Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

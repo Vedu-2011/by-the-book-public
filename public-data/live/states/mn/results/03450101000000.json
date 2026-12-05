@@ -1,0 +1,22 @@
+{
+  "cds": "03450101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0012c564736142f3",
+      "cds": null,
+      "districtCds": "03450100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1eBKM7dwUOezs-CoJ4KEGCM97KfYi_kMQ7lpvcSPnapI/edit",
+      "title": "District-Wide Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:44.924Z",
+      "kind": "gdoc",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

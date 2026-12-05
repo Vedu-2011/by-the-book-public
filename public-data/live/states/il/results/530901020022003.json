@@ -1,0 +1,50 @@
+{
+  "cds": "530901020022003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9431f5f7c1899b4e",
+      "cds": null,
+      "districtCds": "53090102002",
+      "scope": "district",
+      "url": "https://www.dist102.org/vimages/shared/vnews/stories/500ec4fb7875a/26-27%20GMS%20Handbook%20FINAL%20July%2026.docx",
+      "title": "GMS 2026-2027 HANDBOOK",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:57.256Z",
+      "kind": "docx",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fb8ad445875293c0",
+      "cds": null,
+      "districtCds": "53090102002",
+      "scope": "district",
+      "url": "https://www.dist102.org/vimages/shared/vnews/stories/61143eccc7393/26-27%20MES%20Handbook%2006.23.26.pdf",
+      "title": "MISSION STATEMENT",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:57.787Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5ed24a91e58812e1",
+      "cds": null,
+      "districtCds": "53090102002",
+      "scope": "district",
+      "url": "https://www.dist102.org/vimages/shared/vnews/stories/486004d1eac1e/Dist.102.Eval.Hndbk.2026.2027.pdf",
+      "title": "East Peoria District 86",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:58.742Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

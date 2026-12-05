@@ -1,0 +1,22 @@
+{
+  "cds": "12629686008080",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5893c35d48e43601",
+      "cds": null,
+      "districtCds": "12629680000000",
+      "scope": "district",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/5198/OSD/4943243/School_Handbook.pdf",
+      "title": "Orick Handbook 2015",
+      "schoolYear": "2014-15",
+      "fetchedAt": "2026-11-26T03:21:58.543Z",
+      "kind": "pdf",
+      "pages": 49,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

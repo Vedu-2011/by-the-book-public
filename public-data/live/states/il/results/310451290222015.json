@@ -1,0 +1,22 @@
+{
+  "cds": "310451290222015",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cccbcb5571c3b4d7",
+      "cds": null,
+      "districtCds": "31045129022",
+      "scope": "district",
+      "url": "https://www.sd129.org/district/student-handbook",
+      "title": "Student Handbook - West Aurora School District 129",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:53.542Z",
+      "kind": "html",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

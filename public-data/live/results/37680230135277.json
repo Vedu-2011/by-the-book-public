@@ -1,0 +1,22 @@
+{
+  "cds": "37680230135277",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2bf5225917aea897",
+      "cds": "37680230135277",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1795561328/cvesdorg/fr619mx6y0tfux5frqdf/Parent-StudentHandbook26-27.pdf",
+      "title": "Parent-StudentHandbook26-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:58.472Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

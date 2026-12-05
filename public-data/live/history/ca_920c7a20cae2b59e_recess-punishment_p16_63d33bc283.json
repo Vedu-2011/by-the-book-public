@@ -1,0 +1,29 @@
+{
+  "id": "ca:920c7a20cae2b59e:recess-punishment:p16:63d33bc283",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "920c7a20cae2b59e",
+  "sourceUrl": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+  "page": 16,
+  "quote": "Category II Infractions Cheating Harassment Defiance of authority Inappropriate behavior in the bathroom Aggressive Behavior Truancy Bus Citation #2 Consequences may include: Referral to the office Written behavior infraction Loss of recess Loss of bus privileges",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "27662336026710:920c7a20cae2b59e:recess-punishment:p16",
+    "27662336092688:920c7a20cae2b59e:recess-punishment:p16"
+  ],
+  "cds": [
+    "27662336026710",
+    "27662336092688"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

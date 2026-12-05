@@ -1,0 +1,50 @@
+{
+  "cds": "37684526059810",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f5b364f76f721d3b",
+      "cds": null,
+      "districtCds": "37684520000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1JQLh9k-4t82ZcrHe6ZJgX308i_stOyNP1WoVI_Cn_W8/edit",
+      "title": "SST Handbook-VUSD",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:55.106Z",
+      "kind": "gdoc",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5fac39536667f8ac",
+      "cds": null,
+      "districtCds": "37684520000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1iySNwq8R23lvsSmFrPWW8OtIHFPrncRpTi0R2FlPjy4/edit",
+      "title": "1- VUSD PBIS District Handbook - Aug. 2025",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:55.570Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c472986f286639c0",
+      "cds": null,
+      "districtCds": "37684520000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1wjUh30u1EctMPMZrco9SlNUXfDQtQveMPQNmwdr2ymE/edit",
+      "title": "Induction Handbook VUSD",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:56.402Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "ca:690e7c311351d9d4:recess-punishment:p11:40b97ae87a",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "690e7c311351d9d4",
+  "sourceUrl": "https://docs.google.com/document/d/1rGjRN8XesJfGPcteEJwcJEKslk6V2yWcO25ktgRyu0k/edit",
+  "page": 11,
+  "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "33670820135251:690e7c311351d9d4:recess-punishment:p11"
+  ],
+  "cds": [
+    "33670820135251"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1rGjRN8XesJfGPcteEJwcJEKslk6V2yWcO25ktgRyu0k/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

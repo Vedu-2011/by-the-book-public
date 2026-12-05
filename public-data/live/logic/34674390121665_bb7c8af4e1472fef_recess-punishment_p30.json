@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "findingId": "34674390121665:bb7c8af4e1472fef:recess-punishment:p30",
+  "findingIds": [
+    "34674390121665:bb7c8af4e1472fef:recess-punishment:p30"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "bb7c8af4e1472fef",
+    "title": "2026-2027 Parent Scholar Handbook",
+    "url": "https://www.ypsacharter.org/_files/ugd/d5ae59_9e6eeb270531448a855519896d510bdd.pdf",
+    "fileHash": "319b2084648c5da115f931504b2f2219da32ff9c42d615b39a995e2d47114b24",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/bb7c8af4e1472fef.jsonl"
+  },
+  "page": 30,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "4a9960f8d5df"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Teachers will facilitate their own lunch, P.E. or recess detentions and notify parents.",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Teachers will facilitate their own lunch, P.E. or recess detentions and notify parents.",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "Teachers will facilitate their own lunch, P.E. or recess detentions and notify parents.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "passages": [
+      {
+        "page": 6,
+        "start": 0,
+        "end": 693,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0001377,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Teachers will facilitate their own lunch, P.E. or recess detentions and notify parents."
+          ],
+          "force": [
+            "Teachers will facilitate their own lunch, P.E. or recess detentions and notify parents."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "e69f6f7adb2ae096549a5953652ea34ad74c26300bc925ea9d8021a8f3a0438f",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons"
+    ],
+    "cases": 12,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "3e6c63b56d649308b2bae22f23f60088325c328b55469ac68008cce5f6558b2d",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:30.257Z"
+}

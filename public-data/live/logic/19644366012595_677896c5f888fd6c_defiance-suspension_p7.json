@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "findingId": "19644366012595:677896c5f888fd6c:defiance-suspension:p7",
+  "findingIds": [
+    "19644366012595:677896c5f888fd6c:defiance-suspension:p7"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "677896c5f888fd6c",
+    "title": "School Handbook 2026-2027 SVMS Final Draft.docx",
+    "url": "https://resources.finalsite.net/images/v1784665265/cvusdorg/l1srvolxrt7gb6rsye4s/SchoolHandbook-2.pdf",
+    "fileHash": "3ec763bc2dc324e4b1c29872f0ac95ad9d9e57750977b44d39e4f38bb1b77c50",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/677896c5f888fd6c.jsonl"
+  },
+  "page": 7,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "fa604ec5668f"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "Repeated offenses can lead to suspension for defiance of authority.",
+      "page": 7,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Repeated offenses can lead to suspension for defiance of authority.",
+      "page": 7,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Repeated offenses can lead to suspension for defiance of authority.",
+      "page": 7,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "as_law_allows",
+      "words": "A student shall not be suspended from school or recommended for expulsion unless the superintendent or the principal of the school in which the student is enrolled determines that the student has:",
+      "page": 12,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "as_law_allows",
+      "words": "A pupil shall not be suspended or expelled for any of the acts enumerated in this section, unless that act is related to school activity or school attendance",
+      "page": 13,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "lawWordsKeepIt",
+      "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 6",
+    "whatHappened": "A student in grade 6 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "Repeated offenses can lead to suspension for defiance of authority.",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in any of grades 6 to 8, inclusive, shall not be suspended for any of the acts specified in paragraph (1). This paragraph is inoperative on July 1, 2029."
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 6.",
+      "This case takes \"yes\" on an open question: whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "passages": [
+      {
+        "page": 10,
+        "start": 2587,
+        "end": 3487,
+        "why": "except"
+      },
+      {
+        "page": 12,
+        "start": 1696,
+        "end": 2596,
+        "why": "unless"
+      },
+      {
+        "page": 13,
+        "start": 2452,
+        "end": 3352,
+        "why": "unless"
+      },
+      {
+        "page": 7,
+        "start": 2176,
+        "end": 3076,
+        "why": "definition"
+      },
+      {
+        "page": 5,
+        "start": 349,
+        "end": 1249,
+        "why": "definition"
+      },
+      {
+        "page": 11,
+        "start": 2698,
+        "end": 3598,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "as_law_allows",
+        "words": "A student shall not be suspended from school or recommended for expulsion unless the superintendent or the principal of the school in which the student is enrolled determines that the student has:",
+        "page": 12
+      },
+      {
+        "slot": "condition",
+        "value": "as_law_allows",
+        "words": "A pupil shall not be suspended or expelled for any of the acts enumerated in this section, unless that act is related to school activity or school attendance",
+        "page": 13
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "possible",
+    "costUsd": 0.0018134000000000002,
+    "note": "Saved answer reused. 2 fact(s) returned; 2 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "as_law_allows"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Repeated offenses can lead to suspension for defiance of authority."
+          ],
+          "force": [
+            "Repeated offenses can lead to suspension for defiance of authority."
+          ],
+          "reason": [
+            "Repeated offenses can lead to suspension for defiance of authority."
+          ],
+          "condition": [
+            "A student shall not be suspended from school or recommended for expulsion unless the superintendent or the principal of the school in which the student is enrolled determines that the student has:",
+            "A pupil shall not be suspended or expelled for any of the acts enumerated in this section, unless that act is related to school activity or school attendance"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        6,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "e6d91799a97649003cf7bdcaa433930fee1b42c78742a06e8a26e2a1c64ab95f",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "lawWordsKeepIt"
+    ],
+    "cases": 2,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "2379b4053c6678d27fec5114a7025b925eeeefbe5906999ef1a5f30ac0745325",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:22.317Z"
+}

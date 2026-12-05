@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-56425",
+  "code": "edc",
+  "section": "56425",
+  "status": "in_force",
+  "changeDate": "2008-01-01",
+  "handbooks": [
+    {
+      "handbookId": "6e008ecd52cc7ed2",
+      "familyId": "CA-district:12768020000000:|eligibility criteria eligibility criteria special education",
+      "title": "Eligibility Criteria Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    }
+  ]
+}

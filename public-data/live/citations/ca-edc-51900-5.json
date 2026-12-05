@@ -1,0 +1,29 @@
+{
+  "citationId": "ca-edc-51900-5",
+  "code": "edc",
+  "section": "51900.5",
+  "status": "in_force",
+  "changeDate": "2014-01-01",
+  "handbooks": [
+    {
+      "handbookId": "905645a6fc3c094e",
+      "familyId": "CA-district:36678500000000:+school:36678500000000:36678503630530+school:36678500000000:36678506059448+school:36678500000000:36678506059455+school:36678500000000:36678506107155+school:36678500000000:36678506108864+school:36678500000000:36678506111744+school:36678500000000:36678506114938|familyinformationhandbook familyinformationhandbook",
+      "title": "FamilyInformationHandbook-2024-Spanish.pdf",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "36678503630530",
+        "36678506059448",
+        "36678506059455",
+        "36678506107155",
+        "36678506108864",
+        "36678506111744",
+        "36678506114938"
+      ],
+      "pages": [
+        4,
+        45
+      ],
+      "quotes": []
+    }
+  ]
+}

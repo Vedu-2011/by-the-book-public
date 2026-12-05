@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "findingId": "34674390106898:156ba6e0c4ab1753:recess-punishment:p27",
+  "findingIds": [
+    "34674390106898:156ba6e0c4ab1753:recess-punishment:p27"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "156ba6e0c4ab1753",
+    "title": "2026-27 student and parent handbook",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/739a7753-11ea-42e0-9d49-1c9231d73f9b/26.27%20Handbook%20ENGv2.pdf",
+    "fileHash": "07b0e4cd6728276319e69221e4e51ae4ebfc7f6b204566d43e76effc10d07e32",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/156ba6e0c4ab1753.jsonl"
+  },
+  "page": 27,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "09ae5b98fd47"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of Recess or Other Preferred Activity Time-out during recess or another preferred activity",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Time-out during recess or another preferred activity is another possible consequence for students who require additional",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "is another possible consequence for students who require additional",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "forbidden",
+      "words": "Physical activity shall not be used or withheld as a form of punishment.",
+      "page": 40,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of Recess or Other Preferred Activity Time-out during recess or another preferred activity",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "passages": [
+      {
+        "page": 13,
+        "start": 1448,
+        "end": 2348,
+        "why": "unless"
+      },
+      {
+        "page": 40,
+        "start": 369,
+        "end": 1269,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "force",
+        "value": "forbidden",
+        "words": "Physical activity shall not be used or withheld as a form of punishment.",
+        "page": 40
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "possible",
+    "costUsd": 0.0003331,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed",
+          "forbidden"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of Recess or Other Preferred Activity Time-out during recess or another preferred activity"
+          ],
+          "force": [
+            "Time-out during recess or another preferred activity is another possible consequence for students who require additional",
+            "Physical activity shall not be used or withheld as a form of punishment."
+          ],
+          "reason": [
+            "is another possible consequence for students who require additional"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "9256fce313cc19966ffea990eef5b76652a6d08e0f26e3d410af3b15bf21c0c6",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force"
+    ],
+    "cases": 8,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "2e0bb2e04e843d75f1c3f676729f1130a11d0ab7f5fb01ff696f6eca6f2ae57b",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:30.091Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "49738820128330",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1bbdd1e3fe795d79",
+      "cds": null,
+      "districtCds": "49738820000000",
+      "scope": "district",
+      "url": "https://crpusd.org/files/galleries/04-2026_Attachment_2026-2027_Annual_Parent_Notice_English-0001.pdf",
+      "title": "Parent Annual Notice",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:21.459Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "352b1ae5d135183b",
+      "cds": null,
+      "districtCds": "49738820000000",
+      "scope": "district",
+      "url": "https://crpusd.org/files/galleries/PAN_Addendum_25-26_ENG.pdf",
+      "title": "2024-25 Annual Notice to Parents Addendum - EN",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:21.741Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

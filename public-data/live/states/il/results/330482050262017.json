@@ -1,0 +1,22 @@
+{
+  "cds": "330482050262017",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dd0489a04274cc12",
+      "cds": null,
+      "districtCds": "33048205026",
+      "scope": "district",
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1121/Galesburg_Cusd_205/dd23f520-e4d2-46d0-8cb4-6f0f85c005f1/2026-2027-CUSD-205-Code-of-Student-Conduct-%281%29.pdf?disposition=inline",
+      "title": "2026-2027 CUSD #205 Code of Student Conduct",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:43.136Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

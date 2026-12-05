@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37683386039259:4d796720d914c4ce:defiance-suspension:p25",
+  "findingIds": [
+    "37683386039259:4d796720d914c4ce:defiance-suspension:p25"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "4d796720d914c4ce",
+    "title": "*2026-2027 Parent Birney Handbook",
+    "url": "https://docs.google.com/document/d/1Y4PO5XtWHyyuL6nMmNKHH-Ic58UF7HGzhKi8k1ccqbo/edit",
+    "fileHash": "93d616bf891186a4af2fbc33486f722d13c719e26ed9841b6a650db3aa553e00",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/4d796720d914c4ce.jsonl"
+  },
+  "page": 25,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "88aef14ff98a"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "will warrant immediate referrals and suspensions",
+      "page": 25,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "will warrant immediate referrals and suspensions",
+      "page": 25,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "serious_harm",
+      "words": "as fighting, vandalism, theft, etc.",
+      "page": 25,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "as fighting, vandalism, theft, etc.",
+      "page": 25,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "also warrant referrals and/or suspensions",
+      "page": 25,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "also warrant referrals and/or suspensions",
+      "page": 25,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "behaviors that continually impede learning, including but not limited to serious defiance",
+      "page": 25,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "also warrant referrals and/or suspensions",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "passages": [
+      {
+        "page": 25,
+        "start": 0,
+        "end": 478,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "reason",
+        "value": "other",
+        "words": "in the case of serious violations of school behavior rules",
+        "page": 25
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0005774,
+    "note": "Saved answer reused. 1 fact(s) returned; 0 kept after the word check, 1 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "serious_harm",
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "will warrant immediate referrals and suspensions"
+          ],
+          "force": [
+            "will warrant immediate referrals and suspensions"
+          ],
+          "reason": [
+            "as fighting, vandalism, theft, etc.",
+            "as fighting, vandalism, theft, etc."
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "also warrant referrals and/or suspensions"
+          ],
+          "force": [
+            "also warrant referrals and/or suspensions"
+          ],
+          "reason": [
+            "behaviors that continually impede learning, including but not limited to serious defiance"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "cf9556a67ea0403198f6f059229c4738e2c727ee6276c5fc7cdc7e8b49826a80",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:37.319Z"
+}

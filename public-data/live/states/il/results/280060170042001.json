@@ -1,0 +1,36 @@
+{
+  "cds": "280060170042001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "652c98c0a8e54cb9",
+      "cds": null,
+      "districtCds": "28006017004",
+      "scope": "district",
+      "url": "http://ohiocommunityschooldistricts.com/wp-content/uploads/2026-27-Ohio-Schools-Student-Handbook.pdf",
+      "title": "2026-27 Student Handbook (Final) - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:19.239Z",
+      "kind": "pdf",
+      "pages": 70,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cef17332b22ef030",
+      "cds": null,
+      "districtCds": "28006017004",
+      "scope": "district",
+      "url": "http://ohiocommunityschooldistricts.com/wp-content/uploads/Annual-Notice-of-Medicaid-Public-Benefits.pdf",
+      "title": "SKM_558e21060309560",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:19.526Z",
+      "kind": "pdf",
+      "pages": 1,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

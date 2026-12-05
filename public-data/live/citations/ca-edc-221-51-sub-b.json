@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-221-51-sub-b",
+  "code": "edc",
+  "section": "221.51",
+  "status": "in_force",
+  "changeDate": "2019-01-01",
+  "handbooks": [
+    {
+      "handbookId": "c6305ce253af6808",
+      "familyId": "CA-district:36677770000000:|general-handbook:final 24 25 handbook 24",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        33
+      ],
+      "quotes": []
+    }
+  ]
+}

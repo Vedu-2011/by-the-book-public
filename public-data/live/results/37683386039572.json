@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039572",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0de502dfb4bd115f",
+      "cds": "37683386039572",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1W0KB7WqZYK_WKbuohi15opBA8dzjSaM_dNh5oRp3ozw/edit",
+      "title": "Family Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:41.225Z",
+      "kind": "gdoc",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

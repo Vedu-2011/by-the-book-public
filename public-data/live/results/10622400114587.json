@@ -1,0 +1,50 @@
+{
+  "cds": "10622400114587",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "10622400114587:6cf0091b4213f639:recess-punishment:p46",
+      "cds": "10622400114587",
+      "docId": "6cf0091b4213f639",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Intervention Examples- Small group lessons on pro-social behavior, Check-in Check-Out charts, Recess Academies, positive behavior charts, modified schedules or recesses.",
+      "page": 46,
+      "sourceUrl": "https://resources.finalsite.net/images/v1785537782/kesdorg/as31jahcdfpxsbpcffha/KECSD_Parent_Student_Handbook_2026-27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.007Z",
+      "lastSeen": "2026-11-29T09:00:20.032Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "6cf0091b4213f639:recess-punishment:46:Intervention Examples- Small gro"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "6cf0091b4213f639",
+      "cds": null,
+      "districtCds": "10622400000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785537782/kesdorg/as31jahcdfpxsbpcffha/KECSD_Parent_Student_Handbook_2026-27.pdf",
+      "title": "KECSD Parent Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:36.645Z",
+      "kind": "pdf",
+      "pages": 135,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "37754160139386",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b93120554846001b",
+      "cds": "37754160139386",
+      "districtCds": "37754160000000",
+      "scope": "school",
+      "url": "https://dwscbcy9jc8hm.cloudfront.net/sites/1059/comfy/cms/files/135749/files/original/EACS_Handbook-25_26_%281%29.pdf",
+      "title": "EACS Handbook-25/26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:48.683Z",
+      "kind": "pdf",
+      "pages": 119,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8afab9570bdaee71",
+      "cds": "37754160139386",
+      "districtCds": "37754160000000",
+      "scope": "school",
+      "url": "https://excelacademy.education/resources/handbook",
+      "title": "Handbook | Excel’s TK-12 Online School in CA",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:49.825Z",
+      "kind": "html",
+      "pages": 85,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

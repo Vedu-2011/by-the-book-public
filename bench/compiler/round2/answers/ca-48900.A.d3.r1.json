@@ -1,0 +1,13 @@
+{
+  "name": "ca-48900.A.d3",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "934b7c8b0ed6f34a",
+  "lawHash": "ab6a68c782a203418fd029c2b0c30317c363b881c74427597343fa7af648af64",
+  "prompt": "847dd69ff5eac012e47a620331dbfeb5f3afbbcc6503a46cc004c77b502c2380",
+  "text": "{\"title\":\"No suspension or expulsion without a determined serious act; defiance limits by grade\",\"lawCite\":\"Education Code 48900\",\"topic\":\"suspension and recommended expulsion of pupils\",\"covered\":{\"grades\":[-1,12],\"years\":[2024,2099],\"words\":[\"A pupil shall not be suspended from school or recommended for expulsion\",\"(Amended by Stats. 2024, Ch. 840, Sec. 1. (AB 2711) Effective January 1, 2025.)\"]},\"forbids\":[{\"id\":\"suspend_main\",\"action\":\"suspension\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"unless\":[{\"id\":\"determined\",\"when\":[{\"behavior\":[\"safety_threat\",\"serious_harm\",\"defiance\",\"other\"],\"meaning\":\"determined\"}],\"words\":\"unless the superintendent of the school district or the principal of the school in which the pupil is enrolled determines that the pupil has committed an act as defined pursuant to any of subdivisions (a) to (r), inclusive\"}],\"words\":\"A pupil shall not be suspended from school\"},{\"id\":\"expel_main\",\"action\":\"expulsion_recommend\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"unless\":[{\"id\":\"determined\",\"when\":[{\"behavior\":[\"safety_threat\",\"serious_harm\",\"defiance\",\"other\"],\"meaning\":\"determined\"}],\"words\":\"unless the superintendent of the school district or the principal of the school in which the pupil is enrolled determines that the pupil has committed an act as defined pursuant to any of subdivisions (a) to (r), inclusive\"}],\"words\":\"or recommended for expulsion\"},{\"id\":\"suspend_k5_defiance\",\"action\":\"suspension\",\"behaviors\":[\"defiance\"],\"grades\":[0,5],\"unless\":[{\"id\":\"sec48910\",\"when\":[{\"meaning\":\"sec48910\"}],\"words\":\"Except as provided in Section 48910\"}],\"words\":\"a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the ac",
+  "inputTokens": 5833,
+  "outputTokens": 8000,
+  "costUsd": 0.0045833,
+  "at": "2026-11-29T20:18:28.585Z"
+}

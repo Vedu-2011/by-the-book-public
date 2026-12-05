@@ -1,0 +1,27 @@
+{
+  "id": "il:5a785c6cd812f691:il-recess:p27:e04c26b486",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "5a785c6cd812f691",
+  "sourceUrl": "https://docs.google.com/document/d/1fbwzcu9CJPIU6GHTE-DZRMSvyXQfaodCiTu_u3DE90s/edit",
+  "page": 27,
+  "quote": "Consequences can include but are not limited to the following depending upon the severity of the offense: ● Loss of recess privileges",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "531020020042001:5a785c6cd812f691:il-recess:p27"
+  ],
+  "cds": [
+    "531020020042001"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1fbwzcu9CJPIU6GHTE-DZRMSvyXQfaodCiTu_u3DE90s/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

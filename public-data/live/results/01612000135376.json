@@ -1,0 +1,22 @@
+{
+  "cds": "01612000135376",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fd1188adce7ecf1e",
+      "cds": null,
+      "districtCds": "01612000000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1762464151/livermoreschoolscom/livermoreschoolscom/kr31o2e9f3d1tcongrxy/ChromebookHandbook-Spanish-Updated11625.pdf",
+      "title": "ChromebookHandbook-Spanish-Updated11625.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:57.387Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

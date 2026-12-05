@@ -1,0 +1,78 @@
+{
+  "cds": "07617886004543",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07617886004543:b273a67797ac724b:defiance-suspension:p21",
+      "cds": "07617886004543",
+      "docId": "b273a67797ac724b",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "No Student shall receive a suspension or recommendation for expulsion or be expelled solely on the basis of disruption or willful defiance",
+      "page": 21,
+      "sourceUrl": "https://docs.google.com/document/d/1RtUM4H2ww8-7yywFs8nxJxLwcyPNwgrzDut0ys5-kLk/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:02.677Z",
+      "lastSeen": "2026-11-29T09:00:02.677Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b273a67797ac724b:defiance-suspension:21:No Student shall receive a suspe"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "795814354cb2cb7a",
+      "cds": null,
+      "districtCds": "07617880000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/8a66e17f-3040-4785-ab57-93881dbe9d0f/Student%20Handbook%2026-27%20ENGLISH-%20V%2011-26.docx.pdf",
+      "title": "Student Handbook 26-27 ENGLISH- V 10-26.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:41.526Z",
+      "kind": "pdf",
+      "pages": 158,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "25465dfe1c1a3e64",
+      "cds": null,
+      "districtCds": "07617880000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ee1a2197-5958-4afb-bf1c-ad343ec2c773/Student%20Handbook%2026-27%20SPAN-V%207-26.docx%20-3.pdf",
+      "title": "Student Handbook 26-27 SPAN-V 7-26.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:41.872Z",
+      "kind": "pdf",
+      "pages": 165,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "b273a67797ac724b",
+      "cds": null,
+      "districtCds": "07617880000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1RtUM4H2ww8-7yywFs8nxJxLwcyPNwgrzDut0ys5-kLk/edit",
+      "title": "Code of Conduct.DM.26.27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:42.270Z",
+      "kind": "gdoc",
+      "pages": 70,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

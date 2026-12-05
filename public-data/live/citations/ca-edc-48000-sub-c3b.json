@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48000-sub-c3b",
+  "code": "edc",
+  "section": "48000",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "127c068cb6029d85",
+      "familyId": "CA-school:33103300000000:33103300137851|general-handbook:download 096321 37012a9323fb46e989392a47ed6c09e5",
+      "title": "Download Parent-Student Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33103300137851"
+      ],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    }
+  ]
+}

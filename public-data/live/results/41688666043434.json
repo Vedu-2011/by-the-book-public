@@ -1,0 +1,36 @@
+{
+  "cds": "41688666043434",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "835610888450d055",
+      "cds": null,
+      "districtCds": "41688660000000",
+      "scope": "district",
+      "url": "https://www.brssd.org/s/BRSSD-Annual-Notification-2026-27-English.pdf",
+      "title": "BRSSD Annual Notification 2026-27 - English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:12.161Z",
+      "kind": "pdf",
+      "pages": 61,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6892325427cf80d9",
+      "cds": null,
+      "districtCds": "41688660000000",
+      "scope": "district",
+      "url": "https://www.brssd.org/s/BRSSD-Annual-Notification-2026-27-Spanish.pdf",
+      "title": "Translated copy of BRSSD Annual Notification 2026-27 - Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:12.591Z",
+      "kind": "pdf",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

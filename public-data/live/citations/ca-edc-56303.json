@@ -1,0 +1,123 @@
+{
+  "citationId": "ca-edc-56303",
+  "code": "edc",
+  "section": "56303",
+  "status": "in_force",
+  "changeDate": "1980-07-28",
+  "handbooks": [
+    {
+      "handbookId": "f5b364f76f721d3b",
+      "familyId": "CA-district:37684520000000:+school:37684520000000:37684520105882+school:37684520000000:37684520111237+school:37684520000000:37684520126300+school:37684520000000:37684523730207+school:37684520000000:37684526040604+school:37684520000000:37684526040620+school:37684520000000:37684526040638+school:37684520000000:37684526040653+school:37684520000000:37684526107031+school:37684520000000:37684526110399+school:37684520000000:37684526110407|sst vusd edit",
+      "title": "SST Handbook-VUSD",
+      "schoolYear": null,
+      "schoolCds": [
+        "37684520105882",
+        "37684520111237",
+        "37684520126300",
+        "37684523730207",
+        "37684526040604",
+        "37684526040620",
+        "37684526040638",
+        "37684526040653",
+        "37684526107031",
+        "37684526110399",
+        "37684526110407"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20a7cc35e5ffcfe9",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:edit",
+      "title": "Parent Handbook 23-24.doc",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4e3c9dccd3f38c98",
+      "familyId": "CA-school:34674390000000:34674390121665|ypsa scholar d5ae59 0c7afcc3b3204a6d981590242e53a12c",
+      "title": "YPSA Parent & Scholar Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "34674390121665"
+      ],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7d05ca61c7fb810",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:usa edit",
+      "title": "USA Parent Handbook 25-26.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f9579d1ff4426f13",
+      "familyId": "CA-district:39685850000000:+school:39685850000000:39685856117675|general-handbook:microsoft word final clean lodiusdparent handbook eng",
+      "title": "Microsoft Word - Parent Handbook 2025-26 Final_Clean",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "39685856117675"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bb7c8af4e1472fef",
+      "familyId": "CA-school:34674390000000:34674390121665|scholar d5ae59 9e6eeb270531448a855519896d510bdd",
+      "title": "2026-2027 Parent Scholar Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34674390121665"
+      ],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dc4dfd0fa620cdca",
+      "familyId": "CA-school:30667460000000:30667466030829|rights westminster rights",
+      "title": "Parent Rights Handbook - Westminster School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30667466030829"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ebfdee02d32f3366",
+      "familyId": "CA-school:54105460000000:54105460124057|general-handbook:edit",
+      "title": "26-27 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "54105460124057"
+      ],
+      "pages": [
+        69
+      ],
+      "quotes": []
+    }
+  ]
+}

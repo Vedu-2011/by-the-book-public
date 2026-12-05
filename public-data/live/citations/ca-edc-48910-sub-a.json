@@ -1,0 +1,40 @@
+{
+  "citationId": "ca-edc-48910-sub-a",
+  "code": "edc",
+  "section": "48910",
+  "status": "in_force",
+  "changeDate": "2005-01-01",
+  "handbooks": [
+    {
+      "handbookId": "9c0854e0e0b580e7",
+      "familyId": "CA-school:43696740000000:43696740125443|general-handbook:sccds edit",
+      "title": "2026- 2027 SCCDS Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43696740125443"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e51a860d78c2dde5",
+      "familyId": "CA-district:43693690000000:+school:43693690000000:43693690107748+school:43693690000000:43693696046221+school:43693690000000:43693696046247+school:43693690000000:43693696046270+school:43693690000000:43693696046304+school:43693690000000:43693696089270|general-handbook:sy handbooksy englishdocx1",
+      "title": "Parent Handbook SY 2026-2027 English.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693690107748",
+        "43693696046221",
+        "43693696046247",
+        "43693696046270",
+        "43693696046304",
+        "43693696089270"
+      ],
+      "pages": [
+        62
+      ],
+      "quotes": []
+    }
+  ]
+}

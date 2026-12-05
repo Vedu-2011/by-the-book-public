@@ -1,0 +1,22 @@
+{
+  "cds": "45699550121640",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bd286cad64fe2797",
+      "cds": "45699550121640",
+      "districtCds": "45699550000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/477d01e5-b6b9-4d08-8647-1e09987a9c9e/2025.2026%20Student%20Parent%20Handbook.pdf",
+      "title": "Student Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:36.409Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

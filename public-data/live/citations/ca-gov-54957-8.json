@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-gov-54957-8",
+  "code": "gov",
+  "section": "54957.8",
+  "status": "in_force",
+  "changeDate": "2006-09-22",
+  "handbooks": [
+    {
+      "handbookId": "565711f1febd8744",
+      "familyId": "CA-district:58727280000000:|general-handbook",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    }
+  ]
+}

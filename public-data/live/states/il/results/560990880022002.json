@@ -1,0 +1,36 @@
+{
+  "cds": "560990880022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ed476aeb9573d45a",
+      "cds": null,
+      "districtCds": "56099088002",
+      "scope": "district",
+      "url": "https://chaneymonge.us/sites/default/files/2026-09/Parent-Student%20Handbook%202026-2027.pdf",
+      "title": "Parent-Student Handbook 2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:22.008Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0d4fe9d5e7c10443",
+      "cds": null,
+      "districtCds": "56099088002",
+      "scope": "district",
+      "url": "https://chaneymonge.us/sites/default/files/2026-07/Sports%20Handbook%20%202027.pdf",
+      "title": "Sports Handbook 2027.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:23.399Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

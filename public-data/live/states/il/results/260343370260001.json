@@ -1,0 +1,36 @@
+{
+  "cds": "260343370260001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9f0a4c2b0c5254ae",
+      "cds": null,
+      "districtCds": "26034337026",
+      "scope": "district",
+      "url": "https://www.southeastern337.com/UserFiles/Servers/Server_1009717/File/District/2026-2027/Misc/SOUTHEASTERN%20JUNIOR_SENIOR%20HIGH%20SCHOOL%202026-2027%20STUDENT%20HANDBOOK.pdf",
+      "title": "SOUTHEASTERN JUNIOR/SENIOR HIGH SCHOOL 2026-2027 STUDENT HANDBOOK",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:09.890Z",
+      "kind": "pdf",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3b7773e58bb11644",
+      "cds": null,
+      "districtCds": "26034337026",
+      "scope": "district",
+      "url": "https://www.southeastern337.com/UserFiles/Servers/Server_1009717/File/District/2026-2027/Misc/26-27%20Elementary%20Handbook.pdf",
+      "title": "26-27 Elementary Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:09.541Z",
+      "kind": "pdf",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

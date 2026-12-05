@@ -1,0 +1,36 @@
+{
+  "cds": "390550020262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "52c21c38d87c6df3",
+      "cds": null,
+      "districtCds": "39055002026",
+      "scope": "district",
+      "url": "https://d2dtwxh7k8oeww.cloudfront.net/media/uploads/grade-school/files/MFGS_IPA-st.handbook.Final.pdf",
+      "title": "MFGS/IPA - st.handbook.Final",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:09.895Z",
+      "kind": "pdf",
+      "pages": 63,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f8c64d7f9355f6f2",
+      "cds": null,
+      "districtCds": "39055002026",
+      "scope": "district",
+      "url": "https://d2dtwxh7k8oeww.cloudfront.net/media/uploads/middle-school/files/MFMS-Handbook-Model-IPA-Draft-1.pdf",
+      "title": "Middle School Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:10.138Z",
+      "kind": "pdf",
+      "pages": 108,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

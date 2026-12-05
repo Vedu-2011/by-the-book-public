@@ -1,0 +1,27 @@
+{
+  "id": "ca:e26e1909cc121862:recess-punishment:p2:d4965dfaf8",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "e26e1909cc121862",
+  "sourceUrl": "https://resources.finalsite.net/images/v1781284940/mcsdk12caus/h7fpseojuwc4jkayrnlu/ParentStudentHandbook2026-27.pdf",
+  "page": 2,
+  "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "24657716105647:e26e1909cc121862:recess-punishment:p2"
+  ],
+  "cds": [
+    "24657716105647"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1781284940/mcsdk12caus/h7fpseojuwc4jkayrnlu/ParentStudentHandbook2026-27.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

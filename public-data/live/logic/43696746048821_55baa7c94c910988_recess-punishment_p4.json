@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "findingId": "43696746048821:55baa7c94c910988:recess-punishment:p4",
+  "findingIds": [
+    "43696746048821:55baa7c94c910988:recess-punishment:p4"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "55baa7c94c910988",
+    "title": "Briarwood Handbook",
+    "url": "https://docs.google.com/document/d/13ql_x_JXD0Q6X-rgUoVwAV_pChEW1GDaYUwsd8S7KLU/edit",
+    "fileHash": "57a64dc513cf35a372f36c361f08c194e3aabf5b9ae1ff953e26e49f82a3014f",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/55baa7c94c910988.jsonl"
+  },
+  "page": 4,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "6591916b7ee1"
+  },
+  "facts": [],
+  "rejected": [],
+  "notStated": [],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "passages": [
+      {
+        "page": 4,
+        "start": 227,
+        "end": 1127,
+        "why": "unless"
+      },
+      {
+        "page": 2,
+        "start": 0,
+        "end": 517,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "none",
+    "verdictAfter": "none",
+    "costUsd": 0,
+    "note": "Not asked: the answer is already none."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "5363c2e030518e12d3fd3bdb1c1026a716e9909c4181c5e2b441edee9bbe9dc4",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 0,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "603f6b76f26722936592c0c4eb71fc0f4cfcdd8e5d2af50e3d2f7d8e58cfb576",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:49.550Z"
+}

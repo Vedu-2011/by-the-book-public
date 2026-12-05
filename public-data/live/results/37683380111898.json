@@ -1,0 +1,22 @@
+{
+  "cds": "37683380111898",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6ff8e5656008d3ae",
+      "cds": "37683380111898",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.aeacs.org/wp-content/uploads/2021/08/B2-AEA-Board-of-Trustees-Bylaws-and-Handbook-Policy-.pdf",
+      "title": "B2 AEA Board of Trustees Bylaws and Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:12:39.631Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

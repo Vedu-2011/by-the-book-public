@@ -1,0 +1,22 @@
+{
+  "cds": "21690101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "68b6a8e24492e270",
+      "cds": null,
+      "districtCds": "21690100000000",
+      "scope": "district",
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/703/Murray_County_Central_Schools/4e4b6748-e352-43ed-b34c-eac3919f515b/26-27-Elementary-Parent-Student-Handbook.pdf?disposition=inline",
+      "title": "Microsoft Word - 26-27 Preliminary Elementary Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:13.013Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

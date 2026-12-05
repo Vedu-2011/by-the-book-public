@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "findingId": "240470900042001:0245fd6453bffed2:il-recess:p18",
+  "findingIds": [
+    "240470900042001:0245fd6453bffed2:il-recess:p18"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "0245fd6453bffed2",
+    "title": "Parent-Student Handbook 2025-2026",
+    "url": "https://lisbon.k12.il.us/wp-content/uploads/2025/09/student-parent-handbook-2025-2026.pdf",
+    "fileHash": "a9807f28a116117ec4737f770972693e2a0eae4e8728353bfba7da27785da2e0",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/states/il/text/0245fd6453bffed2.jsonl"
+  },
+  "page": 18,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "e8a4ce13a058"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Students may be required to stay in at noon or other recess time to",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Students may be required to stay in at noon or other recess time to",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Students may be required to stay in at noon or other recess time to",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "passages": [
+      {
+        "page": 18,
+        "start": 694,
+        "end": 1594,
+        "why": "except"
+      },
+      {
+        "page": 20,
+        "start": 251,
+        "end": 1151,
+        "why": "unless"
+      },
+      {
+        "page": 33,
+        "start": 976,
+        "end": 1876,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0003221,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Students may be required to stay in at noon or other recess time to"
+          ],
+          "force": [
+            "Students may be required to stay in at noon or other recess time to"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "7dfd78f4c39856dae3cb85e39ed937d9fe062ab14b2a99f8a9e3a61f66744d92",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons"
+    ],
+    "cases": 6,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "db6440aee4717109b5225455e4d91a6a0fb842c391e91a2921bd64156c89240f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:02.123Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "04100410141085",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8a880fe4455d4114",
+      "cds": "04100410141085",
+      "districtCds": "04100410000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/b02712a9-3d2d-4e41-8f1c-e5d163dd7640/ACS%202026-2027%20Parent_Student%20Handbook%20.docx.pdf",
+      "title": "ACS 2026-2027 Parent/Student Handbook .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:36.701Z",
+      "kind": "pdf",
+      "pages": 137,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7025e094fad20a2e",
+      "cds": "04100410141085",
+      "districtCds": "04100410000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/dce9c507-a9f6-4067-842d-a5006f42a11d/Chico%202026_2027%20Achieve%20More-%20E.L.O.P%20Handbook%20-1.pdf",
+      "title": "Chico 2026/2027 Achieve More! E.L.O.P Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:38.545Z",
+      "kind": "pdf",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

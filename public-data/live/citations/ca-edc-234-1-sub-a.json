@@ -1,0 +1,33 @@
+{
+  "citationId": "ca-edc-234-1-sub-a",
+  "code": "edc",
+  "section": "234.1",
+  "status": "in_force",
+  "changeDate": "2024-06-29",
+  "handbooks": [
+    {
+      "handbookId": "715370746a5c4366",
+      "familyId": "CA-district:37679830000000:|bshs ms handbook english 20bshs ms 20handbook english",
+      "title": "2022-2023 BSHS/MS Handbook_English.docx",
+      "schoolYear": "2022-23",
+      "schoolCds": [],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7e7d984da179652b",
+      "familyId": "CA-school:04100410000000:04100410430090|redlined butte coe parental notifications m0196484 20butte 20coe 20annual 20parental 20notifications final",
+      "title": "REDLINED Butte COE Parental Notifications 2023  (M0196484.DOCX;4)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410430090"
+      ],
+      "pages": [
+        22
+      ],
+      "quotes": []
+    }
+  ]
+}

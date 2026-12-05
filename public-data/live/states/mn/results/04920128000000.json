@@ -1,0 +1,50 @@
+{
+  "cds": "04920128000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5b5a042f4529426b",
+      "cds": null,
+      "districtCds": "04920100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790955299/austink12mnus/xxxynohciqo35uqrg5zo/APSHandbook.pdf",
+      "title": "Austin Public Schools Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:36.720Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8ee7bdf38fe8e702",
+      "cds": null,
+      "districtCds": "04920100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1760379831/austink12mnus/kjzzimc53kojkjkn9cjv/506StudentRightsandResponsibilities.pdf",
+      "title": "Student Rights and Responsibilities",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:35.895Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "22d07e088b73fced",
+      "cds": null,
+      "districtCds": "04920100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785246006/austink12mnus/z4fc7rxhc9akbgd3kfc0/AustinPackersActivitiesFamilyHandbook-revised.pdf",
+      "title": "Austin Packers Activities Family Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:36.393Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

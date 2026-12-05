@@ -1,0 +1,64 @@
+{
+  "cds": "04615230110510",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04615230110510:c0fe7b0497e32390:recess-punishment:p18",
+      "cds": "04615230110510",
+      "docId": "c0fe7b0497e32390",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Consequences may include lunch detention, after school detention, Parent Conference, supported recess, alternative placement from the classroom, Behavior Intervention Lessons, etc.",
+      "page": 18,
+      "sourceUrl": "https://docs.google.com/document/d/1I1Yy4t2qbAm7TkBxjlit2-pwB6sKYp9johJN1Pce_Vc/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.162Z",
+      "lastSeen": "2026-11-29T09:00:24.162Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c0fe7b0497e32390:recess-punishment:18:Consequences may include lunch d"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "c0fe7b0497e32390",
+      "cds": "04615230110510",
+      "districtCds": "04615230000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1I1Yy4t2qbAm7TkBxjlit2-pwB6sKYp9johJN1Pce_Vc/edit",
+      "title": "2026/27 G.H. Handbook English/Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:10.961Z",
+      "kind": "gdoc",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2468231f1620d00e",
+      "cds": null,
+      "districtCds": "04615230000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/32752d65-cedd-4637-82e7-0d4b7cd51010/Early%20Childhood%20Parent_Handbook%2026-27.docx.pdf",
+      "title": "Early Childhood Parent_Handbook 26-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:14.426Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

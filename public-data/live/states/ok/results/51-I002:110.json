@@ -1,0 +1,22 @@
+{
+  "cds": "51-I002:110",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5c3fcd8f44c2a0e7",
+      "cds": null,
+      "districtCds": "51-I002",
+      "scope": "district",
+      "url": "https://oklahoma.gov/content/dam/ok/en/osde/documents/services/special-education/parents-rights/Parent%20Rights%20-%20September%202024.pdf",
+      "title": "Parents Rights - September 2024",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:04:59.775Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

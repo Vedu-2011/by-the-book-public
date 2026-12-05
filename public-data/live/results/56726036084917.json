@@ -1,0 +1,50 @@
+{
+  "cds": "56726036084917",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e07be800fd0e8801",
+      "cds": null,
+      "districtCds": "56726030000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786638384/simivalleyusdorg/obunzvv6wvesgl0gswbz/2026-2027PARENTSRIGHTSHANDBOOKFINAL-ENG.pdf",
+      "title": "2026-2027PARENTSRIGHTSHANDBOOKFINAL-ENG.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:32.033Z",
+      "kind": "pdf",
+      "pages": 61,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1bd262269484de42",
+      "cds": null,
+      "districtCds": "56726030000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786638384/simivalleyusdorg/ifx9k479lbhqupgu0dt0/2026-2027PARENTSRIGHTSHANDBOOKFINAL-SPA.pdf",
+      "title": "2026-2027PARENTSRIGHTSHANDBOOKFINAL-SPA.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:31.651Z",
+      "kind": "pdf",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "1a9c388175794150",
+      "cds": null,
+      "districtCds": "56726030000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1689371221/simivalleyusdorg/lla9nrwb4acktn8wtjrj/2023-2024-PARENTS-RIGHTS-HANDBOOK-FINAL-ENGLISH.pdf",
+      "title": "2023-2024-PARENTS-RIGHTS-HANDBOOK-FINAL-ENGLISH.pdf",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:25:32.571Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

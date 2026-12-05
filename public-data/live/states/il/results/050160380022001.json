@@ -1,0 +1,36 @@
+{
+  "cds": "050160380022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "56d050ccfa6af197",
+      "cds": null,
+      "districtCds": "05016038002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/157ojfzro9P8DYKeTmkhUMZWV_kw-QcNCfmY6BVOOLGU/edit",
+      "title": "The Joseph Sears School Parent/Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:44.573Z",
+      "kind": "gdoc",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "04dbd372275d57e9",
+      "cds": null,
+      "districtCds": "05016038002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/15qLqgsVyjBIRDUOmiyp2DmYiFrjDkUeftx8sehS8XuM/edit",
+      "title": "The Joseph Sears School Parent/Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:45.221Z",
+      "kind": "gdoc",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

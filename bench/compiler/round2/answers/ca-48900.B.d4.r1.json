@@ -1,0 +1,13 @@
+{
+  "name": "ca-48900.B.d4",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "42e12e217d094a98",
+  "lawHash": "ab6a68c782a203418fd029c2b0c30317c363b881c74427597343fa7af648af64",
+  "prompt": "536b818b04e339524e81e2901e0af3da5de9c6a3602aa158ab5a4e4f9b8439e4",
+  "text": "{\"title\":\"Education Code 48900: limits on suspension and expulsion of pupils\",\"lawCite\":\"California Education Code Section 48900\",\"topic\":\"Pupil suspension and expulsion limits\",\"covered\":{\"grades\":[0,12],\"years\":[2024,2099],\"words\":[\"A pupil shall not be suspended from school or recommended for expulsion\"]},\"forbids\":[{\"id\":\"suspend_no_listed_act\",\"action\":",
+  "inputTokens": 5313,
+  "outputTokens": 8000,
+  "costUsd": 0.0045313,
+  "at": "2026-11-29T20:19:30.383Z"
+}

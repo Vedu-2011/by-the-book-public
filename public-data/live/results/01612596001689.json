@@ -1,0 +1,22 @@
+{
+  "cds": "01612596001689",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dac9c83aef6fbfc4",
+      "cds": "01612596001689",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1789586751/ousdorg/shn8aouosgjusrj4ctn6/BurckhalterElementaryCommunityHandbook2627.pdf",
+      "title": "BurckhalterElementary Community Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:25.378Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

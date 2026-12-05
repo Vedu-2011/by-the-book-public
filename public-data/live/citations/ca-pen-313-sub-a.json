@@ -1,0 +1,135 @@
+{
+  "citationId": "ca-pen-313-sub-a",
+  "code": "pen",
+  "section": "313",
+  "status": "in_force",
+  "changeDate": "1995-01-01",
+  "handbooks": [
+    {
+      "handbookId": "01eb76f0b715c0cf",
+      "familyId": "CA-school:09100900000000:09100900136036+school:31669280000000:31669280121418+school:31669510000000:31669510135871|scholar 1211 scholar 1211",
+      "title": "Family-Scholar-Handbook-20251211.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "09100900136036",
+        "31669280121418",
+        "31669510135871"
+      ],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b8b2deec68260255",
+      "familyId": "CA-school:09100900000000:09100900136036+school:31669280000000:31669280121418+school:31669510000000:31669510135871|scholar scholar 1001",
+      "title": "Family / Scholar Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "09100900136036",
+        "31669280121418",
+        "31669510135871"
+      ],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d047f4c341b785af",
+      "familyId": "CA-school:09100900000000:09100900136036+school:31669280000000:31669280121418+school:31669510000000:31669510135871|scholar jaa online onlinefamilyscholarhandbook22 23 0725",
+      "title": "Family/Scholar Handbook for JAA Online Families",
+      "schoolYear": null,
+      "schoolCds": [
+        "09100900136036",
+        "31669280121418",
+        "31669510135871"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4d97ec1d4bedf25c",
+      "familyId": "CA-district:34673140000000:|general-handbook",
+      "title": "2025-26 Parent Handbook",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "27115357f5613930",
+      "familyId": "CA-district:34673140000000:+school:34673140000000:34673140135392+school:34673140000000:34673140135400|2026-27 district handbook",
+      "title": "2026-27 District Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34673140135392",
+        "34673140135400"
+      ],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "661fca7f09bc363b",
+      "familyId": "CA-school:30103060000000:30103060134056,30103060165357,30664640140061|general-handbook:ocasa tustin parent student handbook ocasa tustin parent student handbook",
+      "title": "OCASA_Tustin_Parent_Student_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060134056",
+        "30103060165357",
+        "30664640140061"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "82c2f5a96f3ea524",
+      "familyId": "CA-school:30103060000000:30103060134056,30103060165357,30664640140061|general-handbook:ocasa ln parent student handbook ocasa ln parent student handbook",
+      "title": "OCASA_LN_Parent_Student_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060134056",
+        "30103060165357",
+        "30664640140061"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a444d71adc68919c",
+      "familyId": "CA-school:37683380000000:37683383731189|scholar scholar 20handbook 26",
+      "title": "DRAFT Scholar Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683383731189"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bd0c58b893fb0486",
+      "familyId": "CA-school:37683380000000:37683383731189|scholar 20scholar 20handbook 26",
+      "title": "FINAL Scholar Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683383731189"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    }
+  ]
+}

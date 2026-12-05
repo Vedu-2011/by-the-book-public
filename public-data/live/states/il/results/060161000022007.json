@@ -1,0 +1,50 @@
+{
+  "cds": "060161000022007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b35e6f1aff04dfca",
+      "cds": null,
+      "districtCds": "06016100002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1756955561/bsd100org/lu4ej7yfiyeg7zk1nceo/FinalStudentHandbook2025-2026.pdf",
+      "title": "FinalStudentHandbook2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:04.858Z",
+      "kind": "pdf",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "58081378aa9ffdef",
+      "cds": null,
+      "districtCds": "06016100002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1758556419/bsd100org/dezbpzszie9c0ctqdn8r/FinalStudentHandbookSpanish2025-2026.pdf",
+      "title": "FinalStudentHandbookSpanish2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:04.997Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "f1745db87904bd71",
+      "cds": null,
+      "districtCds": "06016100002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1747647356/bsd100org/rue3aw8c8mzrwpr4skgv/StudenthandbookAttendance_Truancyupdate2024-2025.pdf",
+      "title": "StudenthandbookAttendance_Truancyupdate2024-2025.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:49:05.140Z",
+      "kind": "pdf",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

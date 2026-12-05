@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039796",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c52c17100a7bc9a9",
+      "cds": "37683386039796",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://jones.sandiegounified.org/UserFiles/Servers/Server_27873662/File/Parents/Parents%20Handbook/Family%20Handbook%2026.27%20-%20Google%20Docs.pdf",
+      "title": "Family Handbook 26.27 - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:57.018Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

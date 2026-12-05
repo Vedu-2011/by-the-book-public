@@ -1,0 +1,22 @@
+{
+  "cds": "260343470042005",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0ee5b72cb90be263",
+      "cds": null,
+      "districtCds": "26034347004",
+      "scope": "district",
+      "url": "https://www.laharpeeagles.org/pages/uploaded_files/Student%20Handbook%2026-27.pdf",
+      "title": "Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:51.836Z",
+      "kind": "pdf",
+      "pages": 63,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

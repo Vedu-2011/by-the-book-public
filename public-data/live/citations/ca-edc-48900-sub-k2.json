@@ -1,0 +1,73 @@
+{
+  "citationId": "ca-edc-48900-sub-k2",
+  "code": "edc",
+  "section": "48900",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "59f8f08d60d424b3",
+      "familyId": "CA-district:39754990000000:|general-handbook:042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach11421 042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach11421",
+      "title": "042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f12ff3edc90c3fc6",
+      "familyId": "CA-district:39754990000000:|general-handbook:tracy unified 042225edsvsadopttusdk 8andhighschoolstudent handbookchanges25 26 attach21421",
+      "title": "Tracy Unified   School District",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f58baaf2fd4c6874",
+      "familyId": "CA-district:34765050000000:+school:34765050000000:34765050106450+school:34765050000000:34765050142380+school:34765050000000:34765056032932+school:34765050000000:34765056033385+school:34765050000000:34765056033419+school:34765050000000:34765056033427+school:34765050000000:34765056033435+school:34765050000000:34765056033443+school:34765050000000:34765056033450+school:34765050000000:34765056033476+school:34765050000000:34765056033492+school:34765050000000:34765056033500+school:34765050000000:34765056033526+school:34765050000000:34765056033559+school:34765050000000:34765056033575+school:34765050000000:34765056033583+school:34765050000000:34765056033609+school:34765050000000:34765056066682+school:34765050000000:34765056105985|general-handbook:20twin 20rivers 20unified 20school 20district 20student 20and 20family 20handbook",
+      "title": "Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34765050106450",
+        "34765050142380",
+        "34765056032932",
+        "34765056033385",
+        "34765056033419",
+        "34765056033427",
+        "34765056033435",
+        "34765056033443",
+        "34765056033450",
+        "34765056033476",
+        "34765056033492",
+        "34765056033500",
+        "34765056033526",
+        "34765056033559",
+        "34765056033575",
+        "34765056033583",
+        "34765056033609",
+        "34765056066682",
+        "34765056105985"
+      ],
+      "pages": [
+        66
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "30664230131417",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2a602c39804a45df",
+      "cds": "30664230131417",
+      "districtCds": "30664230000000",
+      "scope": "school",
+      "url": "https://vibrantminds.us/wp-content/uploads/2026/08/A-Home-School-Handbook-26-27.pdf",
+      "title": "Handbook for 2026-2027 (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:51.782Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "adc713b4f1211350",
+      "cds": "30664230131417",
+      "districtCds": "30664230000000",
+      "scope": "school",
+      "url": "https://vibrantminds.us/wp-content/uploads/2025/12/2025-2026-school-handbook.pdf",
+      "title": "2025-2026-school-handbook.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:52.071Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

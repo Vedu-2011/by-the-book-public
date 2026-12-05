@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-60603",
+  "code": "edc",
+  "section": "60603",
+  "status": "in_force",
+  "changeDate": "2019-01-01",
+  "handbooks": [
+    {
+      "handbookId": "22b74cef4fca2c79",
+      "familyId": "CA-district:54755310000000:|general-handbook:dinuba unified dusdparent handbook26 27english",
+      "title": "Dinuba Unified School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "repealed:ca-edc-44807-5:a2a52a42286d5ae3:p20:14c128dbcf",
+  "kind": "repealed-rule",
+  "state": "CA",
+  "ruleId": "ca-edc-44807-5",
+  "docId": "a2a52a42286d5ae3",
+  "sourceUrl": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-English.pdf",
+  "page": 20,
+  "quote": "RESTRICTION A teacher may enact a 5 minute time out for disciplinary purposes during recess for TK-6th grade. (E.C. 44807.5) EXCLUSION The Board of Education may exclude students from attending school for any of the following: 1.",
+  "lawStart": "2024-01-01",
+  "findingIds": [],
+  "cds": [],
+  "linkUsed": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-English.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-01-23",
+      "timestamp": "20260123180843",
+      "archiveUrl": "https://web.archive.org/web/20260123180843/https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-English.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-01-23",
+  "lastSeen": "2026-01-23",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

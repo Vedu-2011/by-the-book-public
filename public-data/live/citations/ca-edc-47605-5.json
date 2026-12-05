@@ -1,0 +1,39 @@
+{
+  "citationId": "ca-edc-47605-5",
+  "code": "edc",
+  "section": "47605.5",
+  "status": "in_force",
+  "changeDate": "1999-01-01",
+  "handbooks": [
+    {
+      "handbookId": "b77c101bb76394bd",
+      "familyId": "CA-district:42104210000000:|charter petition charter school petition handbook",
+      "title": "Charter school petition handbook 2021",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        16
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "51a51313bb7625a4",
+      "familyId": "CA-school:32669690000000:32669693230083|annual notice to annual 20notice 20to 20parents 26",
+      "title": "Annual Notice to Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "32669693230083"
+      ],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    }
+  ]
+}

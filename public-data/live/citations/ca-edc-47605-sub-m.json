@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-47605-sub-m",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "3dd168d7f083eb3a",
+      "familyId": "CA-school:15636280000000:15636280138131|fiscal policies procedures manual heartland fiscal policies and procedures manual 06 25 cc",
+      "title": "2026-2027 Fiscal Policies and Procedures Manual",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "15636280138131"
+      ],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    }
+  ]
+}

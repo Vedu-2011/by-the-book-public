@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "findingId": "48705320122267:b20f6a48fe254dde:defiance-suspension:p16",
+  "findingIds": [
+    "48705320122267:b20f6a48fe254dde:defiance-suspension:p16"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "b20f6a48fe254dde",
+    "title": "Handbook v3",
+    "url": "https://docs.google.com/document/d/1mL-YA_Oms63wd1KpGQ-CmKcRXM9W-TNvJrUIkDjTy4E/edit",
+    "fileHash": "2ad932147758a3f543bbac40928d07eae517564c7a7a679cd5b065999f74ec8f",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/b20f6a48fe254dde.jsonl"
+  },
+  "page": 16,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "c02f59abfdee"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "may result in home suspension for defiance of authority",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "may result in home suspension",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Refusal to relinquish the device to a staff member",
+      "page": 16,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "may result in home suspension for defiance of authority",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "passages": [
+      {
+        "page": 13,
+        "start": 443,
+        "end": 1343,
+        "why": "unless"
+      },
+      {
+        "page": 21,
+        "start": 0,
+        "end": 750,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0002557,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "may result in home suspension for defiance of authority"
+          ],
+          "force": [
+            "may result in home suspension"
+          ],
+          "reason": [
+            "Refusal to relinquish the device to a staff member"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "5f8d3f142c9166af40f47a7b1ebc2d8f453724352d0c2d5468100bbbbc35c022",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:51.330Z"
+}

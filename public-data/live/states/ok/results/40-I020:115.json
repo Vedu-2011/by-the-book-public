@@ -1,0 +1,36 @@
+{
+  "cds": "40-I020:115",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8c11fab3f6ffe4d6",
+      "cds": null,
+      "districtCds": "40-I020",
+      "scope": "district",
+      "url": "https://www.panama.k12.ok.us/vimages/shared/vnews/stories/63012c209d41b/Elementary%20Handbook%202025%20and%202026.pdf",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:19.006Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0c79a6b41ee24f68",
+      "cds": null,
+      "districtCds": "40-I020",
+      "scope": "district",
+      "url": "https://www.panama.k12.ok.us/vimages/shared/vnews/stories/64e6ab4bca998/Elementary%20Handbook%202023.pdf",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-28T05:05:19.177Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

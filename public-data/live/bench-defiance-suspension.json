@@ -1,0 +1,212 @@
+{
+  "rule": "defiance-suspension",
+  "cardStatus": "on",
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T01:53:29.135Z",
+  "passages": 160,
+  "split": {
+    "dev": 60,
+    "frozen": 100
+  },
+  "sampleCoverage": {
+    "dev": {
+      "sampled": 60,
+      "scored": 56,
+      "skipped": 1,
+      "missingDecision": 3
+    },
+    "frozen": {
+      "sampled": 100,
+      "scored": 98,
+      "skipped": 0,
+      "missingDecision": 2
+    }
+  },
+  "engine": {
+    "decided": 154,
+    "missing": 6,
+    "levels": {
+      "clear": 12,
+      "possible": 11,
+      "none": 131
+    }
+  },
+  "keys": [
+    {
+      "id": "claude",
+      "kind": "ai",
+      "labeled": 100,
+      "labelers": {
+        "Claude Code (blind)": 100
+      }
+    },
+    {
+      "id": "codex",
+      "kind": "ai",
+      "labeled": 100,
+      "labelers": {
+        "Codex (blind)": 100
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "passageId": "112808351bfd28f5",
+      "reason": "belongs to no school we list (for example a high-school handbook on a K-8 network's website)"
+    }
+  ],
+  "scores": {
+    "claude": {
+      "dev": {
+        "labeled": 0,
+        "decided": 0,
+        "unclear": 0,
+        "conflicts": 0,
+        "clear": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "clearOrPossible": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      },
+      "frozen": {
+        "labeled": 98,
+        "decided": 94,
+        "unclear": 4,
+        "conflicts": 19,
+        "clear": {
+          "predicted": 8,
+          "truePositive": 8,
+          "precision": 1,
+          "recall": 0.42105263157894735
+        },
+        "clearOrPossible": {
+          "predicted": 15,
+          "truePositive": 12,
+          "precision": 0.8,
+          "recall": 0.631578947368421
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 8,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 4,
+            "not": 3,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 7,
+            "not": 72,
+            "unclear": 4
+          }
+        }
+      }
+    },
+    "codex": {
+      "dev": {
+        "labeled": 0,
+        "decided": 0,
+        "unclear": 0,
+        "conflicts": 0,
+        "clear": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "clearOrPossible": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      },
+      "frozen": {
+        "labeled": 98,
+        "decided": 96,
+        "unclear": 2,
+        "conflicts": 23,
+        "clear": {
+          "predicted": 8,
+          "truePositive": 8,
+          "precision": 1,
+          "recall": 0.34782608695652173
+        },
+        "clearOrPossible": {
+          "predicted": 15,
+          "truePositive": 13,
+          "precision": 0.8666666666666667,
+          "recall": 0.5652173913043478
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 8,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 5,
+            "not": 2,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 10,
+            "not": 71,
+            "unclear": 2
+          }
+        }
+      }
+    }
+  },
+  "gate": {
+    "rule": "precision of \"clear\" ≥ 0.9 on the hidden set against two AI keys (≥ 20 decided each, ≥ 10 clear calls both keys decided)",
+    "passed": false,
+    "reason": "claude (hidden set): precision of clear is 100.0% on 94 decided passages; codex (hidden set): precision of clear is 100.0% on 96 decided passages; only 8 clear calls on the hidden set that both AI keys decided (need 10)"
+  },
+  "state": "CA",
+  "publicWording": null,
+  "benchmarked": false
+}

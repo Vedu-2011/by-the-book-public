@@ -1,0 +1,36 @@
+{
+  "cds": "71-I249:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4053837777a80eb5",
+      "cds": null,
+      "districtCds": "71-I249",
+      "scope": "district",
+      "url": "https://www.grandfield.k12.ok.us/UserFiles/Servers/Server_106976/File/25-26%20Handbook%20updated%20July%2021%202025%20(1).docx.pdf",
+      "title": "25-26 Handbook updated July 21 2025 (1).docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:12.864Z",
+      "kind": "pdf",
+      "pages": 53,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9f46556ae1bed855",
+      "cds": null,
+      "districtCds": "71-I249",
+      "scope": "district",
+      "url": "https://www.grandfield.k12.ok.us/UserFiles/Servers/Server_106976/File/2025-2026/25-26%20Handbook.docx",
+      "title": "25-26 Handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:12.871Z",
+      "kind": "docx",
+      "pages": 53,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

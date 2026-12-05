@@ -1,0 +1,22 @@
+{
+  "cds": "19647330122242",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "607cc6b47a0d097c",
+      "cds": "19647330122242",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.teachps.org/_files/ugd/76c149_c2317965792141a58e4a58b3921261e8.pdf",
+      "title": "Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:04.746Z",
+      "kind": "pdf",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

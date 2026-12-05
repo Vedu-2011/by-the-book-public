@@ -1,0 +1,22 @@
+{
+  "cds": "560990910022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9daf195512169e59",
+      "cds": null,
+      "districtCds": "56099091002",
+      "scope": "district",
+      "url": "https://www.d91.net/uploads/1/1/7/0/11700295/d91_district_handbook_26-27.pdf",
+      "title": "D91 District Handbook 26-27.docx - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:50.402Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

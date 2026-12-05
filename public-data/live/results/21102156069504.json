@@ -1,0 +1,22 @@
+{
+  "cds": "21102156069504",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a50c62d3f4f3ce0f",
+      "cds": null,
+      "districtCds": "21102150000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1707921032/marinschoolsorg/v86gdig3n4fhohqvq80i/SARBhandbook42012.pdf",
+      "title": "School Attendance Review Board Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:03.597Z",
+      "kind": "pdf",
+      "pages": 174,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

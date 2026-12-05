@@ -1,0 +1,36 @@
+{
+  "id": "repealed:ca-edc-44807-5:5a3ab46815e82354:p20:410d7360ba",
+  "kind": "repealed-rule",
+  "state": "CA",
+  "ruleId": "ca-edc-44807-5",
+  "docId": "5a3ab46815e82354",
+  "sourceUrl": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-Spanish.pdf",
+  "page": 20,
+  "quote": "RESTRICCIÓN Un maestro puede restringir con fines disciplinarios el tiempo que un alumno bajo su supervisión tiene permiso para el recreo. (E.C.44807.5) DETENCIÓN Los estudiantes pueden ser detenidos por motivos disciplinarios u otros hasta una hora después del cierre del día escolar máximo.",
+  "lawStart": "2024-01-01",
+  "findingIds": [],
+  "cds": [],
+  "linkUsed": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-Spanish.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-01-23",
+      "timestamp": "20260123162441",
+      "archiveUrl": "https://web.archive.org/web/20260123162441/https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/81/Student-Parent-Handbook-Spanish.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-01-23",
+  "lastSeen": "2026-01-23",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

@@ -1,0 +1,216 @@
+{
+  "lawId": "ct-10-221o",
+  "rule": "bench/compiler/rules/ct-10-221o.A.json",
+  "cases": [
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "incomplete_work"
+      },
+      "target": "b5: not allowed",
+      "expect": "always",
+      "sentence": "A grade 3 student did not finish a schoolwork assignment, in the 2026-27 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 12,
+        "behavior": "incomplete_work"
+      },
+      "target": "b5: top grade",
+      "expect": "always",
+      "sentence": "A grade 12 student did not finish a schoolwork assignment, in the 2026-27 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "incomplete_work"
+      },
+      "target": "b5: lowest grade",
+      "expect": "always",
+      "sentence": "A TK student did not finish a schoolwork assignment, in the 2026-27 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2022,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "incomplete_work"
+      },
+      "target": "b5: first year",
+      "expect": "always",
+      "sentence": "A grade 3 student did not finish a schoolwork assignment, in the 2022-23 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "incomplete_work"
+      },
+      "target": "b5: last year",
+      "expect": "always",
+      "sentence": "A grade 3 student did not finish a schoolwork assignment, in the 2099-00 school year, and loses recess (or spends it in detention). The law does not allow this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2021,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "incomplete_work"
+      },
+      "target": "b5: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student did not finish a schoolwork assignment, in the 2021-22 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "b5: behavior not named",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "recess_changed",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "incomplete_work"
+      },
+      "target": "b5: another consequence",
+      "expect": "never",
+      "sentence": "A grade 3 student did not finish a schoolwork assignment, in the 2026-27 school year, and gets recess only in a changed or supervised form. The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 12,
+        "behavior": "misbehavior"
+      },
+      "target": "b2: top grade",
+      "expect": "sometimes",
+      "sentence": "A grade 12 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "misbehavior"
+      },
+      "target": "b2: lowest grade",
+      "expect": "sometimes",
+      "sentence": "A TK student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2022,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "b2: first year",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2022-23 school year, and loses recess (or spends it in detention). It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "b2: last year",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2099-00 school year, and loses recess (or spends it in detention). It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2021,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "b2: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2021-22 school year, and loses recess (or spends it in detention). The law allows this."
+    },
+    {
+      "consequence": "recess_changed",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "b2: another consequence",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and gets recess only in a changed or supervised form. The law allows this."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "19646836014781",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0440cf1ee2d3cee3",
+      "cds": "19646836014781",
+      "districtCds": "19646830000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1zce9qlaqRJF6qYK74OyIG8oTaly1AJC89x9x9sQ2Lng/edit",
+      "title": "AEW SSC and ELAC Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:41.242Z",
+      "kind": "gdoc",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fb31b7e3aa3276fc",
+      "cds": null,
+      "districtCds": "19646830000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1SM7bqC3l9MJqVY6Lcc909R4X47kK6L1A/edit",
+      "title": "Legal Notification 2026-27 School Year.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:19.839Z",
+      "kind": "gdoc",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

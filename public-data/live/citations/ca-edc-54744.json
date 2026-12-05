@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-54744",
+  "code": "edc",
+  "section": "54744",
+  "status": "in_force",
+  "changeDate": "2000-07-05",
+  "handbooks": [
+    {
+      "handbookId": "d123bb06e8e796d2",
+      "familyId": "CA-school:41690050000000:41690056044424|general-handbook:clifford",
+      "title": "Student & Parent Handbook - Clifford School",
+      "schoolYear": null,
+      "schoolCds": [
+        "41690056044424"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    }
+  ]
+}

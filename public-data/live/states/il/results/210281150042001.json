@@ -1,0 +1,79 @@
+{
+  "cds": "210281150042001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "210281150042001:5ee09217ad5e8a14:il-recess:p26",
+      "cds": "210281150042001",
+      "docId": "5ee09217ad5e8a14",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "The student is required to sit out for 10 minutes at recess or PE for behavior and/or misconduct if the student has lost Dojo points (Loss of 1 to 5 points).",
+      "page": 26,
+      "sourceUrl": "https://www.ewinggradeschool.org/UserFiles/Servers/Server_20448887/Image/Ewing%20Grade%20School%20Final%2026-27%20Handbook.docx",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:38.032Z",
+      "lastSeen": "2026-11-29T09:00:38.032Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "5ee09217ad5e8a14:il-recess:26:The student is required to sit o"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "210281150042001:5ee09217ad5e8a14:il-recess:p27",
+      "cds": "210281150042001",
+      "docId": "5ee09217ad5e8a14",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Due to behavior and/or misconduct in a school day, the student will lose 20 minutes of recess or PE.",
+      "page": 27,
+      "sourceUrl": "https://www.ewinggradeschool.org/UserFiles/Servers/Server_20448887/Image/Ewing%20Grade%20School%20Final%2026-27%20Handbook.docx",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:38.035Z",
+      "lastSeen": "2026-11-29T09:00:38.035Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "5ee09217ad5e8a14:il-recess:27:Due to behavior and/or misconduc"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "5ee09217ad5e8a14",
+      "cds": null,
+      "districtCds": "21028115004",
+      "scope": "district",
+      "url": "https://www.ewinggradeschool.org/UserFiles/Servers/Server_20448887/Image/Ewing%20Grade%20School%20Final%2026-27%20Handbook.docx",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:41.970Z",
+      "kind": "docx",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,52 @@
+{
+  "cds": "16639586113120",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "16639586113120:fd3250e02dd08414:defiance-suspension:p52",
+      "cds": "16639586113120",
+      "docId": "fd3250e02dd08414",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Any student who engages in misconduct, disrupts school bus travel, disrespects the school bus driver, or jeopardizes the safety of school bus rides is subject to disciplinary action, including suspension or removal from the bus",
+      "page": 52,
+      "sourceUrl": "https://docs.google.com/document/d/1rbAgYHdUOFGYz3CsEnGPIQG911X7oZf4uznrTbacD90/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.091Z",
+      "lastSeen": "2026-11-29T09:00:20.091Z",
+      "status": "open",
+      "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "fd3250e02dd08414:defiance-suspension:52:Any student who engages in misco"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "fd3250e02dd08414",
+      "cds": null,
+      "districtCds": "16639580000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1rbAgYHdUOFGYz3CsEnGPIQG911X7oZf4uznrTbacD90/edit",
+      "title": "2026/2027 Parent-Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:37.979Z",
+      "kind": "gdoc",
+      "pages": 104,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

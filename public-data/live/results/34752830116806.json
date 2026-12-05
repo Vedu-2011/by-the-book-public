@@ -1,0 +1,50 @@
+{
+  "cds": "34752830116806",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d72050602a8bef9f",
+      "cds": null,
+      "districtCds": "34752830000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782852940/natomasunifiedorg/q6bd7q4wrd3fhq4nt6gw/NewParent_Student-CoverSheetandIntroduction_1.pdf",
+      "title": "New Parent/Student- Cover Sheet and Introduction",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:53.874Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "008801e94031d616",
+      "cds": "34752830116806",
+      "districtCds": "34752830000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787845902/natomasunifiedorg/r8ja37230jpew22ctkim/26_27HAHSiteHandbook1.pdf",
+      "title": "26/27  HAH Site Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:54.262Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5eb9892797e7f8ab",
+      "cds": "34752830116806",
+      "districtCds": "34752830000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787846002/natomasunifiedorg/erzg3ybfczwijbucxvn3/HAHTierIPBISHandbook26_27.pdf",
+      "title": "HAH Tier I PBIS Handbook 26/27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:54.262Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

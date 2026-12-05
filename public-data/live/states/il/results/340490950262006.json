@@ -1,0 +1,50 @@
+{
+  "cds": "340490950262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1ec720e57d25a589",
+      "cds": null,
+      "districtCds": "34049095026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782791984/lz95org/cn3u1hdqzpthpmgenpns/26-27Parent-StudentHandbookFINAL.pdf",
+      "title": "26-27 Parent-Student Handbook (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:01.909Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "00ec1aabbd5df1d4",
+      "cds": null,
+      "districtCds": "34049095026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785857174/lz95org/aomy3t7qe7dxl29gb99i/26-27Parent-StudentHandbookPROPOSEDUPDATES_Ukrainian.pdf",
+      "title": "26-27 Parent-Student Handbook (Ukranian)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:02.149Z",
+      "kind": "pdf",
+      "pages": 104,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cdaaa68a84431a19",
+      "cds": null,
+      "districtCds": "34049095026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785857175/lz95org/l2jdu08km0yxdi4f3xgz/26-27Parent-StudentHandbookPROPOSEDUPDATES_Russian.pdf",
+      "title": "26-27 Parent-Student Handbook (Russian)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:03.126Z",
+      "kind": "pdf",
+      "pages": 112,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "45699140135624",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3322725b13841308",
+      "cds": "45699140135624",
+      "districtCds": "45699140000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/17764abc-2af6-48c0-8a93-fd81efee4b92/SP%20TLC%20Parent%20Handbook%202025-26%20%20.pdf",
+      "title": "SP TLC Parent Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:10.395Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "9b027cfdcb258ed8",
+      "cds": "45699140135624",
+      "districtCds": "45699140000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/19e95eb5-6f3b-4040-aa61-0673e17ec1a9/Eng%20TLC%20Parent%20Handbook%202025-26%20English.pdf",
+      "title": "TLC Parent Handbook 2025-26 English",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:10.728Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

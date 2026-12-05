@@ -1,0 +1,22 @@
+{
+  "cds": "57726786118905",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "12dcb024f86c6dca",
+      "cds": "57726786118905",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://montgomery.djusd.net/UserFiles/Servers/Server_1996204/File/MME%20Handbook%2025-26.pdf",
+      "title": "MME Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:16.716Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

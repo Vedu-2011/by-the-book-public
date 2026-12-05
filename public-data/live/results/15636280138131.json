@@ -1,0 +1,36 @@
+{
+  "cds": "15636280138131",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "700d8a3f4bbbd950",
+      "cds": "15636280138131",
+      "districtCds": "15636280000000",
+      "scope": "school",
+      "url": "https://sites.google.com/heartlandcharterschool.com/hcsparentstudenthandbook",
+      "title": "Heartland Charter Parent & Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:16.448Z",
+      "kind": "html",
+      "pages": 162,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3dd168d7f083eb3a",
+      "cds": "15636280138131",
+      "districtCds": "15636280000000",
+      "scope": "school",
+      "url": "https://dwscbcy9jc8hm.cloudfront.net/sites/1639/comfy/cms/files/149410/files/original/2026-2027_Heartland_Fiscal_Policies_and_Procedures_Manual_06.25.2026_CC.pdf",
+      "title": "2026-2027 Fiscal Policies and Procedures Manual",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:17.560Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

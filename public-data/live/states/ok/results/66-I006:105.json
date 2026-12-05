@@ -1,0 +1,36 @@
+{
+  "cds": "66-I006:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0ce2b1596aca9841",
+      "cds": null,
+      "districtCds": "66-I006",
+      "scope": "district",
+      "url": "https://www.sequoyaheagles.net/pages/uploaded_files/Sequoyah_Elementary_Handbook_2026-2027.docx.pdf",
+      "title": "Sequoyah_Elementary_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:59.682Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "62025a12e744ca0d",
+      "cds": null,
+      "districtCds": "66-I006",
+      "scope": "district",
+      "url": "https://www.sequoyaheagles.net/pages/uploaded_files/Handbook%20Secondary%202026-2027.pdf",
+      "title": "Student Handbook (6th/12th)-2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:59.673Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

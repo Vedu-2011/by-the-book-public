@@ -1,0 +1,36 @@
+{
+  "cds": "03060101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b564e316f82786af",
+      "cds": null,
+      "districtCds": "03060100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1bm9Iw-nhFeZMHFVxjB7xOh9JCLiIuPAKrutADbWP-MM/edit",
+      "title": "ELEMENTARY HANDBOOK 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:44.372Z",
+      "kind": "gdoc",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1562677d0b299cf0",
+      "cds": null,
+      "districtCds": "03060100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1Z8czPfnf9hpRiIEsIfWv48IfyYaaSDaT-hUPgQPsr_w/edit",
+      "title": "Secondary Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:44.537Z",
+      "kind": "gdoc",
+      "pages": 50,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

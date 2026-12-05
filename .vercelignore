@@ -1,0 +1,13 @@
+# Never upload the raw handbooks folder or test output to Vercel. Leading "/" = only at the project root
+# (a bare "data/" would also drop app/data/).
+/data/
+/test-results/
+/playwright-report/
+/.claude/
+/docs/screenshots/
+# The label page is for Vedhanth's computer only (npm run label); never upload it.
+/tools/
+# Crawl Live (npm run crawl:live) runs on Vedhanth's computer only; never upload it.
+/pipeline/live/
+# Tests run on this computer, not on Vercel (some import the folders above, which would break Next's type check).
+/tests/

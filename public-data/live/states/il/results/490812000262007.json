@@ -1,0 +1,22 @@
+{
+  "cds": "490812000262007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9935c4e892f62306",
+      "cds": null,
+      "districtCds": "49081200026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786313080/sherrardus/lemzso6tf9gxemodn8l2/ElementaryFamilyHandbook26-27.pdf",
+      "title": "ElementaryFamilyHandbook26-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:06.633Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

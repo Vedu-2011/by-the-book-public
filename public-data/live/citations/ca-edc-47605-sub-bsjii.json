@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-47605-sub-bsjii",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "9cde0746788056b3",
+      "familyId": "CA-school:30103060000000:30103060165266|general-handbook:engagement policy 19",
+      "title": "Parent and Family Engagement Policy",
+      "schoolYear": null,
+      "schoolCds": [
+        "30103060165266"
+      ],
+      "pages": [
+        85
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20f0122dbbdc5d7f",
+      "familyId": "CA-school:30103060000000:30103060165266|general-handbook:updated 1129 updated 1129",
+      "title": "26-27 Parent Family Handbook- updated 20261129",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060165266"
+      ],
+      "pages": [
+        85
+      ],
+      "quotes": []
+    }
+  ]
+}

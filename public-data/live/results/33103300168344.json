@@ -1,0 +1,22 @@
+{
+  "cds": "33103300168344",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b7dc79443cd72c5e",
+      "cds": "33103300168344",
+      "districtCds": "33103300000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787789384/altus4ucom/ibes9piutpvvotzidfdz/2026-27ASSCStudentParentHandbook_062426.pdf",
+      "title": "2026-27ASSCStudentParentHandbook_062426.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:48.723Z",
+      "kind": "pdf",
+      "pages": 209,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "05530101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a1d1484f5ded1284",
+      "cds": null,
+      "districtCds": "05530100000000",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/378a998ec3eb4b62968a633488319386.pdf",
+      "title": "Elementary 2026-2027 Student Handbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:25.965Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a94a01c4a585ee79",
+      "cds": null,
+      "districtCds": "05530100000000",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/2044ebc528f942d5917a55d1b118d7ad.pdf",
+      "title": "FINAL 2025-26 student handbook - August 14, 11:25 AM",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:40:26.092Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

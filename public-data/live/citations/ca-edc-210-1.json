@@ -1,0 +1,70 @@
+{
+  "citationId": "ca-edc-210-1",
+  "code": "edc",
+  "section": "210.1",
+  "status": "in_force",
+  "changeDate": "2008-01-01",
+  "handbooks": [
+    {
+      "handbookId": "88f6c7f95c5598dd",
+      "familyId": "CA-district:09619030000000:|annual notification rights lake tahoe unified annual notification parentsstudents rights",
+      "title": "Annual Notification of Parents'/Students' Rights - Lake Tahoe Unified School District",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        35,
+        41
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "607cc6b47a0d097c",
+      "familyId": "CA-school:19647330000000:19647330122242|general-handbook:76c149 c2317965792141a58e4a58b3921261e8",
+      "title": "Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330122242"
+      ],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7eacc942a5a91a1b",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook:english english",
+      "title": "2026-27ParentStudentHandbook-English_6-24-2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        96,
+        99
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "972c9ed883980532",
+      "familyId": "CA-district:15633620000000:|pbvusd annual notice pbvusdannualnotice parent",
+      "title": "PBVUSD Annual Notice/Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        98
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e89adab653453916",
+      "familyId": "CA-district:40104050000000:|antp antp",
+      "title": "2026-27 ANTP-English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        65
+      ],
+      "quotes": []
+    }
+  ]
+}

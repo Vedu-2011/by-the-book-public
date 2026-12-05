@@ -1,0 +1,58 @@
+{
+  "cds": "410570020262003",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "410570020262003:28d104866c70edd2:il-recess:p23",
+      "cds": "410570020262003",
+      "docId": "28d104866c70edd2",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+      "page": 23,
+      "sourceUrl": "https://docs.google.com/document/d/1p5Q4a3dCFSl3NSyulGukhmG9DbAljV68dEgrBVCXAXo/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:41.371Z",
+      "lastSeen": "2026-11-29T09:00:41.372Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "28d104866c70edd2:il-recess:23:Detention – The student may serv",
+        "28d104866c70edd2:il-recess:23:Some examples of these alternati"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "28d104866c70edd2",
+      "cds": "410570020262003",
+      "districtCds": "41057002026",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1p5Q4a3dCFSl3NSyulGukhmG9DbAljV68dEgrBVCXAXo/edit",
+      "title": "Final 26-27 Marine Elementary Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:17.540Z",
+      "kind": "gdoc",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

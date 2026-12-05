@@ -1,0 +1,22 @@
+{
+  "cds": "041013230262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f5f7354faa1184d5",
+      "cds": null,
+      "districtCds": "04101323026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786736782/winnebagoschoolsorg/gig3j9qyhwbvunah3xmb/2026-27StudentHandbookupdated.pdf",
+      "title": "2026-27StudentHandbookupdated.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:51.607Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "190220200022003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9854f5dd5148db5e",
+      "cds": null,
+      "districtCds": "19022020002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1772647642/esd20org/imbzfmkr2g3sdoxiddvt/D20Parent-StudentTechnologyHandbookandAcceptableUseAgreement2026-27FINALSPANISH.pdf",
+      "title": "D20Parent-StudentTechnologyHandbookandAcceptableUseAgreement2026-27FINALSPANISH.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:40.108Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "3ca4e11170ea4e01",
+      "cds": null,
+      "districtCds": "19022020002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1772038262/esd20org/z7nv4phrmvyyftphjmfh/ParentStudentHandbook2-25-26FinalSpanish_1.pdf",
+      "title": "ParentStudentHandbook2-25-26FinalSpanish_1.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:40.211Z",
+      "kind": "pdf",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "b865379e15537e7e",
+      "cds": null,
+      "districtCds": "19022020002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1788897342/esd20org/ktrnz0emofsvah12599y/ParentStudentHandbook9-8-26_English.pdf",
+      "title": "ParentStudentHandbook9-8-26_English.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:40.438Z",
+      "kind": "pdf",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

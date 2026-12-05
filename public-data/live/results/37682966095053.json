@@ -1,0 +1,22 @@
+{
+  "cds": "37682966095053",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7abad8222364738b",
+      "cds": "37682966095053",
+      "districtCds": "37682960000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ObqoLa3cGQFPqvy2B1518djd6NFQqoWmQewiqZ1rK-E/edit",
+      "title": "2026-27 TBES Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:45.991Z",
+      "kind": "gdoc",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

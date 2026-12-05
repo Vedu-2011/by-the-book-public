@@ -1,0 +1,36 @@
+{
+  "cds": "260343270042002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a3d26ca75f8ccb59",
+      "cds": null,
+      "districtCds": "26034327004",
+      "scope": "district",
+      "url": "https://www.dcbulldogs.com/vimages/shared/vnews/stories/5972200e5b821/Student%20Handbook%202025-2026.pdf",
+      "title": "Student Handbook 202",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:57.188Z",
+      "kind": "pdf",
+      "pages": 84,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3790bbbbfaef59a7",
+      "cds": null,
+      "districtCds": "26034327004",
+      "scope": "district",
+      "url": "https://www.dcbulldogs.com/pages/uploaded_files/Student%20Handbook%202026-2027.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:55.323Z",
+      "kind": "pdf",
+      "pages": 93,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

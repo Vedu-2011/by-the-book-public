@@ -1,0 +1,64 @@
+{
+  "citationId": "ca-edc-234-5-sub-c",
+  "code": "edc",
+  "section": "234.5",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "d917f0585ccc6062",
+      "familyId": "CA-district:16639900000000:+school:16639900000000:16639900116699+school:16639900000000:16639906010557|general-handbook:elementary pioneer union elementary",
+      "title": "Elementary School Student & Parent Handbook – Pioneer Union Elementary School District",
+      "schoolYear": null,
+      "schoolCds": [
+        "16639900116699",
+        "16639906010557"
+      ],
+      "pages": [
+        3
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "69afb1a402f4af70",
+      "familyId": "CA-school:39686270000000:39686270127191|general-handbook:26 27 pshb",
+      "title": "Parent Student Handbook [PDF]",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "39686270127191"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c1226f5456bcc240",
+      "familyId": "CA-district:16639900000000:+school:16639900000000:16639900116699+school:16639900000000:16639906010557|general-handbook:puesd parent handbook middleschool puesd parent handbook middleschool",
+      "title": "puesd_parent-student-handbook_middleschool",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "16639900116699",
+        "16639906010557"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e945ce48fcd109f0",
+      "familyId": "CA-district:16639900000000:+school:16639900000000:16639900116699+school:16639900000000:16639906010557|general-handbook:puesd parent handbook elementary puesd parent handbook elementary",
+      "title": "puesd_parent-student-handbook_elementary",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "16639900116699",
+        "16639906010557"
+      ],
+      "pages": [
+        10
+      ],
+      "quotes": []
+    }
+  ]
+}

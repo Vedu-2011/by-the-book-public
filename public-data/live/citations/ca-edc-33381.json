@@ -1,0 +1,121 @@
+{
+  "citationId": "ca-edc-33381",
+  "code": "edc",
+  "section": "33381",
+  "status": "in_force",
+  "changeDate": "2007-01-01",
+  "handbooks": [
+    {
+      "handbookId": "5e360b250259a1af",
+      "familyId": "CA-school:33671810000000:33671816032478|annual notice antp 2526 english",
+      "title": "Annual Notice English",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33671816032478"
+      ],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "777ac734085ddfaf",
+      "familyId": "CA-district:39103970000000:|general-handbook:dca opens in new window tab 25 26student",
+      "title": "DCA Student Handbook - English (opens in new window/tab)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "16c592d7f7ed808f",
+      "familyId": "CA-district:55751840000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        42
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5c04fef79a1f26f5",
+      "familyId": "CA-district:45701360000000:|annual notification to guardians 26 27 20student 20parent 20handbook",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        51
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a79ed3f9b00a9311",
+      "familyId": "CA-district:01611920000000:|antp web edit",
+      "title": "2026-27 ANTP Web Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cc97cd681af93caf",
+      "familyId": "CA-district:55723630000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d3787258a8a02181",
+      "familyId": "CA-district:39685440000000:|2026-2027handbookspanish.pdf",
+      "title": "2026-2027HandbookSPANISH.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        55
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e63e842cd1e998a9",
+      "familyId": "CA-district:01611920000000:|antp web edit",
+      "title": "2026-27-ANTP English Web",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7d1d73ae6d5e076",
+      "familyId": "CA-district:27662330000000:|annual notification to guardians 26 27 english notificationtoparentsguardiansofyourrightsandresponsibilities",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f840c82ce98467e2",
+      "familyId": "CA-district:39685440000000:|2026-2027handbookenglish.pdf",
+      "title": "2026-2027HandbookENGLISH.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    }
+  ]
+}

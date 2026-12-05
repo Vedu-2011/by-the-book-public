@@ -1,0 +1,22 @@
+{
+  "cds": "50105040117457",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "70cd4974825e4dd7",
+      "cds": "50105040117457",
+      "districtCds": "50105040000000",
+      "scope": "school",
+      "url": "https://www.greatvalleyacademy.com/files/9353/file/gva-student_parent-handbook-2026-27-board-approved-20260727.pdf",
+      "title": "GVA Student_Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:01.938Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

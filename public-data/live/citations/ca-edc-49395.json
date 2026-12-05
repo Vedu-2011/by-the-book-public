@@ -1,0 +1,48 @@
+{
+  "citationId": "ca-edc-49395",
+  "code": "edc",
+  "section": "49395",
+  "status": "in_force",
+  "changeDate": "2023-01-01",
+  "handbooks": [
+    {
+      "handbookId": "40b33f2b39f75cb8",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:handbook pppv",
+      "title": "Family Handbook_2025-2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "53ae49abfc55d651",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:peak prep pleasant valley peak prep pleasant valley",
+      "title": "Peak Prep Pleasant Valley FAMILY HANDBOOK 2026-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6c2cd216b1a82d4c",
+      "familyId": "CA-school:10621660000000:10621660140764|gca gca handbookdocx",
+      "title": "GCA 2026-27 Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660140764"
+      ],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    }
+  ]
+}

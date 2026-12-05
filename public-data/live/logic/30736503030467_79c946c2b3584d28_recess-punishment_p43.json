@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "findingId": "30736503030467:79c946c2b3584d28:recess-punishment:p43",
+  "findingIds": [
+    "30736503030467:79c946c2b3584d28:recess-punishment:p43"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "79c946c2b3584d28",
+    "title": "CHS Handbook",
+    "url": "https://docs.google.com/document/d/1gv2vbyM1v8EkqgpdZ52INzWfW9aSNt-oTB1eNSC8Y1c/edit",
+    "fileHash": "5e7266c9e91ab3af84b9984a4cee9e468ae3fbd2ae46579f49e202498361ebd5",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/79c946c2b3584d28.jsonl"
+  },
+  "page": 43,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "e3b62ec39cac"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "5. Restrictions of recess/breaks",
+      "page": 43,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "5. Restrictions of recess/breaks",
+      "page": 43,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "5. Restrictions of recess/breaks",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "5. Restrictions of recess/breaks"
+          ],
+          "force": [
+            "5. Restrictions of recess/breaks"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "5e5221fa6629f7865f83749fa9e45dd3dd79c5b76210b806fc5da58bfbe961c9",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons"
+    ],
+    "cases": 48,
+    "conflictCases": 32
+  },
+  "checkerOutputHash": "db70495e1db53f0b893c7c3b9da94eb9898b14fc5f22dea934b1a272ba52c3a8",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:28.683Z"
+}

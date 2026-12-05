@@ -1,0 +1,50 @@
+{
+  "cds": "37683386039812",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37683386039812:c8f09052ceeaca0e:defiance-suspension:p27",
+      "cds": "37683386039812",
+      "docId": "c8f09052ceeaca0e",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "A teacher may suspend a student from class for the day of the suspension and the following day for disruption, willful defiance, or any of the other “Grounds for Suspension/Expulsion” listed above (Education Code 48910).",
+      "page": 27,
+      "sourceUrl": "https://docs.google.com/document/d/18XQNdCTS7oyxBO6AQqrXnbXSfWnUvjTIIjC2ln462lw/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:22.278Z",
+      "lastSeen": "2026-11-29T09:00:22.278Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c8f09052ceeaca0e:defiance-suspension:27:A teacher may suspend a student "
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "c8f09052ceeaca0e",
+      "cds": "37683386039812",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/18XQNdCTS7oyxBO6AQqrXnbXSfWnUvjTIIjC2ln462lw/edit",
+      "title": "2026-2027 KLA Parent Handbook QR",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:49.709Z",
+      "kind": "gdoc",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

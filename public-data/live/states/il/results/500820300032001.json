@@ -1,0 +1,22 @@
+{
+  "cds": "500820300032001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d3ca8ba11f6a38e1",
+      "cds": null,
+      "districtCds": "50082030003",
+      "scope": "district",
+      "url": "http://www.stlibory30.org/page/StudentHandbook.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:14.759Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

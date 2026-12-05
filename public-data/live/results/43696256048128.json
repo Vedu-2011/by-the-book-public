@@ -1,0 +1,132 @@
+{
+  "cds": "43696256048128",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "43696256048128:73d9e5ed6b6b3d4b:defiance-suspension:p17",
+      "cds": "43696256048128",
+      "docId": "73d9e5ed6b6b3d4b",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "the student will be disciplined for disruption and/or willful defiance, up to and including suspension when legally authorized",
+      "page": 17,
+      "sourceUrl": "https://resources.finalsite.net/images/v1786493088/ogsdnet/ichvbvadxmjhsntojmgm/2026-2027StudentandParentInformationHandbookdocx_1.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.616Z",
+      "lastSeen": "2026-11-29T09:00:00.616Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "73d9e5ed6b6b3d4b:defiance-suspension:17:the student will be disciplined "
+      ]
+    },
+    {
+      "id": "43696256048128:73d9e5ed6b6b3d4b:defiance-suspension:p30",
+      "cds": "43696256048128",
+      "docId": "73d9e5ed6b6b3d4b",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Defiance of Authority (Including academic dishonesty) • Corrections include but are not limited to: Other means of correction†, student conference, parent(s)/guardian(s) conference, teacher-issued suspension (any grade), administrative transfer, expulsion",
+      "page": 30,
+      "sourceUrl": "https://resources.finalsite.net/images/v1786493088/ogsdnet/ichvbvadxmjhsntojmgm/2026-2027StudentandParentInformationHandbookdocx_1.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.899Z",
+      "lastSeen": "2026-11-29T09:00:00.899Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "73d9e5ed6b6b3d4b:defiance-suspension:30:Defiance of Authority (Including"
+      ]
+    },
+    {
+      "id": "43696256048128:73d9e5ed6b6b3d4b:defiance-suspension:p32",
+      "cds": "43696256048128",
+      "docId": "73d9e5ed6b6b3d4b",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Willful Disobedience, Disruption of School Activities, or Defiance of School Authority • Corrections include but are not limited to: Other means of correction†, student conference, parent(s)/guardian(s) conference, teacher-issued suspension (any grade), police notification,",
+      "page": 32,
+      "sourceUrl": "https://resources.finalsite.net/images/v1786493088/ogsdnet/ichvbvadxmjhsntojmgm/2026-2027StudentandParentInformationHandbookdocx_1.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:01.271Z",
+      "lastSeen": "2026-11-29T09:00:01.271Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "73d9e5ed6b6b3d4b:defiance-suspension:32:Willful Disobedience, Disruption"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "73d9e5ed6b6b3d4b",
+      "cds": null,
+      "districtCds": "43696250000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786493088/ogsdnet/ichvbvadxmjhsntojmgm/2026-2027StudentandParentInformationHandbookdocx_1.pdf",
+      "title": "2026-2027 Student and Parent Information Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:20.893Z",
+      "kind": "pdf",
+      "pages": 124,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3a8b4e7342fd4332",
+      "cds": null,
+      "districtCds": "43696250000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786145292/ogsdnet/hnq3cdxrzgvrjxtaxq4c/Final26-27SpanishHandbookREV.pdf",
+      "title": "Spanish Handbook 26-27 Revised Translated copy.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:21.270Z",
+      "kind": "pdf",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "b819a18b49e0ecea",
+      "cds": null,
+      "districtCds": "43696250000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786141685/ogsdnet/p0nyprkz8abi3z9hpgzt/2026-2027OGSDBehaviorMatrix.pdf",
+      "title": "2026-2027 OGSD Behavior Matrix",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:01:19.814Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

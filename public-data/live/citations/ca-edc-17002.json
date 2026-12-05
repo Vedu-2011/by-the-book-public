@@ -1,0 +1,150 @@
+{
+  "citationId": "ca-edc-17002",
+  "code": "edc",
+  "section": "17002",
+  "status": "in_force",
+  "changeDate": "2010-01-01",
+  "handbooks": [
+    {
+      "handbookId": "d282d85aff7c596a",
+      "familyId": "CA-school:36750690000000:36750696037204|general-handbook:baldy view baldyviewstudent handbook2",
+      "title": "Baldy View Student Family Handbook 2",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "36750696037204"
+      ],
+      "pages": [
+        53
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ebb5e067df98a0b0",
+      "familyId": "CA-school:36750690000000:36750696109573|general-handbook:peppertree peppertreestudnthandbook",
+      "title": "PepperTree Student Family Handbook 2",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "36750696109573"
+      ],
+      "pages": [
+        63
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "17fe159e7f3c3026",
+      "familyId": "CA-district:19643110000000:|annual notification right responsibilities guardians 20annual 20notification 20of 20right 20and 20responsibilities 20of 20parents 20and 20guardians",
+      "title": "2025-2026 Annual Notification of Right and Responsibilities of Parents and Guardians - Google Docs",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3ef13edbd9cb6e4b",
+      "familyId": "CA-school:36750690000000:36750696037204|general-handbook:baldy view 25 26 edit",
+      "title": "Baldy View Student Family Handbook 25.26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "36750696037204"
+      ],
+      "pages": [
+        53
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "47bea7e29160d981",
+      "familyId": "CA-school:36750690000000:36750696037212|general-handbook:cabrillo 25 26 cabrillostudent handbook2526",
+      "title": "Cabrillo Student Family Handbook 25.26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "36750696037212"
+      ],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9ef703f6b3f8f9ed",
+      "familyId": "CA-school:36750690000000:36750696109573|general-handbook:peppertree 25 26 peppertreestudent handbook2526",
+      "title": "PepperTree Student Family Handbook 25.26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "36750696109573"
+      ],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f9a52993c2ed9cbd",
+      "familyId": "CA-school:36750690000000:36750696037279|general-handbook:sycamore 25 26 edit",
+      "title": "Sycamore Student Family Handbook 25.26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "36750696037279"
+      ],
+      "pages": [
+        50
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "199ec5183325df23",
+      "familyId": "CA-school:36750690000000:36750696037287|general-handbook:upland el 26 27 uplandelstudent handbook26271",
+      "title": "Upland El Student Family Handbook 26.27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36750696037287"
+      ],
+      "pages": [
+        54
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "294b2fe80508bce8",
+      "familyId": "CA-school:36750690000000:36750696037246|general-handbook:magnolia magnolia student family handbook 26 27",
+      "title": "Magnolia Student Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36750696037246"
+      ],
+      "pages": [
+        54
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "607cc6b47a0d097c",
+      "familyId": "CA-school:19647330000000:19647330122242|general-handbook:76c149 c2317965792141a58e4a58b3921261e8",
+      "title": "Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330122242"
+      ],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fbc5a78fe2823909",
+      "familyId": "CA-school:36750690000000:36750696037220|general-handbook:citrus 26 27 citrusstudent handbook26271",
+      "title": "Citrus Student Family Handbook 26.27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36750696037220"
+      ],
+      "pages": [
+        58
+      ],
+      "quotes": []
+    }
+  ]
+}

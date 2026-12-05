@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 1,
+  "findingId": "500821600042001:e8f5334be0973d38:il-recess:p56",
+  "findingIds": [
+    "500821600042001:e8f5334be0973d38:il-recess:p56",
+    "500821600042002:e8f5334be0973d38:il-recess:p56"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "e8f5334be0973d38",
+    "title": "2026-2027 Student Handbook",
+    "url": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+    "fileHash": "667d86c080dc9deaefbc0c3704874325c7d64dfe8a0643681bd414e4c6545527",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/e8f5334be0973d38.jsonl"
+  },
+  "page": 56,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "74ac1d9e5153"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of privileges (recess, activity, Chromebook, etc.)",
+      "page": 56,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Behavior Plan ● Loss of Chromebook privilege ● Loss of privileges (recess, activity, Chromebook, etc.)",
+      "page": 56,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Behavior Plan ● Loss of Chromebook privilege ● Loss of privileges (recess, activity, Chromebook, etc.)",
+      "page": 56,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of privileges (recess, activity, Chromebook, etc.)",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "passages": [
+      {
+        "page": 48,
+        "start": 1871,
+        "end": 2771,
+        "why": "unless"
+      },
+      {
+        "page": 59,
+        "start": 607,
+        "end": 1507,
+        "why": "unless"
+      },
+      {
+        "page": 54,
+        "start": 319,
+        "end": 1219,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.000298,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of privileges (recess, activity, Chromebook, etc.)"
+          ],
+          "force": [
+            "Behavior Plan ● Loss of Chromebook privilege ● Loss of privileges (recess, activity, Chromebook, etc.)"
+          ],
+          "reason": [
+            "Behavior Plan ● Loss of Chromebook privilege ● Loss of privileges (recess, activity, Chromebook, etc.)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "5435657a0c75469085e6cccafef35ff014a1d7699a541b765ed127f481d95dae",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:04.534Z"
+}

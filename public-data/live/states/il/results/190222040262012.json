@@ -1,0 +1,36 @@
+{
+  "cds": "190222040262012",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ab689c32054489f0",
+      "cds": null,
+      "districtCds": "19022204026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1781021730/ipsdorg/en0ds98urm5tyolhv1ix/WebsiteFinalMiddleSchoolHandbook2026-2027.pdf",
+      "title": "WebsiteFinalMiddleSchoolHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:38.817Z",
+      "kind": "pdf",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4a54d87aadabc2f2",
+      "cds": "190222040262012",
+      "districtCds": "19022204026",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785807495/ipsdorg/zxixat57ogiw2orfd5a1/FinalDistrict2026-2027ParentStudent.pdf",
+      "title": "District 204 Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:40.347Z",
+      "kind": "pdf",
+      "pages": 94,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

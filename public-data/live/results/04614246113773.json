@@ -1,0 +1,22 @@
+{
+  "cds": "04614246113773",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e42bb1308dc7b83e",
+      "cds": "04614246113773",
+      "districtCds": "04614240000000",
+      "scope": "school",
+      "url": "https://www.chicocountryday.org/wp-content/uploads/Final-26-27-Student_Family-Handbook.pdf",
+      "title": "Final 26-27 Student_Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:55.660Z",
+      "kind": "pdf",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

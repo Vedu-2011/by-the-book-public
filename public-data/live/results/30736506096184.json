@@ -1,0 +1,36 @@
+{
+  "cds": "30736506096184",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "01d65db56156afaf",
+      "cds": "30736506096184",
+      "districtCds": "30736500000000",
+      "scope": "school",
+      "url": "https://iusd.org/sites/default/files/documents/26.27%20ANTP%20FINAL_08.07.2026.pdf",
+      "title": "Annual Notification To Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:46.324Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "374b9d60cf5d371e",
+      "cds": "30736506096184",
+      "districtCds": "30736500000000",
+      "scope": "school",
+      "url": "https://deerfield.iusd.org/sites/deerfield/files/documents/DF%2026-27%20Student%20Parent%20Handbook%20REV%206%209%2026.pdf",
+      "title": "Deerfield Handbook (PDF)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:50.687Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

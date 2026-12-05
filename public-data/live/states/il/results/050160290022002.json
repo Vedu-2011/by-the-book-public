@@ -1,0 +1,22 @@
+{
+  "cds": "050160290022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d64a6b7320110cf8",
+      "cds": null,
+      "districtCds": "05016029002",
+      "scope": "district",
+      "url": "https://s3.amazonaws.com/scschoolfiles/4816/district_29_handbook_2023-2024.pdf",
+      "title": "District 29 Handbook 2023-2024",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T22:53:15.671Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

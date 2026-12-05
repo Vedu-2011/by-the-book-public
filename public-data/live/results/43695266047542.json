@@ -1,0 +1,61 @@
+{
+  "cds": "43695266047542",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "43695266047542:7933698ab48b7544:recess-punishment:p14",
+      "cds": "43695266047542",
+      "docId": "7933698ab48b7544",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Consequences for students having trouble meeting expectations can include talking with a supervisor, taking a time-out from a game, completing a HINT reflection, participating in a restorative HINT conversation, parent conference, individual behavior agreements, and restrictions on areas or games allowed at recess.",
+      "page": 14,
+      "sourceUrl": "https://docs.google.com/document/d/1ipv12k5G2SPkZ-RMldTCR8NHyjuNduRLflnagIv9-x8/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.369Z",
+      "lastSeen": "2026-11-29T09:00:00.372Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Overly aggressive behavior may result in injuries, time-outs from games or play, restrictions on recess activities, or disciplinary measures.",
+          "level": "possible",
+          "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "7933698ab48b7544:recess-punishment:14:Consequences for students having",
+        "7933698ab48b7544:recess-punishment:14:participating in a restorative H",
+        "7933698ab48b7544:recess-punishment:14:Overly aggressive behavior may r"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "7933698ab48b7544",
+      "cds": "43695266047542",
+      "districtCds": "43695260000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ipv12k5G2SPkZ-RMldTCR8NHyjuNduRLflnagIv9-x8/edit",
+      "title": "26-27 LVM Parent and Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:53.561Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

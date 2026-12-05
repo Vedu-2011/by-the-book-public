@@ -1,0 +1,22 @@
+{
+  "cds": "01-C019:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "33ef8560a81be944",
+      "cds": null,
+      "districtCds": "01-C019",
+      "scope": "district",
+      "url": "https://www.peavinepanthers.net/pages/uploaded_files/Student%20Handbook.docx",
+      "title": "Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:54.552Z",
+      "kind": "docx",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

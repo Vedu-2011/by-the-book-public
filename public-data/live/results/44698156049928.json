@@ -1,0 +1,36 @@
+{
+  "cds": "44698156049928",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "088ec2c276a3c2ea",
+      "cds": null,
+      "districtCds": "44698150000000",
+      "scope": "district",
+      "url": "https://www.sccs.net/_files/ugd/de4cb1_0ea984c8080943729b3bf41fcd9e971f.pdf",
+      "title": "Annual Notice to Parents - Spanish 2025-26.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:25:24.490Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "fd122ee4cfb29b79",
+      "cds": null,
+      "districtCds": "44698150000000",
+      "scope": "district",
+      "url": "https://www.sccs.net/_files/ugd/de4cb1_2a5c33f822654b17b835efd7dbb82821.pdf",
+      "title": "Annual Notice to Parents 2025-26.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:25:24.723Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

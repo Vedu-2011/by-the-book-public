@@ -1,0 +1,22 @@
+{
+  "cds": "43694196046981",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4c1a480b2907b041",
+      "cds": "43694196046981",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://montclaire.cusdk8.org/about-us/welcome",
+      "title": "Handbook - Montclaire Elementary School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:23.340Z",
+      "kind": "html",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

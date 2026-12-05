@@ -1,0 +1,117 @@
+{
+  "citationId": "ca-gov-11455-20",
+  "code": "gov",
+  "section": "11455.20",
+  "status": "in_force",
+  "changeDate": "1996-01-01",
+  "handbooks": [
+    {
+      "handbookId": "3f705328ea1eb362",
+      "familyId": "CA-district:41104130000000:|br5110interdistrictappealhandbookapproved 20 br5110interdistrictappealhandbookapproved 20",
+      "title": "BR5110InterdistrictAppealHandbookApproved2019-03-20.pdf",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "311b63f90e4eff48",
+      "familyId": "CA-district:24102490000000:+school:24102490000000:24102490106518|general-handbook:los banos valley 26 27losbanosvalleystudent",
+      "title": "26-27 Los Banos Valley Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "24102490106518"
+      ],
+      "pages": [
+        57,
+        68
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "795814354cb2cb7a",
+      "familyId": "CA-district:07617880000000:|general-handbook:20handbook 20english 20v",
+      "title": "Student Handbook 26-27 ENGLISH- V 10-26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        130
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a2a52a42286d5ae3",
+      "familyId": "CA-district:54719440000000:|general-handbook",
+      "title": "Parent Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        87
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b273a67797ac724b",
+      "familyId": "CA-district:07617880000000:|code conduct dm 26 27 edit",
+      "title": "Code of Conduct.DM.26.27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        50
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cdf7852bcabe3fa2",
+      "familyId": "CA-district:24102490000000:+school:24102490000000:24102490106518|general-handbook:merced valley community 26 27mercedvalleycommunityschoolstudent",
+      "title": "26-27 Merced Valley Community School Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "24102490106518"
+      ],
+      "pages": [
+        56,
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d10a0acd1e113210",
+      "familyId": "CA-district:24102490000000:+school:24102490000000:24102490106518|general-handbook:atwater valley community 26 27atwatervalleycommunityschoolstudent",
+      "title": "26-27 Atwater Valley Community School Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "24102490106518"
+      ],
+      "pages": [
+        57,
+        68
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ea4b6ff37a821cf4",
+      "familyId": "CA-district:36738900000000:|23 24 revisions 17 23 20parent guardian 20and 20pupil 20notification 20handbook",
+      "title": "23.24 Handbook Revisions 4.17.23 .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f840c82ce98467e2",
+      "familyId": "CA-district:39685440000000:|2026-2027handbookenglish.pdf",
+      "title": "2026-2027HandbookENGLISH.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    }
+  ]
+}

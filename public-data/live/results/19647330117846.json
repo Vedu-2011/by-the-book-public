@@ -1,0 +1,22 @@
+{
+  "cds": "19647330117846",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "750a37840b535d77",
+      "cds": "19647330117846",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://paralosninos.org/wp-content/uploads/2025/10/Parent-and-Student-Handbook-25-26.pdf",
+      "title": "Microsoft Word - 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:22:21.824Z",
+      "kind": "pdf",
+      "pages": 116,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

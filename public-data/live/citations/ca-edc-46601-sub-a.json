@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-46601-sub-a",
+  "code": "edc",
+  "section": "46601",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "891c0c88821daa2e",
+      "familyId": "CA-district:27102720000000:|bp 5117 1e interdistrict appeal edit",
+      "title": "BP 5117.1E Interdistrict Appeal Handbook English",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    }
+  ]
+}

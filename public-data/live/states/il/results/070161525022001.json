@@ -1,0 +1,36 @@
+{
+  "cds": "070161525022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "359ea9ece6ea2c83",
+      "cds": "070161525022001",
+      "districtCds": "07016152502",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785179004/sd1525org/e9wilfkwi7t94aimlweq/2026-2027DisciplineHandbook.pdf",
+      "title": "4/22/2026 Updated 2025-2026 HandbookUpdate 7.9.25.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:53.836Z",
+      "kind": "pdf",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2a2dbf81271b2777",
+      "cds": "070161525022001",
+      "districtCds": "07016152502",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1757365707/sd1525org/tk9tnu1bwdlsajmzedob/2025-2026HandbookUpdate7925.pdf",
+      "title": "2025-2026 HandbookUpdate 7.9.25.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:52:53.916Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

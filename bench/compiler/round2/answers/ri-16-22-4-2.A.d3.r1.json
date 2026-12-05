@@ -1,0 +1,13 @@
+{
+  "name": "ri-16-22-4-2.A.d3",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "934b7c8b0ed6f34a",
+  "lawHash": "ad101999aad9ea3c37181295a9c64408b96369dde389b256940435a39778b601",
+  "prompt": "84322167e77e99433adca255179a825102d240b3a8193d343b9d3f16cbb1c6b7",
+  "text": "{\"title\":\"Free-play recess and no punitive withholding of recess\",\"lawCite\":\"§ 16-22-4.2\",\"topic\":\"recess being withheld from elementary pupils, especially for punitive reasons\",\"covered\":{\"grades\":[0,6],\"years\":[1,2099],\"words\":[\"All children attending public schools, or any other schools managed or controlled by the state, that have elementary grades kindergarten through six (6)\"]},\"forbids\":[{\"id\":\"a\",\"action\":\"recess_lost\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"unless\":[],\"words\":\"Teachers shall make a good-faith effort to not withhold recess for punitive reasons.\"}],\"meanings\":[{\"id\":\"goodFaith\",\"question\":\"Is the ban binding only where a teacher did not make a good-faith effort to avoid punitive withholding, or is the good-faith effort itself the full duty?\",\"words\":\"good-faith effort\"}],\"notEncoded\":[{\"words\":\"shall receive in those schools at least twenty (20) consecutive minutes of supervised, safe, and unstructured free-play recess each day.\",\"why\":\"A positive duty for schools to provide recess, not a ban on a consequence to a pupil.\"},{\"words\":\"Free-play recess may be considered instructional time for those schools that would be required to extend the current school day in order to meet this requirement.\",\"why\":\"A permission about how time is counted, not an exception to a ban on a consequence to a pupil.\"},{\"words\":\"Free-play recess is in addition to the requirements set forth in § 16-22-4.\",\"why\":\"Cross-reference to another section; no duty, ban or exception is stated here.\"}],\"newWords\":[{\"words\":\"for punitive reasons\",\"need\":\"The vocabulary has no reason-for-withholding field. The ban applies whatever the pupil did, so all behaviors are listed, but the punitive purpose of the withholding is not encoded.\"}]}",
+  "inputTokens": 2052,
+  "outputTokens": 2108,
+  "costUsd": 0.0012592,
+  "at": "2026-11-29T20:34:41.879Z"
+}

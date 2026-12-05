@@ -1,0 +1,50 @@
+{
+  "cds": "36678503630530",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "905645a6fc3c094e",
+      "cds": null,
+      "districtCds": "36678500000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1769102625/rialtok12caus/umqv3aqgd84vwzzebj6e/FamilyInformationHandbook-2024-Spanish.pdf",
+      "title": "FamilyInformationHandbook-2024-Spanish.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:20.563Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "0be75c1b2f4aaa83",
+      "cds": "36678503630530",
+      "districtCds": "36678500000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785391953/rialtok12caus/mecl2bfpfwqokqyyz1h8/ZVAHANDBOOK26-27.pdf",
+      "title": "ZVA HANDBOOK 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:20.754Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "845cd7d062bb42db",
+      "cds": "36678503630530",
+      "districtCds": "36678500000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785391989/rialtok12caus/yplxlzjt4jjhhgzzuaf8/SpanCopyofZVAHandbook26-27.pdf",
+      "title": "Span Copy of ZVA Handbook 26-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:20.786Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

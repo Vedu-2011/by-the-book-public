@@ -1,0 +1,22 @@
+{
+  "cds": "55-G021:984",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d0707e8ee1c52b14",
+      "cds": null,
+      "districtCds": "55-G021",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1699978136/santafesouthorg/slm8wjmb1f70ml37lxtb/SantaFeSouthDistrictHandbook1011231.pdf",
+      "title": "Santa Fe South District Handbook 10.11.23",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:59.280Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

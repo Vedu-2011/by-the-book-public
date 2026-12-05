@@ -1,0 +1,36 @@
+{
+  "cds": "170534250042001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ea7d7e2db4ebeffd",
+      "cds": null,
+      "districtCds": "17053425004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1751901352/rookscreekk12ilus/sccp50ai9a0szsysq16u/2025-26StudentHandbook.pdf",
+      "title": "2025-26 Student Handbook.docx - Google Docs",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:35.274Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5ea7510da4209ab5",
+      "cds": null,
+      "districtCds": "17053425004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1727183349/rookscreekk12ilus/jsllmefo9hihw6qmqqqx/2024-25StudentHandbookdocx-GoogleDocs.pdf",
+      "title": "2024-25StudentHandbookdocx-GoogleDocs.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:51:35.532Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

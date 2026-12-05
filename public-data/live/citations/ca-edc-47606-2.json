@@ -1,0 +1,168 @@
+{
+  "citationId": "ca-edc-47606-2",
+  "code": "edc",
+  "section": "47606.2",
+  "status": "in_force",
+  "changeDate": "2020-01-01",
+  "handbooks": [
+    {
+      "handbookId": "47db2c91c217a2c0",
+      "familyId": "CA-school:33672310000000:33672316109581|microsoft word romoland an annualnotification",
+      "title": "Microsoft Word - Romoland AN 24-25 FINAL 8-15-24",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "33672316109581"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "18c75982bd17bfef",
+      "familyId": "CA-district:37682130000000:|annual notification annual notification 25 26 20english",
+      "title": "Annual Notification 2025 - 2026 (English)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e3312373fe6c7154",
+      "familyId": "CA-district:37679910000000:+school:37679910000000:37679910140558|copy annual notification 25 26 annual notification",
+      "title": "Final Copy of 25/26 Annual Notification.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37679910140558"
+      ],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fa5690271b1f804e",
+      "familyId": "CA-district:37679910000000:+school:37679910000000:37679910140558|working sdcoe an template 25 26 annual notification spanish",
+      "title": "Working SDCOE AN Template 2024-25 FINAL Eng .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37679910140558"
+      ],
+      "pages": [
+        58
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "2fa99d0e25cc1c7e",
+      "familyId": "CA-district:37680310000000:+school:37680310000000:37680316038053+school:37680310000000:37680316038087|annual notification rights annual 20notification 20of 20parents 20rights 26 27",
+      "title": "Annual Notification of Parents' Rights 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680316038053",
+        "37680316038087"
+      ],
+      "pages": [
+        5,
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4464433535951498",
+      "familyId": "CA-district:37682130000000:|meusd annual notifcation meusd 20annual 20notification 26 27 spanish",
+      "title": "MEUSD Annual Notifcation 2026.2027 Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        66
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5cb9aaf7a7967ce1",
+      "familyId": "CA-district:37682130000000:|annual notification 26 27 meusd 20annual 20notification 26 27",
+      "title": "Annual-Notification-26.27 English.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "649735131c2f288e",
+      "familyId": "CA-school:27102720000000:27102720168351|general-handbook:983a56 018d9741360e42c7b6a6fe10ba1faf05",
+      "title": "​FAMILY HANDBOOK​​",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "27102720168351"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7a5affeb4284761d",
+      "familyId": "CA-district:37681890000000:+school:37681890000000:37681896107742|microsoft word annual notification annual notification",
+      "title": "Microsoft Word - Annual Notification 26-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37681896107742"
+      ],
+      "pages": [
+        43
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7cf72caeefec6aa1",
+      "familyId": "CA-district:37683610000000:|general-handbook:handbook website version 20parent 20handbook",
+      "title": "Parent Handbook_Website Version",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        75
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "835610888450d055",
+      "familyId": "CA-district:41688660000000:|brssd annual notification brssd annual notification",
+      "title": "BRSSD Annual Notification 2026-27 - English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8a880fe4455d4114",
+      "familyId": "CA-school:04100410000000:04100410141085|general-handbook:acs acs 26 20parent student 20handbook 20",
+      "title": "ACS 2026-2027 Parent/Student Handbook .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410141085"
+      ],
+      "pages": [
+        118
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9d4040ae593fb434",
+      "familyId": "CA-district:37681970000000:|annual notification annual notification",
+      "title": "Annual Notification 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    }
+  ]
+}

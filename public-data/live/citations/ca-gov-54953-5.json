@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-gov-54953-5",
+  "code": "gov",
+  "section": "54953.5",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a50c62d3f4f3ce0f",
+      "familyId": "CA-district:21102150000000:|attendance review board sarbhandbook4",
+      "title": "School Attendance Review Board Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    }
+  ]
+}

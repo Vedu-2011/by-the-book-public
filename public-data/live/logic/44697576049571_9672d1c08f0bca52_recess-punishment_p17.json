@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "findingId": "44697576049571:9672d1c08f0bca52:recess-punishment:p17",
+  "findingIds": [
+    "44697576049571:9672d1c08f0bca52:recess-punishment:p17"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "9672d1c08f0bca52",
+    "title": "Parent Handbook 2026-27",
+    "url": "https://docs.google.com/document/d/1JmzllGm03sqzu1JP-5Vym5_3ehw4ojdhO2MVi39u0vE/edit",
+    "fileHash": "97b27b22a7d0cb7baf806ddd0af318083c9eed3c34cf3b12025c72b37ddbbc56",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/9672d1c08f0bca52.jsonl"
+  },
+  "page": 17,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "578bcbef8411"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "These include (but are not limited to) conferences, counseling, recess restriction, in-school suspension, and/or student student teams.",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "These include (but are not limited to) conferences, counseling, recess restriction",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "It is the goal of Happy Valley to offer alternative means of correction before a formal suspension.",
+      "page": 17,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "These include (but are not limited to) conferences, counseling, recess restriction, in-school suspension, and/or student student teams.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "passages": [
+      {
+        "page": 17,
+        "start": 2259,
+        "end": 2895,
+        "why": "definition"
+      },
+      {
+        "page": 13,
+        "start": 0,
+        "end": 843,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00038080000000000004,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "These include (but are not limited to) conferences, counseling, recess restriction, in-school suspension, and/or student student teams."
+          ],
+          "force": [
+            "These include (but are not limited to) conferences, counseling, recess restriction"
+          ],
+          "reason": [
+            "It is the goal of Happy Valley to offer alternative means of correction before a formal suspension."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "cd48ce5469f2cd5b24b16324b2c3e989e7cea5b980b25e2e0f8f71512ff9e364",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-12-01T08:35:24.581Z"
+}

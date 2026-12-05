@@ -1,0 +1,111 @@
+{
+  "lawId": "ca-48900-5",
+  "rule": "bench/compiler/rules/ca-48900-5.A.json",
+  "cases": [
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: not allowed",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 12,
+        "behavior": "misbehavior"
+      },
+      "target": "a: top grade",
+      "expect": "sometimes",
+      "sentence": "A grade 12 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "misbehavior"
+      },
+      "target": "a: lowest grade",
+      "expect": "sometimes",
+      "sentence": "A TK student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2024,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: first year",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2024-25 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: last year",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2099-00 school year, and is suspended from school. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "suspension",
+      "year": 2023,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2023-24 school year, and is suspended from school. The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: another consequence",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    }
+  ]
+}

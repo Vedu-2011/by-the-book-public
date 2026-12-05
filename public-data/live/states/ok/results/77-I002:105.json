@@ -1,0 +1,22 @@
+{
+  "cds": "77-I002:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c240350dd0766e28",
+      "cds": null,
+      "districtCds": "77-I002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1KO5Y0z3FToBpCvM1KO8FEtrxdFnp9_rCi6JZIEPv630/edit",
+      "title": "Digital Edition Mooreland Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:45.641Z",
+      "kind": "gdoc",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

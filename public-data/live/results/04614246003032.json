@@ -1,0 +1,22 @@
+{
+  "cds": "04614246003032",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c10a9b27dc8b2829",
+      "cds": null,
+      "districtCds": "04614240000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/2f70cafa-c95f-43fc-93b0-9da23d3000cf/AR%205020%20Parent%20Rights%20and%20Responsibilities.pdf",
+      "title": "SENDING MATERIAL HOME WITH PUPILS",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:56.869Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

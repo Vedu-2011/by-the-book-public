@@ -1,0 +1,22 @@
+{
+  "cds": "19644696012959",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7c3ef844b430e2c9",
+      "cds": "19644696012959",
+      "districtCds": "19644690000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/10LDW-NOhxoIZIc1L_vu3JF6lmv0212znE3PMWttnWrI/edit",
+      "title": "2026-2027 Valley View Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:28.058Z",
+      "kind": "gdoc",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

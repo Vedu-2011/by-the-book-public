@@ -1,0 +1,22 @@
+{
+  "cds": "37683386099071",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a80f6de58899106c",
+      "cds": "37683386099071",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/e/2PACX-1vQa4Dh8Z4RfcOB_DQ-XPsqBOo0l6DapcE85xGCh5FIN01_8kUWG6o0wQXDC-hDNdg/pub",
+      "title": "Jerabek Student Handbook 25-26.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:52.884Z",
+      "kind": "html",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

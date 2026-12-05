@@ -1,0 +1,52 @@
+{
+  "cds": "24102492430163",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "24102492430163:311b63f90e4eff48:defiance-suspension:p56",
+      "cds": "24102492430163",
+      "docId": "311b63f90e4eff48",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "MCOE staff shall not suspend any student for disruption or willful defiance; unless the suspension is warranted by documented repetitive behavior of the student",
+      "page": 56,
+      "sourceUrl": "https://resources.finalsite.net/images/v1790290552/mcoeorg/jhyvq5hwpnlfwv7eqoav/26-27LosBanosValleyStudentFamilyHandbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.345Z",
+      "lastSeen": "2026-11-29T09:00:21.345Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "311b63f90e4eff48:defiance-suspension:56:MCOE staff shall not suspend any"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "311b63f90e4eff48",
+      "cds": null,
+      "districtCds": "24102490000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790290552/mcoeorg/jhyvq5hwpnlfwv7eqoav/26-27LosBanosValleyStudentFamilyHandbook.pdf",
+      "title": "26-27 Los Banos Valley Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:25.138Z",
+      "kind": "pdf",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

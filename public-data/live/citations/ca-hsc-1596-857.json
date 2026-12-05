@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-hsc-1596-857",
+  "code": "hsc",
+  "section": "1596.857",
+  "status": "in_force",
+  "changeDate": "2007-01-01",
+  "handbooks": [
+    {
+      "handbookId": "74a27e331c13fe14",
+      "familyId": "CA-district:02100250000000:+district:02613330000000:+school:02613330000000:02613330137125|acoe acusd addendum annual parental notification",
+      "title": "ACOE/ACUSD addendum 26-27",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "02613330137125"
+      ],
+      "pages": [
+        7
+      ],
+      "quotes": []
+    }
+  ]
+}

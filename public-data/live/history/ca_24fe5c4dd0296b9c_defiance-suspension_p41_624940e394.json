@@ -1,0 +1,40 @@
+{
+  "id": "ca:24fe5c4dd0296b9c:defiance-suspension:p41:624940e394",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "24fe5c4dd0296b9c",
+  "sourceUrl": "https://resources.finalsite.net/images/v1759244223/puhsdorg/lkdfsot6r2owpbvngp4c/FinalDraftCMIHandbook25-26Guardsman.pdf",
+  "page": 41,
+  "quote": "Suspension for defiance EC § 48901.5, 48900 (k).",
+  "lawStart": "2020-07-01",
+  "findingIds": [
+    "33672070101170:24fe5c4dd0296b9c:defiance-suspension:p41"
+  ],
+  "cds": [
+    "33672070101170"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1759244223/puhsdorg/lkdfsot6r2owpbvngp4c/FinalDraftCMIHandbook25-26Guardsman.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-10-29",
+      "timestamp": "20251029033935",
+      "archiveUrl": "https://web.archive.org/web/20251029033935/https://resources.finalsite.net/images/v1759244223/puhsdorg/lkdfsot6r2owpbvngp4c/FinalDraftCMIHandbook25-26Guardsman.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-10-29",
+  "lastSeen": "2025-10-29",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

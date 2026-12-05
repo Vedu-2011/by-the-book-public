@@ -1,0 +1,29 @@
+{
+  "id": "il:487e4d5eb91b8305:il-recess:p8:5c7401d7f4",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "487e4d5eb91b8305",
+  "sourceUrl": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+  "page": 8,
+  "quote": "The behavioral consequences are designed not only to deter misbehavior, but also to act as a learning tool to correct detrimental behavior. All office referrals will include a parent contact. Consequences may include missed recess,",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "260621850262004:487e4d5eb91b8305:il-recess:p8",
+    "260621850262008:487e4d5eb91b8305:il-recess:p8"
+  ],
+  "cds": [
+    "260621850262004",
+    "260621850262008"
+  ],
+  "linkUsed": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

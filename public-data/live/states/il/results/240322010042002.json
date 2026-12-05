@@ -1,0 +1,50 @@
+{
+  "cds": "240322010042002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "433d7b2ebf666723",
+      "cds": null,
+      "districtCds": "24032201004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1750961778/min201org/m3epwtwtycyrii9v1ahw/FINAL_Minooka201ParentandStudentHandbook2025-2026docx1.pdf",
+      "title": "FINAL: Minooka 201 Parent and Student Handbook 2025-2026.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:52:12.616Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8beecb4ad1b9732d",
+      "cds": null,
+      "districtCds": "24032201004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1553536294/min201org/fqonopqmvccdxymyroc0/Minooka-201-Parent-and-Student-Handbook.pdf",
+      "title": "Minooka-201-Parent-and-Student-Handbook.pdf",
+      "schoolYear": "2018-19",
+      "fetchedAt": "2026-11-26T22:52:13.121Z",
+      "kind": "pdf",
+      "pages": 61,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6fffa7f882b38006",
+      "cds": null,
+      "districtCds": "24032201004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1571862792/min201org/s3n0hvwibd7c5966bkx5/FinalMinooka201ParentandStudentHandbook2019-20201.pdf",
+      "title": "FinalMinooka201ParentandStudentHandbook2019-20201.pdf",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T22:52:13.183Z",
+      "kind": "pdf",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "31668376031116",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "350bd277ff71bf31",
+      "cds": null,
+      "districtCds": "31668370000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ddf8d89c-f729-4833-9cbe-a22aa5ad223e/FUSD%20Family%20-%20Student%20Handbook%2026_27%20.docx%20-1.pdf",
+      "title": "FUSD Family & Student Handbook 26/27 .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:58.642Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

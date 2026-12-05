@@ -1,0 +1,78 @@
+{
+  "cds": "49709530105866",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "49709530105866:b4eed9c350efce55:defiance-suspension:p33",
+      "cds": "49709530105866",
+      "docId": "b4eed9c350efce55",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "defiant behavior, willful disruption) are given firm consequences (including suspension)",
+      "page": 33,
+      "sourceUrl": "https://woodlandstarschool.org/wp-content/uploads/2026/09/Parent_Handbook_Woodland_Star_Charter_School_2026.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.354Z",
+      "lastSeen": "2026-11-29T09:00:03.354Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b4eed9c350efce55:defiance-suspension:33:defiant behavior, willful disrup"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "b4eed9c350efce55",
+      "cds": "49709530105866",
+      "districtCds": "49709530000000",
+      "scope": "school",
+      "url": "https://woodlandstarschool.org/wp-content/uploads/2026/09/Parent_Handbook_Woodland_Star_Charter_School_2026.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:37:34.904Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f449366bc82a5c5e",
+      "cds": "49709530105866",
+      "districtCds": "49709530000000",
+      "scope": "school",
+      "url": "https://woodlandstarschool.org/wp-content/uploads/2022/04/Translated-copy-of-W-O-O-D-L-A-N-D-S-T-A-R-C-H-A-R-T-E-R-S-C-H-O-O-L-21-22.pdf",
+      "title": "Translated copy of W O O D L A N D    S T A R    C H A R T E R    S C H O O L   21-22",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-25T21:37:33.775Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "8c0e03599edb1415",
+      "cds": "49709530105866",
+      "districtCds": "49709530000000",
+      "scope": "school",
+      "url": "https://woodlandstarschool.org/wp-content/uploads/2022/10/Woodland-Star-Handbook-21-22.pdf",
+      "title": "Woodland-Star-Handbook-21-22.pdf",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-25T22:02:01.415Z",
+      "kind": "pdf",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

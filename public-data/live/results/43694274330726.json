@@ -1,0 +1,50 @@
+{
+  "cds": "43694274330726",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d32bd3a036725c44",
+      "cds": "43694274330726",
+      "districtCds": "43694270000000",
+      "scope": "school",
+      "url": "https://www.escuelapopular.org/wp-content/uploads/2025/09/2025-26-English_AFLCHS-Student_Handbook.pdf",
+      "title": "2025-26 English_AFLCHS-Student_Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:37.390Z",
+      "kind": "pdf",
+      "pages": 106,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6f38f97a8aa0049a",
+      "cds": "43694274330726",
+      "districtCds": "43694270000000",
+      "scope": "school",
+      "url": "https://www.escuelapopular.org/wp-content/uploads/2025/09/2025-26-English_DL-Student_Handbook.pdf",
+      "title": "2025-26 English_DL-Student_Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:37.450Z",
+      "kind": "pdf",
+      "pages": 96,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6abfe58465fc4bb7",
+      "cds": "43694274330726",
+      "districtCds": "43694270000000",
+      "scope": "school",
+      "url": "https://www.escuelapopular.org/wp-content/uploads/2025/09/2025-26-Spanish_AFLCHS-Student_Handbook.pdf",
+      "title": "2025-26 Spanish_AFLCHS-Student_Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:37.921Z",
+      "kind": "pdf",
+      "pages": 129,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "43694196047039",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f7cbb12bedb2c8fd",
+      "cds": "43694196047039",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1hVGFiQuwXcGO-hlyWGKHllalaKnAhyaCSD20_oZMbx4/edit",
+      "title": "Murdock-Portal PBIS Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:23.391Z",
+      "kind": "gdoc",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "eb8af16b045d75a0",
+      "cds": "43694196047039",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://miller.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Miller Middle School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.289Z",
+      "kind": "html",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3049d8e36b94f9c8",
+      "cds": "43694196047039",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://murdockportal.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Murdock-Portal Elementary School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.381Z",
+      "kind": "html",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

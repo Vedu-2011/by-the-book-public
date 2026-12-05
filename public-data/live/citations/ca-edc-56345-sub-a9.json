@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-56345-sub-a9",
+  "code": "edc",
+  "section": "56345",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "7faab0178d50d3c5",
+      "familyId": "CA-school:56725530000000:56725536120620|general-handbook:edit",
+      "title": "Student & Parent Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56725536120620"
+      ],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    }
+  ]
+}

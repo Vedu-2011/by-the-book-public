@@ -1,0 +1,79 @@
+{
+  "cds": "39685853930344",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "39685853930344:f9579d1ff4426f13:recess-punishment:p6",
+      "cds": "39685853930344",
+      "docId": "f9579d1ff4426f13",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "discipline, which may include: restriction from participation in school activities, including recess and graduation or promotion; detention",
+      "page": 6,
+      "sourceUrl": "https://resources.finalsite.net/images/v1761087460/lodiusdnet/lodiusdnet/l6bzbdxvrws19yxotpab/LodiUSDParentHandbook_eng.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.044Z",
+      "lastSeen": "2026-11-29T09:00:21.044Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f9579d1ff4426f13:recess-punishment:6:discipline, which may include: r"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "af5d66838d10ba5e",
+      "cds": null,
+      "districtCds": "39685850000000",
+      "scope": "district",
+      "url": "https://www.lodiusd.net/uploaded/Board_of_Education/Board_Policies/Series_5000/Rule_5020_ada.pdf",
+      "title": "Students",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:10.339Z",
+      "kind": "pdf",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f9579d1ff4426f13",
+      "cds": null,
+      "districtCds": "39685850000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1761087460/lodiusdnet/lodiusdnet/l6bzbdxvrws19yxotpab/LodiUSDParentHandbook_eng.pdf",
+      "title": "Microsoft Word - Parent Handbook 2025-26 Final_Clean",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:10.728Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3a1c31c4acda7d76",
+      "cds": null,
+      "districtCds": "39685850000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1761087492/lodiusdnet/lodiusdnet/gnej1f0xrdmgmjst0kov/LodiUSDParentHandbook_span.pdf",
+      "title": "Microsoft Word - Parent Handbook_(Span)_2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:10.936Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

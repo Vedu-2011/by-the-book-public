@@ -1,0 +1,51 @@
+{
+  "cds": "66-C009:105",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "66-C009:105:52f1d67afe510882:ok-recess:p18",
+      "cds": "66-C009:105",
+      "docId": "52f1d67afe510882",
+      "ruleId": "ok-recess",
+      "level": "clear",
+      "quote": "Students who do not do or complete their homework may be kept inside during recess to complete their assignments",
+      "page": 18,
+      "sourceUrl": "https://docs.google.com/document/d/1NV5j42jKQ4NAnmuJYMQucOapR4bvbEZ_yIRw_gLbLI8/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:32:48.674Z",
+      "lastSeen": "2026-11-28T05:32:48.674Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "52f1d67afe510882:ok-recess:18:Students who do not do or comple",
+        "66-C009:105:52f1d67afe510882:ok-recess:p18"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "52f1d67afe510882",
+      "cds": null,
+      "districtCds": "66-C009",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1NV5j42jKQ4NAnmuJYMQucOapR4bvbEZ_yIRw_gLbLI8/edit",
+      "title": "Justus-Tiawah Handbook FY27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:03.762Z",
+      "kind": "gdoc",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

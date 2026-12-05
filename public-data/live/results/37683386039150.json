@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039150",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "00747155325be5a5",
+      "cds": "37683386039150",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1dqRNIBAUi1JtOUolVjMoEJP10lO_caPvMHZ7R_NL4fs/edit",
+      "title": "Website FINAL 2025-26 Baker_Handbook_ENG_.doc",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:09.095Z",
+      "kind": "gdoc",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

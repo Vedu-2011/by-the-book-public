@@ -1,0 +1,36 @@
+{
+  "cds": "330362350262001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2bb74a00319534b3",
+      "cds": null,
+      "districtCds": "33036235026",
+      "scope": "district",
+      "url": "https://www.wc235.k12.il.us/vimages/shared/vnews/stories/46436ff7b1024/2026%20-%202027%20Student%20Handbook.pdf",
+      "title": "2026 - 2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:35.789Z",
+      "kind": "pdf",
+      "pages": 112,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "04de2b83c2a49b5b",
+      "cds": null,
+      "districtCds": "33036235026",
+      "scope": "district",
+      "url": "https://www.wc235.k12.il.us/vnews/display.v/ART/46436ff7b1024",
+      "title": "West Central C.U.S.D. #235 - West Central School District Handbooks",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:51:38.630Z",
+      "kind": "html",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

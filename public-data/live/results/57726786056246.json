@@ -1,0 +1,36 @@
+{
+  "cds": "57726786056246",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "02ba5b35a9ee59a5",
+      "cds": "57726786056246",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://birchlane.djusd.net/UserFiles/Servers/Server_1995539/File/2026-2027%20Student%20Handbook%20BLE.pdf",
+      "title": "View the Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:06.600Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6cc5355870dd2d00",
+      "cds": "57726786056246",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://birchlane.djusd.net/UserFiles/Servers/Server_1995539/File/2025-2026%20Student%20Handbook%20BLE.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:06.608Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

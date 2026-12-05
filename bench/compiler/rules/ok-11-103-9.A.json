@@ -1,0 +1,160 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1481%20ENR.PDF",
+    "read": "2026-11-29",
+    "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+    "model": "claude-haiku-5-5",
+    "instructions": "A",
+    "promptHash": "934b7c8b0ed6f34a",
+    "rounds": 2
+  },
+  "newWords": [
+    {
+      "words": "as a form of discipline",
+      "need": "The ban applies only when the recess loss is used as discipline (a purpose or reason). The vocabulary has no pupil fact for the reason a consequence is given, so this limit cannot be encoded."
+    }
+  ],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ok-11-103-9",
+    "cardId": "draft",
+    "title": "No recess loss as a form of discipline for elementary pupils",
+    "state": "OK",
+    "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+    "lawCite": "Not stated in the text given",
+    "topic": "recess being taken away from elementary pupils as discipline",
+    "covered": {
+      "grades": [
+        0,
+        5
+      ],
+      "years": [
+        2026,
+        2099
+      ],
+      "words": [
+        "public elementary schools provide to students in full-day kindergarten and grades one through five",
+        "This act shall become effective July 1, 2026."
+      ],
+      "unknownYears": [
+        2026,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "a",
+        "action": "recess_lost",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [],
+        "words": "No student shall be prohibited from participating in recess as a form of discipline."
+      }
+    ],
+    "meanings": [
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "No student shall be prohibited from participating in recess as a form of discipline."
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "No student shall be prohibited from participating in recess as a form of discipline."
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "The Board shall require, as a condition of accreditation, that public elementary schools provide to students in full-day kindergarten and grades one through five, in addition to the requirements of subsections B and C of this section, forty (40) minutes of recess per school day",
+        "why": "This is a duty on the Board and schools to provide recess, not a ban on a pupil consequence."
+      },
+      {
+        "words": "which may be divided into two recess periods of twenty (20) minutes each.",
+        "why": "This is a permission about how schools may schedule recess, not a ban or exception on a pupil consequence."
+      },
+      {
+        "words": "Recess shall consist of supervised, unstructured time for play.",
+        "why": "This is a duty describing the form of recess for schools; it does not forbid a consequence to a pupil."
+      },
+      {
+        "words": "This act shall take effect and be in full force from and after its passage and approval.",
+        "why": "This is an emergency effective-date clause, not a duty, ban or exception on pupils."
+      },
+      {
+        "words": "emergency is hereby declared to exist, by reason whereof this act shall take effect and be in full force from and",
+        "why": "This is an emergency declaration and effective-date clause about when the act takes force, not a duty, ban or exception on pupils."
+      }
+    ]
+  }
+}

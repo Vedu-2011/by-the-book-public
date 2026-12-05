@@ -1,0 +1,62 @@
+{
+  "citationId": "ca-edc-51225-2-sub-a",
+  "code": "edc",
+  "section": "51225.2",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "fe24781e38bcc632",
+      "familyId": "CA-school:37683380000000:37683380131979|ingenuity annual notices updated edit",
+      "title": "Ingenuity Annual Notices 25/26 Updated 1/8/2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37683380131979"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3a055a60ff7a93a4",
+      "familyId": "CA-district:07618040000000:+school:07618040000000:07618040116541,07618040119032|annual rights responsibilities notice edit",
+      "title": "Annual Parents' Rights and Responsibilities Notice 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "07618040116541",
+        "07618040119032"
+      ],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7e7d984da179652b",
+      "familyId": "CA-school:04100410000000:04100410430090|redlined butte coe parental notifications m0196484 20butte 20coe 20annual 20parental 20notifications final",
+      "title": "REDLINED Butte COE Parental Notifications 2023  (M0196484.DOCX;4)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410430090"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cfd9a863d34fac4b",
+      "familyId": "CA-school:37683380000000:37683386039457|annual notifications darnall charter annual notifications darnall charter",
+      "title": "Annual Parent Notifications Darnall Charter School",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683386039457"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    }
+  ]
+}

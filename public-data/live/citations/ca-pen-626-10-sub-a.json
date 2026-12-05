@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-pen-626-10-sub-a",
+  "code": "pen",
+  "section": "626.10",
+  "status": "in_force",
+  "changeDate": "2014-01-01",
+  "handbooks": [
+    {
+      "handbookId": "e6b1c257e155af52",
+      "familyId": "CA-district:38103890000000:+district:38684780000000:|general-handbook:36 lep el immigrant undocumented",
+      "title": "Student Family Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        75
+      ],
+      "quotes": []
+    }
+  ]
+}

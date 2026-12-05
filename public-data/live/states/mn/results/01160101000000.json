@@ -1,0 +1,64 @@
+{
+  "cds": "01160101000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "01160101000000:551603a5f9ce4935:mn-recess:p23",
+      "cds": "01160101000000",
+      "docId": "551603a5f9ce4935",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "A school district or charter school must require school staff to make a reasonable attempt to notify a parent or guardian within 24 hours of using recess detention.",
+      "page": 23,
+      "sourceUrl": "https://resources.finalsite.net/images/v1789401361/isd116org/lzf8hnibkdbjnejqnhxx/PillagerElementaryHandbook26-27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:00.947Z",
+      "lastSeen": "2026-11-28T04:21:00.947Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "551603a5f9ce4935:mn-recess:23:A school district or charter sch"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "551603a5f9ce4935",
+      "cds": null,
+      "districtCds": "01160100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789401361/isd116org/lzf8hnibkdbjnejqnhxx/PillagerElementaryHandbook26-27.pdf",
+      "title": "Pillager Elementary Handbook '26-'27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:01.276Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4e6d13ccc1eee5a8",
+      "cds": null,
+      "districtCds": "01160100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1752588233/isd116org/tj3xgw465xkucsjakpyz/PillagerElementaryHandbook25-26.pdf",
+      "title": "Pillager Elementary Handbook '25-'26.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:01.426Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

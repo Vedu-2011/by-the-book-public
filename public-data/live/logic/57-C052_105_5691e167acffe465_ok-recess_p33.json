@@ -1,0 +1,202 @@
+{
+  "schemaVersion": 1,
+  "findingId": "57-C052:105:5691e167acffe465:ok-recess:p33",
+  "findingIds": [
+    "57-C052:105:5691e167acffe465:ok-recess:p33"
+  ],
+  "ruleId": "ok-recess",
+  "cardId": "ok-recess",
+  "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+  "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+  "doc": {
+    "id": "5691e167acffe465",
+    "title": "2026 - 2027 Student Handbook",
+    "url": "https://www.andersontrojans.org/pages/uploaded_files/Student%20Hand%20Book%2027%20ADA%2011%205.pdf",
+    "fileHash": "0b87c31d7a18ea8884b11deec4c515995e76ab9ebedf7725d7b29f4c2e2780fc",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/ok/text/5691e167acffe465.jsonl"
+  },
+  "page": 33,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "4c2750f0e1c1"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "After the 6th tardy, students will sit out 5 minutes of recess.",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "After the 6th tardy, students will sit out 5 minutes of recess.",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "Tardies are accumulumulative for each semester.",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "After the 6th tardy, students will sit out 5 minutes of recess.",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "otherIsNotDiscipline",
+      "question": "whether a consequence the handbook gives for a reason it does not call misbehavior (weather, a schedule, a student's request) is a form of discipline"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "After the 6th tardy, students will sit out 5 minutes of recess.",
+    "lawSays": "70 O.S. § 11-103.9(D) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "No student shall be prohibited from participating in recess as a form of discipline.",
+      "as a form of discipline"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "After the 6th tardy, students will sit out 5 minutes of recess."
+          ],
+          "force": [
+            "After the 6th tardy, students will sit out 5 minutes of recess."
+          ],
+          "reason": [
+            "Tardies are accumulumulative for each semester."
+          ],
+          "condition": [
+            "After the 6th tardy, students will sit out 5 minutes of recess."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "c094a536a57e0099db6ab39662f3e21466813cd5dc8ba7f5aec7296ece5af57a",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "otherIsNotDiscipline"
+    ],
+    "cases": 2,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "648a7f898ebe4fcce5333198494523dc8312d9853c6c2eedae0f5daed440dc7e",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "1d80463466c2c308",
+  "defenderPromptHash": "157dc17f04e609c0",
+  "checkedAt": "2026-12-03T05:52:12.384Z"
+}

@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-11-28T06:00:00.000Z",
+  "model": "test-model",
+  "search": [
+    { "ruleId": "recess-punishment", "state": "CA", "word": "recess", "handbooksWithWord": 900, "handbooksClear": 76, "pagesWithWord": 4000, "pagesClear": 80 }
+  ],
+  "passages": [
+    { "set": "ca-recess-frozen", "ruleId": "recess-punishment", "n": 100, "system": "by-the-book", "keyName": "Key A", "clearCalls": 20, "clearRight": 19, "decided": 80, "quotesNotInText": 0 },
+    { "set": "ca-recess-frozen", "ruleId": "recess-punishment", "n": 100, "system": "plain-ai", "keyName": "Key A", "clearCalls": 30, "clearRight": 30, "decided": 80, "quotesNotInText": 4 },
+    { "set": "ca-recess-frozen", "ruleId": "recess-punishment", "n": 100, "system": "plain-ai-with-law", "keyName": "Key A", "clearCalls": 0, "clearRight": 0, "decided": 80, "quotesNotInText": null }
+  ],
+  "handbooks": {
+    "n": 20,
+    "seed": "seed-1",
+    "rows": [
+      { "system": "by-the-book", "foundKnown": 10, "ofKnown": 10, "quoteOnPage": 10, "quotesGiven": 10, "flagsOnClean": 0, "ofClean": 10, "usd": 0.004, "seconds": 12 },
+      { "system": "plain-ai", "foundKnown": 7, "ofKnown": 10, "quoteOnPage": 5, "quotesGiven": 9, "flagsOnClean": 2, "ofClean": 10, "usd": 0.05, "seconds": 8.25 }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "ca-edc-44807-5",
+    "state": "CA",
+    "kind": "repealed",
+    "oldSection": "Education Code § 44807.5",
+    "patterns": [
+      "\\b44807\\s?\\.\\s?5(?!\\d)",
+      "\\brestrict(?:ed|s)?\\s+for\\s+disciplinary\\s+purposes\\s+the\\s+time\\b"
+    ],
+    "replacedBy": "Education Code § 49056 (added by SB 291, Chapter 863, Statutes of 2023)",
+    "effectiveDate": "2024-01-01",
+    "lawFile": "edc-44807-5-repealed.md",
+    "sourceUrl": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB291",
+    "dateRead": "2026-11-28"
+  },
+  {
+    "id": "il-105-5-27-6-3",
+    "state": "IL",
+    "kind": "renumbered",
+    "oldSection": "105 ILCS 5/27-6.3",
+    "patterns": [
+      "\\b27\\s?[-–‑]\\s?6\\s?\\.\\s?3(?!\\d)"
+    ],
+    "replacedBy": "105 ILCS 5/27-715 (renumbered by P.A. 104-391)",
+    "effectiveDate": "2025-08-15",
+    "lawFile": "ilcs-105-5-27-6-3-renumbered.md",
+    "sourceUrl": "https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K27-6.3",
+    "dateRead": "2026-11-28"
+  }
+]

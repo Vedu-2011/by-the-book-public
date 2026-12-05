@@ -1,0 +1,137 @@
+{
+  "citationId": "ca-edc-270",
+  "code": "edc",
+  "section": "270",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "93886b71a7ce5463",
+      "familyId": "CA-district:19649310000000:+school:19649310000000:19649316022164+school:19649310000000:19649316022172+school:19649310000000:19649316022206|annual notification rosemead annual notification",
+      "title": "Annual Notification - Rosemead School District",
+      "schoolYear": null,
+      "schoolCds": [
+        "19649316022164",
+        "19649316022172",
+        "19649316022206"
+      ],
+      "pages": [
+        59
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "47db2c91c217a2c0",
+      "familyId": "CA-school:33672310000000:33672316109581|microsoft word romoland an annualnotification",
+      "title": "Microsoft Word - Romoland AN 24-25 FINAL 8-15-24",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "33672316109581"
+      ],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5e360b250259a1af",
+      "familyId": "CA-school:33671810000000:33671816032478|annual notice antp 2526 english",
+      "title": "Annual Notice English",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33671816032478"
+      ],
+      "pages": [
+        41,
+        42
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5e7d47df81d98b5e",
+      "familyId": "CA-school:39686270000000:39686270129890,39686270136028,39686270136135,39686276119309|general-handbook",
+      "title": "Parent-Student Handbook 2025-26.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "39686270129890",
+        "39686270136028",
+        "39686270136135",
+        "39686276119309"
+      ],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "16c592d7f7ed808f",
+      "familyId": "CA-district:55751840000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        17,
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5162114325a13bd5",
+      "familyId": "CA-school:32669690000000:32669693230083|legislative updates legislative 20updates 20",
+      "title": "Legislative Updates",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "32669693230083"
+      ],
+      "pages": [
+        1
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5c04fef79a1f26f5",
+      "familyId": "CA-district:45701360000000:|annual notification to guardians 26 27 20student 20parent 20handbook",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d3294f43340dd91b",
+      "familyId": "CA-district:19646000000000:|general-handbook:annual notifications edit",
+      "title": "FINAL 2026-27 Annual Notifications and Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        62
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e1c6c0d103089dd3",
+      "familyId": "CA-district:19101990000000:|annual notifications 26 edit",
+      "title": "2026-2027 Annual Notifications Final 5.1.26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        110
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7d1d73ae6d5e076",
+      "familyId": "CA-district:27662330000000:|annual notification to guardians 26 27 english notificationtoparentsguardiansofyourrightsandresponsibilities",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        32,
+        34
+      ],
+      "quotes": []
+    }
+  ]
+}

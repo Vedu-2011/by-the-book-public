@@ -1,0 +1,50 @@
+{
+  "cds": "31668030111104",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c2ef4ed254c48622",
+      "cds": null,
+      "districtCds": "31668030000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1780685559/drycreekschoolsus/btszvtxrbafd5ugxqxrc/2026-2027DistrictHandbook6526.pdf",
+      "title": "2026-2027DistrictHandbook6526.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:26.703Z",
+      "kind": "pdf",
+      "pages": 75,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5636dd998e9409f4",
+      "cds": null,
+      "districtCds": "31668030000000",
+      "scope": "district",
+      "url": "https://www.drycreek.k12.ca.us/schoolsandprograms/annual-parent-rights-notification-district-handbook",
+      "title": "Annual Parent Rights Notification & District Handbook - Dry Creek Joint Elementary School District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:27.020Z",
+      "kind": "html",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8908604f92b48494",
+      "cds": null,
+      "districtCds": "31668030000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1794351202/drycreekschoolsus/jsufmkg8vw98wxlzo7fg/ConfidentialHandbook7-1-2026Revised11-10-26.pdf",
+      "title": "DRY CREEK JOINT ELEMENTARY SCHOOL DISTRICT",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:27.118Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

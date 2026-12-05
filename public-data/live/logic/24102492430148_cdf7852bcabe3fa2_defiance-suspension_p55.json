@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "findingId": "24102492430148:cdf7852bcabe3fa2:defiance-suspension:p55",
+  "findingIds": [
+    "24102492430148:cdf7852bcabe3fa2:defiance-suspension:p55"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "cdf7852bcabe3fa2",
+    "title": "26-27 Merced Valley Community School Student & Family Handbook",
+    "url": "https://resources.finalsite.net/images/v1790358610/mcoeorg/squw7bqtigitafginy87/26-27MercedValleyCommunitySchoolStudentFamilyHandbook.pdf",
+    "fileHash": "13b5af5c4c1eadd37b351c3a28715d364bc3716167baa94b36ede4fed0599df2",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/cdf7852bcabe3fa2.jsonl"
+  },
+  "page": 55,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "2e858e86f264"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "shall not suspend any student for disruption or willful defiance",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "forbidden",
+      "words": "MCOE staff shall not suspend any student",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "disruption or willful defiance",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "the suspension is warranted by documented repetitive behavior of the student",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "for which the student may be suspended",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "the disruption or willful defiance occurred in conjunction with another violation",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "unless the suspension is warranted by documented repetitive behavior of the student or the disruption or willful defiance occurred in conjunction with another violation",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 6",
+    "whatHappened": "A student in grade 6 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "the suspension is warranted by documented repetitive behavior of the student",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in any of grades 6 to 8, inclusive, shall not be suspended for any of the acts specified in paragraph (1). This paragraph is inoperative on July 1, 2029."
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 6."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "passages": [
+      {
+        "page": 55,
+        "start": 0,
+        "end": 527,
+        "why": "unless"
+      },
+      {
+        "page": 7,
+        "start": 0,
+        "end": 850,
+        "why": "except"
+      },
+      {
+        "page": 18,
+        "start": 0,
+        "end": 750,
+        "why": "except"
+      },
+      {
+        "page": 19,
+        "start": 1232,
+        "end": 2132,
+        "why": "in accordance with"
+      },
+      {
+        "page": 43,
+        "start": 1947,
+        "end": 2599,
+        "why": "except"
+      },
+      {
+        "page": 54,
+        "start": 0,
+        "end": 781,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0014571,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "forbidden"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "shall not suspend any student for disruption or willful defiance"
+          ],
+          "force": [
+            "MCOE staff shall not suspend any student"
+          ],
+          "reason": [
+            "disruption or willful defiance"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "the suspension is warranted by documented repetitive behavior of the student"
+          ],
+          "force": [
+            "for which the student may be suspended"
+          ],
+          "reason": [
+            "the disruption or willful defiance occurred in conjunction with another violation"
+          ],
+          "condition": [
+            "unless the suspension is warranted by documented repetitive behavior of the student or the disruption or willful defiance occurred in conjunction with another violation"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        6,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "bc658ae97d5f7cf82b148c282a8a2c33d18cb792d6afa6629c40d87f93b2577b",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-12-01T08:35:09.547Z"
+}

@@ -1,0 +1,177 @@
+{
+  "cds": "56724706055123",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "56724706055123:ee1de6430465204f:recess-punishment:p20",
+      "cds": "56724706055123",
+      "docId": "ee1de6430465204f",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "2nd Offense: Asked to leave area or game 3rd OFFENSE: Sit out at recess - Repeat offenders will be referred to administration",
+      "page": 20,
+      "sourceUrl": "https://mesaschool.org/wp-content/uploads/2025/11/2025-26-Mesa-Union-Student_Parent-Handbook-Google-Docs-1.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:57.497Z",
+      "lastSeen": "2026-11-29T08:59:57.501Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "3rd OFFENSE: Sit out at recess/help clean cafeteria - Repeat offenders will be referred to administration",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ee1de6430465204f:recess-punishment:20:2nd Offense: Asked to leave area",
+        "ee1de6430465204f:recess-punishment:20:3rd OFFENSE: Sit out at recess/h"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "56724706055123:ee1de6430465204f:recess-punishment:p23",
+      "cds": "56724706055123",
+      "docId": "ee1de6430465204f",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "additional consequences may include assignment of detention, loss of recess to redo work, loss of privileges, impact on citizenship grade",
+      "page": 23,
+      "sourceUrl": "https://mesaschool.org/wp-content/uploads/2025/11/2025-26-Mesa-Union-Student_Parent-Handbook-Google-Docs-1.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:57.505Z",
+      "lastSeen": "2026-11-29T08:59:57.505Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ee1de6430465204f:recess-punishment:23:additional consequences may incl"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "56724706055123:3fffb261d4ba5395:recess-punishment:p21",
+      "cds": "56724706055123",
+      "docId": "3fffb261d4ba5395",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "3rd OFFENSE: Sit out at recess/help clean cafeteria - Repeat offenders will be referred to administration",
+      "page": 21,
+      "sourceUrl": "https://mesaschool.org/wp-content/uploads/2026/08/2026-27-Mesa-Union-Student_Parent-Handbook-Google-Docs.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.429Z",
+      "lastSeen": "2026-11-29T09:00:21.434Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "3rd OFFENSE: Sit out at recess - Repeat offenders will be referred to administration",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "3fffb261d4ba5395:recess-punishment:21:3rd OFFENSE: Sit out at recess -",
+        "3fffb261d4ba5395:recess-punishment:21:3rd OFFENSE: Sit out at recess/h"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "56724706055123:3fffb261d4ba5395:recess-punishment:p24",
+      "cds": "56724706055123",
+      "docId": "3fffb261d4ba5395",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "additional consequences may include assignment of detention, loss of recess to redo work, loss of privileges, impact on citizenship grade",
+      "page": 24,
+      "sourceUrl": "https://mesaschool.org/wp-content/uploads/2026/08/2026-27-Mesa-Union-Student_Parent-Handbook-Google-Docs.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.440Z",
+      "lastSeen": "2026-11-29T09:00:21.440Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "3fffb261d4ba5395:recess-punishment:24:additional consequences may incl"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "ee1de6430465204f",
+      "cds": "56724706055123",
+      "districtCds": "56724700000000",
+      "scope": "school",
+      "url": "https://mesaschool.org/wp-content/uploads/2025/11/2025-26-Mesa-Union-Student_Parent-Handbook-Google-Docs-1.pdf",
+      "title": "2025-26 student and parent handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25",
+      "kind": "pdf",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3fffb261d4ba5395",
+      "cds": null,
+      "districtCds": "56724700000000",
+      "scope": "district",
+      "url": "https://mesaschool.org/wp-content/uploads/2026/08/2026-27-Mesa-Union-Student_Parent-Handbook-Google-Docs.pdf",
+      "title": "2026-27 Mesa Union Student/Parent Handbook - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:28.865Z",
+      "kind": "pdf",
+      "pages": 62,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "419b9e21553fd245",
+      "cds": null,
+      "districtCds": "56724700000000",
+      "scope": "district",
+      "url": "https://mesaschool.org/wp-content/uploads/2026/08/2026-27-Student_Parent-Handbook-Spanish-Google-Docs.pdf",
+      "title": "2026-27 Student/Parent Handbook (Spanish) - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:28.955Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

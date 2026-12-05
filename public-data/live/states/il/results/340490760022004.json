@@ -1,0 +1,22 @@
+{
+  "cds": "340490760022004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "695606e0e7139eec",
+      "cds": null,
+      "districtCds": "34049076002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1DRlLHY27nporvVt4g12cl28AgaLvo2hICiQCndQImdg/edit",
+      "title": "2026-27 D76 Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:04.147Z",
+      "kind": "gdoc",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

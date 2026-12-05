@@ -1,0 +1,22 @@
+{
+  "cds": "51713576053235",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "61d402c0ec68bc7b",
+      "cds": null,
+      "districtCds": "51713570000000",
+      "scope": "district",
+      "url": "https://www.brittan.k12.ca.us/documents/Parent%20Student%20Information/Safety%20Plan.pdf",
+      "title": "Safety Plan",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:21.257Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ca:ff60b293d5a3487e:recess-punishment:p11:fc716f99cd",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "ff60b293d5a3487e",
+  "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/d1cee30d-2c2c-4ce1-822b-d881e2ee4ec0/2024-2025-Student-Parent-Handbook-.docx.pdf",
+  "page": 11,
+  "quote": "teachers may require tardy students to make up any lost instructional time during recess or lunch periods",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "54720096054167:ff60b293d5a3487e:recess-punishment:p11"
+  ],
+  "cds": [
+    "54720096054167"
+  ],
+  "linkUsed": "https://d16k74nzx9emoe.cloudfront.net/d1cee30d-2c2c-4ce1-822b-d881e2ee4ec0/2024-2025-Student-Parent-Handbook-.docx.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-08-04",
+      "timestamp": "20250804172558",
+      "archiveUrl": "https://web.archive.org/web/20250804172558/https://d16k74nzx9emoe.cloudfront.net/d1cee30d-2c2c-4ce1-822b-d881e2ee4ec0/2024-2025-Student-Parent-Handbook-.docx.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-08-04",
+  "lastSeen": "2025-08-04",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

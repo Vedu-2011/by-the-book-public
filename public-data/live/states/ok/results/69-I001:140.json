@@ -1,0 +1,22 @@
+{
+  "cds": "69-I001:140",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "eefb767cb6afb44a",
+      "cds": null,
+      "districtCds": "69-I001",
+      "scope": "district",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/3553/DPS/4457149/IDA_Dyslexia_Handbook_5-28-19.pdf",
+      "title": "IDA Dyslexia Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:04:55.552Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

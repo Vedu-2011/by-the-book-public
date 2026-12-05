@@ -1,0 +1,22 @@
+{
+  "cds": "37754160132472",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9115a52279df22b0",
+      "cds": "37754160132472",
+      "districtCds": "37754160000000",
+      "scope": "school",
+      "url": "https://www.cal-pacs.org/wp-content/uploads/2022/10/CalPac-Parent-Student-Handbook-and-Appendix-2026-27-1.pdf",
+      "title": "CalPac-Parent-Student-Handbook-and-Appendix-2026-27-1.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:16.437Z",
+      "kind": "pdf",
+      "pages": 111,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

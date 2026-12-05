@@ -1,0 +1,50 @@
+{
+  "cds": "56725530139592",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "53ae49abfc55d651",
+      "cds": "56725530139592",
+      "districtCds": "56725530000000",
+      "scope": "school",
+      "url": "https://peak-prep.org/wp-content/uploads/2026/09/H_Peak-Prep-Pleasant-Valley-FAMILY-HANDBOOK-2026-27.pdf",
+      "title": "Peak Prep Pleasant Valley FAMILY HANDBOOK 2026-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:24.868Z",
+      "kind": "pdf",
+      "pages": 120,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "40b33f2b39f75cb8",
+      "cds": "56725530139592",
+      "districtCds": "56725530000000",
+      "scope": "school",
+      "url": "https://peak-prep.org/wp-content/uploads/2025/08/PPPV-Family-Handbook-2025-26-.pdf",
+      "title": "Family Handbook_2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:22:24.893Z",
+      "kind": "pdf",
+      "pages": 108,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "35953b0a650e3a75",
+      "cds": "56725530139592",
+      "districtCds": "56725530000000",
+      "scope": "school",
+      "url": "https://peak-prep.org/orientation-family-handbook/",
+      "title": "Orientation & Family Handbook - Peak Prep - Pleasant Valley",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:24.941Z",
+      "kind": "html",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

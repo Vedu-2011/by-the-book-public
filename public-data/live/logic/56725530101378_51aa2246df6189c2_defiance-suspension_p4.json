@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "findingId": "56725530101378:51aa2246df6189c2:defiance-suspension:p4",
+  "findingIds": [
+    "56725530101378:51aa2246df6189c2:defiance-suspension:p4",
+    "56725530110502:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536055396:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536055404:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536055412:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536055438:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536055461:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536055990:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536096838:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536112171:51aa2246df6189c2:defiance-suspension:p4",
+    "56725536120117:51aa2246df6189c2:defiance-suspension:p4"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "51aa2246df6189c2",
+    "title": "Microsoft Word - Parent Handbook 18-19",
+    "url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
+    "fileHash": "0c608fb3d044d28c086391419335dbe2b716edde8b23406c11122212b15d8247",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/51aa2246df6189c2.jsonl"
+  },
+  "page": 4,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "eff7ca41c0a0"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "alternative actions such as a behavior contract, written warnings or suspensions may occur",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "alternative actions such as a behavior contract, written warnings or suspensions may occur",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "if a child exhibits disruptive behavior on a continuous basis",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "on a continuous basis",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "alternative actions such as a behavior contract, written warnings or suspensions may occur",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "alternative actions such as a behavior contract, written warnings or suspensions may occur"
+          ],
+          "force": [
+            "alternative actions such as a behavior contract, written warnings or suspensions may occur"
+          ],
+          "reason": [
+            "if a child exhibits disruptive behavior on a continuous basis"
+          ],
+          "condition": [
+            "on a continuous basis"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "2e28add85b32f2d01e787cd34351194c1a5fc363c4d9e4252acd4795dec20ff2",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-12-01T08:35:29.515Z"
+}

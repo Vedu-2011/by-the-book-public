@@ -1,0 +1,50 @@
+{
+  "cds": "00850100200000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d7fd49ad4cb0ab97",
+      "cds": null,
+      "districtCds": "00850100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784557663/springfieldmntmorg/cza3mhcx8z7jdol39xy1/26-27Student_ParentHandbook.pdf",
+      "title": "26-27 Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:16.660Z",
+      "kind": "pdf",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b1420b0e73515ed8",
+      "cds": null,
+      "districtCds": "00850100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785333150/springfieldmntmorg/sdgtgpdx3odwis2ihvab/ElementaryParentandStudentHandbook26-27.pdf",
+      "title": "Springfield Elementary School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:16.757Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9f3dd581a2e545c2",
+      "cds": null,
+      "districtCds": "00850100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790364528/springfieldmntmorg/tzjgc7f7icxc1u2cjxs2/SpringfieldActivitiesHandbook2026-2027forwebsite.pdf",
+      "title": "Activities Handbook 2000/2001",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:16.824Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,107 @@
+{
+  "cds": "27661346026496",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "27661346026496:19092a8ca908530c:defiance-suspension:p22",
+      "cds": "27661346026496",
+      "docId": "19092a8ca908530c",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "3. Defiance to staff, Disruption of Learning Environment Parent contact/conference, Restorative meeting Parent visitation, possible removal from class, in-school Suspension, Expulsion",
+      "page": 22,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/3cb8644c-baae-4c92-97a4-558ec609f640/RHD%202025-2026%20Handbook.docx%20-1.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.857Z",
+      "lastSeen": "2026-11-29T09:00:24.857Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "19092a8ca908530c:defiance-suspension:22:3. Defiance to staff, Disruption"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "27661346026496:cf501e5d0e044ba2:defiance-suspension:p23",
+      "cds": "27661346026496",
+      "docId": "cf501e5d0e044ba2",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Defiance to staff, Disruption of Learning Environment Parent contact/conference, Restorative meeting Parent visitation, possible removal from class, in-school Suspension, Expulsion",
+      "page": 23,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/f8b9a4b9-8109-4e89-b883-d37500455161/RHD%202026-2027%20Handbook.docx.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.862Z",
+      "lastSeen": "2026-11-29T09:00:24.862Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cf501e5d0e044ba2:defiance-suspension:23:Defiance to staff, Disruption of"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "9c5dd6a5c15abd17",
+      "cds": "27661346026496",
+      "districtCds": "27661340000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/fbea2923-922e-4170-b247-ca8521044ee2/Monarch%20Club%20Parent%20Handbook.pdf",
+      "title": "Monarch Club Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:26.101Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "19092a8ca908530c",
+      "cds": "27661346026496",
+      "districtCds": "27661340000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3cb8644c-baae-4c92-97a4-558ec609f640/RHD%202025-2026%20Handbook.docx%20-1.pdf",
+      "title": "RHD 2025-2026 Handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:22:28.692Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cf501e5d0e044ba2",
+      "cds": "27661346026496",
+      "districtCds": "27661340000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/f8b9a4b9-8109-4e89-b883-d37500455161/RHD%202026-2027%20Handbook.docx.pdf",
+      "title": "RHD 2026-2027 Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:30.267Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

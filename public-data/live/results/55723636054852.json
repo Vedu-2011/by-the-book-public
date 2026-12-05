@@ -1,0 +1,22 @@
+{
+  "cds": "55723636054852",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cc97cd681af93caf",
+      "cds": null,
+      "districtCds": "55723630000000",
+      "scope": "district",
+      "url": "https://www.jespanthers.org/wp-content/uploads/2026/07/ANTP_2026.pdf",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:12.714Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

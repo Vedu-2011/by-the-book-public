@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-48000-sub-l",
+  "code": "edc",
+  "section": "48000",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "8aa919f3d991c0d9",
+      "familyId": "CA-district:19649800000000:+school:19649800000000:19649800139311|cdshandbookspkcspp cdshandbookspkcspp",
+      "title": "2026-2027CDSHandbooksPKCSPP.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19649800139311"
+      ],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "aa2eb5f01b430cf9",
+      "familyId": "CA-district:19649800000000:+school:19649800000000:19649800139311|general-handbook:finalspsmmusdpkcsppfamily finalspsmmusdpkcsppfamily",
+      "title": "FinalSPSMMUSDPKCSPPFamilyHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19649800139311"
+      ],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    }
+  ]
+}

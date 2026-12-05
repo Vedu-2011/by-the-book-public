@@ -1,0 +1,22 @@
+{
+  "cds": "00970102000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c3d612f87e54d524",
+      "cds": null,
+      "districtCds": "00970100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1CfMDVro7WZwnI9zbQcXw3gY9kttDNjzvI_FA9G8w5-s/edit",
+      "title": "Master_2026-2027_MLEParentStuHandbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:03.723Z",
+      "kind": "gdoc",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

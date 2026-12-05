@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "findingId": "54720096054167:ff60b293d5a3487e:recess-punishment:p11",
+  "findingIds": [
+    "54720096054167:ff60b293d5a3487e:recess-punishment:p11"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "ff60b293d5a3487e",
+    "title": "2024-2025 Student & Parent Handbook .docx",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/d1cee30d-2c2c-4ce1-822b-d881e2ee4ec0/2024-2025-Student-Parent-Handbook-.docx.pdf",
+    "fileHash": "a3ea3a255ba83eae7267725773e95fdee00c10529afdf904a1d9c94d8534ec8e",
+    "schoolYear": "2024-25",
+    "textFile": "$DATA_DIR/text/ff60b293d5a3487e.jsonl"
+  },
+  "page": 11,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "c25a0357f4a5"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "teachers may require tardy students to make up any lost instructional time during recess or lunch periods",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "teachers may require tardy students to make up any lost instructional time during recess or lunch periods",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "Because of the disruptive nature of tardiness",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "teachers may require tardy students to make up any lost instructional time during recess or lunch periods",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "passages": [
+      {
+        "page": 8,
+        "start": 0,
+        "end": 760,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00016010000000000002,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "teachers may require tardy students to make up any lost instructional time during recess or lunch periods"
+          ],
+          "force": [
+            "teachers may require tardy students to make up any lost instructional time during recess or lunch periods"
+          ],
+          "reason": [
+            "Because of the disruptive nature of tardiness"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2024,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "b20fb380fc4d8ccac224105a5a5614eed27026da9b1eb9024649c36729e5fc70",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:54.985Z"
+}

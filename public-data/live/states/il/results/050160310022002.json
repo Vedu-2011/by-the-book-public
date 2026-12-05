@@ -1,0 +1,79 @@
+{
+  "cds": "050160310022002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "050160310022002:67b048af9c1a1f81:il-recess:p84",
+      "cds": "050160310022002",
+      "docId": "67b048af9c1a1f81",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "A student who is given a detention must spend time with a teacher or administrator during the lunch/recess period.",
+      "page": 84,
+      "sourceUrl": "https://resources.finalsite.net/images/v1792604144/district31net/n4fvaupzyc4slwty9pie/2026-2027HandbookFamily2.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:37.538Z",
+      "lastSeen": "2026-11-29T09:00:37.538Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "67b048af9c1a1f81:il-recess:84:A student who is given a detenti"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "67b048af9c1a1f81",
+      "cds": null,
+      "districtCds": "05016031002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1792604144/district31net/n4fvaupzyc4slwty9pie/2026-2027HandbookFamily2.pdf",
+      "title": "2026-2027 Handbook Family",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:13.096Z",
+      "kind": "pdf",
+      "pages": 111,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "63d2770cdd2b1ec5",
+      "cds": null,
+      "districtCds": "05016031002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785530045/district31net/p8bdtabgss5fr3gb3vfv/D31StandardsBasedGradingFamilyHandbook.pdf",
+      "title": "D31 Standards Based Grading Family Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:13.596Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "740b9f5919517fbb",
+      "cds": null,
+      "districtCds": "05016031002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786636352/district31net/rcc8v8kzben1fkbiougm/D31StandardsBasedGradingFamilyHandbook1.pdf",
+      "title": "D31 Standards Based Grading Family Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:13.769Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

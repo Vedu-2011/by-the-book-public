@@ -1,0 +1,22 @@
+{
+  "cds": "42104214230207",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b77c101bb76394bd",
+      "cds": null,
+      "districtCds": "42104210000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1679918444/sbceoorg/nj3ilcscnprwhmkot5eb/Charter_School_Petition_Handbook_2021.pdf",
+      "title": "Charter school petition handbook 2021",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:23.260Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,60 @@
+{
+  "cds": "33670820102780",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "33670820102780:02d595c09d93ddc5:defiance-suspension:p17",
+      "cds": "33670820102780",
+      "docId": "02d595c09d93ddc5",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Disruption of Detention: ● Min: Reassignment ● Max: Suspension Disruption of Saturday School: ● Min: Removal from Saturday School ● Max: Suspension",
+      "page": 17,
+      "sourceUrl": "https://docs.google.com/document/d/1myrjGIT3sWE6lp-ElMVUce_A0F-ZdmxV/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:18.289Z",
+      "lastSeen": "2026-11-29T09:00:18.298Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Max: Suspension Defiance of Authority: Refusal to comply with the request of school personnel.",
+          "level": "possible",
+          "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "02d595c09d93ddc5:defiance-suspension:17:Max: Suspension Defiance of Auth",
+        "02d595c09d93ddc5:defiance-suspension:17:Disruption of Detention: ● Min: ",
+        "02d595c09d93ddc5:defiance-suspension:17:● Max: Suspension Disruption of "
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "02d595c09d93ddc5",
+      "cds": "33670820102780",
+      "districtCds": "33670820000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1myrjGIT3sWE6lp-ElMVUce_A0F-ZdmxV/edit",
+      "title": "26-27 Diamond Valley Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:19.436Z",
+      "kind": "gdoc",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

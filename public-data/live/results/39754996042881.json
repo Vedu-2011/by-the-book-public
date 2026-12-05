@@ -1,0 +1,22 @@
+{
+  "cds": "39754996042881",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7cd5e1753ea9673e",
+      "cds": null,
+      "districtCds": "39754990000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782323087/tracyk12caus/spwj1mzxl70o6ghedobc/2026-27TracyCharterStudentHandbook.pdf",
+      "title": "2026-27 Tracy Charter School Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:08.925Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

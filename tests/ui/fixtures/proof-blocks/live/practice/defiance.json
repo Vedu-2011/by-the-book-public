@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-11-28T06:00:00.000Z",
+  "source": { "name": "Test state suspension file", "urls": ["https://example.org/susp.txt", "javascript:alert(1)"], "dateRead": "2026-11-28" },
+  "definition": "A made-up definition for the test.",
+  "statewide": [{ "year": "2021-22", "defianceOnlySuspensions": 1000 }],
+  "rows": [
+    { "cds": "11111111111111", "level": "school", "name": "Test School", "year": "2023-24", "cumulativeEnrollment": 500, "totalSuspensions": 20, "defianceOnlySuspensions": 3, "studentsDefianceOnly": 2, "suppressed": false },
+    { "cds": "11111111111111", "level": "school", "name": "Test School", "year": "2021-22", "cumulativeEnrollment": 480, "totalSuspensions": 25, "defianceOnlySuspensions": 1, "studentsDefianceOnly": 1, "suppressed": false },
+    { "cds": "22222222222222", "level": "school", "name": "Hidden School", "year": "2023-24", "cumulativeEnrollment": null, "totalSuspensions": null, "defianceOnlySuspensions": null, "studentsDefianceOnly": null, "suppressed": true },
+    { "cds": "2222222", "level": "district", "name": "Hidden District", "year": "2023-24", "cumulativeEnrollment": 9000, "totalSuspensions": 100, "defianceOnlySuspensions": 12, "studentsDefianceOnly": 10, "suppressed": false },
+    { "cds": "3333333", "level": "district", "name": "Other District", "year": "2023-24", "cumulativeEnrollment": 9000, "totalSuspensions": 100, "defianceOnlySuspensions": 7, "studentsDefianceOnly": 6, "suppressed": false }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "08110103000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9476a4b5d2cde3c4",
+      "cds": null,
+      "districtCds": "08110100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/14Lbl_TqKbSlzMGQhXQK_ttYO4EZS-u8c/edit",
+      "title": "26-27 Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:10.601Z",
+      "kind": "gdoc",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "15161b05971ab4b9",
+      "cds": null,
+      "districtCds": "08110100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1lFpWqwFX-eWCqOAlhClyi1rdxM5mxBRSeQO0kwbP5_0/edit",
+      "title": "Student Council Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:11.323Z",
+      "kind": "gdoc",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

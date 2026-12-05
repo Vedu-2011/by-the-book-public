@@ -1,0 +1,265 @@
+{
+  "schemaVersion": 1,
+  "findingId": "01316170131763:be3da3604bd3b986:defiance-suspension:p78",
+  "findingIds": [
+    "01316170131763:be3da3604bd3b986:defiance-suspension:p78"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "be3da3604bd3b986",
+    "title": "Official California School For The Deaf Handbook",
+    "url": "https://docs.google.com/document/d/1lg-F6_gEZf2iFVuAgn9qgei6kvdm9kQze6H0pMKw_IQ/edit",
+    "fileHash": "459a4f240822b1b9e5a3a7f026ed5b85cf16670bc946adcd28a14ab42f27bf7d",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/be3da3604bd3b986.jsonl"
+  },
+  "page": 78,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "0ef5d3c9a8a8"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "a suspension may occur for defiance of authority",
+      "page": 78,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "a suspension may occur",
+      "page": 78,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "If the student continues to refuse to attend the meetings, a suspension may occur for defiance of authority.",
+      "page": 78,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "If the student continues to refuse to attend the meetings",
+      "page": 78,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "a suspension may occur for defiance of authority",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "passages": [
+      {
+        "page": 28,
+        "start": 949,
+        "end": 1849,
+        "why": "except"
+      },
+      {
+        "page": 28,
+        "start": 2101,
+        "end": 2669,
+        "why": "except"
+      },
+      {
+        "page": 63,
+        "start": 0,
+        "end": 843,
+        "why": "unless"
+      },
+      {
+        "page": 37,
+        "start": 1154,
+        "end": 2054,
+        "why": "grade heading"
+      },
+      {
+        "page": 38,
+        "start": 227,
+        "end": 1127,
+        "why": "definition"
+      },
+      {
+        "page": 66,
+        "start": 874,
+        "end": 1774,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00048249999999999996,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "a suspension may occur for defiance of authority"
+          ],
+          "force": [
+            "a suspension may occur"
+          ],
+          "reason": [
+            "If the student continues to refuse to attend the meetings, a suspension may occur for defiance of authority."
+          ],
+          "condition": [
+            "If the student continues to refuse to attend the meetings"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        -1,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "574ed0885d517c415af5578dc2be972ca8bf1f14db779b7f9c5fbf1da0cf5408",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:13.595Z"
+}

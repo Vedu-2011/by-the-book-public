@@ -1,0 +1,50 @@
+{
+  "cds": "09737836005623",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "09737836005623:f52ace3eafc0e66d:recess-punishment:p20",
+      "cds": "09737836005623",
+      "docId": "f52ace3eafc0e66d",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Loss of privileges Alternative recess activity Restorative practices Behavior referral",
+      "page": 20,
+      "sourceUrl": "https://northside.bomusd.org/handbook",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.274Z",
+      "lastSeen": "2026-11-29T09:00:11.274Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f52ace3eafc0e66d:recess-punishment:20:Loss of privileges Alternative r"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "f52ace3eafc0e66d",
+      "cds": "09737836005623",
+      "districtCds": "09737830000000",
+      "scope": "school",
+      "url": "https://northside.bomusd.org/handbook",
+      "title": "Northside Elementary School - Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:11.294Z",
+      "kind": "html",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

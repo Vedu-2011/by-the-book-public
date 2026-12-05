@@ -1,0 +1,36 @@
+{
+  "cds": "39686270132050",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "62a0e1b21db52360",
+      "cds": "39686270132050",
+      "districtCds": "39686270000000",
+      "scope": "school",
+      "url": "https://img1.wsimg.com/blobby/go/7363573f-b934-479d-afaf-437515869940/downloads/0cc44839-7182-415b-bdb5-d98db88c6ddc/2026-2027%20Student%20and%20Family%20Handbook%20Astronua.pdf?ver=1795551393799",
+      "title": "2026-2027 Student and Family Handbook Astronuat Jose M Hernandez Academy  (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:32.262Z",
+      "kind": "pdf",
+      "pages": 82,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9f000c5b1d5bc8b8",
+      "cds": "39686270132050",
+      "districtCds": "39686270000000",
+      "scope": "school",
+      "url": "https://img1.wsimg.com/blobby/go/7363573f-b934-479d-afaf-437515869940/downloads/7c528558-6954-4eed-ac32-038a4d752a56/2026-2027%20Student%20and%20Family%20Handbook%20AJMHA%20Sp.pdf?ver=1795551393799",
+      "title": "2026-2027 Manual del Estudiante y la Familia Astronuat Jose M Hernandez Academy (inglés)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:32.877Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

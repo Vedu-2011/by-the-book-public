@@ -1,0 +1,107 @@
+{
+  "cds": "500821600042001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "500821600042001:e8f5334be0973d38:il-recess:p54",
+      "cds": "500821600042001",
+      "docId": "e8f5334be0973d38",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Lunch Detention: This is served during the entire 45 minute lunch and lunch recess period.",
+      "page": 54,
+      "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.237Z",
+      "lastSeen": "2026-11-29T09:00:39.237Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e8f5334be0973d38:il-recess:54:Lunch Detention: This is served "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "500821600042001:e8f5334be0973d38:il-recess:p55",
+      "cds": "500821600042001",
+      "docId": "e8f5334be0973d38",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Loss of privileges (recess, class activity, etc.) ● Reflection sheet ● Implementation of Behavior Plan",
+      "page": 55,
+      "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.242Z",
+      "lastSeen": "2026-11-29T09:00:39.248Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e8f5334be0973d38:il-recess:55:Loss of privileges (recess, clas"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "500821600042001:e8f5334be0973d38:il-recess:p56",
+      "cds": "500821600042001",
+      "docId": "e8f5334be0973d38",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Loss of privileges (recess, activity, Chromebook, etc.)",
+      "page": 56,
+      "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.253Z",
+      "lastSeen": "2026-11-29T09:00:39.253Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e8f5334be0973d38:il-recess:56:Loss of privileges (recess, acti"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "e8f5334be0973d38",
+      "cds": null,
+      "districtCds": "50082160004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "title": "2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:06.387Z",
+      "kind": "gdoc",
+      "pages": 70,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,71 @@
+{
+  "id": "ca:8c69e02bafec65d5:recess-punishment:p67:50a0f32b49",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "8c69e02bafec65d5",
+  "sourceUrl": "http://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+  "page": 67,
+  "quote": "a maximum of 20 minutes of restriction per day should be adhered to in all uses. 8. Recess restriction for students with exceptional needs must be implemented consistent with the educational goals and accommodations in their IEP, 504 plan, or individualized Positive Behavior Intervention",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "01611430141655:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090187:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090195:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090211:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090252:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090278:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090286:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090302:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090310:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436090328:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436097729:8c69e02bafec65d5:recess-punishment:p67",
+    "01611436105316:8c69e02bafec65d5:recess-punishment:p67"
+  ],
+  "cds": [
+    "01611430141655",
+    "01611436090187",
+    "01611436090195",
+    "01611436090211",
+    "01611436090252",
+    "01611436090278",
+    "01611436090286",
+    "01611436090302",
+    "01611436090310",
+    "01611436090328",
+    "01611436097729",
+    "01611436105316"
+  ],
+  "linkUsed": "http://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+  "otherLink": false,
+  "copiesSaved": 2,
+  "copies": [
+    {
+      "date": "2025-09-25",
+      "timestamp": "20250925181108",
+      "archiveUrl": "https://web.archive.org/web/20250925181108/https://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law"
+      ],
+      "mark": "present",
+      "note": null
+    },
+    {
+      "date": "2025-12-17",
+      "timestamp": "20251217001525",
+      "archiveUrl": "https://web.archive.org/web/20251217001525/https://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+      "picks": [
+        "newest"
+      ],
+      "mark": "could not read",
+      "note": "Invalid Root reference. (5242880 bytes saved; the Archive's copy may be cut off)"
+    }
+  ],
+  "firstSeen": "2025-09-25",
+  "lastSeen": "2025-09-25",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "could not read",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

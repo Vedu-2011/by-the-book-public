@@ -1,0 +1,31 @@
+{
+  "id": "ca:8416675f9c94583f:defiance-suspension:p50:09bb42e94d",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "8416675f9c94583f",
+  "sourceUrl": "https://www.washingtonunified.org/wp-content/uploads/2026/08/2026-27-Annual-Notification_Handbook.docx.pdf",
+  "page": 50,
+  "quote": "Obvious or clear defiance in this area may also warrant school suspension.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "10767786005748:8416675f9c94583f:defiance-suspension:p50",
+    "10767786006605:8416675f9c94583f:defiance-suspension:p50",
+    "10767786006613:8416675f9c94583f:defiance-suspension:p50"
+  ],
+  "cds": [
+    "10767786005748",
+    "10767786006605",
+    "10767786006613"
+  ],
+  "linkUsed": "https://www.washingtonunified.org/wp-content/uploads/2026/08/2026-27-Annual-Notification_Handbook.docx.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

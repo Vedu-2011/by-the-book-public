@@ -1,0 +1,59 @@
+{
+  "cds": "18641136010748",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "18641136010748:ac72778a476c0031:recess-punishment:p4",
+      "cds": "18641136010748",
+      "docId": "ac72778a476c0031",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Recess Restriction and Detention: Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes, the time a pupil is allowed for recess.",
+      "page": 4,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/6c24f447-5717-4dac-b891-cd5bf0675e16/Student%20Handbook%20%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:19.819Z",
+      "lastSeen": "2026-11-29T09:00:19.824Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "At the discretion of the teacher, a student may serve their detention during recess for up to 60 min.",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ac72778a476c0031:recess-punishment:4:Recess Restriction and Detention",
+        "ac72778a476c0031:recess-punishment:4:Ed Code 44807 authorizes a teach",
+        "ac72778a476c0031:recess-punishment:4:At the discretion of the teacher"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "ac72778a476c0031",
+      "cds": null,
+      "districtCds": "18641130000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/6c24f447-5717-4dac-b891-cd5bf0675e16/Student%20Handbook%20%202025-26.pdf",
+      "title": "2025-26 Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:16.178Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

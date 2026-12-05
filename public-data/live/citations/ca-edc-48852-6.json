@@ -1,0 +1,91 @@
+{
+  "citationId": "ca-edc-48852-6",
+  "code": "edc",
+  "section": "48852.6",
+  "status": "in_force",
+  "changeDate": "2021-09-29",
+  "handbooks": [
+    {
+      "handbookId": "18c75982bd17bfef",
+      "familyId": "CA-district:37682130000000:|annual notification annual notification 25 26 20english",
+      "title": "Annual Notification 2025 - 2026 (English)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        59
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8c69e02bafec65d5",
+      "familyId": "CA-district:01611430000000:|general-handbook:busd busd august revision",
+      "title": "2025-2026-BUSD-Parent–Student-Handbook-English FINAL",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        79
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4464433535951498",
+      "familyId": "CA-district:37682130000000:|meusd annual notifcation meusd 20annual 20notification 26 27 spanish",
+      "title": "MEUSD Annual Notifcation 2026.2027 Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        82
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5cb9aaf7a7967ce1",
+      "familyId": "CA-district:37682130000000:|annual notification 26 27 meusd 20annual 20notification 26 27",
+      "title": "Annual-Notification-26.27 English.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        65
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9804d211f89d2b4f",
+      "familyId": "CA-school:19101990000000:19101990135582|general-handbook:westbrook academy westbrook academy",
+      "title": "Westbrook Academy Student Parent Handbook 26-27 FINAL.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990135582"
+      ],
+      "pages": [
+        62,
+        63
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ac25a2169a2eb182",
+      "familyId": "CA-school:33751920000000:33751926112551|general-handbook:parent student parent student",
+      "title": "2026-2027 Parent_StudentHandbook .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33751926112551"
+      ],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "db8a17b692182772",
+      "familyId": "CA-district:48705730000000:|annual notification rev 13 26 20annual 20notification 20english 20rev 208 13 26",
+      "title": "2026-2027 Annual Notification- English REV 8.13.26",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    }
+  ]
+}

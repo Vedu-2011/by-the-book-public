@@ -1,0 +1,22 @@
+{
+  "cds": "58-C010:105",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a84100ed9748b3de",
+      "cds": null,
+      "districtCds": "58-C010",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/74fa92fb4b214bdf993048d96f339288.pdf",
+      "title": "Student Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:06:04.898Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

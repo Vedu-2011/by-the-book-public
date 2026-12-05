@@ -1,0 +1,36 @@
+{
+  "cds": "57726786056261",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "75ca91973199110f",
+      "cds": "57726786056261",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1MDr5eM_FmxBcGWWbCSTH4b8tiFWlCCR7qu6tSiwfe08/edit",
+      "title": "2025-2026 Family Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:17.939Z",
+      "kind": "gdoc",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "11dcf31f834c4875",
+      "cds": "57726786056261",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1YFyhMW45PKg2bkgKzdZLX0Ezw0MWQEP86pFv61JPtTU/edit",
+      "title": "Family Handbook 21-22",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:15:18.833Z",
+      "kind": "gdoc",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

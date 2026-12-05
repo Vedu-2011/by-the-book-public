@@ -1,0 +1,57 @@
+{
+  "citationId": "ca-edc-44011",
+  "code": "edc",
+  "section": "44011",
+  "status": "in_force",
+  "changeDate": "1993-01-01",
+  "handbooks": [
+    {
+      "handbookId": "16c592d7f7ed808f",
+      "familyId": "CA-district:55751840000000:|annual notification to guardians antp",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c19b032ed932a08f",
+      "familyId": "CA-school:33670900000000:33670906105837|general-handbook:ih ih 20parent 20handbook",
+      "title": "IH parent.student handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33670906105837"
+      ],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7ef7ab1305ecb77",
+      "familyId": "CA-district:36676860000000:+school:36676860000000:36676866120422|cjusddistrictvolunteerhandbookapplication cjusddistrictvolunteerhandbookapplication",
+      "title": "CJUSDDistrictVolunteerHandbookApplication2026-271.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36676866120422"
+      ],
+      "pages": [
+        7
+      ],
+      "quotes": []
+    }
+  ]
+}

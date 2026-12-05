@@ -1,0 +1,36 @@
+{
+  "cds": "34752836117535",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d72050602a8bef9f",
+      "cds": null,
+      "districtCds": "34752830000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782852940/natomasunifiedorg/q6bd7q4wrd3fhq4nt6gw/NewParent_Student-CoverSheetandIntroduction_1.pdf",
+      "title": "New Parent/Student- Cover Sheet and Introduction",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:53.874Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "71e235d82f92c271",
+      "cds": "34752836117535",
+      "districtCds": "34752830000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785864233/natomasunifiedorg/f83rx2u01nbjknmnvlab/NPE26-27NUSDSiteHandbook1.pdf",
+      "title": "NPE 26-27 NUSD Site Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:59.674Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

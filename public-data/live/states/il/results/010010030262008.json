@@ -1,0 +1,22 @@
+{
+  "cds": "010010030262008",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "40a433b0de4db173",
+      "cds": null,
+      "districtCds": "01001003026",
+      "scope": "district",
+      "url": "https://cusd3.com/wp-content/uploads/2026/08/2026-2027-Student-Handbook.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:29.634Z",
+      "kind": "pdf",
+      "pages": 90,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

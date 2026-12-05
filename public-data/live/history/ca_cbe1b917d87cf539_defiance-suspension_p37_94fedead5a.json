@@ -1,0 +1,40 @@
+{
+  "id": "ca:cbe1b917d87cf539:defiance-suspension:p37:94fedead5a",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "cbe1b917d87cf539",
+  "sourceUrl": "https://www.puente.org/wp-content/uploads/2026/07/26-27-parent-student-handbook-rev-bm-docx.pdf",
+  "page": 37,
+  "quote": "Behaviors such as fighting, severe disruptions in the classroom, threats, and possession of illegal substances or weapons may result in suspension or",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "19647336120471:cbe1b917d87cf539:defiance-suspension:p37"
+  ],
+  "cds": [
+    "19647336120471"
+  ],
+  "linkUsed": "https://www.puente.org/wp-content/uploads/2026/07/26-27-parent-student-handbook-rev-bm-docx.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-08-10",
+      "timestamp": "20260810045600",
+      "archiveUrl": "https://web.archive.org/web/20260810045600/https://www.puente.org/wp-content/uploads/2026/07/26-27-parent-student-handbook-rev-bm-docx.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-08-10",
+  "lastSeen": "2026-08-10",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

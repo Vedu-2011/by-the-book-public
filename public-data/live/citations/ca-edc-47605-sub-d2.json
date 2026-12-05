@@ -1,0 +1,49 @@
+{
+  "citationId": "ca-edc-47605-sub-d2",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "402f431388598472",
+      "familyId": "CA-school:30103060000000:30103060137976|general-handbook:parent student",
+      "title": "Parent/Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060137976"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8af0958a602b6909",
+      "familyId": "CA-school:19101990000000:19101996116883+school:19648810000000:19648810136945|general-handbook:odyssey charter schools mam edits clean 4931 0887 2886 ocs ps hanbook gb approved 62326",
+      "title": "2026-2027 Odyssey Charter Schools Parent Student Handbook (MAM edits) CLEAN (4931-0887-2886.v3).docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101996116883",
+        "19648810136945"
+      ],
+      "pages": [
+        72
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b8ce030c4d915b7d",
+      "familyId": "CA-school:19647330000000:19647330111211|communityhandbook26 27toshare1 communityhandbook26 27toshare1",
+      "title": "CommunityHandbook26-27toshare1.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330111211"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    }
+  ]
+}

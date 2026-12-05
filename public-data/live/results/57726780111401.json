@@ -1,0 +1,106 @@
+{
+  "cds": "57726780111401",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "57726780111401:744beeb6eb61fb49:recess-punishment:p19",
+      "cds": "57726780111401",
+      "docId": "744beeb6eb61fb49",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "In-school suspension (student completes assignments in another classroom and loses recess privileges for the day)",
+      "page": 19,
+      "sourceUrl": "https://korematsu.djusd.net/UserFiles/Servers/Server_1996059/File/26-27%20KOR%20Handbook%20(English).pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.542Z",
+      "lastSeen": "2026-11-29T09:00:14.542Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "744beeb6eb61fb49:recess-punishment:19:In-school suspension (student co"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "57726780111401:4d6752b260f38579:recess-punishment:p13",
+      "cds": "57726780111401",
+      "docId": "4d6752b260f38579",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "In-house suspension (student completes assignments in another classroom and loses recess privileges for the day).",
+      "page": 13,
+      "sourceUrl": "http://djusd-korematsu.ss18.sharpschool.com/UserFiles/Servers/Server_1996059/File/Kor%20Handbook.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.552Z",
+      "lastSeen": "2026-11-29T09:00:14.552Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4d6752b260f38579:recess-punishment:13:In-house suspension (student com"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "744beeb6eb61fb49",
+      "cds": "57726780111401",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://korematsu.djusd.net/UserFiles/Servers/Server_1996059/File/26-27%20KOR%20Handbook%20(English).pdf",
+      "title": "KOR Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:11.561Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4d6752b260f38579",
+      "cds": "57726780111401",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "http://djusd-korematsu.ss18.sharpschool.com/UserFiles/Servers/Server_1996059/File/Kor%20Handbook.pdf",
+      "title": "KES Parent Handbook 2019",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:09.501Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "79ce2770b2d92c14",
+      "cds": "57726780111401",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "http://djusd-korematsu.ss18.sharpschool.com/UserFiles/Servers/Server_1996059/File/Kor%20Handbook%20SP.pdf",
+      "title": "KES Parent Handbook 2019SP",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:10.024Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

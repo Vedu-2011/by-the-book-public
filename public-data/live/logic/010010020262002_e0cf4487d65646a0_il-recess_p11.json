@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "findingId": "010010020262002:e0cf4487d65646a0:il-recess:p11",
+  "findingIds": [
+    "010010020262002:e0cf4487d65646a0:il-recess:p11"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "e0cf4487d65646a0",
+    "title": "Elementary Handbook 2026-2027",
+    "url": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+    "fileHash": "d81c7ae6232249a6cb9a233fdb0375f0ff7561d6e8b7e71af74402ca6b6989f2",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/e0cf4487d65646a0.jsonl"
+  },
+  "page": 11,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "af4d3f2ecb38"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "will earn a lunch detention or loss of recess",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "will earn a lunch detention or loss of recess",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "Any student with unexcused tardies of 5 or more",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Any student with unexcused tardies of 5 or more",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "will earn a lunch detention or loss of recess",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "will earn a lunch detention or loss of recess"
+          ],
+          "force": [
+            "will earn a lunch detention or loss of recess"
+          ],
+          "reason": [
+            "Any student with unexcused tardies of 5 or more"
+          ],
+          "condition": [
+            "Any student with unexcused tardies of 5 or more"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "fd24d5e42abbb65edffe11bc8c7035d781c18be30ef8c0c965cd674cc5a5ec40",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:28:57.860Z"
+}

@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "findingId": "19101990128025:58ba9bcac2c93cb3:recess-punishment:p30",
+  "findingIds": [
+    "19101990128025:58ba9bcac2c93cb3:recess-punishment:p30",
+    "19101990139170:58ba9bcac2c93cb3:recess-punishment:p30"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "58ba9bcac2c93cb3",
+    "title": "Lashon Parent Student Handbook 24-25 English",
+    "url": "https://lashonacademy.org/wp-content/uploads/2025/06/Lashon-Parent-Student-Handbook-2024-25-Updated-8-23-2.pdf",
+    "fileHash": "5a522bbaa13125f29b1a2548b331a3eb187ad72dd834d781aa7f8f7a72b6098d",
+    "schoolYear": "2024-25",
+    "textFile": "$DATA_DIR/text/58ba9bcac2c93cb3.jsonl"
+  },
+  "page": 30,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "02dc1d49c911"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of • Recess/lunch ● Probationary behavior agreement/contract",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Loss of • Recess/lunch ● Probationary behavior agreement/contract",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of • Recess/lunch ● Probationary behavior agreement/contract",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of • Recess/lunch ● Probationary behavior agreement/contract"
+          ],
+          "force": [
+            "Loss of • Recess/lunch ● Probationary behavior agreement/contract"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2024,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "e6d314429da3d9732d20afcf9cefee83509e23e90f894390d97ac15ef503910e",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons"
+    ],
+    "cases": 12,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "3e6c63b56d649308b2bae22f23f60088325c328b55469ac68008cce5f6558b2d",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:21.865Z"
+}

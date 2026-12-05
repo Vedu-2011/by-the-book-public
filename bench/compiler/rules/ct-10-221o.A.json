@@ -1,0 +1,195 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "engine/laws/ct-10-221o.md",
+    "url": "https://www.cga.ct.gov/2025/pub/chap_170.htm",
+    "read": "2026-11-27",
+    "lawHash": "36a1c8c5bd4e8f96df56a7e307ce80cc694ad1a5c7bb9de62589996cb2f771de",
+    "model": "claude-haiku-5-5",
+    "instructions": "A",
+    "promptHash": "934b7c8b0ed6f34a",
+    "rounds": 1
+  },
+  "newWords": [
+    {
+      "words": "for such student's academic performance",
+      "need": "A pupil fact about academic performance (apart from incomplete work) is not in the vocabulary; the ban in b5 is coded only for incomplete_work."
+    }
+  ],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ct-10-221o",
+    "cardId": "draft",
+    "title": "Limits on taking away physical exercise (recess) as discipline",
+    "state": "CT",
+    "lawFile": "engine/laws/ct-10-221o.md",
+    "lawCite": "Not stated in the text given",
+    "topic": "restricting a pupil from physical exercise time (recess) as discipline",
+    "covered": {
+      "grades": [
+        -1,
+        12
+      ],
+      "years": [
+        2022,
+        2099
+      ],
+      "words": [
+        "For the school year commencing July 1, 2022, and each school year thereafter"
+      ],
+      "unknownYears": [
+        2024,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "b5",
+        "action": "recess_lost",
+        "behaviors": [
+          "incomplete_work"
+        ],
+        "unless": [],
+        "words": "not permit such prevention or restriction if a student does not complete such student's work on time or for such student's academic performance"
+      },
+      {
+        "id": "b2",
+        "action": "recess_lost",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "danger",
+            "when": [
+              {
+                "meaning": "danger"
+              }
+            ],
+            "words": "unless such student is a danger to the health or safety of other students or school personnel"
+          }
+        ],
+        "words": "only permit such prevention or restriction once during a school week"
+      }
+    ],
+    "meanings": [
+      {
+        "id": "danger",
+        "question": "Is the student a danger to the health or safety of other students or school personnel?",
+        "words": "a danger to the health or safety of other students or school personnel"
+      },
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "not permit such prevention or restriction if a student does not complete such student's work on time or for such student's academic performance"
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "not permit such prevention or restriction if a student does not complete such student's work on time or for such student's academic performance"
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "shall require each school under its jurisdiction to (1) offer all full day students a daily lunch period of not less than twenty minutes, and (2) include in the regular school day",
+        "why": "A duty on boards to provide lunch and exercise time, not a ban on a consequence for a pupil."
+      },
+      {
+        "words": "except that a planning and placement team may develop a different schedule for a child requiring special education and related services",
+        "why": "Exception to a board duty to schedule exercise time, not an exception to a ban on a pupil consequence."
+      },
+      {
+        "words": "In the event of a conflict with this section and any provision of chapter 164, such other provision of chapter 164 shall be deemed controlling.",
+        "why": "Conflict rule between laws; no ban or pupil consequence."
+      },
+      {
+        "words": "Nothing in this subsection shall prevent a local or regional board of education from including an additional amount of time",
+        "why": "Permission to add time, not a ban on a pupil consequence."
+      },
+      {
+        "words": "shall adopt a policy, as the board deems appropriate, concerning the circumstances when a school employee may prevent or otherwise restrict a student",
+        "why": "A duty on boards to adopt a policy; not a ban on a pupil consequence in itself."
+      },
+      {
+        "words": "(1) permit such prevention or restriction (A) when a student poses a danger to the health or safety of other students or school personnel, or (B) when such prevention or restriction is limited to the period devoted to physical exercise that is the shortest in duration if there are two or more periods devoted to physical exercise in a school day, provided the period of time devoted to physical exercise that such student may participate in during such school day is at least twenty minutes in duration",
+        "why": "Permissions and conditions on what a board policy may allow; they permit rather than forbid, and the 20-minute floor and shortest-period limits depend on school schedules a handbook cannot be turned into a single pupil-fact test without a clear consequence mapping."
+      },
+      {
+        "words": "not include any provisions that such board determines are unreasonably restrictive or punitive",
+        "why": "A drafting rule for board policy that turns on the board's own determination, not a pupil consequence test."
+      },
+      {
+        "words": "distinguish between (A) discipline imposed prior to the start of such time devoted to physical exercise and discipline imposed during such time devoted to physical exercise",
+        "why": "A policy drafting requirement, not a ban or exception applied to a pupil."
+      }
+    ]
+  }
+}

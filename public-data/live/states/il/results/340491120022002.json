@@ -1,0 +1,36 @@
+{
+  "cds": "340491120022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bff14aafc2bfd02f",
+      "cds": null,
+      "districtCds": "34049112002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1788269766/nssd112org/ekboysjdgu42xcqvkkgw/2026-2027StudentHandbook9126.pdf",
+      "title": "2026-2027StudentHandbook9126.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:17.664Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "62ec3ecc2e72f01d",
+      "cds": null,
+      "districtCds": "34049112002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786287663/nssd112org/q6iaj1yvexyp0d8ixjn7/StudentHandbookSpanish8926.pdf",
+      "title": "StudentHandbookSpanish8926.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:17.692Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

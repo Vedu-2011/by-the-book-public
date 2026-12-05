@@ -1,0 +1,50 @@
+{
+  "cds": "30103060134056",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ac85b7d91080ce36",
+      "cds": "30103060134056",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://www.ocasa.org/hubfs/26-27%20OCASA%20Middle%20School%20Student%20Parent%20Handbook.pdf",
+      "title": "26-27 OCASA Middle School Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:14.338Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "82c2f5a96f3ea524",
+      "cds": "30103060134056",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://www.ocasa.org/hubfs/OCASA_LN_Parent_Student_Handbook_2026-2027.docx.pdf",
+      "title": "OCASA_LN_Parent_Student_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:14.862Z",
+      "kind": "pdf",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "661fca7f09bc363b",
+      "cds": "30103060134056",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://www.ocasa.org/hubfs/OCASA_Tustin_Parent_Student_Handbook_2026-2027.docx.pdf",
+      "title": "OCASA_Tustin_Parent_Student_Handbook_2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:14.867Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

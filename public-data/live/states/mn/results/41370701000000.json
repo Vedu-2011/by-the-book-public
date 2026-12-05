@@ -1,0 +1,175 @@
+{
+  "cds": "41370701000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "41370701000000:a95bad04b05a37cf:mn-recess:p27",
+      "cds": "41370701000000",
+      "docId": "a95bad04b05a37cf",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "Loss of 1+ recesses ● 1+ Lunch detentions ● Restitution ● Mandatory: o Office visit o Home contact o Parent conference",
+      "page": 27,
+      "sourceUrl": "https://docs.google.com/document/d/1zi38fK3OAtEJCncNiQtg6jl0c6zJNO3w/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:04.043Z",
+      "lastSeen": "2026-11-28T04:21:04.053Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Loss of 1 recess ● Stop/Think form ● 1 Lunch detention ● Mandatory: o Office notification",
+          "level": "possible",
+          "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a95bad04b05a37cf:mn-recess:27:Loss of 1 recess ● Stop/Think fo",
+        "a95bad04b05a37cf:mn-recess:27:Loss of 1+ recesses ● 1+ Lunch d"
+      ]
+    },
+    {
+      "id": "41370701000000:a95bad04b05a37cf:mn-recess:p28",
+      "cds": "41370701000000",
+      "docId": "a95bad04b05a37cf",
+      "ruleId": "mn-recess",
+      "level": "clear",
+      "quote": "Loss of one or more recess periods",
+      "page": 28,
+      "sourceUrl": "https://docs.google.com/document/d/1zi38fK3OAtEJCncNiQtg6jl0c6zJNO3w/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:04.063Z",
+      "lastSeen": "2026-11-28T04:21:04.063Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a95bad04b05a37cf:mn-recess:28:Loss of one or more recess perio"
+      ]
+    },
+    {
+      "id": "41370701000000:1005bb24fcc2c05a:mn-recess:p8",
+      "cds": "41370701000000",
+      "docId": "1005bb24fcc2c05a",
+      "ruleId": "mn-recess",
+      "level": "clear",
+      "quote": "● Observation by another teacher ● Loss of 1+ recesses ● 1+ Lunch detentions ● Restitution",
+      "page": 8,
+      "sourceUrl": "https://swanrivermontessori.org/wp-content/uploads/2025/01/Parent-Student-Handbook-204-2025.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:04.077Z",
+      "lastSeen": "2026-11-28T04:21:04.080Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "● Loss of 1 recess ● Stop/Think form ● 1 Lunch detention",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "1005bb24fcc2c05a:mn-recess:8:● Loss of 1 recess ● Stop/Think ",
+        "1005bb24fcc2c05a:mn-recess:8:● Observation by another teacher"
+      ]
+    },
+    {
+      "id": "41370701000000:1005bb24fcc2c05a:mn-recess:p10",
+      "cds": "41370701000000",
+      "docId": "1005bb24fcc2c05a",
+      "ruleId": "mn-recess",
+      "level": "clear",
+      "quote": "All consequences as listed above ● Office visit ● Parent phone call ● Loss of one or more recess periods",
+      "page": 10,
+      "sourceUrl": "https://swanrivermontessori.org/wp-content/uploads/2025/01/Parent-Student-Handbook-204-2025.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:04.086Z",
+      "lastSeen": "2026-11-28T04:21:04.086Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "1005bb24fcc2c05a:mn-recess:10:All consequences as listed above"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "a95bad04b05a37cf",
+      "cds": "41370701000000",
+      "districtCds": "41370700000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1zi38fK3OAtEJCncNiQtg6jl0c6zJNO3w/edit",
+      "title": "SRMCS_2026-27_Handbook_Highlighted_Comments.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:42:03.068Z",
+      "kind": "gdoc",
+      "pages": 142,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1005bb24fcc2c05a",
+      "cds": "41370701000000",
+      "districtCds": "41370700000000",
+      "scope": "school",
+      "url": "https://swanrivermontessori.org/wp-content/uploads/2025/01/Parent-Student-Handbook-204-2025.pdf",
+      "title": "Parent & Student Handbook 204-2025",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-28T01:42:08.427Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "39ac52a5d58f950e",
+      "cds": "41370701000000",
+      "districtCds": "41370700000000",
+      "scope": "school",
+      "url": "https://swanrivermontessori.org/wp-content/uploads/2021/09/Parent-Student-Handbook-2021-2022.pdf",
+      "title": "Swan River Montessori                  Charter School",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-28T01:42:09.474Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

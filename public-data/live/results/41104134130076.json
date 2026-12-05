@@ -1,0 +1,50 @@
+{
+  "cds": "41104134130076",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "979f19c67d53b2d2",
+      "cds": null,
+      "districtCds": "41104130000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1752068910/smcoeorg/eolibrntgqiykrjsisds/ExpulsionAppealHandbookParentGuideEngrv20186.pdf",
+      "title": "Expulsion Appeal Handbook Parent Guide",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:57.757Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "06b392646624e992",
+      "cds": null,
+      "districtCds": "41104130000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1755714897/smcoeorg/x0mbbpgl3tcdelyphidl/AR1312.pdf",
+      "title": "Complaint Procedures Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:57.824Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3f705328ea1eb362",
+      "cds": null,
+      "districtCds": "41104130000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1752067783/smcoeorg/aaoiudyfqw37hv33p6v9/BR5110InterdistrictAppealHandbookApproved2019-03-20.pdf",
+      "title": "BR5110InterdistrictAppealHandbookApproved2019-03-20.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:01:39.415Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

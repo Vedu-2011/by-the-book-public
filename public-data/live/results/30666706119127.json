@@ -1,0 +1,22 @@
+{
+  "cds": "30666706119127",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f9e8637f3f95b0eb",
+      "cds": "30666706119127",
+      "districtCds": "30666700000000",
+      "scope": "school",
+      "url": "https://www.elsolacademy.org/wp-content/uploads/2026/05/Expanded-Learning-Program-Parent-Handbook-2025-26-.docx.pdf",
+      "title": "Expanded Learning Program Parent Handbook 2025-26 .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:45.117Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

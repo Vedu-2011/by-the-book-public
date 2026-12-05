@@ -1,0 +1,51 @@
+{
+  "cds": "07617546004048",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07617546004048:92924e9c22fa11bb:recess-punishment:p5",
+      "cds": "07617546004048",
+      "docId": "92924e9c22fa11bb",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Continued disruption will result in a loss of recess privileges where students will \"practice\" following cafeteria rules.",
+      "page": 5,
+      "sourceUrl": "https://resources.finalsite.net/files/t_file_download/v1786985375/mdusdorg/vjgnghujvzympkjlafnz/Parent-FamilyHandbook2627.docx",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.415Z",
+      "lastSeen": "2026-11-29T09:00:00.415Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "92924e9c22fa11bb:recess-punishment:5:Continued disruption will result"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "92924e9c22fa11bb",
+      "cds": "07617546004048",
+      "districtCds": "07617540000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/files/t_file_download/v1786985375/mdusdorg/vjgnghujvzympkjlafnz/Parent-FamilyHandbook2627.docx",
+      "title": "Parent-FamilyHandbook2627.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:03.976Z",
+      "kind": "docx",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "07617546004188",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2a1b50448f251f13",
+      "cds": "07617546004188",
+      "districtCds": "07617540000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1CC6LDALZ1w_mzuLh-Wa9ejKrvleXhzKPUTHRCp6pHGs/edit",
+      "title": "MDE Family and Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:04.598Z",
+      "kind": "gdoc",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "33670330119321",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b580c92058667107",
+      "cds": null,
+      "districtCds": "33670330000000",
+      "scope": "district",
+      "url": "https://www.cnusd.k12.ca.us/UserFiles/Servers/Server_211876/Image/Our%20Departments/Student%20Services/Parent%20Student%20Handbook%202026-27/26-27%20Parent%20Student%20Handbook%20Supplemental%20English.pdf",
+      "title": "26-27 Parent Student Supplemental Handbook English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:08.496Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "73c00da92691d76d",
+      "cds": null,
+      "districtCds": "33670330000000",
+      "scope": "district",
+      "url": "https://www.cnusd.k12.ca.us/UserFiles/Servers/Server_211876/Image/Our%20Departments/Student%20Services/Parent%20Student%20Handbook%202026-27/Mandarin%20Draft%2026-27%20Parent%20Student%20Handbook%20Supplemental%20.pdf",
+      "title": "Mandarin Draft 26-27 Parent Student Handbook Supplemental",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:10.664Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "82edd5bffc2eedff",
+      "cds": null,
+      "districtCds": "33670330000000",
+      "scope": "district",
+      "url": "https://www.cnusd.k12.ca.us/UserFiles/Servers/Server_211876/Image/Our%20Departments/Student%20Services/Parent%20Student%20Handbook%202026-27/Spanish%2026-27%20Parent%20Student%20Handbook%20Supplemental.pdf",
+      "title": "26-27 Parent Student Supplemental Handbook Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:12.414Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

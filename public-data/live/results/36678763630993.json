@@ -1,0 +1,36 @@
+{
+  "cds": "36678763630993",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c491f3d3756ebd05",
+      "cds": "36678763630993",
+      "districtCds": "36678760000000",
+      "scope": "school",
+      "url": "https://palcharteracademy.org/wp-content/uploads/2023/07/Spanish-23-24-Parent_Guardian_Student-Handbook.pdf",
+      "title": "Spanish FINAL Copy of 23-24 Parent/Guardian/Student Handbook",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:22:08.940Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "372573e47dbf630c",
+      "cds": "36678763630993",
+      "districtCds": "36678760000000",
+      "scope": "school",
+      "url": "https://palcharteracademy.org/wp-content/uploads/2025/03/FINAL-2024-2025-Parent_Guardian-Student-Handbook-HS-.pdf",
+      "title": "FINAL 2024-2025 Parent/Guardian & Student Handbook HS",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:22:09.480Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

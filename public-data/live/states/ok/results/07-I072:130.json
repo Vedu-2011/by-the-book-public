@@ -1,0 +1,22 @@
+{
+  "cds": "07-I072:130",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "19967ef699189aa4",
+      "cds": null,
+      "districtCds": "07-I072",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789679196/durantisdorg/rjsyjo7wmxm3kke5wygi/DurantISDTransportationHandbook.pdf",
+      "title": "DurantISDTransportationHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:04:56.246Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

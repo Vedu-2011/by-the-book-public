@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-41850-1",
+  "code": "edc",
+  "section": "41850.1",
+  "status": "in_force",
+  "changeDate": "2023-07-10",
+  "handbooks": [
+    {
+      "handbookId": "fe24781e38bcc632",
+      "familyId": "CA-school:37683380000000:37683380131979|ingenuity annual notices updated edit",
+      "title": "Ingenuity Annual Notices 25/26 Updated 1/8/2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37683380131979"
+      ],
+      "pages": [
+        51
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cfd9a863d34fac4b",
+      "familyId": "CA-school:37683380000000:37683386039457|annual notifications darnall charter annual notifications darnall charter",
+      "title": "Annual Parent Notifications Darnall Charter School",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683386039457"
+      ],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    }
+  ]
+}

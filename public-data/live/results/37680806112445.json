@@ -1,0 +1,22 @@
+{
+  "cds": "37680806112445",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d2e5c4c0f3953cc5",
+      "cds": null,
+      "districtCds": "37680800000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1776106246/eusdnet/n7ejdisxllier624thal/DualLanguageHandbook.pdf",
+      "title": "Dual Language Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:47.811Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

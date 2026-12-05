@@ -1,0 +1,107 @@
+{
+  "cds": "19734376012355",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19734376012355:a1fcf11bd76e3018:recess-punishment:p62",
+      "cds": "19734376012355",
+      "docId": "a1fcf11bd76e3018",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+      "page": 62,
+      "sourceUrl": "https://resources.finalsite.net/images/v1790356302/comptonk12caus/c1i3gxvs2ytktnxoozma/PARENTSTUDENTHANDBOOK2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:12.888Z",
+      "lastSeen": "2026-11-29T09:00:12.888Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a1fcf11bd76e3018:recess-punishment:62:A teacher may restrict for disci"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19734376012355:cd515e7508a3f66b:recess-punishment:p57",
+      "cds": "19734376012355",
+      "docId": "cd515e7508a3f66b",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Recess Restrictions [EC § 44807.5] A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+      "page": 57,
+      "sourceUrl": "https://resources.finalsite.net/images/v1746725590/comptonk12caus/hwarbim67lityowzxgan/ParentHandbookEnglish2024-20255-22-2024.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:13.204Z",
+      "lastSeen": "2026-11-29T09:00:13.204Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cd515e7508a3f66b:recess-punishment:57:Recess Restrictions [EC § 44807."
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "a1fcf11bd76e3018",
+      "cds": null,
+      "districtCds": "19734370000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790356302/comptonk12caus/c1i3gxvs2ytktnxoozma/PARENTSTUDENTHANDBOOK2026-2027.pdf",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:20.952Z",
+      "kind": "pdf",
+      "pages": 140,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cd515e7508a3f66b",
+      "cds": null,
+      "districtCds": "19734370000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1746725590/comptonk12caus/hwarbim67lityowzxgan/ParentHandbookEnglish2024-20255-22-2024.pdf",
+      "title": "Parent Handbook 2024-25 English",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:14:21.696Z",
+      "kind": "pdf",
+      "pages": 122,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d757c89748798e79",
+      "cds": null,
+      "districtCds": "19734370000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1746725590/comptonk12caus/wsnzkrhgyaa2cuuukg1a/ParentHandbookSpanish2024-2025docx.pdf",
+      "title": "Parent Handbook 2024-25 Spanish",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:14:23.185Z",
+      "kind": "pdf",
+      "pages": 134,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

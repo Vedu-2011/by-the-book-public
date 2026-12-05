@@ -1,0 +1,45 @@
+{
+  "cds": "99000010100002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "99000010100002-recess-punishment-1",
+      "cds": "99000010100002",
+      "docId": "b2c3d4e5f6071829",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students who do not finish their reading log may be asked to complete it during morning recess.",
+      "page": 14,
+      "sourceUrl": "https://juniper-creek-elementary.example.org/files/handbook-undated.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": false,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-11-20",
+      "status": "open"
+    }
+  ],
+  "docs": [
+    {
+      "id": "b2c3d4e5f6071829",
+      "cds": "99000010100002",
+      "districtCds": "9900001",
+      "scope": "school",
+      "url": "https://juniper-creek-elementary.example.org/files/handbook-undated.pdf",
+      "title": "Family Guide",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-20T17:00:00Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-20T17:06:00Z"
+}

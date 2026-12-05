@@ -1,0 +1,50 @@
+{
+  "cds": "19647330128033",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9a6a91a5341d5815",
+      "cds": "19647330128033",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.mckinziehs.org/wp-content/uploads/sites/5/2024/12/McKinzie-2024-25-Parent-Scholar-Handbook-Template-vFinal-Spanish.pdf",
+      "title": "McKinzie 2024-25 Parent-Scholar Handbook Template vFinal - Spanish",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:12:54.468Z",
+      "kind": "pdf",
+      "pages": 102,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "4f4101732452bb1a",
+      "cds": "19647330128033",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://crma8.org/wp-content/uploads/sites/11/2026/08/ACRMA-8-2026-27-Family-Scholar-Handbook-Template-vFinal-.pdf",
+      "title": "ACRMA-8-2026-27-Parent-Scholar-Handbook-Template-vFinal .pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:39.615Z",
+      "kind": "pdf",
+      "pages": 116,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9b6b2e7612561732",
+      "cds": "19647330128033",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://crma8.org/wp-content/uploads/sites/11/2026/08/ACRMA-8-2026-27-Family-Scholar-Handbook-Template-vFinal-Spanish-.pdf",
+      "title": "ACRMA-8-2026-27-Parent-Scholar-Handbook-Template-vFinal-Spanish.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:40.537Z",
+      "kind": "pdf",
+      "pages": 126,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,322 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "docs/law-audit/official/ca-edc-48900.md",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48900",
+    "read": "2026-11-29",
+    "lawHash": "ab6a68c782a203418fd029c2b0c30317c363b881c74427597343fa7af648af64",
+    "model": "claude-haiku-5-5",
+    "instructions": "B",
+    "promptHash": "42e12e217d094a98",
+    "rounds": 2
+  },
+  "newWords": [],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [
+      "(2) Willfully used force or violence upon the person of another, except in self-defense.",
+      "The school administrator shall, by the end of the fifth business day, also inform the referring certificated or classified employee, verbally or in writing, what actions were taken and, if none, the rationale used for not providing any appropriate or timely in-school interventions or supports.",
+      "A photograph or other visual recording, as described in this subclause, shall include the depiction of a nude, semi-nude, or sexually explicit photograph or other visual recording of a minor where the minor is identifiable from the photograph, visual recording, or other electronic act."
+    ],
+    "shape": []
+  },
+  "rule": {
+    "id": "ca-48900",
+    "cardId": "draft",
+    "title": "Education Code 48900: grounds for suspension and expulsion of pupils",
+    "state": "CA",
+    "lawFile": "docs/law-audit/official/ca-edc-48900.md",
+    "lawCite": "Cal. Educ. Code § 48900",
+    "topic": "school discipline: limits on suspension and expulsion",
+    "covered": {
+      "grades": [
+        0,
+        12
+      ],
+      "years": [
+        2024,
+        2099
+      ],
+      "words": [
+        "a pupil enrolled in kindergarten or any of grades 1 to 12, inclusive"
+      ],
+      "unknownYears": [
+        2024,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "suspend-unlisted-act",
+        "action": "suspension",
+        "behaviors": [
+          "misbehavior",
+          "incomplete_work",
+          "medical",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "listed-act-determined",
+            "when": [
+              {
+                "behavior": [
+                  "safety_threat",
+                  "serious_harm"
+                ]
+              }
+            ],
+            "words": "unless the superintendent of the school district or the principal of the school in which the pupil is enrolled determines that the pupil has committed an act as defined pursuant to any of subdivisions (a) to (r), inclusive"
+          }
+        ],
+        "words": "A pupil shall not be suspended from school"
+      },
+      {
+        "id": "expel-unlisted-act",
+        "action": "expulsion_recommend",
+        "behaviors": [
+          "misbehavior",
+          "incomplete_work",
+          "medical",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "listed-act-determined-expulsion",
+            "when": [
+              {
+                "behavior": [
+                  "safety_threat",
+                  "serious_harm"
+                ]
+              }
+            ],
+            "words": "unless the superintendent of the school district or the principal of the school in which the pupil is enrolled determines that the pupil has committed an act as defined pursuant to any of subdivisions (a) to (r), inclusive"
+          }
+        ],
+        "words": "or recommended for expulsion"
+      },
+      {
+        "id": "suspend-defiance-k-5",
+        "action": "suspension",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          0,
+          5
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+      },
+      {
+        "id": "suspend-defiance-6-8",
+        "action": "suspension",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          6,
+          8
+        ],
+        "years": [
+          2024,
+          2028
+        ],
+        "unless": [],
+        "words": "a pupil enrolled in any of grades 6 to 8, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+      },
+      {
+        "id": "suspend-defiance-9-12",
+        "action": "suspension",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          9,
+          12
+        ],
+        "years": [
+          2024,
+          2028
+        ],
+        "unless": [],
+        "words": "commencing July 1, 2024, a pupil enrolled in any of grades 9 to 12, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+      },
+      {
+        "id": "expel-defiance-k-12",
+        "action": "expulsion_recommend",
+        "behaviors": [
+          "defiance"
+        ],
+        "grades": [
+          0,
+          12
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "those acts shall not constitute grounds for a pupil enrolled in kindergarten or any of grades 1 to 12, inclusive, to be recommended for expulsion"
+      },
+      {
+        "id": "suspend-disclosure-substance",
+        "action": "suspension",
+        "behaviors": [
+          "other"
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "shall not be suspended solely for that disclosure"
+      },
+      {
+        "id": "suspend-truancy-tardy",
+        "action": "suspension",
+        "behaviors": [
+          "other"
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "A suspension or expulsion shall not be imposed against a pupil based solely on the fact that they are truant, tardy, or otherwise absent from school activities"
+      },
+      {
+        "id": "expel-truancy-tardy",
+        "action": "expulsion_recommend",
+        "behaviors": [
+          "other"
+        ],
+        "years": [
+          2024,
+          2099
+        ],
+        "unless": [],
+        "words": "A suspension or expulsion shall not be imposed against a pupil based solely on the fact that they are truant, tardy, or otherwise absent from school activities"
+      }
+    ],
+    "meanings": [
+      {
+        "id": "recess-loss-is-suspension",
+        "question": "Does losing or missing recess count as being suspended from school?",
+        "words": "suspended from school",
+        "action": {
+          "from": "recess_lost",
+          "as": "suspension"
+        }
+      },
+      {
+        "id": "class-removal-is-suspension",
+        "question": "Does removal from one class by the teacher count as being suspended from school?",
+        "words": "suspended from school",
+        "action": {
+          "from": "class_removal",
+          "as": "suspension"
+        }
+      },
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "A pupil shall not be suspended from school"
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "A pupil shall not be suspended from school"
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "Except as provided in Section 48910",
+        "why": "Refers to Section 48910, which is not in the given text, so the exception cannot be tested."
+      },
+      {
+        "words": "unless the act is related to a school activity or school attendance occurring within a school under the jurisdiction of the superintendent of the school district or principal or occurring within any other school district",
+        "why": "Location and school-activity limit depends on facts about where the act occurred that are not among the listed pupil facts."
+      },
+      {
+        "words": "unless, in the case of possession of an object of this type, the pupil had obtained written permission to possess the item from a certificated school employee",
+        "why": "Exception to the enumerated act in (b), not a ban on suspension; the required permission is not a listed pupil fact."
+      },
+      {
+        "words": "may be subject to suspension, but not expulsion, pursuant to this section",
+        "why": "Permissive sentence limiting aiders and abettors; it is a limit on expulsion but depends on a juvenile court adjudication fact not listed."
+      },
+      {
+        "words": "shall, within five business days, document the actions taken pursuant to subparagraph (A)",
+        "why": "Administrative record-keeping duty on school administrators, not a ban on a pupil consequence."
+      },
+      {
+        "words": "an electronic act shall not constitute pervasive conduct solely on the basis that it has been transmitted on the internet",
+        "why": "Definitional limit on bullying; it does not forbid a specific consequence on its own."
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "27738256026447",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1932ce14676b5b59",
+      "cds": "27738256026447",
+      "districtCds": "27738250000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1yMa5_oVS2dVV178g4rkfKEoT0vl0lA9t/edit",
+      "title": "SELPA Procedural Handbook, Revised May 2026 (Published).docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:21:09.447Z",
+      "kind": "gdoc",
+      "pages": 354,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "010887302c501ac1",
+      "cds": null,
+      "districtCds": "27738250000000",
+      "scope": "district",
+      "url": "https://www.nmcusd.org/uploaded/District/2024-25PurchasingCodeofConduct.pdf",
+      "title": "2024-25 NMCUSD Procurement Code of Conduct.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:21:09.894Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

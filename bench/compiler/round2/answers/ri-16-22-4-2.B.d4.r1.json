@@ -1,0 +1,13 @@
+{
+  "name": "ri-16-22-4-2.B.d4",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "42e12e217d094a98",
+  "lawHash": "ad101999aad9ea3c37181295a9c64408b96369dde389b256940435a39778b601",
+  "prompt": "1ce4e0a728a1fb599198fa514a9903138d01df8d126ea151170a21970b9f61e8",
+  "text": "{\n  \"title\": \"§ 16-22-4.2. Free-play recess.\",\n  \"lawCite\": \"§ 16-22-4.2\",\n  \"topic\": \"free-play recess\",\n  \"covered\": {\n    \"grades\": [0, 6],\n    \"years\": [1, 2099],\n    \"words\": [\"All children attending public schools, or any other schools managed or controlled by the state, that have elementary grades kindergarten through six (6)\"]\n  },\n  \"forbids\": [\n    {\n      \"id\": \"punitive_recess_withholding\",\n      \"action\": \"recess_lost\",\n      \"behaviors\": [\"misbehavior\", \"defiance\", \"incomplete_work\", \"safety_threat\", \"serious_harm\", \"medical\", \"other\"],\n      \"unless\": [],\n      \"words\": \"Teachers shall make a good-faith effort to not withhold recess for punitive reasons.\"\n    }\n  ],\n  \"meanings\": [\n    {\n      \"id\": \"punitive\",\n      \"question\": \"Is the recess withholding imposed as punishment rather than for a safety, medical, or other non-punitive reason?\",\n      \"words\": \"not withhold recess for punitive reasons\"\n    }\n  ],\n  \"notEncoded\": [\n    {\n      \"words\": \"shall receive in those schools at least twenty (20) consecutive minutes of supervised, safe, and unstructured free-play recess each day.\",\n      \"why\": \"Duty imposed on schools to provide recess; it is not a ban on a consequence against a pupil.\"\n    },\n    {\n      \"words\": \"Free-play recess may be considered instructional time for those schools that would be required to extend the current school day in order to meet this requirement.\",\n      \"why\": \"Permissive scheduling rule about how recess time may be counted; it is not a ban or an exception to a ban on pupil consequences.\"\n    }\n  ],\n  \"newWords\": []\n}",
+  "inputTokens": 1532,
+  "outputTokens": 2680,
+  "costUsd": 0.0014932,
+  "at": "2026-11-29T20:34:54.095Z"
+}

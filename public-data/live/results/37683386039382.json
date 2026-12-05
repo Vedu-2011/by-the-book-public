@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039382",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "41bac2d2e73c4bdb",
+      "cds": "37683386039382",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.chollasmead.sandiegounified.org/UserFiles/Servers/Server_27836261/File/Copy%20of%202022_23%20Parent%20Handbook.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T03:24:30.153Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

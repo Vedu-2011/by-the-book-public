@@ -1,0 +1,872 @@
+# Coverage — By the Book pipeline
+Written by `pipeline/run.ts` (claude-b lane). Every number is a raw count from the files in `$DATA_DIR`; nothing is rounded.
+Last run finished: 2026-11-26T06:20:22.174Z
+
+## The state school list
+- Source: the state's "Public Schools and Districts" tab-delimited file (https://www.cde.ca.gov/ds/si/ds/pubschls.asp).
+- Kept: active public schools (district-run or charter) whose grade span includes TK/K or any of grades 1–6.
+  Preschool-only, adult-education and ROC/ROP records are left out. The state's "P" (prekindergarten) is shown as "TK".
+- **7680 schools statewide** in `public-data/live/schools.json`.
+- No phone, fax or administrator-name columns are kept.
+
+## Counties finished (58): Alameda, Alpine, Amador, Butte, Calaveras, Colusa, Contra Costa, Del Norte, El Dorado, Fresno, Glenn, Humboldt, Imperial, Inyo, Kern, Kings, Lake, Lassen, Los Angeles, Madera, Marin, Mariposa, Mendocino, Merced, Modoc, Mono, Monterey, Napa, Nevada, Orange, Placer, Plumas, Riverside, Sacramento, San Benito, San Bernardino, San Diego, San Francisco, San Joaquin, San Luis Obispo, San Mateo, Santa Barbara, Santa Clara, Santa Cruz, Shasta, Sierra, Siskiyou, Solano, Sonoma, Stanislaus, Sutter, Tehama, Trinity, Tulare, Tuolumne, Ventura, Yolo, Yuba
+Still crawling: none (counted once every site in the county is done).
+Websites crawled: 4840 (school sites and district sites, each once). Sites that refused us: 780.
+Sites we couldn't reach (network errors, robots.txt server errors): 589.
+Files read: 2042 (text ok 2006, scanned 35, failed 1).
+Files we couldn't get: http 159 · blocked 31 · robots 831 · not_a_document 257 · bad_url 4 · network 4.
+
+| County | Schools tried | With any candidate | Readable: school's own | Readable: district's only | Scanned | Blocked | None |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Alameda | 291 | 210 | 108 | 85 | 0 | 55 | 43 |
+| Alpine | 3 | 3 | 1 | 2 | 0 | 0 | 0 |
+| Amador | 11 | 11 | 0 | 11 | 0 | 0 | 0 |
+| Butte | 74 | 46 | 19 | 25 | 0 | 2 | 28 |
+| Calaveras | 17 | 1 | 1 | 0 | 0 | 0 | 16 |
+| Colusa | 11 | 8 | 1 | 4 | 0 | 3 | 3 |
+| Contra Costa | 217 | 192 | 39 | 148 | 0 | 2 | 28 |
+| Del Norte | 12 | 12 | 3 | 0 | 0 | 1 | 8 |
+| El Dorado | 57 | 35 | 13 | 11 | 0 | 1 | 32 |
+| Fresno | 252 | 199 | 35 | 116 | 0 | 49 | 52 |
+| Glenn | 17 | 8 | 1 | 2 | 3 | 0 | 11 |
+| Humboldt | 62 | 28 | 6 | 14 | 0 | 11 | 31 |
+| Imperial | 48 | 14 | 0 | 1 | 0 | 6 | 41 |
+| Inyo | 12 | 2 | 0 | 0 | 0 | 1 | 11 |
+| Kern | 212 | 110 | 44 | 46 | 0 | 11 | 111 |
+| Kings | 48 | 25 | 15 | 7 | 0 | 7 | 19 |
+| Lake | 28 | 8 | 0 | 7 | 0 | 5 | 16 |
+| Lassen | 15 | 9 | 2 | 5 | 1 | 0 | 7 |
+| Los Angeles | 1666 | 587 | 192 | 234 | 0 | 634 | 606 |
+| Madera | 54 | 39 | 1 | 2 | 0 | 37 | 14 |
+| Marin | 57 | 28 | 6 | 12 | 0 | 0 | 39 |
+| Mariposa | 11 | 1 | 1 | 0 | 0 | 0 | 10 |
+| Mendocino | 42 | 11 | 4 | 0 | 0 | 3 | 35 |
+| Merced | 79 | 44 | 21 | 19 | 0 | 1 | 38 |
+| Modoc | 7 | 1 | 0 | 1 | 0 | 0 | 6 |
+| Mono | 6 | 0 | 0 | 0 | 0 | 0 | 6 |
+| Monterey | 95 | 60 | 8 | 36 | 0 | 10 | 41 |
+| Napa | 30 | 26 | 18 | 8 | 0 | 0 | 4 |
+| Nevada | 26 | 11 | 3 | 4 | 0 | 6 | 13 |
+| Orange | 486 | 346 | 188 | 82 | 0 | 27 | 189 |
+| Placer | 100 | 87 | 17 | 63 | 0 | 2 | 18 |
+| Plumas | 7 | 1 | 1 | 0 | 0 | 0 | 6 |
+| Riverside | 398 | 320 | 143 | 130 | 1 | 18 | 106 |
+| Sacramento | 286 | 260 | 112 | 142 | 0 | 9 | 23 |
+| San Benito | 22 | 3 | 1 | 2 | 0 | 0 | 19 |
+| San Bernardino | 448 | 360 | 50 | 224 | 0 | 64 | 110 |
+| San Diego | 600 | 479 | 225 | 118 | 1 | 60 | 196 |
+| San Francisco | 98 | 96 | 4 | 90 | 0 | 2 | 2 |
+| San Joaquin | 197 | 160 | 25 | 129 | 0 | 4 | 39 |
+| San Luis Obispo | 58 | 37 | 2 | 15 | 0 | 1 | 40 |
+| San Mateo | 138 | 94 | 23 | 23 | 0 | 8 | 84 |
+| Santa Barbara | 91 | 48 | 11 | 25 | 0 | 1 | 54 |
+| Santa Clara | 298 | 246 | 122 | 78 | 1 | 19 | 78 |
+| Santa Cruz | 60 | 49 | 8 | 29 | 0 | 6 | 17 |
+| Shasta | 71 | 35 | 11 | 18 | 0 | 7 | 35 |
+| Sierra | 4 | 0 | 0 | 0 | 0 | 0 | 4 |
+| Siskiyou | 34 | 12 | 1 | 4 | 0 | 5 | 24 |
+| Solano | 71 | 35 | 7 | 23 | 0 | 4 | 37 |
+| Sonoma | 131 | 87 | 28 | 40 | 1 | 14 | 48 |
+| Stanislaus | 141 | 66 | 9 | 15 | 2 | 3 | 112 |
+| Sutter | 35 | 26 | 3 | 4 | 1 | 1 | 26 |
+| Tehama | 32 | 19 | 1 | 18 | 0 | 0 | 13 |
+| Trinity | 12 | 3 | 0 | 2 | 0 | 1 | 9 |
+| Tulare | 142 | 97 | 10 | 50 | 0 | 32 | 50 |
+| Tuolumne | 14 | 9 | 0 | 8 | 0 | 0 | 6 |
+| Ventura | 172 | 123 | 25 | 72 | 0 | 2 | 73 |
+| Yolo | 43 | 24 | 10 | 10 | 0 | 3 | 20 |
+| Yuba | 31 | 27 | 3 | 4 | 1 | 1 | 22 |
+| **Total** | **7680** | **4878** | **1582** | **2218** | **12** | **1139** | **2729** |
+
+### What each column means (every school is in exactly one of the last five columns)
+- **Schools tried**: every kept school in the county, including ones with no website in the state file.
+- **With any candidate**: at least one handbook-looking link on the school's site, or (district-run schools) the district's.
+- **Readable: school's own**: a file linked from the school's own site was turned into text.
+- **Readable: district's only**: nothing from the school's own site, but a file from its district's site was read.
+  Charter schools never get a district file.
+- **Scanned**: the only files we got are image-only PDFs ("can't read yet"; reading them needs OCR, a later step).
+- **Blocked**: every place we could look said no (robots.txt, HTTP 401/403/429 or a bot-check page). We don't retry around blocks.
+- **None**: no website, no handbook-looking link, or links that failed for other reasons (404, not a document).
+- "Readable" means we have the text of a handbook-looking file. It does not mean a person checked it is the handbook.
+
+## Sites that refused us
+- https://www.107thstreetschool.org/ — blocked: blocked: bot check page
+- https://49thstreetschool.org/ — blocked: blocked: bot check page
+- https://99thstreeteagles.org/ — blocked: blocked: bot check page
+- https://www.amethodschools.org/ — robots: robots: robots.txt disallows
+- https://beethovenschool.org/ — blocked: blocked: bot check page
+- https://www.bellinghames.org/ — blocked: blocked: bot check page
+- https://www.bethunems.org/ — blocked: blocked: bot check page
+- http://buenavistaeagles.org/ — robots: robots: robots.txt disallows
+- https://www.byrdmiddleschool.org/ — blocked: blocked: bot check page
+- http://cahuengaes.com/ — robots: robots: robots.txt disallows
+- http://carverms.org/ — blocked: blocked: bot check page
+- https://www.central.k12.ca.us/district — blocked: blocked: bot check page
+- http://st.centralunified.org/ — blocked: blocked: bot check page
+- http://te.centralunified.org/ — blocked: blocked: bot check page
+- https://www.centralunified.org/ — blocked: blocked: bot check page
+- https://www.cesd.us/ — robots: robots: robots.txt disallows
+- https://www.chicagoparkschool.org/ — robots: robots: robots.txt disallows
+- https://www.chicagoparkschool.org/ — robots: robots: robots.txt disallows
+- https://www.clearcreekschool.org/ — robots: robots: robots.txt disallows
+- http://schools.monterey.coe.org/~graves/ — robots: robots: robots.txt disallows
+- https://eastbay.connectingwaters.org/ — robots: robots: robots.txt disallows
+- https://www.connectingwaters.org/ — robots: robots: robots.txt disallows
+- https://www.cowantigers.org/ — blocked: blocked: bot check page
+- http://eaton.cusdk8.org/ — blocked: blocked: bot check page
+- https://www.danams.us/ — blocked: blocked: bot check page
+- https://www.dorrisplaceschool.org/ — blocked: blocked: bot check page
+- https://www.dublin.k12.ca.us/ — robots: robots: robots.txt disallows
+- https://www.dublinusd.org/ — robots: robots: robots.txt disallows
+- https://unionhillschooldistrict-bearcat.edlioschool.com/ — robots: robots: robots.txt disallows
+- https://emelitaes.com/ — blocked: blocked: bot check page
+- https://www.eshelmanelementary.org/ — blocked: blocked: bot check page
+- https://www.explorerslausd.org/ — blocked: blocked: bot check page
+- https://figdolphins.org/ — blocked: blocked: bot check page
+- https://flemingms.org/ — blocked: blocked: bot check page
+- https://franklinavenueschool.org/ — blocked: blocked: bot check page
+- https://www.franklinhs.org/ — blocked: blocked: bot check page
+- https://fremontunified.org/ — blocked: blocked: bot check page
+- https://fremontunified.org/ardenwood/ — blocked: blocked: bot check page
+- https://fremontunified.org/azevada/ — blocked: blocked: bot check page
+- https://fremontunified.org/blacow/ — blocked: blocked: bot check page
+- https://fremontunified.org/brier/ — blocked: blocked: bot check page
+- https://fremontunified.org/bringhurst/ — blocked: blocked: bot check page
+- https://fremontunified.org/brookvale/ — blocked: blocked: bot check page
+- https://fremontunified.org/cabrillo/ — blocked: blocked: bot check page
+- https://fremontunified.org/centerville/ — blocked: blocked: bot check page
+- https://fremontunified.org/chadbourne/ — blocked: blocked: bot check page
+- https://fremontunified.org/durham/ — blocked: blocked: bot check page
+- https://fremontunified.org/forestpark/ — blocked: blocked: bot check page
+- https://fremontunified.org/glankler/ — blocked: blocked: bot check page
+- https://fremontunified.org/glenmoor/ — blocked: blocked: bot check page
+- https://fremontunified.org/gomes/ — blocked: blocked: bot check page
+- https://fremontunified.org/green/ — blocked: blocked: bot check page
+- https://fremontunified.org/grimmer/ — blocked: blocked: bot check page
+- https://fremontunified.org/hirsch/ — blocked: blocked: bot check page
+- https://fremontunified.org/hopkins/ — blocked: blocked: bot check page
+- https://fremontunified.org/horner/ — blocked: blocked: bot check page
+- https://fremontunified.org/leitch/ — blocked: blocked: bot check page
+- https://fremontunified.org/maloney/ — blocked: blocked: bot check page
+- https://fremontunified.org/mattos/ — blocked: blocked: bot check page
+- https://fremontunified.org/millard/ — blocked: blocked: bot check page
+- https://fremontunified.org/missionvalley/ — blocked: blocked: bot check page
+- https://fremontunified.org/msje/ — blocked: blocked: bot check page
+- https://fremontunified.org/niles/ — blocked: blocked: bot check page
+- https://fremontunified.org/oliveira/ — blocked: blocked: bot check page
+- https://fremontunified.org/parkmont/ — blocked: blocked: bot check page
+- https://fremontunified.org/patterson/ — blocked: blocked: bot check page
+- https://fremontunified.org/thornton/ — blocked: blocked: bot check page
+- https://fremontunified.org/vallejomill/ — blocked: blocked: bot check page
+- https://fremontunified.org/walters/ — blocked: blocked: bot check page
+- https://fremontunified.org/warmsprings/ — blocked: blocked: bot check page
+- https://fremontunified.org/warwick/ — blocked: blocked: bot check page
+- https://fremontunified.org/weibel/ — blocked: blocked: bot check page
+- http://go.fresnou.org/addams — robots: robots: robots.txt disallows
+- http://go.fresnou.org/addicott — robots: robots: robots.txt disallows
+- http://go.fresnou.org/anthony — robots: robots: robots.txt disallows
+- http://go.fresnou.org/ayer — robots: robots: robots.txt disallows
+- http://go.fresnou.org/aynesworth — robots: robots: robots.txt disallows
+- http://go.fresnou.org/baird — robots: robots: robots.txt disallows
+- http://go.fresnou.org/bakman — robots: robots: robots.txt disallows
+- http://go.fresnou.org/balderas — robots: robots: robots.txt disallows
+- http://go.fresnou.org/birney — robots: robots: robots.txt disallows
+- http://go.fresnou.org/bullardtalent — robots: robots: robots.txt disallows
+- http://go.fresnou.org/burroughs — robots: robots: robots.txt disallows
+- http://go.fresnou.org/calwa — robots: robots: robots.txt disallows
+- http://go.fresnou.org/centennial — robots: robots: robots.txt disallows
+- http://go.fresnou.org/columbia — robots: robots: robots.txt disallows
+- http://go.fresnou.org/cooper — robots: robots: robots.txt disallows
+- http://go.fresnou.org/delmar — robots: robots: robots.txt disallows
+- http://go.fresnou.org/easterby — robots: robots: robots.txt disallows
+- http://go.fresnou.org/eaton — robots: robots: robots.txt disallows
+- http://go.fresnou.org/ericson — robots: robots: robots.txt disallows
+- http://go.fresnou.org/ewing — robots: robots: robots.txt disallows
+- http://go.fresnou.org/farber — robots: robots: robots.txt disallows
+- http://go.fresnou.org/figarden — robots: robots: robots.txt disallows
+- http://go.fresnou.org/fremont — robots: robots: robots.txt disallows
+- http://go.fresnou.org/gibson — robots: robots: robots.txt disallows
+- http://go.fresnou.org/greenberg — robots: robots: robots.txt disallows
+- http://go.fresnou.org/hamilton — robots: robots: robots.txt disallows
+- http://go.fresnou.org/heaton — robots: robots: robots.txt disallows
+- http://go.fresnou.org/hidalgo — robots: robots: robots.txt disallows
+- http://go.fresnou.org/holland — robots: robots: robots.txt disallows
+- http://go.fresnou.org/homan — robots: robots: robots.txt disallows
+- http://go.fresnou.org/jackson — robots: robots: robots.txt disallows
+- http://go.fresnou.org/jefferson — robots: robots: robots.txt disallows
+- http://go.fresnou.org/king — robots: robots: robots.txt disallows
+- http://go.fresnou.org/kirk — robots: robots: robots.txt disallows
+- http://go.fresnou.org/kratt — robots: robots: robots.txt disallows
+- http://go.fresnou.org/lane — robots: robots: robots.txt disallows
+- http://go.fresnou.org/lawless — robots: robots: robots.txt disallows
+- http://go.fresnou.org/leavenworth — robots: robots: robots.txt disallows
+- http://go.fresnou.org/lincoln — robots: robots: robots.txt disallows
+- http://go.fresnou.org/lowell — robots: robots: robots.txt disallows
+- http://go.fresnou.org/malloch — robots: robots: robots.txt disallows
+- http://go.fresnou.org/manchestergate — robots: robots: robots.txt disallows
+- http://go.fresnou.org/mayfair — robots: robots: robots.txt disallows
+- http://go.fresnou.org/mccardle — robots: robots: robots.txt disallows
+- http://go.fresnou.org/muir — robots: robots: robots.txt disallows
+- http://go.fresnou.org/norseman — robots: robots: robots.txt disallows
+- http://go.fresnou.org/olmos — robots: robots: robots.txt disallows
+- http://go.fresnou.org/phoenixelementary — robots: robots: robots.txt disallows
+- http://go.fresnou.org/powersginsburg — robots: robots: robots.txt disallows
+- http://go.fresnou.org/pyle — robots: robots: robots.txt disallows
+- http://go.fresnou.org/robinson — robots: robots: robots.txt disallows
+- http://go.fresnou.org/roeding — robots: robots: robots.txt disallows
+- http://go.fresnou.org/rowell — robots: robots: robots.txt disallows
+- http://go.fresnou.org/slater — robots: robots: robots.txt disallows
+- http://go.fresnou.org/starr — robots: robots: robots.txt disallows
+- http://go.fresnou.org/storey — robots: robots: robots.txt disallows
+- http://go.fresnou.org/sunset — robots: robots: robots.txt disallows
+- http://go.fresnou.org/terronez — robots: robots: robots.txt disallows
+- http://go.fresnou.org/thomas — robots: robots: robots.txt disallows
+- http://go.fresnou.org/turner — robots: robots: robots.txt disallows
+- http://go.fresnou.org/vangpao — robots: robots: robots.txt disallows
+- http://go.fresnou.org/viking — robots: robots: robots.txt disallows
+- http://go.fresnou.org/vinland — robots: robots: robots.txt disallows
+- http://go.fresnou.org/wawona — robots: robots: robots.txt disallows
+- http://go.fresnou.org/webster — robots: robots: robots.txt disallows
+- http://go.fresnou.org/williams — robots: robots: robots.txt disallows
+- http://go.fresnou.org/wilson — robots: robots: robots.txt disallows
+- http://go.fresnou.org/winchell — robots: robots: robots.txt disallows
+- http://go.fresnou.org/wishon — robots: robots: robots.txt disallows
+- http://go.fresnou.org/wolters — robots: robots: robots.txt disallows
+- http://go.fresnou.org/yokomi — robots: robots: robots.txt disallows
+- https://go.fresnou.org/tatarian — robots: robots: robots.txt disallows
+- https://www.fruitvale.k12.ca.us/district — blocked: blocked: HTTP 403
+- http://fultonprep.net/ — blocked: blocked: bot check page
+- http://oakgroveprep.fusd.net/ — robots: robots: robots.txt disallows
+- https://www.gabriellacharterschools.org/ — robots: robots: robots.txt disallows
+- https://www.gagems.net/ — blocked: blocked: bot check page
+- https://www.galacademy.org/ — blocked: blocked: bot check page
+- https://garcettilearningacademy.org/ — blocked: blocked: bot check page
+- http://crosby.ggusd.us/ — robots: robots: robots.txt disallows
+- https://www.glendora.k12.ca.us/ — robots: robots: robots.txt disallows
+- https://www.goprcs.org/ — blocked: blocked: bot check page
+- https://grandviewelementary.org/ — blocked: blocked: bot check page
+- https://grapestreetelementary.org/ — blocked: blocked: bot check page
+- http://ca.greendot.org/florence-firestone/ — blocked: blocked: bot check page
+- http://ca.greendot.org/jefferson — blocked: blocked: bot check page
+- http://ca.greendot.org/jemison — blocked: blocked: bot check page
+- http://ca.greendot.org/legacy — blocked: blocked: bot check page
+- http://ca.greendot.org/ochoa — blocked: blocked: bot check page
+- http://ca.greendot.org/taylor — blocked: blocked: bot check page
+- https://www.hawaiianavenue.org/ — blocked: blocked: bot check page
+- http://heartwoodcharterschool.org/ — blocked: blocked: bot check page
+- https://www.helendalesd.com/cms/one.aspx?portalid54372&pageid384056 — blocked: blocked: bot check page
+- http://hesbyoaks.com/ — blocked: blocked: bot check page
+- https://www.hightechhigh.org/ — blocked: blocked: HTTP 403
+- https://svms.hlpschools.org/ — blocked: blocked: bot check page
+- https://valinda.hlpschools.org/ — blocked: blocked: bot check page
+- https://wedgeworth.hlpschools.org/ — blocked: blocked: bot check page
+- https://www.hlpschools.org/ — blocked: blocked: bot check page
+- https://www.hollenbeckmiddleschool.org/ — blocked: blocked: bot check page
+- https://indy-rockets.org/ — blocked: blocked: bot check page
+- https://www.keyestolearning.com/ — robots: robots: robots.txt disallows
+- http://kingms.org/ — blocked: blocked: bot check page
+- https://summit.kippnorcal.org/ — blocked: blocked: HTTP 429
+- https://valiant.kippnorcal.org/ — blocked: blocked: HTTP 429
+- http://kjstemacademy.org/ — blocked: blocked: bot check page
+- http://hves.ktjusd.k12.ca.us/ — robots: robots: robots.txt disallows
+- http://jnes.ktjusd.k12.ca.us/ — robots: robots: robots.txt disallows
+- http://oes.ktjusd.k12.ca.us/ — robots: robots: robots.txt disallows
+- http://tves.ktjusd.k12.ca.us/ — robots: robots: robots.txt disallows
+- http://wes.ktjusd.k12.ca.us/ — robots: robots: robots.txt disallows
+- https://www.ktjusd.k12.ca.us/ — robots: robots: robots.txt disallows
+- https://www.lakeportusd.org/ — robots: robots: robots.txt disallows
+- https://www.lakeportusd.org/apps/pages/index.jsp?urec_id=561568&type=d — robots: robots: robots.txt disallows
+- https://www.lakeportusd.org/apps/pages/index.jsp?urec_id=561570&type=d — robots: robots: robots.txt disallows
+- https://www.lakeportusd.org/apps/pages/index.jsp?urec_id=561571&type=d — robots: robots: robots.txt disallows
+- http://109thstes.lausd.org/ — blocked: blocked: bot check page
+- http://10thstes.lausd.org/ — blocked: blocked: bot check page
+- http://116thstes.lausd.org/ — blocked: blocked: bot check page
+- http://118thstes.lausd.org/ — blocked: blocked: bot check page
+- http://153rdstes.lausd.org/ — blocked: blocked: bot check page
+- http://156thstes.lausd.org/ — blocked: blocked: bot check page
+- http://1stes.lausd.org/ — blocked: blocked: bot check page
+- http://232rdples.lausd.org/ — blocked: blocked: bot check page
+- http://24thstes.lausd.org/ — blocked: blocked: bot check page
+- http://2ndstes.lausd.org/ — blocked: blocked: bot check page
+- http://32ndstes.lausd.org/ — blocked: blocked: bot check page
+- http://42ndstes.lausd.org/ — blocked: blocked: bot check page
+- http://4thstpc.lausd.org/ — blocked: blocked: bot check page
+- http://54thstes.lausd.org/ — blocked: blocked: bot check page
+- http://59thstes.lausd.org/ — blocked: blocked: bot check page
+- http://61ststes.lausd.org/ — blocked: blocked: bot check page
+- http://92ndstes.lausd.org/ — blocked: blocked: bot check page
+- http://93rdstes.lausd.org/ — blocked: blocked: bot check page
+- http://aldamaes.lausd.org/ — blocked: blocked: bot check page
+- http://alexanderes.lausd.org/ — blocked: blocked: bot check page
+- http://ambleravees.lausd.org/ — blocked: blocked: bot check page
+- http://amestoyes.lausd.org/ — blocked: blocked: bot check page
+- http://angelesmesaes.lausd.org/ — blocked: blocked: bot check page
+- http://annaleeavees.lausd.org/ — blocked: blocked: bot check page
+- http://annstes.lausd.org/ — blocked: blocked: bot check page
+- http://appersonstes.lausd.org/ — blocked: blocked: bot check page
+- http://aragonavees.lausd.org/ — blocked: blocked: bot check page
+- http://arlingtones.lausd.org/ — blocked: blocked: bot check page
+- http://arroyoseco.lausd.org/ — blocked: blocked: bot check page
+- http://ascotavees.lausd.org/ — blocked: blocked: bot check page
+- http://asgl.lausd.org/ — blocked: blocked: bot check page
+- http://atwateravees.lausd.org/ — blocked: blocked: bot check page
+- http://auroraes.lausd.org/ — blocked: blocked: bot check page
+- http://avalongardenses.lausd.org/ — blocked: blocked: bot check page
+- http://bacaaartsacad.lausd.org/ — blocked: blocked: bot check page
+- http://bakewellsrpc.lausd.org/ — blocked: blocked: bot check page
+- http://bancroftms.lausd.org/ — blocked: blocked: bot check page
+- http://bartonhilles.lausd.org/ — blocked: blocked: bot check page
+- http://bassettstes.lausd.org/ — blocked: blocked: bot check page
+- http://beachyavees.lausd.org/ — blocked: blocked: bot check page
+- http://beckfordcharter.lausd.org/ — blocked: blocked: bot check page
+- http://belvederees.lausd.org/ — blocked: blocked: bot check page
+- http://belvederems.lausd.org/ — blocked: blocked: bot check page
+- http://bertrandavees.lausd.org/ — blocked: blocked: bot check page
+- http://bettyplasenciaes.lausd.org/ — blocked: blocked: bot check page
+- http://birdieleees.lausd.org/ — blocked: blocked: bot check page
+- http://blythestes.lausd.org/ — blocked: blocked: bot check page
+- http://bonitastes.lausd.org/ — blocked: blocked: bot check page
+- http://breedstes.lausd.org/ — blocked: blocked: bot check page
+- http://broadacresavees.lausd.org/ — blocked: blocked: bot check page
+- http://broadavees.lausd.org/ — blocked: blocked: bot check page
+- http://broadwayes.lausd.org/ — blocked: blocked: bot check page
+- http://brysonavees.lausd.org/ — blocked: blocked: bot check page
+- http://buchananstes.lausd.org/ — blocked: blocked: bot check page
+- http://budlongavees.lausd.org/ — blocked: blocked: bot check page
+- http://burbankblvdes.lausd.org/ — blocked: blocked: bot check page
+- http://cabrilloavees.lausd.org/ — blocked: blocked: bot check page
+- http://calabashacad.lausd.org/ — blocked: blocked: bot check page
+- http://camelliaavees.lausd.org/ — blocked: blocked: bot check page
+- http://canfieldavees.lausd.org/ — blocked: blocked: bot check page
+- http://cantarastes.lausd.org/ — blocked: blocked: bot check page
+- http://canterburyavees.lausd.org/ — blocked: blocked: bot check page
+- http://carlson.lausd.org/ — blocked: blocked: bot check page
+- http://caroldalelc.lausd.org/ — blocked: blocked: bot check page
+- http://carpenteres.lausd.org/ — blocked: blocked: bot check page
+- http://catskillavees.lausd.org/ — blocked: blocked: bot check page
+- http://cdavenicees.lausd.org/ — blocked: blocked: bot check page
+- http://centuryparkes.lausd.org/ — blocked: blocked: bot check page
+- http://cesarchavezes.lausd.org/ — blocked: blocked: bot check page
+- http://charlesbarrettes.lausd.org/ — blocked: blocked: bot check page
+- http://charleslowman.lausd.org/ — blocked: blocked: bot check page
+- http://charleswhitees.lausd.org/ — blocked: blocked: bot check page
+- http://chatsworthes.lausd.org/ — blocked: blocked: bot check page
+- http://cimarronavees.lausd.org/ — blocked: blocked: bot check page
+- http://cliffordstes.lausd.org/ — blocked: blocked: bot check page
+- http://clintonms.lausd.org/ — blocked: blocked: bot check page
+- http://coldwateres.lausd.org/ — blocked: blocked: bot check page
+- http://colfaxcharteres.lausd.org/ — blocked: blocked: bot check page
+- http://coliseumstes.lausd.org/ — blocked: blocked: bot check page
+- http://columbusavees.lausd.org/ — blocked: blocked: bot check page
+- http://commonwealthes.lausd.org/ — blocked: blocked: bot check page
+- http://communitymagnetces.lausd.org/ — blocked: blocked: bot check page
+- http://coronaavees.lausd.org/ — blocked: blocked: bot check page
+- http://crescentes.lausd.org/ — blocked: blocked: bot check page
+- http://crestwoodstes.lausd.org/ — blocked: blocked: bot check page
+- http://dahliaheightses.lausd.org/ — blocked: blocked: bot check page
+- http://daytonheightses.lausd.org/ — blocked: blocked: bot check page
+- http://delamoes.lausd.org/ — blocked: blocked: bot check page
+- http://dixiecanyones.lausd.org/ — blocked: blocked: bot check page
+- http://dodsonms.lausd.org/ — blocked: blocked: bot check page
+- http://doloreshuertaes.lausd.org/ — blocked: blocked: bot check page
+- http://doloresstes.lausd.org/ — blocked: blocked: bot check page
+- http://dominguezes.lausd.org/ — blocked: blocked: bot check page
+- http://dominguezps.lausd.org/ — blocked: blocked: bot check page
+- http://doradoavees.lausd.org/ — blocked: blocked: bot check page
+- http://ellenochoa.lausd.org/ — blocked: blocked: bot check page
+- http://elorowaycharteres.lausd.org/ — blocked: blocked: bot check page
+- http://elserenoes.lausd.org/ — blocked: blocked: bot check page
+- http://elserenoms.lausd.org/ — blocked: blocked: bot check page
+- http://emersoncc.lausd.org/ — blocked: blocked: bot check page
+- http://encinoces.lausd.org/ — blocked: blocked: bot check page
+- http://euclidavees.lausd.org/ — blocked: blocked: bot check page
+- http://evergreenavees.lausd.org/ — blocked: blocked: bot check page
+- http://fairavees.lausd.org/ — blocked: blocked: bot check page
+- http://fletcherdrivees.lausd.org/ — blocked: blocked: bot check page
+- http://garvanzaes.lausd.org/ — blocked: blocked: bot check page
+- http://garzapc.lausd.org/ — blocked: blocked: bot check page
+- http://gatesstes.lausd.org/ — blocked: blocked: bot check page
+- http://gaultstes.lausd.org/ — blocked: blocked: bot check page
+- http://georgedelatorrees.lausd.org/ — blocked: blocked: bot check page
+- http://glenaltaes.lausd.org/ — blocked: blocked: bot check page
+- http://granadaes.lausd.org/ — blocked: blocked: bot check page
+- http://gridleystes.lausd.org/ — blocked: blocked: bot check page
+- http://griffinavees.lausd.org/ — blocked: blocked: bot check page
+- http://gulfavenuees.lausd.org/ — blocked: blocked: bot check page
+- http://haddonavees.lausd.org/ — blocked: blocked: bot check page
+- http://halldalees.lausd.org/ — blocked: blocked: bot check page
+- http://hamasakies.lausd.org/ — blocked: blocked: bot check page
+- http://hardingstes.lausd.org/ — blocked: blocked: bot check page
+- http://harmonyes.lausd.org/ — blocked: blocked: bot check page
+- http://harrisonstes.lausd.org/ — blocked: blocked: bot check page
+- http://harrybridges.lausd.org/ — blocked: blocked: bot check page
+- http://harvardes.lausd.org/ — blocked: blocked: bot check page
+- http://haskelles.lausd.org/ — blocked: blocked: bot check page
+- http://haynesces.lausd.org/ — blocked: blocked: bot check page
+- http://heliotropeavees.lausd.org/ — blocked: blocked: bot check page
+- http://hillsidees.lausd.org/ — blocked: blocked: bot check page
+- http://hooperavees.lausd.org/ — blocked: blocked: bot check page
+- http://hubbardstes.lausd.org/ — blocked: blocked: bot check page
+- http://huntingtonparkes.lausd.org/ — blocked: blocked: bot check page
+- http://internationalstudlc.lausd.org/ — blocked: blocked: bot check page
+- http://irvingmag.lausd.org/ — blocked: blocked: bot check page
+- http://iswlva.lausd.org/ — blocked: blocked: bot check page
+- http://jonespc.lausd.org/ — blocked: blocked: bot check page
+- http://joyneres.lausd.org/ — blocked: blocked: bot check page
+- http://justicestacademyes.lausd.org/ — blocked: blocked: bot check page
+- http://kentercanyones.lausd.org/ — blocked: blocked: bot check page
+- http://knollwoodacad.lausd.org/ — blocked: blocked: bot check page
+- http://lafayettepc.lausd.org/ — blocked: blocked: bot check page
+- http://lanairoades.lausd.org/ — blocked: blocked: bot check page
+- http://langdonavees.lausd.org/ — blocked: blocked: bot check page
+- http://lankershimes.lausd.org/ — blocked: blocked: bot check page
+- http://lasalleavees.lausd.org/ — blocked: blocked: bot check page
+- http://latonaavees.lausd.org/ — blocked: blocked: bot check page
+- http://laurelmagnet.lausd.org/ — blocked: blocked: bot check page
+- http://lawrencems.lausd.org/ — blocked: blocked: bot check page
+- http://leapwoodes.lausd.org/ — blocked: blocked: bot check page
+- http://leemedes.lausd.org/ — blocked: blocked: bot check page
+- http://lelandstes.lausd.org/ — blocked: blocked: bot check page
+- http://leopolities.lausd.org/ — blocked: blocked: bot check page
+- http://liechtyms.lausd.org/ — blocked: blocked: bot check page
+- http://limerickavees.lausd.org/ — blocked: blocked: bot check page
+- http://lloydknoxes.lausd.org/ — blocked: blocked: bot check page
+- http://lockhurstes.lausd.org/ — blocked: blocked: bot check page
+- http://lockwoodavees.lausd.org/ — blocked: blocked: bot check page
+- http://lokrantzsped.lausd.org/ — blocked: blocked: bot check page
+- http://lornestes.lausd.org/ — blocked: blocked: bot check page
+- http://losangelesacad.lausd.org/ — blocked: blocked: bot check page
+- http://losangeleses.lausd.org/ — blocked: blocked: bot check page
+- http://losfelizes.lausd.org/ — blocked: blocked: bot check page
+- http://loveliaflournoyes.lausd.org/ — blocked: blocked: bot check page
+- http://loyolavillagemag.lausd.org/ — blocked: blocked: bot check page
+- http://lucilleroybalallardes.lausd.org/ — blocked: blocked: bot check page
+- http://macarthurparkes.lausd.org/ — blocked: blocked: bot check page
+- http://macesmagnet.lausd.org/ — blocked: blocked: bot check page
+- http://maclayms.lausd.org/ — blocked: blocked: bot check page
+- http://manhattanples.lausd.org/ — blocked: blocked: bot check page
+- http://maplepc.lausd.org/ — blocked: blocked: bot check page
+- http://marinareyms.lausd.org/ — blocked: blocked: bot check page
+- http://markhamms.lausd.org/ — blocked: blocked: bot check page
+- http://marquezres.lausd.org/ — blocked: blocked: bot check page
+- http://marthapc.lausd.org/ — blocked: blocked: bot check page
+- http://marvistaes.lausd.org/ — blocked: blocked: bot check page
+- http://maywoodes.lausd.org/ — blocked: blocked: bot check page
+- http://mcalisterhs.lausd.org/ — blocked: blocked: bot check page
+- http://melroseave.lausd.org/ — blocked: blocked: bot check page
+- http://menloavees.lausd.org/ — blocked: blocked: bot check page
+- http://michelleobamaes.lausd.org/ — blocked: blocked: bot check page
+- http://milleres.lausd.org/ — blocked: blocked: bot check page
+- http://monluxes.lausd.org/ — blocked: blocked: bot check page
+- http://montevistastes.lausd.org/ — blocked: blocked: bot check page
+- http://mtwashingtones.lausd.org/ — blocked: blocked: bot check page
+- http://multnomahstes.lausd.org/ — blocked: blocked: bot check page
+- http://murchisonstes.lausd.org/ — blocked: blocked: bot check page
+- http://napastes.lausd.org/ — blocked: blocked: bot check page
+- http://nevinavees.lausd.org/ — blocked: blocked: bot check page
+- http://nimitzms.lausd.org/ — blocked: blocked: bot check page
+- http://nobleavees.lausd.org/ — blocked: blocked: bot check page
+- http://norasterryes.lausd.org/ — blocked: blocked: bot check page
+- http://normontes.lausd.org/ — blocked: blocked: bot check page
+- http://northridgems.lausd.org/ — blocked: blocked: bot check page
+- http://nowacademy.lausd.org/ — blocked: blocked: bot check page
+- http://nuevavistaes.lausd.org/ — blocked: blocked: bot check page
+- http://obamaprepacademy.lausd.org/ — blocked: blocked: bot check page
+- http://olympicpc.lausd.org/ — blocked: blocked: bot check page
+- http://orchard2b.lausd.org/ — blocked: blocked: bot check page
+- http://orchard2c.lausd.org/ — blocked: blocked: bot check page
+- http://palmses.lausd.org/ — blocked: blocked: bot check page
+- http://parkwesternes.lausd.org/ — blocked: blocked: bot check page
+- http://parmeleeavees.lausd.org/ — blocked: blocked: bot check page
+- http://partheniaes.lausd.org/ — blocked: blocked: bot check page
+- http://paseodelreyes.lausd.org/ — blocked: blocked: bot check page
+- http://plainview.lausd.org/ — blocked: blocked: bot check page
+- http://playadelreyes.lausd.org/ — blocked: blocked: bot check page
+- http://pomelocharteres.lausd.org/ — blocked: blocked: bot check page
+- http://purcheavees.lausd.org/ — blocked: blocked: bot check page
+- http://raymondavees.lausd.org/ — blocked: blocked: bot check page
+- http://riordanpc.lausd.org/ — blocked: blocked: bot check page
+- http://riovistaes.lausd.org/ — blocked: blocked: bot check page
+- http://roberthilles.lausd.org/ — blocked: blocked: bot check page
+- http://rockdalevapaes.lausd.org/ — blocked: blocked: bot check page
+- http://rosaparkslc.lausd.org/ — blocked: blocked: bot check page
+- http://roscoees.lausd.org/ — blocked: blocked: bot check page
+- http://rosemontavees.lausd.org/ — blocked: blocked: bot check page
+- http://royromerms.lausd.org/ — blocked: blocked: bot check page
+- http://russelles.lausd.org/ — blocked: blocked: bot check page
+- http://sanantonioes.lausd.org/ — blocked: blocked: bot check page
+- http://sangabrielavees.lausd.org/ — blocked: blocked: bot check page
+- http://sanpascuales.lausd.org/ — blocked: blocked: bot check page
+- http://saracoughlines.lausd.org/ — blocked: blocked: bot check page
+- http://saticoyes.lausd.org/ — blocked: blocked: bot check page
+- http://sbeva.lausd.org/ — blocked: blocked: bot check page
+- http://secondarycds.lausd.org/ — blocked: blocked: bot check page
+- http://sepulvedams.lausd.org/ — blocked: blocked: bot check page
+- http://serraniaavees.lausd.org/ — blocked: blocked: bot check page
+- http://shirleyavees.lausd.org/ — blocked: blocked: bot check page
+- http://sjslwalnutparkms.lausd.org/ — blocked: blocked: bot check page
+- http://slpsva.lausd.org/ — blocked: blocked: bot check page
+- http://solanoave.lausd.org/ — blocked: blocked: bot check page
+- http://sotostes.lausd.org/ — blocked: blocked: bot check page
+- http://southeastms.lausd.org/ — blocked: blocked: bot check page
+- http://southgatems.lausd.org/ — blocked: blocked: bot check page
+- http://southparkes.lausd.org/ — blocked: blocked: bot check page
+- http://stanfordavepc.lausd.org/ — blocked: blocked: bot check page
+- http://statestes.lausd.org/ — blocked: blocked: bot check page
+- http://steamacad.lausd.org/ — blocked: blocked: bot check page
+- http://stephenwhitems.lausd.org/ — blocked: blocked: bot check page
+- http://stonehurstes.lausd.org/ — blocked: blocked: bot check page
+- http://strathernstes.lausd.org/ — blocked: blocked: bot check page
+- http://sunlandes.lausd.org/ — blocked: blocked: bot check page
+- http://superiores.lausd.org/ — blocked: blocked: bot check page
+- http://sylvanparkes.lausd.org/ — blocked: blocked: bot check page
+- http://taperavees.lausd.org/ — blocked: blocked: bot check page
+- http://topekacharter.lausd.org/ — blocked: blocked: bot check page
+- http://trinitystes.lausd.org/ — blocked: blocked: bot check page
+- http://tulsastes.lausd.org/ — blocked: blocked: bot check page
+- http://uclacs.lausd.org/ — blocked: blocked: bot check page
+- http://valleyviewes.lausd.org/ — blocked: blocked: bot check page
+- http://vandeeneavees.lausd.org/ — blocked: blocked: bot check page
+- http://vangoghcharter.lausd.org/ — blocked: blocked: bot check page
+- http://vannessavees.lausd.org/ — blocked: blocked: bot check page
+- http://vannuyses.lausd.org/ — blocked: blocked: bot check page
+- http://vermontavees.lausd.org/ — blocked: blocked: bot check page
+- http://vernoncityes.lausd.org/ — blocked: blocked: bot check page
+- http://victoryblvdes.lausd.org/ — blocked: blocked: bot check page
+- http://vintagees.lausd.org/ — blocked: blocked: bot check page
+- http://welbywayces.lausd.org/ — blocked: blocked: bot check page
+- http://westathenses.lausd.org/ — blocked: blocked: bot check page
+- http://westhollywoodes.lausd.org/ — blocked: blocked: bot check page
+- http://westportes.lausd.org/ — blocked: blocked: bot check page
+- http://westsideglobalmag.lausd.org/ — blocked: blocked: bot check page
+- http://westwoodces.lausd.org/ — blocked: blocked: bot check page
+- http://wilburcharteres.lausd.org/ — blocked: blocked: bot check page
+- http://wilmingtonms.lausd.org/ — blocked: blocked: bot check page
+- http://wilshireparkes.lausd.org/ — blocked: blocked: bot check page
+- http://windsormagnet.lausd.org/ — blocked: blocked: bot check page
+- http://winnetkaavees.lausd.org/ — blocked: blocked: bot check page
+- http://wisdomes.lausd.org/ — blocked: blocked: bot check page
+- http://wrightms.lausd.org/ — blocked: blocked: bot check page
+- https://112thstes.lausd.org/ — blocked: blocked: bot check page
+- https://122ndstes.lausd.org/ — blocked: blocked: bot check page
+- https://135thstes.lausd.org/ — blocked: blocked: bot check page
+- https://15thstes.lausd.org/ — blocked: blocked: bot check page
+- https://186thstes.lausd.org/ — blocked: blocked: bot check page
+- https://20thstes.lausd.org/ — blocked: blocked: bot check page
+- https://28thstes.lausd.org/ — blocked: blocked: bot check page
+- https://4thstes.lausd.org/ — blocked: blocked: bot check page
+- https://52ndstes.lausd.org/ — blocked: blocked: bot check page
+- https://66thstes.lausd.org/ — blocked: blocked: bot check page
+- https://6thavees.lausd.org/ — blocked: blocked: bot check page
+- https://74thstes.lausd.org/ — blocked: blocked: bot check page
+- https://75thstes.lausd.org/ — blocked: blocked: bot check page
+- https://7thstes.lausd.org/ — blocked: blocked: bot check page
+- https://95thstes.lausd.org/ — blocked: blocked: bot check page
+- https://96thstes.lausd.org/ — blocked: blocked: bot check page
+- https://9thstes.lausd.org/ — blocked: blocked: bot check page
+- https://aes.lausd.org/ — blocked: blocked: bot check page
+- https://aevs.lausd.org/ — blocked: blocked: bot check page
+- https://albionstes.lausd.org/ — blocked: blocked: bot check page
+- https://alexandriaes.lausd.org/ — blocked: blocked: bot check page
+- https://allesandroes.lausd.org/ — blocked: blocked: bot check page
+- https://altalomaes.lausd.org/ — blocked: blocked: bot check page
+- https://amanecerpc.lausd.org/ — blocked: blocked: bot check page
+- https://anatolaavees.lausd.org/ — blocked: blocked: bot check page
+- https://andasolavees.lausd.org/ — blocked: blocked: bot check page
+- https://annandalees.lausd.org/ — blocked: blocked: bot check page
+- https://armintastes.lausd.org/ — blocked: blocked: bot check page
+- https://asge.lausd.org/ — blocked: blocked: bot check page
+- https://balboamagnet.lausd.org/ — blocked: blocked: bot check page
+- https://bandinistes.lausd.org/ — blocked: blocked: bot check page
+- https://boysleadershipacad.lausd.org/ — blocked: blocked: bot check page
+- https://braddockes.lausd.org/ — blocked: blocked: bot check page
+- https://brentwoodsm.lausd.org/ — blocked: blocked: bot check page
+- https://bridgestes.lausd.org/ — blocked: blocked: bot check page
+- https://brocktonavees.lausd.org/ — blocked: blocked: bot check page
+- https://brooklynes.lausd.org/ — blocked: blocked: bot check page
+- https://burtonstes.lausd.org/ — blocked: blocked: bot check page
+- https://bushnellwayes.lausd.org/ — blocked: blocked: bot check page
+- https://calahanstes.lausd.org/ — blocked: blocked: bot check page
+- https://calvertes.lausd.org/ — blocked: blocked: bot check page
+- https://canogaparkes.lausd.org/ — blocked: blocked: bot check page
+- https://cardenases.lausd.org/ — blocked: blocked: bot check page
+- https://carlossantanaes.lausd.org/ — blocked: blocked: bot check page
+- https://carsongorees.lausd.org/ — blocked: blocked: bot check page
+- https://carsonstes.lausd.org/ — blocked: blocked: bot check page
+- https://carthaycenteres.lausd.org/ — blocked: blocked: bot check page
+- https://castelarstes.lausd.org/ — blocked: blocked: bot check page
+- https://chandleres.lausd.org/ — blocked: blocked: bot check page
+- https://chapmanes.lausd.org/ — blocked: blocked: bot check page
+- https://charleshkimes.lausd.org/ — blocked: blocked: bot check page
+- https://charnockroades.lausd.org/ — blocked: blocked: bot check page
+- https://cheremoyaavees.lausd.org/ — blocked: blocked: bot check page
+- https://christopheres.lausd.org/ — blocked: blocked: bot check page
+- https://cloveravees.lausd.org/ — blocked: blocked: bot check page
+- https://cohassetstes.lausd.org/ — blocked: blocked: bot check page
+- https://denkeravees.lausd.org/ — blocked: blocked: bot check page
+- https://dyerstes.lausd.org/ — blocked: blocked: bot check page
+- https://eastmanavees.lausd.org/ — blocked: blocked: bot check page
+- https://elizabethlc.lausd.org/ — blocked: blocked: bot check page
+- https://elysianheightses.lausd.org/ — blocked: blocked: bot check page
+- https://erwines.lausd.org/ — blocked: blocked: bot check page
+- https://escalantees.lausd.org/ — blocked: blocked: bot check page
+- https://esperanzaes.lausd.org/ — blocked: blocked: bot check page
+- https://fairburnavees.lausd.org/ — blocked: blocked: bot check page
+- https://farmdalees.lausd.org/ — blocked: blocked: bot check page
+- https://fernangeleses.lausd.org/ — blocked: blocked: bot check page
+- https://fishburnavees.lausd.org/ — blocked: blocked: bot check page
+- https://florenceavees.lausd.org/ — blocked: blocked: bot check page
+- https://fordblvdes.lausd.org/ — blocked: blocked: bot check page
+- https://frankolmoes.lausd.org/ — blocked: blocked: bot check page
+- https://gardenaes.lausd.org/ — blocked: blocked: bot check page
+- https://gardengrovees.lausd.org/ — blocked: blocked: bot check page
+- https://glayses.lausd.org/ — blocked: blocked: bot check page
+- https://gledhillstes.lausd.org/ — blocked: blocked: bot check page
+- https://glenfelizblvdes.lausd.org/ — blocked: blocked: bot check page
+- https://glenwoodes.lausd.org/ — blocked: blocked: bot check page
+- https://grahames.lausd.org/ — blocked: blocked: bot check page
+- https://griffithmagms.lausd.org/ — blocked: blocked: bot check page
+- https://hancockparkes.lausd.org/ — blocked: blocked: bot check page
+- https://harborcityes.lausd.org/ — blocked: blocked: bot check page
+- https://harteprepms.lausd.org/ — blocked: blocked: bot check page
+- https://hartstes.lausd.org/ — blocked: blocked: bot check page
+- https://hazeltineavees.lausd.org/ — blocked: blocked: bot check page
+- https://henryms.lausd.org/ — blocked: blocked: bot check page
+- https://herrickavees.lausd.org/ — blocked: blocked: bot check page
+- https://hillcrestdrivees.lausd.org/ — blocked: blocked: bot check page
+- https://hilleryes.lausd.org/ — blocked: blocked: bot check page
+- https://hobartblvdes.lausd.org/ — blocked: blocked: bot check page
+- https://holmesavees.lausd.org/ — blocked: blocked: bot check page
+- https://hooperpc.lausd.org/ — blocked: blocked: bot check page
+- https://hooverstes.lausd.org/ — blocked: blocked: bot check page
+- https://hopestes.lausd.org/ — blocked: blocked: bot check page
+- https://hugheses.lausd.org/ — blocked: blocked: bot check page
+- https://humphreysavees.lausd.org/ — blocked: blocked: bot check page
+- https://huntingtones.lausd.org/ — blocked: blocked: bot check page
+- https://johnmackes.lausd.org/ — blocked: blocked: bot check page
+- https://kentwoodes.lausd.org/ — blocked: blocked: bot check page
+- https://kingsleyes.lausd.org/ — blocked: blocked: bot check page
+- https://kittridgestes.lausd.org/ — blocked: blocked: bot check page
+- https://korensteines.lausd.org/ — blocked: blocked: bot check page
+- https://lakepc.lausd.org/ — blocked: blocked: bot check page
+- https://lamottees.lausd.org/ — blocked: blocked: bot check page
+- https://lassenes.lausd.org/ — blocked: blocked: bot check page
+- https://lawsonacades.lausd.org/ — blocked: blocked: bot check page
+- https://lemaystes.lausd.org/ — blocked: blocked: bot check page
+- https://lexingtonavepc.lausd.org/ — blocked: blocked: bot check page
+- https://lillianstes.lausd.org/ — blocked: blocked: bot check page
+- https://lomavistaes.lausd.org/ — blocked: blocked: bot check page
+- https://lorenastes.lausd.org/ — blocked: blocked: bot check page
+- https://loretostes.lausd.org/ — blocked: blocked: bot check page
+- https://madisones.lausd.org/ — blocked: blocked: bot check page
+- https://magnoliaavees.lausd.org/ — blocked: blocked: bot check page
+- https://malabarstes.lausd.org/ — blocked: blocked: bot check page
+- https://mariannaavees.lausd.org/ — blocked: blocked: bot check page
+- https://mariposapc.lausd.org/ — blocked: blocked: bot check page
+- https://marltonschool.lausd.org/ — blocked: blocked: bot check page
+- https://marvines.lausd.org/ — blocked: blocked: bot check page
+- https://mayallacademy.lausd.org/ — blocked: blocked: bot check page
+- https://meylerstes.lausd.org/ — blocked: blocked: bot check page
+- https://middletonpc.lausd.org/ — blocked: blocked: bot check page
+- https://middletonstes.lausd.org/ — blocked: blocked: bot check page
+- https://milesavees.lausd.org/ — blocked: blocked: bot check page
+- https://miramontees.lausd.org/ — blocked: blocked: bot check page
+- https://mlkingjres.lausd.org/ — blocked: blocked: bot check page
+- https://montaraavees.lausd.org/ — blocked: blocked: bot check page
+- https://mooremstacad.lausd.org/ — blocked: blocked: bot check page
+- https://morningsidees.lausd.org/ — blocked: blocked: bot check page
+- https://mountainviewes.lausd.org/ — blocked: blocked: bot check page
+- https://muirms.lausd.org/ — blocked: blocked: bot check page
+- https://newcastlees.lausd.org/ — blocked: blocked: bot check page
+- https://normandieavees.lausd.org/ — blocked: blocked: bot check page
+- https://omelvenyes.lausd.org/ — blocked: blocked: bot check page
+- https://osceolastes.lausd.org/ — blocked: blocked: bot check page
+- https://overlandavees.lausd.org/ — blocked: blocked: bot check page
+- https://pacificblvdes.lausd.org/ — blocked: blocked: bot check page
+- https://palmsms.lausd.org/ — blocked: blocked: bot check page
+- https://panoramacityes.lausd.org/ — blocked: blocked: bot check page
+- https://parkavees.lausd.org/ — blocked: blocked: bot check page
+- https://pass.lausd.org/ — blocked: blocked: bot check page
+- https://pearyms.lausd.org/ — blocked: blocked: bot check page
+- https://pinewoodavees.lausd.org/ — blocked: blocked: bot check page
+- https://pointfermines.lausd.org/ — blocked: blocked: bot check page
+- https://presidentavees.lausd.org/ — blocked: blocked: bot check page
+- https://queenannees.lausd.org/ — blocked: blocked: bot check page
+- https://quincyjoneses.lausd.org/ — blocked: blocked: bot check page
+- https://ramonaes.lausd.org/ — blocked: blocked: bot check page
+- https://resedaes.lausd.org/ — blocked: blocked: bot check page
+- https://robertkennedyes.lausd.org/ — blocked: blocked: bot check page
+- https://rowanavees.lausd.org/ — blocked: blocked: bot check page
+- https://sallyridees.lausd.org/ — blocked: blocked: bot check page
+- https://sanfernandoes.lausd.org/ — blocked: blocked: bot check page
+- https://sanjosestes.lausd.org/ — blocked: blocked: bot check page
+- https://sanmigueles.lausd.org/ — blocked: blocked: bot check page
+- https://sanpedrostes.lausd.org/ — blocked: blocked: bot check page
+- https://sharpes.lausd.org/ — blocked: blocked: bot check page
+- https://sierraparkes.lausd.org/ — blocked: blocked: bot check page
+- https://sierravistaes.lausd.org/ — blocked: blocked: bot check page
+- https://sophiasalvinsped.lausd.org/ — blocked: blocked: bot check page
+- https://staggstes.lausd.org/ — blocked: blocked: bot check page
+- https://stanfordavees.lausd.org/ — blocked: blocked: bot check page
+- https://stonertavees.lausd.org/ — blocked: blocked: bot check page
+- https://sylmaracad.lausd.org/ — blocked: blocked: bot check page
+- https://sylmares.lausd.org/ — blocked: blocked: bot check page
+- https://tarzanaes.lausd.org/ — blocked: blocked: bot check page
+- https://tombradleymag.lausd.org/ — blocked: blocked: bot check page
+- https://towneavees.lausd.org/ — blocked: blocked: bot check page
+- https://tweedyes.lausd.org/ — blocked: blocked: bot check page
+- https://unionavees.lausd.org/ — blocked: blocked: bot check page
+- https://valeriostes.lausd.org/ — blocked: blocked: bot check page
+- https://venaavees.lausd.org/ — blocked: blocked: bot check page
+- https://victoriaavees.lausd.org/ — blocked: blocked: bot check page
+- https://vinedalecpa.lausd.org/ — blocked: blocked: bot check page
+- https://virginiardes.lausd.org/ — blocked: blocked: bot check page
+- https://vistadelvalleacad.lausd.org/ — blocked: blocked: bot check page
+- https://wadsworthavees.lausd.org/ — blocked: blocked: bot check page
+- https://walnutparkes.lausd.org/ — blocked: blocked: bot check page
+- https://walnutparkms.lausd.org/ — blocked: blocked: bot check page
+- https://washingtonpc.lausd.org/ — blocked: blocked: bot check page
+- https://weemeses.lausd.org/ — blocked: blocked: bot check page
+- https://westernavees.lausd.org/ — blocked: blocked: bot check page
+- https://westvernonavees.lausd.org/ — blocked: blocked: bot check page
+- https://whitepointes.lausd.org/ — blocked: blocked: bot check page
+- https://williameec.lausd.org/ — blocked: blocked: bot check page
+- https://willowes.lausd.org/ — blocked: blocked: bot check page
+- https://wilmingtonparkes.lausd.org/ — blocked: blocked: bot check page
+- https://wilshirecrestes.lausd.org/ — blocked: blocked: bot check page
+- https://wiltones.lausd.org/ — blocked: blocked: bot check page
+- https://woodcrestes.lausd.org/ — blocked: blocked: bot check page
+- https://woodlawnavees.lausd.org/ — blocked: blocked: bot check page
+- https://www.lausd.org/ — blocked: blocked: bot check page
+- https://yesacademy.lausd.org/ — blocked: blocked: bot check page
+- https://yorkdalees.lausd.org/ — blocked: blocked: bot check page
+- https://www.lbmsbears.com/ — blocked: blocked: bot check page
+- https://www.lbusd.org/page.cfm?p524 — robots: robots: robots.txt disallows
+- https://www.libertycharterschool.org/ — robots: robots: robots.txt disallows
+- https://www.libertyelementary.org/ — robots: robots: robots.txt disallows
+- https://www.livermoreschools.org/christensen — blocked: blocked: bot check page
+- https://www.livermoreschools.org/jackson — blocked: blocked: bot check page
+- https://www.livermoreschools.org/mendenhall — blocked: blocked: bot check page
+- https://www.loganlions.org/ — blocked: blocked: bot check page
+- https://www.lomitamagnet.org/ — blocked: blocked: bot check page
+- http://millview.maderausd.org/ — blocked: blocked: bot check page
+- http://msa2.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- http://msa3.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- http://msa4.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- http://msa5.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- http://msa7.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- https://msa8.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- https://www.msa6.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- https://www.msasa.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- https://www.msasa.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- https://www.msasd.magnoliapublicschools.org/ — robots: robots: robots.txt disallows
+- https://marktwainms.net/ — blocked: blocked: bot check page
+- https://mayberrystreetelementaryschool.org/ — blocked: blocked: bot check page
+- http://melvinmustangs.net/ — blocked: blocked: bot check page
+- https://tenaya.mercedcsd.org/ — blocked: blocked: bot check page
+- http://mlccharter.org/ — robots: robots: robots.txt disallows
+- https://www.mtgleasonms.org/ — blocked: blocked: bot check page
+- https://www.mulhollandms.org/ — blocked: blocked: bot check page
+- https://np3.natomasunified.org/np3-elementary-school — robots: robots: robots.txt disallows
+- https://np3.natomasunified.org/np3-middle-school — robots: robots: robots.txt disallows
+- https://newacademycanoga.com/ — blocked: blocked: bot check page
+- http://newnasa.org/ — blocked: blocked: bot check page
+- https://nightingalenighthawks.org/ — blocked: blocked: bot check page
+- http://nobelms.com/ — blocked: blocked: bot check page
+- https://www.nsd.us/ — robots: robots: robots.txt disallows
+- https://mcpherson.nvusd.org/ — blocked: blocked: bot check page
+- https://phillips.nvusd.org/ — blocked: blocked: bot check page
+- https://pueblovista.nvusd.org/ — blocked: blocked: bot check page
+- https://redwood.nvusd.org/ — blocked: blocked: bot check page
+- https://www.oakvalleyelem.org/ — robots: robots: robots.txt disallows
+- https://www.oakvalleyschool.org/ — robots: robots: robots.txt disallows
+- http://olivevistamiddleschool.org/ — blocked: blocked: bot check page
+- https://www.opencharter.org/ — robots: robots: robots.txt disallows
+- https://www.orangeusd.org/fletcher-elementary-school — robots: robots: robots.txt disallows
+- https://www.orangeusd.org/lampson-elementary-school-k-5 — robots: robots: robots.txt disallows
+- https://palmquist.oside.us/ — blocked: blocked: bot check page
+- https://senda.oside.us/ — blocked: blocked: bot check page
+- https://southo.oside.us/ — blocked: blocked: bot check page
+- https://www.ousd.org/bridgesatmelrose — blocked: blocked: bot check page
+- https://www.ousd.org/ccpa — blocked: blocked: bot check page
+- https://www.ousd.org/chabot — blocked: blocked: bot check page
+- http://palielementary.org/ — blocked: blocked: bot check page
+- https://www.paulreverems.com/ — blocked: blocked: bot check page
+- http://peninsulaunion.org/ — blocked: blocked: HTTP 403
+- http://piopicoms.org/ — blocked: blocked: bot check page
+- https://plummerpanthers.org/ — blocked: blocked: bot check page
+- https://www.porterms.com/ — blocked: blocked: bot check page
+- https://garfield.rcsdk8.net/ — blocked: blocked: bot check page
+- https://franklin.redlandsusd.net/ — blocked: blocked: bot check page
+- https://mentone.redlandsusd.net/ — blocked: blocked: bot check page
+- http://reedms.com/ — blocked: blocked: bot check page
+- http://richlandavenueschool.org/ — blocked: blocked: bot check page
+- https://www.rlstevensonpirates.org/ — blocked: blocked: bot check page
+- https://www.salcastroms.com/ — blocked: blocked: bot check page
+- http://callejon.santaclarausd.org/ — blocked: blocked: bot check page
+- http://saturnelementary.org/ — blocked: blocked: bot check page
+- http://ce-mpusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://dlamp-mpusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://lme-mpusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://luigi-gusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://me-mpusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://mve-mpusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://mves-mpusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://ote-mpusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://rvjesd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://sausd-k12-pt.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://sesd-sesd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://sh-srcs-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- http://ve-uusd-ca.schoolloop.com/ — blocked: blocked: HTTP 403
+- https://www.sendakelementary.org/ — blocked: blocked: bot check page
+- https://www.shastacoe.org/ — robots: robots: robots.txt disallows
+- https://shortavenueelementary.org/ — blocked: blocked: bot check page
+- https://www.arroyo.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.atherwood.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.berylwood.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.bigsprings.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.crestview.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.gardengrove.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.hms.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.hollowhills.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.katherine.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.knolls.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.madera.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.montevista.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.mountainview.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.parkview.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.santasusana.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.sinaloa.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.sycamore.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.township.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.vista.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.vvms.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.woodranch.simivalleyusd.org/ — blocked: blocked: HTTP 401
+- https://www.slvusd.org/charter — blocked: blocked: HTTP 403
+- http://bayside.smfcsd.net/ — blocked: blocked: bot check page
+- https://www.soarcharteracademy.org/ — robots: robots: robots.txt disallows
+- https://sohumusd.com/casterlin/ — blocked: blocked: HTTP 403
+- https://sohumusd.com/osprey/ — blocked: blocked: HTTP 403
+- https://sohumusd.com/redway/ — blocked: blocked: HTTP 403
+- https://sohumusd.com/whitethorn/ — blocked: blocked: HTTP 403
+- https://www.sotomayor.la/ — blocked: blocked: bot check page
+- http://southshoresmagnet.com/ — blocked: blocked: bot check page
+- https://www.stanleymoskelementary.org/ — blocked: blocked: bot check page
+- https://www.sunnybrae.us/ — robots: robots: robots.txt disallows
+- https://www.sunriseelementary.org/ — blocked: blocked: bot check page
+- http://sutterms.org/splash — blocked: blocked: bot check page
+- https://www.thenewbonnheim.com/ — robots: robots: robots.txt disallows
+- http://thescienceacademystemmagnet.org/ — blocked: blocked: bot check page
+- https://www.thirdstreetschool.com/ — blocked: blocked: bot check page
+- https://www.topangaelementary.org/ — blocked: blocked: bot check page
+- https://www.trcs.org/ — robots: robots: robots.txt disallows
+- https://www.trinitycentersd.org/ — robots: robots: robots.txt disallows
+- https://www.trinitycentersd.org/trinitycenterelemschool.html — robots: robots: robots.txt disallows
+- https://utahspanschool.net/ — blocked: blocked: bot check page
+- https://www.vannuysms.org/ — blocked: blocked: bot check page
+- https://www.virgilms.net/ — blocked: blocked: bot check page
+- http://vistamiddle.org/ — blocked: blocked: bot check page
+- http://toluca.weebly.com/ — blocked: blocked: bot check page
+- https://www.westminsterelementary.org/ — blocked: blocked: bot check page
+- https://www.willowcreeksd.org/ — blocked: blocked: bot check page
+- https://yokadragons.org/ — blocked: blocked: bot check page

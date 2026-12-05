@@ -1,0 +1,22 @@
+{
+  "cds": "30664646058929",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6d9154ca306dcd08",
+      "cds": "30664646058929",
+      "districtCds": "30664640000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/28fd1b09-17e2-4002-8195-3f9ce95f1c9c/26-27%20Middle%20School%20Student%20Handbook.pdf",
+      "title": "CUSD Middle School Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:38.442Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

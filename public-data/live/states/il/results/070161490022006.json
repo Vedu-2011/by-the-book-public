@@ -1,0 +1,22 @@
+{
+  "cds": "070161490022006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6c3f9d97fee2cc37",
+      "cds": null,
+      "districtCds": "07016149002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1760463484/schooldistrict149org/giico4gabujajkuobltt/SD149CodeofConductandParentHandbook25-26updateddocx.pdf",
+      "title": "SD149 Code of Conduct and Parent Handbook 25-26 updated.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:52:52.289Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

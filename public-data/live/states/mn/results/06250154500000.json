@@ -1,0 +1,50 @@
+{
+  "cds": "06250154500000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "03d09e7d6c57e2b5",
+      "cds": null,
+      "districtCds": "06250100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785867254/sppsorg/vrdpssni4jbui7uurcrb/English2026-27RightsResponsibilitiesHandbook.pdf",
+      "title": "English 2026-27 Rights & Responsibilities Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:36.344Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "571155d36f6eb6f1",
+      "cds": null,
+      "districtCds": "06250100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785868776/sppsorg/afab4d1jmkp4zrdqimm8/Spanish_SY26-27RightsResponsibilitiesHandbook.pdf",
+      "title": "Spanish: SY26-27 Rights & Responsibilities Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:37.633Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "3ad86cc4b3837727",
+      "cds": null,
+      "districtCds": "06250100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785868392/sppsorg/qydyjhzlbcydpz6b8tq6/Hmong2026-27RightsResponsibilitiesHandbook.pdf",
+      "title": "Hmong 2026-27 Rights & Responsibilities Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:41:36.403Z",
+      "kind": "pdf",
+      "pages": 84,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

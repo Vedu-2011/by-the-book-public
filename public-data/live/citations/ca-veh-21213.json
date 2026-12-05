@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-veh-21213",
+  "code": "veh",
+  "section": "21213",
+  "status": "in_force",
+  "changeDate": "2016-01-01",
+  "handbooks": [
+    {
+      "handbookId": "b521b23a29900098",
+      "familyId": "CA-school:37684520000000:37684526040653|vista academy vusd span edit",
+      "title": "Vista Academy VUSD-School Handbook    Eng and Span",
+      "schoolYear": null,
+      "schoolCds": [
+        "37684526040653"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c8ed5f734336abfc",
+      "familyId": "CA-school:37684520000000:37684520100933|general-handbook:hannalei edit",
+      "title": "Student Handbook Hannalei 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520100933"
+      ],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    }
+  ]
+}

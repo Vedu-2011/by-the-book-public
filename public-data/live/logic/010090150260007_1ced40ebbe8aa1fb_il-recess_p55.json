@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "findingId": "010090150260007:1ced40ebbe8aa1fb:il-recess:p55",
+  "findingIds": [
+    "010090150260007:1ced40ebbe8aa1fb:il-recess:p55",
+    "010090150262003:1ced40ebbe8aa1fb:il-recess:p55"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "1ced40ebbe8aa1fb",
+    "title": "26.27 Beardstown District Handbook",
+    "url": "https://www.beardstown.com/vimages/shared/vnews/stories/58bec9ffdaf48/26.27%20Beardstown%20District%20Handbook%20.pdf",
+    "fileHash": "8dfb24773c4d3be3aa9d052c6cf26e2f5fc351656e6d2d4e6a97eb7424fcdf54",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/1ced40ebbe8aa1fb.jsonl"
+  },
+  "page": 55,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "7c5f3dbf29da"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Teacher issued detention before/after school/during recess",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Detention is one of the disciplinary options in the district for student misbehavior.",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Detention is one of the disciplinary options in the district for student misbehavior.",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "lunch_recess_lost",
+      "words": "30 minute lunch detention",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Detention is one of the disciplinary options in the district for student misbehavior.",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Detention is one of the disciplinary options in the district for student misbehavior.",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Teacher issued detention before/after school/during recess",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "passages": [
+      {
+        "page": 55,
+        "start": 1595,
+        "end": 2495,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0003508,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Teacher issued detention before/after school/during recess"
+          ],
+          "force": [
+            "Detention is one of the disciplinary options in the district for student misbehavior."
+          ],
+          "reason": [
+            "Detention is one of the disciplinary options in the district for student misbehavior."
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "lunch_recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "30 minute lunch detention"
+          ],
+          "force": [
+            "Detention is one of the disciplinary options in the district for student misbehavior."
+          ],
+          "reason": [
+            "Detention is one of the disciplinary options in the district for student misbehavior."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "10004bee57f6012bcfab50d3dc64e6adf4debeb107fd3e849cc5369e6ce515e5",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:28:58.262Z"
+}

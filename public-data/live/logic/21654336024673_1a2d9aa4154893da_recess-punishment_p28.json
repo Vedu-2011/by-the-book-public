@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "findingId": "21654336024673:1a2d9aa4154893da:recess-punishment:p28",
+  "findingIds": [
+    "21654336024673:1a2d9aa4154893da:recess-punishment:p28"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "1a2d9aa4154893da",
+    "title": "Parent Handbook  2026-27 .docx",
+    "url": "https://resources.finalsite.net/images/v1787238422/rossbearsorg/x99dhavjormvgcksbkoa/ParentHandbook2026-27_rev1.pdf",
+    "fileHash": "5b8405f3438f3cb2cfbf41a9c316cacba07fd8193c58404283116d1f654ed20e",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/1a2d9aa4154893da.jsonl"
+  },
+  "page": 28,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "0e6d98a36ebc"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Removal from recess (time out) Reflection Sheet Referral to Principal",
+      "page": 28,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Play fighting Warning Removal from recess (time out) Reflection Sheet Referral to Principal",
+      "page": 28,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "Play fighting Warning Removal from recess (time out)",
+      "page": 28,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Removal from sport for duration of recess for the day",
+      "page": 28,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Unsportsmanlike conduct (including physical and verbal abuse) Removal from sport for duration of recess for the day",
+      "page": 28,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Unsportsmanlike conduct (including physical and verbal abuse)",
+      "page": 28,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Removal from recess (time out) Reflection Sheet Referral to Principal",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Removal from recess (time out) Reflection Sheet Referral to Principal"
+          ],
+          "force": [
+            "Play fighting Warning Removal from recess (time out) Reflection Sheet Referral to Principal"
+          ],
+          "reason": [
+            "Play fighting Warning Removal from recess (time out)"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Removal from sport for duration of recess for the day"
+          ],
+          "force": [
+            "Unsportsmanlike conduct (including physical and verbal abuse) Removal from sport for duration of recess for the day"
+          ],
+          "reason": [
+            "Unsportsmanlike conduct (including physical and verbal abuse)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "926a96802f7ecca892cfe08b0fc15de62afc9886fef15891d220c450fb7efda2",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:25.033Z"
+}

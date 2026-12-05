@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "findingId": "04614240118042:e4f7d14e181b3759:recess-punishment:p29",
+  "findingIds": [
+    "04614240118042:e4f7d14e181b3759:recess-punishment:p29"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "e4f7d14e181b3759",
+    "title": "Microsoft Word - 26-27  Student Handbook",
+    "url": "https://www.forestranchcharter.org/uploads/9/4/6/1/946103/26-27_frcs_student_handbook.pdf",
+    "fileHash": "d44b0a50a1984a3fff3f8568ae253ec9f27cfa778873bbe6f3a795f1ccfe38f8",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/e4f7d14e181b3759.jsonl"
+  },
+  "page": 29,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "ff29b8a59773"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "The student may be asked to participate in community service at recess",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "The student may be asked to participate in community service at recess",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Level 2 Infractions & Consequence Examples",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "The student may be asked to participate in community service at recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "passages": [
+      {
+        "page": 27,
+        "start": 981,
+        "end": 1881,
+        "why": "unless"
+      },
+      {
+        "page": 9,
+        "start": 0,
+        "end": 829,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0002389,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "The student may be asked to participate in community service at recess"
+          ],
+          "force": [
+            "The student may be asked to participate in community service at recess"
+          ],
+          "reason": [
+            "Level 2 Infractions & Consequence Examples"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "c17e404b18dd2bace4903f73c97b0b4b398cc9fa8158fb8db1d6fdd835b6f80a",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-12-01T08:35:01.855Z"
+}

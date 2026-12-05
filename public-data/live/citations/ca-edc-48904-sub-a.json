@@ -1,0 +1,81 @@
+{
+  "citationId": "ca-edc-48904-sub-a",
+  "code": "edc",
+  "section": "48904",
+  "status": "in_force",
+  "changeDate": "2013-01-01",
+  "handbooks": [
+    {
+      "handbookId": "528939ca23152264",
+      "familyId": "CA-district:04733790000000:|general-handbook:revised 20revised 20parent 20handbook 26 20",
+      "title": "Final Revised 11-12-2026 Parent Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6a7aa10929173875",
+      "familyId": "CA-district:56737590000000:+school:56737590000000:56737590119396+school:56737590000000:56737596055842|disciplinehandbookcover disciplinehandbookcover",
+      "title": "DisciplineHandbookCover-English.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56737590119396",
+        "56737596055842"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7cd5e1753ea9673e",
+      "familyId": "CA-district:39754990000000:|general-handbook:tracy charter tracycharterstudent",
+      "title": "2026-27 Tracy Charter School Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "adb4bec8c2bc5661",
+      "familyId": "CA-district:15636690000000:|annual notice to guardians annual notice to guardians",
+      "title": "2026-27 Annual Notice to Parents-Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "afc7e41eeec720f8",
+      "familyId": "CA-district:15634040000000:|microsoft word englishhandbook26 27",
+      "title": "Microsoft Word - Final English Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7805b936a44dbcf",
+      "familyId": "CA-district:15751680000000:+school:15751680000000:15751686009476|annual notice to guardians annual notice to guardians",
+      "title": "Annual Notice to Parents/Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "15751686009476"
+      ],
+      "pages": [
+        6,
+        16
+      ],
+      "quotes": []
+    }
+  ]
+}

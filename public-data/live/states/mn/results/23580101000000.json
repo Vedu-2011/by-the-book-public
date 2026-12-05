@@ -1,0 +1,22 @@
+{
+  "cds": "23580101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9f1a0d4d355e6492",
+      "cds": null,
+      "districtCds": "23580100000000",
+      "scope": "district",
+      "url": "https://tricounty.k12.mn.us/wp-content/uploads/2025/09/25-26_student_handbook.pdf",
+      "title": "25-26 Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:40:40.823Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

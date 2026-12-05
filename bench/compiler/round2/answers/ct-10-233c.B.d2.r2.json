@@ -1,0 +1,13 @@
+{
+  "name": "ct-10-233c.B.d2",
+  "round": 2,
+  "model": "claude-haiku-5-5",
+  "promptHash": "42e12e217d094a98",
+  "lawHash": "98321539dc099f2723272c273f2ec79613772a19066dc830fbb1bec5d97e891e",
+  "prompt": "7cf628765157503e6afeb9724a172f42581f5196d4c6b8ad9816a9a5e127e156",
+  "text": "",
+  "inputTokens": 3537,
+  "outputTokens": 8000,
+  "costUsd": 0.004353699999999999,
+  "at": "2026-11-29T20:46:06.303Z"
+}

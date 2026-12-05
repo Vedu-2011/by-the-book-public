@@ -1,0 +1,65 @@
+{
+  "cds": "21654336024673",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "21654336024673:1a2d9aa4154893da:recess-punishment:p28",
+      "cds": "21654336024673",
+      "docId": "1a2d9aa4154893da",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Removal from recess (time out) Reflection Sheet Referral to Principal Reflection sheet & parent notice",
+      "page": 28,
+      "sourceUrl": "https://resources.finalsite.net/images/v1787238422/rossbearsorg/x99dhavjormvgcksbkoa/ParentHandbook2026-27_rev1.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:02.826Z",
+      "lastSeen": "2026-11-29T09:00:02.826Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "1a2d9aa4154893da:recess-punishment:28:Removal from recess (time out) R"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "1a2d9aa4154893da",
+      "cds": null,
+      "districtCds": "21654330000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787238422/rossbearsorg/x99dhavjormvgcksbkoa/ParentHandbook2026-27_rev1.pdf",
+      "title": "Parent Handbook  2026-27 .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:49.764Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ca50f2bca1b274a5",
+      "cds": null,
+      "districtCds": "21654330000000",
+      "scope": "district",
+      "url": "https://www.rossbears.org/parent-handbook/district-residency",
+      "title": "Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T22:07:38.104Z",
+      "kind": "html",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "03470110800000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0f3ad2df619aa3c4",
+      "cds": null,
+      "districtCds": "03470100000000",
+      "scope": "district",
+      "url": "https://www.willmar.k12.mn.us/about-us/annual-notifications",
+      "title": "Annual Notifications - Willmar Public Schools - District 347",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:34.609Z",
+      "kind": "html",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

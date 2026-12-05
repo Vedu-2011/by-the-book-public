@@ -1,0 +1,50 @@
+{
+  "cds": "34674476034623",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c2312b8b15680888",
+      "cds": null,
+      "districtCds": "34674470000000",
+      "scope": "district",
+      "url": "https://www.sanjuan.edu/resources/family-handbook",
+      "title": "Family Handbook - San Juan Unified School District",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:18.302Z",
+      "kind": "html",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1dbc4102cd5d1a1c",
+      "cds": null,
+      "districtCds": "34674470000000",
+      "scope": "district",
+      "url": "https://www.sanjuan.edu/resources/before-after-school-programs/discovery-club/parentguardian-handbook",
+      "title": "Family Handbook and Program Regulations - San Juan Unified School District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:18.382Z",
+      "kind": "html",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "78b743123189bfad",
+      "cds": null,
+      "districtCds": "34674470000000",
+      "scope": "district",
+      "url": "https://www.sanjuan.edu/resources/before-after-school-programs/discovery-club/parentguardian-handbook-subsidized",
+      "title": "Subsidized - Family Handbook and Program Regulations - San Juan Unified School District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:18.387Z",
+      "kind": "html",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

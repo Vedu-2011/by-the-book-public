@@ -1,0 +1,50 @@
+{
+  "cds": "19646671996420",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "50040fb763d596dc",
+      "cds": null,
+      "districtCds": "19646670000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/579c858b-5f71-4ae9-b626-045a61688339/2026-2027%20LANCSD%20Handbook.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:41.731Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "106767cdfda4032c",
+      "cds": null,
+      "districtCds": "19646670000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/8db3810b-661b-48c6-853a-fdd28bc4d215/2026-2027%20Manual%20del%20Estudiante_LANCSD_Espa%C3%B1ol.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:41.862Z",
+      "kind": "pdf",
+      "pages": 109,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "bf7a5e84da4ba613",
+      "cds": "19646671996420",
+      "districtCds": "19646670000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/c2b45321-2e72-423a-94b8-88d3681aa17e/Final%20Student%20Handbook%202025-26.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:43.014Z",
+      "kind": "pdf",
+      "pages": 85,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

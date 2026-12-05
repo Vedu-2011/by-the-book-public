@@ -1,0 +1,36 @@
+{
+  "cds": "19648736114615",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f2222bf57f117b58",
+      "cds": null,
+      "districtCds": "19648730000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785866588/paramountk12caus/qxsymwe6zicwobylnziw/DLIHandbook.pdf",
+      "title": "DLIHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:22.074Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f2d9a7078eb60060",
+      "cds": null,
+      "districtCds": "19648730000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1791906817/paramountk12caus/vuppg6mileojkho5ypwz/TeacherInductionProgramHandbook2026.pdf",
+      "title": "TeacherInductionProgramHandbook2026.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:22.343Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

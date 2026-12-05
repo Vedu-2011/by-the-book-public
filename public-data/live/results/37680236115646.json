@@ -1,0 +1,51 @@
+{
+  "cds": "37680236115646",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37680236115646:e4a235e00764552e:recess-punishment:p20",
+      "cds": "37680236115646",
+      "docId": "e4a235e00764552e",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "DISCIPLINARY OPTIONS POSITIVE ACTIVITIES Campus Beautification Classroom Incentives Loss of Recess or Lunch Recess",
+      "page": 20,
+      "sourceUrl": "https://resources.finalsite.net/images/v1754349321/cvesdorg/ghqs75wiai5f3ymbzijn/CasillasFamilyHandbook2025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.208Z",
+      "lastSeen": "2026-11-29T09:00:14.208Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e4a235e00764552e:recess-punishment:20:DISCIPLINARY OPTIONS POSITIVE AC"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "e4a235e00764552e",
+      "cds": "37680236115646",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1754349321/cvesdorg/ghqs75wiai5f3ymbzijn/CasillasFamilyHandbook2025-26.pdf",
+      "title": "CasillasFamilyHandbook2025-26.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:56.024Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

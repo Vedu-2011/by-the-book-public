@@ -1,0 +1,132 @@
+{
+  "citationId": "ca-pen-626-6",
+  "code": "pen",
+  "section": "626.6",
+  "status": "in_force",
+  "changeDate": "2022-07-19",
+  "handbooks": [
+    {
+      "handbookId": "0e14123cd08dc666",
+      "familyId": "CA-school:37683380000000:37683380126730|general-handbook:kavod edit",
+      "title": "KAVOD FAMILY HANDBOOK",
+      "schoolYear": null,
+      "schoolCds": [
+        "37683380126730"
+      ],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "750a37840b535d77",
+      "familyId": "CA-school:19647330000000:19647330117846+school:19647330000000:19647336120489|general-handbook:microsoft word 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "title": "Microsoft Word - 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19647330117846",
+        "19647336120489"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ad124801e20c7208",
+      "familyId": "CA-school:33670900000000:33670900136721|general-handbook:del sol english spanish 20handbook 25 20del 20sol 20english spanish",
+      "title": "Parent-Student Handbook 2025-2026 Del Sol English_Spanish .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33670900136721"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b7103baeaf765ff9",
+      "familyId": "CA-district:33670900000000:+school:33670900000000:33670900136721+school:33670900000000:33670906032163+school:33670900000000:33670906032171+school:33670900000000:33670906032189+school:33670900000000:33670906032197+school:33670900000000:33670906032205+school:33670900000000:33670906032213+school:33670900000000:33670906032221+school:33670900000000:33670906032239+school:33670900000000:33670906032247+school:33670900000000:33670906104491+school:33670900000000:33670906105837+school:33670900000000:33670906106835+school:33670900000000:33670906106843+school:33670900000000:33670906111280+school:33670900000000:33670906113518|general-handbook:rle rle 20student 20parent 20handbook 25 26",
+      "title": "RLE Student Parent Handbook 2025/26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33670900136721",
+        "33670906032163",
+        "33670906032171",
+        "33670906032189",
+        "33670906032197",
+        "33670906032205",
+        "33670906032213",
+        "33670906032221",
+        "33670906032239",
+        "33670906032247",
+        "33670906104491",
+        "33670906105837",
+        "33670906106835",
+        "33670906106843",
+        "33670906111280",
+        "33670906113518"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6cf0091b4213f639",
+      "familyId": "CA-district:10622400000000:+school:10622400000000:10622400113142,10622400114587,10622406006704,10622406006712,10622406006720,10622406114805|general-handbook:kecsd kecsd parent student handbook",
+      "title": "KECSD Parent Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10622400113142",
+        "10622400114587",
+        "10622406006704",
+        "10622406006712",
+        "10622406006720",
+        "10622406114805"
+      ],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "972c9ed883980532",
+      "familyId": "CA-district:15633620000000:|pbvusd annual notice pbvusdannualnotice parent",
+      "title": "PBVUSD Annual Notice/Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c19b032ed932a08f",
+      "familyId": "CA-school:33670900000000:33670906105837|general-handbook:ih ih 20parent 20handbook",
+      "title": "IH parent.student handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33670906105837"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f42058c261a6a389",
+      "familyId": "CA-school:19101990000000:19101990140798|db2a16 fad2be3894bc4036b352d4a38424cf38",
+      "title": "Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990140798"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    }
+  ]
+}

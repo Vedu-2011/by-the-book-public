@@ -1,0 +1,36 @@
+{
+  "cds": "40160701000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "63480b1bcae80cbb",
+      "cds": "40160701000000",
+      "districtCds": "40160700000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1tKTks5Eo_n74G_bK_dqypKhh1ugq3ZThw-jX5OS6t5E/edit",
+      "title": "2025-26 WLS Parent Handbook General Information",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:42:13.502Z",
+      "kind": "gdoc",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ae54a2fa528456dc",
+      "cds": "40160701000000",
+      "districtCds": "40160700000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/19pKEL4D2836k-QV7ECU1UbmL4Jtrp3r_GYzX08YjtxI/edit",
+      "title": "2026-27 WLS Parent Handbook General Information",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:42:16.958Z",
+      "kind": "gdoc",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

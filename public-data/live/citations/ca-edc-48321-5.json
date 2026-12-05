@@ -1,0 +1,32 @@
+{
+  "citationId": "ca-edc-48321-5",
+  "code": "edc",
+  "section": "48321.5",
+  "status": "in_force",
+  "changeDate": "1995-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a50c62d3f4f3ce0f",
+      "familyId": "CA-district:21102150000000:|attendance review board sarbhandbook4",
+      "title": "School Attendance Review Board Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        52,
+        78
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d3294f43340dd91b",
+      "familyId": "CA-district:19646000000000:|general-handbook:annual notifications edit",
+      "title": "FINAL 2026-27 Annual Notifications and Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        94
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "citationId": "ca-edc-46210",
+  "code": "edc",
+  "section": "46210",
+  "status": "in_force",
+  "changeDate": "2024-06-29",
+  "handbooks": [
+    {
+      "handbookId": "745b82edb1685c20",
+      "familyId": "CA-school:19647330000000:19647330100743+school:19647330000000:19647336112536|general-handbook",
+      "title": "26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100743",
+        "19647336112536"
+      ],
+      "pages": [
+        29
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "cee4b615a18b0b80",
+      "familyId": "CA-school:19101990000000:19101990128025+school:19101990000000:19101990139170|general-handbook:lashon as lashon as",
+      "title": "Lashon Parent Student Handbook 2026-2027 as of 6-10-2026.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101990128025",
+        "19101990139170"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e09745ce258354af",
+      "familyId": "CA-school:19647330000000:19647330100743+school:19647330000000:19647336112536|general-handbook",
+      "title": "26-27 Parent Student Handbook Draft.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100743",
+        "19647336112536"
+      ],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    }
+  ]
+}

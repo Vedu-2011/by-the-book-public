@@ -1,0 +1,36 @@
+{
+  "cds": "310453040262007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "81855a42f2ef5dfa",
+      "cds": "310453040262007",
+      "districtCds": "31045304026",
+      "scope": "school",
+      "url": "https://www.geneva304.org/Downloads/Geneva%20Elementary%20Handbook%2026-272.pdf?v=0",
+      "title": "2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:48.650Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9af9d6be690c47b3",
+      "cds": "310453040262007",
+      "districtCds": "31045304026",
+      "scope": "school",
+      "url": "https://www.geneva304.org/Downloads/Geneva%20Middle%20School%20Handbook%2026-272.pdf",
+      "title": "Middle School Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:49.478Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

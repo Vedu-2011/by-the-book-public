@@ -1,0 +1,22 @@
+{
+  "cds": "37683380117325",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0383cd44e2851d2f",
+      "cds": "37683380117325",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://mtmsteam.org/wp-content/uploads/2025/08/Student_Family-Handbook-25-26-.pdf",
+      "title": "Student/Family Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:42.291Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,80 @@
+{
+  "citationId": "ca-edc-48201",
+  "code": "edc",
+  "section": "48201",
+  "status": "in_force",
+  "changeDate": "2001-01-01",
+  "handbooks": [
+    {
+      "handbookId": "c6305ce253af6808",
+      "familyId": "CA-district:36677770000000:|general-handbook:final 24 25 handbook 24",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        77
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "91cacbdea6adb643",
+      "familyId": "CA-district:33670900000000:+school:33670900000000:33670906032163+school:33670900000000:33670906032171+school:33670900000000:33670906032189+school:33670900000000:33670906032205+school:33670900000000:33670906032213+school:33670900000000:33670906032221+school:33670900000000:33670906032239+school:33670900000000:33670906032247+school:33670900000000:33670906106835+school:33670900000000:33670906106843+school:33670900000000:33670906111280+school:33670900000000:33670906113518|hb 20hb 20en 20",
+      "title": "Parent HB En 25-26 .docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33670906032163",
+        "33670906032171",
+        "33670906032189",
+        "33670906032205",
+        "33670906032213",
+        "33670906032221",
+        "33670906032239",
+        "33670906032247",
+        "33670906106835",
+        "33670906106843",
+        "33670906111280",
+        "33670906113518"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "156ba6e0c4ab1753",
+      "familyId": "CA-school:34674390000000:34674390106898|general-handbook:26 27 20handbook 20engv2",
+      "title": "2026-27 student and parent handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34674390106898"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a2a52a42286d5ae3",
+      "familyId": "CA-district:54719440000000:|general-handbook",
+      "title": "Parent Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        106
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e89adab653453916",
+      "familyId": "CA-district:40104050000000:|antp antp",
+      "title": "2026-27 ANTP-English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        54,
+        57
+      ],
+      "quotes": []
+    }
+  ]
+}

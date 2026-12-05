@@ -1,0 +1,36 @@
+{
+  "cds": "310451010222003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3e8f182ad92afb74",
+      "cds": "310451010222003",
+      "districtCds": "31045101022",
+      "scope": "school",
+      "url": "https://ags.bps101.net/wp-content/uploads/sites/3/2015/09/2015-16-Elementary-Handbook-Final-3.pdf",
+      "title": "MISSION STATEMENT",
+      "schoolYear": "2015-16",
+      "fetchedAt": "2026-11-26T22:48:52.836Z",
+      "kind": "pdf",
+      "pages": 50,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7ae08c2ff8c9b5cb",
+      "cds": "310451010222003",
+      "districtCds": "31045101022",
+      "scope": "school",
+      "url": "https://ags.bps101.net/wp-content/uploads/sites/3/2015/11/2015-16-RMS-Handbook-revised-2015_11_4-Final-4-1.pdf",
+      "title": "Rotolo Middle School Student Handbook",
+      "schoolYear": "2015-16",
+      "fetchedAt": "2026-11-26T22:48:53.026Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

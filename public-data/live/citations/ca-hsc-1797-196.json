@@ -1,0 +1,230 @@
+{
+  "citationId": "ca-hsc-1797-196",
+  "code": "hsc",
+  "section": "1797.196",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "777ac734085ddfaf",
+      "familyId": "CA-district:39103970000000:|general-handbook:dca opens in new window tab 25 26student",
+      "title": "DCA Student Handbook - English (opens in new window/tab)",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8d05d3a0a44df2b8",
+      "familyId": "CA-district:16638910000000:+school:16638910000000:16638916010334|general-handbook:08 agendafinal cjusdparent",
+      "title": "082025_AgendaFINAL.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "16638916010334"
+      ],
+      "pages": [
+        67
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c82d2c5fb3e50b2c",
+      "familyId": "CA-school:50755640000000:50755640107979|general-handbook:notification finalparent",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "50755640107979"
+      ],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c87a0a80907514f7",
+      "familyId": "CA-school:19647330000000:19647330120030|scholar scholar",
+      "title": "2025-26 Parent-Scholar Handbook (English)",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "19647330120030"
+      ],
+      "pages": [
+        66
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "18ba349816b2772a",
+      "familyId": "CA-school:19647330000000:19647330128009|roberts scholar template vfinal roberts scholar template vfinal",
+      "title": "Roberts- 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330128009"
+      ],
+      "pages": [
+        71
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "45e5d34773fc043f",
+      "familyId": "CA-district:50755640000000:+school:50755640000000:50755640107979+school:50755640000000:50755646052880+school:50755640000000:50755646052898|general-handbook:notification english",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50755640107979",
+        "50755646052880",
+        "50755646052898"
+      ],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4d27e8256ab0e292",
+      "familyId": "CA-school:19647330000000:19647330111518|skirball scholar template vfinal skirball scholar template vfinal",
+      "title": "Skirball 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330111518"
+      ],
+      "pages": [
+        61
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4f4101732452bb1a",
+      "familyId": "CA-school:19647330000000:19647330128033|acrma scholar template vfinal acrma scholar template vfinal",
+      "title": "ACRMA-8-2026-27-Parent-Scholar-Handbook-Template-vFinal .pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330128033"
+      ],
+      "pages": [
+        72
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "669bee6f68a1fd2e",
+      "familyId": "CA-school:19647330000000:19647330132084|mit scholar template vfinal mit scholar template vfinal",
+      "title": "MIT 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330132084"
+      ],
+      "pages": [
+        74
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "745b82edb1685c20",
+      "familyId": "CA-school:19647330000000:19647330100743+school:19647330000000:19647336112536|general-handbook",
+      "title": "26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100743",
+        "19647336112536"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "79fc8b009ab363a7",
+      "familyId": "CA-school:19647330000000:19647330128058|acrma 12 scholar template vfinal acrma 27 scholar template vfinal",
+      "title": "ACRMA 12 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330128058"
+      ],
+      "pages": [
+        71
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "87307fd7c262db87",
+      "familyId": "CA-school:34752830000000:34752830108860|general-handbook:wchs 27 wchs",
+      "title": "DRAFT WCHS Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752830108860"
+      ],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "953a429abf711d60",
+      "familyId": "CA-school:34752830000000:34752830108860|general-handbook:wcs 27 wcs",
+      "title": "DRAFT WCS K-8 Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752830108860"
+      ],
+      "pages": [
+        48
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "977058b91f2ae44a",
+      "familyId": "CA-school:19647330000000:19647330111641|ouchi scholar template vfinal ouchi scholar template vfinal",
+      "title": "Ouchi 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330111641"
+      ],
+      "pages": [
+        71
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a30af3d60215a249",
+      "familyId": "CA-school:19647330000000:19647330111641|oms scholar template vfinal oms scholar template vfinal",
+      "title": "OMS 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330111641"
+      ],
+      "pages": [
+        71
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e09745ce258354af",
+      "familyId": "CA-school:19647330000000:19647330100743+school:19647330000000:19647336112536|general-handbook",
+      "title": "26-27 Parent Student Handbook Draft.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100743",
+        "19647336112536"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f840c82ce98467e2",
+      "familyId": "CA-district:39685440000000:|2026-2027handbookenglish.pdf",
+      "title": "2026-2027HandbookENGLISH.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        108
+      ],
+      "quotes": []
+    }
+  ]
+}

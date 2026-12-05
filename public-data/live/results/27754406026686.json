@@ -1,0 +1,22 @@
+{
+  "cds": "27754406026686",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "223d2651274fbac1",
+      "cds": null,
+      "districtCds": "27754400000000",
+      "scope": "district",
+      "url": "https://s3.amazonaws.com/scschoolfiles/4014/certificated-evaluation-handbook_master.pdf",
+      "title": "Introduction and Background",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:41.768Z",
+      "kind": "pdf",
+      "pages": 84,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

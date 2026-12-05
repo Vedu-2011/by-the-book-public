@@ -1,0 +1,22 @@
+{
+  "cds": "37683386106173",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "758c94a1adf180b8",
+      "cds": "37683386106173",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://bethune.sandiegounified.org/UserFiles/Servers/Server_27823930/File/UCP%20Annual%20Notice%2025-26%20ENG.SPAN.TAG.VIET.CHI%2008.23.2025.pdf",
+      "title": "UCP Annual Notice 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:13.023Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

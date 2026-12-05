@@ -1,0 +1,175 @@
+{
+  "cds": "480723230262002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "480723230262002:add2af50b9f265a6:il-recess:p4",
+      "cds": "480723230262002",
+      "docId": "add2af50b9f265a6",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Disciplinary Measures 37 Corporal Punishment 38 Lunch/Recess/After School Detention 38 In-School Suspension 38",
+      "page": 4,
+      "sourceUrl": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2026-2027%20Student%20Handbook%20Elementary%20-%20FINAL%20.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.458Z",
+      "lastSeen": "2026-11-29T09:00:35.458Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "add2af50b9f265a6:il-recess:4:Disciplinary Measures 37 Corpora"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "480723230262002:add2af50b9f265a6:il-recess:p38",
+      "cds": "480723230262002",
+      "docId": "add2af50b9f265a6",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Recess detentions are given by the teacher or the Administration for unsafe behavior and are served during the recess period in locations arranged by the teacher or the Administration.",
+      "page": 38,
+      "sourceUrl": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2026-2027%20Student%20Handbook%20Elementary%20-%20FINAL%20.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.483Z",
+      "lastSeen": "2026-11-29T09:00:35.491Z",
+      "status": "open",
+      "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "add2af50b9f265a6:il-recess:38:Recess detentions are given by t"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "480723230262002:be7f3071c559a4a2:il-recess:p4",
+      "cds": "480723230262002",
+      "docId": "be7f3071c559a4a2",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Disciplinary Measures 36 Corporal Punishment 37 Lunch/Recess/After School Detention 37 In-School Suspension 37",
+      "page": 4,
+      "sourceUrl": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2025-2026%20Student%20Handbook%20Elementary%20.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.511Z",
+      "lastSeen": "2026-11-29T09:00:35.511Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "be7f3071c559a4a2:il-recess:4:Disciplinary Measures 36 Corpora"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "480723230262002:be7f3071c559a4a2:il-recess:p37",
+      "cds": "480723230262002",
+      "docId": "be7f3071c559a4a2",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Corporal punishment is illegal and will not be used. Corporal punishment means a discipline method in which a person deliberately inflicts pain upon a student in response to the student’s unacceptable behavior or inappropriate language, with an aim to halt the offense, prevent its recurrence, or set an example for others. Lunch/Recess/After School Detention",
+      "page": 37,
+      "sourceUrl": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2025-2026%20Student%20Handbook%20Elementary%20.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.527Z",
+      "lastSeen": "2026-11-29T09:00:35.540Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Recess detentions are given by the teacher or the Administration for unsafe behavior and are served during the recess period in locations arranged by the teacher or the Administration.",
+          "level": "possible",
+          "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe."
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "be7f3071c559a4a2:il-recess:37:Corporal punishment is illegal a",
+        "be7f3071c559a4a2:il-recess:37:Recess detentions are given by t"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "08a6f477fa989847",
+      "cds": null,
+      "districtCds": "48072323026",
+      "scope": "district",
+      "url": "https://www.dunlapcusd.net/UserFiles/Servers/Server_2676762/File/Departments/Technology/CHROMEBOOKHANDBOOK%20%20(7.10.2026).pdf",
+      "title": "CHROMEBOOKHANDBOOK  (7.10.2026)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:50:21.053Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "add2af50b9f265a6",
+      "cds": "480723230262002",
+      "districtCds": "48072323026",
+      "scope": "school",
+      "url": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2026-2027%20Student%20Handbook%20Elementary%20-%20FINAL%20.pdf",
+      "title": "2026-2027 Student Handbook Elementary - FINAL",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:27.762Z",
+      "kind": "pdf",
+      "pages": 49,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "be7f3071c559a4a2",
+      "cds": "480723230262002",
+      "districtCds": "48072323026",
+      "scope": "school",
+      "url": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2025-2026%20Student%20Handbook%20Elementary%20.pdf",
+      "title": "2025-2026 Student Handbook Elementary",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:50:28.265Z",
+      "kind": "pdf",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

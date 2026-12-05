@@ -1,0 +1,46 @@
+{
+  "findingId": "01611436090294:8c69e02bafec65d5:recess-punishment:p67",
+  "cds": "01611436090294",
+  "ruleId": "recess-punishment",
+  "sourceUrl": "http://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+  "quote": "a maximum of 20 minutes of restriction per day should be adhered to in all uses. 8. Recess restriction for students with exceptional needs must be implemented consistent with the educational goals and accommodations in their IEP, 504 plan, or individualized Positive Behavior Intervention",
+  "quoteKey": "a maximum of 20 minutes of restriction per day should be adhered to in all uses 8 recess restriction for students with exceptional needs must be implemented consistent with the educational goals and accommodations in their iep 504 plan or individualized positive behavior intervention",
+  "publishedFindingIds": [
+    "01611436090294:8c69e02bafec65d5:recess-punishment:p67"
+  ],
+  "lawStart": "2024-07-01",
+  "generatedAt": "2026-11-26T19:21:19.433Z",
+  "copies": [
+    {
+      "date": "2025-09-25",
+      "timestamp": "20250925181108",
+      "quotePresent": true,
+      "archiveUrl": "https://web.archive.org/web/20250925181108/https://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+      "note": null
+    },
+    {
+      "date": "2025-12-17",
+      "timestamp": "20251217001525",
+      "quotePresent": "unreadable",
+      "archiveUrl": "https://web.archive.org/web/20251217001525/https://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+      "note": "Invalid Root reference. (5242880 bytes saved; the Archive's copy may be cut off)"
+    }
+  ],
+  "summary": {
+    "copies": 2,
+    "readable": 1,
+    "beforeLaw": {
+      "readable": 0,
+      "withQuote": 0
+    },
+    "afterLaw": {
+      "readable": 1,
+      "withQuote": 1
+    },
+    "firstWithQuote": "2025-09-25",
+    "lastWithQuote": "2025-09-25",
+    "daysAfterLawStillThere": 451,
+    "story": "too-few"
+  },
+  "source": "Internet Archive Wayback Machine (web.archive.org)"
+}

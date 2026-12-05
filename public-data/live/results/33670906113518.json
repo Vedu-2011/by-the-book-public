@@ -1,0 +1,22 @@
+{
+  "cds": "33670906113518",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "91cacbdea6adb643",
+      "cds": null,
+      "districtCds": "33670900000000",
+      "scope": "district",
+      "url": "https://jurupausd.org/schools/PeraltaElementary/Documents/Parent%20HB%20En%2025-26%20.docx.pdf",
+      "title": "Parent HB En 25-26 .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:17.839Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

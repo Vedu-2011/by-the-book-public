@@ -1,0 +1,36 @@
+{
+  "cds": "56099070C042001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "94c08fd81328c864",
+      "cds": "56099070C042001",
+      "districtCds": "56099070C04",
+      "scope": "school",
+      "url": "http://www.laraway70c.org/application/files/9817/3168/0165/English_Laraway_Student_Handbook_2024-2025.pdf",
+      "title": "DISCIPLINE",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:51:57.997Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b816de160a635563",
+      "cds": "56099070C042001",
+      "districtCds": "56099070C04",
+      "scope": "school",
+      "url": "http://www.laraway70c.org/application/files/5017/3168/0196/Spanish_Laraway_Student_Handbook_2024-2025.pdf",
+      "title": "Spanish Laraway Student Handbook 2022-2023",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:51:56.776Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

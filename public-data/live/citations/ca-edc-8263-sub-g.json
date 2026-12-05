@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-8263-sub-g",
+  "code": "edc",
+  "section": "8263",
+  "status": "in_force",
+  "changeDate": "2023-01-01",
+  "handbooks": [
+    {
+      "handbookId": "cec3fd264467c801",
+      "familyId": "CA-district:19648810000000:+school:19648810000000:19648816021752|general-handbook:spanish parent handbook rev 51921 spanish parent handbook rev 51921",
+      "title": "Spanish_PARENT_HANDBOOK_Rev_51921.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "19648816021752"
+      ],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f0b8c25dc63bc83f",
+      "familyId": "CA-school:37683380000000:37683383730959|general-handbook:assdstudent handbook 062526 assdstudent handbook 062526",
+      "title": "2026-27ASSDStudentParentHandbook_062526.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683383730959"
+      ],
+      "pages": [
+        172
+      ],
+      "quotes": []
+    }
+  ]
+}

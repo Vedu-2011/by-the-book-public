@@ -1,0 +1,119 @@
+{
+  "cds": "52716546053672",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "52716546053672:34fe2a02ef00f770:recess-punishment:p11",
+      "cds": "52716546053672",
+      "docId": "34fe2a02ef00f770",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "consequences can include but are not limited to verbal warnings, chats with staff or administration, campus clean up during recess and/or lunch, writing “Raider Rethinks” or “incident reports” in the office, after or before school time outs, working in the cafeteria, repairing what they damaged, recess detention, or other",
+      "page": 11,
+      "sourceUrl": "https://docs.google.com/document/d/1YOyezvPikd_0BCG7gFNwrFnceJ-5OXlmVa-Q22PBhuw/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:26.041Z",
+      "lastSeen": "2026-11-29T09:00:26.043Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "34fe2a02ef00f770:recess-punishment:11:These consequences can include b",
+        "34fe2a02ef00f770:recess-punishment:11:consequences can include but are"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "52716546053672:34fe2a02ef00f770:recess-punishment:p12",
+      "cds": "52716546053672",
+      "docId": "34fe2a02ef00f770",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students will usually receive three recess detentions per pink slip. The most common recess detention is",
+      "page": 12,
+      "sourceUrl": "https://docs.google.com/document/d/1YOyezvPikd_0BCG7gFNwrFnceJ-5OXlmVa-Q22PBhuw/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:26.045Z",
+      "lastSeen": "2026-11-29T09:00:26.047Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Principal or designee reviews, assigns consequence - Normally 3 recess duty detentions.",
+          "level": "possible",
+          "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "34fe2a02ef00f770:recess-punishment:12:Principal or designee reviews, a",
+        "34fe2a02ef00f770:recess-punishment:12:Students will usually receive th"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "52716546053672:34fe2a02ef00f770:recess-punishment:p14",
+      "cds": "52716546053672",
+      "docId": "34fe2a02ef00f770",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "1st major: Loss of Pool party, counseling, parent call, recess and/or restorative consequences",
+      "page": 14,
+      "sourceUrl": "https://docs.google.com/document/d/1YOyezvPikd_0BCG7gFNwrFnceJ-5OXlmVa-Q22PBhuw/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:26.050Z",
+      "lastSeen": "2026-11-29T09:00:26.050Z",
+      "status": "open",
+      "note": "This consequence sits in the handbook's grade 8 discipline policy. At a school with grades above 6, Education Code § 49056(c)(2)(B) covers only kindergarten to grade 6 recess; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "34fe2a02ef00f770:recess-punishment:14:1st major: Loss of Pool party, c"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "34fe2a02ef00f770",
+      "cds": null,
+      "districtCds": "52716540000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1YOyezvPikd_0BCG7gFNwrFnceJ-5OXlmVa-Q22PBhuw/edit",
+      "title": "\"The Greenbook\" 26/27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:23.893Z",
+      "kind": "gdoc",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

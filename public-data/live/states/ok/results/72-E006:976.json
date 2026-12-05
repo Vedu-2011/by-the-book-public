@@ -1,0 +1,36 @@
+{
+  "cds": "72-E006:976",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "de36e4fc0ef2d00d",
+      "cds": null,
+      "districtCds": "72-E006",
+      "scope": "district",
+      "url": "https://cdn.prod.website-files.com/6835e27a885fc7cbe09af552/68c0aa857cb56049f3f92c7b_Tulsa%20Legacy%20-%2025-26%20Scholar%20%26%20Family%20Handbook.pdf",
+      "title": "SY24-25 Scholar & Family Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:06:04.416Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1b65fa291bef060a",
+      "cds": null,
+      "districtCds": "72-E006",
+      "scope": "district",
+      "url": "https://cdn.prod.website-files.com/6835e27a885fc7cbe09af552/6a6277d31c43b8c80575f970_2627_TLCS_Scholar_and_Family_Handbook_6.25.26.pdf",
+      "title": "Download Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:06:04.704Z",
+      "kind": "pdf",
+      "pages": 70,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

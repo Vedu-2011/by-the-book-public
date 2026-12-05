@@ -1,0 +1,22 @@
+{
+  "cds": "340491090022006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ff4f58f06472f536",
+      "cds": null,
+      "districtCds": "34049109002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1794506933/dps109org/q0xn5yrx56pvpoxpnzbr/DPS109StudentandParent_GuardianHandbook.pdf",
+      "title": "DPS109 Student and Parent/Guardian Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:20.191Z",
+      "kind": "pdf",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

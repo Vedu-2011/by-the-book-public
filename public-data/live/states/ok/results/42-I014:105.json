@@ -1,0 +1,22 @@
+{
+  "cds": "42-I014:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3d1962a1efb19eb6",
+      "cds": null,
+      "districtCds": "42-I014",
+      "scope": "district",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/1064/CPS/6052607/2026_COYLE_STUDENT_HANDBOOK_FOR_GRADES_8-12.pdf",
+      "title": "17. Coyle 8_HS Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:38.575Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

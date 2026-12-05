@@ -1,0 +1,22 @@
+{
+  "cds": "37681970136408",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f02778c1a2723024",
+      "cds": "37681970136408",
+      "districtCds": "37681970000000",
+      "scope": "school",
+      "url": "https://sparrowschool.org/s/2026-27-Student-Parent-Handbook.pdf",
+      "title": "2026-27 Student Parent Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:46.119Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "21680101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "53623d9f80015469",
+      "cds": null,
+      "districtCds": "21680100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787242570/nrhegk12mnus/c6wvs02gxtphuwb89g8e/HSStudentHandbook2026-2027.pdf",
+      "title": "HS Student Handbook  2026-2027 Draft.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:46.110Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6063dd041730183a",
+      "cds": null,
+      "districtCds": "21680100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1753210919/nrhegk12mnus/kdsxxvo71nedfn25gzjr/NRHEGElementaryStudentHandbook2025-2026.pdf",
+      "title": "NRHEG Elementary Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:46.245Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "673ef20eb455628b",
+      "cds": null,
+      "districtCds": "21680100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1755702292/nrhegk12mnus/aokj4yyovr8elxbecacc/HSStudentHandbook2025-2026.pdf",
+      "title": "HS Student Handbook  2025-2026 Draft.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:46.331Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "190221810042007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "87c9e005054284bf",
+      "cds": null,
+      "districtCds": "19022181004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1pUBjRbc40ddgJ0xkrPcBCjxIjp8IwYnAnPJndHimZkw/edit",
+      "title": "FINAL FY27 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:42.741Z",
+      "kind": "gdoc",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "68170d5e53d84b68",
+      "cds": null,
+      "districtCds": "19022181004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1754588666/d181/gvtfvpycaowlx7befk7y/FINALFY26StudentHandbook.pdf",
+      "title": "FINAL FY26 Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:44.909Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

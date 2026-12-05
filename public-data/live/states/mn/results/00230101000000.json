@@ -1,0 +1,50 @@
+{
+  "cds": "00230101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e0cd7811667e8dae",
+      "cds": null,
+      "districtCds": "00230100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/17n2e16xXS9kE81fTgtlFfgQ1F_400UnCUsggmzmp7Gk/edit",
+      "title": "Baseball Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:47.016Z",
+      "kind": "gdoc",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c4bdaced7b0eff34",
+      "cds": null,
+      "districtCds": "00230100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1brUJpng4VO-x7BYDjWwnkUr0FSpRoLiwEJFrhB8jso4/edit",
+      "title": "Hornet SB Handbook 2026",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:47.599Z",
+      "kind": "gdoc",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "14e98eb7271ba641",
+      "cds": null,
+      "districtCds": "00230100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1cq4S7QMAd8xF1sxMHI1kM9sKHKMMTCDbjRMdS-gm608/edit",
+      "title": "2021 - 2022  Boys Basketball Handbook",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-28T01:40:48.140Z",
+      "kind": "gdoc",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

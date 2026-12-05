@@ -1,0 +1,22 @@
+{
+  "cds": "37103710138099",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "57bb405834ef1b08",
+      "cds": "37103710138099",
+      "districtCds": "37103710000000",
+      "scope": "school",
+      "url": "https://www.baypointacademy.org/s/Student-Parent-Handbook-Approved-June-2026.pdf",
+      "title": "Student Parent Handbook Approved June 2026",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:57.294Z",
+      "kind": "pdf",
+      "pages": 85,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "32-I035:130",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3d5aa9f160fd106c",
+      "cds": null,
+      "districtCds": "32-I035",
+      "scope": "district",
+      "url": "https://www.holdenville.k12.ok.us/HANDBOOKS/TMS_Student_Handbook.pdf",
+      "title": "Microsoft Word - TMS 2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:44.472Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0a70221ccfbfe59a",
+      "cds": null,
+      "districtCds": "32-I035",
+      "scope": "district",
+      "url": "https://www.holdenville.k12.ok.us/HANDBOOKS/BAND/MS_Band_Hndbk.pdf",
+      "title": "ThomasMSHandbook",
+      "schoolYear": "2012-13",
+      "fetchedAt": "2026-11-28T05:05:44.766Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2ec8ae9bcd105fa8",
+      "cds": null,
+      "districtCds": "32-I035",
+      "scope": "district",
+      "url": "https://www.holdenville.k12.ok.us/HANDBOOKS/ER_Student_Handbook.pdf",
+      "title": "ACFrOgBW1tK8ZUzmxEewp2Pre_D5YQe9JyZ6XAr...FxsCTQNWqAIcZVQmebc6SRNhdRHB3ieQ==.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:44.181Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

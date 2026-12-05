@@ -1,0 +1,36 @@
+{
+  "cds": "19649646022495",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "796af8295c0bdeaa",
+      "cds": null,
+      "districtCds": "19649640000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1E_apY3mHXMAabBEu9VJyDFMBcxcbSvp8I4QhTEed8xw/edit",
+      "title": "Carver Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:46.567Z",
+      "kind": "gdoc",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "95494355f72bdf8f",
+      "cds": null,
+      "districtCds": "19649640000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1d-RVa6tOINWL21dsRaKv_boAL-995dymC9bctHNYwB0/edit",
+      "title": "The Fox Guide",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:25:41.158Z",
+      "kind": "gdoc",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

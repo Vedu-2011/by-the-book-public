@@ -1,0 +1,27 @@
+{
+  "id": "ca:bb9d63128afb4822:recess-punishment:p21:09de815292",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "bb9d63128afb4822",
+  "sourceUrl": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+  "page": 21,
+  "quote": "The following consequences will be enforced for students who choose not to follow classroom or playground rules: Counseling services provided by school counselor Loss of morning recess/detention, lunch recess and campus beautification for 1 day",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "24657556025530:bb9d63128afb4822:recess-punishment:p21"
+  ],
+  "cds": [
+    "24657556025530"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

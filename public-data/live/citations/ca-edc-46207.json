@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-46207",
+  "code": "edc",
+  "section": "46207",
+  "status": "in_force",
+  "changeDate": "2013-07-01",
+  "handbooks": [
+    {
+      "handbookId": "983caf4f385fbc88",
+      "familyId": "CA-school:42691120000000:42691120111773|general-handbook:tutorial fp charter student family handbook",
+      "title": "Student–Family Handbook & tutorial",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "42691120111773"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    }
+  ]
+}

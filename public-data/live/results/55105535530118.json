@@ -1,0 +1,36 @@
+{
+  "cds": "55105535530118",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b00f14f31b7986e7",
+      "cds": null,
+      "districtCds": "55105530000000",
+      "scope": "district",
+      "url": "https://www.tcsos.us/wp-content/uploads/TCBOE-Expulsion-Appeal-Handbook.pdf",
+      "title": "TCBOE Expulsion Appeal Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:04.727Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "efdc8e65ea3d785c",
+      "cds": null,
+      "districtCds": "55105530000000",
+      "scope": "district",
+      "url": "https://www.tcsos.us/wp-content/uploads/TCBOE-Expulsion-Appeal-Handbook-10172023.pdf",
+      "title": "",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:04.300Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

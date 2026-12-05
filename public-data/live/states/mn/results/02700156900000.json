@@ -1,0 +1,22 @@
+{
+  "cds": "02700156900000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "72d8e7e97d454928",
+      "cds": "02700156900000",
+      "districtCds": "02700100000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1pbiN5Um9f1O2SNf-WUQNPOoYtRNvwyONW9SqQVLJQKo/edit",
+      "title": "Gatewood Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:46.449Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

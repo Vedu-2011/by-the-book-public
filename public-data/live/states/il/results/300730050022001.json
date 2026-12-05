@@ -1,0 +1,58 @@
+{
+  "cds": "300730050022001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "300730050022001:bd31b92e9ec33bd2:il-recess:p36",
+      "cds": "300730050022001",
+      "docId": "bd31b92e9ec33bd2",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Verbal warning, parent contact, and loss of privileges such as recess or",
+      "page": 36,
+      "sourceUrl": "https://img1.wsimg.com/blobby/go/e5f3fdf5-779f-4502-86ee-dd8625617d78/downloads/e2f7c187-9e2b-48e5-a37a-5225896e2700/2026-2027%20Tamaroa%20Student%20Handbook.pdf?ver=1795125721110",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:41.418Z",
+      "lastSeen": "2026-11-29T09:00:41.420Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Third Offense: Loss of privileges, recess, etc.",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "bd31b92e9ec33bd2:il-recess:36:Third Offense: Loss of privilege",
+        "bd31b92e9ec33bd2:il-recess:36:Verbal warning, parent contact, "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "bd31b92e9ec33bd2",
+      "cds": null,
+      "districtCds": "30073005002",
+      "scope": "district",
+      "url": "https://img1.wsimg.com/blobby/go/e5f3fdf5-779f-4502-86ee-dd8625617d78/downloads/e2f7c187-9e2b-48e5-a37a-5225896e2700/2026-2027%20Tamaroa%20Student%20Handbook.pdf?ver=1795125721110",
+      "title": "2026-2027 Tamaroa Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:22.234Z",
+      "kind": "pdf",
+      "pages": 55,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

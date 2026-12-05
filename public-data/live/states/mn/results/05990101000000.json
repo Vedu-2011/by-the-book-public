@@ -1,0 +1,22 @@
+{
+  "cds": "05990101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bf559e7d3b4561da",
+      "cds": null,
+      "districtCds": "05990100000000",
+      "scope": "district",
+      "url": "https://www.fertilebeltrami.k12.mn.us/documents/elementaryhandbook.pdf",
+      "title": "Rules and Regulations for Elementary School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:41.498Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

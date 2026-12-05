@@ -1,0 +1,36 @@
+{
+  "cds": "57-C007:105",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "89859faa99837b86",
+      "cds": null,
+      "districtCds": "57-C007",
+      "scope": "district",
+      "url": "https://www.bowringps.k12.ok.us/pages/uploaded_files/student%20handbook%2026-27.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:33.345Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "84247a49d2dc2520",
+      "cds": null,
+      "districtCds": "57-C007",
+      "scope": "district",
+      "url": "https://www.bowringps.k12.ok.us/vimages/shared/vnews/stories/6a451b05173bd/EFBCA-R1.pdf",
+      "title": "Resources - Policies - Code of Conduct for Internet Use",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:34.709Z",
+      "kind": "pdf",
+      "pages": 2,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

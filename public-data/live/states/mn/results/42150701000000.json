@@ -1,0 +1,22 @@
+{
+  "cds": "42150701000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c854a6ed187e776f",
+      "cds": "42150701000000",
+      "districtCds": "42150700000000",
+      "scope": "school",
+      "url": "https://www.sejongacademy.org/s/Sejong-Student-and-Family-Handbook-2024-2025-Revised-August-2024.pdf",
+      "title": "Sejong Student and Family Handbook 2024-2025 - Revised August 2024",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-28T01:41:29.055Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

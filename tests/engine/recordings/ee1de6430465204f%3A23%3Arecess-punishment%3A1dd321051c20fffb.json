@@ -1,0 +1,10 @@
+{
+  "reading": {
+    "verdict": "conflict",
+    "quote": "additional consequences may include assignment of detention, loss of recess to redo work, loss of privileges, impact on citizenship grade",
+    "isPunishment": true,
+    "gradesNamed": "citizenship",
+    "safetyExceptionOnly": false,
+    "why": "The passage lists loss of recess to redo work as a consequence for work or behavior, not limited to an immediate physical-safety threat, and names citizenship grade impact."
+  }
+}

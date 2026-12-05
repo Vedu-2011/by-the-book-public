@@ -1,0 +1,50 @@
+{
+  "cds": "440632000262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "89ad5adf454b1bbe",
+      "cds": null,
+      "districtCds": "44063200026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1746134224/woodstockschoolsorg/d15orbyh4hhywpuo8aks/D200_Code_of_Conduct_Revised_Bd_Approved_042225.pdf",
+      "title": "D200_Code_of_Conduct_Revised_Bd_Approved_042225.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:53:56.772Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7f70c21f83071bf7",
+      "cds": null,
+      "districtCds": "44063200026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1793642659/woodstockschoolsorg/yfwejgiikmdgawixgzgt/D200_2627_ParentStudent_Handbook-English.pdf",
+      "title": "D200_2627_ParentStudent_Handbook-English.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:56.862Z",
+      "kind": "pdf",
+      "pages": 68,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fddf7463f43fa12c",
+      "cds": null,
+      "districtCds": "44063200026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1793642682/woodstockschoolsorg/qevbocbnqagwqhyiwzpq/D200_2627_ParentStudent_Handbook_SPANISH.pdf",
+      "title": "D200_2627_ParentStudent_Handbook_SPANISH.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:57.027Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

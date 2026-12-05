@@ -1,0 +1,13 @@
+{
+  "name": "ri-16-22-4-2.A.d1",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "934b7c8b0ed6f34a",
+  "lawHash": "ad101999aad9ea3c37181295a9c64408b96369dde389b256940435a39778b601",
+  "prompt": "84322167e77e99433adca255179a825102d240b3a8193d343b9d3f16cbb1c6b7",
+  "text": "{\"title\":\"Free-play recess: no withholding for punitive reasons\",\"lawCite\":\"§ 16-22-4.2\",\"topic\":\"withholding free-play recess from elementary pupils as punishment\",\"covered\":{\"grades\":[0,6],\"years\":[1900,2099],\"words\":[\"All children attending public schools, or any other schools managed or controlled by the state, that have elementary grades kindergarten through six (6)\"]},\"forbids\":[{\"id\":\"a\",\"action\":\"recess_lost\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"unless\":[],\"words\":\"Teachers shall make a good-faith effort to not withhold recess for punitive reasons.\"}],\"meanings\":[{\"id\":\"punitive\",\"question\":\"Was recess withheld for a punitive reason?\",\"words\":\"not withhold recess for punitive reasons\"}],\"notEncoded\":[{\"words\":\"shall receive in those schools at least twenty (20) consecutive minutes of supervised, safe, and unstructured free-play recess each day\",\"why\":\"This is a duty to provide recess, not a ban on a consequence or an exception to one, so the schema does not encode it.\"},{\"words\":\"Free-play recess may be considered instructional time for those schools that would be required to extend the current school day in order to meet this requirement.\",\"why\":\"This is a permission about how recess time counts, not a ban, exception, or duty on a pupil consequence.\"},{\"words\":\"Free-play recess is in addition to the requirements set forth in § 16-22-4.\",\"why\":\"This is a cross-reference about another section's requirements, not a ban or exception within this law.\"}],\"newWords\":[]}",
+  "inputTokens": 2052,
+  "outputTokens": 2148,
+  "costUsd": 0.0012792,
+  "at": "2026-11-29T20:34:19.546Z"
+}

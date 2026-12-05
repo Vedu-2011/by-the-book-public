@@ -1,0 +1,51 @@
+{
+  "cds": "07617546003958",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07617546003958:25ff566791f8d48d:recess-punishment:p20",
+      "cds": "07617546003958",
+      "docId": "25ff566791f8d48d",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Homework/Off-Task Verbal reminder; parent contact; Sit on bench or wall at recess to complete work",
+      "page": 20,
+      "sourceUrl": "https://resources.finalsite.net/images/v1755026186/mdusdorg/wfscmpkwgsfpxnxaknba/2025-2026_Ayers_Parent_Student_Handbook_.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.435Z",
+      "lastSeen": "2026-11-29T09:00:00.435Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "25ff566791f8d48d:recess-punishment:20:Homework/Off-Task Verbal reminde"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "25ff566791f8d48d",
+      "cds": "07617546003958",
+      "districtCds": "07617540000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1755026186/mdusdorg/wfscmpkwgsfpxnxaknba/2025-2026_Ayers_Parent_Student_Handbook_.pdf",
+      "title": "2025-2026 Ayers Parent Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:36:05.203Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

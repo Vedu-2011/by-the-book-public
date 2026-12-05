@@ -1,0 +1,36 @@
+{
+  "cds": "54105460135459",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2925b4296b17994f",
+      "cds": "54105460135459",
+      "districtCds": "54105460000000",
+      "scope": "school",
+      "url": "https://www.blueoakacademy.org/_files/ugd/80044a_13c3368d2b50409581f208cb1f7ac207.pdf",
+      "title": "FAMILY HANDBOOK",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:08.619Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "82edd2d97d1bc40f",
+      "cds": "54105460135459",
+      "districtCds": "54105460000000",
+      "scope": "school",
+      "url": "https://www.blueoakacademy.org/_files/ugd/80044a_a5859460367b4cc487caa07b8b738fab.pdf",
+      "title": "FAMILY HANDBOOK",
+      "schoolYear": "2018-19",
+      "fetchedAt": "2026-11-26T03:13:08.805Z",
+      "kind": "pdf",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

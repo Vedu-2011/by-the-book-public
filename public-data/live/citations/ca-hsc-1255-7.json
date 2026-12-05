@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-hsc-1255-7",
+  "code": "hsc",
+  "section": "1255.7",
+  "status": "in_force",
+  "changeDate": "2022-01-01",
+  "handbooks": [
+    {
+      "handbookId": "f9579d1ff4426f13",
+      "familyId": "CA-district:39685850000000:+school:39685850000000:39685856117675|general-handbook:microsoft word final clean lodiusdparent handbook eng",
+      "title": "Microsoft Word - Parent Handbook 2025-26 Final_Clean",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "39685856117675"
+      ],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    }
+  ]
+}

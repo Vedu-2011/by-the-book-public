@@ -1,0 +1,59 @@
+{
+  "citationId": "ca-edc-51101-sub-a4",
+  "code": "edc",
+  "section": "51101",
+  "status": "in_force",
+  "changeDate": "2026-09-27",
+  "handbooks": [
+    {
+      "handbookId": "708bb1431d70b841",
+      "familyId": "CA-school:57726780000000:57726786056279|verification discussion 20handbook",
+      "title": "VERIFICATION OF HANDBOOK DISCUSSION",
+      "schoolYear": "2019-20",
+      "schoolCds": [
+        "57726786056279"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "750bad7d22d357af",
+      "familyId": "CA-school:57726780000000:57726786056303|general-handbook:willett 20handbookfinal",
+      "title": "Willett Student Handbook",
+      "schoolYear": "2019-20",
+      "schoolCds": [
+        "57726786056303"
+      ],
+      "pages": [
+        7
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b712ff473a493c53",
+      "familyId": "CA-school:57726780000000:57726786056303|copy copy copy willett willett 20family 20handbook 25 26",
+      "title": "Copy of Copy of Copy of Willett Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "57726786056303"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c2ef4ed254c48622",
+      "familyId": "CA-district:31668030000000:|districthandbook6526 districthandbook6526",
+      "title": "2026-2027DistrictHandbook6526.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    }
+  ]
+}

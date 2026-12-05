@@ -1,0 +1,53 @@
+{
+  "citationId": "ca-edc-48912-5",
+  "code": "edc",
+  "section": "48912.5",
+  "status": "in_force",
+  "changeDate": "1983-07-28",
+  "handbooks": [
+    {
+      "handbookId": "795814354cb2cb7a",
+      "familyId": "CA-district:07617880000000:|general-handbook:20handbook 20english 20v",
+      "title": "Student Handbook 26-27 ENGLISH- V 10-26.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        126
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a2a52a42286d5ae3",
+      "familyId": "CA-district:54719440000000:|general-handbook",
+      "title": "Parent Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        84
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b273a67797ac724b",
+      "familyId": "CA-district:07617880000000:|code conduct dm 26 27 edit",
+      "title": "Code of Conduct.DM.26.27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f840c82ce98467e2",
+      "familyId": "CA-district:39685440000000:|2026-2027handbookenglish.pdf",
+      "title": "2026-2027HandbookENGLISH.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        34
+      ],
+      "quotes": []
+    }
+  ]
+}

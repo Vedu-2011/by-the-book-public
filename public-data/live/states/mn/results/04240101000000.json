@@ -1,0 +1,50 @@
+{
+  "cds": "04240101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "86f2b5ef09ff50dd",
+      "cds": null,
+      "districtCds": "04240100000000",
+      "scope": "district",
+      "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/743/2026/09/17195600/2026-2027-LP-Student-Handbook.pdf",
+      "title": "Copy of 2026-2027 LP Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:18.135Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0f59700cbca06509",
+      "cds": null,
+      "districtCds": "04240100000000",
+      "scope": "district",
+      "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/743/2025/09/02212326/2025-2026-LP-Student-Handbook-updated-8_8_25.pdf",
+      "title": "2025-2026 LP Student Handbook - updated 8/8/25",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:40:18.537Z",
+      "kind": "pdf",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "717bdc1669e36002",
+      "cds": null,
+      "districtCds": "04240100000000",
+      "scope": "district",
+      "url": "https://www.lp.k12.mn.us/parent-handbook/",
+      "title": "Parent Handbook | Lester Prairie Schools",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:19.334Z",
+      "kind": "html",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

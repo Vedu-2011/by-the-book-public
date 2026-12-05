@@ -1,0 +1,36 @@
+{
+  "cds": "310453020262008",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dc63561d83d09867",
+      "cds": null,
+      "districtCds": "31045302026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785951852/kanelandorg/n7hj98pxh2mt781fdraq/Kaneland302StudentHandbook.pdf",
+      "title": "Kaneland 302 Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:44.026Z",
+      "kind": "pdf",
+      "pages": 101,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "08a51b91169c718c",
+      "cds": null,
+      "districtCds": "31045302026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786463337/kanelandorg/cg53pok7p3wbcjwejlvl/EarlyChildhoodParentHandbook.pdf",
+      "title": "EarlyChildhoodParentHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:51:44.265Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

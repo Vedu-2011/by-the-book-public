@@ -1,0 +1,22 @@
+{
+  "cds": "07190101700000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "38325146e3e9ac4a",
+      "cds": null,
+      "districtCds": "07190100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1771872222/priorlake/q8mizabm94fokqdbffsg/SchoolboardHandbook.pdf",
+      "title": "SB HANDBOOK 2026",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:24.979Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

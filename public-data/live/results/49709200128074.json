@@ -1,0 +1,50 @@
+{
+  "cds": "49709200128074",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "02fb0ae4b5ffd337",
+      "cds": null,
+      "districtCds": "49709200000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1684145892/srcschoolsorg/qx997imgp7yroq7yarxi/SRCSCOMPLAINTPROCEDURESHANDBOOKINTRO.pdf",
+      "title": "SRCSCOMPLAINTPROCEDURESHANDBOOKINTRO.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:37:09.458Z",
+      "kind": "pdf",
+      "pages": 92,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c59e50dc5f946760",
+      "cds": null,
+      "districtCds": "49709200000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1793044025/srcschoolsorg/nxhpub7dyxyqjnhkv1n0/2026-2027HandbookEnglish.pdf",
+      "title": "2026-2027 Handbook English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:14.011Z",
+      "kind": "pdf",
+      "pages": 156,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "96d72a2ca03b243d",
+      "cds": null,
+      "districtCds": "49709200000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1793044062/srcschoolsorg/h8nl6ev5jvzgmohcju6c/2026-2027HandbookSpanish.pdf",
+      "title": "2026-2027 Handbook Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:14.548Z",
+      "kind": "pdf",
+      "pages": 176,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-47641-sub-b",
+  "code": "edc",
+  "section": "47641",
+  "status": "in_force",
+  "changeDate": "1999-07-07",
+  "handbooks": [
+    {
+      "handbookId": "0f4287d0f3ddc533",
+      "familyId": "CA-school:36678760000000:36678760137935|general-handbook:parent student 08 19 26 parent student 08 19 26",
+      "title": "2026-27 Parent_Student Handbook (08.19.26).docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "36678760137935"
+      ],
+      "pages": [
+        86
+      ],
+      "quotes": []
+    }
+  ]
+}

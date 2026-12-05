@@ -1,0 +1,36 @@
+{
+  "cds": "19648810113464",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dbb511938fad113f",
+      "cds": "19648810113464",
+      "districtCds": "19648810000000",
+      "scope": "school",
+      "url": "https://www.aveson.org/s/513-AGLA-Student-and-Family-Handbook-2023-2024.pdf",
+      "title": "AGLA Student and Family Handbook 2023-2024",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:12:52.869Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a3eaadfbf1322129",
+      "cds": "19648810113464",
+      "districtCds": "19648810000000",
+      "scope": "school",
+      "url": "https://www.aveson.org/s/ASL-Student-and-Family-Handbook-2024-2025.pdf",
+      "title": "ASL Student and Family Handbook 2024-2025",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:12:52.877Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

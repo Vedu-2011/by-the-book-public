@@ -1,0 +1,36 @@
+{
+  "cds": "440630150042002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5414639d8fb4ef5f",
+      "cds": null,
+      "districtCds": "44063015004",
+      "scope": "district",
+      "url": "https://www.isbe.net/Documents/Dyslexia-Handbook.pdf",
+      "title": "The Illinois Dyslexia Handbook 2026",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:41.318Z",
+      "kind": "pdf",
+      "pages": 184,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8357d44c0e7e1024",
+      "cds": null,
+      "districtCds": "44063015004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1773935686/d15org/mzylipyhlxxspjqudum6/KindergartenGuidebook-Spanish-2026.pdf",
+      "title": "KindergartenGuidebook-Spanish-2026.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:41.888Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37680236069090",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7f47a24d29ba7b3e",
+      "cds": "37680236069090",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1746797996/cvesdorg/rdb00ye1qr2yzfvxzkly/juarezlincolnfamilyhandbook-2025.pdf",
+      "title": "juarezlincolnfamilyhandbook-2025.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:14:57.513Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "33670906032197",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "64fdc52e4b6b8e27",
+      "cds": "33670906032197",
+      "districtCds": "33670900000000",
+      "scope": "school",
+      "url": "https://jurupausd.org/schools/PacificAvenueAcademyofMusic/Documents/PAAM%20Parent%20Handbook%2025-26%20English.pdf",
+      "title": "PAAM Parent Handbook 25-26 English",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:20.368Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

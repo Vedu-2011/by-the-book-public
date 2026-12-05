@@ -1,0 +1,50 @@
+{
+  "cds": "72-G004:974",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "25e087380e7cdac1",
+      "cds": null,
+      "districtCds": "72-G004",
+      "scope": "district",
+      "url": "https://sankofaschooltulsa.com/wp-content/uploads/2023/07/smscpa-parent-studemt-handbook-2024.pdf",
+      "title": "DEBORAH BROWN COMMUNITY SCHOOL",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-28T05:05:56.983Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9bb046f28d793f12",
+      "cds": null,
+      "districtCds": "72-G004",
+      "scope": "district",
+      "url": "https://sankofaschooltulsa.com/wp-content/uploads/2024/10/sankofa-2025-student-parent-handbook.pdf",
+      "title": "DEBORAH BROWN COMMUNITY SCHOOL",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-28T05:05:57.476Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "db05a9d1de9efc06",
+      "cds": null,
+      "districtCds": "72-G004",
+      "scope": "district",
+      "url": "https://sankofaschooltulsa.com/wp-content/uploads/2022/08/sms-handbook-22-23-1.pdf",
+      "title": "DEBORAH BROWN COMMUNITY SCHOOL",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-28T05:05:58.394Z",
+      "kind": "pdf",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

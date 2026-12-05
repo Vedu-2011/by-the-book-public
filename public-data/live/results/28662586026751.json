@@ -1,0 +1,36 @@
+{
+  "cds": "28662586026751",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "469dc98918b8663f",
+      "cds": null,
+      "districtCds": "28662580000000",
+      "scope": "district",
+      "url": "https://wsos-cdn.s3.us-west-2.amazonaws.com/uploads/sites/171/Student-Handlbook-Spanish.pdf",
+      "title": "Student Handbook – Spanish",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:45.212Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "779ce55ca106dc9e",
+      "cds": null,
+      "districtCds": "28662580000000",
+      "scope": "district",
+      "url": "https://wsos-cdn.s3.us-west-2.amazonaws.com/uploads/sites/171/Student-HB-hmesd.pdf",
+      "title": "Student Handbook – English",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:46.627Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

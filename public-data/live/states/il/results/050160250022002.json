@@ -1,0 +1,50 @@
+{
+  "cds": "050160250022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4b13a9b02f5adb69",
+      "cds": null,
+      "districtCds": "05016025002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1LcTWwT1miXbTnfziZvawnOqpvbJLCmOMuMJ2I7E5AS4/edit",
+      "title": "ESP Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:54.208Z",
+      "kind": "gdoc",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "391688dc6e21f19b",
+      "cds": null,
+      "districtCds": "05016025002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1RFy395Pb_Y4ZXjOEO5Ebjmrenee8jaDfuVvInAeHnC8/edit",
+      "title": "SBG Parent Handbook (Elementary)",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:54.317Z",
+      "kind": "gdoc",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b6b57af576b10e25",
+      "cds": null,
+      "districtCds": "05016025002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1vCicwA-pv-R5GWjy8-0xlPc1jMs4yIh_E2-LuwYdDsU/edit",
+      "title": "TCARN Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:54.355Z",
+      "kind": "gdoc",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "07616556109730",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "80e7388d06e57440",
+      "cds": null,
+      "districtCds": "07616550000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1-X_ZQTqjUDxPjEBB-FPxMrU2gZZ5JoqjfYgjMij3EXo/edit",
+      "title": "26-27 Ron Nunn Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:12.023Z",
+      "kind": "gdoc",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

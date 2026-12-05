@@ -1,0 +1,22 @@
+{
+  "cds": "390550610252009",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "75aef79d43fe8516",
+      "cds": null,
+      "districtCds": "39055061025",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1769618510/dhyrwjdhdiiazxtckb9z/adminandadminsupporthandbook1425.pdf",
+      "title": "Admin and Admin Support Handbook2 CLEAN VERSION 10.14.25.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:20.475Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "190220680022004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1010c9b55a1025ab",
+      "cds": null,
+      "districtCds": "19022068002",
+      "scope": "district",
+      "url": "https://www.woodridge68.org/parents/family-student-handbook",
+      "title": "Family & student handbook - Woodridge School District 68",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:56.737Z",
+      "kind": "html",
+      "pages": 78,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

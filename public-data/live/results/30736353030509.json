@@ -1,0 +1,36 @@
+{
+  "cds": "30736353030509",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "454b960f147e3235",
+      "cds": null,
+      "districtCds": "30736350000000",
+      "scope": "district",
+      "url": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Child_Care_Serivces/Documents/2026-2027/parent-handbook-english.pdf",
+      "title": "CURRENT TLC PARENT HANDBOOK- Internal",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:53.334Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4b8ef44a72d254b4",
+      "cds": null,
+      "districtCds": "30736350000000",
+      "scope": "district",
+      "url": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Child_Care_Serivces/Documents/2026-2027/parent-handbook-spanish.pdf",
+      "title": "CURRENT TLC PARENT HANDBOOK-Interal SPANISH",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:53.393Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

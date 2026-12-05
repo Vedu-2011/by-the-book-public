@@ -1,0 +1,36 @@
+{
+  "cds": "57726785730098",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "95fc22f6125fd598",
+      "cds": "57726785730098",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1PB-tfxIh2MmVNsNrEX0GFtK1V4PsJ-9hYKwVRn4SuQc/edit",
+      "title": "26-27 DSIS Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:06.622Z",
+      "kind": "gdoc",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1f84e8f542f886d7",
+      "cds": "57726785730098",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1-SalEugEZ42GujwEB3Ghn9Ci_gEuEIUUTUKKrxcEHcQ/edit",
+      "title": "24-25 DSIS Student Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:15:07.004Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "30667466030928",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "411ceb54a73cea2f",
+      "cds": null,
+      "districtCds": "30667460000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790788700/wsdk8us/a07no7qioavcikdh1tf3/ESPFamilyHandbook2026_2027-SPANISH.pdf",
+      "title": "***Revised version of ESP Family Handbook 2026_2027 - SPANISH",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:44.364Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "2d3edd5838076a23",
+      "cds": null,
+      "districtCds": "30667460000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1794613297/wsdk8us/honud7n6xo2h0wanpaat/ESPFamilyHandbook2026_2027-ENGLISHR2.pdf",
+      "title": "ESP Family Handbook 2026_2027 - ENGLISH (R2)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:44.641Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0a91430e91a8d0e5",
+      "cds": null,
+      "districtCds": "30667460000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790788727/wsdk8us/sj4oswfhaqlvoqkd7j4g/ESPFamilyHandbook2026_2027-VIETNAMESE.pdf",
+      "title": "ESP Family Handbook 2026_2027 - VIETNAMESE",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:44.498Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

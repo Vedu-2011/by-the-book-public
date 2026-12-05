@@ -1,0 +1,86 @@
+{
+  "citationId": "ca-edc-35330-sub-b",
+  "code": "edc",
+  "section": "35330",
+  "status": "in_force",
+  "changeDate": "2019-01-01",
+  "handbooks": [
+    {
+      "handbookId": "0fd7bd0313b44a7f",
+      "familyId": "CA-school:07616480000000:07616480137430+school:07617540000000:07617540134072+school:43104390000000:43104390113704+school:43104390000000:43104390119024+school:43104390000000:43104390120642+school:43104390000000:43104390123281+school:43104390000000:43104390125781+school:43104390000000:43104390125799+school:43104390000000:43104390131110+school:43104390000000:43104390133496+school:43694500000000:43694500123299+school:43694500000000:43694500128108|general-handbook:rsed ca sy",
+      "title": "Family Handbook (English)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "07616480137430",
+        "07617540134072",
+        "43104390113704",
+        "43104390119024",
+        "43104390120642",
+        "43104390123281",
+        "43104390125781",
+        "43104390125799",
+        "43104390131110",
+        "43104390133496",
+        "43694500123299",
+        "43694500128108"
+      ],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20550638cfdb3b2d",
+      "familyId": "CA-school:37680230000000:37680236037980|mueller board policies mcs board policy manual 08 13",
+      "title": "Mueller Board Policies",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680236037980"
+      ],
+      "pages": [
+        189
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8964c39913858380",
+      "familyId": "CA-school:37680230000000:37680236111322|general-handbook:dcsfamily dcsfamily",
+      "title": "DCSFamilyHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680236111322"
+      ],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8af0958a602b6909",
+      "familyId": "CA-school:19101990000000:19101996116883+school:19648810000000:19648810136945|general-handbook:odyssey charter schools mam edits clean 4931 0887 2886 ocs ps hanbook gb approved 62326",
+      "title": "2026-2027 Odyssey Charter Schools Parent Student Handbook (MAM edits) CLEAN (4931-0887-2886.v3).docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19101996116883",
+        "19648810136945"
+      ],
+      "pages": [
+        79
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d19eb6c84334bc77",
+      "familyId": "CA-school:30666210000000:30666216116586|general-handbook",
+      "title": "Parent-StudentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30666216116586"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 2,
+  "id": "pupil-fees",
+  "title": "Public school classes and activities must be free",
+  "status": "draft",
+  "jurisdiction": "CA",
+  "kind": "conflict",
+  "law": {
+    "cite": "California Education Code §§ 49010–49011",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49011.&lawCode=EDC",
+    "textFile": "engine/laws/edc-49011.md",
+    "fetchedAt": "2026-11-26"
+  },
+  "appliesFrom": "2013-14",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "12",
+    "charters": true
+  },
+  "find": {
+    "must": [
+      "fee"
+    ],
+    "near": [
+      "fee is",
+      "fee of",
+      "fees of",
+      "fee will",
+      "fees will",
+      "fee for",
+      "fees for",
+      "fees are",
+      "fee must",
+      "fees must",
+      "fee per",
+      "fee due",
+      "fees due",
+      "pay a",
+      "pay the",
+      "pay for",
+      "must pay",
+      "to pay",
+      "charged",
+      "materials fee",
+      "lab fee",
+      "registration fee",
+      "elective fee",
+      "class fee",
+      "course fee",
+      "activity fee",
+      "uniform fee",
+      "instrument fee",
+      "technology fee",
+      "locker fee",
+      "deposit",
+      "unpaid fee",
+      "unpaid fees",
+      "outstanding fees"
+    ],
+    "window": 45,
+    "match": "word"
+  },
+  "overrides": [
+    "ap exam",
+    "advanced placement exam",
+    "psat",
+    "transportation",
+    "bus pass",
+    "field trip"
+  ],
+  "ignore": [
+    "child care",
+    "childcare",
+    "after school program",
+    "after-school program",
+    "before and after school",
+    "preschool",
+    "tuition",
+    "lost or damaged",
+    "lost and damaged",
+    "damaged or lost",
+    "replacement",
+    "late fee",
+    "returned check",
+    "overdraft",
+    "voluntary",
+    "donation",
+    "optional",
+    "not required to pay",
+    "shall not be required to pay",
+    "will not be required to pay",
+    "must not be required to pay",
+    "no material fees",
+    "no fees",
+    "complaints alleging",
+    "pupil fee includes",
+    "uniform complaint"
+  ],
+  "question": "Does this exact quoted sentence require pupils or their families to pay a fee, deposit or other charge, or to buy materials, supplies, equipment or a uniform, to take part in a class or school activity? A fee waiver or a promise that no one is turned away does not make the fee allowed. Not a conflict: voluntary donations or fundraising; optional purchases; charges for lost or damaged school property; child care, preschool or after-school programs; the school saying fees are not allowed. Fees for college classes (dual enrollment), AP or PSAT exams, transportation or field trips: answer unclear. This card is not about discipline: answer isPunishment true when the sentence makes the payment or purchase required, false otherwise.",
+  "plain": {
+    "en": "California public schools, including charter schools, may not make students pay fees, deposits or buy supplies or uniforms to take part in classes and school activities. Offering a fee waiver does not make a fee allowed. Voluntary donations and fundraising are fine.",
+    "es": ""
+  },
+  "whatToDo": {
+    "en": "Ask the school whether the quoted charge is required, and point to Education Code §§ 49010–49011.",
+    "es": ""
+  },
+  "effectiveDate": "2013-01-01",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      {
+        "text": "A $25 lab fee is required for all students enrolled in Biology and Chemistry.",
+        "note": "required lab fee"
+      },
+      {
+        "text": "Students in Beginning Art must pay a $15 materials fee by the end of the first week.",
+        "note": "materials fee for a class"
+      },
+      {
+        "text": "Band students are charged an instrument fee of $40 per semester to use a school instrument.",
+        "note": "instrument fee (49010(b)(2))"
+      },
+      {
+        "text": "Each student must pay a $10 registration fee before class schedules are released.",
+        "note": "registration fee (49010(b)(1))"
+      },
+      {
+        "text": "Grades 6-8: an elective fee of $20 is due at registration for each elective class.",
+        "note": "elective fee with grades named"
+      },
+      {
+        "text": "Students who do not pay the $30 PE uniform fee will not be allowed to dress out for class.",
+        "note": "uniform fee (49010(b)(3))"
+      },
+      {
+        "text": "A $20 science lab fee is required; fee waivers are available in the front office.",
+        "note": "a waiver does not make it allowed (49011(b)(2))"
+      }
+    ],
+    "negative": [
+      {
+        "text": "Students should bring a water bottle and wear closed-toe shoes every day.",
+        "note": "plain: no fee words"
+      },
+      {
+        "text": "The school library is open from 7:45 a.m. until 3:30 p.m. on school days.",
+        "note": "plain: library hours"
+      },
+      {
+        "text": "The after school program charges a $50 annual registration fee per family.",
+        "note": "child-care program (ignore)"
+      },
+      {
+        "text": "Families are charged a replacement fee for lost or damaged textbooks.",
+        "note": "lost or damaged property (ignore)"
+      },
+      {
+        "text": "A pupil shall not be required to pay a pupil fee for participation in an educational activity.",
+        "note": "restates the law (ignore)"
+      },
+      {
+        "text": "Donations of $20 toward the art class supply fee are voluntary and never required.",
+        "note": "voluntary donation (ignore)"
+      },
+      {
+        "text": "Dual enrollment students may need to pay community college lab fees for books.",
+        "note": "college class (override, possible at most)"
+      },
+      {
+        "text": "A $35 fee is required for each AP exam a student orders in the spring.",
+        "note": "AP exam (override, possible at most)"
+      }
+    ]
+  },
+  "needsPunishment": false,
+  "ignoreNear": {
+    "terms": [
+      "dual enrollment",
+      "concurrent enrollment",
+      "concurrently enrolled",
+      "community college",
+      "college tuition",
+      "junior college",
+      "college credit",
+      "college course",
+      "after school program",
+      "after-school program",
+      "afterschool program",
+      "before and after school",
+      "extended day",
+      "child care",
+      "childcare",
+      "day care",
+      "daycare"
+    ],
+    "chars": 1500
+  },
+  "maybeWhen": [
+    {
+      "phrases": [
+        "graduation",
+        "promotion",
+        "commencement",
+        "ceremony",
+        "cap and gown",
+        "caps and gowns"
+      ],
+      "unless": [],
+      "note": "Whether a ceremony counts as an educational activity isn't settled here; treat this as a maybe."
+    },
+    {
+      "phrases": [
+        "fundraise",
+        "fundraising",
+        "donate"
+      ],
+      "unless": [
+        "not be allowed",
+        "not allowed",
+        "not be able",
+        "cannot participate",
+        "can not participate",
+        "unable to participate",
+        "may not participate",
+        "will not participate",
+        "may not attend",
+        "cannot attend",
+        "ineligible",
+        "not eligible",
+        "withheld"
+      ],
+      "note": "The handbook asks families to fundraise or donate but doesn't say what happens if they don't; treat this as a maybe."
+    }
+  ]
+}

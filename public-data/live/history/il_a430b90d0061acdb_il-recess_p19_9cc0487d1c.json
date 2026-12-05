@@ -1,0 +1,29 @@
+{
+  "id": "il:a430b90d0061acdb:il-recess:p19:9cc0487d1c",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "a430b90d0061acdb",
+  "sourceUrl": "https://www.perued.net/vimages/shared/vnews/stories/4840bb2c5a1da/FY%2027%20COMBINED%20PARENT%20&%20STUDENT%20HANDBOOK%20%20PERU%20ELEMENTARY%20SCHOOL%20DISTRICT%20124.docx.pdf%207%2030%202026.pdf",
+  "page": 19,
+  "quote": "Misbehavior in the lunchroom may result in, but is not limited to, loss of cafeteria privileges, assignment to an alternative site for lunch and/or recess",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "350501240021001:a430b90d0061acdb:il-recess:p19",
+    "350501240022003:a430b90d0061acdb:il-recess:p19"
+  ],
+  "cds": [
+    "350501240021001",
+    "350501240022003"
+  ],
+  "linkUsed": "https://www.perued.net/vimages/shared/vnews/stories/4840bb2c5a1da/FY%2027%20COMBINED%20PARENT%20&%20STUDENT%20HANDBOOK%20%20PERU%20ELEMENTARY%20SCHOOL%20DISTRICT%20124.docx.pdf%207%2030%202026.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

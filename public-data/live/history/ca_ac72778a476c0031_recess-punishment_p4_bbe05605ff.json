@@ -1,0 +1,27 @@
+{
+  "id": "ca:ac72778a476c0031:recess-punishment:p4:bbe05605ff",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "ac72778a476c0031",
+  "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/6c24f447-5717-4dac-b891-cd5bf0675e16/Student%20Handbook%20%202025-26.pdf",
+  "page": 4,
+  "quote": "Recess Restriction and Detention: Ed Code 44807 authorizes a teacher to restrict, for disciplinary purposes, the time a pupil is allowed for recess.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "18641136010748:ac72778a476c0031:recess-punishment:p4"
+  ],
+  "cds": [
+    "18641136010748"
+  ],
+  "linkUsed": "https://d16k74nzx9emoe.cloudfront.net/6c24f447-5717-4dac-b891-cd5bf0675e16/Student%20Handbook%20%202025-26.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

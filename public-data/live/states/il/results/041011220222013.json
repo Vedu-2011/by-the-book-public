@@ -1,0 +1,36 @@
+{
+  "cds": "041011220222013",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "27003d235e48d8a9",
+      "cds": null,
+      "districtCds": "04101122022",
+      "scope": "district",
+      "url": "https://www.harlem122.org/district/parentsguardians/district-student-handbook",
+      "title": "Harlem School District 122 - District Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:51:06.778Z",
+      "kind": "html",
+      "pages": 58,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "63554935a10cbc8f",
+      "cds": null,
+      "districtCds": "04101122022",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/14NOg3O940KOpq-ttEUFbj6QrhVaKTkLbHXXbmqNiYwc/edit",
+      "title": "2025-2026 Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:07.390Z",
+      "kind": "gdoc",
+      "pages": 50,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

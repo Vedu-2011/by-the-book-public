@@ -1,0 +1,22 @@
+{
+  "cds": "050160300022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ae7d00f2718c6947",
+      "cds": null,
+      "districtCds": "05016030002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1777558292/district30org/jjshhk148veme5zp2zg1/d30_handbook_2026-27.pdf",
+      "title": "District 30 Student Handbook 2026-27 -MASTER.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:11.756Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

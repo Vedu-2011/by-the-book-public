@@ -1,0 +1,36 @@
+{
+  "cds": "080892010262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f8819d01a4593265",
+      "cds": null,
+      "districtCds": "08089201026",
+      "scope": "district",
+      "url": "https://www.dakota201.org/vimages/shared/vnews/stories/57e6be22b332b/26-27%20District%20Handbook.pdf",
+      "title": "26-27 District Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:51.272Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2357841cde10abce",
+      "cds": null,
+      "districtCds": "08089201026",
+      "scope": "district",
+      "url": "https://dakota201.socs.net/vimages/shared/vnews/stories/57e6beef35302/District%20Handbook%202022-2023-%20final%20approved%206_22_22.pdf",
+      "title": "District Handbook 2022-2023- final approved 6/22/22",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T22:49:52.822Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

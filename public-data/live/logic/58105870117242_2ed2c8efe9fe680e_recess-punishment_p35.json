@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "findingId": "58105870117242:2ed2c8efe9fe680e:recess-punishment:p35",
+  "findingIds": [
+    "58105870117242:2ed2c8efe9fe680e:recess-punishment:p35"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "2ed2c8efe9fe680e",
+    "title": "YES Charter Academy Parent-Student handbook 2025-26 COD approved 8.28.25.docx",
+    "url": "https://yescharteracademy.org/wp-content/uploads/2025/12/YES-Charter-Academy-Parent-Student-handbook-2025-26-COD-approved-8.28.25.docx.pdf",
+    "fileHash": "6ddf243538aa0c9113a2e701003ac9f3fd1980ac094c3d151f3f0511d312dfca",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/2ed2c8efe9fe680e.jsonl"
+  },
+  "page": 35,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "f0c1754edbc3"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Consequences may include loss of recess/activity",
+      "page": 35,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences may include loss of recess/activity",
+      "page": 35,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "When a student fails to observe the rules",
+      "page": 35,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "safety_threat_only",
+      "words": "A student shall not be denied recess unless the student's participation poses an immediate threat to the physical safety of the student or to the physical safety of one or more of the student's peers.",
+      "page": 36,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123
+    ],
+    "passages": [
+      {
+        "page": 36,
+        "start": 878,
+        "end": 1778,
+        "why": "unless"
+      },
+      {
+        "page": 18,
+        "start": 0,
+        "end": 462,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "safety_threat_only",
+        "words": "A student shall not be denied recess unless the student's participation poses an immediate threat to the physical safety of the student or to the physical safety of one or more of the student's peers.",
+        "page": 36
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "none",
+    "costUsd": 0.0005397,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "safety_threat_only"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Consequences may include loss of recess/activity"
+          ],
+          "force": [
+            "Consequences may include loss of recess/activity"
+          ],
+          "reason": [
+            "When a student fails to observe the rules"
+          ],
+          "condition": [
+            "A student shall not be denied recess unless the student's participation poses an immediate threat to the physical safety of the student or to the physical safety of one or more of the student's peers."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "774b95bef5cfdf99c3a529933c3bd80aafe4a58c2609d86656428a5ddb8ce539",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "d601f3dc4802bf2f7d08da707f338c13f75b5ed0145149f8476f1185741ae99a",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:57.391Z"
+}

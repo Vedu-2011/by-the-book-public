@@ -1,0 +1,22 @@
+{
+  "cds": "30666216029961",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1cffdf7bb7abf271",
+      "cds": "30666216029961",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1659994937/orangeusdorg/jgx2iad4lbky8i7iek8e/ASESSTARParent-StudentHandbook22-2319012.pdf",
+      "title": "ASESSTARParent-StudentHandbook22-2319012.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:21:53.744Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

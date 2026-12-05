@@ -1,0 +1,51 @@
+{
+  "cds": "37680230105957",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37680230105957:144fcfafb61b349d:recess-punishment:p11",
+      "cds": "37680230105957",
+      "docId": "144fcfafb61b349d",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Consequences may include but are not limited to: ● Loss of recess ● Loss of privilege ● Apology note written",
+      "page": 11,
+      "sourceUrl": "https://resources.finalsite.net/images/v1784152168/cvesdorg/gson9whqzlcctt53di9z/26-27LibertyStudent-ParentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.280Z",
+      "lastSeen": "2026-11-29T09:00:14.280Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "144fcfafb61b349d:recess-punishment:11:Consequences may include but are"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "144fcfafb61b349d",
+      "cds": "37680230105957",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784152168/cvesdorg/gson9whqzlcctt53di9z/26-27LibertyStudent-ParentHandbook.pdf",
+      "title": "26-27LibertyStudent-ParentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:57.715Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,136 @@
+{
+  "cds": "51714156053300",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "51714156053300:9a5d80d7fe4abda9:recess-punishment:p18",
+      "cds": "51714156053300",
+      "docId": "9a5d80d7fe4abda9",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students who choose unsafe behaviors may receive consequences, including loss of recess privileges, parent",
+      "page": 18,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/3d534f37-b7cd-40f7-b2c8-36e60bb93e4b/Parent-student%20Handbook%2026-27%20-english.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.390Z",
+      "lastSeen": "2026-11-29T09:00:21.390Z",
+      "status": "open",
+      "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9a5d80d7fe4abda9:recess-punishment:18:Students who choose unsafe behav"
+      ],
+      "lastChecked": "2026-11-26T22:00:01.466Z"
+    },
+    {
+      "id": "51714156053300:572ff47f95ffe5d0:recess-punishment:p9",
+      "cds": "51714156053300",
+      "docId": "572ff47f95ffe5d0",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students who choose unsafe behaviors may receive consequences, including loss of recess privileges, parent communication, or additional interventions based on the severity and frequency of the behavior.",
+      "page": 9,
+      "sourceUrl": "https://www.meridiantigers.com/Registration--Enrollment/School-Handbook/",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.406Z",
+      "lastSeen": "2026-11-29T09:00:21.406Z",
+      "status": "open",
+      "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe.",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "572ff47f95ffe5d0:recess-punishment:9:Students who choose unsafe behav"
+      ]
+    },
+    {
+      "id": "51714156053300:572ff47f95ffe5d0:recess-punishment:p32",
+      "cds": "51714156053300",
+      "docId": "572ff47f95ffe5d0",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Students who choose unsafe behaviors may receive consequences, including loss of recess privileges, parent communication, or additional interventions based on the severity and frequency of the behavior.",
+      "page": 32,
+      "sourceUrl": "https://www.meridiantigers.com/Registration--Enrollment/School-Handbook/",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.415Z",
+      "lastSeen": "2026-11-29T09:00:21.415Z",
+      "status": "open",
+      "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe.",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "572ff47f95ffe5d0:recess-punishment:32:Students who choose unsafe behav"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "9a5d80d7fe4abda9",
+      "cds": null,
+      "districtCds": "51714150000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3d534f37-b7cd-40f7-b2c8-36e60bb93e4b/Parent-student%20Handbook%2026-27%20-english.pdf",
+      "title": "English Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:28.144Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e8bb22d06b59ab56",
+      "cds": null,
+      "districtCds": "51714150000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/f6b43607-01fc-4b44-b409-19e8ccae5aae/Meridian_Parent_Student_Handbook_2026-2027_Spanish.pdf",
+      "title": "Spanish Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:28.155Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "572ff47f95ffe5d0",
+      "cds": null,
+      "districtCds": "51714150000000",
+      "scope": "district",
+      "url": "https://www.meridiantigers.com/Registration--Enrollment/School-Handbook/",
+      "title": "Meridian Elementary School District - School Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:28.824Z",
+      "kind": "html",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

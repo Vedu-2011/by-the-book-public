@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-edc-49414-7-sub-d1",
+  "code": "edc",
+  "section": "49414.7",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "0c00f7332480eb47",
+      "familyId": "CA-district:36678190000000:|general-handbook:handbook26 27english",
+      "title": "26-27 Parent Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f9f565ace3c6bcb3",
+      "familyId": "CA-district:36678190000000:|general-handbook:handbook26 27spanish",
+      "title": "26-27 Parent Handbook Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    }
+  ]
+}

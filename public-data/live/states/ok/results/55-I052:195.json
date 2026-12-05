@@ -1,0 +1,22 @@
+{
+  "cds": "55-I052:195",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c1a44e9540c736b8",
+      "cds": null,
+      "districtCds": "55-I052",
+      "scope": "district",
+      "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/62/District/3310781/2023-2024_school_bus_handbook___8.5___11_in_.pdf",
+      "title": "2023-2024 school bus handbook  (8.5 × 11 in)",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-28T05:05:10.432Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

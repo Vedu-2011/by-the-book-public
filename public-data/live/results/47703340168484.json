@@ -1,0 +1,22 @@
+{
+  "cds": "47703340168484",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "28c74cee500f0e62",
+      "cds": "47703340168484",
+      "districtCds": "47703340000000",
+      "scope": "school",
+      "url": "https://taylionsixriversacademy.com/hubfs/Taylion%20Compliance/Taylion%20Academy%202025-26%20Parent%20Student%20Handbook%20Annual%20Notice%20(1)%20(1).pdf",
+      "title": "Taylion Academy 2025-26 Parent/Student Handbook & Annual Notice",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:02.445Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

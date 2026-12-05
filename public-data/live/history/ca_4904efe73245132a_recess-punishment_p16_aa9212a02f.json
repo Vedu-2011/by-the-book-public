@@ -1,0 +1,27 @@
+{
+  "id": "ca:4904efe73245132a:recess-punishment:p16:aa9212a02f",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "4904efe73245132a",
+  "sourceUrl": "https://sos.fuesd.org/wp-content/uploads/2026/08/SOS-Parent-Handbook-26-27.pdf",
+  "page": 16,
+  "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess ● 2nd offense: Loss of recess; parent/student/administrator conference",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "37681146096515:4904efe73245132a:recess-punishment:p16"
+  ],
+  "cds": [
+    "37681146096515"
+  ],
+  "linkUsed": "https://sos.fuesd.org/wp-content/uploads/2026/08/SOS-Parent-Handbook-26-27.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

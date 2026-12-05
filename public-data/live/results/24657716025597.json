@@ -1,0 +1,50 @@
+{
+  "cds": "24657716025597",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b9e14bac58703f79",
+      "cds": null,
+      "districtCds": "24657710000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787937255/mcsdk12caus/lmzpofmgervir3dv53ka/26-27MCSDParent_StudentHandbook-Compressed.pdf",
+      "title": "26-27MCSDParent_StudentHandbook-Compressed.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:26.822Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1d350c63f688edc9",
+      "cds": null,
+      "districtCds": "24657710000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790092396/mcsdk12caus/gggdlpykcikfecztuuwy/SPANISH26-27MCSDParentStudentHandbook-compressed.pdf",
+      "title": "SPANISH26-27MCSDParentStudentHandbook-compressed.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:26.982Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "a4dc7134a23f0b26",
+      "cds": null,
+      "districtCds": "24657710000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1738601871/mcsdk12caus/mxvp4f9t4txus96tfqro/MCSDBehaviorSupportServicesHandbookFINAL7-20181.pdf",
+      "title": "MCSD Behavior Support Services Handbook (FINAL 7-2018) (1)",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:27.568Z",
+      "kind": "pdf",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

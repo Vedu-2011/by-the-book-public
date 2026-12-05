@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-edc-49067-sub-b",
+  "code": "edc",
+  "section": "49067",
+  "status": "in_force",
+  "changeDate": "1998-09-25",
+  "handbooks": [
+    {
+      "handbookId": "2d925764f6e4da52",
+      "familyId": "CA-district:25735930000000:|general-handbook:ths master ths",
+      "title": "THS Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8e7c81ea43d77919",
+      "familyId": "CA-district:25735930000000:|tbes tbes",
+      "title": "26-27 TBES Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    }
+  ]
+}

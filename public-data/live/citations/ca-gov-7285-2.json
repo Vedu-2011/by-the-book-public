@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-gov-7285-2",
+  "code": "gov",
+  "section": "7285.2",
+  "status": "in_force",
+  "changeDate": "2018-01-01",
+  "handbooks": [
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f840c82ce98467e2",
+      "familyId": "CA-district:39685440000000:|2026-2027handbookenglish.pdf",
+      "title": "2026-2027HandbookENGLISH.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        94
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "390740570262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3710626bfcd3c9ff",
+      "cds": null,
+      "districtCds": "39074057026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1HcsYRb7vRrYLlWTMghjM9zR9_qlPcCW3sjR8ETs2u9s/edit",
+      "title": "26-27 DW MS Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:32.469Z",
+      "kind": "gdoc",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0da888b26e018ef7",
+      "cds": null,
+      "districtCds": "39074057026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1CQiJ2UDmw8fh014vG6e1vTdi4ndBMzCbOwsusXGWOPY/edit",
+      "title": "26-27 DeLand-Weldon Elementary School Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:35.566Z",
+      "kind": "gdoc",
+      "pages": 39,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

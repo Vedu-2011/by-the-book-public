@@ -1,0 +1,22 @@
+{
+  "cds": "340490700022004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "efcdbe3c03f7e579",
+      "cds": "340490700022004",
+      "districtCds": "34049070002",
+      "scope": "school",
+      "url": "https://www.d70schools.org/our-district/protocol",
+      "title": "District Protocols & Handbook - Libertyville District 70",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:50.011Z",
+      "kind": "html",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "04755076003164",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "24fbc9d8e77cde40",
+      "cds": "04755076003164",
+      "districtCds": "04755070000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/81794686-2988-4faf-a08b-91000ea80874/Sycamore%20Student%20Handbook%202026-2027.pdf",
+      "title": "12.B - Handbooks.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:07.047Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2ef1cac44e130c33",
+      "cds": "04755076003164",
+      "districtCds": "04755070000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/6893c37e-5308-423e-9cf5-c1c5aa782b08/Sycamore%20Middle%20School%20Student%20Handbook%2025-26%20%20-%20Spanish.pdf",
+      "title": "Translated Sycamore Middle School Student Handbook 25-26 - Google Docs",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:18:07.158Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

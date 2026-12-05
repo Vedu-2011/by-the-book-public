@@ -1,0 +1,10 @@
+{
+  "reading": {
+    "verdict": "unclear",
+    "quote": "",
+    "isPunishment": false,
+    "gradesNamed": null,
+    "safetyExceptionOnly": false,
+    "why": "The model returned an invalid answer twice."
+  }
+}

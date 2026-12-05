@@ -1,0 +1,219 @@
+{
+  "cds": "010010020262002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "010010020262002:fef4571e5a816292:il-recess:p11",
+      "cds": "010010020262002",
+      "docId": "fef4571e5a816292",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Any student with unexcused tardies of 5 or more will earn a lunch detention or loss of recess.",
+      "page": 11,
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.039Z",
+      "lastSeen": "2026-11-29T09:00:39.039Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "fef4571e5a816292:il-recess:11:Any student with unexcused tardi"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "010010020262002:fef4571e5a816292:il-recess:p16",
+      "cds": "010010020262002",
+      "docId": "fef4571e5a816292",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "A consequence may range, but is not limited to, reduction in playtime, a call to parents, a parent-teacher conference, student reflection, in school suspension or out",
+      "page": 16,
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.043Z",
+      "lastSeen": "2026-11-29T09:00:39.043Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "fef4571e5a816292:il-recess:16:A consequence may range, but is "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "010010020262002:fef4571e5a816292:il-recess:p28",
+      "cds": "010010020262002",
+      "docId": "fef4571e5a816292",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Time outs, walk at recess, possible loss of 2nd recess and additional consequences will be assigned as punishments.",
+      "page": 28,
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.048Z",
+      "lastSeen": "2026-11-29T09:00:39.050Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "fef4571e5a816292:il-recess:28:Time outs, walk at recess, possi"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "010010020262002:e0cf4487d65646a0:il-recess:p11",
+      "cds": "010010020262002",
+      "docId": "e0cf4487d65646a0",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Any student with unexcused tardies of 5 or more will earn a lunch detention or loss of recess.",
+      "page": 11,
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.057Z",
+      "lastSeen": "2026-11-29T09:00:39.057Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e0cf4487d65646a0:il-recess:11:Any student with unexcused tardi"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "010010020262002:e0cf4487d65646a0:il-recess:p16",
+      "cds": "010010020262002",
+      "docId": "e0cf4487d65646a0",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "A consequence may range, but is not limited to, reduction in playtime, a call to parents, a parent-teacher conference, student reflection, in school suspension or out",
+      "page": 16,
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.060Z",
+      "lastSeen": "2026-11-29T09:00:39.060Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e0cf4487d65646a0:il-recess:16:A consequence may range, but is "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "010010020262002:e0cf4487d65646a0:il-recess:p28",
+      "cds": "010010020262002",
+      "docId": "e0cf4487d65646a0",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Time outs, walk at recess, possible loss of 2nd recess and additional consequences will be assigned as punishments.",
+      "page": 28,
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.064Z",
+      "lastSeen": "2026-11-29T09:00:39.065Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e0cf4487d65646a0:il-recess:28:Time outs, walk at recess, possi"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "d8a07a75a4ca2091",
+      "cds": null,
+      "districtCds": "01001002026",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/33e1fff082a245c4a6a4626ed7694ee5.pdf",
+      "title": "Liberty JH:HS Student Handbook 2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:58.008Z",
+      "kind": "pdf",
+      "pages": 63,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fef4571e5a816292",
+      "cds": null,
+      "districtCds": "01001002026",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "title": "Liberty Elementary Student Handbook 2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:58.237Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e0cf4487d65646a0",
+      "cds": null,
+      "districtCds": "01001002026",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "title": "Elementary Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:00.352Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

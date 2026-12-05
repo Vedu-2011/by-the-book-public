@@ -1,0 +1,22 @@
+{
+  "cds": "37683383730363",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ab3bc34952958bf1",
+      "cds": "37683383730363",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1cjxkKl8SzB7pniWaqV5JhEVjmo6yO0bb/edit",
+      "title": "UPDATED CSPP Parent Handbook 26-27.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:53.082Z",
+      "kind": "gdoc",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

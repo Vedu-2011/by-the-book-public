@@ -1,0 +1,36 @@
+{
+  "cds": "43694846047286",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "851bcf933d8fb2cd",
+      "cds": null,
+      "districtCds": "43694840000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787085754/gusdk12caus/qtqccn6jqgm5paqaopw4/2026-27_Student_Handbook_Gilroy_Unified_School_District_updated_081926.pdf",
+      "title": "GUSD Handbook Revision_Aug 2026",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:42.360Z",
+      "kind": "pdf",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f6683c0a77645c53",
+      "cds": null,
+      "districtCds": "43694840000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1724196663/gusdk12caus/mvi7uxpikqcwzromwe3f/ParentHandbook24-25SPAN-FINAL_updated082024.pdf",
+      "title": "Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:42.573Z",
+      "kind": "pdf",
+      "pages": 142,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

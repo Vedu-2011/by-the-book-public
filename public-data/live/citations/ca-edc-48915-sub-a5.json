@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-48915-sub-a5",
+  "code": "edc",
+  "section": "48915",
+  "status": "in_force",
+  "changeDate": "2013-01-01",
+  "handbooks": [
+    {
+      "handbookId": "5da898091dec06a0",
+      "familyId": "CA-school:37735510000000:37735516037816|general-handbook:vms edit",
+      "title": "VMS Student Handbook 26/27",
+      "schoolYear": null,
+      "schoolCds": [
+        "37735516037816"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "03892814e49a9711",
+      "familyId": "CA-school:37735510000000:37735516118137|general-handbook:aoms edit",
+      "title": "26-27 AOMS Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37735516118137"
+      ],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    }
+  ]
+}

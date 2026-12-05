@@ -1,0 +1,100 @@
+{
+  "citationId": "ca-edc-45125-1",
+  "code": "edc",
+  "section": "45125.1",
+  "status": "in_force",
+  "changeDate": "2026-09-18",
+  "handbooks": [
+    {
+      "handbookId": "010887302c501ac1",
+      "familyId": "CA-district:27738250000000:|nmcusd procurement code conduct purchasingcodeofconduct",
+      "title": "2024-25 NMCUSD Procurement Code of Conduct.docx",
+      "schoolYear": "2024-25",
+      "schoolCds": [],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "40b33f2b39f75cb8",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:handbook pppv",
+      "title": "Family Handbook_2025-2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4832da9a3403567d",
+      "familyId": "CA-school:19644690000000:19644690128736|opens in new tab 27 ofl bp hbk final compressed",
+      "title": "English Handbook (PDF) (opens in a new tab)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19644690128736"
+      ],
+      "pages": [
+        46,
+        98
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "5162114325a13bd5",
+      "familyId": "CA-school:32669690000000:32669693230083|legislative updates legislative 20updates 20",
+      "title": "Legislative Updates",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "32669693230083"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "53ae49abfc55d651",
+      "familyId": "CA-school:56725530000000:56725530139592|general-handbook:peak prep pleasant valley peak prep pleasant valley",
+      "title": "Peak Prep Pleasant Valley FAMILY HANDBOOK 2026-27.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56725530139592"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6c93c7ef6d64e578",
+      "familyId": "CA-school:19642120000000:19642126010938|kennedy 20kennedy 20family 20handbook 20final 20",
+      "title": "26-27 KENNEDY Family-School Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19642126010938"
+      ],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "70cd4974825e4dd7",
+      "familyId": "CA-school:50105040000000:50105040117457,50712660124768|general-handbook:gva student parent gva student parent board approved 0727",
+      "title": "GVA Student_Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50105040117457",
+        "50712660124768"
+      ],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    }
+  ]
+}

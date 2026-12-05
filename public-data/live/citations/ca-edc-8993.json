@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-8993",
+  "code": "edc",
+  "section": "8993",
+  "status": "in_force",
+  "changeDate": "2003-01-01",
+  "handbooks": [
+    {
+      "handbookId": "2d75ab799625109e",
+      "familyId": "CA-school:19648810000000:19648816021737|general-handbook:sme smeparent",
+      "title": "SME Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19648816021737"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    }
+  ]
+}

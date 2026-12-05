@@ -1,0 +1,22 @@
+{
+  "cds": "49709200138065",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "35aa915ef9cba533",
+      "cds": "49709200138065",
+      "districtCds": "49709200000000",
+      "scope": "school",
+      "url": "https://www.pivotriverside.com/wp-content/uploads/2024/10/Code-of-Conduct.pdf",
+      "title": "Student_Family Policies 24-25 - Google Docs",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:22:34.272Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

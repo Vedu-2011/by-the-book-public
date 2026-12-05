@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "findingId": "30736503030467:79c946c2b3584d28:defiance-suspension:p29",
+  "findingIds": [
+    "30736503030467:79c946c2b3584d28:defiance-suspension:p29"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "79c946c2b3584d28",
+    "title": "CHS Handbook",
+    "url": "https://docs.google.com/document/d/1gv2vbyM1v8EkqgpdZ52INzWfW9aSNt-oTB1eNSC8Y1c/edit",
+    "fileHash": "5e7266c9e91ab3af84b9984a4cee9e468ae3fbd2ae46579f49e202498361ebd5",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/79c946c2b3584d28.jsonl"
+  },
+  "page": 29,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "85d43e85ef72"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "3rd (and subsequent) confiscation – possible suspension for willful defiance",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences include: ✔ 1st confiscation - returned at the end of the day ✔ 2nd confiscation - returned to a parent or guardian only 3rd (and subsequent) confiscation – possible suspension",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "possible suspension for willful defiance",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "3rd (and subsequent) confiscation – possible suspension for willful defiance",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "passages": [
+      {
+        "page": 27,
+        "start": 1477,
+        "end": 2377,
+        "why": "in accordance with"
+      },
+      {
+        "page": 33,
+        "start": 0,
+        "end": 849,
+        "why": "except"
+      },
+      {
+        "page": 44,
+        "start": 0,
+        "end": 759,
+        "why": "except"
+      },
+      {
+        "page": 44,
+        "start": 1517,
+        "end": 2417,
+        "why": "except"
+      },
+      {
+        "page": 24,
+        "start": 2266,
+        "end": 2894,
+        "why": "definition"
+      },
+      {
+        "page": 30,
+        "start": 0,
+        "end": 461,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0004769,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "3rd (and subsequent) confiscation – possible suspension for willful defiance"
+          ],
+          "force": [
+            "Consequences include: ✔ 1st confiscation - returned at the end of the day ✔ 2nd confiscation - returned to a parent or guardian only 3rd (and subsequent) confiscation – possible suspension"
+          ],
+          "reason": [
+            "possible suspension for willful defiance"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "044b09811f2127f87b071b7196d2e5b50deb8a02322766d1aa59f4cda1b03444",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:28.477Z"
+}

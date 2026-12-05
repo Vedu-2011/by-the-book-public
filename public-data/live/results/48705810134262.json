@@ -1,0 +1,36 @@
+{
+  "cds": "48705810134262",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1341bc900cc5245e",
+      "cds": "48705810134262",
+      "districtCds": "48705810000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1755536220/caliberschoolsorg/kquax3j3d2lwjtk6oaz7/CMA2025-2026ASPFamilyHandbookEnglish.pdf",
+      "title": "CMA Copy of 2025-2026 Family Handbook  .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:18.095Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "82a3cdb931012288",
+      "cds": "48705810134262",
+      "districtCds": "48705810000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1755536308/caliberschoolsorg/cqpd7qcsatcg80muluqw/CMA2025-2026ASPFamilyHandbookSpanish.pdf",
+      "title": "CMA Copy of Manual FamiliarSpanish Handbook 2025-2026.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:18.233Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,108 @@
+{
+  "cds": "24657556025530",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "24657556025530:bb9d63128afb4822:recess-punishment:p8",
+      "cds": "24657556025530",
+      "docId": "bb9d63128afb4822",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+      "page": 8,
+      "sourceUrl": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.093Z",
+      "lastSeen": "2026-11-29T09:00:21.093Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "bb9d63128afb4822:recess-punishment:8:Students marked tardy will sit o"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "24657556025530:bb9d63128afb4822:recess-punishment:p21",
+      "cds": "24657556025530",
+      "docId": "bb9d63128afb4822",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "The following consequences will be enforced for students who choose not to follow classroom or playground rules: Counseling services provided by school counselor Loss of morning recess/detention, lunch recess and campus beautification for 1 day",
+      "page": 21,
+      "sourceUrl": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.097Z",
+      "lastSeen": "2026-11-29T09:00:21.099Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "bb9d63128afb4822:recess-punishment:21:The following consequences will ",
+        "bb9d63128afb4822:recess-punishment:21:Loss of morning recess/detention"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "24657556025530:bb9d63128afb4822:recess-punishment:p26",
+      "cds": "24657556025530",
+      "docId": "bb9d63128afb4822",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification.",
+      "page": 26,
+      "sourceUrl": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.101Z",
+      "lastSeen": "2026-11-29T09:00:21.101Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "bb9d63128afb4822:recess-punishment:26:Your child is responsible for fu"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "bb9d63128afb4822",
+      "cds": null,
+      "districtCds": "24657550000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+      "title": "2026-2027 Charleston Elementary Handbook.doc",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:13.921Z",
+      "kind": "gdoc",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

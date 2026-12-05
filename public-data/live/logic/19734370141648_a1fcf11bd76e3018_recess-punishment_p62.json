@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "findingId": "19734370141648:a1fcf11bd76e3018:recess-punishment:p62",
+  "findingIds": [
+    "19734370141648:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734371996057:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012231:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012256:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012264:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012272:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012280:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012298:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012306:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012314:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012322:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012348:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012355:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012389:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012397:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012405:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376012413:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376013478:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376013494:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376023741:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376023758:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376023782:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376057558:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376057582:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376057590:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376066732:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376114441:a1fcf11bd76e3018:recess-punishment:p62",
+    "19734376120877:a1fcf11bd76e3018:recess-punishment:p62"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "a1fcf11bd76e3018",
+    "title": "26-27 cover english C",
+    "url": "https://resources.finalsite.net/images/v1790356302/comptonk12caus/c1i3gxvs2ytktnxoozma/PARENTSTUDENTHANDBOOK2026-2027.pdf",
+    "fileHash": "157cb1e0f79f2a102e681ec4b54f55eb28f8dba596435476fbbac8d07babcff5",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/a1fcf11bd76e3018.jsonl"
+  },
+  "page": 62,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "364299005349"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+      "page": 62,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "A teacher may restrict for disciplinary purposes",
+      "page": 62,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "restrict for disciplinary purposes the time a student",
+      "page": 62,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "passages": [
+      {
+        "page": 87,
+        "start": 1136,
+        "end": 2036,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001476,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess."
+          ],
+          "force": [
+            "A teacher may restrict for disciplinary purposes"
+          ],
+          "reason": [
+            "restrict for disciplinary purposes the time a student"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "9d5e0f45be55eb42fcc070d8b88158af14838148c92e9bd059be337bf7d2ba5d",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:24.595Z"
+}

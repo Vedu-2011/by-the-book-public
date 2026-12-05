@@ -1,0 +1,36 @@
+{
+  "cds": "31045900025201C",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0fa4499c8b123be1",
+      "cds": null,
+      "districtCds": "31045900025",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785848010/elginmathandsciencecom/dae4luocw2axxjqg7zsd/2026-2027ElginMathandScienceAcademy-StudentHandbook.pdf",
+      "title": "2026-2027ElginMathandScienceAcademy-StudentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:38.823Z",
+      "kind": "pdf",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7f5481d64e317dae",
+      "cds": null,
+      "districtCds": "31045900025",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1657830226/elginmathandsciencecom/qulwim6viw2wghqcwewd/Dyslexia-Handbook.pdf",
+      "title": "Dyslexia HANDBOOK",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:39.384Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

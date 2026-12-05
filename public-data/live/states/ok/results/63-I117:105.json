@@ -1,0 +1,22 @@
+{
+  "cds": "63-I117:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3904134e6d9f1f5a",
+      "cds": null,
+      "districtCds": "63-I117",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/11WnCogr-TzoU6jW00q-q6u5yU7Hl8hi4nH_byoHvE1k/edit",
+      "title": "26-27  handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:13.742Z",
+      "kind": "gdoc",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

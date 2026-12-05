@@ -1,0 +1,90 @@
+{
+  "citationId": "ca-edc-56001",
+  "code": "edc",
+  "section": "56001",
+  "status": "in_force",
+  "changeDate": "2005-10-07",
+  "handbooks": [
+    {
+      "handbookId": "4c38f5b2c1127858",
+      "familyId": "CA-school:42692290000000:42692290116921|general-handbook:microsoft word august sbcselpa august sbcselpa",
+      "title": "Microsoft Word - August 2023 SBCSELPA Parent Handbook.doc",
+      "schoolYear": "2019-20",
+      "schoolCds": [
+        "42692290116921"
+      ],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "22c9972b5cc5238b",
+      "familyId": "CA-district:54722560000000:+school:54722560000000:54722566116909|general-handbook:eng vusd districtdirectory 251120",
+      "title": "ENG_2026-27_VUSD-DistrictDirectory.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "54722566116909"
+      ],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "931c31634f9b0c73",
+      "familyId": "CA-district:54722560000000:+school:54722560000000:54722566116909|general-handbook:draft 25 26 vusd districtdirectory",
+      "title": "FINAL DRAFT_25-26_VUSD-DistrictDirectory.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "54722566116909"
+      ],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "851bcf933d8fb2cd",
+      "familyId": "CA-district:43694840000000:+school:43694840000000:43694840100990+school:43694840000000:43694846047294+school:43694840000000:43694846047302+school:43694840000000:43694846047310+school:43694840000000:43694846047328+school:43694840000000:43694846047336+school:43694840000000:43694846098214+school:43694840000000:43694846106991+school:43694840000000:43694846111785|general-handbook:gusd revision aug student handbook gilroy unified school district updated 081926",
+      "title": "GUSD Handbook Revision_Aug 2026",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43694840100990",
+        "43694846047294",
+        "43694846047302",
+        "43694846047310",
+        "43694846047328",
+        "43694846047336",
+        "43694846098214",
+        "43694846106991",
+        "43694846111785"
+      ],
+      "pages": [
+        91
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f6683c0a77645c53",
+      "familyId": "CA-district:43694840000000:+school:43694840000000:43694840100990+school:43694840000000:43694846047294+school:43694840000000:43694846047302+school:43694840000000:43694846047310+school:43694840000000:43694846047328+school:43694840000000:43694846047336+school:43694840000000:43694846098214+school:43694840000000:43694846106991+school:43694840000000:43694846111785|general-handbook:handbook24 25span final updated08",
+      "title": "Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43694840100990",
+        "43694846047294",
+        "43694846047302",
+        "43694846047310",
+        "43694846047328",
+        "43694846047336",
+        "43694846098214",
+        "43694846106991",
+        "43694846111785"
+      ],
+      "pages": [
+        104
+      ],
+      "quotes": []
+    }
+  ]
+}

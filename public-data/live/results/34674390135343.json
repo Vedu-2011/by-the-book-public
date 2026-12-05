@@ -1,0 +1,22 @@
+{
+  "cds": "34674390135343",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1afcdfa5bbcf9b7c",
+      "cds": "34674390135343",
+      "districtCds": "34674390000000",
+      "scope": "school",
+      "url": "https://www.growthps.org/_files/ugd/258136_e102d30061c1416a8ccdbf776d17e1b7.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:03.551Z",
+      "kind": "pdf",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "04733796002927",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "528939ca23152264",
+      "cds": null,
+      "districtCds": "04733790000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3bb70e62-f510-42b8-9b17-d47028baf7ac/Final%20Revised%2011-12-2026%20Parent%20Handbook%202026-2027.docx%20-1.pdf",
+      "title": "Final Revised 11-12-2026 Parent Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:53.700Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

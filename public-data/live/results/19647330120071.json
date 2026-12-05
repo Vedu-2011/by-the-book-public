@@ -1,0 +1,36 @@
+{
+  "cds": "19647330120071",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8f026529149bcc06",
+      "cds": "19647330120071",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/172/Handbook-English.pdf",
+      "title": "Parent and Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:07.396Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c0efe6c5e7352645",
+      "cds": "19647330120071",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://ecs-cluster-bucket-wsos-prod-two.s3.us-west-2.amazonaws.com/uploads/sites/172/Handbook-Spanish.pdf",
+      "title": "Parent & Students Handbook – Spanish",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T03:21:08.125Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

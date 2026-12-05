@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 2,
+  "id": "ok-recess",
+  "title": "Oklahoma public elementary schools may not withhold recess as discipline",
+  "titleEs": "Las escuelas primarias públicas de Oklahoma no pueden quitar el recreo como castigo",
+  "status": "on",
+  "jurisdiction": "OK",
+  "kind": "conflict",
+  "law": {
+    "cite": "70 O.S. § 11-103.9(D)",
+    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1481%20ENR.PDF",
+    "textFile": "docs/states/candidates.md",
+    "fetchedAt": "2026-11-27"
+  },
+  "appliesFrom": "2026-27",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "5",
+    "charters": true
+  },
+  "find": {
+    "must": ["recess"],
+    "near": [
+      "deny", "denied", "prohibit", "prohibited", "exclude", "excluded", "withhold", "withheld", "withholding",
+      "take away", "taken away", "remove", "removed", "loss", "lose", "miss", "missed", "sit out", "kept in", "inside",
+      "keep in", "stay in", "detention", "discipline", "disciplinary", "punish", "punishment", "consequence",
+      "behavior", "behaviour", "forfeit"
+    ],
+    "window": 45,
+    "match": "word"
+  },
+  "needsPunishment": true,
+  "overrides": [],
+  "ignore": [],
+  "question": "For a public elementary school student in full-day kindergarten or grades 1–5, does this passage say the student is prohibited from participating in recess as a form of discipline? Set isPunishment true only when the restriction is stated as a disciplinary consequence. Do not treat weather, illness, a student's request to stay inside, an indoor recess arrangement, or ordinary scheduling as disciplinary exclusion. This rule does not assess the separate 40-minute daily recess requirement. The enrolled act states July 1, 2026 in section 2 and also includes an emergency clause in section 3; this card is limited to handbooks labeled 2026–27 or later. Never call a school illegal or say it violated the law; report only that its handbook text appears to conflict with the cited rule.",
+  "plain": {
+    "en": "Oklahoma public elementary schools must provide full-day kindergarten and grades 1–5 with daily recess. A student may not be kept from participating in recess as a form of discipline.",
+    "es": "Las escuelas primarias públicas de Oklahoma deben dar recreo todos los días en kínder de día completo y en los grados 1 a 5. A ningún alumno se le puede impedir participar en el recreo como forma de castigo."
+  },
+  "whatToDo": {
+    "en": "Ask the school to review the quoted handbook sentence under 70 O.S. § 11-103.9(D). The law covers full-day kindergarten and grades 1–5 at public elementary schools.",
+    "es": "Pida a la escuela que revise la frase citada del manual según 70 O.S. § 11-103.9(D). La ley cubre el kínder de día completo y los grados 1 a 5 de las escuelas primarias públicas."
+  },
+  "effectiveDate": "2026-07-01",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      { "text": "Students who break a classroom rule may lose recess as a consequence.", "note": "recess lost for behavior" },
+      { "text": "A student may be kept inside during recess for not completing assigned work.", "note": "work consequence" },
+      { "text": "Repeated disruptions may result in a student being excluded from scheduled recess.", "note": "disciplinary exclusion" },
+      { "text": "Recess detention may be assigned when a student does not follow school rules.", "note": "detention for conduct" },
+      { "text": "Students who violate playground rules may be prohibited from participating in recess the next day.", "note": "prohibited for a rule violation" },
+      { "text": "Staff may withhold recess as punishment for classroom behavior.", "note": "withholding as punishment" }
+    ],
+    "negative": [
+      { "text": "Students should place backpacks in the classroom cubbies before class.", "note": "plain: classroom routine" },
+      { "text": "The school day begins at 8:10 a.m. and ends at 2:45 p.m.", "note": "plain: school schedule" },
+      { "text": "The school will move recess indoors during severe weather.", "note": "weather arrangement" },
+      { "text": "A student who feels ill may stay inside during outdoor recess with a note from a parent.", "note": "health-related request" },
+      { "text": "A student may choose to read instead of going outside for recess.", "note": "student choice, not discipline" },
+      { "text": "Full-day kindergarten through grade 5 receives forty minutes of recess each school day.", "note": "statement of the required schedule" },
+      { "text": "A grade 6 student who breaks a rule may lose recess for the day.", "note": "outside the K–5 scope", "gradeLow": "6", "gradeHigh": "6" }
+    ]
+  }
+}

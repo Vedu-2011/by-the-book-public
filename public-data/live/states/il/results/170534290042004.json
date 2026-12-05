@@ -1,0 +1,51 @@
+{
+  "cds": "170534290042004",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "170534290042004:4249086da993febd:il-recess:p62",
+      "cds": "170534290042004",
+      "docId": "4249086da993febd",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Withholding privileges.(Recess, Lunch Detention) ● Seizure of contraband. ● Removal from classroom. ● Detention.",
+      "page": 62,
+      "sourceUrl": "https://docs.google.com/document/d/1skRjF2zPw9l4S94aLrlgoZFYpAfcrKYZXujKxjEZTEA/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:40.607Z",
+      "lastSeen": "2026-11-29T09:00:40.607Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4249086da993febd:il-recess:62:Withholding privileges.(Recess, "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "4249086da993febd",
+      "cds": null,
+      "districtCds": "17053429004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1skRjF2zPw9l4S94aLrlgoZFYpAfcrKYZXujKxjEZTEA/edit",
+      "title": "2026-27 Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:35.433Z",
+      "kind": "gdoc",
+      "pages": 115,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "04615316105522",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ec2aa8046f2f1e39",
+      "cds": "04615316105522",
+      "districtCds": "04615310000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/94af3911-5b14-42a6-b0b7-b2ee9a063f49/2026-2027%20Pine%20Ridge%20Family%20Handbook.docx.pdf",
+      "title": "2026-2027 Pine Ridge Family Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:03.349Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

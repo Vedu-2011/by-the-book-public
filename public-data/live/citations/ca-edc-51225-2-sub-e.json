@@ -1,0 +1,61 @@
+{
+  "citationId": "ca-edc-51225-2-sub-e",
+  "code": "edc",
+  "section": "51225.2",
+  "status": "in_force",
+  "changeDate": "2024-01-01",
+  "handbooks": [
+    {
+      "handbookId": "43a61c4fba37b99d",
+      "familyId": "CA-district:45737000000000:|scanned image 20handbook",
+      "title": "Scanned Image",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        33
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8416675f9c94583f",
+      "familyId": "CA-district:10767780000000:+school:10767780000000:10767786005748+school:10767780000000:10767786006605+school:10767780000000:10767786006613|annual notification annual notification handbook",
+      "title": "2026-27 Annual Notification/Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10767786005748",
+        "10767786006605",
+        "10767786006613"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ac22812a077fe97d",
+      "familyId": "CA-district:45699710000000:+school:45699710000000:45699710135848|districthandbook",
+      "title": "District Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45699710135848"
+      ],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ba3fdf8e9d55d143",
+      "familyId": "CA-school:45699710000000:45699710135848|7rcahandbook 7rcahandbook",
+      "title": "7RCAHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45699710135848"
+      ],
+      "pages": [
+        60
+      ],
+      "quotes": []
+    }
+  ]
+}

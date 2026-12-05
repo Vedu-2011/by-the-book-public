@@ -1,0 +1,22 @@
+{
+  "cds": "30664646115406",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "446871d1dda74199",
+      "cds": "30664646115406",
+      "districtCds": "30664640000000",
+      "scope": "school",
+      "url": "https://bams.capousd.org/documents/8908628931567264872.pdf",
+      "title": "Handbook",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:13:30.440Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

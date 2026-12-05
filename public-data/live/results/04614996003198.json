@@ -1,0 +1,65 @@
+{
+  "cds": "04614996003198",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04614996003198:b45781373de3cc69:recess-punishment:p30",
+      "cds": "04614996003198",
+      "docId": "b45781373de3cc69",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Students in grades 1st – 5th may serve detention instead of playing during recess time.",
+      "page": 30,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/bfa612a8-b704-41d6-9151-45287f40c9a2/2026-2027%20Student_Parent%20Handbook%20-3.docx",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.296Z",
+      "lastSeen": "2026-11-29T09:00:21.296Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b45781373de3cc69:recess-punishment:30:Students in grades 1st – 5th may"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "eb0b45cf4b951512",
+      "cds": null,
+      "districtCds": "04614990000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/7f1b2baf-c4e0-4018-a353-0df613050266/Spanish%20Handbook%202026-2027.docx",
+      "title": "Spanish Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:22.313Z",
+      "kind": "docx",
+      "pages": 49,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "b45781373de3cc69",
+      "cds": null,
+      "districtCds": "04614990000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/bfa612a8-b704-41d6-9151-45287f40c9a2/2026-2027%20Student_Parent%20Handbook%20-3.docx",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:22.321Z",
+      "kind": "docx",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

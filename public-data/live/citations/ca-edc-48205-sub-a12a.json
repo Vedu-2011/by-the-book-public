@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48205-sub-a12a",
+  "code": "edc",
+  "section": "48205",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "26dc506462660d75",
+      "familyId": "CA-school:19648810000000:19648816021778|general-handbook:pusdparent pusdparent",
+      "title": "PUSDParentStudentHandbook.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "19648816021778"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    }
+  ]
+}

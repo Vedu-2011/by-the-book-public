@@ -1,0 +1,40 @@
+{
+  "id": "ca:a3d7f5a94c015834:recess-punishment:p15:2e254e39cc",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "a3d7f5a94c015834",
+  "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/ae337f36-6916-46ed-a0ef-03771718cfc6/Handbook%202025-26.pdf",
+  "page": 15,
+  "quote": "TIME OUT: A disciplinary measure given whereby a student misses out on recess time.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "52716476053664:a3d7f5a94c015834:recess-punishment:p15"
+  ],
+  "cds": [
+    "52716476053664"
+  ],
+  "linkUsed": "https://d16k74nzx9emoe.cloudfront.net/ae337f36-6916-46ed-a0ef-03771718cfc6/Handbook%202025-26.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-05-05",
+      "timestamp": "20260505084608",
+      "archiveUrl": "https://web.archive.org/web/20260505084608/https://d16k74nzx9emoe.cloudfront.net/ae337f36-6916-46ed-a0ef-03771718cfc6/Handbook%202025-26.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-05-05",
+  "lastSeen": "2026-05-05",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

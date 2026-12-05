@@ -1,0 +1,22 @@
+{
+  "cds": "42691120111773",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "983caf4f385fbc88",
+      "cds": "42691120111773",
+      "districtCds": "42691120000000",
+      "scope": "school",
+      "url": "https://fpcharter.org/wp-content/uploads/2026/09/FP_Charter_Student_Family_Handbook_2026-27-1.pdf",
+      "title": "Student–Family Handbook & tutorial",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:58.722Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

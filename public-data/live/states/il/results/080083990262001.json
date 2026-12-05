@@ -1,0 +1,65 @@
+{
+  "cds": "080083990262001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "080083990262001:48152606cbd8af59:il-recess:p15",
+      "cds": "080083990262001",
+      "docId": "48152606cbd8af59",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "If a student doesn’t have his/her work completed the teacher may direct the student to stay in the classroom to study.",
+      "page": 15,
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/b6175578b69f4c7794553089385715c4.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:37.316Z",
+      "lastSeen": "2026-11-29T09:00:37.316Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "48152606cbd8af59:il-recess:15:If a student doesn’t have his/he"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "11c64e3539f564ac",
+      "cds": null,
+      "districtCds": "08008399026",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/6c87488eab324df6828e5558695a052c.pdf",
+      "title": "MILLEDGEVILLE MISSILES:",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:00.670Z",
+      "kind": "pdf",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "48152606cbd8af59",
+      "cds": null,
+      "districtCds": "08008399026",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/b6175578b69f4c7794553089385715c4.pdf",
+      "title": "TABLE OF CONTENTS",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:01.552Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,107 @@
+{
+  "cds": "19101990128025",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19101990128025:cee4b615a18b0b80:recess-punishment:p34",
+      "cds": "19101990128025",
+      "docId": "cee4b615a18b0b80",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Classroom/Campus ● Beautification ● Loss of ● Recess/lunch ● Probationary behavior agreement/contract",
+      "page": 34,
+      "sourceUrl": "https://lashonacademy.org/wp-content/uploads/2026/06/Lashon-Parent-Student-Handbook-2026-2027-as-of-6-10-2026.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.381Z",
+      "lastSeen": "2026-11-29T09:00:20.381Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cee4b615a18b0b80:recess-punishment:34:Classroom/Campus ● Beautificatio"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19101990128025:58ba9bcac2c93cb3:recess-punishment:p30",
+      "cds": "19101990128025",
+      "docId": "58ba9bcac2c93cb3",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Classroom/Campus • Beautification • Loss of • Recess/lunch ● Probationary behavior agreement/contract",
+      "page": 30,
+      "sourceUrl": "https://lashonacademy.org/wp-content/uploads/2025/06/Lashon-Parent-Student-Handbook-2024-25-Updated-8-23-2.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.412Z",
+      "lastSeen": "2026-11-29T09:00:20.412Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "58ba9bcac2c93cb3:recess-punishment:30:Classroom/Campus • Beautificatio"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "cee4b615a18b0b80",
+      "cds": "19101990128025",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://lashonacademy.org/wp-content/uploads/2026/06/Lashon-Parent-Student-Handbook-2026-2027-as-of-6-10-2026.pdf",
+      "title": "Lashon Parent Student Handbook 2026-2027 as of 6-10-2026.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:47.531Z",
+      "kind": "pdf",
+      "pages": 115,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4fc0b43c4b932e95",
+      "cds": "19101990128025",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://lashonacademy.org/family-handbook/",
+      "title": "Family Handbook – Lashon Academy Charter School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:47.902Z",
+      "kind": "html",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "58ba9bcac2c93cb3",
+      "cds": "19101990128025",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://lashonacademy.org/wp-content/uploads/2025/06/Lashon-Parent-Student-Handbook-2024-25-Updated-8-23-2.pdf",
+      "title": "Lashon Parent Student Handbook 24-25 English",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:19:48.826Z",
+      "kind": "pdf",
+      "pages": 102,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

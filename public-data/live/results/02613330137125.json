@@ -1,0 +1,22 @@
+{
+  "cds": "02613330137125",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "74a27e331c13fe14",
+      "cds": null,
+      "districtCds": "02613330000000",
+      "scope": "district",
+      "url": "https://alpinecoe.k12.ca.us/files/user/9/file/25-26-Annual-Parental-Notification(1).pdf",
+      "title": "ACOE/ACUSD addendum 26-27",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:12:47.116Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-edc-47605-sub-d2a",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "0a3440e0cd2bbb6d",
+      "familyId": "CA-school:07616480000000:07616480115063,07616486115703|general-handbook:aca acaii acaacaii",
+      "title": "2025-2026 Family.Handbook.ACA&ACAII",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "07616480115063",
+        "07616486115703"
+      ],
+      "pages": [
+        33
+      ],
+      "quotes": []
+    }
+  ]
+}

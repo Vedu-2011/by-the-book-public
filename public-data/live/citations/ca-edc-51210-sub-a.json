@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-51210-sub-a",
+  "code": "edc",
+  "section": "51210",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "f8138268891d4b96",
+      "familyId": "CA-school:56738740000000:56738746107528|ohes edit",
+      "title": "OHES Handbook 26-27 (final)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56738746107528"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    }
+  ]
+}

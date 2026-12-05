@@ -1,0 +1,36 @@
+{
+  "cds": "12755150127407",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7926f2f309ebfb49",
+      "cds": null,
+      "districtCds": "12755150000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787244135/eurekacityschoolsorg/r9neceymeyvgi4hqyops/ParentHandbook26-271.pdf",
+      "title": "Eng Parent Handbook 26-27 .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:47.535Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "bab37a9e56cbb159",
+      "cds": null,
+      "districtCds": "12755150000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1743629404/eurekacityschoolsorg/sdkbmpt1mudzal0jzzkb/SPANISHParentHandbook24-25FINALdocx.pdf",
+      "title": "SPANISH Parent Handbook 24-25 FINAL.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:15:47.728Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

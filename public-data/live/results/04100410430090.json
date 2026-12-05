@@ -1,0 +1,36 @@
+{
+  "cds": "04100410430090",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "93d7bcc045650e04",
+      "cds": "04100410430090",
+      "districtCds": "04100410000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/addb0e78-f85d-497d-bf15-07e3f10547d4/HS_2026-27%20Handbook_FINAL.pdf",
+      "title": "2026-2027 Annual Parent & Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:16.211Z",
+      "kind": "pdf",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7e7d984da179652b",
+      "cds": "04100410430090",
+      "districtCds": "04100410000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/210adbfa-0b4f-43df-ae46-16dbb02bff58/2026-27%20Butte%20COE%20Annual%20Parental%20Notifications_Final.pdf",
+      "title": "REDLINED Butte COE Parental Notifications 2023  (M0196484.DOCX;4)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:15.595Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

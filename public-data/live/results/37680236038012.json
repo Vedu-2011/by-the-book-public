@@ -1,0 +1,22 @@
+{
+  "cds": "37680236038012",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ede3d371c0c71d16",
+      "cds": "37680236038012",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784313008/cvesdorg/l6p1tbemedr5wp5kzk7v/SunnysideHandbook2026-27.pdf",
+      "title": "SunnysideHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:59.942Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

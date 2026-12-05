@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "findingId": "080083990262001:48152606cbd8af59:il-recess:p15",
+  "findingIds": [
+    "080083990262001:48152606cbd8af59:il-recess:p15"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "48152606cbd8af59",
+    "title": "TABLE OF CONTENTS",
+    "url": "https://content.myconnectsuite.com/api/documents/b6175578b69f4c7794553089385715c4.pdf",
+    "fileHash": "116fcdc317572c7de1391f391a19d76a2d8fde2114d534e1829dc4ed0afbe72a",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/48152606cbd8af59.jsonl"
+  },
+  "page": 15,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "0b419b5f4296"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "the teacher may direct the student to stay in the classroom to study",
+      "page": 15,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "the teacher may direct the student to stay in the classroom to study",
+      "page": 15,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "incomplete_work",
+      "words": "If a student doesn’t have his/her work completed",
+      "page": 15,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 did not finish a schoolwork assignment.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "the teacher may direct the student to stay in the classroom to study",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "incomplete_work"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "the teacher may direct the student to stay in the classroom to study"
+          ],
+          "force": [
+            "the teacher may direct the student to stay in the classroom to study"
+          ],
+          "reason": [
+            "If a student doesn’t have his/her work completed"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "68ce4f3e7cddd0268cfbc5390106c603865ec07499ea3d5508aecbf8a9cd65a4",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:00.132Z"
+}

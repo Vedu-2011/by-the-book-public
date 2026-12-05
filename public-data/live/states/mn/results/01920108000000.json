@@ -1,0 +1,50 @@
+{
+  "cds": "01920108000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dbf4ebf997239558",
+      "cds": "01920108000000",
+      "districtCds": "01920100000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1vpJ2kEZz4uZerrBnIzwk6jK4VTC8WoRU/edit",
+      "title": "Meadowview Handbook.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:39.958Z",
+      "kind": "gdoc",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "334422e09ab6fabf",
+      "cds": "01920108000000",
+      "districtCds": "01920100000000",
+      "scope": "school",
+      "url": "https://mves.farmington.k12.mn.us/mves-families/student-and-family-handbook",
+      "title": "Student and Family Handbook - Meadowview Elementary",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:40.522Z",
+      "kind": "html",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d86368156918594a",
+      "cds": null,
+      "districtCds": "01920100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1749365878/farmingtonk12mnus/eqvfqmb3bm8i1hspubhu/KHandbook2021133.pdf",
+      "title": "KHandbook2021133.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:40.534Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

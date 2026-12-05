@@ -1,0 +1,22 @@
+{
+  "cds": "04615316112999",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bb135fb4cebf0a57",
+      "cds": "04615316112999",
+      "districtCds": "04615310000000",
+      "scope": "school",
+      "url": "https://www.pcmsbulldogs.org/wp-content/uploads/2026/06/2026-2027-PCMS-Parent-Student-Handbook-1.pdf",
+      "title": "2026-2027 PCMS Parent-Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:24.050Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37680236109771",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9febd913b1d954f5",
+      "cds": "37680236109771",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1747414716/cvesdorg/luijk0eflzbk7jucqmmc/14-15ParentHandbookEnglish.pdf",
+      "title": "The faculty and staff of Clear View Charter School welcome you and your family",
+      "schoolYear": "2014-15",
+      "fetchedAt": "2026-11-26T03:14:56.138Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

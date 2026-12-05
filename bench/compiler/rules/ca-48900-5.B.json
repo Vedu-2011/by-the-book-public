@@ -1,0 +1,174 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "docs/law-audit/official/ca-edc-48900-5.md",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48900.5",
+    "read": "2026-11-29",
+    "lawHash": "b1ae7ca88e958acded79c6f2a1182c13d98fd9f463537c50b46ed5429e680a0d",
+    "model": "claude-haiku-5-5",
+    "instructions": "B",
+    "promptHash": "42e12e217d094a98",
+    "rounds": 1
+  },
+  "newWords": [],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ca-48900-5",
+    "cardId": "draft",
+    "title": "Suspension only after other means of correction fail",
+    "state": "CA",
+    "lawFile": "docs/law-audit/official/ca-edc-48900-5.md",
+    "lawCite": "Cal. Educ. Code § 48900.5",
+    "topic": "pupil suspension and other means of correction",
+    "covered": {
+      "grades": [
+        -1,
+        12
+      ],
+      "years": [
+        2024,
+        2099
+      ],
+      "words": [
+        "a pupil, including an individual with exceptional needs, as defined in Section 56026"
+      ],
+      "unknownYears": [
+        2024,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "suspend_without_other_means",
+        "action": "suspension",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "first_offense_danger",
+            "when": [
+              {
+                "meaning": "danger"
+              }
+            ],
+            "words": "a pupil, including an individual with exceptional needs, as defined in Section 56026, may be suspended, subject to Section 1415 of Title 20 of the United States Code, for any of the reasons enumerated in Section 48900 upon a first offense, if the principal or superintendent of schools determines that the pupil violated subdivision (a), (b), (c), (d), or (e) of Section 48900 or that the pupil’s presence causes a danger to persons."
+          }
+        ],
+        "words": "Suspension, including supervised suspension as described in Section 48911.1, shall be imposed only when other means of correction fail to bring about proper conduct."
+      }
+    ],
+    "meanings": [
+      {
+        "id": "danger",
+        "question": "Does the pupil's presence cause a danger to persons?",
+        "words": "or that the pupil’s presence causes a danger to persons"
+      },
+      {
+        "id": "supervised_counts",
+        "question": "Does a supervised suspension under Section 48911.1 count as a suspension?",
+        "words": "including supervised suspension as described in Section 48911.1",
+        "action": {
+          "from": "other",
+          "as": "suspension"
+        }
+      },
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "Suspension, including supervised suspension as described in Section 48911.1, shall be imposed only when other means of correction fail to bring about proper conduct."
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "Suspension, including supervised suspension as described in Section 48911.1, shall be imposed only when other means of correction fail to bring about proper conduct."
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "A school district may document the other means of correction used and place that documentation in the pupil’s record, which may be accessed pursuant to Section 49069.7.",
+        "why": "Permission about record-keeping, not a ban or exception on a consequence."
+      },
+      {
+        "words": "Other means of correction include, but are not limited to, the following:",
+        "why": "Definitional list of examples, not a duty, ban or exception."
+      },
+      {
+        "words": "subject to Section 1415 of Title 20 of the United States Code",
+        "why": "Qualifier on the exception that depends on federal law outside the statute; not encoded as a separate test."
+      },
+      {
+        "words": "local educational agencies are encouraged to have both the victim and perpetrator engage in a restorative justice practice",
+        "why": "Uses 'encouraged', not a shall/must duty or ban; advisory only."
+      }
+    ]
+  }
+}

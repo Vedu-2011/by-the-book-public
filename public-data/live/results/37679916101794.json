@@ -1,0 +1,36 @@
+{
+  "cds": "37679916101794",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e3312373fe6c7154",
+      "cds": null,
+      "districtCds": "37679910000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1759492667/cajonvalleynet/kmvoybt7k0otzjvp3wtx/25_26_Annual_Notification.pdf",
+      "title": "Final Copy of 25/26 Annual Notification.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:24.026Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fa5690271b1f804e",
+      "cds": null,
+      "districtCds": "37679910000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1759492669/cajonvalleynet/akzekny8rveexehqvw7j/25_26_Annual_Notification_Spanish.pdf",
+      "title": "Working SDCOE AN Template 2024-25 FINAL Eng .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:24.934Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

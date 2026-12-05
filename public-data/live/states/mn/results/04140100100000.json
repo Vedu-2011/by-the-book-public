@@ -1,0 +1,64 @@
+{
+  "cds": "04140100100000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04140100100000:090eb84c49d5ccb9:mn-recess:p4",
+      "cds": "04140100100000",
+      "docId": "090eb84c49d5ccb9",
+      "ruleId": "mn-recess",
+      "level": "clear",
+      "quote": "Failure to receive this approval will result in loss of recess time, after-school",
+      "page": 4,
+      "sourceUrl": "https://resources.finalsite.net/images/v1786558876/minneotaschoolsorg/bgt2fdawmpjsczrfkphu/MinneotaElementaryStudentandFamilyHandbook26-27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:01.946Z",
+      "lastSeen": "2026-11-28T04:21:01.946Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "090eb84c49d5ccb9:mn-recess:4:Failure to receive this approval"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "9e3edd4f416c2f07",
+      "cds": null,
+      "districtCds": "04140100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783622686/minneotaschoolsorg/w2jbln8sh0qkxpz5pp5k/2026-2027StudentOne-to-OneHandbook-FINAL.pdf",
+      "title": "Microsoft Word - Approved Student One-to-One Handbook 2025-2026",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:38.983Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "090eb84c49d5ccb9",
+      "cds": null,
+      "districtCds": "04140100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786558876/minneotaschoolsorg/bgt2fdawmpjsczrfkphu/MinneotaElementaryStudentandFamilyHandbook26-27.pdf",
+      "title": "Minneota Elementary Student and Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:39.378Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

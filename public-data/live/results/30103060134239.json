@@ -1,0 +1,22 @@
+{
+  "cds": "30103060134239",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a1a198e36ff0dfe0",
+      "cds": "30103060134239",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://epiccalifornia.org/app/uploads/2026/08/Epic-California-Academy-Student-Family-Handbook-2026-2027.pdf",
+      "title": "Epic California Academy Student-Family Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:46.100Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

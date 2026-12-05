@@ -1,0 +1,22 @@
+{
+  "cds": "31668866111694",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c7ed1101a03210a5",
+      "cds": null,
+      "districtCds": "31668860000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1UL6f0jQlN6pxTAp1Fk-Wt3_rrvh6RPZZmWvEhtr-DoU/edit",
+      "title": "2026/27 PHUSD Before/After Care Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:30.768Z",
+      "kind": "gdoc",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

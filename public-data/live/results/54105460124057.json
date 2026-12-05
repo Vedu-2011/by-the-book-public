@@ -1,0 +1,22 @@
+{
+  "cds": "54105460124057",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ebfdee02d32f3366",
+      "cds": "54105460124057",
+      "districtCds": "54105460000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/17qR6t8NKr_4r01tkM576nvS3hqGi6JZ396qd3jbRROA/edit",
+      "title": "26-27 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:11.992Z",
+      "kind": "gdoc",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "01180101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "dfa42219bd9beb71",
+      "cds": null,
+      "districtCds": "01180100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786662513/isd118k12mnus/i5df5f8tkfn6b5x0dtf1/Student_FamilyHandbook2026-2027-FINAL1.pdf",
+      "title": "Student_FamilyHandbook2026-2027-FINAL1.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:49.582Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "63936f27fb07ba3a",
+      "cds": null,
+      "districtCds": "01180100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1755101775/isd118k12mnus/nsh7wm6ah3gx1h9oxbvu/Student_FamilyHandbook2025-2026-FINAL1.pdf",
+      "title": "Parent/Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:40:52.180Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

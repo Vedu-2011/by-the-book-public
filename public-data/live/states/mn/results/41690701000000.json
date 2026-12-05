@@ -1,0 +1,36 @@
+{
+  "cds": "41690701000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c35274d495cc318f",
+      "cds": "41690701000000",
+      "districtCds": "41690700000000",
+      "scope": "school",
+      "url": "https://www.stonebridgeworldschool.org/wp-content/uploads/2024/08/Student-Handbook-24-25-Master-Current.pdf",
+      "title": "handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-28T01:42:01.357Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f03c1564d9c70a89",
+      "cds": "41690701000000",
+      "districtCds": "41690700000000",
+      "scope": "school",
+      "url": "https://www.stonebridgeworldschool.org/wp-content/uploads/2026/09/Student-Handbook-26-27.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:42:02.236Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

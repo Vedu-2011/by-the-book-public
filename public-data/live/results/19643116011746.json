@@ -1,0 +1,22 @@
+{
+  "cds": "19643116011746",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "17fe159e7f3c3026",
+      "cds": null,
+      "districtCds": "19643110000000",
+      "scope": "district",
+      "url": "https://www.bhusd.org/userfiles/bhusdmvc/2025-2026%20Annual%20Notification%20of%20Right%20and%20Responsibilities%20of%20Parents%20and%20Guardians.pdf",
+      "title": "2025-2026 Annual Notification of Right and Responsibilities of Parents and Guardians - Google Docs",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:05.672Z",
+      "kind": "pdf",
+      "pages": 97,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

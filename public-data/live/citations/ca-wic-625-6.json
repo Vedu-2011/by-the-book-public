@@ -1,0 +1,59 @@
+{
+  "citationId": "ca-wic-625-6",
+  "code": "wic",
+  "section": "625.6",
+  "status": "in_force",
+  "changeDate": "2021-01-01",
+  "handbooks": [
+    {
+      "handbookId": "446871d1dda74199",
+      "familyId": "CA-school:30664640000000:30664646115406|8908628931567264872",
+      "title": "Handbook",
+      "schoolYear": "2021-22",
+      "schoolCds": [
+        "30664646115406"
+      ],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6d9154ca306dcd08",
+      "familyId": "CA-school:30664640000000:30664646058929|general-handbook:cusd middle 20middle 20school 20student 20handbook",
+      "title": "CUSD Middle School Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30664646058929"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c9c1c7096b3afec9",
+      "familyId": "CA-school:30664640000000:30664646117642|general-handbook:middle 20middle 20school 20student 20handbook",
+      "title": "26-27 Middle School Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30664646117642"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f5cae2cbee212ae0",
+      "familyId": "CA-district:36675870000000:|hb with annual notice edit",
+      "title": "2026-2027 Parent Student HB with Annual Notice Eng .docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    }
+  ]
+}

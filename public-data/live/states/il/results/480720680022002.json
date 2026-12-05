@@ -1,0 +1,22 @@
+{
+  "cds": "480720680022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bb984c3df706d557",
+      "cds": null,
+      "districtCds": "48072068002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1P7nxbS6zrz3Fzy2uBQw6TRW8R8TR5OLoSCcjGo-1bDw/edit",
+      "title": "2026- 2027 Oak Grove Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:19.193Z",
+      "kind": "gdoc",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

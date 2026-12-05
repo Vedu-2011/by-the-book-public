@@ -1,0 +1,79 @@
+{
+  "cds": "56105610121756",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "56105610121756:c00cfee1d203f01f:recess-punishment:p31",
+      "cds": "56105610121756",
+      "docId": "c00cfee1d203f01f",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school during which time they work on homework.",
+      "page": 31,
+      "sourceUrl": "https://bridgescharter.org/wp-content/uploads/2024/06/Family-Handbook-2024-2025-Final-Copy.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.310Z",
+      "lastSeen": "2026-11-29T09:00:11.310Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c00cfee1d203f01f:recess-punishment:31:Require students to attend in-sc"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "561fe9d781c3f8df",
+      "cds": "56105610121756",
+      "districtCds": "56105610000000",
+      "scope": "school",
+      "url": "https://bridgescharter.org/wp-content/uploads/2026/04/New-Family-Handbook-2026-2027.docx.pdf",
+      "title": "New Family Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:14.138Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c00cfee1d203f01f",
+      "cds": "56105610121756",
+      "districtCds": "56105610000000",
+      "scope": "school",
+      "url": "https://bridgescharter.org/wp-content/uploads/2024/06/Family-Handbook-2024-2025-Final-Copy.pdf",
+      "title": "Student and Family Handbook 2024-2025",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:13:15.358Z",
+      "kind": "pdf",
+      "pages": 93,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8e0259d1cc186434",
+      "cds": "56105610121756",
+      "districtCds": "56105610000000",
+      "scope": "school",
+      "url": "https://bridgescharter.org/wp-content/uploads/2022/08/PlaygroundHandbook-1.pdf",
+      "title": "Deerfield",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:14.169Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

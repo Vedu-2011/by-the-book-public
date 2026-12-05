@@ -1,0 +1,22 @@
+{
+  "cds": "52715486053532",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4ff2eb97e14123e3",
+      "cds": null,
+      "districtCds": "52715480000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/746082dd-1732-4669-a83c-79d0fe7e43c9/Spanish%2025-26%20Student%20Handbook%20ENG.pdf",
+      "title": "Spanish 25-26 Student Handbook ENG",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:17:03.201Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

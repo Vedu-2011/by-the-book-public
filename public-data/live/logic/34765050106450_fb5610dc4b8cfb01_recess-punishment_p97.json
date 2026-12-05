@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "findingId": "34765050106450:fb5610dc4b8cfb01:recess-punishment:p97",
+  "findingIds": [
+    "34765050106450:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765050108795:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765050142380:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765053430634:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056032932:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056032940:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056032957:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033336:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033351:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033385:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033419:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033427:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033435:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033443:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033450:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033476:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033484:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033492:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033500:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033518:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033526:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033542:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033559:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033575:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033583:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033609:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033617:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056033633:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056066682:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056105985:fb5610dc4b8cfb01:recess-punishment:p97",
+    "34765056112064:fb5610dc4b8cfb01:recess-punishment:p97"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "fb5610dc4b8cfb01",
+    "title": "Twin Rivers - Student & Family Handbook",
+    "url": "https://www.trusd.net/StudentsFamilies/Parent-Resources/Student--Family-Handbook/",
+    "fileHash": "c37a1c71453f4f452c8e292e9c000e8e684e8e3b711e997da8dd320dda210344",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/fb5610dc4b8cfb01.jsonl"
+  },
+  "page": 97,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "2893a2878062"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+      "page": 97,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+      "page": 97,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Discipline, which may include restriction from participation in school activities, including recess",
+      "page": 97,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Students who misbehave can be assigned to a supervised area for a specified period of time after school, during recess, or during the school day.",
+      "page": 97,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Students who misbehave can be assigned to a supervised area for a specified period of time after school, during recess, or during the school day.",
+      "page": 97,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Students who misbehave",
+      "page": 97,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation"
+          ],
+          "force": [
+            "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation"
+          ],
+          "reason": [
+            "Discipline, which may include restriction from participation in school activities, including recess"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Students who misbehave can be assigned to a supervised area for a specified period of time after school, during recess, or during the school day."
+          ],
+          "force": [
+            "Students who misbehave can be assigned to a supervised area for a specified period of time after school, during recess, or during the school day."
+          ],
+          "reason": [
+            "Students who misbehave"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "69b616129b44930ec8ef4a569d2f64dc5c240a23543805a4bcf3f76ab8c47a39",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:30.998Z"
+}

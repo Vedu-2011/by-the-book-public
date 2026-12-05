@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-edc-51101-sub-a7",
+  "code": "edc",
+  "section": "51101",
+  "status": "in_force",
+  "changeDate": "2026-09-27",
+  "handbooks": [
+    {
+      "handbookId": "b29db772b6bad2c8",
+      "familyId": "CA-district:52715550000000:|general-handbook:20student 20handbook",
+      "title": "26-27 Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c2ef4ed254c48622",
+      "familyId": "CA-district:31668030000000:|districthandbook6526 districthandbook6526",
+      "title": "2026-2027DistrictHandbook6526.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        63
+      ],
+      "quotes": []
+    }
+  ]
+}

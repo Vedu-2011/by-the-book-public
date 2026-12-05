@@ -1,0 +1,22 @@
+{
+  "cds": "09-I022:125",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "18563d8c663c184b",
+      "cds": null,
+      "districtCds": "09-I022",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1794324825/piedmontschoolsorg/saqz9pnzl0cr6khhysnp/2026-27PiedmontSchoolsHandbook3.pdf",
+      "title": "2026-27 Piedmont Schools Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:54.885Z",
+      "kind": "pdf",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

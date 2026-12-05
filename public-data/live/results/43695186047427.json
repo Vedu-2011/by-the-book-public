@@ -1,0 +1,22 @@
+{
+  "cds": "43695186047427",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "270acbdab520ed05",
+      "cds": "43695186047427",
+      "districtCds": "43695180000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ssd26k_a2aNDDGQn4PvvFXcOmZaPYgcHkfheGXEpmhw/edit",
+      "title": "Gardner Bullis Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:39.696Z",
+      "kind": "gdoc",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

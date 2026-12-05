@@ -1,0 +1,93 @@
+{
+  "cds": "57726786056303",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "57726786056303:b712ff473a493c53:recess-punishment:p14",
+      "cds": "57726786056303",
+      "docId": "b712ff473a493c53",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Loss of recess-will not interfere with the mandatory 30 minutes of recess.",
+      "page": 14,
+      "sourceUrl": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/Willett%20Family%20Handbook%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.565Z",
+      "lastSeen": "2026-11-29T09:00:14.565Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b712ff473a493c53:recess-punishment:14:Loss of recess-will not interfer"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "57726786056303:b712ff473a493c53:recess-punishment:p15",
+      "cds": "57726786056303",
+      "docId": "b712ff473a493c53",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "K-3 students: lose recess/time out ● 4-6 students: removal from class",
+      "page": 15,
+      "sourceUrl": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/Willett%20Family%20Handbook%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:14.568Z",
+      "lastSeen": "2026-11-29T09:00:14.568Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b712ff473a493c53:recess-punishment:15:K-3 students: lose recess/time o"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "b712ff473a493c53",
+      "cds": "57726786056303",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/Willett%20Family%20Handbook%202025-26.pdf",
+      "title": "Copy of Copy of Copy of Willett Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:22.162Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "750bad7d22d357af",
+      "cds": "57726786056303",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/quick%20links/Student%20HandbookFInal.pdf",
+      "title": "Willett Student Handbook",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:15:23.687Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

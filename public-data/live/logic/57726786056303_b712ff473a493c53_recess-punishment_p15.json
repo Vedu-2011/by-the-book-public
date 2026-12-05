@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "findingId": "57726786056303:b712ff473a493c53:recess-punishment:p15",
+  "findingIds": [
+    "57726786056303:b712ff473a493c53:recess-punishment:p15"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "b712ff473a493c53",
+    "title": "Copy of Copy of Copy of Willett Handbook 2025-26",
+    "url": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/Willett%20Family%20Handbook%202025-26.pdf",
+    "fileHash": "4fd061b2b7fa8188f65663ea15361b951f72558bac4b556d130d7146c3bcc5e7",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/b712ff473a493c53.jsonl"
+  },
+  "page": 15,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "7beca4f2c83f"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "K-3 students: lose recess/time out",
+      "page": 15,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences for 1st Time or Less Serious Offenses: ● Counsel student ● Formal apology (verbal or written) ● K-3 students: lose recess/time out",
+      "page": 15,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Consequences for 1st Time or Less Serious Offenses",
+      "page": 15,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "grades",
+      "value": "K-3",
+      "words": "K-3 students: lose recess/time out",
+      "page": 15,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "K-3 students: lose recess/time out",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": []
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "passages": [
+      {
+        "page": 12,
+        "start": 1346,
+        "end": 2246,
+        "why": "in accordance with"
+      },
+      {
+        "page": 12,
+        "start": 2527,
+        "end": 3427,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0002275,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": [
+          0,
+          3
+        ],
+        "words": {
+          "consequence": [
+            "K-3 students: lose recess/time out"
+          ],
+          "force": [
+            "Consequences for 1st Time or Less Serious Offenses: ● Counsel student ● Formal apology (verbal or written) ● K-3 students: lose recess/time out"
+          ],
+          "reason": [
+            "Consequences for 1st Time or Less Serious Offenses"
+          ],
+          "grades": [
+            "K-3 students: lose recess/time out"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "ed0525b41c2046fe7fa675f467b8599e073a7fafc63b51b431799f7f7b0cbb98",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:57.342Z"
+}

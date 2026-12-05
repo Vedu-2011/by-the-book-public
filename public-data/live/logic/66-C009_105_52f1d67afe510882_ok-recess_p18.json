@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "findingId": "66-C009:105:52f1d67afe510882:ok-recess:p18",
+  "findingIds": [
+    "66-C009:105:52f1d67afe510882:ok-recess:p18"
+  ],
+  "ruleId": "ok-recess",
+  "cardId": "ok-recess",
+  "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+  "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+  "doc": {
+    "id": "52f1d67afe510882",
+    "title": "Justus-Tiawah Handbook FY27",
+    "url": "https://docs.google.com/document/d/1NV5j42jKQ4NAnmuJYMQucOapR4bvbEZ_yIRw_gLbLI8/edit",
+    "fileHash": "fec4949ef9fc54abd3fe81dca433b6125efb4a9dbe6b8d997a7bfb79284c499e",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/ok/text/52f1d67afe510882.jsonl"
+  },
+  "page": 18,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "3b1d04bd8385"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Students who do not do or complete their homework may be kept inside during recess to complete their assignments",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "may be kept inside during recess to complete their assignments",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "incomplete_work",
+      "words": "Students who do not do or complete their homework",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 did not finish a schoolwork assignment.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Students who do not do or complete their homework may be kept inside during recess to complete their assignments",
+    "lawSays": "70 O.S. § 11-103.9(D) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "No student shall be prohibited from participating in recess as a form of discipline.",
+      "as a form of discipline"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "incomplete_work"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Students who do not do or complete their homework may be kept inside during recess to complete their assignments"
+          ],
+          "force": [
+            "may be kept inside during recess to complete their assignments"
+          ],
+          "reason": [
+            "Students who do not do or complete their homework"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "e50f83330f287d86b2ed95cb368005118747c1509943d7d86a9359e2b1148849",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "1d80463466c2c308",
+  "defenderPromptHash": "157dc17f04e609c0",
+  "checkedAt": "2026-12-03T05:52:12.454Z"
+}

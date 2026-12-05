@@ -1,0 +1,22 @@
+{
+  "cds": "130410050042002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e3e958bf1b8db67e",
+      "cds": null,
+      "districtCds": "13041005004",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1mobURZcjCyCKlNbCu4LYoe33CmUwCpwT2ChvWIjlv8g/edit",
+      "title": "2026-2027 Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:18.151Z",
+      "kind": "gdoc",
+      "pages": 111,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

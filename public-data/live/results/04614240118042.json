@@ -1,0 +1,80 @@
+{
+  "cds": "04614240118042",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04614240118042:e4f7d14e181b3759:recess-punishment:p29",
+      "cds": "04614240118042",
+      "docId": "e4f7d14e181b3759",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "The student may be asked to participate in community service at recess Level 2 Infractions & Consequence Examples:",
+      "page": 29,
+      "sourceUrl": "https://www.forestranchcharter.org/uploads/9/4/6/1/946103/26-27_frcs_student_handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.235Z",
+      "lastSeen": "2026-11-29T09:00:16.235Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e4f7d14e181b3759:recess-punishment:29:The student may be asked to part"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "e4f7d14e181b3759",
+      "cds": "04614240118042",
+      "districtCds": "04614240000000",
+      "scope": "school",
+      "url": "https://www.forestranchcharter.org/uploads/9/4/6/1/946103/26-27_frcs_student_handbook.pdf",
+      "title": "Microsoft Word - 26-27  Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:54.111Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "863ed80b2d98f9d4",
+      "cds": "04614240118042",
+      "districtCds": "04614240000000",
+      "scope": "school",
+      "url": "https://www.forestranchcharter.org/uploads/9/4/6/1/946103/middle_school_student_handbook__updated_for_26_27_school_year_.pdf",
+      "title": "Middle School Student Handbook (Updated for 26/27 School Year)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:55.056Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "327fb34b51d0ca5a",
+      "cds": "04614240118042",
+      "districtCds": "04614240000000",
+      "scope": "school",
+      "url": "https://www.forestranchcharter.org/uploads/9/4/6/1/946103/bp3000_-_student_handbook_revised_8-11-11.pdf",
+      "title": "Microsoft Word - BP3000 - Student Handbook revised 8-11-11",
+      "schoolYear": "2011-12",
+      "fetchedAt": "2026-11-26T03:15:54.520Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

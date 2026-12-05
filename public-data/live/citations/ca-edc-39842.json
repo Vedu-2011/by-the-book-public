@@ -1,0 +1,42 @@
+{
+  "citationId": "ca-edc-39842",
+  "code": "edc",
+  "section": "39842",
+  "status": "in_force",
+  "changeDate": "2000-01-01",
+  "handbooks": [
+    {
+      "handbookId": "39b15109e635de92",
+      "familyId": "CA-district:43694500000000:|general-handbook:fmsd 25 26 fmsdparent handbook25 26",
+      "title": "FMSD Parent Handbook 25 - 26 - ENGLISH - Final",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7cf72caeefec6aa1",
+      "familyId": "CA-district:37683610000000:|general-handbook:handbook website version 20parent 20handbook",
+      "title": "Parent Handbook_Website Version",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "972c9ed883980532",
+      "familyId": "CA-district:15633620000000:|pbvusd annual notice pbvusdannualnotice parent",
+      "title": "PBVUSD Annual Notice/Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    }
+  ]
+}

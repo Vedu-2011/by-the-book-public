@@ -1,0 +1,22 @@
+{
+  "cds": "08030100100000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0be8131a6bb5a6dd",
+      "cds": null,
+      "districtCds": "08030100000000",
+      "scope": "district",
+      "url": "https://www.wheaton.k12.mn.us/440197_2",
+      "title": "Wheaton Area Schools - Annual Notifications",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:40.885Z",
+      "kind": "html",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

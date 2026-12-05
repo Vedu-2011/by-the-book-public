@@ -1,0 +1,22 @@
+{
+  "cds": "19647330131904",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7e51e95ebd26b8c5",
+      "cds": "19647330131904",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.libertascollegeprep.org/s/Student-and-Family-Handbook-1-2.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:05.800Z",
+      "kind": "pdf",
+      "pages": 203,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

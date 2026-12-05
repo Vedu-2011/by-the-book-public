@@ -1,0 +1,66 @@
+{
+  "cds": "04100410139493",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04100410139493:2cf215dd67322a53:defiance-suspension:p9",
+      "cds": "04100410139493",
+      "docId": "2cf215dd67322a53",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "when their behavior significantly disrupts the learning of other students, suspension may be considered.",
+      "page": 9,
+      "sourceUrl": "https://buttecountyselpa.org/uploads/files/files/BASES_2026-27%20Handbook_FINAL.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.115Z",
+      "lastSeen": "2026-11-29T09:00:11.117Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "2cf215dd67322a53:defiance-suspension:9:when their behavior significantl"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "0b25a22ef0f6cff2",
+      "cds": null,
+      "districtCds": "04100410000000",
+      "scope": "district",
+      "url": "https://www.bcoe.org//documents/Expanded%20Learning/Parent_Student_Handbook_2023.pdf",
+      "title": "Parent-Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:12:59.146Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "2cf215dd67322a53",
+      "cds": "04100410139493",
+      "districtCds": "04100410000000",
+      "scope": "school",
+      "url": "https://buttecountyselpa.org/uploads/files/files/BASES_2026-27%20Handbook_FINAL.pdf",
+      "title": "Annual\nPARENT & STUDENT Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:59.763Z",
+      "kind": "pdf",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

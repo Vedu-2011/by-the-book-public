@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "findingId": "57726780111401:4d6752b260f38579:recess-punishment:p13",
+  "findingIds": [
+    "57726780111401:4d6752b260f38579:recess-punishment:p13"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "4d6752b260f38579",
+    "title": "KES Parent Handbook 2019",
+    "url": "http://djusd-korematsu.ss18.sharpschool.com/UserFiles/Servers/Server_1996059/File/Kor%20Handbook.pdf",
+    "fileHash": "3cf81be6261968865626034c7eebfc3db8ca0dde502115c837f1695560b7bf2d",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/4d6752b260f38579.jsonl"
+  },
+  "page": 13,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "c2c38acd8b2f"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "loses recess privileges for the day",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "In-house suspension (student completes assignments in another classroom and loses recess privileges for the day).",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "In-house suspension (student completes assignments in another classroom and loses recess privileges for the day).",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "loses recess privileges for the day",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "passages": [
+      {
+        "page": 7,
+        "start": 0,
+        "end": 862,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001547,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "loses recess privileges for the day"
+          ],
+          "force": [
+            "In-house suspension (student completes assignments in another classroom and loses recess privileges for the day)."
+          ],
+          "reason": [
+            "In-house suspension (student completes assignments in another classroom and loses recess privileges for the day)."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "45c41431ba7cffcc5eb74006b2f1bba8f0df3ee081413d64ac033c9e8c6d1533",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 16,
+    "conflictCases": 16
+  },
+  "checkerOutputHash": "e6d28d8538d15ca4fa3891d305717eb9942eafa6b4c3369a3441f3635866f8e5",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:57.022Z"
+}

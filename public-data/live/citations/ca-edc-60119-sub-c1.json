@@ -1,0 +1,37 @@
+{
+  "citationId": "ca-edc-60119-sub-c1",
+  "code": "edc",
+  "section": "60119",
+  "status": "in_force",
+  "changeDate": "2023-09-25",
+  "handbooks": [
+    {
+      "handbookId": "8f9cbfc47db53066",
+      "familyId": "CA-school:21654580000000:21654586058622|general-handbook:davidson edit",
+      "title": "_Davidson Student and Parent Handbook-26-27 (English)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "21654586058622"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c59e50dc5f946760",
+      "familyId": "CA-district:49709120000000:+district:49709200000000:+school:49709120000000:49709126052104+school:49709120000000:49709126052153+school:49709120000000:49709126066385|2026-2027 handbook english",
+      "title": "2026-2027 Handbook English",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "49709126052104",
+        "49709126052153",
+        "49709126066385"
+      ],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    }
+  ]
+}

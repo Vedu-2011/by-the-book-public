@@ -1,0 +1,36 @@
+{
+  "id": "repealed:ca-edc-44807-5:35ab02f66120c602:p44:248f48fba7",
+  "kind": "repealed-rule",
+  "state": "CA",
+  "ruleId": "ca-edc-44807-5",
+  "docId": "35ab02f66120c602",
+  "sourceUrl": "https://resources.finalsite.net/images/v1754276122/sequoiaunionorg/xgjh06tzvc8fdljntyln/StudentHandbook2025-26.pdf",
+  "page": 44,
+  "quote": "(cf. 6145.2 - Athletic Competition) Legal Reference: EDUCATION CODE 32280-32288 School safety plans 35146 Closed sessions 35291 Rules 35291.5-35291.7 School-adopted discipline rules 37223 Weekend classes 44807.5 Restriction from recess 48900-48926 Suspension and expulsion 48980-48985 Notification of parent/guardian 49000-49001 Prohibition of corporal punishment 49330-49335 Injurious objects CIVIL CODE 1714.1 Parental liability for child's misconduct CODE OF REGULATIONS, TITLE 5 307 Participation",
+  "lawStart": "2024-01-01",
+  "findingIds": [],
+  "cds": [],
+  "linkUsed": "https://resources.finalsite.net/images/v1754276122/sequoiaunionorg/xgjh06tzvc8fdljntyln/StudentHandbook2025-26.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-11-18",
+      "timestamp": "20251118050746",
+      "archiveUrl": "https://web.archive.org/web/20251118050746/https://resources.finalsite.net/images/v1754276122/sequoiaunionorg/xgjh06tzvc8fdljntyln/StudentHandbook2025-26.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-11-18",
+  "lastSeen": "2025-11-18",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

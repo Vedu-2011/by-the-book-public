@@ -1,0 +1,107 @@
+{
+  "cds": "52715306053524",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "52715306053524:ba6c893c4d203c8e:recess-punishment:p5",
+      "cds": "52715306053524",
+      "docId": "ba6c893c4d203c8e",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Loss of recess may also be assigned after the first offense, if the teacher or administrators deem it necessary.",
+      "page": 5,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/37806b44-8f0a-457f-9a1c-9593e909a5d4/Parent%20Handbook%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.203Z",
+      "lastSeen": "2026-11-29T09:00:16.203Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ba6c893c4d203c8e:recess-punishment:5:Loss of recess may also be assig"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "52715306053524:ba6c893c4d203c8e:recess-punishment:p16",
+      "cds": "52715306053524",
+      "docId": "ba6c893c4d203c8e",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Loss of privileges (recess, athletics, fieldtrips, etc.)",
+      "page": 16,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/37806b44-8f0a-457f-9a1c-9593e909a5d4/Parent%20Handbook%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.207Z",
+      "lastSeen": "2026-11-29T09:00:16.207Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ba6c893c4d203c8e:recess-punishment:16:Loss of privileges (recess, athl"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "52715306053524:ba6c893c4d203c8e:recess-punishment:p17",
+      "cds": "52715306053524",
+      "docId": "ba6c893c4d203c8e",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "TIME OUT: A disciplinary measure given whereby a student misses out on recess time. TIME OWED: A behavior modification measure resulting in a student spending extended time in the classroom or office (under staff supervision) during recess or after school.",
+      "page": 17,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/37806b44-8f0a-457f-9a1c-9593e909a5d4/Parent%20Handbook%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.215Z",
+      "lastSeen": "2026-11-29T09:00:16.218Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ba6c893c4d203c8e:recess-punishment:17:TIME OUT: A disciplinary measure"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "ba6c893c4d203c8e",
+      "cds": null,
+      "districtCds": "52715300000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/37806b44-8f0a-457f-9a1c-9593e909a5d4/Parent%20Handbook%202025-26.pdf",
+      "title": "TABLE OF CONTENTS",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:53.836Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "findingId": "07617396003842:7d857aab345e5031:recess-punishment:p5",
+  "findingIds": [
+    "07617396003842:7d857aab345e5031:recess-punishment:p5"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "7d857aab345e5031",
+    "title": "LJE 2025-2026 Parent Student Handbook",
+    "url": "https://docs.google.com/document/d/1G9IbnQVOwGcilcNdFWvkq5ZFHynustUDYw4cfZc6x6k/edit",
+    "fileHash": "071435c8bb99140b61b81d4a5a0ab6d18198b4e540145b1ab4c60f60f3ee2c61",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/7d857aab345e5031.jsonl"
+  },
+  "page": 5,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "2c1be0a96d00"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "Litterbug club or walking the perimeter during recess",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Litterbug club or walking the perimeter during recess",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "In office monitoring or restricted access during recess",
+      "page": 5,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "In office monitoring or restricted access during recess",
+      "page": 5,
+      "from": "reader",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    },
+    {
+      "id": "changedIsDenial",
+      "question": "whether recess in a changed or supervised form still counts as being denied recess"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student gets recess only in a changed or supervised form.",
+    "handbookWords": "Litterbug club or walking the perimeter during recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3.",
+      "This case takes \"yes\" on an open question: whether recess in a changed or supervised form still counts as being denied recess."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_changed"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Litterbug club or walking the perimeter during recess"
+          ],
+          "force": [
+            "Litterbug club or walking the perimeter during recess"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "In office monitoring or restricted access during recess"
+          ],
+          "force": [
+            "In office monitoring or restricted access during recess"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "9becf8450772870b5c2293f15ab01c326eba7bf4eca28d9f73c8f42a6734fb0b",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons",
+      "changedIsDenial"
+    ],
+    "cases": 24,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "63e413929e0617702a3b14701904985558942148892826e642f8fb6ead2ecaf8",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:18.564Z"
+}

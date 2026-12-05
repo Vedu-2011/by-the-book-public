@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "findingId": "47-I001:105:05d500f55a304273:ok-recess:p11",
+  "findingIds": [
+    "47-I001:105:05d500f55a304273:ok-recess:p11",
+    "47-I001:110:05d500f55a304273:ok-recess:p11"
+  ],
+  "ruleId": "ok-recess",
+  "cardId": "ok-recess",
+  "lawFile": "engine/logic/laws/ok-70-11-103-9.md",
+  "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+  "doc": {
+    "id": "05d500f55a304273",
+    "title": "26-27 Student Handbook",
+    "url": "https://www.newcastle.k12.ok.us/Downloads/26-27%20ES%20Student%20Handbook.pdf",
+    "fileHash": "325be6db9981febd5ba15bb74ebaa3ae5628b1b3477ee6b12ccda170fa8d67cc",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/ok/text/05d500f55a304273.jsonl"
+  },
+  "page": 11,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "7333d892618e"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "recess privilege may be removed",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "The students may be removed from the group, recess privilege may be removed",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Consequences for continued failure to follow cafeteria rules",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Consequences for continued failure to follow cafeteria rules",
+      "page": 11,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "recess privilege may be removed",
+    "lawSays": "70 O.S. § 11-103.9(D) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "No student shall be prohibited from participating in recess as a form of discipline.",
+      "as a form of discipline"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "recess privilege may be removed"
+          ],
+          "force": [
+            "The students may be removed from the group, recess privilege may be removed"
+          ],
+          "reason": [
+            "Consequences for continued failure to follow cafeteria rules"
+          ],
+          "condition": [
+            "Consequences for continued failure to follow cafeteria rules"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "68ef9ba5757230c1737819bb69a3977f982b6221faccbca3f5363d530180a165",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "1d80463466c2c308",
+  "defenderPromptHash": "157dc17f04e609c0",
+  "checkedAt": "2026-12-03T05:52:12.237Z"
+}

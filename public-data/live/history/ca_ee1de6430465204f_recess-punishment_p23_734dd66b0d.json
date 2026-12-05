@@ -1,0 +1,40 @@
+{
+  "id": "ca:ee1de6430465204f:recess-punishment:p23:734dd66b0d",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "ee1de6430465204f",
+  "sourceUrl": "https://mesaschool.org/wp-content/uploads/2025/11/2025-26-Mesa-Union-Student_Parent-Handbook-Google-Docs-1.pdf",
+  "page": 23,
+  "quote": "additional consequences may include assignment of detention, loss of recess to redo work, loss of privileges, impact on citizenship grade",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "56724706055123:ee1de6430465204f:recess-punishment:p23"
+  ],
+  "cds": [
+    "56724706055123"
+  ],
+  "linkUsed": "https://mesaschool.org/wp-content/uploads/2025/11/2025-26-Mesa-Union-Student_Parent-Handbook-Google-Docs-1.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-11-10",
+      "timestamp": "20251110173009",
+      "archiveUrl": "https://web.archive.org/web/20251110173009/https://mesaschool.org/wp-content/uploads/2025/11/2025-26-Mesa-Union-Student_Parent-Handbook-Google-Docs-1.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-11-10",
+  "lastSeen": "2025-11-10",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

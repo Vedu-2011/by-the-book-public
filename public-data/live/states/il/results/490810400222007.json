@@ -1,0 +1,22 @@
+{
+  "cds": "490810400222007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7b3080e6b1f5d068",
+      "cds": null,
+      "districtCds": "49081040022",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1776354372/molineschoolsorg/jvsykdvu8a5khcwosk8u/LEADMolineHandbook.pdf",
+      "title": "MCV40-LEADHandbook-Feb2026",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:14.296Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

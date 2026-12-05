@@ -1,0 +1,13 @@
+{
+  "name": "oh-3313-668.A.d3",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "934b7c8b0ed6f34a",
+  "lawHash": "5d9a091487861e6f98b5e660b94782050e5b3a362acb8ad5c028bbdd8702916c",
+  "prompt": "5ac386daa0373e1550daa5259ce0aeffe5cc8020e924a2c3e0df822bde378c06",
+  "text": "",
+  "inputTokens": 2842,
+  "outputTokens": 8000,
+  "costUsd": 0.0042842,
+  "at": "2026-11-29T20:32:18.423Z"
+}

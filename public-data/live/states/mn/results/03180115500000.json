@@ -1,0 +1,36 @@
+{
+  "cds": "03180115500000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "241bc1aa06f03b00",
+      "cds": null,
+      "districtCds": "03180100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786553076/isd318org/pgmv7rgjufr0epndfkqd/ElementaryStudentHandbook2026-2027FINAL.pdf",
+      "title": "2026/2027 Elementary Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:04.898Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f39ffe00eb143164",
+      "cds": null,
+      "districtCds": "03180100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786553030/isd318org/ixaze6ooiegynygy1u51/EARLYEDgeHandbook2026-27FINAL.pdf",
+      "title": "2026-27 Parent handbook EE 8.5x11 Final",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:05.044Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

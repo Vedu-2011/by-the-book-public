@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37683386040166:7afb391794dd25ca:defiance-suspension:p9",
+  "findingIds": [
+    "37683386040166:7afb391794dd25ca:defiance-suspension:p9"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "7afb391794dd25ca",
+    "title": "Parent/Student Handbook 2026_2027",
+    "url": "https://docs.google.com/document/d/11PIjoO6kevuY23m2aAFi5uTINBuIvcEB8Xxa2tozfoc/edit",
+    "fileHash": "f9fc7f9184917d4bc201021165c9a830493d6d24314fb4db941c52aa55bfd57f",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/7afb391794dd25ca.jsonl"
+  },
+  "page": 9,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "bf9446ffb578"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "consequences will be determined and may include suspension or expulsion",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "consequences will be determined and may include suspension or expulsion",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "serious_harm",
+      "words": "Hurting of another student or staff member",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Hurting of another student or staff member, defiance, or property damage will be reported to the principal",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "defiance, or property damage will be reported to the principal",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "consequences will be determined and may include suspension or expulsion",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "passages": [
+      {
+        "page": 5,
+        "start": 0,
+        "end": 897,
+        "why": "in accordance with"
+      },
+      {
+        "page": 7,
+        "start": 1018,
+        "end": 1918,
+        "why": "unless"
+      },
+      {
+        "page": 18,
+        "start": 0,
+        "end": 511,
+        "why": "except"
+      },
+      {
+        "page": 19,
+        "start": 10,
+        "end": 910,
+        "why": "except"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "consequence",
+        "value": "Level 3 behaviors only, for permissive expulsion",
+        "words": "Indicted Level 3 behaviors can be recommended for permissive expulsion or change of placement as defined in Section 3",
+        "page": 19
+      },
+      {
+        "slot": "consequence",
+        "value": "Only after alternative-to-suspension programs or other lower-level interventions have been tried",
+        "words": "When Level 3 behaviors occur and alternative-to-suspension programs or other lower level interventions have",
+        "page": 19
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0008614,
+    "note": "Saved answer reused. 2 fact(s) returned; 0 kept after the word check, 2 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "serious_harm",
+          "defiance",
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "consequences will be determined and may include suspension or expulsion"
+          ],
+          "force": [
+            "consequences will be determined and may include suspension or expulsion"
+          ],
+          "reason": [
+            "Hurting of another student or staff member",
+            "Hurting of another student or staff member, defiance, or property damage will be reported to the principal",
+            "defiance, or property damage will be reported to the principal"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        4
+      ]
+    }
+  },
+  "checkerInputHash": "70409406316d99fd1fb0012eab8fcba4bfdf3b010d1a785771aae8c8c81fe72b",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-12-01T08:35:20.493Z"
+}

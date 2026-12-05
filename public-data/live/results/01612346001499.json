@@ -1,0 +1,50 @@
+{
+  "cds": "01612346001499",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f54b960abcf47895",
+      "cds": null,
+      "districtCds": "01612340000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787260972/newarkunifiedorg/sxagkcuni5dvzmcxyfh2/ENGLISH2026-27NUSDStudentFamilyHandbookCover.pdf",
+      "title": "ENGLISH 2026-27 NUSD Student & Family Handbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:15.870Z",
+      "kind": "pdf",
+      "pages": 1,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "e8f1db60557705a3",
+      "cds": null,
+      "districtCds": "01612340000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787261287/newarkunifiedorg/zvw9mnh8qebduwolaqqh/Spanish2026-27NUSDStudentFamilyHandbookCover.pdf",
+      "title": "ENGLISH 2026-27 NUSD Student & Family Handbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:16.057Z",
+      "kind": "pdf",
+      "pages": 1,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "f08376353a9c30b2",
+      "cds": null,
+      "districtCds": "01612340000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1UAvTJJjd__zu8Dfe_hS6HgnaUA8GqTa8ba3y4wrFWZE/edit",
+      "title": "SSC Handbook - Revised 2023.06.26",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:01:17.648Z",
+      "kind": "gdoc",
+      "pages": 53,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

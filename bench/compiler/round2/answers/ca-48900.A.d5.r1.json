@@ -1,0 +1,13 @@
+{
+  "name": "ca-48900.A.d5",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "934b7c8b0ed6f34a",
+  "lawHash": "ab6a68c782a203418fd029c2b0c30317c363b881c74427597343fa7af648af64",
+  "prompt": "847dd69ff5eac012e47a620331dbfeb5f3afbbcc6503a46cc004c77b502c2380",
+  "text": "{\"title\":\"Pupil suspension and expulsion limits\",\"lawCite\":\"Section 48900 (as amended by Stats. 2024, Ch. 840, Sec. 1 (AB 2711))\",\"topic\":\"suspension and expulsion of pupils for school misconduct\",\n\"covered\":{\"grades\":[-1,12],\"years\":[2025,2099],\"words\":[\"Amended by Stats. 2024, Ch. 840, Sec. 1. (AB 2711) Effective January 1, 2025.\"]},\n\"forbids\":[\n{\"id\":\"main_suspend\",\"action\":\"suspension\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"unless\":[{\"id\":\"determined_act\",\"when\":[{\"meaning\":\"act_a_to_r\"}],\"words\":\"unless the superintendent of the school district or the principal of the school in which the pupil is enrolled determines that the pupil has committed an act as defined pursuant to any of subdivisions (a) to (r), inclusive\"}],\"words\":\"A pupil shall not be suspended from school or recommended for expuls",
+  "inputTokens": 5833,
+  "outputTokens": 8000,
+  "costUsd": 0.0045833,
+  "at": "2026-11-29T20:20:29.325Z"
+}

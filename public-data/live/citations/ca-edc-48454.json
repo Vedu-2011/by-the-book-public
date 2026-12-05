@@ -1,0 +1,53 @@
+{
+  "citationId": "ca-edc-48454",
+  "code": "edc",
+  "section": "48454",
+  "status": "in_force",
+  "changeDate": "1983-09-27",
+  "handbooks": [
+    {
+      "handbookId": "a50c62d3f4f3ce0f",
+      "familyId": "CA-district:21102150000000:|attendance review board sarbhandbook4",
+      "title": "School Attendance Review Board Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "0c6ed500d99192a0",
+      "familyId": "CA-district:19646910000000:+school:19646910000000:19646916014831+school:19646910000000:19646916014856+school:19646910000000:19646916014898+school:19646910000000:19646916014906+school:19646910000000:19646916014914+school:19646910000000:19646916014922+school:19646910000000:19646916014930|general-handbook:or guardian updated 26 26 parentandstudent",
+      "title": "2026-2027 Parent or Guardian & Student Handbook (English) - Updated 5.26.26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19646916014831",
+        "19646916014856",
+        "19646916014898",
+        "19646916014906",
+        "19646916014914",
+        "19646916014922",
+        "19646916014930"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6a7aa10929173875",
+      "familyId": "CA-district:56737590000000:+school:56737590000000:56737590119396+school:56737590000000:56737596055842|disciplinehandbookcover disciplinehandbookcover",
+      "title": "DisciplineHandbookCover-English.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56737590119396",
+        "56737596055842"
+      ],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    }
+  ]
+}

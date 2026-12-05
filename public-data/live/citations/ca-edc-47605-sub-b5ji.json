@@ -1,0 +1,121 @@
+{
+  "citationId": "ca-edc-47605-sub-b5ji",
+  "code": "edc",
+  "section": "47605",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "1f348740316c742a",
+      "familyId": "CA-school:19647330000000:19647331933746|general-handbook:ghc policy tk ghc policy tk",
+      "title": "GHC-Policy-TK-8-Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "19647331933746"
+      ],
+      "pages": [
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a78918bee412b075",
+      "familyId": "CA-school:19647330000000:19647331933746|general-handbook:ghc policy high ghc policy high",
+      "title": "GHC-Policy-High-School-Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "schoolCds": [
+        "19647331933746"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "57d998abd3dddd2b",
+      "familyId": "CA-school:01100170000000:01100176001788,01100176002000,01612590111476,01612590115592,01612596118608|general-handbook:lazear 25 26lazearfamily",
+      "title": "25-26 LAZEAR FAMILY HANDBOOK.English",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "01100176001788",
+        "01100176002000",
+        "01612590111476",
+        "01612590115592",
+        "01612596118608"
+      ],
+      "pages": [
+        39
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "67a252e9383c6362",
+      "familyId": "CA-school:01100170000000:01100176001788,01100176002000,01612590111476,01612590115592,01612596118608+school:01100170000000:01100176002000|general-handbook:ascend handbookascend",
+      "title": "Family Handbook ASCEND 2025-26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "01100176001788",
+        "01100176002000",
+        "01612590111476",
+        "01612590115592",
+        "01612596118608"
+      ],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dde3aba8de6564cd",
+      "familyId": "CA-school:37735690000000:37735693731221|general-handbook:261",
+      "title": "Student Handbook 2025/26",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37735693731221"
+      ],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4ffcfb5bba1ce1e9",
+      "familyId": "CA-school:01612590000000:01612590129932|general-handbook:ebia ebia family student handbook clean final",
+      "title": "EBIA Family & Student Handbook 2026–2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "01612590129932"
+      ],
+      "pages": [
+        80
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c1832a02dc833754",
+      "familyId": "CA-school:23656230000000:23656230112300|general-handbook:la vida independent study",
+      "title": "La Vida Independent Study",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "23656230112300"
+      ],
+      "pages": [
+        48
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7db542ab3477503",
+      "familyId": "CA-school:01612590000000:01612590115014|general-handbook:kbus sy27 team kbus sy27 team",
+      "title": "KBUS SY27 Team and Family Handbook.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "01612590115014"
+      ],
+      "pages": [
+        70
+      ],
+      "quotes": []
+    }
+  ]
+}

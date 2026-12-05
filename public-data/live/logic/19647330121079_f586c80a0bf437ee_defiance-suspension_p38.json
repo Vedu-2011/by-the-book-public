@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "findingId": "19647330121079:f586c80a0bf437ee:defiance-suspension:p38",
+  "findingIds": [
+    "19647330121079:f586c80a0bf437ee:defiance-suspension:p38"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "f586c80a0bf437ee",
+    "title": "2026-2027 Parent-Student Handbook",
+    "url": "https://araratcharterschool.com/wp-content/uploads/2026/09/2026-2027-Parent-Student-Handbook.pdf",
+    "fileHash": "d9457b0043ce1575f60811962eacb8fc3971c81017bfd094d45618dc672777a9",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/f586c80a0bf437ee.jsonl"
+  },
+  "page": 38,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "e06daed81088"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "is subject to disciplinary action, including suspension",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "is subject to disciplinary action, including suspension",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Any student who engages in misconduct",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "disrupts school bus travel",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "disrespects the school bus driver",
+      "page": 38,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Suspension, including supervised suspension (such as in-school suspension and class suspension), shall be imposed only when other means of correction have failed to bring about proper conduct and/or safety is at risk.",
+      "page": 38,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "forbidden",
+      "words": "A teacher may suspend a student from class for any of the acts enumerated in EC Section 48900, except for misconduct of willful defiance as described in EC Section 48900 (k)(1)",
+      "page": 38,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "grades",
+      "value": "4-12",
+      "words": "(l) Disrupted school (-wide) activities (suspension only by an administrator; no expulsion) (grades 4-12);",
+      "page": 39,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "forbidden",
+      "words": "suspension only by an administrator; no expulsion",
+      "page": 39,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": []
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 4",
+    "whatHappened": "A student in grade 4 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "is subject to disciplinary action, including suspension",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": []
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "passages": [
+      {
+        "page": 38,
+        "start": 3629,
+        "end": 4221,
+        "why": "except"
+      },
+      {
+        "page": 26,
+        "start": 1366,
+        "end": 2266,
+        "why": "except"
+      },
+      {
+        "page": 39,
+        "start": 0,
+        "end": 806,
+        "why": "unless"
+      },
+      {
+        "page": 40,
+        "start": 0,
+        "end": 608,
+        "why": "except"
+      },
+      {
+        "page": 49,
+        "start": 1937,
+        "end": 2529,
+        "why": "in accordance with"
+      },
+      {
+        "page": 39,
+        "start": 1746,
+        "end": 2646,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "Suspension, including supervised suspension (such as in-school suspension and class suspension), shall be imposed only when other means of correction have failed to bring about proper conduct and/or safety is at risk.",
+        "page": 38
+      },
+      {
+        "slot": "force",
+        "value": "forbidden",
+        "words": "A teacher may suspend a student from class for any of the acts enumerated in EC Section 48900, except for misconduct of willful defiance as described in EC Section 48900 (k)(1)",
+        "page": 38
+      },
+      {
+        "slot": "grades",
+        "value": "4-12",
+        "words": "(l) Disrupted school (-wide) activities (suspension only by an administrator; no expulsion) (grades 4-12);",
+        "page": 39
+      },
+      {
+        "slot": "force",
+        "value": "forbidden",
+        "words": "suspension only by an administrator; no expulsion",
+        "page": 39
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "possible",
+    "costUsd": 0.0019357000000000003,
+    "note": "Saved answer reused. 4 fact(s) returned; 4 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed",
+          "forbidden"
+        ],
+        "reasons": [
+          "misbehavior",
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": [
+          4,
+          12
+        ],
+        "words": {
+          "consequence": [
+            "is subject to disciplinary action, including suspension"
+          ],
+          "force": [
+            "is subject to disciplinary action, including suspension",
+            "A teacher may suspend a student from class for any of the acts enumerated in EC Section 48900, except for misconduct of willful defiance as described in EC Section 48900 (k)(1)",
+            "suspension only by an administrator; no expulsion"
+          ],
+          "reason": [
+            "Any student who engages in misconduct",
+            "disrupts school bus travel",
+            "disrespects the school bus driver"
+          ],
+          "condition": [
+            "Suspension, including supervised suspension (such as in-school suspension and class suspension), shall be imposed only when other means of correction have failed to bring about proper conduct and/or safety is at risk."
+          ],
+          "grades": [
+            "(l) Disrupted school (-wide) activities (suspension only by an administrator; no expulsion) (grades 4-12);"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "8dc45607f81abb9715ddce3f68f2516ba13c2100ffd6de6006bbc19b90f13a78",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force"
+    ],
+    "cases": 2,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "965ce3d7462a040fbf32a26f3a87610350a5c20ab207d6c4e8f7355270ab4185",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:22.561Z"
+}

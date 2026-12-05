@@ -1,0 +1,154 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "docs/law-audit/official/ca-edc-51222.md",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=51222",
+    "read": "2026-11-29",
+    "lawHash": "246c7a7c1fbf466e5621a8be4d5788379358c7fd887f2e9d6b4fd3aedeb7c5fe",
+    "model": "claude-haiku-5-5",
+    "instructions": "B",
+    "promptHash": "42e12e217d094a98",
+    "rounds": 2
+  },
+  "newWords": [],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ca-51222",
+    "cardId": "draft",
+    "title": "Physical education instructional minutes",
+    "state": "CA",
+    "lawFile": "docs/law-audit/official/ca-edc-51222.md",
+    "lawCite": "Cal. Educ. Code § 51222",
+    "topic": "Minimum physical education instructional minutes and complaint procedures; no pupil discipline bans",
+    "covered": {
+      "grades": [
+        -1,
+        12
+      ],
+      "years": [
+        2026,
+        2099
+      ],
+      "words": [
+        "All pupils, except pupils excused or exempted pursuant to Section 51241, shall be required to attend upon the courses of physical education"
+      ],
+      "unknownYears": [
+        2026,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [],
+    "meanings": [
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "All pupils, except pupils excused or exempted pursuant to Section 51241, shall be required to attend upon the courses of physical education"
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "All pupils, except pupils excused or exempted pursuant to Section 51241, shall be required to attend upon the courses of physical education"
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "All pupils, except pupils excused or exempted pursuant to Section 51241, shall be required to attend upon the courses of physical education",
+        "why": "A attendance duty on the school's program, not a ban on any consequence for a pupil's behavior."
+      },
+      {
+        "words": "Any pupil may be excused from physical education classes during one of grades 10, 11, or 12 for not to exceed 24 clock hours in order to participate in automobile driver training.",
+        "why": "Permission to excuse a pupil from a course for driver training; it is not a ban on a disciplinary action."
+      },
+      {
+        "words": "The governing board of a school district that maintains any of grades 6 to 12, inclusive, may adopt a policy providing for an alternate term schedule",
+        "why": "Optional scheduling power for the district; it does not restrict discipline of pupils."
+      },
+      {
+        "words": "shall provide a remedy to all affected pupils, parents, and guardians.",
+        "why": "Remedy duty for complaint findings about instructional minutes, not a ban on pupil consequences."
+      },
+      {
+        "words": "The Legislature finds and declares that neither the original provisions of this section, nor any subsequent amendments to it, were intended to create a private right of action.",
+        "why": "Statement about private enforcement, not a duty, ban, or exception concerning pupil consequences."
+      },
+      {
+        "words": "A pupil who is excused from physical education classes to enroll in driver training shall attend upon a minimum of 7,000 minutes of physical education instruction during such school year.",
+        "why": "Duty on the pupil's minimum instructional minutes after a driver training excusal; it does not ban any consequence for a pupil's behavior."
+      },
+      {
+        "words": "(b) The governing board of each school district that maintains a high school and that elects to exempt pupils from required attendance in physical education courses pursuant to paragraph (1) or (2) or both of subdivision (b) of Section 51241 shall offer those pupils so exempted a variety of elective physical education courses of not less than 400 minutes each 10 schooldays.",
+        "why": "Duty on districts to offer elective physical education to exempted pupils; it does not ban any consequence for a pupil's behavior."
+      },
+      {
+        "words": "(2) A complainant not satisfied with the decision of a school district or county superintendent of schools may appeal the decision to the department pursuant to Chapter 5.1 (commencing with Section 4600) of Division 1 of Title 5 of the California Code of Regulations and shall receive a written appeal decision within 60 days of the department’s receipt of the appeal.",
+        "why": "Appeal and decision-timing procedure for minute-compliance complaints; it does not ban any consequence for a pupil's behavior."
+      },
+      {
+        "words": "However, nothing in this subdivision shall restrict or expand the existing right of any party to seek relief from noncompliance with this section pursuant to a writ of mandate.",
+        "why": "Preservation of existing writ-of-mandate rights; it does not ban or excuse any consequence for a pupil's behavior."
+      }
+    ]
+  }
+}

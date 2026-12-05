@@ -1,0 +1,50 @@
+{
+  "cds": "160194280262014",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6f90326d8e558766",
+      "cds": null,
+      "districtCds": "16019428026",
+      "scope": "district",
+      "url": "https://www.d428.org/UserFiles/Servers/Server_2861384/File/ParentStudentHandbooks/2026-2027%20Parent_Student%20Handbook.docx%20-%20Jackie%20Pringle.pdf",
+      "title": "2026-2027 Parent_Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:01.976Z",
+      "kind": "pdf",
+      "pages": 158,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "25c23e8f4c9ef78b",
+      "cds": null,
+      "districtCds": "16019428026",
+      "scope": "district",
+      "url": "https://cdnsm5-ss20.sharpschool.com/UserFiles/Servers/Server_2861384/File/ParentStudentHandbooks/DeKalb%20428%20-%202025-2026%20Student%20Handbook%206.20.23%20FINAL%20%20Arabic%20version%20(1).pdf",
+      "title": "DeKalb 428 - 2023-2024 Student Handbook 6.20.23 FINAL (2) Arabic version (1)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:50:02.613Z",
+      "kind": "pdf",
+      "pages": 89,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3916ea8a6a0417da",
+      "cds": null,
+      "districtCds": "16019428026",
+      "scope": "district",
+      "url": "https://www.dist428.org/UserFiles/Servers/Server_2861384/File/ParentStudentHandbooks/2025-2026%20Student%20Handbook%20(Spanish).pdf",
+      "title": "View Parent/Student Handbook (Spanish)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:50:02.961Z",
+      "kind": "pdf",
+      "pages": 184,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

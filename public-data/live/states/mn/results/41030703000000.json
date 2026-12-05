@@ -1,0 +1,57 @@
+{
+  "cds": "41030703000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "41030703000000:8ae39f42950eaef2:mn-recess:p70",
+      "cds": "41030703000000",
+      "docId": "8ae39f42950eaef2",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "Recess detention may only be used if the student poses or is likely to cause serious physical harm to others, the parent/guardian gives specific consent",
+      "page": 70,
+      "sourceUrl": "https://docs.google.com/document/d/1wkjuTqRHaVDIOcg1yjxrYpIa1qYJZL7-iANJECO4MI8/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:00.191Z",
+      "lastSeen": "2026-11-28T04:21:00.218Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Recess detention may not be used for incomplete schoolwork.",
+          "level": "possible"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8ae39f42950eaef2:mn-recess:70:Recess detention may only be use",
+        "8ae39f42950eaef2:mn-recess:70:Recess detention may not be used"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "8ae39f42950eaef2",
+      "cds": "41030703000000",
+      "districtCds": "41030700000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1wkjuTqRHaVDIOcg1yjxrYpIa1qYJZL7-iANJECO4MI8/edit",
+      "title": "2025-2026 Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:38:40.693Z",
+      "kind": "gdoc",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

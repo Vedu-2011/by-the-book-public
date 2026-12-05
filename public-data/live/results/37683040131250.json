@@ -1,0 +1,22 @@
+{
+  "cds": "37683040131250",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f272d0487907058f",
+      "cds": "37683040131250",
+      "districtCds": "37683040000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1qI2qoGmJV0jx9M8pvzF7pKGUxj-fqKbv0aLxC0zZAB0/edit",
+      "title": "MVA - Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:05.986Z",
+      "kind": "gdoc",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

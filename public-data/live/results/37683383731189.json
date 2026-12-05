@@ -1,0 +1,50 @@
+{
+  "cds": "37683383731189",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bd0c58b893fb0486",
+      "cds": "37683383731189",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://preuss.ucsd.edu/_files/FINAL%20Scholar%20Handbook%202026-2027.pdf",
+      "title": "FINAL Scholar Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:35.311Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a444d71adc68919c",
+      "cds": "37683383731189",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://preuss.ucsd.edu/_files/Scholar%20Handbook%202026-2027.pdf",
+      "title": "DRAFT Scholar Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:35.371Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ef978e23984496e5",
+      "cds": "37683383731189",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://preuss.ucsd.edu/_files/Policies_and_Procedures/CR1005DisciplinePolicyandCodeofConduct.pdf",
+      "title": "Discipline Policy & Code of Conduct",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:35.842Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

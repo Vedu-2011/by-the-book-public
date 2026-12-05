@@ -1,0 +1,50 @@
+{
+  "cds": "34752836100432",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d72050602a8bef9f",
+      "cds": null,
+      "districtCds": "34752830000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782852940/natomasunifiedorg/q6bd7q4wrd3fhq4nt6gw/NewParent_Student-CoverSheetandIntroduction_1.pdf",
+      "title": "New Parent/Student- Cover Sheet and Introduction",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:53.874Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "92244be10c2b3f4c",
+      "cds": "34752836100432",
+      "districtCds": "34752830000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1794603935/natomasunifiedorg/gx2cetgkrlqavctn2pki/26-27PBISHandbook.pdf",
+      "title": "26-27 PBIS Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:54.002Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "57747f6d4314f591",
+      "cds": "34752836100432",
+      "districtCds": "34752830000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785874957/natomasunifiedorg/lsk245w9hblrjouezqax/ALS26-27NUSDSiteHandbook1.pdf",
+      "title": "ALS 26-27 NUSD Site Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:53.956Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

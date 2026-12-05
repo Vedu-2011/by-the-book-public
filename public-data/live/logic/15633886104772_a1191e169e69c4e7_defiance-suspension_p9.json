@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "findingId": "15633886104772:a1191e169e69c4e7:defiance-suspension:p9",
+  "findingIds": [
+    "15633886104772:a1191e169e69c4e7:defiance-suspension:p9"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "a1191e169e69c4e7",
+    "title": "CUSD handbook.docx",
+    "url": "https://calienteschooldistrict.org/piute/wp-content/uploads/sites/2/2025/08/CUSD-handbook.docx.pdf",
+    "fileHash": "bf4c2f6edc678a07afc58926835a4e82aeeabb93bd031ff1027c54dc2ceac342",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/a1191e169e69c4e7.jsonl"
+  },
+  "page": 9,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "744c2e19b666"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "Out of school suspensions or expulsions may only be given",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Out of school suspensions or expulsions may only be given",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "a behavior is disruptive and detrimental to the operation of the school",
+      "page": 9,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "as_law_allows",
+      "words": "Recommended for Suspension ( in/ out of school) and Principal’s chosen consequences ( Ed. Code 48900)",
+      "page": 8,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "only when it is determined by the principal",
+      "why": "words are not in the passage",
+      "from": "reader"
+    }
+  ],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "lawWordsKeepIt",
+      "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "Out of school suspensions or expulsions may only be given",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3.",
+      "This case takes \"yes\" on an open question: whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "passages": [
+      {
+        "page": 8,
+        "start": 614,
+        "end": 1514,
+        "why": "except"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "as_law_allows",
+        "words": "Recommended for Suspension ( in/ out of school) and Principal’s chosen consequences ( Ed. Code 48900)",
+        "page": 8
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "possible",
+    "costUsd": 0.0006503,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "as_law_allows"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Out of school suspensions or expulsions may only be given"
+          ],
+          "force": [
+            "Out of school suspensions or expulsions may only be given"
+          ],
+          "reason": [
+            "a behavior is disruptive and detrimental to the operation of the school"
+          ],
+          "condition": [
+            "Recommended for Suspension ( in/ out of school) and Principal’s chosen consequences ( Ed. Code 48900)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "d12f07873551958a3e833a131f727858ca2a1856fa16b10cea46c15c9a47ed10",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "lawWordsKeepIt"
+    ],
+    "cases": 2,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "2379b4053c6678d27fec5114a7025b925eeeefbe5906999ef1a5f30ac0745325",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:20.731Z"
+}

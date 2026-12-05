@@ -1,0 +1,94 @@
+{
+  "cds": "350501500022001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "350501500022001:09ab5d35b1fecf45:il-recess:p54",
+      "cds": "350501500022001",
+      "docId": "09ab5d35b1fecf45",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Alternate recess will be put in place for those serving a lunch detention.",
+      "page": 54,
+      "sourceUrl": "https://resources.finalsite.net/images/v1786562242/mes150org/gzuceegitnwcibvdphbx/Student-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.275Z",
+      "lastSeen": "2026-11-29T09:00:39.275Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "09ab5d35b1fecf45:il-recess:54:Alternate recess will be put in "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "350501500022001:09ab5d35b1fecf45:il-recess:p55",
+      "cds": "350501500022001",
+      "docId": "09ab5d35b1fecf45",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Phone call to parents - Recess/lunch detentions - Social Probation Type 3",
+      "page": 55,
+      "sourceUrl": "https://resources.finalsite.net/images/v1786562242/mes150org/gzuceegitnwcibvdphbx/Student-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:39.278Z",
+      "lastSeen": "2026-11-29T09:00:39.278Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "09ab5d35b1fecf45:il-recess:55:Phone call to parents - Recess/l"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "09ab5d35b1fecf45",
+      "cds": null,
+      "districtCds": "35050150002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786562242/mes150org/gzuceegitnwcibvdphbx/Student-Handbook.pdf",
+      "title": "26-27 Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:08.659Z",
+      "kind": "pdf",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0fbaaa3072c5bfe1",
+      "cds": null,
+      "districtCds": "35050150002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786562340/mes150org/mes150org/mes150org/vjvib1y6ne5jdhwlmwbb/Extracurricular-Handbook.pdf",
+      "title": "26-27 Extracurricular Handbook .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:08.852Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

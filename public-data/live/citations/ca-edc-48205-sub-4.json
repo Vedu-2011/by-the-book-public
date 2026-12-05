@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48205-sub-4",
+  "code": "edc",
+  "section": "48205",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "bc0520414c7c59c1",
+      "familyId": "CA-school:41690390000000:41690396044796|general-handbook:abbott edit",
+      "title": "2026-2027 Abbott Parent-Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "41690396044796"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    }
+  ]
+}

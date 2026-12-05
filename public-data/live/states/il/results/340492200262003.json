@@ -1,0 +1,22 @@
+{
+  "cds": "340492200262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c442eca92d394c5d",
+      "cds": null,
+      "districtCds": "34049220026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/13mVRJcTEF4yylU_RTYmm8XYVuOHDOrQVgL1sY_fdULE/edit",
+      "title": "Student Handbook: Chapter 5",
+      "schoolYear": "2017-18",
+      "fetchedAt": "2026-11-26T22:48:39.057Z",
+      "kind": "gdoc",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

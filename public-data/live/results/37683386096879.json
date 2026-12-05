@@ -1,0 +1,51 @@
+{
+  "cds": "37683386096879",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37683386096879:94e2b627dd543b99:defiance-suspension:p17",
+      "cds": "37683386096879",
+      "docId": "94e2b627dd543b99",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Hurting of another student or staff member, defiance, or property damage will be reported to the principal and consequences will be determined and may include suspension or expulsion.",
+      "page": 17,
+      "sourceUrl": "https://docs.google.com/document/d/1souIpp_fnUw-jYbKv6Y3CQhdIdAV2VBvBH-1xBYxN1A/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:27.590Z",
+      "lastSeen": "2026-11-29T09:00:27.590Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "94e2b627dd543b99:defiance-suspension:17:Hurting of another student or st"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "94e2b627dd543b99",
+      "cds": "37683386096879",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1souIpp_fnUw-jYbKv6Y3CQhdIdAV2VBvBH-1xBYxN1A/edit",
+      "title": "Dailard Student & Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:34.122Z",
+      "kind": "gdoc",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

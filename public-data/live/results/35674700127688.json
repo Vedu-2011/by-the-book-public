@@ -1,0 +1,22 @@
+{
+  "cds": "35674700127688",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "320c214cfc685523",
+      "cds": "35674700127688",
+      "districtCds": "35674700000000",
+      "scope": "school",
+      "url": "https://www.navigatorschools.org/s/Parent-Student-Handbook-25-26.pdf",
+      "title": "Parent Student Handbook 25-26 .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:41.748Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

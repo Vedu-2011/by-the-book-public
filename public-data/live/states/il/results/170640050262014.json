@@ -1,0 +1,22 @@
+{
+  "cds": "170640050262014",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "38c028cdbed62c21",
+      "cds": null,
+      "districtCds": "17064005026",
+      "scope": "district",
+      "url": "https://www.unit5.org/about-u5/student-handbook",
+      "title": "Handbook For Students & Families - Mclean County Unit District No. 5",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:53:27.902Z",
+      "kind": "html",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37680236038046",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d4f40e5b3842461b",
+      "cds": "37680236038046",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1747657947/cvesdorg/rxmboeqzkrilgxhvlonr/23_24vs_studentparenthandbook1.pdf",
+      "title": "Microsoft Word - 23_24vs_studentparenthandbook.docx",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:15:00.058Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

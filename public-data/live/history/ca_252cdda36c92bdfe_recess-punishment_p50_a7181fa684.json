@@ -1,0 +1,27 @@
+{
+  "id": "ca:252cdda36c92bdfe:recess-punishment:p50:a7181fa684",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "252cdda36c92bdfe",
+  "sourceUrl": "https://irp.cdn-website.com/ed640fb7/files/uploaded/Family+Handbook+2026-2027+%28as+of+09.2026%29.pdf.pdf",
+  "page": 50,
+  "quote": "No show to Detention (Recess/After School) Detention reassigned plus additional detention assigned",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "37684520128223:252cdda36c92bdfe:recess-punishment:p50"
+  ],
+  "cds": [
+    "37684520128223"
+  ],
+  "linkUsed": "https://irp.cdn-website.com/ed640fb7/files/uploaded/Family+Handbook+2026-2027+%28as+of+09.2026%29.pdf.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

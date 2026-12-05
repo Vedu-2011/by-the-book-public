@@ -1,0 +1,40 @@
+{
+  "id": "ca:c00cfee1d203f01f:recess-punishment:p31:7e3ae143bf",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "c00cfee1d203f01f",
+  "sourceUrl": "https://bridgescharter.org/wp-content/uploads/2024/06/Family-Handbook-2024-2025-Final-Copy.pdf",
+  "page": 31,
+  "quote": "Require students to attend in-school suspension/detention during lunchtime, at recess, or after school during which time they work on homework.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "56105610121756:c00cfee1d203f01f:recess-punishment:p31"
+  ],
+  "cds": [
+    "56105610121756"
+  ],
+  "linkUsed": "https://bridgescharter.org/wp-content/uploads/2024/06/Family-Handbook-2024-2025-Final-Copy.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2024-10-04",
+      "timestamp": "20241004095722",
+      "archiveUrl": "https://web.archive.org/web/20241004095722/https://bridgescharter.org/wp-content/uploads/2024/06/Family-Handbook-2024-2025-Final-Copy.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2024-10-04",
+  "lastSeen": "2024-10-04",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

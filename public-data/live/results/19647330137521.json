@@ -1,0 +1,22 @@
+{
+  "cds": "19647330137521",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a63b69af39365647",
+      "cds": "19647330137521",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://voxcollegiate.org/s/Vox-Collegiate-Student-and-Family-Handbook-2026-27docx.pdf",
+      "title": "Vox Collegiate - Student and Family Handbook 2026-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:13.559Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

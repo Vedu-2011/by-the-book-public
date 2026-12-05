@@ -1,0 +1,48 @@
+{
+  "citationId": "ca-edc-48900-sub-a12r",
+  "code": "edc",
+  "section": "48900",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "18bc43cd0d340fcf",
+      "familyId": "CA-school:19648810000000:19648816021505|general-handbook:handbook en 07 18 22",
+      "title": "2022-23 Parent Student Handbook - English",
+      "schoolYear": "2022-23",
+      "schoolCds": [
+        "19648816021505"
+      ],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "22c8db730aa09d13",
+      "familyId": "CA-school:19648810000000:19648816021505|general-handbook:manual para padres estudiantes pusd handbook sp 07 18 22",
+      "title": "2022-23 Manual para padres y estudiantes: en Español",
+      "schoolYear": "2022-23",
+      "schoolCds": [
+        "19648816021505"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "26dc506462660d75",
+      "familyId": "CA-school:19648810000000:19648816021778|general-handbook:pusdparent pusdparent",
+      "title": "PUSDParentStudentHandbook.pdf",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "19648816021778"
+      ],
+      "pages": [
+        21
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "cds": "47704176050876",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "47704176050876:228486813df79b47:recess-punishment:p33",
+      "cds": "47704176050876",
+      "docId": "228486813df79b47",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "damage to school property or private property, including graffiti, tagging, etching and vandalism. ● Alternative Recess ● Detention ● Campus beautification ● Saturday School",
+      "page": 33,
+      "sourceUrl": "https://www.montagueschools.net/_files/ugd/8953ad_92d70e86d78e47ff9c906dba1933f030.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.786Z",
+      "lastSeen": "2026-11-29T09:00:21.788Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Alternative Recess ● Behavior Contract ● Saturday School ● Campus beautification",
+          "level": "possible"
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "228486813df79b47:recess-punishment:33:damage to school property or pri",
+        "228486813df79b47:recess-punishment:33:Alternative Recess ● Behavior Co"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "47704176050876:228486813df79b47:recess-punishment:p34",
+      "cds": "47704176050876",
+      "docId": "228486813df79b47",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Alternative recess ● ATOD referral ● Detentions ● Loss of recess ● Saturday School",
+      "page": 34,
+      "sourceUrl": "https://www.montagueschools.net/_files/ugd/8953ad_92d70e86d78e47ff9c906dba1933f030.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.792Z",
+      "lastSeen": "2026-11-29T09:00:21.794Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "228486813df79b47:recess-punishment:34:Alternative recess ● ATOD referr",
+        "228486813df79b47:recess-punishment:34:● Detentions ● Loss of recess ● "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "47704176050876:228486813df79b47:recess-punishment:p39",
+      "cds": "47704176050876",
+      "docId": "228486813df79b47",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "1st Consequence 2nd Consequence 3rd Consequence Q ● Hazing/Initiation ● Alternative recess ● Saturday School",
+      "page": 39,
+      "sourceUrl": "https://www.montagueschools.net/_files/ugd/8953ad_92d70e86d78e47ff9c906dba1933f030.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.802Z",
+      "lastSeen": "2026-11-29T09:00:21.802Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "228486813df79b47:recess-punishment:39:1st Consequence 2nd Consequence "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "228486813df79b47",
+      "cds": null,
+      "districtCds": "47704170000000",
+      "scope": "district",
+      "url": "https://www.montagueschools.net/_files/ugd/8953ad_92d70e86d78e47ff9c906dba1933f030.pdf",
+      "title": "Parent & Student Handbook 26.27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:37.973Z",
+      "kind": "pdf",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

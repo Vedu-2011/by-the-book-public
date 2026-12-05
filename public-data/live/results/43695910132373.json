@@ -1,0 +1,50 @@
+{
+  "cds": "43695910132373",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fabba2742c53169e",
+      "cds": "43695910132373",
+      "districtCds": "43695910000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/18yH0z1T2QhKT4hgkuWP-WB6Iz1kzfkUGDG5bvsMF7CM/edit",
+      "title": "MI-StudentFamily-Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:09.274Z",
+      "kind": "gdoc",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "7675239e7be04b2a",
+      "cds": "43695910132373",
+      "districtCds": "43695910000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ZWJ7oCaiixniuM0-ukCO2kcW0l2XoSY1bw7ezuG77zI/edit",
+      "title": "Spanish-MI-Student Family-Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:12.167Z",
+      "kind": "gdoc",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "50702775aef34975",
+      "cds": "43695910132373",
+      "districtCds": "43695910000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1S54atiQXye0adzNKSFnk_LH1lXUEnM2g6aPS17XxWrM/edit",
+      "title": "SSC Handbook 2021 Spanish",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:01:14.012Z",
+      "kind": "gdoc",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

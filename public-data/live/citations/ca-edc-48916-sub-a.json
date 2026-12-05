@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48916-sub-a",
+  "code": "edc",
+  "section": "48916",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "dc4dfd0fa620cdca",
+      "familyId": "CA-school:30667460000000:30667466030829|rights westminster rights",
+      "title": "Parent Rights Handbook - Westminster School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30667466030829"
+      ],
+      "pages": [
+        47
+      ],
+      "quotes": []
+    }
+  ]
+}

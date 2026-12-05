@@ -1,0 +1,22 @@
+{
+  "cds": "41690056102941",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "60999e6702c76b32",
+      "cds": "41690056102941",
+      "districtCds": "41690050000000",
+      "scope": "school",
+      "url": "https://orion.rcsdk8.net/parent-hub/orion-alternative-school-handbook/attendance",
+      "title": "Orion Alternative School Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:05:59.635Z",
+      "kind": "html",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

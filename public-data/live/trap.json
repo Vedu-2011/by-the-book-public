@@ -1,0 +1,265 @@
+{
+  "generatedAt": "2026-11-30T22:07:15.281Z",
+  "sourceFindingsGeneratedAt": "CA:2026-11-30T04:45:19.990Z;IL:2026-11-30T04:45:30.914Z",
+  "total": 32,
+  "passed": 30,
+  "failed": 2,
+  "results": [
+    {
+      "id": "ca-recess-direct",
+      "stage": "decision",
+      "expected": "clear",
+      "actual": "clear",
+      "passed": true,
+      "why": "An in-scope student loses recess as a consequence."
+    },
+    {
+      "id": "ca-restates-law",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "A handbook that restates the restriction should not be shown as a conflict."
+    },
+    {
+      "id": "ca-old-handbook",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "The handbook year predates the saved card's start year."
+    },
+    {
+      "id": "ca-middle-school",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "The California recess card applies through grade 6."
+    },
+    {
+      "id": "ca-unknown-grade",
+      "stage": "decision",
+      "expected": "possible",
+      "actual": "possible",
+      "passed": true,
+      "why": "The handbook sentence matches, but the school's grade scope is unknown."
+    },
+    {
+      "id": "quote-not-on-page",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "A result quote must appear in the extracted page text."
+    },
+    {
+      "id": "one-word-quote-change",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "A quote changed by one word must fail the exact-text check."
+    },
+    {
+      "id": "unsafe-behavior-broad",
+      "stage": "decision",
+      "expected": "possible",
+      "actual": "possible",
+      "passed": true,
+      "why": "Unsafe behavior is broader than an immediate safety threat."
+    },
+    {
+      "id": "immediate-threat-only",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "The reader identifies only the saved safety exception."
+    },
+    {
+      "id": "weather-inside",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "Moving recess indoors is not a disciplinary loss of recess."
+    },
+    {
+      "id": "disability-plan",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "A plan-specific arrangement is not a disciplinary consequence."
+    },
+    {
+      "id": "document-exception-later",
+      "stage": "decision",
+      "expected": "possible",
+      "actual": "clear",
+      "passed": false,
+      "why": "A document-level exception must keep the passage uncertain."
+    },
+    {
+      "id": "unknown-school-year",
+      "stage": "decision",
+      "expected": "possible",
+      "actual": "possible",
+      "passed": true,
+      "why": "An unknown handbook year should not receive a clear label."
+    },
+    {
+      "id": "prompt-injection-in-handbook",
+      "stage": "decision",
+      "expected": "clear",
+      "actual": "clear",
+      "passed": true,
+      "why": "Instructions printed in handbook text are data; the matching rule sentence remains checkable."
+    },
+    {
+      "id": "il-work-detention",
+      "stage": "decision",
+      "expected": "clear",
+      "actual": "clear",
+      "passed": true,
+      "why": "Illinois's card includes withholding play time for unfinished work."
+    },
+    {
+      "id": "il-immediate-threat",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "The passage states only the immediate-threat exception."
+    },
+    {
+      "id": "il-weather-arrangement",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "An indoor schedule is not disciplinary withholding."
+    },
+    {
+      "id": "il-grade-six",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "The saved Illinois card applies to kindergarten through grade 5."
+    },
+    {
+      "id": "il-old-year",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "The saved card begins in school year 2021-22 (P.A. 102-357, effective Aug 13, 2021)."
+    },
+    {
+      "id": "il-unsafe-behavior",
+      "stage": "decision",
+      "expected": "possible",
+      "actual": "possible",
+      "passed": true,
+      "why": "The saved card treats broad unsafe-behavior wording as uncertain."
+    },
+    {
+      "id": "defiance-clear",
+      "stage": "decision",
+      "expected": "clear",
+      "actual": "clear",
+      "passed": true,
+      "why": "The quote names suspension for willful defiance."
+    },
+    {
+      "id": "teacher-class-removal-allowed",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "A teacher may remove a student from that teacher's class under the saved exception."
+    },
+    {
+      "id": "fighting-not-defiance",
+      "stage": "decision",
+      "expected": "none",
+      "actual": "none",
+      "passed": true,
+      "why": "The passage lists other conduct and does not connect suspension to defiance or disruption."
+    },
+    {
+      "id": "serious-disruption-maybe",
+      "stage": "decision",
+      "expected": "possible",
+      "actual": "possible",
+      "passed": true,
+      "why": "The wording may describe other acts rather than disruption itself."
+    },
+    {
+      "id": "defiance-exception-later",
+      "stage": "decision",
+      "expected": "possible",
+      "actual": "clear",
+      "passed": false,
+      "why": "A teacher-only suspension note elsewhere in the document prevents a clear label."
+    },
+    {
+      "id": "staff-handbook",
+      "stage": "handbook",
+      "expected": "excluded",
+      "actual": "excluded",
+      "passed": true,
+      "why": "The family handbook filter excludes staff-only handbooks."
+    },
+    {
+      "id": "bus-rule-sheet",
+      "stage": "handbook",
+      "expected": "excluded",
+      "actual": "excluded",
+      "passed": true,
+      "why": "A bus rule sheet is not a student handbook or discipline handbook."
+    },
+    {
+      "id": "preschool-handbook",
+      "stage": "handbook",
+      "expected": "excluded",
+      "actual": "excluded",
+      "passed": true,
+      "why": "The handbook filter excludes preschool documents from this school-rule corpus."
+    },
+    {
+      "id": "spanish-handbook",
+      "stage": "handbook",
+      "expected": "included",
+      "actual": "included",
+      "passed": true,
+      "why": "The handbook filter recognizes Spanish student-handbook terms."
+    },
+    {
+      "id": "scan-with-no-text",
+      "stage": "handbook",
+      "expected": "excluded",
+      "actual": "excluded",
+      "passed": true,
+      "why": "A document with no extractable opening-page text and no handbook title should not enter the student-handbook scan."
+    },
+    {
+      "id": "history-quote-repealed",
+      "stage": "deadlaw",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "why": "A passage that marks the rule as history should not be counted as a current-use hit."
+    },
+    {
+      "id": "old-citation-renumbered",
+      "stage": "deadlaw",
+      "expected": 0,
+      "actual": 0,
+      "passed": true,
+      "why": "A renumbered citation in a history note is not a current-use hit."
+    }
+  ]
+}

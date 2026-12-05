@@ -1,0 +1,22 @@
+{
+  "cds": "19646916014930",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0c6ed500d99192a0",
+      "cds": null,
+      "districtCds": "19646910000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1779854621/lawndalek12caus/lawndalek12caus/lawndalek12caus/rnzp70fiyms2jh1erjci/2026-2027ParentandStudentHandbookEnglish.pdf",
+      "title": "2026-2027 Parent or Guardian & Student Handbook (English) - Updated 5.26.26",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:59.206Z",
+      "kind": "pdf",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

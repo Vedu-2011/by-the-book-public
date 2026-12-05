@@ -1,0 +1,22 @@
+{
+  "cds": "170530050262001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8d808fd7deca98fa",
+      "cds": null,
+      "districtCds": "17053005026",
+      "scope": "district",
+      "url": "https://www.woodland5.net/UserFiles/Servers/Server_24464691/File/Resources/Woodland%20Handbook%20-%20Updated%20May%202026.docx",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:55.776Z",
+      "kind": "docx",
+      "pages": 108,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

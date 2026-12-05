@@ -1,0 +1,13 @@
+{
+  "name": "ri-16-22-4-2.B.d2",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "42e12e217d094a98",
+  "lawHash": "ad101999aad9ea3c37181295a9c64408b96369dde389b256940435a39778b601",
+  "prompt": "1ce4e0a728a1fb599198fa514a9903138d01df8d126ea151170a21970b9f61e8",
+  "text": "{\n  \"title\": \"Free-play recess.\",\n  \"lawCite\": \"§ 16-22-4.2\",\n  \"topic\": \"recess\",\n  \"covered\": {\n    \"grades\": [0, 6],\n    \"years\": [1900, 2099],\n    \"words\": [\"All children attending public schools, or any other schools managed or controlled by the state, that have elementary grades kindergarten through six (6)\"]\n  },\n  \"forbids\": [\n    {\n      \"id\": \"withhold_recess_punitive\",\n      \"action\": \"recess_lost\",\n      \"behaviors\": [\"misbehavior\", \"defiance\", \"incomplete_work\", \"safety_threat\", \"serious_harm\", \"medical\", \"other\"],\n      \"unless\": [],\n      \"words\": \"Teachers shall make a good-faith effort to not withhold recess for punitive reasons.\"\n    }\n  ],\n  \"meanings\": [\n    {\n      \"id\": \"punitive_purpose\",\n      \"question\": \"Is the recess being withheld for a punitive reason, meaning to punish the pupil?\",\n      \"words\": \"for punitive reasons\"\n    },\n    {\n      \"id\": \"good_faith_effort\",\n      \"question\": \"Did the teacher make a good-faith effort not to withhold recess for punitive reasons?\",\n      \"words\": \"make a good-faith effort\"\n    }\n  ],\n  \"notEncoded\": [\n    {\n      \"words\": \"shall receive in those schools at least twenty (20) consecutive minutes of supervised, safe, and unstructured free-play recess each day.\",\n      \"why\": \"This is a duty on schools to provide recess time, not a ban on a consequence against a pupil, so it is not encoded as a forbidden action.\"\n    }\n  ],\n  \"newWords\": []\n}",
+  "inputTokens": 1532,
+  "outputTokens": 2811,
+  "costUsd": 0.0015587,
+  "at": "2026-11-29T20:34:32.073Z"
+}

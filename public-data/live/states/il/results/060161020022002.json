@@ -1,0 +1,50 @@
+{
+  "cds": "060161020022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8ff6c258e21a3738",
+      "cds": null,
+      "districtCds": "06016102002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1gbajX1yU0tfTVudMpfB6b9nmbIwV93yVkJ2aTk56Fow/edit",
+      "title": "*District 102 Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:23.075Z",
+      "kind": "gdoc",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "58b56c4bca2935e5",
+      "cds": null,
+      "districtCds": "06016102002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1kepPvO_NtOwVVhAWKBuutajsjCHLFHlggk4f7UbmrYQ/edit",
+      "title": "Ogden School Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:23.601Z",
+      "kind": "gdoc",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "359bac6549f9ecab",
+      "cds": null,
+      "districtCds": "06016102002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1kmIjSTQTSWZhoz7drk7VkjAuJBLYKYPd-o_kiFva6TE/edit",
+      "title": "Barnsdale Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:24.202Z",
+      "kind": "gdoc",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

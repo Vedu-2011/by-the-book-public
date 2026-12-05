@@ -1,0 +1,36 @@
+{
+  "cds": "02800170100000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ce04524d94f8c7d3",
+      "cds": null,
+      "districtCds": "02800100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1600798341/richfieldschoolsorg/ra24jo1aao0yaqpkkamd/CERCHandbook.pdf",
+      "title": "CERCHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:26.283Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6784c0097a6a33e1",
+      "cds": null,
+      "districtCds": "02800100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1772470316/richfieldschoolsorg/b5o6lvypmyxaqbuvfeqh/IIIB31BoardHandbook3.pdf",
+      "title": "IIIB31BoardHandbook3.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:41:26.288Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

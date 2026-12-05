@@ -1,0 +1,36 @@
+{
+  "cds": "07630101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ce3acc4e835a682d",
+      "cds": null,
+      "districtCds": "07630100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1sbr_5HysEXt_U7-s-4ISFTmqTAQTbyesklSRrABwaCg/edit",
+      "title": "25-26 Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:40:22.358Z",
+      "kind": "gdoc",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5ce180b0438ec940",
+      "cds": null,
+      "districtCds": "07630100000000",
+      "scope": "district",
+      "url": "https://rst6-livesite.rschooltoday.com/sites/medford.k12.mn.us/files/files/Private_User/abierlen/preschool%20handbook%202022-2023.docx",
+      "title": "2022-2023 Parent Handbook",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-28T01:40:22.849Z",
+      "kind": "docx",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "01612596057020",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7fc13dbeca2731b1",
+      "cds": "01612596057020",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1XcL9XCfRZf33YrZ_EXcfQRs9B2VQa51gPsRTOE9rbZs/edit",
+      "title": "22-23 Frick United Parent Handbook FINAL v1.0",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-25T21:36:25.426Z",
+      "kind": "gdoc",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

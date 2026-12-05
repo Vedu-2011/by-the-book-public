@@ -1,0 +1,22 @@
+{
+  "cds": "01612590129932",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4ffcfb5bba1ce1e9",
+      "cds": "01612590129932",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://dwscbcy9jc8hm.cloudfront.net/sites/2166/comfy/cms/files/155622/files/original/EBIA_Family_Student_Handbook_2026-27_Clean_Final.pdf",
+      "title": "EBIA Family & Student Handbook 2026–2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:33.616Z",
+      "kind": "pdf",
+      "pages": 94,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

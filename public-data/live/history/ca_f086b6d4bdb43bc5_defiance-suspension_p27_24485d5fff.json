@@ -1,0 +1,27 @@
+{
+  "id": "ca:f086b6d4bdb43bc5:defiance-suspension:p27:24485d5fff",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "f086b6d4bdb43bc5",
+  "sourceUrl": "https://www.agapeschools.org/uploads/6/7/6/4/67646387/w.e.b._dubois_student_handbook_2026-2027.pdf",
+  "page": 27,
+  "quote": "2nd Step- 1-5 Days Home Suspension, Possible Recommendation for Alternative Placement Defiance/Disrespectful",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "10767781030774:f086b6d4bdb43bc5:defiance-suspension:p27"
+  ],
+  "cds": [
+    "10767781030774"
+  ],
+  "linkUsed": "https://www.agapeschools.org/uploads/6/7/6/4/67646387/w.e.b._dubois_student_handbook_2026-2027.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

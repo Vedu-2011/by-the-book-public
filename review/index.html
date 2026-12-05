@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Person review · By the Book</title>
+    <link rel="stylesheet" href="/style.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="top"><div><p class="eyebrow">BY THE BOOK · PRIVATE REVIEW</p><h1>What do you think?</h1></div><span id="saved-status" role="status">Loading…</span></header>
+      <section class="progress-area" aria-label="Review progress"><div class="progress-label"><span id="position">0 of 49</span><span id="answered">0 answered</span></div><progress id="progress" max="49" value="0"></progress></section>
+      <article class="card" aria-live="polite">
+        <div class="meta"><span id="state"></span><span id="grade-year"></span></div>
+        <h2 id="title"></h2><p class="question" id="question"></p><blockquote id="passage"></blockquote>
+        <p class="source-line">Page <span id="page"></span> · <a id="source-link" target="_blank" rel="noreferrer">Open source at this page</a></p>
+        <details><summary>Read the law</summary><p class="law-cite"><a id="law-link" target="_blank" rel="noreferrer"></a></p><p id="law-text" class="law-text"></p></details>
+        <fieldset><legend>Your answer</legend><div class="answers"><button data-answer="conflict" type="button"><kbd>1</kbd> Conflict</button><button data-answer="no conflict" type="button"><kbd>2</kbd> No conflict</button><button data-answer="cannot tell" type="button"><kbd>3</kbd> Cannot tell</button></div></fieldset>
+        <label class="note-label" for="note">Optional note</label><textarea id="note" rows="2" maxlength="240" placeholder="One short line"></textarea>
+        <div class="actions"><button id="previous" class="quiet" type="button">← Previous</button><button id="next" class="primary" type="button">Next →</button></div>
+      </article>
+      <footer>Answers stay on this computer. They do not change the published findings.</footer>
+      <p id="error" role="alert"></p>
+    </main>
+  </body>
+</html>

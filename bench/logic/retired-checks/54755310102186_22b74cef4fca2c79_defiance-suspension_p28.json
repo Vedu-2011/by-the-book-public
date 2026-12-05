@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "findingId": "54755310102186:22b74cef4fca2c79:defiance-suspension:p28",
+  "findingIds": [
+    "54755310102186:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755310102707:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755310165621:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755316053961:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755316053979:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755316053987:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755316053995:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755316054001:22b74cef4fca2c79:defiance-suspension:p28",
+    "54755316107650:22b74cef4fca2c79:defiance-suspension:p28"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "3c615f2c3b35b673a5c2a9128806fdfd2c1a6fe44cd494ae0e4ca02af9339618",
+  "doc": {
+    "id": "22b74cef4fca2c79",
+    "title": "Dinuba Unified School District",
+    "url": "https://resources.finalsite.net/images/v1783959301/dinubak12caus/fpzwyakkqm5ynarm1jxd/DUSDParentHandbook26-27ENGLISH.pdf",
+    "fileHash": "543f8770e5d43b7e81ca125959d92aa66db37054c2bf8b6c8eb562146832195f",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/22b74cef4fca2c79.jsonl"
+  },
+  "page": 28,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "7e606537a87f"
+  },
+  "facts": [],
+  "rejected": [],
+  "notStated": [],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "passages": [
+      {
+        "page": 13,
+        "start": 1570,
+        "end": 2470,
+        "why": "unless"
+      },
+      {
+        "page": 13,
+        "start": 3313,
+        "end": 4202,
+        "why": "in accordance with"
+      },
+      {
+        "page": 14,
+        "start": 1646,
+        "end": 2546,
+        "why": "in accordance with"
+      },
+      {
+        "page": 15,
+        "start": 376,
+        "end": 1276,
+        "why": "in accordance with"
+      },
+      {
+        "page": 29,
+        "start": 1190,
+        "end": 2090,
+        "why": "except"
+      },
+      {
+        "page": 32,
+        "start": 2610,
+        "end": 3510,
+        "why": "in accordance with"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "none",
+    "verdictAfter": "none",
+    "costUsd": 0,
+    "note": "Not asked: the answer is already none."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "d6b6c8933b854f2e55f386f365ebfa2ac4248b69ded6e4f1056ee9eedf91f570",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 0,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "603f6b76f26722936592c0c4eb71fc0f4cfcdd8e5d2af50e3d2f7d8e58cfb576",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T07:04:58.672Z"
+}

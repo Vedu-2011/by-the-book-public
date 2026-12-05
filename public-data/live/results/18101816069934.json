@@ -1,0 +1,22 @@
+{
+  "cds": "18101816069934",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1fbafa891cf6f665",
+      "cds": null,
+      "districtCds": "18101810000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/7241cfc6-72ce-4a33-8349-bbcd1050ff6f/SARB%20Handbook.docx.pdf",
+      "title": "SARB Handbook.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:59.502Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

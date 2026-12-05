@@ -1,0 +1,22 @@
+{
+  "cds": "56725205630405",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "430dcd22563a8ea1",
+      "cds": "56725205630405",
+      "districtCds": "56725200000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1S6Co5cv2eenhyMytCE-slQsDanO4o7BTunkGTueyrkU/edit",
+      "title": "VOC Family Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:48.974Z",
+      "kind": "gdoc",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

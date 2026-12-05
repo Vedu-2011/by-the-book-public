@@ -1,0 +1,79 @@
+{
+  "cds": "470712690042002",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "470712690042002:c05d5a5313fde87a:il-recess:p20",
+      "cds": "470712690042002",
+      "docId": "c05d5a5313fde87a",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "One check, student spends lunch and noon recess in detention.",
+      "page": 20,
+      "sourceUrl": "https://resources.finalsite.net/images/v1721937992/eswoodschoolorg/k3yep44uolr7fu1uu6ay/Eswood_School_Handbook_2022-2023.pdf",
+      "schoolYear": "2022-23",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:38.015Z",
+      "lastSeen": "2026-11-29T09:00:38.019Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2022-23",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c05d5a5313fde87a:il-recess:20:One check, student spends lunch "
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "726372285785c968",
+      "cds": null,
+      "districtCds": "47071269004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1721937989/eswoodschoolorg/y1pmcuj8d5fzi2lbhid0/NEW_SY24_Student_Handbook_-_Eswood_CCSD_269.pdf",
+      "title": "STUDENT HANDBOOK, ESWOOD CCSD 269, SCHOOL YEAR 2023-2024",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T22:50:41.188Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1f3a55b4f4e04d39",
+      "cds": null,
+      "districtCds": "47071269004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1746632254/eswoodschoolorg/j6pd0lo4u7d3pkocruki/2024-2025EswoodStudent-ParentHandbook.pdf",
+      "title": "NEW: Eswood Student-Parent Handbook 2024-2025",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:50:41.867Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c05d5a5313fde87a",
+      "cds": null,
+      "districtCds": "47071269004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1721937992/eswoodschoolorg/k3yep44uolr7fu1uu6ay/Eswood_School_Handbook_2022-2023.pdf",
+      "title": "ESWOOD COMMUNITY CONSOLIDATED GRADE SCHOOL",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T22:50:41.243Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

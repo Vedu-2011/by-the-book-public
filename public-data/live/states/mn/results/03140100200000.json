@@ -1,0 +1,22 @@
+{
+  "cds": "03140100200000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1328262b08056fa4",
+      "cds": null,
+      "districtCds": "03140100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1KFCreX_6Fw-LQN_pmNtWVkJPyXUI8ATDe_1GtWTbjbY/edit",
+      "title": "2026-2027  Elementary Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:53.139Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

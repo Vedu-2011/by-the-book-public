@@ -1,0 +1,36 @@
+{
+  "cds": "340490460042006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3a61aa1d63a4da71",
+      "cds": null,
+      "districtCds": "34049046004",
+      "scope": "district",
+      "url": "https://d46.org/wp-content/uploads/2024/10/StudentHandbook24-25-sp.pdf",
+      "title": "Spanish Copy of Student Handbook 24-25",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:49:47.127Z",
+      "kind": "pdf",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "d934d8944468b675",
+      "cds": null,
+      "districtCds": "34049046004",
+      "scope": "district",
+      "url": "https://d46.org/wp-content/uploads/2024/10/StudentHandbook24-25.pdf",
+      "title": "Student Handbook 24-25",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:49:47.724Z",
+      "kind": "pdf",
+      "pages": 62,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

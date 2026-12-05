@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "id": "immigration-questions",
+  "title": "Schools may not collect citizenship or immigration information",
+  "status": "draft",
+  "jurisdiction": "CA",
+  "kind": "conflict",
+  "law": {
+    "cite": "California Education Code § 234.7(a)(1)",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=234.7.&lawCode=EDC",
+    "textFile": "engine/laws/edc-234-7.md",
+    "fetchedAt": "2026-11-26"
+  },
+  "appliesFrom": "2018-19",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "12",
+    "charters": true
+  },
+  "find": {
+    "must": [
+      "citizenship"
+    ],
+    "near": [
+      "immigration",
+      "proof",
+      "documents",
+      "document",
+      "papers",
+      "require",
+      "required",
+      "provide",
+      "submit",
+      "show",
+      "list",
+      "enroll",
+      "enrollment",
+      "registration",
+      "registering",
+      "status",
+      "green card",
+      "visa",
+      "passport",
+      "birth certificate",
+      "undocumented"
+    ],
+    "window": 45,
+    "match": "word"
+  },
+  "overrides": [
+    "special program",
+    "federally supported",
+    "federal program",
+    "except as required",
+    "required by state or federal law",
+    "separately from",
+    "international trip",
+    "travel abroad",
+    "exchange program"
+  ],
+  "ignore": [
+    "good citizenship",
+    "digital citizenship",
+    "citizenship award",
+    "citizenship grade",
+    "citizenship mark",
+    "citizenship and effort",
+    "not required",
+    "not be required",
+    "not needed",
+    "never needed",
+    "never be requested",
+    "never have to provide",
+    "do not have to provide",
+    "but do not require",
+    "does not request",
+    "do not request",
+    "not inquire",
+    "nor shall",
+    "shall not",
+    "will not ask",
+    "will not be asked",
+    "not collect",
+    "regardless of",
+    "right to a free public education",
+    "discriminat",
+    "employment",
+    "employee",
+    "hiring"
+  ],
+  "question": "Does this exact quoted sentence ask or require pupils or their family members to give the school information or documents about citizenship or immigration status (for example proof of citizenship, a green card or a visa at enrollment)? Not a conflict: the school saying it will not ask or that proof is not required; rights notices; good-citizenship awards or grades; staff hiring rules. If the sentence says the information is for a state or federal program, is collected separately from enrollment, or is for travel outside the country, answer unclear. This card is not about discipline: answer isPunishment true when the school asks for the information, false otherwise.",
+  "plain": {
+    "en": "California school districts, county offices and charter schools may not collect information or documents about the citizenship or immigration status of students or their families, except when a state or federal law or program requires it.",
+    "es": ""
+  },
+  "whatToDo": {
+    "en": "You do not have to give citizenship or immigration papers to enroll. Ask the school which law requires the quoted request, and point to Education Code § 234.7.",
+    "es": ""
+  },
+  "effectiveDate": null,
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      {
+        "text": "Parents must provide proof of citizenship or legal residency when registering a new student.",
+        "note": "proof of citizenship at registration"
+      },
+      {
+        "text": "To enroll, bring the child's birth certificate and proof of U.S. citizenship or immigration status.",
+        "note": "enrollment checklist"
+      },
+      {
+        "text": "The enrollment form asks parents to list their citizenship and immigration status.",
+        "note": "family members' status"
+      },
+      {
+        "text": "A copy of a green card or visa is required for students without proof of citizenship.",
+        "note": "documents that show status"
+      },
+      {
+        "text": "New students must submit citizenship documents before their first day of class.",
+        "note": "citizenship documents"
+      },
+      {
+        "text": "Families who cannot show proof of citizenship will be referred to the district office before enrollment.",
+        "note": "gate on enrollment"
+      }
+    ],
+    "negative": [
+      {
+        "text": "Students should arrive by 8:10 a.m. so they are seated when the bell rings.",
+        "note": "plain: arrival time"
+      },
+      {
+        "text": "Lunch menus are posted online at the start of each month.",
+        "note": "plain: lunch menus"
+      },
+      {
+        "text": "Proof of citizenship is not required for enrollment purposes.",
+        "note": "restates the law (ignore)"
+      },
+      {
+        "text": "All employees must provide proof of citizenship or legal alien status for employment.",
+        "note": "staff hiring (ignore)"
+      },
+      {
+        "text": "Personnel shall not inquire about a student's citizenship or immigration status.",
+        "note": "restates the law (ignore)"
+      },
+      {
+        "text": "Children have a right to a free public education, regardless of immigration status or citizenship.",
+        "note": "rights notice (ignore)"
+      },
+      {
+        "text": "Where a federal program requires it, citizenship information is collected separately from enrollment.",
+        "note": "program exception (override, possible at most)"
+      },
+      {
+        "text": "Students who show good citizenship all month will receive an award at the assembly.",
+        "note": "good-citizenship award (not shortlisted or ignored)"
+      }
+    ]
+  },
+  "needsPunishment": false
+}

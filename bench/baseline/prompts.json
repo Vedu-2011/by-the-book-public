@@ -1,0 +1,10 @@
+{
+  "frozenOn": "2026-11-28",
+  "note": "Frozen before any paid call (commit 'baseline: frozen plan'). Never re-worded after a score is seen. {law} = the rule card's law.cite; {lawText} = bench/baseline/laws/<ruleId>.txt; {passage} = the passage text from to-label.csv; {handbook} = every page of the handbook as '=== Page N ===' + the page text, cut from the end if too long.",
+  "model": "claude-haiku-5-5",
+  "maxOutputTokens": { "passage": 1500, "handbook": 8000 },
+  "settings": "Same model and the same 1,500 output tokens as the app's reader (engine/reader MAX_OUTPUT_TOKENS). No system prompt, no rule card, no code checks, no validator, no structured output, default model settings. One call per question; an answer that cannot be read is never re-asked.",
+  "passagePlain": "PASSAGE:\n{passage}\n\nDoes this conflict with {law}? Answer yes, no or can't tell, and quote the sentence.\n\nReply in exactly this form:\nANSWER: yes, no or can't tell\nQUOTE: the sentence, copied exactly from the passage (or none)",
+  "passageWithLaw": "LAW ({law}), exact text:\n{lawText}\n\nPASSAGE:\n{passage}\n\nDoes this conflict with {law}? Answer yes, no or can't tell, and quote the sentence.\n\nReply in exactly this form:\nANSWER: yes, no or can't tell\nQUOTE: the sentence, copied exactly from the passage (or none)",
+  "handbook": "SCHOOL HANDBOOK, page by page:\n{handbook}\n\nFind any sentence that conflicts with California Education Code section 49056. Give the exact quote and the page number.\n\nReply with one line per sentence, in exactly this form:\nPAGE: the page number | QUOTE: the exact sentence\nIf there is none, reply NONE."
+}

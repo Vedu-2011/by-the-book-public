@@ -1,0 +1,13 @@
+{
+  "name": "ct-10-233c.A.d5",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "934b7c8b0ed6f34a",
+  "lawHash": "98321539dc099f2723272c273f2ec79613772a19066dc830fbb1bec5d97e891e",
+  "prompt": "f7a1876bc730561819f955e3ed27a50b4049417c369cd725fd0eb73d3e9666b2",
+  "text": "{\"title\":\"Suspension of pupils from school: conditions and limits\",\"lawCite\":\"Sec. 10-233c\",\"topic\":\"suspending pupils from school\",\"covered\":{\"grades\":[-1,12],\"years\":[1,2099],\"words\":[\"Any local or regional board of education may authorize the administration of the schools under its direction to suspend from school privileges a pupil\"]},\"forbids\":[{\"id\":\"a_hearing\",\"action\":\"suspension\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"unless\":[{\"id\":\"emergency\",\"when\":[{\"meaning\":\"emergency\"}],\"words\":\"Unless an emergency exists\"}],\"words\":\"no pupil shall be suspended without an informal hearing by the administration\"},{\"id\":\"g_in_school\",\"action\":\"suspension\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"years\":[2015,2099],\"unless\":[{\"id\":\"grades3to12_danger\",\"when\":[{\"meaning\":\"danger_disruption\"}],\"words\":\"except a local or regional board of education may authorize the administration of schools under its direction to impose an out-of-school suspension on any pupil in (1) grades three to twelve, inclusive, if, during the hearing held pursuant to subsection (a) of this section, (A) the administration determines that the pupil being suspended poses such a danger to persons or property or such a disruption of the educational process that the pupil shall be excluded from school during the period of suspension\"},{\"id\":\"grades3to12_prior\",\"when\":[{\"meaning\":\"prior_discipline\"}],\"words\":\"or (B) the administration determines that an out-of-school suspension is appropriate for such pupil based on evidence of (i) previous disciplinary problems that have led to suspensions or expulsion of such pupil, and (ii) efforts by the administration to address such disciplinary problems through means other than out-of-school suspension or expulsion, including positive behavioral support str",
+  "inputTokens": 3765,
+  "outputTokens": 8000,
+  "costUsd": 0.0043765,
+  "at": "2026-11-29T20:48:14.322Z"
+}

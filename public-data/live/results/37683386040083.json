@@ -1,0 +1,22 @@
+{
+  "cds": "37683386040083",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4e8b8528cc8aa13b",
+      "cds": "37683386040083",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://riley.sandiegounified.org/UserFiles/Servers/Server_27943552/File/Riley%20Family%20Handbook%2026-27.docx",
+      "title": "2026-2027 Riley Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:00.114Z",
+      "kind": "docx",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

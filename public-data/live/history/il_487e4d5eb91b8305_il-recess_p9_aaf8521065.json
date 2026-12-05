@@ -1,0 +1,29 @@
+{
+  "id": "il:487e4d5eb91b8305:il-recess:p9:aaf8521065",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "487e4d5eb91b8305",
+  "sourceUrl": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+  "page": 9,
+  "quote": "Other Level II consequences _____ Parent contact _____ Loss of recesses _____ Time in office",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "260621850262004:487e4d5eb91b8305:il-recess:p9",
+    "260621850262008:487e4d5eb91b8305:il-recess:p9"
+  ],
+  "cds": [
+    "260621850262004",
+    "260621850262008"
+  ],
+  "linkUsed": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

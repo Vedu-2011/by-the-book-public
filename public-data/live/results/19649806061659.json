@@ -1,0 +1,50 @@
+{
+  "cds": "19649806061659",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "aa2eb5f01b430cf9",
+      "cds": null,
+      "districtCds": "19649800000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789073911/smmusdorg/adava9fo8ynmcmhuplc8/FinalSPSMMUSDPKCSPPFamilyHandbook2026-27.pdf",
+      "title": "FinalSPSMMUSDPKCSPPFamilyHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:39.878Z",
+      "kind": "pdf",
+      "pages": 49,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "8f18c02e6341a5a8",
+      "cds": null,
+      "districtCds": "19649800000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787176195/smmusdorg/slqvwe0spjfjses0krfl/2026-2027CDSHandbookITC.pdf",
+      "title": "Infant Toddler Center Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:39.983Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8aa919f3d991c0d9",
+      "cds": null,
+      "districtCds": "19649800000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787176254/smmusdorg/rle5mguofrbdqzrbox0s/2026-2027CDSHandbooksPKCSPP.pdf",
+      "title": "2026-2027CDSHandbooksPKCSPP.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:40.034Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

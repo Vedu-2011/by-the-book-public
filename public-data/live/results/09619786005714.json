@@ -1,0 +1,22 @@
+{
+  "cds": "09619786005714",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "39ee051627590ddd",
+      "cds": "09619786005714",
+      "districtCds": "09619780000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/f6e3fef6-8f12-4fb7-90f4-ce8db869845c/Parent_and_Student_Handbook_25-26.pdf",
+      "title": "Parent and Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:23:16.950Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

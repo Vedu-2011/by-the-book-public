@@ -1,0 +1,52 @@
+{
+  "cds": "24102492430171",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "24102492430171:d10a0acd1e113210:defiance-suspension:p56",
+      "cds": "24102492430171",
+      "docId": "d10a0acd1e113210",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "MCOE staff shall not suspend any student for disruption or willful defiance; unless the suspension is warranted by documented repetitive behavior of the student or the disruption or willful defiance occurred in conjunction with another violation for which the student may be suspended.",
+      "page": 56,
+      "sourceUrl": "https://resources.finalsite.net/images/v1790290540/mcoeorg/u1yxmg6lr0lpdbnxrszp/26-27AtwaterValleyCommunitySchoolStudentFamilyHandbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.331Z",
+      "lastSeen": "2026-11-29T09:00:21.331Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d10a0acd1e113210:defiance-suspension:56:MCOE staff shall not suspend any"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "d10a0acd1e113210",
+      "cds": null,
+      "districtCds": "24102490000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790290540/mcoeorg/u1yxmg6lr0lpdbnxrszp/26-27AtwaterValleyCommunitySchoolStudentFamilyHandbook.pdf",
+      "title": "26-27 Atwater Valley Community School Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:24.847Z",
+      "kind": "pdf",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

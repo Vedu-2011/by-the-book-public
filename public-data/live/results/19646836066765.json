@@ -1,0 +1,22 @@
+{
+  "cds": "19646836066765",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fb31b7e3aa3276fc",
+      "cds": null,
+      "districtCds": "19646830000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1SM7bqC3l9MJqVY6Lcc909R4X47kK6L1A/edit",
+      "title": "Legal Notification 2026-27 School Year.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:19.839Z",
+      "kind": "gdoc",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

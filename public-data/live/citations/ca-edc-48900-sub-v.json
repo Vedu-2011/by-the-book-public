@@ -1,0 +1,112 @@
+{
+  "citationId": "ca-edc-48900-sub-v",
+  "code": "edc",
+  "section": "48900",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "446871d1dda74199",
+      "familyId": "CA-school:30664640000000:30664646115406|8908628931567264872",
+      "title": "Handbook",
+      "schoolYear": "2021-22",
+      "schoolCds": [
+        "30664646115406"
+      ],
+      "pages": [
+        3
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fe24781e38bcc632",
+      "familyId": "CA-school:37683380000000:37683380131979|ingenuity annual notices updated edit",
+      "title": "Ingenuity Annual Notices 25/26 Updated 1/8/2026",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "37683380131979"
+      ],
+      "pages": [
+        44
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "3b44e28260728975",
+      "familyId": "CA-school:04100410000000:04100410129817|general-handbook:annual bccs 20handbook final",
+      "title": "annual\nparent & STudent handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410129817"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6a7aa10929173875",
+      "familyId": "CA-district:56737590000000:+school:56737590000000:56737590119396+school:56737590000000:56737596055842|disciplinehandbookcover disciplinehandbookcover",
+      "title": "DisciplineHandbookCover-English.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "56737590119396",
+        "56737596055842"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6d9154ca306dcd08",
+      "familyId": "CA-school:30664640000000:30664646058929|general-handbook:cusd middle 20middle 20school 20student 20handbook",
+      "title": "CUSD Middle School Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30664646058929"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "93d7bcc045650e04",
+      "familyId": "CA-school:04100410000000:04100410430090|general-handbook:annual hs 20handbook final",
+      "title": "2026-2027 Annual Parent & Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04100410430090"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c9c1c7096b3afec9",
+      "familyId": "CA-school:30664640000000:30664646117642|general-handbook:middle 20middle 20school 20student 20handbook",
+      "title": "26-27 Middle School Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30664646117642"
+      ],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d38c09446cb0a9b0",
+      "familyId": "CA-district:01751190000000:|general-handbook:26 27 27e0da 3033453b361b4bc0bb8dd93fbe941b4f",
+      "title": "Family Handbook.doc - 26 -27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    }
+  ]
+}

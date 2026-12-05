@@ -1,0 +1,94 @@
+{
+  "cds": "51714236053318",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "51714236053318:866335e4950f04e0:recess-punishment:p7",
+      "cds": "51714236053318",
+      "docId": "866335e4950f04e0",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "A teacher may also direct a student’s recess time when he or she believes that this action is the most effective way to bring about improved behavior",
+      "page": 7,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/8d32b7ff-deed-4286-b147-422389000cb4/Parent%20Student%20Handbook%202026-27%20Update.docx",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:23.327Z",
+      "lastSeen": "2026-11-29T09:00:23.329Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "866335e4950f04e0:recess-punishment:7:A teacher may also direct a stud"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "51714236053318:866335e4950f04e0:defiance-suspension:p9",
+      "cds": "51714236053318",
+      "docId": "866335e4950f04e0",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "WILLFUL DISOBEDIENCE, DISRUPTION OF SCHOOL ACTIVITIES, OR DEFIANCE OF SCHOOL AUTHORITY Alternative means of correction and/or one-day suspensionRevocation of Interdistrict Agreement Five-day suspension",
+      "page": 9,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/8d32b7ff-deed-4286-b147-422389000cb4/Parent%20Student%20Handbook%202026-27%20Update.docx",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:23.336Z",
+      "lastSeen": "2026-11-29T09:00:23.342Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "866335e4950f04e0:defiance-suspension:9:WILLFUL DISOBEDIENCE, DISRUPTION"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "86fc0607d6d1bd1d",
+      "cds": null,
+      "districtCds": "51714230000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/85d6f2a3-5a19-4e3a-924b-91002b6b2e0b/2026-27%20ASES%20Parent%20Handbook%20.pdf",
+      "title": "2026-27 ASES Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:11.802Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "866335e4950f04e0",
+      "cds": null,
+      "districtCds": "51714230000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/8d32b7ff-deed-4286-b147-422389000cb4/Parent%20Student%20Handbook%202026-27%20Update.docx",
+      "title": "Parent/Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:12.019Z",
+      "kind": "docx",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

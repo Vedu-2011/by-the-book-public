@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-49414-35-sub-a",
+  "code": "edc",
+  "section": "49414.35",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "38e0febc02604c1b",
+      "familyId": "CA-school:07100740000000:07100740114470|general-handbook",
+      "title": "Student handbook 2026-27 FINAL",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "07100740114470"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    }
+  ]
+}

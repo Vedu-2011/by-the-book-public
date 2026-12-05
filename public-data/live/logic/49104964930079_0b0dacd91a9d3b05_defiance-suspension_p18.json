@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "findingId": "49104964930079:0b0dacd91a9d3b05:defiance-suspension:p18",
+  "findingIds": [
+    "49104964930079:0b0dacd91a9d3b05:defiance-suspension:p18",
+    "49104964930343:0b0dacd91a9d3b05:defiance-suspension:p18",
+    "49104966069413:0b0dacd91a9d3b05:defiance-suspension:p18"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "0b0dacd91a9d3b05",
+    "title": "26-27 Handbook Student and Family .docx",
+    "url": "https://resources.finalsite.net/images/v1791824383/scoeorg/a9yqxhyev2i2irlgrfam/26-27HandbookStudentandFamily.pdf",
+    "fileHash": "01732babbc74d0a1dcbd328154be52a58001efe8cbf8888a4d513c2d4ef942ab",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/0b0dacd91a9d3b05.jsonl"
+  },
+  "page": 18,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "5355f0ccc240"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "disciplinary action, including parent conferences, parent attendance at school and/or suspension",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "will result in disciplinary action, including parent conferences, parent attendance at school and/or suspension",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "other",
+      "words": "parent conferences, parent attendance at school",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "will result in disciplinary action",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Disrupting school activities, swearing at staff, making threatening remarks, or defying authority",
+      "page": 18,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "If a student exhibits undesirable behavior, staff will use suspension only as a last resort.",
+      "page": 13,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "disciplinary action, including parent conferences, parent attendance at school and/or suspension",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "passages": [
+      {
+        "page": 13,
+        "start": 2505,
+        "end": 3006,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "If a student exhibits undesirable behavior, staff will use suspension only as a last resort.",
+        "page": 13
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00030000000000000003,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension",
+          "other"
+        ],
+        "forces": [
+          "allowed",
+          "required"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "disciplinary action, including parent conferences, parent attendance at school and/or suspension",
+            "parent conferences, parent attendance at school"
+          ],
+          "force": [
+            "will result in disciplinary action, including parent conferences, parent attendance at school and/or suspension",
+            "will result in disciplinary action"
+          ],
+          "reason": [
+            "Disrupting school activities, swearing at staff, making threatening remarks, or defying authority"
+          ],
+          "condition": [
+            "If a student exhibits undesirable behavior, staff will use suspension only as a last resort."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "3665118ac6bc682cc93a03c8a61ace213e61482fce8e06e5a8f91a7e1945f45c",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:51.741Z"
+}

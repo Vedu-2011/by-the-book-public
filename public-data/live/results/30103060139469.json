@@ -1,0 +1,22 @@
+{
+  "cds": "30103060139469",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e4e9aa2b318a80e3",
+      "cds": "30103060139469",
+      "districtCds": "30103060000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ZIQr20VLyPzof9JM1snwvKEwHZzLm4gv/edit",
+      "title": "D) 26-27 Family Culture Guide & Handbook_to be board approved.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:45.111Z",
+      "kind": "gdoc",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

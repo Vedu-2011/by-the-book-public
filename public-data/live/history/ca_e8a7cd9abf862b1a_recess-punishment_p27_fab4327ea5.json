@@ -1,0 +1,40 @@
+{
+  "id": "ca:e8a7cd9abf862b1a:recess-punishment:p27:fab4327ea5",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "e8a7cd9abf862b1a",
+  "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/89a07a8c-df6c-4186-b881-967c2f71eeb6/Handbook%202025-2026.pdf",
+  "page": 27,
+  "quote": "Example consequences that may be used when school rules have been violated include: a. Denial of a Privilege: Lost privileges may include loss of playtime during recess,",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "07618046110449:e8a7cd9abf862b1a:recess-punishment:p27"
+  ],
+  "cds": [
+    "07618046110449"
+  ],
+  "linkUsed": "https://d16k74nzx9emoe.cloudfront.net/89a07a8c-df6c-4186-b881-967c2f71eeb6/Handbook%202025-2026.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-12-22",
+      "timestamp": "20251222101813",
+      "archiveUrl": "https://web.archive.org/web/20251222101813/https://d16k74nzx9emoe.cloudfront.net/89a07a8c-df6c-4186-b881-967c2f71eeb6/Handbook%202025-2026.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-12-22",
+  "lastSeen": "2025-12-22",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

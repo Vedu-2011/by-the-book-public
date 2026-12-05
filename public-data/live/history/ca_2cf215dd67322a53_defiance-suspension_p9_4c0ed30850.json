@@ -1,0 +1,27 @@
+{
+  "id": "ca:2cf215dd67322a53:defiance-suspension:p9:4c0ed30850",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "2cf215dd67322a53",
+  "sourceUrl": "https://buttecountyselpa.org/uploads/files/files/BASES_2026-27%20Handbook_FINAL.pdf",
+  "page": 9,
+  "quote": "when their behavior significantly disrupts the learning of other students, suspension may be considered.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "04100410139493:2cf215dd67322a53:defiance-suspension:p9"
+  ],
+  "cds": [
+    "04100410139493"
+  ],
+  "linkUsed": "https://buttecountyselpa.org/uploads/files/files/BASES_2026-27%20Handbook_FINAL.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

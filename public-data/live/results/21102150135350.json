@@ -1,0 +1,36 @@
+{
+  "cds": "21102150135350",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bc74ffbe838f5f4e",
+      "cds": "21102150135350",
+      "districtCds": "21102150000000",
+      "scope": "school",
+      "url": "https://rossvalleycharter.org/wp-content/uploads/2025/10/Family-Student-Handbook-approved.pdf",
+      "title": "Family Handbook",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-25T21:36:50.072Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "524816c77b834256",
+      "cds": "21102150135350",
+      "districtCds": "21102150000000",
+      "scope": "school",
+      "url": "https://rossvalleycharter.org/wp-content/uploads/2026/08/RVC-Annual-Notice-2026-27.pdf",
+      "title": "RVC Annual Notice 2026-27 Draft Edited Version.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:50.400Z",
+      "kind": "pdf",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

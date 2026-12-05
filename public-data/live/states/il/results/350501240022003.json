@@ -1,0 +1,80 @@
+{
+  "cds": "350501240022003",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "350501240022003:a430b90d0061acdb:il-recess:p19",
+      "cds": "350501240022003",
+      "docId": "a430b90d0061acdb",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Misbehavior in the lunchroom may result in, but is not limited to, loss of cafeteria privileges, assignment to an alternative site for lunch and/or recess",
+      "page": 19,
+      "sourceUrl": "https://www.perued.net/vimages/shared/vnews/stories/4840bb2c5a1da/FY%2027%20COMBINED%20PARENT%20&%20STUDENT%20HANDBOOK%20%20PERU%20ELEMENTARY%20SCHOOL%20DISTRICT%20124.docx.pdf%207%2030%202026.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:40.521Z",
+      "lastSeen": "2026-11-29T09:00:40.521Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a430b90d0061acdb:il-recess:19:Misbehavior in the lunchroom may"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "a430b90d0061acdb",
+      "cds": null,
+      "districtCds": "35050124002",
+      "scope": "district",
+      "url": "https://www.perued.net/vimages/shared/vnews/stories/4840bb2c5a1da/FY%2027%20COMBINED%20PARENT%20&%20STUDENT%20HANDBOOK%20%20PERU%20ELEMENTARY%20SCHOOL%20DISTRICT%20124.docx.pdf%207%2030%202026.pdf",
+      "title": "FY 27 COMBINED PARENT & STUDENT HANDBOOK  PERU ELEMENTARY SCHOOL DISTRICT 124.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:30.631Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "573f7472f7a36523",
+      "cds": null,
+      "districtCds": "35050124002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1nD5jg26Ft9jm3ZXajbwAmbDfHmjoLgTw/edit",
+      "title": "PS ACTIVITIES HANDBOOK 2025-2026.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:52:31.425Z",
+      "kind": "gdoc",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "61459f41533e1d6c",
+      "cds": null,
+      "districtCds": "35050124002",
+      "scope": "district",
+      "url": "https://www.perued.net/vnews/display.v/SEC/Northview%7CParent%20and%20Student%20Handbook",
+      "title": "Peru Elementary District 124 - 2026-27 Parent and Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:31.420Z",
+      "kind": "html",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

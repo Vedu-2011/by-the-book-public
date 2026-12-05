@@ -1,0 +1,22 @@
+{
+  "cds": "01100170112607",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3d02b409a197a89e",
+      "cds": "01100170112607",
+      "districtCds": "01100170000000",
+      "scope": "school",
+      "url": "https://cdn.prod.website-files.com/698dfd853da66b824162781f/6ac406886d6abd34eb082765_DOSA%20Parent%20and%20Student%20Handbook%2026-27.pdf",
+      "title": "DOSA Parent and Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:35.126Z",
+      "kind": "pdf",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "42750106045389",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "75f71d8b145b4117",
+      "cds": null,
+      "districtCds": "42750100000000",
+      "scope": "district",
+      "url": "https://www.cuyamaunified.org/wp-content/uploads/Student-Handbook-2019-2020-4.pdf",
+      "title": "The El Oso Handbook",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:14:55.392Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

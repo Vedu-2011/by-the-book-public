@@ -1,0 +1,68 @@
+{
+  "citationId": "ca-pen-417-25",
+  "code": "pen",
+  "section": "417.25",
+  "status": "in_force",
+  "changeDate": "2000-01-01",
+  "handbooks": [
+    {
+      "handbookId": "2d4e6725b24c3267",
+      "familyId": "CA-district:43694500000000:|general-handbook:fmsd 25 26 fmsdparent handbook25 26",
+      "title": "FMSD Parent Handbook 25 - 26 - VIETNAMESE - Final",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "39b15109e635de92",
+      "familyId": "CA-district:43694500000000:|general-handbook:fmsd 25 26 fmsdparent handbook25 26",
+      "title": "FMSD Parent Handbook 25 - 26 - ENGLISH - Final",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "78fd0f906df1ea7d",
+      "familyId": "CA-district:43694500000000:|general-handbook:fmsd 25 26 fmsdparent handbook25 26 final1",
+      "title": "FMSD Parent Handbook 25 - 26 - SPANISH - Final",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        20
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "bd10fe7c380f413c",
+      "familyId": "CA-school:01751010000000:01751016002349|guide edit",
+      "title": "2025-2026 Parent and Student Guide",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "01751016002349"
+      ],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "fd3250e02dd08414",
+      "familyId": "CA-district:16639580000000:+school:16639580000000:16639586113120|general-handbook:edit",
+      "title": "2026/2027 Parent-Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "16639586113120"
+      ],
+      "pages": [
+        31
+      ],
+      "quotes": []
+    }
+  ]
+}

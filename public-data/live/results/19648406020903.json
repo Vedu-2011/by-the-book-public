@@ -1,0 +1,22 @@
+{
+  "cds": "19648406020903",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "87aab9649c132dce",
+      "cds": "19648406020903",
+      "districtCds": "19648400000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1737052778/nlmusdorg/pkwtrcxzlfol0ohcldtq/PBISHandbook.pdf",
+      "title": "Copy of Eastwood PBIS Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:15:31.515Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

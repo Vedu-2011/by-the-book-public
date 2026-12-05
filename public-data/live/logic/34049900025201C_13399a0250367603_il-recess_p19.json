@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "findingId": "34049900025201C:13399a0250367603:il-recess:p19",
+  "findingIds": [
+    "34049900025201C:13399a0250367603:il-recess:p19"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "13399a0250367603",
+    "title": "Parent Student Handbook - 2026/27",
+    "url": "https://prairiecrossingcharterschool.org/wp-content/uploads/2026/09/Parent-Student-Handbook-2026_27.pdf",
+    "fileHash": "f5f8573801aa74475850b07ece96fda33ab84b4a96925323bdaf9ff3454fe639",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/13399a0250367603.jsonl"
+  },
+  "page": 19,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "53981582970c"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "Students on academic warning will stay in for academic recess.",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Students on academic warning will stay in for academic recess.",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "A 5-8 student will be placed on Academic Warning Status when they fail 2 or more subjects during any trimester.",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "grades",
+      "value": "5-8",
+      "words": "A 5-8 student will be placed on Academic Warning Status when they fail 2 or more subjects during any trimester.",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Academic recess may be implemented when the classroom teacher deems it necessary to help provide support for assignments and learning.",
+      "page": 14,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": []
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "changedIsDenial",
+      "question": "whether play time in a changed or supervised form still counts as play time"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 5",
+    "whatHappened": "A student in grade 5 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this happens: the student gets recess only in a changed or supervised form.",
+    "handbookWords": "Students on academic warning will stay in for academic recess.",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "This case takes \"yes\" on an open question: whether play time in a changed or supervised form still counts as play time."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "passages": [
+      {
+        "page": 14,
+        "start": 0,
+        "end": 799,
+        "why": "unless"
+      },
+      {
+        "page": 15,
+        "start": 1431,
+        "end": 2331,
+        "why": "unless"
+      },
+      {
+        "page": 17,
+        "start": 307,
+        "end": 1207,
+        "why": "unless"
+      },
+      {
+        "page": 19,
+        "start": 1496,
+        "end": 2396,
+        "why": "grade heading"
+      },
+      {
+        "page": 13,
+        "start": 2830,
+        "end": 3389,
+        "why": "grade heading"
+      },
+      {
+        "page": 33,
+        "start": 0,
+        "end": 544,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "Academic recess may be implemented when the classroom teacher deems it necessary to help provide support for assignments and learning.",
+        "page": 14
+      }
+    ],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0007097,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_changed"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": [
+          5,
+          8
+        ],
+        "words": {
+          "consequence": [
+            "Students on academic warning will stay in for academic recess."
+          ],
+          "force": [
+            "Students on academic warning will stay in for academic recess."
+          ],
+          "reason": [
+            "A 5-8 student will be placed on Academic Warning Status when they fail 2 or more subjects during any trimester."
+          ],
+          "grades": [
+            "A 5-8 student will be placed on Academic Warning Status when they fail 2 or more subjects during any trimester."
+          ],
+          "condition": [
+            "Academic recess may be implemented when the classroom teacher deems it necessary to help provide support for assignments and learning."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "85d3cdaf24a91c126c92814875dce36b25c9ca38a7a84b393c515329ca916c54",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "changedIsDenial"
+    ],
+    "cases": 4,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "0cfd1e5f0fd04365b01ece9714de0bfdf9dede07238cbd91802ebcf962fa1848",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-12-01T08:35:33.971Z"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "il:52b92677c4df8950:il-recess:p40:a16ea8309f",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "52b92677c4df8950",
+  "sourceUrl": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+  "page": 40,
+  "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "390741000262003:52b92677c4df8950:il-recess:p40"
+  ],
+  "cds": [
+    "390741000262003"
+  ],
+  "linkUsed": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37683386040042",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "28433d8c1bf9e04e",
+      "cds": "37683386040042",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1l_bL2xEL28jcXhpa-a44C0X7YXhNYGWfeTKTHcV_PEQ/edit",
+      "title": "PBE Student Handbook 2021 2022",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:25:07.035Z",
+      "kind": "gdoc",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

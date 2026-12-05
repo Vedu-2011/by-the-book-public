@@ -1,0 +1,27 @@
+{
+  "id": "il:28d104866c70edd2:il-recess:p23:f6ab2ee766",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "28d104866c70edd2",
+  "sourceUrl": "https://docs.google.com/document/d/1p5Q4a3dCFSl3NSyulGukhmG9DbAljV68dEgrBVCXAXo/edit",
+  "page": 23,
+  "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "410570020262003:28d104866c70edd2:il-recess:p23"
+  ],
+  "cds": [
+    "410570020262003"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1p5Q4a3dCFSl3NSyulGukhmG9DbAljV68dEgrBVCXAXo/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

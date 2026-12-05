@@ -1,0 +1,33 @@
+{
+  "citationId": "ca-edc-48216-sub-bc",
+  "code": "edc",
+  "section": "48216",
+  "status": "in_force",
+  "changeDate": "1998-01-01",
+  "handbooks": [
+    {
+      "handbookId": "2a0712118f04785c",
+      "familyId": "CA-school:54721400000000:54721406054373|general-handbook:microsoft word stone corral 1718 17 stone corral 1718 17",
+      "title": "Microsoft Word - Student Parent handbook  Stone Corral 1718 6.9.17.doc",
+      "schoolYear": "2017-18",
+      "schoolCds": [
+        "54721406054373"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "22b74cef4fca2c79",
+      "familyId": "CA-district:54755310000000:|general-handbook:dinuba unified dusdparent handbook26 27english",
+      "title": "Dinuba Unified School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        23
+      ],
+      "quotes": []
+    }
+  ]
+}

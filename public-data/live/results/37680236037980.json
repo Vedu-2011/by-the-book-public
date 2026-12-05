@@ -1,0 +1,50 @@
+{
+  "cds": "37680236037980",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0e32265174bb73e0",
+      "cds": "37680236037980",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://muellercharter.org/s/AnnualNotice.pdf",
+      "title": "Annual Notification",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:42.820Z",
+      "kind": "pdf",
+      "pages": 68,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e1d3b982d4bb294b",
+      "cds": "37680236037980",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://muellercharter.org/s/Mueller-Charter-School-Annual-Notice-Packet-FINAL_202425.pdf",
+      "title": "Annual Notification",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:20:42.824Z",
+      "kind": "pdf",
+      "pages": 68,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "20550638cfdb3b2d",
+      "cds": "37680236037980",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://static1.squarespace.com/static/64893f3b41e2387ad98992fe/t/6a8331afeac4c679b38ecbb5/1786982831229/MCS+Board+Policy+Manual+2026-2027_08.13.2026.pdf",
+      "title": "Mueller Board Policies",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:43.441Z",
+      "kind": "pdf",
+      "pages": 206,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

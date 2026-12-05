@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039457",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cfd9a863d34fac4b",
+      "cds": "37683386039457",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://darnallcharter.org/wp-content/uploads/2026/10/Annual-Parent-Notifications-Darnall-Charter-School-1-2.pdf",
+      "title": "Annual Parent Notifications Darnall Charter School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:02.059Z",
+      "kind": "pdf",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

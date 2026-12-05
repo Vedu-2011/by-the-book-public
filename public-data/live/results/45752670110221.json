@@ -1,0 +1,65 @@
+{
+  "cds": "45752670110221",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "45752670110221:9019fa8e1f1d46dc:defiance-suspension:p23",
+      "cds": "45752670110221",
+      "docId": "9019fa8e1f1d46dc",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Violators are subject to campus clean up, Administrative Detention assignment, and/or suspension for multiple infractions (defiance).",
+      "page": 23,
+      "sourceUrl": "https://resources.finalsite.net/images/v1787928703/gatewayschoolsorg/o3e874t6cwb2xkmpsnn2/2026-2027SHASTALAKESCHOOLSTUDENTHANDBOOK.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.736Z",
+      "lastSeen": "2026-11-29T09:00:16.736Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9019fa8e1f1d46dc:defiance-suspension:23:Violators are subject to campus "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "82e1dd89c5eaf064",
+      "cds": null,
+      "districtCds": "45752670000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1791492148/gatewayschoolsorg/p7a9ask36syqjvsm8wt9/AnnualNotificationtoParents2026-2027.pdf",
+      "title": "Annual Notification to Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:17:00.889Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "9019fa8e1f1d46dc",
+      "cds": "45752670110221",
+      "districtCds": "45752670000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787928703/gatewayschoolsorg/o3e874t6cwb2xkmpsnn2/2026-2027SHASTALAKESCHOOLSTUDENTHANDBOOK.pdf",
+      "title": "2026-2027 SHASTA LAKE SCHOOL STUDENT HANDBOOK",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:17:02.989Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

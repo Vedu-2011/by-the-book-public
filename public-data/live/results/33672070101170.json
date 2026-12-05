@@ -1,0 +1,66 @@
+{
+  "cds": "33672070101170",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "33672070101170:24fe5c4dd0296b9c:defiance-suspension:p41",
+      "cds": "33672070101170",
+      "docId": "24fe5c4dd0296b9c",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Suspension for defiance EC § 48901.5, 48900 (k).",
+      "page": 41,
+      "sourceUrl": "https://resources.finalsite.net/images/v1759244223/puhsdorg/lkdfsot6r2owpbvngp4c/FinalDraftCMIHandbook25-26Guardsman.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:12.285Z",
+      "lastSeen": "2026-11-29T09:00:12.285Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "24fe5c4dd0296b9c:defiance-suspension:41:Suspension for defiance EC § 489"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "24fe5c4dd0296b9c",
+      "cds": "33672070101170",
+      "districtCds": "33672070000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1759244223/puhsdorg/lkdfsot6r2owpbvngp4c/FinalDraftCMIHandbook25-26Guardsman.pdf",
+      "title": "FinalDraftCMIHandbook25-26Guardsman.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:06.613Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "dbe1a4fe17291ea1",
+      "cds": "33672070101170",
+      "districtCds": "33672070000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1759244223/puhsdorg/rs1k3itvqxpslijwxrxi/CMIHandbook25-26GuardsmanSpanish.pdf",
+      "title": "CMIHandbook25-26GuardsmanSpanish.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:06.759Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

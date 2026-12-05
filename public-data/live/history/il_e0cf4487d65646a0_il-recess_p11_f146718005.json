@@ -1,0 +1,27 @@
+{
+  "id": "il:e0cf4487d65646a0:il-recess:p11:f146718005",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "e0cf4487d65646a0",
+  "sourceUrl": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+  "page": 11,
+  "quote": "Any student with unexcused tardies of 5 or more will earn a lunch detention or loss of recess.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "010010020262002:e0cf4487d65646a0:il-recess:p11"
+  ],
+  "cds": [
+    "010010020262002"
+  ],
+  "linkUsed": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

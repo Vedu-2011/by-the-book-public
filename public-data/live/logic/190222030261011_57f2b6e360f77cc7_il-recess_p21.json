@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "findingId": "190222030261011:57f2b6e360f77cc7:il-recess:p21",
+  "findingIds": [
+    "190222030261011:57f2b6e360f77cc7:il-recess:p21"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "57f2b6e360f77cc7",
+    "title": "Middle School Handbook.docx",
+    "url": "https://resources.finalsite.net/images/v1786463299/naperville203org/m6yjrzi5hx5the09mvje/MiddleSchoolHandbook_Fall_26.pdf",
+    "fileHash": "6e39fd9acc247c67e1bb20152a82aabf2f648b4928e1240631f158992520477f",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/states/il/text/57f2b6e360f77cc7.jsonl"
+  },
+  "page": 21,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "e69f2638163f"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "may receive an office referral or lose the student recess privileges for the day",
+      "page": 21,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Students that do not follow the lunchroom procedures or rules may receive an office referral or lose the student recess privileges for the day.",
+      "page": 21,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "do not follow the lunchroom procedures or rules",
+      "page": 21,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 5",
+    "whatHappened": "A student in grade 5 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "may receive an office referral or lose the student recess privileges for the day",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 5."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "may receive an office referral or lose the student recess privileges for the day"
+          ],
+          "force": [
+            "Students that do not follow the lunchroom procedures or rules may receive an office referral or lose the student recess privileges for the day."
+          ],
+          "reason": [
+            "do not follow the lunchroom procedures or rules"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        5,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "0e39b4c383e96129676e72f65027a93933228a0597cd238af341808101cf6ec3",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 6,
+    "conflictCases": 6
+  },
+  "checkerOutputHash": "5cb9d8e777e2b8606be2916255f730af8dfc550206f6ba372e815b8ed8ed72ba",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:29:01.500Z"
+}

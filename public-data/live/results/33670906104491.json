@@ -1,0 +1,36 @@
+{
+  "cds": "33670906104491",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2cdc5fc7c19a24f5",
+      "cds": "33670906104491",
+      "districtCds": "33670900000000",
+      "scope": "school",
+      "url": "https://jurupausd.org/schools/SkyCountryElementary/Documents/SCE%20Parent%20Handbook%20(2).pdf",
+      "title": "SCE Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:23.155Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fbb127c93fe2c8e2",
+      "cds": "33670906104491",
+      "districtCds": "33670900000000",
+      "scope": "school",
+      "url": "https://jurupausd.org/schools/SkyCountryElementary/Documents/Spanish%20SCE%20Parent%20Handbook%20(1).pdf",
+      "title": "Spanish SCE Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:23.754Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

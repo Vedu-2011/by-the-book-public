@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-38086",
+  "code": "edc",
+  "section": "38086",
+  "status": "in_force",
+  "changeDate": "2011-01-01",
+  "handbooks": [
+    {
+      "handbookId": "9ba626201c3f5763",
+      "familyId": "CA-district:50712170000000:|general-handbook:26 27parent handbookaugust10update",
+      "title": "DRAFT of 2026-2027 Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        125
+      ],
+      "quotes": []
+    }
+  ]
+}

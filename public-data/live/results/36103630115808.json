@@ -1,0 +1,22 @@
+{
+  "cds": "36103630115808",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8eebe7bfa7622a31",
+      "cds": "36103630115808",
+      "districtCds": "36103630000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/c8095360-bd4b-4d55-b249-cd9dca2542ef/NSLA%20Parent%20Student%20Handbook%202026-27.docx.pdf",
+      "title": "NSLA Parent Student Handbook 2026-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:03.756Z",
+      "kind": "pdf",
+      "pages": 96,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

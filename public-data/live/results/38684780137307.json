@@ -1,0 +1,22 @@
+{
+  "cds": "38684780137307",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4522793c66d04fa2",
+      "cds": "38684780137307",
+      "districtCds": "38684780000000",
+      "scope": "school",
+      "url": "https://e1.nmcdn.io/assets/kipp/wp-content/uploads/2026/10/KBE-25-26-__-KIPP-Bayview-Elementary-Family-Agreements-English.pdf",
+      "title": "KBE 25 - 26 || KIPP Bayview Elementary Family Agreements (English)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:48.463Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

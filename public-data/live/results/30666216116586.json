@@ -1,0 +1,22 @@
+{
+  "cds": "30666216116586",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d19eb6c84334bc77",
+      "cds": "30666216116586",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785363669/orangeusdorg/mncueyllipd9v78spwal/Parent-StudentHandbook2026-2027.pdf",
+      "title": "Parent-StudentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:53.552Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

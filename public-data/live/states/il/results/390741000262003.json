@@ -1,0 +1,79 @@
+{
+  "cds": "390741000262003",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "390741000262003:52b92677c4df8950:il-recess:p40",
+      "cds": "390741000262003",
+      "docId": "52b92677c4df8950",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess.",
+      "page": 40,
+      "sourceUrl": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:36.591Z",
+      "lastSeen": "2026-11-29T09:00:36.591Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "52b92677c4df8950:il-recess:40:Students who violate lunchroom r"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "52b92677c4df8950",
+      "cds": null,
+      "districtCds": "39074100026",
+      "scope": "district",
+      "url": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+      "title": "2026-2027 Cerro Gordo Elementary School Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:20.781Z",
+      "kind": "pdf",
+      "pages": 74,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5bd905a01b6966be",
+      "cds": null,
+      "districtCds": "39074100026",
+      "scope": "district",
+      "url": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582cb37b71783/2026-27%20Cerro%20Gordo%20Jr_Sr%20HS%20Handbook%20(1).pdf",
+      "title": "2026-27 Cerro Gordo Jr/Sr HS Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:20.974Z",
+      "kind": "pdf",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c93f277d966b1a78",
+      "cds": null,
+      "districtCds": "39074100026",
+      "scope": "district",
+      "url": "https://www.cgbroncos.org/vimages/shared/vnews/stories/66f3027e9505f/2025-26%20Cerro%20Gordo%20Jr_Sr%20HS%20Handbook%20(1).pdf",
+      "title": "2025-26 Cerro Gordo Jr/Sr HS Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:21.654Z",
+      "kind": "pdf",
+      "pages": 84,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

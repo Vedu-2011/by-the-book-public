@@ -1,0 +1,36 @@
+{
+  "cds": "19734456014419",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f8ac63a9cfa11a33",
+      "cds": "19734456014419",
+      "districtCds": "19734450000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1781542009/hlpschoolsorg/hnstsnzv4z3565tpy1jq/2026-2027WOELParentHandbook.pdf",
+      "title": "ATTENDANCE",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:30.847Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "55aef297464a3ed1",
+      "cds": "19734456014419",
+      "districtCds": "19734450000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1781625719/hlpschoolsorg/aoizync0k8ukwevi6yhr/VolunteerHandbook2026-2027.pdf",
+      "title": "Introduction/Welcome Letter",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:31.182Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

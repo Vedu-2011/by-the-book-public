@@ -1,0 +1,36 @@
+{
+  "cds": "39685446110373",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f840c82ce98467e2",
+      "cds": null,
+      "districtCds": "39685440000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784319817/jeffersonschooldistrictcom/dscykgucouz9nqwhi0ij/2026-2027HandbookENGLISH.pdf",
+      "title": "2026-2027HandbookENGLISH.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:12.058Z",
+      "kind": "pdf",
+      "pages": 111,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d3787258a8a02181",
+      "cds": null,
+      "districtCds": "39685440000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784319817/jeffersonschooldistrictcom/fabwlijusonnle8mw9ms/2026-2027HandbookSPANISH.pdf",
+      "title": "2026-2027HandbookSPANISH.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:12.352Z",
+      "kind": "pdf",
+      "pages": 119,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

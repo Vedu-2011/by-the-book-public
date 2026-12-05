@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 2,
+  "id": "tn-recess",
+  "title": "Tennessee elementary students may not lose physical activity as punishment",
+  "status": "draft",
+  "jurisdiction": "TN",
+  "kind": "conflict",
+  "law": {
+    "cite": "Tenn. Code Ann. § 49-6-1021(b)(2)(B), as amended by 2025 Pub. Ch. 306",
+    "url": "https://publications.tnsosfiles.com/acts/114/pub/pc0306.pdf",
+    "textFile": "docs/states/tn.md",
+    "fetchedAt": "2026-11-29"
+  },
+  "appliesFrom": "2025-26",
+  "scope": { "gradeLow": "K", "gradeHigh": "5", "charters": false },
+  "find": {
+    "must": ["recess"],
+    "near": ["withhold", "withheld", "deny", "denied", "exclude", "excluded", "remove", "removed", "sit out", "loss", "lose", "miss", "discipline", "punishment", "punish", "consequence", "behavior", "behaviour", "assignment", "homework", "work"],
+    "window": 45,
+    "match": "word"
+  },
+  "needsPunishment": true,
+  "overrides": [],
+  "ignore": [],
+  "question": "Does the passage say that an elementary student is withheld from recess or another identified physical-activity period as punishment? The statute bars withholding participation in physical activity as a form of punishment. Do not assume that every use of the word recess is a physical-activity period, and do not treat the statute's separate 40-minute daily requirement as a recess ban. The numeric K–5 scope is a draft directory assumption because the statute says elementary students without numeric grades. Do not call a school illegal; describe only whether the wording appears to conflict with the cited rule.",
+  "plain": { "en": "Tennessee elementary students must receive at least 40 minutes of physical activity per full school day, including outdoor unstructured play when weather allows. A student may not be withheld from physical activity as punishment.", "es": "" },
+  "whatToDo": { "en": "Ask the school to review the quoted restriction under Tenn. Code Ann. § 49-6-1021, including whether the named activity is physical activity and whether the restriction is punitive.", "es": "" },
+  "effectiveDate": "2025-07-01",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      { "text": "Students who break classroom rules may be withheld from physical activity as punishment.", "note": "explicit physical activity punishment" },
+      { "text": "A student may lose recess as a disciplinary consequence.", "note": "recess discipline" },
+      { "text": "Students may be excluded from unstructured outdoor play for behavior.", "note": "outdoor play exclusion" },
+      { "text": "Recess may be withheld for incomplete assignments.", "note": "work reason is still punishment" },
+      { "text": "A student who disrupts class may sit out of recess.", "note": "sit out" },
+      { "text": "Loss of physical activity is a consequence for repeated misconduct.", "note": "activity loss consequence" }
+    ],
+    "negative": [
+      { "text": "Students receive forty minutes of physical activity each day.", "note": "required duration only" },
+      { "text": "Outdoor play moves inside during severe weather.", "note": "weather exception" },
+      { "text": "Physical education class is scheduled after lunch.", "note": "PE schedule" },
+      { "text": "A student may choose a quiet reading activity during recess.", "note": "student choice" },
+      { "text": "A teacher may redirect behavior while the student remains in the activity.", "note": "no withholding" },
+      { "text": "Walking to class is not counted toward physical activity minutes.", "note": "statutory exclusion" }
+    ]
+  }
+}

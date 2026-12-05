@@ -1,0 +1,36 @@
+{
+  "cds": "060160870022010",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "16ceb43bb39e9f39",
+      "cds": null,
+      "districtCds": "06016087002",
+      "scope": "district",
+      "url": "https://www.berkeley87.org/UserFiles/Servers/Server_389410/File/novSpanish%20Parent%20Handbook26_27%20-%20Google%20Docs.pdf",
+      "title": "Spanish Parent Handbook26/27 - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:48:50.935Z",
+      "kind": "pdf",
+      "pages": 98,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "da6a332e4bfe33cf",
+      "cds": null,
+      "districtCds": "06016087002",
+      "scope": "district",
+      "url": "https://www.berkeley87.org/UserFiles/Servers/Server_389410/File/psh227.pdf",
+      "title": "PARENT STUDENT HANDBOOK 26/27 NEW - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:48:51.215Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

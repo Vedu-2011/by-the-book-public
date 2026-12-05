@@ -1,0 +1,58 @@
+[
+  {
+    "severity": 3,
+    "page": "prod en 375 /check → example “Capri Elementary — Has a clear match”",
+    "problem": "The first quote a judge sees on /check is a hard-to-read table row: “B= Defiance of authority R= Conference, counseling, referral to PBIS team for tiered interventions, SST, suspension” (file labelled only “student handbook”). The story and home page lead with Capri's clear recess sentence.",
+    "screenshot": "judge-5.jpg",
+    "fix": "Order /check results so the clearest, most readable sentence (the recess one) comes first; show the handbook's real title.",
+    "lane": "claude-b UI"
+  },
+  {
+    "severity": 4,
+    "page": "prod en 375 /check (result)",
+    "problem": "“We read 80 pages. Only the first 80 pages were read.” says the same thing twice and sounds like the check was cut short.",
+    "screenshot": "judge-5.jpg",
+    "fix": "One line: “I read the first 80 pages of this handbook.” (and the Spanish twin).",
+    "lane": "claude-b UI"
+  },
+  {
+    "severity": 5,
+    "page": "prod en 375 / (home) vs /school/…",
+    "problem": "Home says “Counted from data checked on Nov 26, 2026”, but the school page a judge opens next says “Checked again on Nov 27, 2026”. Looks out of date.",
+    "screenshot": "judge-1.jpg",
+    "fix": "Use the newest re-check date for the home line (or say “handbooks read by Nov 26; re-checked Nov 27”).",
+    "lane": "lead data"
+  },
+  {
+    "severity": 5,
+    "page": "prod en 375 / (every page)",
+    "problem": "On a phone the menu wraps to two lines (5 links + EN/ES), pushing the headline a third of the way down the first screen.",
+    "screenshot": "judge-1.jpg",
+    "fix": "Phone menu: 3 key links + a “More” toggle, or a scrollable single row.",
+    "lane": "claude-b UI"
+  },
+  {
+    "severity": 6,
+    "page": "prod en 375 /school/01100176002000",
+    "problem": "Top says “2 sentences … appear to conflict”, the first law block's button says “1 sentence to look at”; the second is under the next law further down.",
+    "screenshot": "judge-2.jpg",
+    "fix": "Add “(1 more under the next law)” or list the laws with their counts right under the total.",
+    "lane": "claude-b UI"
+  },
+  {
+    "severity": 6,
+    "page": "prod en 375 /check (saved example)",
+    "problem": "The 4-step progress card (“Getting the file → Reading the pages …”) shows for ~1 s even when the answer is saved; it is the slowest part of a judge's first minute.",
+    "screenshot": "judge-5.jpg",
+    "fix": "For a saved example, skip straight to the result with a “From our statewide read on <date>” label.",
+    "lane": "claude-b UI"
+  },
+  {
+    "severity": 6,
+    "page": "prod en /method (credits)",
+    "problem": "5 outside links refuse robots (403), so the crawl could not confirm them: 2 leginfo law pages (leginfo blocks robots; other leginfo pages opened fine in a real Chrome on Nov 28, these two were not opened by hand) and 3 npmjs.com package pages, one of them npmjs.com/package/cn (cn is a helper in this repo, likely not the right npm package).",
+    "screenshot": null,
+    "fix": "Open the 3 npm links by hand; point cn at its real source (shadcn/ui utils) or drop the link.",
+    "lane": "claude-b UI"
+  }
+]

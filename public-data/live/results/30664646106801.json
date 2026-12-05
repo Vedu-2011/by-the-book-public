@@ -1,0 +1,22 @@
+{
+  "cds": "30664646106801",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "641b7a58ee12b66a",
+      "cds": "30664646106801",
+      "districtCds": "30664640000000",
+      "scope": "school",
+      "url": "https://catapultfilemanager-prod.s3.us-west-2.amazonaws.com/bcabe99a-3e43-4fb8-8e40-7522ab8b418e/Bergeson%20Elementary%20Student%20Handbook%2026-27.docx%20-%20Google%20Docs.pdf",
+      "title": "Bergeson Elementary Student Handbook 26-27.docx - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:35.562Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

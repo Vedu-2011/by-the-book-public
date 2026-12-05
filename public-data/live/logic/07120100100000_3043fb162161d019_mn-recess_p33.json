@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "findingId": "07120100100000:3043fb162161d019:mn-recess:p33",
+  "findingIds": [
+    "07120100100000:3043fb162161d019:mn-recess:p33"
+  ],
+  "ruleId": "mn-recess",
+  "cardId": "mn-recess",
+  "lawFile": "engine/logic/laws/mn-121a-611.md",
+  "lawHash": "1a5265752e38dbd8149cb112952a005bea7c8790873db9e47f51946bf93e4c2a",
+  "doc": {
+    "id": "3043fb162161d019",
+    "title": "2026-2027 MIB (K-12) Code of Conduct - Student Handbook.docx",
+    "url": "https://docs.google.com/document/d/1o6Fo5Fn_kFEzOXPq5opoLJ6B-FD6PXzWATUH6QChHu8/edit",
+    "fileHash": "538e7b5230320b8e66757e97d9abf5d051ba4ae162b878fa76417e833a869bdb",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/mn/text/3043fb162161d019.jsonl"
+  },
+  "page": 33,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "8f978daada27"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "The Dean or Principal may also remove a student from recess or other activity",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "The Dean or Principal may also remove a student from recess or other activity",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "The Dean or Principal may also remove a student from recess or other activity, especially if the misbehavior took place on the playground",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "students will be given an alternative recess",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "students will be given an alternative recess",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "This will be implemented on a case-by-case basis",
+      "page": 33,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "The Dean or Principal may also remove a student from recess or other activity",
+    "lawSays": "Minnesota Statutes § 121A.611 does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "\"Recess detention\" as used in this chapter means excluding or excessively delaying a student from participating in a scheduled recess period as a consequence for student behavior",
+      "a student causes or is likely to cause serious physical harm to other students or staff",
+      "the student's parent or guardian specifically consents to the use of recess detention",
+      "for students receiving special education services, the student's individualized education program team has determined that withholding recess is appropriate"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "passages": [
+      {
+        "page": 47,
+        "start": 2526,
+        "end": 3225,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0002704,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost",
+          "recess_changed"
+        ],
+        "forces": [
+          "allowed",
+          "required"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "The Dean or Principal may also remove a student from recess or other activity",
+            "students will be given an alternative recess"
+          ],
+          "force": [
+            "The Dean or Principal may also remove a student from recess or other activity",
+            "students will be given an alternative recess"
+          ],
+          "reason": [
+            "The Dean or Principal may also remove a student from recess or other activity, especially if the misbehavior took place on the playground"
+          ],
+          "condition": [
+            "This will be implemented on a case-by-case basis"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "306a6164a1be3ec51f75d7caa52907f42f9e0fd8177baf76c612d3b4ab1ca4ee",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 8,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "32fc9609ebbd056a294bbadf255447f66ac6053bcda95a249eb2db7517b4090a",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "0fc5bdec48bc8581",
+  "defenderPromptHash": "0a03db7a6c8465cc",
+  "checkedAt": "2026-12-01T08:35:36.035Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "57726946115463",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "983a7c262d63e155",
+      "cds": null,
+      "districtCds": "57726940000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/59fd1609-8b76-41ad-9a40-b2db0d52ca69/WUSD%20Parent%20Handbook%202026-2027%20-1.pdf",
+      "title": "ENGLISH VER. WUSD Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:45.658Z",
+      "kind": "pdf",
+      "pages": 98,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

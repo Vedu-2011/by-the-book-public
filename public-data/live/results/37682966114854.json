@@ -1,0 +1,22 @@
+{
+  "cds": "37682966114854",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3e891546e23cf6ad",
+      "cds": "37682966114854",
+      "districtCds": "37682960000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1BP4hfPZJL9xAtkYOIzTPt8sClT00CTTCGxeuG73NhoE/edit",
+      "title": "Shoal Creek Student Handbook 2026-2027.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:43.770Z",
+      "kind": "gdoc",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

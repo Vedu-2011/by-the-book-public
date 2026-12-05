@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "findingId": "52715306053524:ba6c893c4d203c8e:recess-punishment:p5",
+  "findingIds": [
+    "52715306053524:ba6c893c4d203c8e:recess-punishment:p5"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "ba6c893c4d203c8e",
+    "title": "TABLE OF CONTENTS",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/37806b44-8f0a-457f-9a1c-9593e909a5d4/Parent%20Handbook%202025-26.pdf",
+    "fileHash": "5cbe611911888908e1530e3b3f3a03a67532de7087b8ff9c79062ab7ce93e6e6",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/ba6c893c4d203c8e.jsonl"
+  },
+  "page": 5,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "d839fb9543b4"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recess may also be assigned after the first offense",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Loss of recess may also be assigned",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "after the first offense",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "if the teacher or administrators deem it necessary",
+      "page": 5,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recess may also be assigned after the first offense",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "passages": [
+      {
+        "page": 12,
+        "start": 2635,
+        "end": 3535,
+        "why": "in accordance with"
+      },
+      {
+        "page": 13,
+        "start": 2402,
+        "end": 3302,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001888,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recess may also be assigned after the first offense"
+          ],
+          "force": [
+            "Loss of recess may also be assigned"
+          ],
+          "reason": [
+            "after the first offense"
+          ],
+          "condition": [
+            "if the teacher or administrators deem it necessary"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "f78a42ce15268ea4ac50adf63af3cf38e2c28d84d7b0d7e6c52a6b550fdea832",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:53.860Z"
+}

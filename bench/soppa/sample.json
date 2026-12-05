@@ -1,0 +1,607 @@
+{
+  "seed": 20261201,
+  "source": "ISBE Directory of Educational Entities, public districts with listed websites",
+  "sampledFrom": 785,
+  "sample": [
+    {
+      "id": 1,
+      "district": "Prospect Heights SD 23",
+      "county": "Cook",
+      "website": "http://www.d23.org"
+    },
+    {
+      "id": 2,
+      "district": "Carrier Mills-Stonefort CUSD 2",
+      "county": "Saline",
+      "website": "http://www.cmsfcats.org"
+    },
+    {
+      "id": 3,
+      "district": "Gallatin CUSD 7",
+      "county": "Gallatin",
+      "website": "http://www.roe20.k12.il.us"
+    },
+    {
+      "id": 4,
+      "district": "Shirland CCSD 134",
+      "county": "Winnebago",
+      "website": "http://shirland134.org"
+    },
+    {
+      "id": 5,
+      "district": "Rossville-Alvin CUSD 7",
+      "county": "Vermilion",
+      "website": "http://rossville.k12.il.us"
+    },
+    {
+      "id": 6,
+      "district": "Paw Paw CUSD 271",
+      "county": "Lee",
+      "website": "http://2paws.net"
+    },
+    {
+      "id": 7,
+      "district": "Scott-Morgan CUSD 2",
+      "county": "Scott",
+      "website": "http://www.bluffs-school.com"
+    },
+    {
+      "id": 8,
+      "district": "CCSD 146",
+      "county": "Cook",
+      "website": "http://www.district146.org"
+    },
+    {
+      "id": 9,
+      "district": "Creston CCSD 161",
+      "county": "Ogle",
+      "website": "http://www.crestonschool.org"
+    },
+    {
+      "id": 10,
+      "district": "Ridgeview CUSD 19",
+      "county": "McLean",
+      "website": "http://www.ridgeview19.org"
+    },
+    {
+      "id": 11,
+      "district": "South Pekin SD 137",
+      "county": "Tazewell",
+      "website": "http://www.spgs.net"
+    },
+    {
+      "id": 12,
+      "district": "Salem SD 111",
+      "county": "Marion",
+      "website": "http://www.salem111.com"
+    },
+    {
+      "id": 13,
+      "district": "Freeburg CCSD 70",
+      "county": "Saint Clair",
+      "website": "http://www.frg70.org"
+    },
+    {
+      "id": 14,
+      "district": "Worth SD 127",
+      "county": "Cook",
+      "website": "http://www.worthschools.org"
+    },
+    {
+      "id": 15,
+      "district": "Oakwood CUSD 76",
+      "county": "Vermilion",
+      "website": "http://www.oakwood76.org"
+    },
+    {
+      "id": 16,
+      "district": "Troy CCSD 30C",
+      "county": "Will",
+      "website": "http://www.troy30c.org"
+    },
+    {
+      "id": 17,
+      "district": "Princeton HSD 500",
+      "county": "Bureau",
+      "website": "http://www.phs-il.org"
+    },
+    {
+      "id": 18,
+      "district": "Brownstown CUSD 201",
+      "county": "Fayette",
+      "website": "http://www.bcusd201.com"
+    },
+    {
+      "id": 19,
+      "district": "Quincy SD 172",
+      "county": "Adams",
+      "website": "http://www.qps.org"
+    },
+    {
+      "id": 20,
+      "district": "Cornell CCSD 426",
+      "county": "Livingston",
+      "website": "http://cornellgradeschool.org"
+    },
+    {
+      "id": 21,
+      "district": "Adlai E Stevenson HSD 125",
+      "county": "Lake",
+      "website": "http://www.d125.org"
+    },
+    {
+      "id": 22,
+      "district": "Nippersink SD 2",
+      "county": "McHenry",
+      "website": "http://www.nippersinkdistrict2.org"
+    },
+    {
+      "id": 23,
+      "district": "Mascoutah CUD 19",
+      "county": "Saint Clair",
+      "website": "http://msd19.org"
+    },
+    {
+      "id": 24,
+      "district": "Waltonville CUSD 1",
+      "county": "Jefferson",
+      "website": "https://www.wcusd1.org/"
+    },
+    {
+      "id": 25,
+      "district": "Frankfort CUSD 168",
+      "county": "Franklin",
+      "website": "http://www.wfschools.org"
+    },
+    {
+      "id": 26,
+      "district": "Vienna HSD 133",
+      "county": "Johnson",
+      "website": "http://www.viennahighschool.com/"
+    },
+    {
+      "id": 27,
+      "district": "Dieterich CUSD 30",
+      "county": "Effingham",
+      "website": "http://www.dieterichschools.org"
+    },
+    {
+      "id": 28,
+      "district": "Kildeer Countryside CCSD 96",
+      "county": "Lake",
+      "website": "http://www.kcsd96.org"
+    },
+    {
+      "id": 29,
+      "district": "CCSD 180",
+      "county": "Dupage",
+      "website": "http://www.ccsd180.org"
+    },
+    {
+      "id": 30,
+      "district": "West Carroll CUSD 314",
+      "county": "Carroll",
+      "website": "http://www.wc314.org"
+    },
+    {
+      "id": 31,
+      "district": "Lake Park CHSD 108",
+      "county": "Dupage",
+      "website": "https://www.lphs.org"
+    },
+    {
+      "id": 32,
+      "district": "Fieldcrest CUSD 6",
+      "county": "Woodford",
+      "website": "http://www.unit6.org"
+    },
+    {
+      "id": 33,
+      "district": "Rockford SD 205",
+      "county": "Winnebago",
+      "website": "http://www.rps205.com"
+    },
+    {
+      "id": 34,
+      "district": "Central CUSD 4",
+      "county": "Iroquois",
+      "website": "http://www.cusd4.org"
+    },
+    {
+      "id": 35,
+      "district": "Homer CCSD 33C",
+      "county": "Will",
+      "website": "http://www.homerschools.org"
+    },
+    {
+      "id": 36,
+      "district": "Morton Grove SD 70",
+      "county": "Cook",
+      "website": "http://www.mgsd70.org"
+    },
+    {
+      "id": 37,
+      "district": "Ewing Northern CCSD 115",
+      "county": "Franklin",
+      "website": "http://ewinggradeschool.org"
+    },
+    {
+      "id": 38,
+      "district": "Ladd CCSD 94",
+      "county": "Bureau",
+      "website": "http://www.laddccsd94.com"
+    },
+    {
+      "id": 39,
+      "district": "Lansing SD 158",
+      "county": "Cook",
+      "website": "http://www.d158.net"
+    },
+    {
+      "id": 40,
+      "district": "Thornton SD 154",
+      "county": "Cook",
+      "website": "http://www.d154.org"
+    },
+    {
+      "id": 41,
+      "district": "Century CUSD 100",
+      "county": "Pulaski",
+      "website": "http://www.centuryschool100.com"
+    },
+    {
+      "id": 42,
+      "district": "Auburn CUSD 10",
+      "county": "Sangamon",
+      "website": "http://www.auburn.k12.il.us"
+    },
+    {
+      "id": 43,
+      "district": "Herscher CUSD 2",
+      "county": "Kankakee",
+      "website": "http://www.hcusd2.org"
+    },
+    {
+      "id": 44,
+      "district": "Brimfield CUSD 309",
+      "county": "Peoria",
+      "website": "http://www.brimfield309.com"
+    },
+    {
+      "id": 45,
+      "district": "Winnebago CUSD 323",
+      "county": "Winnebago",
+      "website": "http://www.winnebagoschools.org"
+    },
+    {
+      "id": 46,
+      "district": "Colona SD 190",
+      "county": "Henry",
+      "website": "http://www.csd190.org"
+    },
+    {
+      "id": 47,
+      "district": "Pontiac CCSD 429",
+      "county": "Livingston",
+      "website": "http://www.pontiac429.org"
+    },
+    {
+      "id": 48,
+      "district": "Wilmette SD 39",
+      "county": "Cook",
+      "website": "http://www.wilmette39.org"
+    },
+    {
+      "id": 49,
+      "district": "Polo CUSD 222",
+      "county": "Ogle",
+      "website": "http://www.poloschools.net"
+    },
+    {
+      "id": 50,
+      "district": "Deerfield SD 109",
+      "county": "Lake",
+      "website": "http://www.dps109.org"
+    },
+    {
+      "id": 51,
+      "district": "District 50 Schools",
+      "county": "Tazewell",
+      "website": "http://www.d50schools.com"
+    },
+    {
+      "id": 52,
+      "district": "Ludlow CCSD 142",
+      "county": "Champaign",
+      "website": "http://www.roe9.k12.il.us"
+    },
+    {
+      "id": 53,
+      "district": "Warsaw CUSD 316",
+      "county": "Hancock",
+      "website": "http://warsawschool.com"
+    },
+    {
+      "id": 54,
+      "district": "Erie CUSD 1",
+      "county": "Whiteside",
+      "website": "http://www.ecusd.info"
+    },
+    {
+      "id": 55,
+      "district": "Greenview CUSD 200",
+      "county": "Menard",
+      "website": "http://www.greenviewschools.org"
+    },
+    {
+      "id": 56,
+      "district": "Oakland CUSD 5",
+      "county": "Coles",
+      "website": "http://www.oak.k12.il.us"
+    },
+    {
+      "id": 57,
+      "district": "Tremont CUSD 702",
+      "county": "Tazewell",
+      "website": "http://www.tremont702.net/home"
+    },
+    {
+      "id": 58,
+      "district": "Valley View CUSD 365U",
+      "county": "Will",
+      "website": "http://www.vvsd.org"
+    },
+    {
+      "id": 59,
+      "district": "Wheeling CCSD 21",
+      "county": "Cook",
+      "website": "http://www.ccsd21.org"
+    },
+    {
+      "id": 60,
+      "district": "Danville CCSD 118",
+      "county": "Vermilion",
+      "website": "http://www.danville118.org"
+    },
+    {
+      "id": 61,
+      "district": "Northbrook SD 28",
+      "county": "Cook",
+      "website": "http://www.northbrook28.net"
+    },
+    {
+      "id": 62,
+      "district": "Dakota CUSD 201",
+      "county": "Stephenson",
+      "website": "http://www.dakota201.org"
+    },
+    {
+      "id": 63,
+      "district": "Creve Coeur SD 76",
+      "county": "Tazewell",
+      "website": "http://www.cc76.org"
+    },
+    {
+      "id": 64,
+      "district": "Breese ESD 12",
+      "county": "Clinton",
+      "website": "http://d12bobcats.org"
+    },
+    {
+      "id": 65,
+      "district": "Belleville Twp HSD 201",
+      "county": "Saint Clair",
+      "website": "http://www.bths201.org"
+    },
+    {
+      "id": 66,
+      "district": "Riverside SD 96",
+      "county": "Cook",
+      "website": "http://www.district96.org"
+    },
+    {
+      "id": 67,
+      "district": "Sandridge SD 172",
+      "county": "Cook",
+      "website": "http://www.d172.s-cook.k12.il.us/"
+    },
+    {
+      "id": 68,
+      "district": "Jersey CUSD 100",
+      "county": "Jersey",
+      "website": "http://www.jersey100.org"
+    },
+    {
+      "id": 69,
+      "district": "Gurnee SD 56",
+      "county": "Lake",
+      "website": "http://www.d56.org"
+    },
+    {
+      "id": 70,
+      "district": "Egyptian CUSD 5",
+      "county": "Alexander",
+      "website": "http://egyptianschool.com"
+    },
+    {
+      "id": 71,
+      "district": "Cambridge CUSD 227",
+      "county": "Henry",
+      "website": "http://www.district227.org/"
+    },
+    {
+      "id": 72,
+      "district": "Central A & M CUD 21",
+      "county": "Shelby",
+      "website": "http://www.camraiders.com"
+    },
+    {
+      "id": 73,
+      "district": "Lindop SD 92",
+      "county": "Cook",
+      "website": "http://lindop92.net"
+    },
+    {
+      "id": 74,
+      "district": "Carbondale CHSD 165",
+      "county": "Jackson",
+      "website": "http://www.cchs165.jacksn.k12.il.us"
+    },
+    {
+      "id": 75,
+      "district": "Wauconda CUSD 118",
+      "county": "Lake",
+      "website": "http://www.d118.org"
+    },
+    {
+      "id": 76,
+      "district": "Beecher City CUSD 20",
+      "county": "Effingham",
+      "website": "http://www.beechercity.org"
+    },
+    {
+      "id": 77,
+      "district": "Lyons SD 103",
+      "county": "Cook",
+      "website": "http://www.lyons103.org"
+    },
+    {
+      "id": 78,
+      "district": "Orland SD 135",
+      "county": "Cook",
+      "website": "http://www.orland135.org"
+    },
+    {
+      "id": 79,
+      "district": "East Alton-Wood River CHSD 14",
+      "county": "Madison",
+      "website": "http://www.eawr.org"
+    },
+    {
+      "id": 80,
+      "district": "Illini Central CUSD 189",
+      "county": "Mason",
+      "website": "http://www.illinicentral.org"
+    },
+    {
+      "id": 81,
+      "district": "Fenton CHSD 100",
+      "county": "Dupage",
+      "website": "http://www.fenton100.org"
+    },
+    {
+      "id": 82,
+      "district": "Tri Valley CUSD 3",
+      "county": "McLean",
+      "website": "http://www.tri-valley3.org"
+    },
+    {
+      "id": 83,
+      "district": "Will County SD 92",
+      "county": "Will",
+      "website": "http://www.d92.org"
+    },
+    {
+      "id": 84,
+      "district": "Sesser-Valier CUSD 196",
+      "county": "Franklin",
+      "website": "http://www.sv196.org"
+    },
+    {
+      "id": 85,
+      "district": "Nauvoo-Colusa CUSD 325",
+      "county": "Hancock",
+      "website": "http://www.nauvoo-colusa.com"
+    },
+    {
+      "id": 86,
+      "district": "Union Ridge SD 86",
+      "county": "Cook",
+      "website": "http://www.urs86.org"
+    },
+    {
+      "id": 87,
+      "district": "Geneseo CUSD 228",
+      "county": "Henry",
+      "website": "http://www.geneseoschools.org"
+    },
+    {
+      "id": 88,
+      "district": "Gifford CCSD 188",
+      "county": "Champaign",
+      "website": "http://www.gifford.k12.il.us"
+    },
+    {
+      "id": 89,
+      "district": "Bellwood SD 88",
+      "county": "Cook",
+      "website": "http://www.sd88.org"
+    },
+    {
+      "id": 90,
+      "district": "Palos Heights SD 128",
+      "county": "Cook",
+      "website": "http://www.palos128.org"
+    },
+    {
+      "id": 91,
+      "district": "Nashville CCSD 49",
+      "county": "Washington",
+      "website": "http://www.nashville49.org"
+    },
+    {
+      "id": 92,
+      "district": "Batavia USD 101",
+      "county": "Kane",
+      "website": "http://www.bps101.net"
+    },
+    {
+      "id": 93,
+      "district": "Carlyle CUSD 1",
+      "county": "Clinton",
+      "website": "http://www.carlyle1.org"
+    },
+    {
+      "id": 94,
+      "district": "Pearl City CUSD 200",
+      "county": "Stephenson",
+      "website": "http://www.pcwolves.net"
+    },
+    {
+      "id": 95,
+      "district": "Jasper County CUD 1",
+      "county": "Jasper",
+      "website": "http://www.jaspercountyschools.net"
+    },
+    {
+      "id": 96,
+      "district": "Steeleville CUSD 138",
+      "county": "Randolph",
+      "website": "http://www.steeleville138.org"
+    },
+    {
+      "id": 97,
+      "district": "Mount Olive CUSD 5",
+      "county": "Macoupin",
+      "website": "http://mtoliveschools.org"
+    },
+    {
+      "id": 98,
+      "district": "Anna CCSD 37",
+      "county": "Union",
+      "website": "http://www.anna37.com"
+    },
+    {
+      "id": 99,
+      "district": "Oak Lawn CHSD 229",
+      "county": "Cook",
+      "website": "http://www.olchs.org"
+    },
+    {
+      "id": 100,
+      "district": "Monmouth-Roseville CUSD 238",
+      "county": "Warren",
+      "website": "http://www.mr238.org"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "cds": "470980020262005",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "470980020262005:9c4faa6bfd473ded:il-recess:p5",
+      "cds": "470980020262005",
+      "docId": "9c4faa6bfd473ded",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Students who continue to receive detentions will be subject to the following discipline but not limited to: in school suspension, out of school suspension, loss of recess privileges",
+      "page": 5,
+      "sourceUrl": "https://www.riverbendschools.org/vimages/shared/vnews/stories/5d7129559c0c2/FMS%202026-2027%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:40.711Z",
+      "lastSeen": "2026-11-29T09:00:40.711Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9c4faa6bfd473ded:il-recess:5:Students who continue to receive"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "9c4faa6bfd473ded",
+      "cds": null,
+      "districtCds": "47098002026",
+      "scope": "district",
+      "url": "https://www.riverbendschools.org/vimages/shared/vnews/stories/5d7129559c0c2/FMS%202026-2027%20Handbook.pdf",
+      "title": "FMS 2026-2027 Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:45.990Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ab8215ba63ab7992",
+      "cds": null,
+      "districtCds": "47098002026",
+      "scope": "district",
+      "url": "https://www.riverbendschools.org/vnews/display.v/ART/6ac81202e9841",
+      "title": "River Bend School District - Student Code of Conduct for ALL Steamer events",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:47.536Z",
+      "kind": "html",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

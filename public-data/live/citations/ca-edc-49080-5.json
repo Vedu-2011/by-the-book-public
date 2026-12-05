@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-49080-5",
+  "code": "edc",
+  "section": "49080.5",
+  "status": "in_force",
+  "changeDate": "1999-07-07",
+  "handbooks": [
+    {
+      "handbookId": "964f51a60d9204d2",
+      "familyId": "CA-district:38103890000000:+district:38684780000000:|general-handbook:sfusd",
+      "title": "Student and Family Handbook | SFUSD",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        10
+      ],
+      "quotes": []
+    }
+  ]
+}

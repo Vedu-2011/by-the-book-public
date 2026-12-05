@@ -1,0 +1,36 @@
+{
+  "cds": "030110140240001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0d717eee81afd858",
+      "cds": null,
+      "districtCds": "03011014024",
+      "scope": "district",
+      "url": "https://www.southforkschools.com/vimages/shared/vnews/stories/51fbbbd966d6b/Elementary%20Handbook%202026-2027%20-%20Final.pdf",
+      "title": "Elementary Handbook 2026-2027 - Final",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:11.040Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3e2c18f65f3fe6fd",
+      "cds": null,
+      "districtCds": "03011014024",
+      "scope": "district",
+      "url": "https://www.southforkschools.com/vimages/shared/vnews/stories/51fbbbd966d6b/2026-2027%20Student%20Handbook%20South%20Fork%20High%20School_Junior%20High%20.pdf",
+      "title": "2026-2027 Student Handbook South Fork High School/Junior High",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:10.653Z",
+      "kind": "pdf",
+      "pages": 124,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

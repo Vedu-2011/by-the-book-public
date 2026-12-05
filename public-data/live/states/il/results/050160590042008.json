@@ -1,0 +1,36 @@
+{
+  "cds": "050160590042008",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5ca18ca067e0762c",
+      "cds": null,
+      "districtCds": "05016059004",
+      "scope": "district",
+      "url": "https://www.ccsd59.org/wp-content/uploads/2024/05/CCSD59-Kindergarten-Handbook5.7.2024ENGLISH.pdf",
+      "title": "inglés",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:16.673Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "09fb49f7f9d8b235",
+      "cds": null,
+      "districtCds": "05016059004",
+      "scope": "district",
+      "url": "https://www.ccsd59.org/wp-content/uploads/2024/05/CCSD59-Kindergarten-Handbook5.7.2024SPANISH.pdf",
+      "title": "español",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:17.198Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

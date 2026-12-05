@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-edc-51101-sub-a16",
+  "code": "edc",
+  "section": "51101",
+  "status": "in_force",
+  "changeDate": "2026-09-27",
+  "handbooks": [
+    {
+      "handbookId": "c0c47c4636e89029",
+      "familyId": "CA-district:37683530000000:|general-handbook:00 00",
+      "title": "00 - Family Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c37043ba6fc2368a",
+      "familyId": "CA-district:37683530000000:|general-handbook:00 00",
+      "title": "00 - Family Handbook 2026-27- Spanish",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        50
+      ],
+      "quotes": []
+    }
+  ]
+}

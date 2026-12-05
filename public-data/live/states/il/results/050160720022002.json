@@ -1,0 +1,22 @@
+{
+  "cds": "050160720022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "11c08875b6a72432",
+      "cds": null,
+      "districtCds": "05016072002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1JmgGDIT3VX_gSuHHoDClx36SKQZ_Uc3Ob_eSbiZNous/edit",
+      "title": "Public - District Student/Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:50:42.690Z",
+      "kind": "gdoc",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

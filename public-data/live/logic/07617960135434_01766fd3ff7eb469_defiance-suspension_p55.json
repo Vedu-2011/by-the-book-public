@@ -1,0 +1,514 @@
+{
+  "schemaVersion": 1,
+  "findingId": "07617960135434:01766fd3ff7eb469:defiance-suspension:p55",
+  "findingIds": [
+    "07617960135434:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617960730325:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004600:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004659:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004667:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004691:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004733:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004741:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004758:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004766:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004774:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004782:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004808:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004824:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004832:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004840:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004857:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004865:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004873:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004881:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004899:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004907:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004915:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004931:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004956:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004964:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004972:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004980:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966004998:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966005003:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966005011:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966005037:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966005045:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966057210:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966061170:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966097141:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966099717:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966112015:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966114086:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966114094:01766fd3ff7eb469:defiance-suspension:p55",
+    "07617966119515:01766fd3ff7eb469:defiance-suspension:p55"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "01766fd3ff7eb469",
+    "title": "25-26 Parent-Student Handbook - English",
+    "url": "https://docs.google.com/document/d/1X2RaI7sNQMqkfqqFK63Qc61lSd4nnkxESFgLGVgwQso/edit",
+    "fileHash": "fddf9a6c459cc8af02714424796fe076916e8870b310a3530a362eb199b02988",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/01766fd3ff7eb469.jsonl"
+  },
+  "page": 55,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "af248e3aed83"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "warning of possible student suspension for defying District policy",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "warning of possible student suspension",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "for defying District policy",
+      "page": 55,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "4th Infraction: Parent conference-suspension.",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "4th Infraction: Parent conference-suspension.",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "4th Infraction: Parent conference-suspension.",
+      "page": 55,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "grades",
+      "value": "K-3",
+      "words": "students in grades K-3 shall not be suspended for disruption of school activities and/ or willful defiance",
+      "page": 46,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "forbidden",
+      "words": "students in grades K-3 shall not be suspended for disruption of school activities and/ or willful defiance",
+      "page": 46,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "warning of possible student suspension for defying District policy",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": []
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205
+    ],
+    "passages": [
+      {
+        "page": 14,
+        "start": 698,
+        "end": 1598,
+        "why": "unless"
+      },
+      {
+        "page": 46,
+        "start": 1790,
+        "end": 2690,
+        "why": "except"
+      },
+      {
+        "page": 47,
+        "start": 180,
+        "end": 1080,
+        "why": "except"
+      },
+      {
+        "page": 50,
+        "start": 56,
+        "end": 956,
+        "why": "unless"
+      },
+      {
+        "page": 52,
+        "start": 961,
+        "end": 1861,
+        "why": "in accordance with"
+      },
+      {
+        "page": 78,
+        "start": 333,
+        "end": 1233,
+        "why": "except"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "grades",
+        "value": "K-3",
+        "words": "students in grades K-3 shall not be suspended for disruption of school activities and/ or willful defiance",
+        "page": 46
+      },
+      {
+        "slot": "force",
+        "value": "forbidden",
+        "words": "students in grades K-3 shall not be suspended for disruption of school activities and/ or willful defiance",
+        "page": 46
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "possible",
+    "costUsd": 0.0007718,
+    "note": "Saved answer reused. 2 fact(s) returned; 2 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed",
+          "forbidden"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [],
+        "grades": [
+          0,
+          3
+        ],
+        "words": {
+          "consequence": [
+            "warning of possible student suspension for defying District policy"
+          ],
+          "force": [
+            "warning of possible student suspension",
+            "students in grades K-3 shall not be suspended for disruption of school activities and/ or willful defiance"
+          ],
+          "reason": [
+            "for defying District policy"
+          ],
+          "grades": [
+            "students in grades K-3 shall not be suspended for disruption of school activities and/ or willful defiance"
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "4th Infraction: Parent conference-suspension."
+          ],
+          "force": [
+            "4th Infraction: Parent conference-suspension."
+          ],
+          "reason": [
+            "4th Infraction: Parent conference-suspension."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "3e82424edddc59927778a0d6d9be7680e13178bab8ce56f88a7e47557de9d7b4",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force"
+    ],
+    "cases": 2,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "965ce3d7462a040fbf32a26f3a87610350a5c20ab207d6c4e8f7355270ab4185",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:19.350Z"
+}

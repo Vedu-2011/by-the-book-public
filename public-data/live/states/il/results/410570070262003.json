@@ -1,0 +1,36 @@
+{
+  "cds": "410570070262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a81e5ed5a8062bc4",
+      "cds": "410570070262003",
+      "districtCds": "41057007026",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1782231617/ecusd7org/dp43x4m4gh38lyaygepm/2026-2027StudentHandbook1.pdf",
+      "title": "2026-2027StudentHandbook1.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:36.479Z",
+      "kind": "pdf",
+      "pages": 106,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ca5ebe98a8fb9e58",
+      "cds": "410570070262003",
+      "districtCds": "41057007026",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1782400393/ecusd7org/afyuevc43umzepauevyq/2026-2027StudentHandbook-Spanish.pdf",
+      "title": "2026-2027StudentHandbook-Spanish.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:36.917Z",
+      "kind": "pdf",
+      "pages": 106,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

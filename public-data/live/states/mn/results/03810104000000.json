@@ -1,0 +1,50 @@
+{
+  "cds": "03810104000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "03810104000000:10eebaec04bb5818:mn-recess:p44",
+      "cds": "03810104000000",
+      "docId": "10eebaec04bb5818",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "The school district must require school staff to make a reasonable attempt to notify a parent or guardian within twenty-four (24) hours of using recess detention.",
+      "page": 44,
+      "sourceUrl": "https://www.isd381.k12.mn.us/wp-content/uploads/2026/08/2026-27-Lake-Superior-School-District-Student-Family-Handbook.docx.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:02.672Z",
+      "lastSeen": "2026-11-28T04:21:02.672Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "10eebaec04bb5818:mn-recess:44:The school district must require"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "10eebaec04bb5818",
+      "cds": null,
+      "districtCds": "03810100000000",
+      "scope": "district",
+      "url": "https://www.isd381.k12.mn.us/wp-content/uploads/2026/08/2026-27-Lake-Superior-School-District-Student-Family-Handbook.docx.pdf",
+      "title": "2026-27 Lake Superior School District Student & Family Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:53.332Z",
+      "kind": "pdf",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

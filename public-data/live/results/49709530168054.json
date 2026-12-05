@@ -1,0 +1,79 @@
+{
+  "cds": "49709530168054",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "49709530168054:34d41098582da28e:recess-punishment:p24",
+      "cds": "49709530168054",
+      "docId": "34d41098582da28e",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Consequences vary depending on severity Time out from Recess Reflection Sheet Apology Letter Restorative conversation with student involved led by the teacher",
+      "page": 24,
+      "sourceUrl": "https://www.macarthurparkcharterschool.org/_files/ugd/f7c86a_6d2baf1d2a3c4233addc04332a8d20b8.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.404Z",
+      "lastSeen": "2026-11-29T09:00:00.404Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "34d41098582da28e:recess-punishment:24:Consequences vary depending on s"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "49709530168054:34d41098582da28e:recess-punishment:p25",
+      "cds": "49709530168054",
+      "docId": "34d41098582da28e",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Removal from recess (time out) Reflection Sheet Referral to Principal Reflection sheet & parent notice",
+      "page": 25,
+      "sourceUrl": "https://www.macarthurparkcharterschool.org/_files/ugd/f7c86a_6d2baf1d2a3c4233addc04332a8d20b8.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.406Z",
+      "lastSeen": "2026-11-29T09:00:00.406Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "34d41098582da28e:recess-punishment:25:Removal from recess (time out) R"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "34d41098582da28e",
+      "cds": "49709530168054",
+      "districtCds": "49709530000000",
+      "scope": "school",
+      "url": "https://www.macarthurparkcharterschool.org/_files/ugd/f7c86a_6d2baf1d2a3c4233addc04332a8d20b8.pdf",
+      "title": "MPCS Family Handbook 8/16/26",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:02.881Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

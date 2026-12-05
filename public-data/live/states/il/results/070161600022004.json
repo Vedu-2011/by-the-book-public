@@ -1,0 +1,22 @@
+{
+  "cds": "070161600022004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "172b3be9a726f9ae",
+      "cds": "070161600022004",
+      "districtCds": "07016160002",
+      "scope": "school",
+      "url": "https://cdnsm5-ss8.sharpschool.com/UserFiles/Servers/Server_88646/File/Parents&Students/CCH160%20HANDBOOK.pdf",
+      "title": "UPDATED HANDBOOK 20250815.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:12.639Z",
+      "kind": "pdf",
+      "pages": 154,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

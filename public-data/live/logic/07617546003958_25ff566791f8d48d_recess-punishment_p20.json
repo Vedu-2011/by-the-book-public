@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "findingId": "07617546003958:25ff566791f8d48d:recess-punishment:p20",
+  "findingIds": [
+    "07617546003958:25ff566791f8d48d:recess-punishment:p20"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "25ff566791f8d48d",
+    "title": "2025-2026 Ayers Parent Student Handbook",
+    "url": "https://resources.finalsite.net/images/v1755026186/mdusdorg/wfscmpkwgsfpxnxaknba/2025-2026_Ayers_Parent_Student_Handbook_.pdf",
+    "fileHash": "e27274bc45e88065b64c40c8273e840e80eb78a87d35804fe9b65913abeb0f65",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/25ff566791f8d48d.jsonl"
+  },
+  "page": 20,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "25d118bab805"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Sit on bench or wall at recess to complete work",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Homework/Off-Task Verbal reminder; parent contact; Sit on bench or wall at recess to complete work",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "incomplete_work",
+      "words": "Homework/Off-Task Verbal reminder; parent contact; Sit on bench or wall at recess to complete work",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Homework/Off-Task Verbal reminder; parent contact; Sit on bench or wall at recess to complete work",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Sit on bench or wall at recess to complete work",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passages": [
+      {
+        "page": 4,
+        "start": 0,
+        "end": 516,
+        "why": "grade heading"
+      },
+      {
+        "page": 10,
+        "start": 1828,
+        "end": 2728,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.00020940000000000002,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "incomplete_work",
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Sit on bench or wall at recess to complete work"
+          ],
+          "force": [
+            "Homework/Off-Task Verbal reminder; parent contact; Sit on bench or wall at recess to complete work"
+          ],
+          "reason": [
+            "Homework/Off-Task Verbal reminder; parent contact; Sit on bench or wall at recess to complete work",
+            "Homework/Off-Task Verbal reminder; parent contact; Sit on bench or wall at recess to complete work"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "8b5a059b32a87b909658d2ccf3fd60adf115afb9b504fa2c35ed14007f8b9fbb",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:18.708Z"
+}

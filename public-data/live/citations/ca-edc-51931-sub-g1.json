@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-51931-sub-g1",
+  "code": "edc",
+  "section": "51931",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "e4e9aa2b318a80e3",
+      "familyId": "CA-school:30103060000000:30103060139469|culture guide handbook to be board approved edit",
+      "title": "D) 26-27 Family Culture Guide & Handbook_to be board approved.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30103060139469"
+      ],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    }
+  ]
+}

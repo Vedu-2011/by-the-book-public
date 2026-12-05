@@ -1,0 +1,22 @@
+{
+  "cds": "49706720122440",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7ea6d52a0f2c9d73",
+      "cds": null,
+      "districtCds": "49706720000000",
+      "scope": "district",
+      "url": "https://dunhamsd.org/wp-content/uploads/2018/08/DES-Parent-handbook-2018-19.pdf",
+      "title": "Parent Handbook notes and material @ 6/19/95",
+      "schoolYear": "2018-19",
+      "fetchedAt": "2026-11-25T21:35:32.826Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

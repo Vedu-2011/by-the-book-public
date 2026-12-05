@@ -1,0 +1,22 @@
+{
+  "cds": "300910160042001",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "23f43ff4fbea92a8",
+      "cds": null,
+      "districtCds": "30091016004",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/1f10ae5801bd424bb794ff1250ba61ec.pdf",
+      "title": "26-27 Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:52.607Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

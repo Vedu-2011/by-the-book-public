@@ -1,0 +1,40 @@
+{
+  "id": "ca:16d1e278c373de2e:recess-punishment:p16:819c1d7298",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "16d1e278c373de2e",
+  "sourceUrl": "https://resources.finalsite.net/images/v1754332263/livermoreschoolscom/dptmwwoa80skscz7nv2p/2025-26StudentHandbook.pdf",
+  "page": 16,
+  "quote": "loss of privileges such as free choice during recess or attending field trips",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "01612006071906:16d1e278c373de2e:recess-punishment:p16"
+  ],
+  "cds": [
+    "01612006071906"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1754332263/livermoreschoolscom/dptmwwoa80skscz7nv2p/2025-26StudentHandbook.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-10-29",
+      "timestamp": "20251029191212",
+      "archiveUrl": "https://web.archive.org/web/20251029191212/https://resources.finalsite.net/images/v1754332263/livermoreschoolscom/dptmwwoa80skscz7nv2p/2025-26StudentHandbook.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-10-29",
+  "lastSeen": "2025-10-29",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

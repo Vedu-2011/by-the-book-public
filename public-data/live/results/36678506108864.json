@@ -1,0 +1,50 @@
+{
+  "cds": "36678506108864",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "905645a6fc3c094e",
+      "cds": null,
+      "districtCds": "36678500000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1769102625/rialtok12caus/umqv3aqgd84vwzzebj6e/FamilyInformationHandbook-2024-Spanish.pdf",
+      "title": "FamilyInformationHandbook-2024-Spanish.pdf",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:20.563Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "f7cdfa86854b23d9",
+      "cds": "36678506108864",
+      "districtCds": "36678500000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1786377556/rialtok12caus/xzefimeq7irhti49lbkc/-Eng26-27MorrisParentHandbook.pdf",
+      "title": "Eng 26-27 Morris Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:22.804Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "731a913e6f2d7598",
+      "cds": "36678506108864",
+      "districtCds": "36678500000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1786378048/rialtok12caus/bxa6dv94d5zgnjo4ay97/Sp26-27MorrisParentHandbook.pdf",
+      "title": "Sp 26-27 Morris Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:23.680Z",
+      "kind": "pdf",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

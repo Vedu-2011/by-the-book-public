@@ -1,0 +1,22 @@
+{
+  "cds": "37683386096051",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "59bc4fb8392d16e4",
+      "cds": "37683386096051",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.hancock.sandiegounified.org/UserFiles/Servers/Server_27858524/File/About/Policies/Hancock_Student_Handbook_2019_2020.pdf",
+      "title": "Manual (8 1/2 x 11, with index and table of contents)",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:24:49.379Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

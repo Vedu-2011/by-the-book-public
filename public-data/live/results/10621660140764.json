@@ -1,0 +1,22 @@
+{
+  "cds": "10621660140764",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6c2cd216b1a82d4c",
+      "cds": "10621660140764",
+      "districtCds": "10621660000000",
+      "scope": "school",
+      "url": "https://www.goldencharteracademy.org/s/GCA-2026-27-Handbookdocx.pdf",
+      "title": "GCA 2026-27 Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:17:56.295Z",
+      "kind": "pdf",
+      "pages": 90,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

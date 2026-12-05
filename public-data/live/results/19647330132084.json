@@ -1,0 +1,36 @@
+{
+  "cds": "19647330132084",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ea12189f334ef7d2",
+      "cds": "19647330132084",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://alliancemit.org/wp-content/uploads/sites/48/2026/07/MIT-2026-27-Family-Scholar-Handbook-SPAN-Template-vFinal-Spanish-2.pdf",
+      "title": "MIT 2026-27 Family-Scholar Handbook SPAN Template vFinal - Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:46.116Z",
+      "kind": "pdf",
+      "pages": 133,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "669bee6f68a1fd2e",
+      "cds": "19647330132084",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://alliancemit.org/wp-content/uploads/sites/48/2026/07/MIT-2026-27-Family-Scholar-Handbook-Template-vFinal-1.pdf",
+      "title": "MIT 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:46.615Z",
+      "kind": "pdf",
+      "pages": 122,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

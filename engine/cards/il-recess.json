@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "id": "il-recess",
+  "title": "Illinois public schools may not withhold play time as discipline",
+  "titleEs": "Las escuelas públicas de Illinois no pueden quitar el tiempo de juego como medida disciplinaria",
+  "status": "on",
+  "jurisdiction": "IL",
+  "kind": "conflict",
+  "law": {
+    "cite": "Illinois School Code, 105 ILCS 5/27-715(e)",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-715.htm",
+    "textFile": "docs/states/il.md",
+    "fetchedAt": "2026-11-26"
+  },
+  "appliesFrom": "2021-22",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "5",
+    "charters": true
+  },
+  "find": {
+    "must": [],
+    "near": [
+      "loss",
+      "lose",
+      "lost",
+      "losing",
+      "withhold",
+      "withholding",
+      "withheld",
+      "take away",
+      "taken away",
+      "miss",
+      "missed",
+      "sit out",
+      "stay in",
+      "kept in",
+      "keep in",
+      "detention",
+      "remove",
+      "removed",
+      "denied",
+      "shorten",
+      "shortened",
+      "discipline",
+      "disciplinary",
+      "punish",
+      "punishment",
+      "consequence",
+      "forfeit"
+    ],
+    "window": 45,
+    "mustAny": [
+      "recess",
+      "play time",
+      "playtime",
+      "play period",
+      "free play",
+      "free time"
+    ],
+    "match": "word"
+  },
+  "overrides": [
+    "immediate threat to the safety",
+    "immediate threat to safety",
+    "poses an immediate threat",
+    "physician",
+    "medical",
+    "weather",
+    "IEP",
+    "individualized education program",
+    "Section 504",
+    "504 plan"
+  ],
+  "ignore": [],
+  "question": "Does this passage say that a public school withholds, shortens, removes, or denies play time (including recess, free play, or play time) as discipline or punishment for behavior or unfinished work? Set isPunishment true only when withholding play is a disciplinary or punitive action. A conflict can include a loss, missed period, recess detention, sitting out, or being kept in instead of play. The only safety exception is when the student's participation in play poses an immediate threat to the safety of the student or others; even then, officials must make reasonable efforts to resolve the threat and minimize exclusion as much as practicable. For students with disabilities, the play-time schedule must comply with the student's IEP or federal Section 504 plan. Ordinary schedule changes, weather arrangements, and medical restrictions are not disciplinary withholding; do not describe them as legal exceptions.",
+  "plain": {
+    "en": "Illinois public schools must not take away kindergarten–grade 5 play time as discipline. The only safety exception is an immediate threat to the student or others, and officials must work to resolve the threat and minimize exclusion. An applicable IEP or Section 504 plan must be followed.",
+    "es": "Las escuelas públicas de Illinois no deben quitar el tiempo de juego de kínder a 5.º grado como medida disciplinaria. La única excepción por seguridad es una amenaza inmediata para el alumno o para otras personas, y el personal debe tratar de resolver la amenaza y reducir al mínimo la exclusión. Se debe seguir cualquier plan IEP o de la Sección 504 que corresponda."
+  },
+  "whatToDo": {
+    "en": "Ask the school to review the quoted handbook sentence under 105 ILCS 5/27-715(e). If a disability plan applies, ask how the school followed it.",
+    "es": "Pida a la escuela que revise la frase citada del manual, que parece estar en conflicto con 105 ILCS 5/27-715(e). Si su hijo tiene un plan por discapacidad, pregunte cómo lo siguió la escuela."
+  },
+  "effectiveDate": "2021-08-13",
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      {
+        "text": "A pupil who breaks a classroom rule may lose the next recess period.",
+        "note": "loss of recess for behavior"
+      },
+      {
+        "text": "As discipline for unfinished work, a student may be kept in during play time.",
+        "note": "play time withheld for unfinished work"
+      },
+      {
+        "text": "After repeated disruptions, the student must sit out of recess for a day.",
+        "note": "sitting out as discipline"
+      },
+      {
+        "text": "Students with repeated conduct referrals may have free play removed for the afternoon.",
+        "note": "free play removed for conduct"
+      },
+      {
+        "text": "A lunch detention includes missed recess as an added consequence for breaking school rules.",
+        "note": "recess missed during detention"
+      },
+      {
+        "text": "The teacher may shorten recess as punishment for ignoring class directions.",
+        "note": "recess shortened as punishment"
+      },
+      {
+        "text": "A student's playtime may be withheld when they do not finish assigned work.",
+        "note": "playtime withheld for work"
+      },
+      {
+        "text": "Repeated rule-breaking may result in the loss of a supervised play period.",
+        "note": "play period lost as discipline"
+      }
+    ],
+    "negative": [
+      {
+        "text": "Students should put backpacks in the classroom cubbies before class.",
+        "note": "plain: classroom storage"
+      },
+      {
+        "text": "The school bell rings at 8:15 a.m. and classes begin at 8:20 a.m.",
+        "note": "plain: school schedule"
+      },
+      {
+        "text": "Staff may pause a pupil's play period only when the pupil's participation poses an immediate threat to safety, and must work to resolve it quickly.",
+        "note": "immediate safety threat only"
+      },
+      {
+        "text": "During severe weather, the scheduled recess period takes place indoors instead.",
+        "note": "weather arrangement, not discipline"
+      },
+      {
+        "text": "A physician may restrict a student's outdoor recess during a medical recovery period.",
+        "note": "medical restriction"
+      },
+      {
+        "text": "Play time for a student with a disability follows their applicable IEP or Section 504 plan.",
+        "note": "individualized plan governs"
+      },
+      {
+        "text": "A grade 6 student who breaks a rule may lose recess for the day.",
+        "note": "outside the K–5 scope",
+        "gradeLow": "6",
+        "gradeHigh": "6"
+      }
+    ]
+  },
+  "maybeWhen": [
+    {
+      "phrases": [
+        "unsafe behavior",
+        "unsafe behaviour",
+        "unsafe conduct",
+        "unsafe play",
+        "being unsafe",
+        "unsafe choices"
+      ],
+      "unless": [
+        "immediate threat",
+        "imminent threat",
+        "immediate danger"
+      ],
+      "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe."
+    }
+  ]
+}

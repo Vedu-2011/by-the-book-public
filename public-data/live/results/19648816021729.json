@@ -1,0 +1,50 @@
+{
+  "cds": "19648816021729",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a3fe57da32a91ca9",
+      "cds": null,
+      "districtCds": "19648810000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1708090802/pusdus/tybtoh4v0dgs9zcxzpif/Subsidized_Parent_Handbook-Revised_51921.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:02.659Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cec3fd264467c801",
+      "cds": null,
+      "districtCds": "19648810000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1708090844/pusdus/ac8dnjmi7nscenhcipwv/Spanish_PARENT_HANDBOOK_Rev_51921.pdf",
+      "title": "Spanish_PARENT_HANDBOOK_Rev_51921.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:02.748Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "bc33a8d7a61ddff5",
+      "cds": null,
+      "districtCds": "19648810000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1708090862/pusdus/o8d5h9ev3jerh5p8c3xu/Dual_Immersion_Full_Fee_Parent_Handbook.pdf",
+      "title": "Dual Immersion Full Fee Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:02.830Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

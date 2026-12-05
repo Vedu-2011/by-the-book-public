@@ -1,0 +1,36 @@
+{
+  "cds": "19647330136994",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a779ef8883cef5d8",
+      "cds": "19647330136994",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://brightstarschools.org/files/galleries/26-27_RKES_Student_Family_Handbook_Org-Wide_Policiesv2-combined-0001.pdf",
+      "title": "26-27 Student Handbook & Org-Wide Policiesv2.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:17.186Z",
+      "kind": "pdf",
+      "pages": 261,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "75a0b4b9d6433b86",
+      "cds": "19647330136994",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://brightstarschools.org/files/galleries/26-27_RKES_Student_and_Family_Handbook_Org-wide_Policies_Spanish-0003.pdf",
+      "title": "Editable copy for Dario Translator(s) - ready to include changes (Spanish) for 26-27SY - Org-wide Policies",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:16.130Z",
+      "kind": "pdf",
+      "pages": 286,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

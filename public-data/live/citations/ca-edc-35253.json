@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-35253",
+  "code": "edc",
+  "section": "35253",
+  "status": "in_force",
+  "changeDate": "2022-01-01",
+  "handbooks": [
+    {
+      "handbookId": "565711f1febd8744",
+      "familyId": "CA-district:58727280000000:|general-handbook",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    }
+  ]
+}

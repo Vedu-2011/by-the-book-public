@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "findingId": "47704820118166:d349cf3d3b9d30cc:recess-punishment:p19",
+  "findingIds": [
+    "47704820118166:d349cf3d3b9d30cc:recess-punishment:p19",
+    "47704826050942:d349cf3d3b9d30cc:recess-punishment:p19"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "d349cf3d3b9d30cc",
+    "title": "Cub Handbook",
+    "url": "https://www.weedelementaryschool.com/wp-content/uploads/2026/08/CUB-Handbook-26-27.pdf",
+    "fileHash": "2088b830e32d1770bde7ba602cf1d450fdb470eb8c931d4b613b217d51303e2a",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/d349cf3d3b9d30cc.jsonl"
+  },
+  "page": 19,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "bfa27162a5eb"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "blue: Structured Activity for recess with a Behavior Action Plan",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "5 Step Color Card System: 1. green: Great Work!!! 2. yellow: Warning 3. blue: Structured Activity for recess with a Behavior Action Plan",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "5 Step Color Card System",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "changedIsDenial",
+      "question": "whether recess in a changed or supervised form still counts as being denied recess"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student gets recess only in a changed or supervised form.",
+    "handbookWords": "blue: Structured Activity for recess with a Behavior Action Plan",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3.",
+      "This case takes \"yes\" on an open question: whether recess in a changed or supervised form still counts as being denied recess."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "passages": [
+      {
+        "page": 4,
+        "start": 0,
+        "end": 789,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.000159,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_changed"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "blue: Structured Activity for recess with a Behavior Action Plan"
+          ],
+          "force": [
+            "5 Step Color Card System: 1. green: Great Work!!! 2. yellow: Warning 3. blue: Structured Activity for recess with a Behavior Action Plan"
+          ],
+          "reason": [
+            "5 Step Color Card System"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "f05695d52fe3866fdd02bf46458696b9149cfb059c75b9b480b0ba82df76fa6c",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "changedIsDenial"
+    ],
+    "cases": 8,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "72aba355c7283fa7951037cb41d87bf22aa059af8d4e4ef6b2e270649a8d44ed",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:51.092Z"
+}

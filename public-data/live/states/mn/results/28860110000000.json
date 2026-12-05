@@ -1,0 +1,22 @@
+{
+  "cds": "28860110000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cb92202388d622b3",
+      "cds": null,
+      "districtCds": "28860100000000",
+      "scope": "district",
+      "url": "https://rst6-livesite.rschooltoday.com/sites/geschools.com/files/files/Updated%20Elementary%20Handbook%2008_13_24.pdf",
+      "title": "Elementary Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:31.257Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

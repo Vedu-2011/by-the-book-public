@@ -1,0 +1,44 @@
+{
+  "citationId": "ca-edc-56391",
+  "code": "edc",
+  "section": "56391",
+  "status": "in_force",
+  "changeDate": "2001-10-11",
+  "handbooks": [
+    {
+      "handbookId": "9c280950860ab3c8",
+      "familyId": "CA-district:33316250000000:|general-handbook:csd riverside",
+      "title": "Student and Parent Handbook - CSD Riverside",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "1ae210270f581ebd",
+      "familyId": "CA-district:04614080000000:|general-handbook:rights 20ps 20handbook",
+      "title": "Parent Student Rights Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        126
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "69afb1a402f4af70",
+      "familyId": "CA-school:39686270000000:39686270127191|general-handbook:26 27 pshb",
+      "title": "Parent Student Handbook [PDF]",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "39686270127191"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    }
+  ]
+}

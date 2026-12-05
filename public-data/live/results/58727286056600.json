@@ -1,0 +1,22 @@
+{
+  "cds": "58727286056600",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "565711f1febd8744",
+      "cds": null,
+      "districtCds": "58727280000000",
+      "scope": "district",
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5997/Cesd/819fdb74-7b06-4670-99c2-03c32f157e55/24-25-ParentHandbook.pdf?disposition=inline",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:00.206Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

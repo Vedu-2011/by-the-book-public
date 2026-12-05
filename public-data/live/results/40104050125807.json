@@ -1,0 +1,22 @@
+{
+  "cds": "40104050125807",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a528cbdf00c988e6",
+      "cds": "40104050125807",
+      "districtCds": "40104050000000",
+      "scope": "school",
+      "url": "https://almondacres.com/wp-content/uploads/2026/08/2-Manual-Familiar-AACA-2026-2027-Espanol.pdf",
+      "title": "2 Manual Familiar AACA 2026 2027 Espanol",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:32.794Z",
+      "kind": "pdf",
+      "pages": 78,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "findingId": "010011720222004:d5bcc14e090c121d:il-recess:p34",
+  "findingIds": [
+    "010011720222004:d5bcc14e090c121d:il-recess:p34",
+    "010011720222006:d5bcc14e090c121d:il-recess:p34",
+    "010011720222009:d5bcc14e090c121d:il-recess:p34",
+    "010011720222016:d5bcc14e090c121d:il-recess:p34",
+    "010011720222017:d5bcc14e090c121d:il-recess:p34",
+    "010011720223004:d5bcc14e090c121d:il-recess:p34",
+    "010011720223005:d5bcc14e090c121d:il-recess:p34"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "d5bcc14e090c121d",
+    "title": "WELCOME",
+    "url": "https://www.qps.org/wp-content/uploads/2026-27-ECFC-Family-Handbook-1.docx.pdf",
+    "fileHash": "13c78a19ef8c61001f5e6832b59143680902bf2b953d9c90b213a62e8d971683",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/d5bcc14e090c121d.jsonl"
+  },
+  "page": 34,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "1625437a955c"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "Alternate Recess (PK-5)",
+      "page": 34,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Alternate Recess (PK-5)",
+      "page": 34,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "grades",
+      "value": "PK-5",
+      "words": "Alternate Recess (PK-5)",
+      "page": 34,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    },
+    {
+      "id": "changedIsDenial",
+      "question": "whether play time in a changed or supervised form still counts as play time"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student gets recess only in a changed or supervised form.",
+    "handbookWords": "Alternate Recess (PK-5)",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "This case takes \"yes\" on an open question: whether play time in a changed or supervised form still counts as play time."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_changed"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": [
+          -1,
+          5
+        ],
+        "words": {
+          "consequence": [
+            "Alternate Recess (PK-5)"
+          ],
+          "force": [
+            "Alternate Recess (PK-5)"
+          ],
+          "grades": [
+            "Alternate Recess (PK-5)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "4a434b9ef41eebdafc7ad8f8501a814f95bcbe1ba35f6405c920490c20ac2914",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons",
+      "changedIsDenial"
+    ],
+    "cases": 12,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "672c21c49d18f3c2f40444c465f8fab3dc98a4c0f08d68111572c432ce4a269d",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-12-01T08:35:30.824Z"
+}

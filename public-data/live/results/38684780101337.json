@@ -1,0 +1,22 @@
+{
+  "cds": "38684780101337",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3c99ab65ca836165",
+      "cds": "38684780101337",
+      "districtCds": "38684780000000",
+      "scope": "school",
+      "url": "https://e1.nmcdn.io/assets/kipp/wp-content/uploads/2026/10/KIPP-SF-Bay-Team-Family-Handbook-2025-2026.pdf",
+      "title": "KIPP SF Bay Team & Family Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:50.103Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

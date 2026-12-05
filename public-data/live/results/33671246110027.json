@@ -1,0 +1,36 @@
+{
+  "cds": "33671246110027",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6d02b5f3b633c09b",
+      "cds": null,
+      "districtCds": "33671240000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786465166/mvusdnet/knubsa4ubpsfvksh8xan/ParentStudentHandbooks2627-1.pdf",
+      "title": "MVUSD 26-27 Parent/Student Handbook (Spanish)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:47.384Z",
+      "kind": "pdf",
+      "pages": 94,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "7505a772b3bda27b",
+      "cds": null,
+      "districtCds": "33671240000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786465167/mvusdnet/x3expds4ipwrjhuxz2e3/ParentStudentHandbooks2627-2.pdf",
+      "title": "MVUSD 2026 2027 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:47.433Z",
+      "kind": "pdf",
+      "pages": 82,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

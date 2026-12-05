@@ -1,0 +1,22 @@
+{
+  "cds": "30666216029755",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9a1e1682ff61843b",
+      "cds": "30666216029755",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1vy9Xm0UGzKBnzmBfFdnqxFGW8OXU9RoYFnkKxCmrp_w/edit",
+      "title": "Cambridge Parent/Student Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:21:42.743Z",
+      "kind": "gdoc",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

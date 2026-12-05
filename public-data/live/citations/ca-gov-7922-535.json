@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-gov-7922-535",
+  "code": "gov",
+  "section": "7922.535",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "745b82edb1685c20",
+      "familyId": "CA-school:19647330000000:19647330100743+school:19647330000000:19647336112536|general-handbook",
+      "title": "26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330100743",
+        "19647336112536"
+      ],
+      "pages": [
+        96
+      ],
+      "quotes": []
+    }
+  ]
+}

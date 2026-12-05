@@ -1,0 +1,584 @@
+{
+  "rule": "recess-punishment",
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-29T04:39:27.117Z",
+  "passages": 150,
+  "split": {
+    "dev": 50,
+    "frozen": 100
+  },
+  "scoredPassages": {
+    "dev": 44,
+    "frozen": 89
+  },
+  "engine": {
+    "reader": "claude-haiku-5-5 (default reader model) + code checks",
+    "decisionsSavedAt": "2026-11-28T03:15:16.801Z"
+  },
+  "keys": [
+    {
+      "id": "human",
+      "kind": "person",
+      "labeler": "Vedhanth",
+      "blind": true,
+      "labeled": 41
+    },
+    {
+      "id": "planner",
+      "kind": "ai",
+      "labeled": 150,
+      "labelers": {
+        "planner (Claude Opus 5.5, blind)": 108,
+        "planner (Claude Fable 5.2, relabelled Nov 25 after an alignment error; not blind)": 42
+      },
+      "blind": false,
+      "note": "AI answer key (Claude models, not the engine's reader). Rows whose labeler says \"not blind\" were relabelled after seeing results."
+    },
+    {
+      "id": "codex",
+      "kind": "ai",
+      "labeled": 100,
+      "labelers": {
+        "Codex (blind)": 100
+      },
+      "blind": true,
+      "note": "AI answer key written by Codex without seeing the engine's answers."
+    }
+  ],
+  "keyAgreement": {
+    "humanPlanner": {
+      "bothLabeled": 41,
+      "agree": 32,
+      "conflictVsNot": 0
+    },
+    "humanCodex": {
+      "bothLabeled": 0,
+      "agree": 0,
+      "conflictVsNot": 0
+    },
+    "plannerCodex": {
+      "bothLabeled": 100,
+      "agree": 84,
+      "conflictVsNot": 1
+    }
+  },
+  "skipped": [
+    {
+      "passageId": "727fc09f31637658",
+      "docId": "ef9066c9379a6954",
+      "group": "dev",
+      "reason": "old school year (2023-24; the law starts 2024-25)",
+      "labels": {
+        "human": "conflict",
+        "planner": "conflict",
+        "codex": null
+      }
+    },
+    {
+      "passageId": "4051a54f7a617ffa",
+      "docId": "8c0e03599edb1415",
+      "group": "dev",
+      "reason": "old school year (2021-22; the law starts 2024-25)",
+      "labels": {
+        "human": "not",
+        "planner": "not",
+        "codex": null
+      }
+    },
+    {
+      "passageId": "55b43873dc3d84e2",
+      "docId": "7cda4c3193b1cfbd",
+      "group": "dev",
+      "reason": "belongs to no school we list (for example a high-school handbook on a K-8 network's website)",
+      "labels": {
+        "human": "conflict",
+        "planner": "conflict",
+        "codex": null
+      }
+    },
+    {
+      "passageId": "71a64ea442a35070",
+      "docId": "8c0e03599edb1415",
+      "group": "dev",
+      "reason": "old school year (2021-22; the law starts 2024-25)",
+      "labels": {
+        "human": "not",
+        "planner": "not",
+        "codex": null
+      }
+    },
+    {
+      "passageId": "7f224de0285c1222",
+      "docId": "b9ec0423d9ae7ffe",
+      "group": "dev",
+      "reason": "staff handbook (not for families)",
+      "labels": {
+        "human": "not",
+        "planner": "not",
+        "codex": null
+      }
+    },
+    {
+      "passageId": "9bc5786261a2c57a",
+      "docId": "7ea6d52a0f2c9d73",
+      "group": "dev",
+      "reason": "old school year (2018-19; the law starts 2024-25)",
+      "labels": {
+        "human": "not",
+        "planner": "not",
+        "codex": null
+      }
+    },
+    {
+      "passageId": "a6f99536f28f6880",
+      "docId": "677ed36b5c481fe1",
+      "group": "frozen",
+      "reason": "old school year (2018-19; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "conflict",
+        "codex": "conflict"
+      }
+    },
+    {
+      "passageId": "a79c2fb42b5b53f4",
+      "docId": "1b36494528dce8d6",
+      "group": "frozen",
+      "reason": "old school year (2023-24; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "conflict",
+        "codex": "conflict"
+      }
+    },
+    {
+      "passageId": "83cfad5fd33c8216",
+      "docId": "7cda4c3193b1cfbd",
+      "group": "frozen",
+      "reason": "belongs to no school we list (for example a high-school handbook on a K-8 network's website)",
+      "labels": {
+        "human": null,
+        "planner": "conflict",
+        "codex": "conflict"
+      }
+    },
+    {
+      "passageId": "73a472562ca7813e",
+      "docId": "8c0e03599edb1415",
+      "group": "frozen",
+      "reason": "old school year (2021-22; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "not",
+        "codex": "not"
+      }
+    },
+    {
+      "passageId": "724d2f3e4aceed96",
+      "docId": "8c0e03599edb1415",
+      "group": "frozen",
+      "reason": "old school year (2021-22; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "not",
+        "codex": "not"
+      }
+    },
+    {
+      "passageId": "52e3d6e2c6f51dcd",
+      "docId": "1b36494528dce8d6",
+      "group": "frozen",
+      "reason": "old school year (2023-24; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "conflict",
+        "codex": "conflict"
+      }
+    },
+    {
+      "passageId": "746595795ccf8318",
+      "docId": "8c0e03599edb1415",
+      "group": "frozen",
+      "reason": "old school year (2021-22; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "not",
+        "codex": "not"
+      }
+    },
+    {
+      "passageId": "327e3d8a6f5bb222",
+      "docId": "7cda4c3193b1cfbd",
+      "group": "frozen",
+      "reason": "belongs to no school we list (for example a high-school handbook on a K-8 network's website)",
+      "labels": {
+        "human": null,
+        "planner": "conflict",
+        "codex": "conflict"
+      }
+    },
+    {
+      "passageId": "e0012c2f0aa3ee68",
+      "docId": "677ed36b5c481fe1",
+      "group": "frozen",
+      "reason": "old school year (2018-19; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "conflict",
+        "codex": "conflict"
+      }
+    },
+    {
+      "passageId": "045be04df907537c",
+      "docId": "9ff1bc45650beef7",
+      "group": "frozen",
+      "reason": "old school year (2023-24; the law starts 2024-25)",
+      "labels": {
+        "human": null,
+        "planner": "not",
+        "codex": "not"
+      }
+    },
+    {
+      "passageId": "90db9a623f9491ba",
+      "docId": "b9ec0423d9ae7ffe",
+      "group": "frozen",
+      "reason": "staff handbook (not for families)",
+      "labels": {
+        "human": null,
+        "planner": "not",
+        "codex": "not"
+      }
+    }
+  ],
+  "scores": {
+    "human": {
+      "all": {
+        "labeled": 35,
+        "decided": 28,
+        "unclear": 7,
+        "conflicts": 11,
+        "clear": {
+          "predicted": 6,
+          "truePositive": 6,
+          "precision": 1,
+          "recall": 0.5454545454545454
+        },
+        "clearOrPossible": {
+          "predicted": 10,
+          "truePositive": 9,
+          "precision": 0.9,
+          "recall": 0.8181818181818182
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 6,
+            "not": 0,
+            "unclear": 1
+          },
+          "possible": {
+            "conflict": 3,
+            "not": 1,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 2,
+            "not": 16,
+            "unclear": 6
+          }
+        }
+      },
+      "dev": {
+        "labeled": 35,
+        "decided": 28,
+        "unclear": 7,
+        "conflicts": 11,
+        "clear": {
+          "predicted": 6,
+          "truePositive": 6,
+          "precision": 1,
+          "recall": 0.5454545454545454
+        },
+        "clearOrPossible": {
+          "predicted": 10,
+          "truePositive": 9,
+          "precision": 0.9,
+          "recall": 0.8181818181818182
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 6,
+            "not": 0,
+            "unclear": 1
+          },
+          "possible": {
+            "conflict": 3,
+            "not": 1,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 2,
+            "not": 16,
+            "unclear": 6
+          }
+        }
+      },
+      "frozen": {
+        "labeled": 0,
+        "decided": 0,
+        "unclear": 0,
+        "conflicts": 0,
+        "clear": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "clearOrPossible": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      }
+    },
+    "planner": {
+      "all": {
+        "labeled": 133,
+        "decided": 117,
+        "unclear": 16,
+        "conflicts": 41,
+        "clear": {
+          "predicted": 30,
+          "truePositive": 29,
+          "precision": 0.9666666666666667,
+          "recall": 0.7073170731707317
+        },
+        "clearOrPossible": {
+          "predicted": 35,
+          "truePositive": 33,
+          "precision": 0.9428571428571428,
+          "recall": 0.8048780487804879
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 29,
+            "not": 1,
+            "unclear": 4
+          },
+          "possible": {
+            "conflict": 4,
+            "not": 1,
+            "unclear": 6
+          },
+          "none": {
+            "conflict": 8,
+            "not": 74,
+            "unclear": 6
+          }
+        }
+      },
+      "dev": {
+        "labeled": 44,
+        "decided": 37,
+        "unclear": 7,
+        "conflicts": 13,
+        "clear": {
+          "predicted": 9,
+          "truePositive": 9,
+          "precision": 1,
+          "recall": 0.6923076923076923
+        },
+        "clearOrPossible": {
+          "predicted": 11,
+          "truePositive": 10,
+          "precision": 0.9090909090909091,
+          "recall": 0.7692307692307693
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 9,
+            "not": 0,
+            "unclear": 2
+          },
+          "possible": {
+            "conflict": 1,
+            "not": 1,
+            "unclear": 3
+          },
+          "none": {
+            "conflict": 3,
+            "not": 23,
+            "unclear": 2
+          }
+        }
+      },
+      "frozen": {
+        "labeled": 89,
+        "decided": 80,
+        "unclear": 9,
+        "conflicts": 28,
+        "clear": {
+          "predicted": 21,
+          "truePositive": 20,
+          "precision": 0.9523809523809523,
+          "recall": 0.7142857142857143
+        },
+        "clearOrPossible": {
+          "predicted": 24,
+          "truePositive": 23,
+          "precision": 0.9583333333333334,
+          "recall": 0.8214285714285714
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 20,
+            "not": 1,
+            "unclear": 2
+          },
+          "possible": {
+            "conflict": 3,
+            "not": 0,
+            "unclear": 3
+          },
+          "none": {
+            "conflict": 5,
+            "not": 51,
+            "unclear": 4
+          }
+        }
+      }
+    },
+    "codex": {
+      "all": {
+        "labeled": 89,
+        "decided": 75,
+        "unclear": 14,
+        "conflicts": 24,
+        "clear": {
+          "predicted": 20,
+          "truePositive": 18,
+          "precision": 0.9,
+          "recall": 0.75
+        },
+        "clearOrPossible": {
+          "predicted": 23,
+          "truePositive": 20,
+          "precision": 0.8695652173913043,
+          "recall": 0.8333333333333334
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 18,
+            "not": 2,
+            "unclear": 3
+          },
+          "possible": {
+            "conflict": 2,
+            "not": 1,
+            "unclear": 3
+          },
+          "none": {
+            "conflict": 4,
+            "not": 48,
+            "unclear": 8
+          }
+        }
+      },
+      "dev": {
+        "labeled": 0,
+        "decided": 0,
+        "unclear": 0,
+        "conflicts": 0,
+        "clear": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "clearOrPossible": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      },
+      "frozen": {
+        "labeled": 89,
+        "decided": 75,
+        "unclear": 14,
+        "conflicts": 24,
+        "clear": {
+          "predicted": 20,
+          "truePositive": 18,
+          "precision": 0.9,
+          "recall": 0.75
+        },
+        "clearOrPossible": {
+          "predicted": 23,
+          "truePositive": 20,
+          "precision": 0.8695652173913043,
+          "recall": 0.8333333333333334
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 18,
+            "not": 2,
+            "unclear": 3
+          },
+          "possible": {
+            "conflict": 2,
+            "not": 1,
+            "unclear": 3
+          },
+          "none": {
+            "conflict": 4,
+            "not": 48,
+            "unclear": 8
+          }
+        }
+      }
+    }
+  },
+  "gate": {
+    "rule": "precision of \"clear\" ≥ 0.9 on the hidden set against both AI keys (≥ 20 decided each, ≥ 10 clear calls both keys decided) and ≥ 0.85 on the person's labels",
+    "passed": true,
+    "reason": "AI key 1 (hidden set): precision of clear is 95.2% on 80 decided passages; AI key 2 (hidden set): precision of clear is 90.0% on 75 decided passages; 19 clear calls on the hidden set that both AI keys decided; person's labels: precision of clear is 100.0% on 28 decided passages"
+  },
+  "publicWording": "Tested on 100 hidden passages against two independent answer keys; a person labelled the 41 practice passages.",
+  "benchmarked": true
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "01612590134015",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "232d03863eec8a08",
+      "cds": "01612590134015",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://lighthousecharter.org/wp-content/uploads/2026/04/LCPS-Family-Handbook-SPANISH-2026-27-FINAL.docx.pdf",
+      "title": "LCPS-Family-Handbook-SPANISH-2026-27-FINAL.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T19:40:01.255Z",
+      "kind": "pdf",
+      "pages": 130,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "377cf7496a6c9c2a",
+      "cds": "01612590134015",
+      "districtCds": "01612590000000",
+      "scope": "school",
+      "url": "https://lighthousecharter.org/wp-content/uploads/2026/06/LCPS-Family-Handbook-ENGLIGH-2026-27-FINAL.docx-1.pdf",
+      "title": "LCPS-Family-Handbook-ENGLIGH-2026-27-FINAL.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T19:40:01.485Z",
+      "kind": "pdf",
+      "pages": 116,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

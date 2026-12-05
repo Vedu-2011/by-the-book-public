@@ -1,0 +1,36 @@
+{
+  "cds": "49708050105890",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4e70cf9180a296c1",
+      "cds": "49708050105890",
+      "districtCds": "49708050000000",
+      "scope": "school",
+      "url": "https://7fe15628-201c-490d-8902-28f054fa8754.filesusr.com/ugd/3f8f67_1469999e1b3349d1885f2dee769b8f45.pdf",
+      "title": "Annual Notice to Parents",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:36:03.630Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "48008e41674ef83a",
+      "cds": "49708050105890",
+      "districtCds": "49708050000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1nj4J4gtw01DoTE-JGFJ1h5KsnfbStb3iytuQt0XBe-g/edit",
+      "title": "MWCS Student Handbook 2025/26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:36:03.878Z",
+      "kind": "gdoc",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "00140155000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8e207efe58c99545",
+      "cds": null,
+      "districtCds": "00140100000000",
+      "scope": "district",
+      "url": "https://www.fridleyschools.org/students-and-families/2026-27student-parent-handbook",
+      "title": "2026-27 Student-Parent Handbook - Fridley Public Schools",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:29.868Z",
+      "kind": "html",
+      "pages": 41,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

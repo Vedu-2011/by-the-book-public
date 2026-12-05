@@ -1,0 +1,36 @@
+{
+  "cds": "440630470042011",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2ac7f14d144a3861",
+      "cds": null,
+      "districtCds": "44063047004",
+      "scope": "district",
+      "url": "https://www.d47.org/students/student-code-of-conduct",
+      "title": "Student Code of Conduct - Crystal Lake Consolidated School District 47",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:48.481Z",
+      "kind": "html",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b79ed4a974319686",
+      "cds": null,
+      "districtCds": "44063047004",
+      "scope": "district",
+      "url": "https://www.d47.org/students/student-handbook",
+      "title": "Student Handbook - Crystal Lake Consolidated School District 47",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:48.564Z",
+      "kind": "html",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

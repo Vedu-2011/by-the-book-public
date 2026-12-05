@@ -1,0 +1,50 @@
+{
+  "cds": "19647336112536",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e09745ce258354af",
+      "cds": "19647336112536",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.accelerated.org/wp-content/uploads/2026/06/26-27-Parent-Student-Handbook-Draft.docx.pdf",
+      "title": "26-27 Parent Student Handbook Draft.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:32.795Z",
+      "kind": "pdf",
+      "pages": 101,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "20b41a3600fbc5fd",
+      "cds": "19647336112536",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.accelerated.org/wp-content/uploads/2026/11/2026-2027-Parent-Student-Handbook_REVISED.pdf",
+      "title": "2026-2027 Parent-Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:32.930Z",
+      "kind": "pdf",
+      "pages": 94,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "745b82edb1685c20",
+      "cds": "19647336112536",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.accelerated.org/wp-content/uploads/2026/09/26-27-Parent-Handbook-English.pdf",
+      "title": "26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:32.869Z",
+      "kind": "pdf",
+      "pages": 105,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

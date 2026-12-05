@@ -1,0 +1,36 @@
+{
+  "cds": "14-I002:113",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d60e51bb77437833",
+      "cds": null,
+      "districtCds": "14-I002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786653299/mooreschoolscom/mooreschoolscom/mooreschoolscom/mooreschoolscom/mooreschoolscom/mooreschoolscom/r5hizwegqltfsvm0ek35/Student_Handbook_SY27_8132026.pdf",
+      "title": "Student_Handbook_SY27_8132026.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:11.041Z",
+      "kind": "pdf",
+      "pages": 124,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d90ea206fad6511f",
+      "cds": null,
+      "districtCds": "14-I002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1775151964/mooreschoolscom/mooreschoolscom/mooreschoolscom/mooreschoolscom/mooreschoolscom/qtjtruhg9pst05kdb7ox/SY26_Handbook_Word_Doc4012026Spanish.pdf",
+      "title": "SY26_Handbook_Word_Doc4012026Spanish.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:11.155Z",
+      "kind": "pdf",
+      "pages": 135,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

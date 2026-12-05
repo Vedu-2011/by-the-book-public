@@ -1,0 +1,22 @@
+{
+  "cds": "54721326054365",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "487eeeffc9d60c43",
+      "cds": null,
+      "districtCds": "54721320000000",
+      "scope": "district",
+      "url": "https://springvilleschool.org/wp-content/uploads/2026/08/HANDBOOK-26-27.pdf",
+      "title": "HANDBOOK 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:46.535Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

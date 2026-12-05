@@ -1,0 +1,135 @@
+{
+  "cds": "16639906010557",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "16639906010557:e945ce48fcd109f0:recess-punishment:p26",
+      "cds": "16639906010557",
+      "docId": "e945ce48fcd109f0",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Examples of consequences may be: • Time out at recess or in office for reflection • Think Sheets to write out choices and its impact on others",
+      "page": 26,
+      "sourceUrl": "https://www.pioneerunion.org/wp-content/uploads/2026/07/puesd_parent-student-handbook_elementary.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.877Z",
+      "lastSeen": "2026-11-29T09:00:24.877Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "e945ce48fcd109f0:recess-punishment:26:Examples of consequences may be:"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "16639906010557:c1226f5456bcc240:recess-punishment:p34",
+      "cds": "16639906010557",
+      "docId": "c1226f5456bcc240",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Examples of consequences may be: • Time out at recess or in office for reflection",
+      "page": 34,
+      "sourceUrl": "https://www.pioneerunion.org/wp-content/uploads/2026/08/puesd_parent-student-handbook_middleschool.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.895Z",
+      "lastSeen": "2026-11-29T09:00:24.895Z",
+      "status": "open",
+      "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c1226f5456bcc240:recess-punishment:34:Examples of consequences may be::school:16639906010557"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "16639906010557:d917f0585ccc6062:recess-punishment:p18",
+      "cds": "16639906010557",
+      "docId": "d917f0585ccc6062",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Examples of consequences may be: Time out at recess or in office for reflection",
+      "page": 18,
+      "sourceUrl": "https://www.pioneerunion.org/parents/elementary-handbook/",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.915Z",
+      "lastSeen": "2026-11-29T09:00:24.915Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "d917f0585ccc6062:recess-punishment:18:Examples of consequences may be:"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "e945ce48fcd109f0",
+      "cds": null,
+      "districtCds": "16639900000000",
+      "scope": "district",
+      "url": "https://www.pioneerunion.org/wp-content/uploads/2026/07/puesd_parent-student-handbook_elementary.pdf",
+      "title": "puesd_parent-student-handbook_elementary",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:31.992Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c1226f5456bcc240",
+      "cds": null,
+      "districtCds": "16639900000000",
+      "scope": "district",
+      "url": "https://www.pioneerunion.org/wp-content/uploads/2026/08/puesd_parent-student-handbook_middleschool.pdf",
+      "title": "puesd_parent-student-handbook_middleschool",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:32.358Z",
+      "kind": "pdf",
+      "pages": 51,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d917f0585ccc6062",
+      "cds": null,
+      "districtCds": "16639900000000",
+      "scope": "district",
+      "url": "https://www.pioneerunion.org/parents/elementary-handbook/",
+      "title": "Elementary School Student & Parent Handbook – Pioneer Union Elementary School District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:32.500Z",
+      "kind": "html",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

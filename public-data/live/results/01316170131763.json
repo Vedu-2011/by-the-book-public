@@ -1,0 +1,50 @@
+{
+  "cds": "01316170131763",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "01316170131763:be3da3604bd3b986:defiance-suspension:p78",
+      "cds": "01316170131763",
+      "docId": "be3da3604bd3b986",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "If the student continues to refuse to attend the meetings, a suspension may occur for defiance of authority.",
+      "page": 78,
+      "sourceUrl": "https://docs.google.com/document/d/1lg-F6_gEZf2iFVuAgn9qgei6kvdm9kQze6H0pMKw_IQ/edit",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:59.722Z",
+      "lastSeen": "2026-11-29T08:59:59.722Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "be3da3604bd3b986:defiance-suspension:78:If the student continues to refu"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "be3da3604bd3b986",
+      "cds": null,
+      "districtCds": "01316170000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1lg-F6_gEZf2iFVuAgn9qgei6kvdm9kQze6H0pMKw_IQ/edit",
+      "title": "Official California School For The Deaf Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:22.390Z",
+      "kind": "gdoc",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

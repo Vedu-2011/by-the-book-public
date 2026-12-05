@@ -1,0 +1,80 @@
+{
+  "cds": "19647330111518",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19647330111518:4d27e8256ab0e292:defiance-suspension:p94",
+      "cds": "19647330111518",
+      "docId": "4d27e8256ab0e292",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Out of School Suspension, when warranted by the severity of the behavior or repeated acts of defiance",
+      "page": 94,
+      "sourceUrl": "https://skirballmiddle.org/wp-content/uploads/sites/44/2026/07/Skirball-2026-27-Family-Scholar-Handbook-Template-vFinal.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.050Z",
+      "lastSeen": "2026-11-29T09:00:11.056Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4d27e8256ab0e292:defiance-suspension:94:Out of School Suspension, when w"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "9a6a91a5341d5815",
+      "cds": "19647330111518",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.mckinziehs.org/wp-content/uploads/sites/5/2024/12/McKinzie-2024-25-Parent-Scholar-Handbook-Template-vFinal-Spanish.pdf",
+      "title": "McKinzie 2024-25 Parent-Scholar Handbook Template vFinal - Spanish",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:12:54.468Z",
+      "kind": "pdf",
+      "pages": 102,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "306138bd95571298",
+      "cds": "19647330111518",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://skirballmiddle.org/wp-content/uploads/sites/44/2026/07/Skirball-2026-27-Family-Scholar-Handbook-Template-vFinal-Spanish.pdf",
+      "title": "Skirball 2026-27 Family-Scholar Handbook Template vFinal - Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:33.345Z",
+      "kind": "pdf",
+      "pages": 122,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "4d27e8256ab0e292",
+      "cds": "19647330111518",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://skirballmiddle.org/wp-content/uploads/sites/44/2026/07/Skirball-2026-27-Family-Scholar-Handbook-Template-vFinal.pdf",
+      "title": "Skirball 2026-27 Family-Scholar Handbook Template vFinal",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:33.954Z",
+      "kind": "pdf",
+      "pages": 108,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

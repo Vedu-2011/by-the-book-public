@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-51210-sub-a7",
+  "code": "edc",
+  "section": "51210",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "f98ba8ef8f299b7a",
+      "familyId": "CA-school:19646830000000:19646836014815|legal notification edit",
+      "title": "Legal Notification Handbook 2023-2024",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "19646836014815"
+      ],
+      "pages": [
+        62
+      ],
+      "quotes": []
+    }
+  ]
+}

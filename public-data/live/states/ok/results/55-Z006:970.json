@@ -1,0 +1,36 @@
+{
+  "cds": "55-Z006:970",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2bde6643acce72ea",
+      "cds": null,
+      "districtCds": "55-Z006",
+      "scope": "district",
+      "url": "https://www.eschoolacademy.org/wp-content/uploads/2025/08/August-12th-Revised-25-26-Approved-Student-Handbook.pdf",
+      "title": "Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:04:56.993Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ce2d2f013b4f0db6",
+      "cds": null,
+      "districtCds": "55-Z006",
+      "scope": "district",
+      "url": "https://www.eschoolacademy.org/wp-content/uploads/2024/05/2021-2022-Board-Approved-Student-Handbook-1.pdf",
+      "title": "eSchool Proposed 2021-2022 Student Handbook",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-28T05:04:57.727Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

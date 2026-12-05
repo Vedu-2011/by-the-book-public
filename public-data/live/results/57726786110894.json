@@ -1,0 +1,36 @@
+{
+  "cds": "57726786110894",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3c77243e24373af6",
+      "cds": "57726786110894",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_1996496/Image/Resources/_Patwin%20Handbook%20Student%20and%20Family%2025-26.docx.pdf",
+      "title": "Patwin Handbook Student and Family 25-26.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:19.479Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b1fa8dd60cc4c949",
+      "cds": "57726786110894",
+      "districtCds": "57726780000000",
+      "scope": "school",
+      "url": "https://patwin.djusd.net/UserFiles/Servers/Server_1996496/File/Patwin%20Student%20Handbook%202021-2022.pdf",
+      "title": "Fostering the Love of Learning",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:15:19.558Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

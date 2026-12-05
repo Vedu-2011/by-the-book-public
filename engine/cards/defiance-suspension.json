@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 2,
+  "id": "defiance-suspension",
+  "title": "Willful defiance is not a reason for school suspension",
+  "titleEs": "El «desafío intencional» no es motivo para suspender a un alumno",
+  "status": "on",
+  "jurisdiction": "CA",
+  "kind": "conflict",
+  "law": {
+    "cite": "California Education Code §§ 48900(k) and 48901.1",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
+    "textFile": "engine/laws/edc-48900.md",
+    "fetchedAt": "2026-11-28"
+  },
+  "appliesFrom": "2024-25",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "12",
+    "charters": true
+  },
+  "find": {
+    "must": [
+      "suspension"
+    ],
+    "near": [
+      "defiance",
+      "defy",
+      "defying",
+      "disrupt",
+      "disruption",
+      "disruptive",
+      "seriously disrupt",
+      "substantial disruption"
+    ],
+    "window": 45
+  },
+  "overrides": [
+    "shall not be suspended for disruption or willful defiance",
+    "may not be suspended for disruption or willful defiance",
+    "suspension solely for disruption or willful defiance",
+    "not grounds for suspension",
+    "when legally authorized",
+    "except as allowed by law",
+    "pursuant to education code 48910",
+    "pursuant to ec 48910",
+    "by a teacher",
+    "sb 274",
+    "48900 (k) states that",
+    "education code 48900 (k) states that",
+    "shall not be suspended for any of the acts specified in paragraph (1)",
+    "except as provided in section 48910",
+    "defying district policy",
+    "seriously disrupt",
+    "substantially disrupt",
+    "substantial disruption",
+    "document: teacher suspension permissible under ec 48910"
+  ],
+  "ignore": [
+    "presence will be disruptive to the education process",
+    "in lieu of suspension",
+    "instead of suspension",
+    "suspension for unruly or disruptive conduct",
+    "suspension from riding the bus",
+    "suspended from riding the bus"
+  ],
+  "question": "Does this exact quoted sentence list school suspension for defiance or disruption? Ignore the pending-expulsion sentence about a pupil’s presence being disruptive and a threat or danger to others. A discipline table row linking defiance to suspension counts. If the passage states “when legally authorized,” “except as allowed by law,” Education Code 48910, a teacher class suspension, or the SB 274 ban, do not call it a clear conflict. A teacher-only suspension note under Education Code 48910 elsewhere in this same handbook also makes the result possible, not clear. A ban on suspension for defiance or disruption that keeps an exception the law does not have (for example “unless warranted by documented repetitive behavior”) is still a conflict. If the suspension is for a different act (weapons or replica weapons, banned items, phones, fighting, threats, drugs) and “disruption” only describes that act’s effect, it is not a conflict.",
+  "plain": {
+    "en": "A California public or charter school may not suspend a student in kindergarten through grade 12 for disrupting school activities or willful defiance. For grades 6 to 12 this rule runs until July 1, 2029. A teacher may still send a student out of that teacher's own class for the day and the next day.",
+    "es": "Una escuela pública o chárter de California no puede suspender a un alumno de kínder a 12.º grado por interrumpir las actividades escolares o por desafío intencional. Para los grados 6 a 12, esta regla rige hasta el 1 de julio de 2029. Un maestro todavía puede sacar a un alumno de su propia clase durante ese día y el siguiente."
+  },
+  "whatToDo": {
+    "en": "Ask the school to review the quoted handbook sentence against Education Code § 48900(k), and to use other ways to correct the behavior instead of suspension.",
+    "es": "Pida a la escuela que revise la frase citada del manual, que parece estar en conflicto con el Código de Educación de California, § 48900(k), y que use otras formas de corregir la conducta en lugar de la suspensión."
+  },
+  "effectiveDate": null,
+  "sunsetDate": null,
+  "tests": {
+    "positive": [
+      {
+        "text": "Willful defiance or disruption of school activities can result in suspension from school.",
+        "note": "defiance as a reason for suspension"
+      },
+      {
+        "text": "Students who are disruptive or defy staff directions may receive an out-of-school suspension.",
+        "note": "disruptive / defy"
+      }
+    ],
+    "negative": [
+      {
+        "text": "Students shall not be suspended for disruption or willful defiance under state law.",
+        "note": "restates the ban (override → at most possible)"
+      },
+      {
+        "text": "Willful defiance may lead to a suspension by a teacher from that class for the day and the next day.",
+        "note": "teacher suspension under EC 48910 is allowed"
+      },
+      {
+        "text": "Suspension may be used for fighting, theft, or bringing a weapon to school grounds.",
+        "note": "no defiance or disruption words"
+      },
+      {
+        "text": "SUSPENSION FOR UNRULY OR DISRUPTIVE CONDUCT\nIf your child commits an obscene act or engages in habitual profanity or vulgarity, disrupts school activities, or otherwise willfully defies the authority of school personnel, and is suspended for such misconduct, you may be required to attend a portion of a school day in your child’s classroom. Ed. Code § 48900.1",
+        "quote": "SUSPENSION FOR UNRULY OR DISRUPTIVE CONDUCT",
+        "note": "real heading (doc e89adab653453916): the EC 48900.1 parent-attendance notice, not a reason for suspension"
+      },
+      {
+        "text": "Parent Required to Attend Class A teacher may require the parent of a suspended student to attend a portion of a school day in the child's classroom if the suspension is for committing an obscene act, engaging in habitual profanity or vulgarity, disrupting school activities, or defying the authority of school personnel.",
+        "quote": "if the suspension is for committing an obscene act, engaging in habitual profanity or vulgarity, disrupting school activities, or defying the authority of school personnel",
+        "note": "real sentence (doc b45781373de3cc69): EC 48900.1, a parent attends class after a teacher's class suspension"
+      },
+      {
+        "text": "If a parent is demonstrating unsafe behavior or behavior that is disruptive to the peaceful environment of a bus stop, referrals will be issued to them and be a part of their child’s progressive discipline that can lead to suspension from riding the bus.",
+        "note": "real sentence (doc 7afb391794dd25ca): a parent's behavior at a bus stop, suspension from riding the bus"
+      },
+      {
+        "text": "To give suspensions from one (1) to five (5) days to students when other means of correction fail to bring about good conduct or when the action of that student presents a danger to persons or property or threatens to disrupt the educational process.",
+        "note": "real sentence (doc 01766fd3ff7eb469): a general suspension standard, possible until a person reads it"
+      },
+      {
+        "text": "Suspensions will be considered when behavior is disruptive and detrimental to the operation of the school.",
+        "note": "real sentence (doc 2dc7c575f9ab65fa): a general standard, possible until a person reads it"
+      },
+      {
+        "text": "Any student who engages in misconduct disrupts school bus travel, disrespects the school bus driver, or jeopardizes the safety of school bus rides is subject to disciplinary action, including suspension.",
+        "note": "real sentence (doc 4c0318cfe93f1661): bus conduct, suspension may mean the bus; possible until a person reads it"
+      }
+    ]
+  },
+  "consequenceFirstNote": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+  "maybeWhen": [
+    {
+      "phrases": [
+        "serious disruption",
+        "serious disruptions"
+      ],
+      "unless": [
+        "defiance",
+        "defy",
+        "defying"
+      ],
+      "note": "The suspension is for behavior “posing a serious disruption”, which may describe other acts rather than disruption or defiance itself; treat this as a maybe."
+    },
+    {
+      "phrases": [
+        "threatens to disrupt the educational process",
+        "disruptive and detrimental to the operation of the school"
+      ],
+      "unless": [
+        "defiance",
+        "defy",
+        "defying",
+        "defied"
+      ],
+      "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
+    },
+    {
+      "phrases": [
+        "school bus",
+        "bus transportation"
+      ],
+      "unless": [
+        "suspension from school",
+        "suspended from school",
+        "out-of-school suspension",
+        "out of school suspension"
+      ],
+      "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe."
+    }
+  ],
+  "gradeBands": [
+    {
+      "gradeLow": "K",
+      "gradeHigh": "3",
+      "from": "2015-01-01",
+      "until": null
+    },
+    {
+      "gradeLow": "4",
+      "gradeHigh": "5",
+      "from": "2020-07-01",
+      "until": null
+    },
+    {
+      "gradeLow": "6",
+      "gradeHigh": "8",
+      "from": "2020-07-01",
+      "until": "2029-07-01"
+    },
+    {
+      "gradeLow": "9",
+      "gradeHigh": "12",
+      "from": "2024-07-01",
+      "until": "2029-07-01"
+    }
+  ],
+  "ignoreNear": {
+    "terms": [
+      "attend a portion of a school day",
+      "attend a portion of a schoolday",
+      "parent required to attend class"
+    ],
+    "chars": 200
+  }
+}

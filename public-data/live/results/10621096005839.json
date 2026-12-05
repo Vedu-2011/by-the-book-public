@@ -1,0 +1,36 @@
+{
+  "cds": "10621096005839",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "64ef9183a5f7ca23",
+      "cds": null,
+      "districtCds": "10621090000000",
+      "scope": "district",
+      "url": "https://www.clayschool.k12.ca.us//files/user/4/file/_FINAL-2026-2027--Parent-Student-Handbook.docx-(1).pdf",
+      "title": "FINAL 2026 - 2027  Parent-Student Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:59.180Z",
+      "kind": "pdf",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "aeb9a67efb85390e",
+      "cds": null,
+      "districtCds": "10621090000000",
+      "scope": "district",
+      "url": "https://www.clayschool.k12.ca.us//files/user/4/file/2025-2026-Parent-Student-Handbook.docx-(1)1.pdf",
+      "title": "2025-2026 Parent-Student Handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:59.564Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

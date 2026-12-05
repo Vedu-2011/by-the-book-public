@@ -1,0 +1,36 @@
+{
+  "cds": "33670826032155",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3c394818c40d1008",
+      "cds": "33670826032155",
+      "districtCds": "33670820000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1Cg9FMARdAHwgs-4QlokK8SczQVclqpmdZ16yUPwD6Xc/edit",
+      "title": "2024-2025 Winchester ENGLISH Parent Student Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:18:24.613Z",
+      "kind": "gdoc",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6f994b1151245f5c",
+      "cds": "33670826032155",
+      "districtCds": "33670820000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1qB_BIUPcnFATyFNKg6QKPLDqD7I20l6GeEq_1_Lzego/edit",
+      "title": "2023-2024 Winchester SPANISH Parent Student Handbook",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:18:28.154Z",
+      "kind": "gdoc",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

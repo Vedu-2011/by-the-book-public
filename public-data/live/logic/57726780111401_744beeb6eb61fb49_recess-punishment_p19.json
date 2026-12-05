@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "findingId": "57726780111401:744beeb6eb61fb49:recess-punishment:p19",
+  "findingIds": [
+    "57726780111401:744beeb6eb61fb49:recess-punishment:p19"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "744beeb6eb61fb49",
+    "title": "KOR Handbook",
+    "url": "https://korematsu.djusd.net/UserFiles/Servers/Server_1996059/File/26-27%20KOR%20Handbook%20(English).pdf",
+    "fileHash": "6c06d199c30c94842e43ea0ac81823c8ac0ddb0c3f2320b83040fb23e71a2373",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/744beeb6eb61fb49.jsonl"
+  },
+  "page": 19,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "51f682199d04"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "loses recess privileges for the day",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "In-school suspension (student completes assignments in another classroom and loses recess privileges for the day)",
+      "page": 19,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "loses recess privileges for the day",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "passages": [
+      {
+        "page": 6,
+        "start": 0,
+        "end": 732,
+        "why": "grade heading"
+      },
+      {
+        "page": 7,
+        "start": 0,
+        "end": 639,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.00021150000000000002,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "loses recess privileges for the day"
+          ],
+          "force": [
+            "In-school suspension (student completes assignments in another classroom and loses recess privileges for the day)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "3490f8c3d148f5882a0fefaf728d085f1d96d36ed59a28429b6b2b66b26955f3",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons"
+    ],
+    "cases": 12,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "3e6c63b56d649308b2bae22f23f60088325c328b55469ac68008cce5f6558b2d",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:56.862Z"
+}

@@ -1,0 +1,65 @@
+{
+  "cds": "37681146096515",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37681146096515:4904efe73245132a:recess-punishment:p16",
+      "cds": "37681146096515",
+      "docId": "4904efe73245132a",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess ● 2nd offense: Loss of recess; parent/student/administrator conference",
+      "page": 16,
+      "sourceUrl": "https://sos.fuesd.org/wp-content/uploads/2026/08/SOS-Parent-Handbook-26-27.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.408Z",
+      "lastSeen": "2026-11-29T09:00:16.409Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4904efe73245132a:recess-punishment:16:1st offense: Parent must pick up"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "d4d749589af12559",
+      "cds": "37681146096515",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://www.fuesd.org/wp-content/uploads/2020/01/FUESD-Evaluation-Handbook.pdf",
+      "title": "Evaluation Hand Book",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:16:03.005Z",
+      "kind": "pdf",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4904efe73245132a",
+      "cds": "37681146096515",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://sos.fuesd.org/wp-content/uploads/2026/08/SOS-Parent-Handbook-26-27.pdf",
+      "title": "SOS Parent Handbook 2026-2027 - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:23.374Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

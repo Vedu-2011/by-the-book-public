@@ -1,0 +1,27 @@
+{
+  "id": "ca:809d3f37f9cd9d41:recess-punishment:p19:0b344e25df",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "809d3f37f9cd9d41",
+  "sourceUrl": "https://blochmanusd.org/wp-content/uploads/Enrollment/Handbook%2026-27%20and%20Cover.pdf",
+  "page": 19,
+  "quote": "students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”. 2. Classroom Detention – assigned as part of a classroom teacher’s discipline plan. Detentions may be assigned at recess, during lunch, or after school.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "42691126045264:809d3f37f9cd9d41:recess-punishment:p19"
+  ],
+  "cds": [
+    "42691126045264"
+  ],
+  "linkUsed": "https://blochmanusd.org/wp-content/uploads/Enrollment/Handbook%2026-27%20and%20Cover.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

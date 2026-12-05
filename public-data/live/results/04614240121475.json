@@ -1,0 +1,65 @@
+{
+  "cds": "04614240121475",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "04614240121475:f7cd401f8602d2d4:recess-punishment:p22",
+      "cds": "04614240121475",
+      "docId": "f7cd401f8602d2d4",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Child may be asked to observe others displaying appropriate behavior (not to miss more than five minutes of recess or P.E.).",
+      "page": 22,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/38035df9-766a-4b1f-9d99-f28332d065c6/Sherwood%20Positive%20Discipline%20Handbook%202026-2027.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:28.639Z",
+      "lastSeen": "2026-11-29T09:00:28.639Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f7cd401f8602d2d4:recess-punishment:22:Child may be asked to observe ot"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "f7cd401f8602d2d4",
+      "cds": "04614240121475",
+      "districtCds": "04614240000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/38035df9-766a-4b1f-9d99-f28332d065c6/Sherwood%20Positive%20Discipline%20Handbook%202026-2027.pdf",
+      "title": "Positive Discipline Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:29.960Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1a38fd45d9d28b02",
+      "cds": "04614240121475",
+      "districtCds": "04614240000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/827ae62b-e2b0-4aab-8db0-2374c87d3c33/family%20handbook%202026-2027.pdf",
+      "title": "Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:30.199Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

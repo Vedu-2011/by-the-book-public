@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "findingId": "24657556025530:bb9d63128afb4822:recess-punishment:p8",
+  "findingIds": [
+    "24657556025530:bb9d63128afb4822:recess-punishment:p8"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "bb9d63128afb4822",
+    "title": "2026-2027 Charleston Elementary Handbook.doc",
+    "url": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+    "fileHash": "78a2fcd4f2d2e2937fe0f357bc3511b873c0e9bd26553e151f38ae00b1e9c1d0",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/bb9d63128afb4822.jsonl"
+  },
+  "page": 8,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "85d3aeec1c6b"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "Students will be marked tardy for any reason if they are late getting to school.",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "passages": [
+      {
+        "page": 7,
+        "start": 463,
+        "end": 1363,
+        "why": "unless"
+      },
+      {
+        "page": 14,
+        "start": 995,
+        "end": 1895,
+        "why": "in accordance with"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0002971,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Students marked tardy will sit on the bench for a portion of their morning recess."
+          ],
+          "force": [
+            "Students marked tardy will sit on the bench for a portion of their morning recess."
+          ],
+          "reason": [
+            "Students will be marked tardy for any reason if they are late getting to school."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "a1b7b66808718fbd623770048427b1390b9b93641afc8218beae108f9f1f8dc0",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:26.094Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "36675876035174",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f5cae2cbee212ae0",
+      "cds": null,
+      "districtCds": "36675870000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1Nwhw_n3Z1eDfA1ApfOBitx2x964XWD5x/edit",
+      "title": "2026-2027 Parent Student HB with Annual Notice Eng .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:40.126Z",
+      "kind": "gdoc",
+      "pages": 102,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4050cf6a67a1e880",
+      "cds": null,
+      "districtCds": "36675870000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1767905524/uszrz6eowceeehp0cn23/2025-2026_Parent_Student_HB_with_Annual_Notice_Eng_docx.pdf",
+      "title": "2025-2026 Parent Student HB with Annual Notice Eng .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:12:40.559Z",
+      "kind": "pdf",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

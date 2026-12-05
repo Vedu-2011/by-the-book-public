@@ -1,0 +1,50 @@
+{
+  "cds": "01920104000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1d4c6efea04996a1",
+      "cds": "01920104000000",
+      "districtCds": "01920100000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1786467949/farmingtonk12mnus/dulnyv7udykjnm4s6q08/2026-2027NorthTrailElementaryHandbook.pdf",
+      "title": "2026-2027 North Trail Elementary Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:40.679Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "04026996bf17c08d",
+      "cds": "01920104000000",
+      "districtCds": "01920100000000",
+      "scope": "school",
+      "url": "https://ntes.farmington.k12.mn.us/ntes-families/family-handbook",
+      "title": "Family Handbook - North Trail Elementary",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:40.792Z",
+      "kind": "html",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d86368156918594a",
+      "cds": null,
+      "districtCds": "01920100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1749365878/farmingtonk12mnus/eqvfqmb3bm8i1hspubhu/KHandbook2021133.pdf",
+      "title": "KHandbook2021133.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:40:40.534Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

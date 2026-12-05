@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "findingId": "350501500022001:09ab5d35b1fecf45:il-recess:p54",
+  "findingIds": [
+    "350501500022001:09ab5d35b1fecf45:il-recess:p54"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "09ab5d35b1fecf45",
+    "title": "26-27 Handbook",
+    "url": "https://resources.finalsite.net/images/v1786562242/mes150org/gzuceegitnwcibvdphbx/Student-Handbook.pdf",
+    "fileHash": "d6f45ac4c1886abd11c39007a777744d5cb44fcb07d4f4a089fe84393f150313",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/09ab5d35b1fecf45.jsonl"
+  },
+  "page": 54,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "135d4a3e16ad"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "Alternate recess will be put in place for those serving a lunch detention.",
+      "page": 54,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Alternate recess will be put in place for those serving a lunch detention.",
+      "page": 54,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    },
+    {
+      "id": "changedIsDenial",
+      "question": "whether play time in a changed or supervised form still counts as play time"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this happens: the student gets recess only in a changed or supervised form.",
+    "handbookWords": "Alternate recess will be put in place for those serving a lunch detention.",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3.",
+      "This case takes \"yes\" on an open question: whether play time in a changed or supervised form still counts as play time."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_changed"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Alternate recess will be put in place for those serving a lunch detention."
+          ],
+          "force": [
+            "Alternate recess will be put in place for those serving a lunch detention."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "92b378f923f55866887c062690fbde1fa0525dc1012d6b69d47a4c099a9a077f",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "reasons",
+      "changedIsDenial"
+    ],
+    "cases": 12,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "672c21c49d18f3c2f40444c465f8fab3dc98a4c0f08d68111572c432ce4a269d",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-12-01T08:35:34.183Z"
+}

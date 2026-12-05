@@ -1,0 +1,82 @@
+{
+  "citationId": "ca-edc-48010",
+  "code": "edc",
+  "section": "48010",
+  "status": "in_force",
+  "changeDate": "2011-01-01",
+  "handbooks": [
+    {
+      "handbookId": "89a845897acd0373",
+      "familyId": "CA-district:18641880000000:|general-handbook:20handbook 26 20 27",
+      "title": "Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9115a52279df22b0",
+      "familyId": "CA-school:19753090000000:19753090132654,37754160132472+school:49707220000000:49707220139048|general-handbook:calpac appendix calpac appendix",
+      "title": "CalPac-Parent-Student-Handbook-and-Appendix-2026-27-1.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19753090132654",
+        "37754160132472",
+        "49707220139048"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9ba626201c3f5763",
+      "familyId": "CA-district:50712170000000:|general-handbook:26 27parent handbookaugust10update",
+      "title": "DRAFT of 2026-2027 Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        85
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9d4040ae593fb434",
+      "familyId": "CA-district:37681970000000:|annual notification annual notification",
+      "title": "Annual Notification 2026-2027",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        7,
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dc4dfd0fa620cdca",
+      "familyId": "CA-school:30667460000000:30667466030829|rights westminster rights",
+      "title": "Parent Rights Handbook - Westminster School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "30667466030829"
+      ],
+      "pages": [
+        10
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e7d1d73ae6d5e076",
+      "familyId": "CA-district:27662330000000:|annual notification to guardians 26 27 english notificationtoparentsguardiansofyourrightsandresponsibilities",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "findingId": "01611920111815:e63e842cd1e998a9:defiance-suspension:p21",
+  "findingIds": [
+    "01611920111815:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926000905:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926000913:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926000921:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926000947:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926000962:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926000988:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926000996:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001044:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001051:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001093:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001101:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001127:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001135:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001176:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926001192:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926090583:e63e842cd1e998a9:defiance-suspension:p21",
+    "01611926104566:e63e842cd1e998a9:defiance-suspension:p21"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "e63e842cd1e998a9",
+    "title": "2026-27-ANTP English Web",
+    "url": "https://docs.google.com/document/d/1SnDH1gKHX9kgMwoogL_1ZhD310gbdGCl9fHOUH5Oggs/edit",
+    "fileHash": "77e2c8944d213868e16811f1e39c79f5a3f4b15c39bf3d6bf99c788a14b72be3",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/e63e842cd1e998a9.jsonl"
+  },
+  "page": 21,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "58870e7d7735"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "SST, 1-5 day suspension Willful Defiance, Insubordination",
+      "page": 21,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "SST, 1-5 day suspension Willful Defiance, Insubordination",
+      "page": 21,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Willful Defiance, Insubordination",
+      "page": 21,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Suspension or expulsion are not to be used unless other means of correcting the behavior have failed or when a student’s presence poses a danger to others.",
+      "page": 19,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "when other means of correction fail to bring about proper conduct or when the student’s presence causes a continuing danger to persons or property or threatens to disrupt the instructional process.",
+      "page": 17,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "SST, 1-5 day suspension Willful Defiance, Insubordination",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+    ],
+    "passages": [
+      {
+        "page": 21,
+        "start": 2452,
+        "end": 3352,
+        "why": "unless"
+      },
+      {
+        "page": 14,
+        "start": 0,
+        "end": 770,
+        "why": "unless"
+      },
+      {
+        "page": 17,
+        "start": 2517,
+        "end": 3417,
+        "why": "except"
+      },
+      {
+        "page": 18,
+        "start": 117,
+        "end": 1017,
+        "why": "unless"
+      },
+      {
+        "page": 19,
+        "start": 986,
+        "end": 1886,
+        "why": "unless"
+      },
+      {
+        "page": 23,
+        "start": 2272,
+        "end": 3172,
+        "why": "in accordance with"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "Suspension or expulsion are not to be used unless other means of correcting the behavior have failed or when a student’s presence poses a danger to others.",
+        "page": 19
+      },
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "when other means of correction fail to bring about proper conduct or when the student’s presence causes a continuing danger to persons or property or threatens to disrupt the instructional process.",
+        "page": 17
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0009684,
+    "note": "Saved answer reused. 2 fact(s) returned; 2 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "SST, 1-5 day suspension Willful Defiance, Insubordination"
+          ],
+          "force": [
+            "SST, 1-5 day suspension Willful Defiance, Insubordination"
+          ],
+          "reason": [
+            "Willful Defiance, Insubordination"
+          ],
+          "condition": [
+            "Suspension or expulsion are not to be used unless other means of correcting the behavior have failed or when a student’s presence poses a danger to others.",
+            "when other means of correction fail to bring about proper conduct or when the student’s presence causes a continuing danger to persons or property or threatens to disrupt the instructional process."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "ec21bc1d72e63b9b319c735f05ab38b9a16d232220df78bd87687f598bd1628e",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:14.390Z"
+}

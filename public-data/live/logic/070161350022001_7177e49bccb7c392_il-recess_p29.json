@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "findingId": "070161350022001:7177e49bccb7c392:il-recess:p29",
+  "findingIds": [
+    "070161350022001:7177e49bccb7c392:il-recess:p29",
+    "070161350022002:7177e49bccb7c392:il-recess:p29",
+    "070161350022007:7177e49bccb7c392:il-recess:p29",
+    "070161350022008:7177e49bccb7c392:il-recess:p29",
+    "070161350022010:7177e49bccb7c392:il-recess:p29",
+    "070161350022012:7177e49bccb7c392:il-recess:p29",
+    "070161350022013:7177e49bccb7c392:il-recess:p29"
+  ],
+  "ruleId": "il-recess",
+  "cardId": "il-recess",
+  "lawFile": "docs/states/il.md",
+  "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+  "doc": {
+    "id": "7177e49bccb7c392",
+    "title": "2026-27 Student/Parent Handbook Draft",
+    "url": "https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+    "fileHash": "8339da962ae0b04c16cb9e2d53c9dfdb60feca6bced3f9ed46a055be544fabc7",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/il/text/7177e49bccb7c392.jsonl"
+  },
+  "page": 29,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "d449732b738f"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Parent Contact Loss of privileges, including lunch and/or recess (up to 3)",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Parent Contact Loss of privileges, including lunch and/or recess (up to 3)",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Parent Contact Loss of privileges, including lunch and/or recess (up to 3)",
+      "page": 29,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Parent Contact Loss of privileges, including lunch and/or recess (up to 3)",
+    "lawSays": "105 ILCS 5/27-715(e) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action",
+      "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "passages": [
+      {
+        "page": 29,
+        "start": 234,
+        "end": 1134,
+        "why": "unless"
+      },
+      {
+        "page": 30,
+        "start": 0,
+        "end": 798,
+        "why": "unless"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "consequence",
+        "value": "up to 3",
+        "words": "Loss of privileges, including lunch and/or recess (up to 3)",
+        "page": 30
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0005315000000000001,
+    "note": "Saved answer reused. 1 fact(s) returned; 0 kept after the word check, 1 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Parent Contact Loss of privileges, including lunch and/or recess (up to 3)"
+          ],
+          "force": [
+            "Parent Contact Loss of privileges, including lunch and/or recess (up to 3)"
+          ],
+          "reason": [
+            "Parent Contact Loss of privileges, including lunch and/or recess (up to 3)"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "b281990855e3cd26cfc5c213db0d86d767946064b540af166c7385faface1c6d",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "02512e9553ecc243",
+  "defenderPromptHash": "81eadb1f31e044dd",
+  "checkedAt": "2026-11-29T19:28:59.429Z"
+}

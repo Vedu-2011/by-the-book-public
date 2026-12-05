@@ -1,0 +1,22 @@
+{
+  "cds": "29664156089403",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5dd4b8d2fc9eade5",
+      "cds": null,
+      "districtCds": "29664150000000",
+      "scope": "district",
+      "url": "https://www.twinridgeselementary.com/_files/ugd/fab2c6_8c1b13288cdf47f29fc8ea0ae63845ba.pdf",
+      "title": "TRESD handbook",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T03:26:34.744Z",
+      "kind": "pdf",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

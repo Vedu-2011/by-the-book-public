@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-32265",
+  "code": "edc",
+  "section": "32265",
+  "status": "in_force",
+  "changeDate": "2009-01-01",
+  "handbooks": [
+    {
+      "handbookId": "9098abca4e45bbed",
+      "familyId": "CA-school:37683380000000:37683386039655|general-handbook:updated handbook",
+      "title": "Student and Family Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "37683386039655"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    }
+  ]
+}

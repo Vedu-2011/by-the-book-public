@@ -1,0 +1,128 @@
+{
+  "citationId": "ca-veh-21113",
+  "code": "veh",
+  "section": "21113",
+  "status": "in_force",
+  "changeDate": "2017-01-01",
+  "handbooks": [
+    {
+      "handbookId": "79c946c2b3584d28",
+      "familyId": "CA-school:30736500000000:30736503030467|chs edit",
+      "title": "CHS Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "30736503030467"
+      ],
+      "pages": [
+        42
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ddb3648b1090e04b",
+      "familyId": "CA-school:43694190000000:43694196047104|west valley elementary",
+      "title": "Handbook - West Valley Elementary School",
+      "schoolYear": null,
+      "schoolCds": [
+        "43694196047104"
+      ],
+      "pages": [
+        3
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "87307fd7c262db87",
+      "familyId": "CA-school:34752830000000:34752830108860|general-handbook:wchs 27 wchs",
+      "title": "DRAFT WCHS Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752830108860"
+      ],
+      "pages": [
+        54
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "9019fa8e1f1d46dc",
+      "familyId": "CA-school:45752670000000:45752670110221|general-handbook:shasta lake shastalakeschoolstudent",
+      "title": "2026-2027 SHASTA LAKE SCHOOL STUDENT HANDBOOK",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "45752670110221"
+      ],
+      "pages": [
+        12
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "953a429abf711d60",
+      "familyId": "CA-school:34752830000000:34752830108860|general-handbook:wcs 27 wcs",
+      "title": "DRAFT WCS K-8 Family Handbook 26-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752830108860"
+      ],
+      "pages": [
+        50
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a1fcf11bd76e3018",
+      "familyId": "CA-district:19734370000000:|general-handbook",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        91
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e51a860d78c2dde5",
+      "familyId": "CA-district:43693690000000:+school:43693690000000:43693690107748+school:43693690000000:43693696046221+school:43693690000000:43693696046247+school:43693690000000:43693696046270+school:43693690000000:43693696046304+school:43693690000000:43693696089270|general-handbook:sy handbooksy englishdocx1",
+      "title": "Parent Handbook SY 2026-2027 English.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693690107748",
+        "43693696046221",
+        "43693696046247",
+        "43693696046270",
+        "43693696046304",
+        "43693696089270"
+      ],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e63e842cd1e998a9",
+      "familyId": "CA-district:01611920000000:|antp web edit",
+      "title": "2026-27-ANTP English Web",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ede7fa9e26af30da",
+      "familyId": "CA-school:37684520000000:37684520124917,37684523730942|general-handbook:gpa bod approved 26 27gpastudent",
+      "title": "26/27 GPA Handbook BOD approved 5/11/26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520124917",
+        "37684523730942"
+      ],
+      "pages": [
+        34
+      ],
+      "quotes": []
+    }
+  ]
+}

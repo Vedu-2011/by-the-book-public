@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-49428-sub-a",
+  "code": "edc",
+  "section": "49428",
+  "status": "in_force",
+  "changeDate": "2019-01-01",
+  "handbooks": [
+    {
+      "handbookId": "2d4f78dd328d6001",
+      "familyId": "CA-district:33671730000000:+school:33671730000000:33671736032411|general-handbook:25 26 booklet working psusd student sp",
+      "title": "Spanish 25_26 Parent Student Booklet - working.docx - Google Docs",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "33671736032411"
+      ],
+      "pages": [
+        56
+      ],
+      "quotes": []
+    }
+  ]
+}

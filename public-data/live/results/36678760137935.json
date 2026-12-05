@@ -1,0 +1,52 @@
+{
+  "cds": "36678760137935",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "36678760137935:0f4287d0f3ddc533:defiance-suspension:p67",
+      "cds": "36678760137935",
+      "docId": "0f4287d0f3ddc533",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Occasionally, in-school suspension may be used as a form of a respectful, related consequence to behavior that is posing a serious disruption to the educational process.",
+      "page": 67,
+      "sourceUrl": "https://savantprepacademy.com/wp-content/uploads/2026/08/2026-27-Parent_Student-Handbook-08.19.26.docx.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:28.451Z",
+      "lastSeen": "2026-11-29T09:00:28.460Z",
+      "status": "open",
+      "note": "The suspension is for behavior “posing a serious disruption”, which may describe other acts rather than disruption or defiance itself; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0f4287d0f3ddc533:defiance-suspension:67:Occasionally, in-school suspensi",
+        "0f4287d0f3ddc533:defiance-suspension:67:In-school suspension may be used"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "0f4287d0f3ddc533",
+      "cds": "36678760137935",
+      "districtCds": "36678760000000",
+      "scope": "school",
+      "url": "https://savantprepacademy.com/wp-content/uploads/2026/08/2026-27-Parent_Student-Handbook-08.19.26.docx.pdf",
+      "title": "2026-27 Parent_Student Handbook (08.19.26).docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:22.996Z",
+      "kind": "pdf",
+      "pages": 106,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

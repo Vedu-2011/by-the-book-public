@@ -1,0 +1,36 @@
+{
+  "cds": "30664806027791",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9656461a27a9d1d5",
+      "cds": null,
+      "districtCds": "30664800000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1750788613/cypsdk12caus/dqvubjkgfuosiizpoffu/StudentTechnologyHandbook2025.pdf",
+      "title": "StudentTechnologyHandbook2025.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:00.535Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5a9b1f277149f87c",
+      "cds": "30664806027791",
+      "districtCds": "30664800000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784061197/cypsdk12caus/q9r8jz9jf0sxdap4cr6n/2026-27FamilyHandbookKing.pdf",
+      "title": "2026-27FamilyHandbookKing.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:00.651Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

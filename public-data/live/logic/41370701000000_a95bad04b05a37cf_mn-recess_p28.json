@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "findingId": "41370701000000:a95bad04b05a37cf:mn-recess:p28",
+  "findingIds": [
+    "41370701000000:a95bad04b05a37cf:mn-recess:p28"
+  ],
+  "ruleId": "mn-recess",
+  "cardId": "mn-recess",
+  "lawFile": "engine/logic/laws/mn-121a-611.md",
+  "lawHash": "1a5265752e38dbd8149cb112952a005bea7c8790873db9e47f51946bf93e4c2a",
+  "doc": {
+    "id": "a95bad04b05a37cf",
+    "title": "SRMCS_2026-27_Handbook_Highlighted_Comments.docx",
+    "url": "https://docs.google.com/document/d/1zi38fK3OAtEJCncNiQtg6jl0c6zJNO3w/edit",
+    "fileHash": "f3566f15da4c0b15a24314eb7ce66fb74f270e00f9db6ad3037c3d2b132900c5",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/mn/text/a95bad04b05a37cf.jsonl"
+  },
+  "page": 28,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "6619034b5112"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of one or more recess periods",
+      "page": 28,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "All consequences as listed above",
+      "page": 28,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "All consequences as listed above",
+      "page": 28,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of one or more recess periods",
+    "lawSays": "Minnesota Statutes § 121A.611 does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "\"Recess detention\" as used in this chapter means excluding or excessively delaying a student from participating in a scheduled recess period as a consequence for student behavior",
+      "a student causes or is likely to cause serious physical harm to other students or staff",
+      "the student's parent or guardian specifically consents to the use of recess detention",
+      "for students receiving special education services, the student's individualized education program team has determined that withholding recess is appropriate"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "passages": [
+      {
+        "page": 18,
+        "start": 259,
+        "end": 1159,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0002205,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of one or more recess periods"
+          ],
+          "force": [
+            "All consequences as listed above"
+          ],
+          "reason": [
+            "All consequences as listed above"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "86c027c0a76d51ea8ffee9f62da381300861762fe649af9e480ad697b1166e14",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 2
+  },
+  "checkerOutputHash": "13f79bf1f94310b817c9f549a4ff827bdd1c2362124fbc689488b572d7b668e4",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "0fc5bdec48bc8581",
+  "defenderPromptHash": "0a03db7a6c8465cc",
+  "checkedAt": "2026-12-01T08:35:36.472Z"
+}

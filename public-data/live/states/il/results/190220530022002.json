@@ -1,0 +1,36 @@
+{
+  "cds": "190220530022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ed92ebded36c3f26",
+      "cds": null,
+      "districtCds": "19022053002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1uR2dhI7rX05_AB0v-7mZq4s6nUaGU_i8/edit",
+      "title": "FINAL FY26 Student_Parent Handbook 8.8.25-LIVE LINK.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:05.361Z",
+      "kind": "gdoc",
+      "pages": 82,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "15be9529c0291728",
+      "cds": null,
+      "districtCds": "19022053002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1gWOkxWXwdzYStOGVR4QBf6GzXDdu-GMY/edit",
+      "title": "FINAL FY27 Student_Parent Handbook 2026-2027-LIVE LINK.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:06.762Z",
+      "kind": "gdoc",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

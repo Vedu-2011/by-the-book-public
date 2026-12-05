@@ -1,0 +1,187 @@
+{
+  "seed": "baseline-2026-11-28",
+  "ruleId": "recess-punishment",
+  "poolSize": 614,
+  "known": [
+    {
+      "docId": "f9579d1ff4426f13",
+      "title": "Microsoft Word - Parent Handbook 2025-26 Final_Clean",
+      "url": "https://resources.finalsite.net/images/v1761087460/lodiusdnet/lodiusdnet/l6bzbdxvrws19yxotpab/LodiUSDParentHandbook_eng.pdf",
+      "schools": 35,
+      "known": [
+        {
+          "page": 6,
+          "quote": "discipline, which may include: restriction from participation in school activities, including recess and graduation or promotion; detention"
+        }
+      ]
+    },
+    {
+      "docId": "fb5610dc4b8cfb01",
+      "title": "Twin Rivers - Student & Family Handbook",
+      "url": "https://www.trusd.net/StudentsFamilies/Parent-Resources/Student--Family-Handbook/",
+      "schools": 31,
+      "known": [
+        {
+          "page": 45,
+          "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation"
+        },
+        {
+          "page": 97,
+          "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation"
+        }
+      ]
+    },
+    {
+      "docId": "a1fcf11bd76e3018",
+      "title": "26-27 cover english C",
+      "url": "https://resources.finalsite.net/images/v1790356302/comptonk12caus/c1i3gxvs2ytktnxoozma/PARENTSTUDENTHANDBOOK2026-2027.pdf",
+      "schools": 28,
+      "known": [
+        {
+          "page": 62,
+          "quote": "A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess."
+        }
+      ]
+    },
+    {
+      "docId": "cd515e7508a3f66b",
+      "title": "Parent Handbook 2024-25 English",
+      "url": "https://resources.finalsite.net/images/v1746725590/comptonk12caus/hwarbim67lityowzxgan/ParentHandbookEnglish2024-20255-22-2024.pdf",
+      "schools": 28,
+      "known": [
+        {
+          "page": 57,
+          "quote": "Recess Restrictions [EC § 44807.5] A teacher may restrict for disciplinary purposes the time a student under his or her supervision is allowed for recess."
+        }
+      ]
+    },
+    {
+      "docId": "8c69e02bafec65d5",
+      "title": "2025-2026-BUSD-Parent–Student-Handbook-English FINAL",
+      "url": "http://www.berkeleyschools.net/wp-content/uploads/2025/08/2025-2026-BUSD-Parent-Student-Handbook-English-FINAL-August-2025-Revision-3.pdf",
+      "schools": 15,
+      "known": [
+        {
+          "page": 67,
+          "quote": "a maximum of 20 minutes of restriction per day should be adhered to in all uses. 8. Recess restriction for students with exceptional needs must be implemented consistent with the educational goals and accommodations in their IEP, 504 plan, or individualized Positive Behavior Intervention"
+        }
+      ]
+    },
+    {
+      "docId": "3a281f5099871b09",
+      "title": "2026-27 Parent/Guardian Handbook",
+      "url": "https://www.campbellusd.org/docs/parent-handbook/pdf",
+      "schools": 12,
+      "known": [
+        {
+          "page": 31,
+          "quote": "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess providing the student’s physical needs are met."
+        }
+      ]
+    },
+    {
+      "docId": "a95bd79b812d0103",
+      "title": "2026-2027_DistrictHandbook_English.pdf",
+      "url": "https://resources.finalsite.net/images/v1792447225/mpesdorg/vuhwshhgdtpyfh4vu9ej/2026-2027_DistrictHandbook_English.pdf",
+      "schools": 5,
+      "known": [
+        {
+          "page": 40,
+          "quote": "Recess restriction (detention) limits the free time allotted to a student for disciplinary purposes. Students shall not be restricted from eating lunch nor from taking care of personal hygiene needs."
+        }
+      ]
+    },
+    {
+      "docId": "920c7a20cae2b59e",
+      "title": "Washington Union School Handbook-26/27",
+      "url": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+      "schools": 3,
+      "known": [
+        {
+          "page": 16,
+          "quote": "Category II Infractions Cheating Harassment Defiance of authority Inappropriate behavior in the bathroom Aggressive Behavior Truancy Bus Citation #2 Consequences may include: Referral to the office Written behavior infraction Loss of recess Loss of bus privileges"
+        },
+        {
+          "page": 17,
+          "quote": "If a student receives three warnings within five school days, a Behavior Infraction will be issued, the student will meet with the principal and will lose one day of recess."
+        }
+      ]
+    },
+    {
+      "docId": "c1226f5456bcc240",
+      "title": "puesd_parent-student-handbook_middleschool",
+      "url": "https://www.pioneerunion.org/wp-content/uploads/2026/08/puesd_parent-student-handbook_middleschool.pdf",
+      "schools": 3,
+      "known": [
+        {
+          "page": 34,
+          "quote": "Examples of consequences may be: • Time out at recess or in office for reflection"
+        }
+      ]
+    },
+    {
+      "docId": "e945ce48fcd109f0",
+      "title": "puesd_parent-student-handbook_elementary",
+      "url": "https://www.pioneerunion.org/wp-content/uploads/2026/07/puesd_parent-student-handbook_elementary.pdf",
+      "schools": 3,
+      "known": [
+        {
+          "page": 26,
+          "quote": "Examples of consequences may be: • Time out at recess or in office for reflection • Think Sheets to write out choices and its impact on others"
+        }
+      ]
+    }
+  ],
+  "clean": [
+    {
+      "docId": "fa7d687e1f50db45",
+      "title": "2025-2026 Parent Handbook (English)",
+      "url": "https://isana.org/wp-content/uploads/2025/07/ISANA-_-Parent_Guardian-Handbook-2025-26_English_FINAL.pdf"
+    },
+    {
+      "docId": "d19eb6c84334bc77",
+      "title": "Parent-StudentHandbook2026-2027.pdf",
+      "url": "https://resources.finalsite.net/images/v1785363669/orangeusdorg/mncueyllipd9v78spwal/Parent-StudentHandbook2026-2027.pdf"
+    },
+    {
+      "docId": "eb2ff0706d98a21d",
+      "title": "CRLA Yorba Linda Family Handbook 25-26",
+      "url": "https://crlayorbalinda.org/s/CRLA-Yorba-Linda-Family-Handbook-25-26.pdf"
+    },
+    {
+      "docId": "882bc3ad1c319f8c",
+      "title": "2026-2027 NHE Student and Family Handbook",
+      "url": "https://docs.google.com/document/d/1JwiFNq6oj7b7gmVy0bh7J-41dVjGyPbJQd-f9Dj2zrI/edit"
+    },
+    {
+      "docId": "0876a57029f381a3",
+      "title": "Tenaya-Elementary-School-Parent-Student-Handbook-26-27-1.pdf",
+      "url": "https://www.bofg.org/wp-content/uploads/Tenaya-Elementary-School-Parent-Student-Handbook-26-27-1.pdf"
+    },
+    {
+      "docId": "ae7dbe1fd1dfcfbb",
+      "title": "Chaparral Handbook Elementary Traditional Version (Elementary)",
+      "url": "https://docs.google.com/document/d/1VzIUJT1i9u_aack89l6q16_vebvL-KKcj_t6nWbVdI8/edit"
+    },
+    {
+      "docId": "2efb9b1055aef968",
+      "title": "Centinela TK-8 Parent Student Handbook 2026-2027",
+      "url": "https://docs.google.com/document/d/19f7aqQ1E4bADPoToYaS6SNz8OgwlKmB3OPB1cRyzi2o/edit"
+    },
+    {
+      "docId": "3ca5eb5c6f7a1ab7",
+      "title": "OUSD Parent Handbook 2026-27 English FINAL",
+      "url": "https://resources.finalsite.net/images/v1790982036/orangeusdorg/rsuj1mvaknkilmd16rvf/OUSDParentHandbook2026-27EnglishFINAL.pdf"
+    },
+    {
+      "docId": "217007b7fe1337e3",
+      "title": "West Park Student Handbook- English {2026-2027}.docx",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3278bafa-f858-4677-9df6-0cc3345bb93c/WPE-Handbook-English-2026-2027.pdf"
+    },
+    {
+      "docId": "b819a18b49e0ecea",
+      "title": "2026-2027 OGSD Behavior Matrix",
+      "url": "https://resources.finalsite.net/images/v1786141685/ogsdnet/p0nyprkz8abi3z9hpgzt/2026-2027OGSDBehaviorMatrix.pdf"
+    }
+  ]
+}

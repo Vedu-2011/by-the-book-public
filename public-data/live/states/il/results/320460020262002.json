@@ -1,0 +1,50 @@
+{
+  "cds": "320460020262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cbad6313a4a4e402",
+      "cds": null,
+      "districtCds": "32046002026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1wpXKWrINC9ARW8iH_fXO5pPU2Rfg798J/edit",
+      "title": "26-27 K-8 Handbook.doc",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:51:12.125Z",
+      "kind": "gdoc",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b62732241562a695",
+      "cds": null,
+      "districtCds": "32046002026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/16okysAM_33fLlDMXRQA0Qg7cfnVoDnlD/edit",
+      "title": "20 25-26 K-8 Handbook FULLSIZE.doc",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:17.210Z",
+      "kind": "gdoc",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "11c724921bf878c1",
+      "cds": null,
+      "districtCds": "32046002026",
+      "scope": "district",
+      "url": "https://www.hcusd2.org/vimages/shared/vnews/stories/606c79fa5450e/20%2025-26%20K-8%20Handbook%20FULLSIZE.pdf",
+      "title": "K - 8 Student Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:51:19.872Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

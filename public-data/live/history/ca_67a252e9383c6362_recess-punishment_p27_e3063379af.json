@@ -1,0 +1,40 @@
+{
+  "id": "ca:67a252e9383c6362:recess-punishment:p27:e3063379af",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "67a252e9383c6362",
+  "sourceUrl": "https://resources.finalsite.net/images/v1785793155/efcpsorg/qsrnhbbkw9uy5ydktkdp/FamilyHandbookASCEND2025-26.pdf",
+  "page": 27,
+  "quote": "loss of recess privileges for 1-2 weeks (depending on severity of incident), sexual harassment learning module to be completed during recess hours",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "01612596118608:67a252e9383c6362:recess-punishment:p27"
+  ],
+  "cds": [
+    "01612596118608"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1785793155/efcpsorg/qsrnhbbkw9uy5ydktkdp/FamilyHandbookASCEND2025-26.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-08-08",
+      "timestamp": "20260808190721",
+      "archiveUrl": "https://web.archive.org/web/20260808190721/https://resources.finalsite.net/images/v1785793155/efcpsorg/qsrnhbbkw9uy5ydktkdp/FamilyHandbookASCEND2025-26.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-08-08",
+  "lastSeen": "2026-08-08",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

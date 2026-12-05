@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039648",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9c5c45add5e4749d",
+      "cds": "37683386039648",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1BG61OPY_qRv4ZNd5xh_Psd5T6rt4NIGj/edit",
+      "title": "2025-26 Student Family Handbook.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:44.174Z",
+      "kind": "gdoc",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

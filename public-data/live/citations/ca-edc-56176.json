@@ -1,0 +1,33 @@
+{
+  "citationId": "ca-edc-56176",
+  "code": "edc",
+  "section": "56176",
+  "status": "in_force",
+  "changeDate": "2005-10-07",
+  "handbooks": [
+    {
+      "handbookId": "4c38f5b2c1127858",
+      "familyId": "CA-school:42692290000000:42692290116921|general-handbook:microsoft word august sbcselpa august sbcselpa",
+      "title": "Microsoft Word - August 2023 SBCSELPA Parent Handbook.doc",
+      "schoolYear": "2019-20",
+      "schoolCds": [
+        "42692290116921"
+      ],
+      "pages": [
+        52
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8f86ce5dc6322696",
+      "familyId": "CA-district:43696330000000:|new orchard annual notices orchard handbook annual notices",
+      "title": "New 2025-2026 Orchard Handbook & Annual Notices",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    }
+  ]
+}

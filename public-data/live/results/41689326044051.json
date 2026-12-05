@@ -1,0 +1,36 @@
+{
+  "cds": "41689326044051",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9ac1c06db1bb7ac4",
+      "cds": null,
+      "districtCds": "41689320000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787760255/pacificasdorg/w7sriqvwpzumyzm3todd/26-27IBLStudentHandbook_1.pdf",
+      "title": "IBL Student Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:33.874Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e1aaf0d0043d446f",
+      "cds": null,
+      "districtCds": "41689320000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787760311/pacificasdorg/a7audhyg6zog7xfzmcax/26-27VallemarStudentHandbook_1.pdf",
+      "title": "26-27VallemarStudentHandbook_1.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:33.908Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

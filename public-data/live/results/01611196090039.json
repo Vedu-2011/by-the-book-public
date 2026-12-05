@@ -1,0 +1,57 @@
+{
+  "cds": "01611196090039",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "01611196090039:585d89b6de17b3cc:recess-punishment:p18",
+      "cds": "01611196090039",
+      "docId": "585d89b6de17b3cc",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "After receiving a 5th notice, students are to report to the supervised structured recess during their recesses for the remainder of the week.",
+      "page": 18,
+      "sourceUrl": "https://docs.google.com/document/d/1d0r0v_QuCdd51FviOihkOtSEmSHBkbveE-vjH90JLfA/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:58.966Z",
+      "lastSeen": "2026-11-29T08:59:58.970Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "If a student receives 4 notices, students are warned that the next notice will result in Structured Recess and families will be",
+          "level": "possible"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "585d89b6de17b3cc:recess-punishment:18:If a student receives 4 notices,",
+        "585d89b6de17b3cc:recess-punishment:18:After receiving a 5th notice, st"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "585d89b6de17b3cc",
+      "cds": "01611196090039",
+      "districtCds": "01611190000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1d0r0v_QuCdd51FviOihkOtSEmSHBkbveE-vjH90JLfA/edit",
+      "title": "Franklin Falcon Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:01.366Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

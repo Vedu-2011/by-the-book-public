@@ -1,0 +1,22 @@
+{
+  "cds": "74-I018:110",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "63bc12fc1aec0dc5",
+      "cds": null,
+      "districtCds": "74-I018",
+      "scope": "district",
+      "url": "https://www.caneyvalleyschool.org/vimages/shared/vnews/stories/4d3654319924f/CV%20Student%20Handbook%20District%20Policies%20pdf.pdf",
+      "title": "CV District Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:04:46.946Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

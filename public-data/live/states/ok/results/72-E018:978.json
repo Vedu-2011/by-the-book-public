@@ -1,0 +1,36 @@
+{
+  "cds": "72-E018:978",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4c2df2066c47a223",
+      "cds": null,
+      "districtCds": "72-E018",
+      "scope": "district",
+      "url": "https://cdn.prod.website-files.com/5bb9339024337ca51e2eb44f/6a58e7e1c24094bb977e7283_26-27%20THA%20Scholar%20and%20Family%20Handbook.pdf",
+      "title": "26-27 Scholar and Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:06:04.016Z",
+      "kind": "pdf",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c7629ba11c2e9faa",
+      "cds": null,
+      "districtCds": "72-E018",
+      "scope": "district",
+      "url": "https://cdn.prod.website-files.com/5bb9339024337ca51e2eb44f/6a58e83372e1825ca4656cfc_26-27%20THA%20Scholar%20and%20Family%20Handbook%20SPANISH.pdf",
+      "title": "26-27 Scholar and Family Handbook SPANISH",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:06:04.094Z",
+      "kind": "pdf",
+      "pages": 87,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

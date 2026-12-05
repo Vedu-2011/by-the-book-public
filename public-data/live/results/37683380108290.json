@@ -1,0 +1,36 @@
+{
+  "cds": "37683380108290",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "15a6faea0fdf3038",
+      "cds": "37683380108290",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.ibarra.sandiegounified.org/UserFiles/Servers/Server_27865285/File/Parents/Student%20and%20Parent%20Handbook%202019-2020/Student%20%20HANDBOOK%20ENGLISH%2019-20.pdf",
+      "title": "PEOPLE YOU SHOULD KNOW",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:24:50.776Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "668dfe311c28b4ac",
+      "cds": "37683380108290",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://www.ibarra.sandiegounified.org/UserFiles/Servers/Server_27865285/File/Parents/Student%20and%20Parent%20Handbook%202019-2020/StudentHANDBOOK%20SPANISH%2019-20%20PDF.pdf",
+      "title": "PEOPLE YOU SHOULD KNOW",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:24:50.938Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

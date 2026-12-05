@@ -1,0 +1,22 @@
+{
+  "cds": "19101996116883",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8af0958a602b6909",
+      "cds": "19101996116883",
+      "districtCds": "19101990000000",
+      "scope": "school",
+      "url": "https://www.odysseycharterschool.org/s/2026-2027-OCS-PS-Hanbook-GB_Approved-62326-1.pdf",
+      "title": "2026-2027 Odyssey Charter Schools Parent Student Handbook (MAM edits) CLEAN (4931-0887-2886.v3).docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:17.227Z",
+      "kind": "pdf",
+      "pages": 211,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

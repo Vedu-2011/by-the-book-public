@@ -1,0 +1,50 @@
+{
+  "cds": "190220070022002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d836e8c73f5d3a85",
+      "cds": null,
+      "districtCds": "19022007002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1781715873/wd7org/xjwgikqim8dd5ntcmqfd/WD726-27ParentStudentHandbook61626.pdf",
+      "title": "WD726-27ParentStudentHandbook61626.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:38.741Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5ac8c2a999efb2b3",
+      "cds": null,
+      "districtCds": "19022007002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786635943/wd7org/mmn966upu9ifsaw6qqxz/WDSD72026-27SpanishParentStudentHandbookENTIREBOOK-PROOF3.pdf",
+      "title": "WDSD72026-27SpanishParentStudentHandbookENTIREBOOK-PROOF3.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:39.051Z",
+      "kind": "pdf",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "71ac0b0ab26b376b",
+      "cds": null,
+      "districtCds": "19022007002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/10OCfDmug3vAj9hENX1OzCGaFg5pf0l2wfZ5OyyYXS1A/edit",
+      "title": "ECEC Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:39.391Z",
+      "kind": "gdoc",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

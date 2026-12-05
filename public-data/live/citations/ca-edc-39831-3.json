@@ -1,0 +1,122 @@
+{
+  "citationId": "ca-edc-39831-3",
+  "code": "edc",
+  "section": "39831.3",
+  "status": "in_force",
+  "changeDate": "2017-01-01",
+  "handbooks": [
+    {
+      "handbookId": "9c280950860ab3c8",
+      "familyId": "CA-district:33316250000000:|general-handbook:csd riverside",
+      "title": "Student and Parent Handbook - CSD Riverside",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "be3da3604bd3b986",
+      "familyId": "CA-district:01316170000000:|official california deaf edit",
+      "title": "Official California School For The Deaf Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        53
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "22c9972b5cc5238b",
+      "familyId": "CA-district:54722560000000:+school:54722560000000:54722566116909|general-handbook:eng vusd districtdirectory 251120",
+      "title": "ENG_2026-27_VUSD-DistrictDirectory.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "54722566116909"
+      ],
+      "pages": [
+        80
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "931c31634f9b0c73",
+      "familyId": "CA-district:54722560000000:+school:54722560000000:54722566116909|general-handbook:draft 25 26 vusd districtdirectory",
+      "title": "FINAL DRAFT_25-26_VUSD-DistrictDirectory.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "54722566116909"
+      ],
+      "pages": [
+        79
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c82d2c5fb3e50b2c",
+      "familyId": "CA-school:50755640000000:50755640107979|general-handbook:notification finalparent",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "50755640107979"
+      ],
+      "pages": [
+        3,
+        36
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "22b74cef4fca2c79",
+      "familyId": "CA-district:54755310000000:|general-handbook:dinuba unified dusdparent handbook26 27english",
+      "title": "Dinuba Unified School District",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "45e5d34773fc043f",
+      "familyId": "CA-district:50755640000000:+school:50755640000000:50755640107979+school:50755640000000:50755646052880+school:50755640000000:50755646052898|general-handbook:notification english",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50755640107979",
+        "50755646052880",
+        "50755646052898"
+      ],
+      "pages": [
+        3,
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "4832da9a3403567d",
+      "familyId": "CA-school:19644690000000:19644690128736|opens in new tab 27 ofl bp hbk final compressed",
+      "title": "English Handbook (PDF) (opens in a new tab)",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19644690128736"
+      ],
+      "pages": [
+        95
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7cf72caeefec6aa1",
+      "familyId": "CA-district:37683610000000:|general-handbook:handbook website version 20parent 20handbook",
+      "title": "Parent Handbook_Website Version",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        64
+      ],
+      "quotes": []
+    }
+  ]
+}

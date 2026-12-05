@@ -1,0 +1,22 @@
+{
+  "cds": "72-G001:972",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ab209344f6b49acb",
+      "cds": null,
+      "districtCds": "72-G001",
+      "scope": "district",
+      "url": "https://dbcstulsa.org/wp-content/uploads/2026/08/sy2627-dbcs-parent-student-handbook.pdf",
+      "title": "DEBORAH BROWN COMMUNITY SCHOOL",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:53.081Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

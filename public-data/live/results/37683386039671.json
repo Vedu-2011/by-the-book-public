@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039671",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d2825cbc9057ada6",
+      "cds": "37683386039671",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1b5iJ1fYAOEyZds29vAHfibm60fKafm3uw1y7jY8qvIM/edit",
+      "title": "Grant TK-8 2026-2027 School Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:45.687Z",
+      "kind": "gdoc",
+      "pages": 59,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "37683870129049",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5a2ce5e15e5fe6bc",
+      "cds": null,
+      "districtCds": "37683870000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790803764/sbsdk12caus/kmgehc8rf2n2cmdyap4j/2026-2027MultilingualFamilyHandbook-English_2.pdf",
+      "title": "2026-2027 Multilingual Family Handbook - English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:24.060Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "88033a8aa822aa1c",
+      "cds": null,
+      "districtCds": "37683870000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790803774/sbsdk12caus/z900fuh4hvbabxoaadkg/2026-2027MultilingualFamilyHandbook-Spanish_2.pdf",
+      "title": "2026-2027 Multilingual Family Handbook - Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:24.193Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

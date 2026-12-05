@@ -1,0 +1,22 @@
+{
+  "cds": "30664646111835",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0849bbd06dd2a7c0",
+      "cds": "30664646111835",
+      "districtCds": "30664640000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/11rW9cDHHk43xS16zsdvD98FBT3kaRiSQhl3_hVyxYOM/edit",
+      "title": "2026 - 2027 WC Parent/Student Handbook revised 09.11.26",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:43.736Z",
+      "kind": "gdoc",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

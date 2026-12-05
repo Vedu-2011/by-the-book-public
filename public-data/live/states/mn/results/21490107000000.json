@@ -1,0 +1,22 @@
+{
+  "cds": "21490107000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e87ce9637fe5224a",
+      "cds": null,
+      "districtCds": "21490100000000",
+      "scope": "district",
+      "url": "https://www.minnewaska.k12.mn.us/wp-content/uploads/2026/08/26_27_ecfe_handook_final.pdf",
+      "title": "ECFE Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:24.901Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

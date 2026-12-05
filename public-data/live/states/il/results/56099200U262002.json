@@ -1,0 +1,22 @@
+{
+  "cds": "56099200U262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cd719c797a24181a",
+      "cds": null,
+      "districtCds": "56099200U26",
+      "scope": "district",
+      "url": "https://content.schoolinsites.com/api/documents/1cfea53794264872a0c96d3b4f9ca2a8.pdf",
+      "title": "26/27 BES Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:48:48.328Z",
+      "kind": "pdf",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

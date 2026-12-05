@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-48900-sub-al",
+  "code": "edc",
+  "section": "48900",
+  "status": "in_force",
+  "changeDate": "2025-01-01",
+  "handbooks": [
+    {
+      "handbookId": "fb31b7e3aa3276fc",
+      "familyId": "CA-district:19646830000000:|legal notification year edit",
+      "title": "Legal Notification 2026-27 School Year.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        72
+      ],
+      "quotes": []
+    }
+  ]
+}

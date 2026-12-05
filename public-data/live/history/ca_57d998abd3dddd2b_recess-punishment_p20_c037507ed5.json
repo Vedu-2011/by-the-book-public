@@ -1,0 +1,40 @@
+{
+  "id": "ca:57d998abd3dddd2b:recess-punishment:p20:c037507ed5",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "57d998abd3dddd2b",
+  "sourceUrl": "https://resources.finalsite.net/images/v1761260701/efcpsorg/aeobekb7zkoomekidead/25-26LAZEARFAMILYHANDBOOKEnglish.pdf",
+  "page": 20,
+  "quote": "Level 1: Office referral, one or multiple lunch/recess detentions, parent phone call or meeting",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "01100176002000:57d998abd3dddd2b:recess-punishment:p20"
+  ],
+  "cds": [
+    "01100176002000"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1761260701/efcpsorg/aeobekb7zkoomekidead/25-26LAZEARFAMILYHANDBOOKEnglish.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-03-17",
+      "timestamp": "20260317155856",
+      "archiveUrl": "https://web.archive.org/web/20260317155856/https://resources.finalsite.net/images/v1761260701/efcpsorg/aeobekb7zkoomekidead/25-26LAZEARFAMILYHANDBOOKEnglish.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-03-17",
+  "lastSeen": "2026-03-17",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

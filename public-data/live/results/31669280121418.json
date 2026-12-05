@@ -1,0 +1,50 @@
+{
+  "cds": "31669280121418",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d047f4c341b785af",
+      "cds": "31669280121418",
+      "districtCds": "31669280000000",
+      "scope": "school",
+      "url": "https://vahara-04-public.s3.amazonaws.com/media/45806/OnlineFamilyScholarHandbook22-2320220725.pdf",
+      "title": "Family/Scholar Handbook for JAA Online Families",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:14.304Z",
+      "kind": "pdf",
+      "pages": 70,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "01eb76f0b715c0cf",
+      "cds": "31669280121418",
+      "districtCds": "31669280000000",
+      "scope": "school",
+      "url": "https://vahara-04-public.s3.us-west-2.amazonaws.com/media/105845/Family-Scholar-Handbook-20251211.pdf",
+      "title": "Family-Scholar-Handbook-20251211.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:15.096Z",
+      "kind": "pdf",
+      "pages": 90,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b8b2deec68260255",
+      "cds": "31669280121418",
+      "districtCds": "31669280000000",
+      "scope": "school",
+      "url": "https://vahara-04-public.s3.us-west-2.amazonaws.com/media/121002/Family-Scholar-Handbook-20261001.pdf",
+      "title": "Family / Scholar Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:15.210Z",
+      "kind": "pdf",
+      "pages": 110,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

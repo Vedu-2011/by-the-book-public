@@ -1,0 +1,22 @@
+{
+  "cds": "17101730128231",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "935c70564c7d02a1",
+      "cds": null,
+      "districtCds": "17101730000000",
+      "scope": "district",
+      "url": "https://www.lakecoe.org/schools/ccs/student-handbook",
+      "title": "Student Handbook - Lake County Office Of Education",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:42.503Z",
+      "kind": "html",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

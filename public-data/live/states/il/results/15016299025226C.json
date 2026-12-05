@@ -1,0 +1,36 @@
+{
+  "cds": "15016299025226C",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "54252b8c805ad66b",
+      "cds": "15016299025226C",
+      "districtCds": "15016299025",
+      "scope": "school",
+      "url": "https://www.pcachicago.org/wp-content/uploads/2026/10/Y27-Student-Code-of-Conduct-revised-6.27.25-.pdf",
+      "title": "Y27 Student Code of Conduct (revised 6.27.25)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:28.493Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "42b2744afe94d257",
+      "cds": "15016299025226C",
+      "districtCds": "15016299025",
+      "scope": "school",
+      "url": "https://www.pcachicago.org/wp-content/uploads/2026/10/Y27-Polaris-Family-Handbook.pdf",
+      "title": "Y27 Polaris Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:29.588Z",
+      "kind": "pdf",
+      "pages": 53,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

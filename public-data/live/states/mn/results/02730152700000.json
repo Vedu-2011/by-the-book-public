@@ -1,0 +1,50 @@
+{
+  "cds": "02730152700000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ff95e09f1306479b",
+      "cds": null,
+      "districtCds": "02730100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786036857/edinaschoolsorg/vy3xjmzkwvxs7vp5vq0j/MiddleSchoolStudentandFamilyHandbook.pdf",
+      "title": "Edina Public Schools Middle Schools Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:26.716Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a6dad19a3002aa78",
+      "cds": null,
+      "districtCds": "02730100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786036856/edinaschoolsorg/kklvbgahiglwt9uubfnj/EdinaVirtualPathwayStudentandFamilyHandbook.pdf",
+      "title": "Edina Virtual Pathway Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:25.063Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "36bf02daeca5ed21",
+      "cds": null,
+      "districtCds": "02730100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786036856/edinaschoolsorg/zbdpekaxkvpdqkhm5wva/ElementaryStudentandFamilyHandbook.pdf",
+      "title": "Edina Public Schools Elementary Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:38:26.031Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

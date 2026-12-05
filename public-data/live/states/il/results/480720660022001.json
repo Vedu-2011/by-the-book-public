@@ -1,0 +1,51 @@
+{
+  "cds": "480720660022001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "480720660022001:651aaa328bdc497c:il-recess:p59",
+      "cds": "480720660022001",
+      "docId": "651aaa328bdc497c",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "Minor Behavior Report, Conference with student about unacceptable behavior, Warning, Behavior/Classroom Management Plan, Contract, Teacher Detention (recess, PE, or after school)",
+      "page": 59,
+      "sourceUrl": "https://www.bgs66.org/uploads/2/6/6/8/26686290/26-27_student_handbook_for_planner.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.921Z",
+      "lastSeen": "2026-11-29T09:00:35.921Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "651aaa328bdc497c:il-recess:59:Minor Behavior Report, Conferenc"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "651aaa328bdc497c",
+      "cds": "480720660022001",
+      "districtCds": "48072066002",
+      "scope": "school",
+      "url": "https://www.bgs66.org/uploads/2/6/6/8/26686290/26-27_student_handbook_for_planner.pdf",
+      "title": "DISCIPLINE:",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:48:52.316Z",
+      "kind": "pdf",
+      "pages": 63,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

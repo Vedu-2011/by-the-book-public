@@ -1,0 +1,22 @@
+{
+  "cds": "30666216107767",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1ad1623bfa26949f",
+      "cds": "30666216107767",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1Nro_fuvmNzQsO6D00r2pk79_RkB1E9XzSu0g7LU_clU/edit",
+      "title": "2026-2027 Student/Parent Handbook FINAL",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:42.855Z",
+      "kind": "gdoc",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

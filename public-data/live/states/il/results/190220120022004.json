@@ -1,0 +1,36 @@
+{
+  "cds": "190220120022004",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a0b9edbf3dee123e",
+      "cds": null,
+      "districtCds": "19022012002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787674282/sd12k12ilus/fs4dwrno7vsuqxpt3vwj/2026-27RoselleD12StudentHandbook1.pdf",
+      "title": "2026-27 Roselle D12 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:52.854Z",
+      "kind": "pdf",
+      "pages": 55,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e5454ec440c8b8ca",
+      "cds": "190220120022004",
+      "districtCds": "19022012002",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1755772566/sd12k12ilus/ggkzk3wtosmvqxqjqycm/parent-studenthandbook.pdf",
+      "title": "Dear Parents and Students,",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T22:52:53.302Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

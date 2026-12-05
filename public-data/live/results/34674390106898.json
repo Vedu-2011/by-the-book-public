@@ -1,0 +1,51 @@
+{
+  "cds": "34674390106898",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "34674390106898:156ba6e0c4ab1753:recess-punishment:p27",
+      "cds": "34674390106898",
+      "docId": "156ba6e0c4ab1753",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "4. Loss of Recess or Other Preferred Activity Time-out during recess or another preferred activity is another possible consequence for students who require additional",
+      "page": 27,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/739a7753-11ea-42e0-9d49-1c9231d73f9b/26.27%20Handbook%20ENGv2.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T08:59:57.527Z",
+      "lastSeen": "2026-11-29T08:59:57.529Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "156ba6e0c4ab1753:recess-punishment:27:4. Loss of Recess or Other Prefe"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "156ba6e0c4ab1753",
+      "cds": "34674390106898",
+      "districtCds": "34674390000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/739a7753-11ea-42e0-9d49-1c9231d73f9b/26.27%20Handbook%20ENGv2.pdf",
+      "title": "2026-27 student and parent handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,52 @@
+{
+  "cds": "10767781030774",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "10767781030774:f086b6d4bdb43bc5:defiance-suspension:p27",
+      "cds": "10767781030774",
+      "docId": "f086b6d4bdb43bc5",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "2nd Step- 1-5 Days Home Suspension, Possible Recommendation for Alternative Placement Defiance/Disrespectful",
+      "page": 27,
+      "sourceUrl": "https://www.agapeschools.org/uploads/6/7/6/4/67646387/w.e.b._dubois_student_handbook_2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:08.513Z",
+      "lastSeen": "2026-11-29T09:00:08.513Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f086b6d4bdb43bc5:defiance-suspension:27:2nd Step- 1-5 Days Home Suspensi"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "f086b6d4bdb43bc5",
+      "cds": "10767781030774",
+      "districtCds": "10767780000000",
+      "scope": "school",
+      "url": "https://www.agapeschools.org/uploads/6/7/6/4/67646387/w.e.b._dubois_student_handbook_2026-2027.pdf",
+      "title": "W.E.B DuBois",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:42.854Z",
+      "kind": "pdf",
+      "pages": 95,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

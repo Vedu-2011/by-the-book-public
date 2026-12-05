@@ -1,0 +1,36 @@
+{
+  "cds": "06220102900000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "81cde384e6e11d5c",
+      "cds": null,
+      "districtCds": "06220100000000",
+      "scope": "district",
+      "url": "https://www.isd622.org/about/handbook",
+      "title": "Student and Family Handbook - North St. Paul-Maplewood-Oakdale School District 622",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:39:08.163Z",
+      "kind": "html",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "56d149566e056586",
+      "cds": null,
+      "districtCds": "06220100000000",
+      "scope": "district",
+      "url": "https://www.isd622.org/about/policies/policy/~board/policies/post/209",
+      "title": "209-Board Code of Conduct and Service | policy",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:39:08.346Z",
+      "kind": "html",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

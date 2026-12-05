@@ -1,0 +1,29 @@
+{
+  "id": "ca:920c7a20cae2b59e:recess-punishment:p17:ff2f4c0a1a",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "920c7a20cae2b59e",
+  "sourceUrl": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+  "page": 17,
+  "quote": "If a student receives three warnings within five school days, a Behavior Infraction will be issued, the student will meet with the principal and will lose one day of recess.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "27662336026710:920c7a20cae2b59e:recess-punishment:p17",
+    "27662336092688:920c7a20cae2b59e:recess-punishment:p17"
+  ],
+  "cds": [
+    "27662336026710",
+    "27662336092688"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

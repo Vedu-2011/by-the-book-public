@@ -1,0 +1,179 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "docs/law-audit/official/il-105-5-27-715.md",
+    "url": "https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-715.htm",
+    "read": "2026-11-29",
+    "lawHash": "71026d111f5d5c4619ab3c0bb54a97aaa6ac76898dfdda82ad5f84d30cb86584",
+    "model": "claude-haiku-5-5",
+    "instructions": "A",
+    "promptHash": "934b7c8b0ed6f34a",
+    "rounds": 2
+  },
+  "newWords": [],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "il-27-715",
+    "cardId": "draft",
+    "title": "Play time may not be withheld as discipline in elementary school",
+    "state": "IL",
+    "lawFile": "docs/law-audit/official/il-105-5-27-715.md",
+    "lawCite": "105 ILCS 5/27-715",
+    "topic": "withholding play time (recess) as a disciplinary or punitive action",
+    "covered": {
+      "grades": [
+        0,
+        5
+      ],
+      "years": [
+        2025,
+        2099
+      ],
+      "words": [
+        "All public schools shall provide daily time for supervised, unstructured, child-directed play for all students in kindergarten through grade 5.",
+        "(Source: P.A. 104-391, eff. 8-15-25.)"
+      ],
+      "unknownYears": [
+        2025,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "e",
+        "action": "recess_lost",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "safety",
+            "when": [
+              {
+                "behavior": [
+                  "safety_threat"
+                ]
+              }
+            ],
+            "words": "except when a student's participation in play time poses an immediate threat to the safety of the student or others"
+          }
+        ],
+        "words": "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action"
+      }
+    ],
+    "meanings": [
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action"
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "All public schools shall prohibit the withholding of play time as a disciplinary or punitive action"
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "Play time must allow unstructured play, and may include organized games, but shall not include the use of computers, tablets, phones, or videos.",
+        "why": "Describes what play time must contain; it is not a consequence imposed on a pupil for behavior."
+      },
+      {
+        "words": "Time spent dressing or undressing for outdoor play time shall not count towards the daily time for play.",
+        "why": "A counting rule about required time, not a ban on a consequence for a pupil."
+      },
+      {
+        "words": "Play time shall not count as a course of physical education that fulfills the requirements of Section 27-710 of this Code, nor shall time spent in a course of physical education count towards the daily time for play.",
+        "why": "A counting rule about physical education credit, not a ban on a consequence for a pupil."
+      },
+      {
+        "words": "For any school day 5 clock hours or longer in length, the total time allotted for play for students in kindergarten through grade 5 must be at least 30 minutes.",
+        "why": "A minimum-time duty on schools; it does not ban a consequence imposed on a pupil."
+      },
+      {
+        "words": "For students with disabilities, play time shall comply with a student's applicable individualized education program (IEP) or federal Section 504 plan.",
+        "why": "A duty on how schools schedule play time for disabled pupils, not a ban or exception on a consequence; the IEP fact is not needed for the encoded ban."
+      },
+      {
+        "words": "School officials shall make all reasonable efforts to resolve such threats and minimize the use of exclusion from play to the greatest extent practicable and in accordance with subsection (d).",
+        "why": "A duty to make efforts; 'reasonable efforts' and 'practicable' cannot be checked in a handbook or as a pupil fact."
+      },
+      {
+        "words": "Play time shall be considered clock hours for the purposes of Section 10-19.05.",
+        "why": "A counting or definitional rule about how play time is measured in clock hours; it does not ban a consequence imposed on a pupil."
+      },
+      {
+        "words": "For any school day less than 5 clock hours in length, the total time allotted for play each school day must be at least one-tenth of a day of attendance for the student pursuant to Section 10-19.05.",
+        "why": "A minimum-time duty on schools for short school days; it does not ban a consequence imposed on a pupil."
+      }
+    ]
+  }
+}

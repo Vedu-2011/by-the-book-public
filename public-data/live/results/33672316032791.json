@@ -1,0 +1,64 @@
+{
+  "cds": "33672316032791",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7691e8506532ec75",
+      "cds": null,
+      "districtCds": "33672310000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1740088924/romolandnet/hqdl1dydjjn7p2mpqlzo/CopyofParticipantHandbook24-251.pdf",
+      "title": "Copy of Participant Handbook 24-25",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:39.926Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "1dfeb50176dab5f4",
+      "cds": null,
+      "districtCds": "33672310000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1740088994/romolandnet/gloyro4kr0eraipf9qdo/CopyofSpanish_ParticipantHandbook24-252.pdf",
+      "title": "Copy of Spanish_Participant Handbook 24-25",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:40.309Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "cf9d0b0194971b1b",
+      "cds": "33672316032791",
+      "districtCds": "33672310000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1730820901/romolandnet/jrr6k5hodmd2gatwu12f/22-23_Student_Parent_Handbook.pdf",
+      "title": "22-23 Student/Parent Handbook",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T03:23:48.191Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5492e382bce6d3a9",
+      "cds": "33672316032791",
+      "districtCds": "33672310000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1730820903/romolandnet/uctoqvdeplebbvuhfkur/22-23_Manual_de_Padres_Tutores_y_Estudiantes_.pdf",
+      "title": "22-23 Manual de Padres/Tutores y Estudiantes",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T03:23:49.199Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

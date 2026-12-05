@@ -1,0 +1,135 @@
+{
+  "cds": "060160900022005",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "060160900022005:ef764b4ae3de8259:il-recess:p58",
+      "cds": "060160900022005",
+      "docId": "ef764b4ae3de8259",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Students who violate the code of conduct during lunch or recess may be issued a lunch referral, detention, or other disciplinary measures.",
+      "page": 58,
+      "sourceUrl": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2026%2027%208_1_26.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:37.600Z",
+      "lastSeen": "2026-11-29T09:00:37.600Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ef764b4ae3de8259:il-recess:58:Students who violate the code of"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "060160900022005:ef764b4ae3de8259:il-recess:p59",
+      "cds": "060160900022005",
+      "docId": "ef764b4ae3de8259",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "After three lunch/recess referrals, a lunch/recess detention will be issued.",
+      "page": 59,
+      "sourceUrl": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2026%2027%208_1_26.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:37.603Z",
+      "lastSeen": "2026-11-29T09:00:37.603Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ef764b4ae3de8259:il-recess:59:After three lunch/recess referra"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "060160900022005:9b47accb12b4f04d:il-recess:p58",
+      "cds": "060160900022005",
+      "docId": "9b47accb12b4f04d",
+      "ruleId": "il-recess",
+      "level": "clear",
+      "quote": "After three lunch/recess referrals, a lunch/recess detention will be issued.",
+      "page": 58,
+      "sourceUrl": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2025%2026.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:37.635Z",
+      "lastSeen": "2026-11-29T09:00:37.635Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9b47accb12b4f04d:il-recess:58:After three lunch/recess referra"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "ef764b4ae3de8259",
+      "cds": "060160900022005",
+      "districtCds": "06016090002",
+      "scope": "school",
+      "url": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2026%2027%208_1_26.pdf",
+      "title": "Handbook 26 27 for editing",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:14.181Z",
+      "kind": "pdf",
+      "pages": 116,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9b47accb12b4f04d",
+      "cds": "060160900022005",
+      "districtCds": "06016090002",
+      "scope": "school",
+      "url": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2025%2026.pdf",
+      "title": "Handbook 25-26 for editing.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:50:14.191Z",
+      "kind": "pdf",
+      "pages": 118,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "907fa5e857d81a1b",
+      "cds": "060160900022005",
+      "districtCds": "06016090002",
+      "scope": "school",
+      "url": "https://www.district90.org/files/2024%20redesign%20district%20homepage/Quick%20Links%20Student%20Handbook/D90%20Student%20Family%20Handbook%202024-25.pdf",
+      "title": "D90 Student Handbook 2024-25 as of 7.25.24.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T22:50:14.197Z",
+      "kind": "pdf",
+      "pages": 119,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

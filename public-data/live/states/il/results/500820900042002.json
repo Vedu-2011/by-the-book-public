@@ -1,0 +1,36 @@
+{
+  "cds": "500820900042002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "45d5e444bccd533b",
+      "cds": null,
+      "districtCds": "50082090004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786979048/of90net/wvemjpptmpwdr076bwqe/Fulton2026-2027StudentHandbook.pdf",
+      "title": "Fulton 2026-2027 Student Handbook.docx - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:18.372Z",
+      "kind": "pdf",
+      "pages": 78,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "037a4a4722e54211",
+      "cds": null,
+      "districtCds": "50082090004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1788972746/of90net/qxrwxwlblcjhzzpwhkpy/2026-2027StudentHandbook2.pdf",
+      "title": "2026-2027StudentHandbook2.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:18.744Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

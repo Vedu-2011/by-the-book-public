@@ -1,0 +1,214 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "engine/compiler/fixtures/mn-121a-611.md",
+    "url": "https://www.revisor.mn.gov/statutes/2026/cite/121A.611",
+    "read": "2026-11-27",
+    "lawHash": "90e2d6f363ee6484505f936fddfe273e401b58ade31ed448a40891c5460c9b7c",
+    "model": "claude-haiku-5-5",
+    "instructions": "A",
+    "promptHash": "934b7c8b0ed6f34a",
+    "rounds": 1
+  },
+  "newWords": [],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "mn-121a-611",
+    "cardId": "draft",
+    "title": "Limits on recess detention and withholding meals",
+    "state": "MN",
+    "lawFile": "engine/compiler/fixtures/mn-121a-611.md",
+    "lawCite": "2023 c 55 art 2 s 41",
+    "topic": "keeping students out of recess or scheduled mealtimes as a consequence",
+    "covered": {
+      "grades": [
+        -1,
+        12
+      ],
+      "years": [
+        2023,
+        2099
+      ],
+      "words": [
+        "\"Recess detention\" as used in this chapter means excluding or excessively delaying a student from participating in a scheduled recess period"
+      ],
+      "unknownYears": [
+        2024,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "c",
+        "action": "recess_lost",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "alternative_recess_choice",
+            "when": [
+              {
+                "choice": true
+              }
+            ],
+            "words": "does not include, among other things, providing alternative recess at the student's choice"
+          },
+          {
+            "id": "serious_harm",
+            "when": [
+              {
+                "behavior": [
+                  "serious_harm"
+                ]
+              }
+            ],
+            "words": "a student causes or is likely to cause serious physical harm to other students or staff"
+          },
+          {
+            "id": "parent_consent",
+            "when": [
+              {
+                "consent": true
+              }
+            ],
+            "words": "the student's parent or guardian specifically consents to the use of recess detention"
+          },
+          {
+            "id": "iep_withholding",
+            "when": [
+              {
+                "specialEd": true,
+                "iep": true
+              }
+            ],
+            "words": "for students receiving special education services, the student's individualized education program team has determined that withholding recess is appropriate based on the individualized needs of the student"
+          }
+        ],
+        "words": "A school district or charter school must not use recess detention"
+      },
+      {
+        "id": "d",
+        "action": "recess_lost",
+        "behaviors": [
+          "incomplete_work"
+        ],
+        "unless": [],
+        "words": "A school district or charter school must not withhold recess from a student based on incomplete schoolwork."
+      },
+      {
+        "id": "g",
+        "action": "lunch_recess_lost",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "incomplete_work",
+          "safety_threat",
+          "serious_harm",
+          "medical",
+          "other"
+        ],
+        "unless": [],
+        "words": "A school district or charter school must not withhold or excessively delay a student's participation in scheduled mealtimes."
+      }
+    ],
+    "meanings": [
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "A school district or charter school must not use recess detention"
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "A school district or charter school must not use recess detention"
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "A school district or charter school must require school staff to make a reasonable attempt to notify a parent or guardian within 24 hours of using recess detention.",
+        "why": "A notice duty on staff, not a ban or exception on a consequence to a pupil."
+      },
+      {
+        "words": "A school district or charter school must compile information on each recess detention at the end of each school year, including the student's age, grade, gender, race or ethnicity, and special education status.",
+        "why": "A record-keeping duty, not a ban or exception on a consequence to a pupil."
+      },
+      {
+        "words": "This information must be available to the public upon request.",
+        "why": "A public disclosure duty, not a ban or exception on a consequence to a pupil."
+      },
+      {
+        "words": "This section does not alter a district or school's existing responsibilities under section 124D.111 or other state or federal law.",
+        "why": "Refers to duties in other laws not given in this text; it does not itself exempt any consequence."
+      }
+    ]
+  }
+}

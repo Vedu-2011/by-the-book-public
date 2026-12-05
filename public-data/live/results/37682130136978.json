@@ -1,0 +1,36 @@
+{
+  "cds": "37682130136978",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9d94591788555263",
+      "cds": "37682130136978",
+      "districtCds": "37682130000000",
+      "scope": "school",
+      "url": "https://www.eliteacademic.com/wp-content/uploads/2026/11/Approved-504-Handbook-copy.pdf",
+      "title": "504 Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:44.568Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a25ffbf666691f46",
+      "cds": "37682130136978",
+      "districtCds": "37682130000000",
+      "scope": "school",
+      "url": "https://www.eliteacademic.com/wp-content/uploads/2026/11/Approved-SPED-Handbook-Updated-Sept-2026-copy.pdf",
+      "title": "SPED Handbook (Updated Sept 2026)",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:45.111Z",
+      "kind": "pdf",
+      "pages": 97,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

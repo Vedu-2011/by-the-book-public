@@ -1,0 +1,22 @@
+{
+  "cds": "24658626111991",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d7acf66b5c860162",
+      "cds": null,
+      "districtCds": "24658620000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1VN0GZwj7mzuLQnGYiiOC7lOjki3YKMk2n-TUtO9sS_o/edit",
+      "title": "25/26 WEAVER - Student/Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:26.171Z",
+      "kind": "gdoc",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

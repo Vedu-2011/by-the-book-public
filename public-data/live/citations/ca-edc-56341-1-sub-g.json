@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-56341-1-sub-g",
+  "code": "edc",
+  "section": "56341.1",
+  "status": "in_force",
+  "changeDate": "2010-01-01",
+  "handbooks": [
+    {
+      "handbookId": "47db2c91c217a2c0",
+      "familyId": "CA-school:33672310000000:33672316109581|microsoft word romoland an annualnotification",
+      "title": "Microsoft Word - Romoland AN 24-25 FINAL 8-15-24",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "33672316109581"
+      ],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-veh-27365",
+  "code": "veh",
+  "section": "27365",
+  "status": "in_force",
+  "changeDate": "2012-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a667fe153747ef16",
+      "familyId": "CA-school:01751010000000:01751016002356|general-handbook:walnut grove",
+      "title": "Student Family Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "01751016002356"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    }
+  ]
+}

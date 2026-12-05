@@ -1,0 +1,22 @@
+{
+  "cds": "15637761530377",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0c3572d2370fec9f",
+      "cds": null,
+      "districtCds": "15637760000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1778882508/skusdk12caus/p5v6rhaa7wtkrs8uwv8n/SKUSDELO-ParentHandbook.pdf",
+      "title": "SKUSDELO-ParentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:36.284Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

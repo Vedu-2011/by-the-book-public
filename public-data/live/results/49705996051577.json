@@ -1,0 +1,36 @@
+{
+  "cds": "49705996051577",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5c115bef30f28097",
+      "cds": null,
+      "districtCds": "49705990000000",
+      "scope": "district",
+      "url": "https://alexandervalleyusd.org/wp-content/uploads/2018/10/AVS1819HandbookEng.pdf",
+      "title": "To download the Handbook in English click here.",
+      "schoolYear": "2018-19",
+      "fetchedAt": "2026-11-25T21:35:07.091Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f4a59429a88d9196",
+      "cds": null,
+      "districtCds": "49705990000000",
+      "scope": "district",
+      "url": "https://alexandervalleyusd.org/wp-content/uploads/2018/10/AVS1819HandbookSpa.pdf",
+      "title": "To download the Handbook in Spanish click here.",
+      "schoolYear": "2018-19",
+      "fetchedAt": "2026-11-25T21:35:07.178Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

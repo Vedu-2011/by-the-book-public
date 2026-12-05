@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48206-3-sub-b1",
+  "code": "edc",
+  "section": "48206.3",
+  "status": "in_force",
+  "changeDate": "2019-01-01",
+  "handbooks": [
+    {
+      "handbookId": "13733465a8b8d227",
+      "familyId": "CA-school:30664640000000:30664646109474|proc hand parent updated 20 edit",
+      "title": "Proc.Hand_parent.updated.1.3.20",
+      "schoolYear": null,
+      "schoolCds": [
+        "30664646109474"
+      ],
+      "pages": [
+        41
+      ],
+      "quotes": []
+    }
+  ]
+}

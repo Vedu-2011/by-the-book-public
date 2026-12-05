@@ -1,0 +1,202 @@
+{
+  "id": "mn-recess",
+  "cardId": "mn-recess",
+  "title": "Minnesota: no recess detention unless harm, parent consent or an IEP decision; never for incomplete schoolwork",
+  "state": "MN",
+  "lawFile": "engine/logic/laws/mn-121a-611.md",
+  "lawCite": "Minnesota Statutes § 121A.611",
+  "topic": "recess being taken away, delayed or changed (recess detention), or recess withheld for unfinished schoolwork",
+  "covered": {
+    "grades": [
+      -1,
+      12
+    ],
+    "years": [
+      2023,
+      2099
+    ],
+    "unknownYears": [
+      2024,
+      2027
+    ],
+    "words": [
+      "A school district or charter school must not use recess detention unless:"
+    ]
+  },
+  "reasonMeans": {
+    "misbehavior": [
+      "misbehavior",
+      "defiance",
+      "safety_threat",
+      "serious_harm"
+    ],
+    "defiance": [
+      "defiance"
+    ],
+    "incomplete_work": [
+      "incomplete_work"
+    ],
+    "safety_threat": [
+      "safety_threat"
+    ],
+    "serious_harm": [
+      "serious_harm"
+    ],
+    "medical": [
+      "medical"
+    ],
+    "other": [
+      "other"
+    ]
+  },
+  "conditionMeans": {
+    "safety_threat_only": {
+      "behavior": [
+        "safety_threat"
+      ]
+    },
+    "serious_harm_only": {
+      "behavior": [
+        "serious_harm"
+      ]
+    },
+    "parent_consent": {
+      "consent": true
+    },
+    "iep_team": {
+      "specialEd": true,
+      "iep": true
+    },
+    "student_choice": {
+      "choice": true
+    },
+    "as_law_allows": {
+      "meaning": "lawWordsKeepIt"
+    },
+    "other": {}
+  },
+  "forbids": [
+    {
+      "id": "c",
+      "action": "recess_lost",
+      "behaviors": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm",
+        "other"
+      ],
+      "unless": [
+        {
+          "id": "harm",
+          "when": [
+            {
+              "behavior": [
+                "serious_harm"
+              ]
+            },
+            {
+              "behavior": [
+                "safety_threat"
+              ],
+              "meaning": "threatIsHarm"
+            }
+          ],
+          "words": "a student causes or is likely to cause serious physical harm to other students or staff"
+        },
+        {
+          "id": "consent",
+          "when": [
+            {
+              "consent": true
+            }
+          ],
+          "words": "the student's parent or guardian specifically consents to the use of recess detention"
+        },
+        {
+          "id": "iep",
+          "when": [
+            {
+              "specialEd": true,
+              "iep": true
+            }
+          ],
+          "words": "for students receiving special education services, the student's individualized education program team has determined that withholding recess is appropriate"
+        }
+      ],
+      "words": "\"Recess detention\" as used in this chapter means excluding or excessively delaying a student from participating in a scheduled recess period as a consequence for student behavior",
+      "alsoWords": [
+        "A school district or charter school must not use recess detention unless:"
+      ]
+    },
+    {
+      "id": "d",
+      "action": "recess_lost",
+      "behaviors": [
+        "incomplete_work"
+      ],
+      "unless": [],
+      "words": "A school district or charter school must not withhold recess from a student based on incomplete schoolwork."
+    }
+  ],
+  "meanings": [
+    {
+      "id": "changedIsDenial",
+      "question": "whether recess in a changed form, not chosen by the student, counts as recess detention",
+      "words": "Recess detention does not include, among other things, providing alternative recess at the student's choice.",
+      "action": {
+        "from": "recess_changed",
+        "as": "recess_lost",
+        "notWhen": {
+          "choice": true
+        }
+      }
+    },
+    {
+      "id": "lunchIsRecess",
+      "question": "whether the lunch or noon break named here is a scheduled recess period",
+      "words": "participating in a scheduled recess period",
+      "action": {
+        "from": "lunch_recess_lost",
+        "as": "recess_lost"
+      }
+    },
+    {
+      "id": "threatIsHarm",
+      "question": "whether an immediate safety threat means the student is likely to cause serious physical harm",
+      "words": "is likely to cause serious physical harm"
+    },
+    {
+      "id": "lawWordsKeepIt",
+      "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+      "words": "A school district or charter school must not use recess detention unless:"
+    }
+  ],
+  "restates": {
+    "forces": [
+      "forbidden",
+      "defines_only"
+    ],
+    "words": [
+      "\"Recess detention\" as used in this chapter means"
+    ]
+  },
+  "notEncoded": [
+    {
+      "words": "A school district or charter school is encouraged to ensure student access to structured breaks",
+      "why": "Encouragement, not a limit."
+    },
+    {
+      "words": "must require school staff to make a reasonable attempt to notify a parent or guardian within 24 hours of using recess detention",
+      "why": "A notice duty after a detention; a handbook missing it is not checked here."
+    },
+    {
+      "words": "must compile information on each recess detention at the end of each school year",
+      "why": "Record-keeping."
+    },
+    {
+      "words": "must not withhold or excessively delay a student's participation in scheduled mealtimes",
+      "why": "Mealtimes are a separate rule; not encoded in this version."
+    }
+  ]
+}

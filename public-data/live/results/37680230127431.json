@@ -1,0 +1,36 @@
+{
+  "cds": "37680230127431",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e85b89561b95df42",
+      "cds": "37680230127431",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784313509/cvesdorg/vnivxntdbmdp10p9wcjt/CamarenaStudentParentHandbookBook2026-2027.pdf",
+      "title": "Camarena Student/Parent Handbook Book 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:55.873Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d86bfa016ab9fcb4",
+      "cds": "37680230127431",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1781637095/cvesdorg/bc5cvsaokrisiegv2pge/camarena-dli-handbook-202627.pdf",
+      "title": "Camarena DLI Handbook 2024",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:55.960Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

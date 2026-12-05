@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-51511",
+  "code": "edc",
+  "section": "51511",
+  "status": "in_force",
+  "changeDate": "2001-10-11",
+  "handbooks": [
+    {
+      "handbookId": "9c280950860ab3c8",
+      "familyId": "CA-district:33316250000000:|general-handbook:csd riverside",
+      "title": "Student and Parent Handbook - CSD Riverside",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    }
+  ]
+}

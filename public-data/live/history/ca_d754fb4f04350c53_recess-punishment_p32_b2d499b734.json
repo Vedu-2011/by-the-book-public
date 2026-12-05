@@ -1,0 +1,40 @@
+{
+  "id": "ca:d754fb4f04350c53:recess-punishment:p32:b2d499b734",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "d754fb4f04350c53",
+  "sourceUrl": "https://docs.google.com/document/d/14nG_wTOxS_2ImaxPq2uHD7MD0hy4eRHr/edit",
+  "page": 32,
+  "quote": "The child may be sent to the “fence” area during recess/lunch playtime for a “time out”.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "37683386039283:d754fb4f04350c53:recess-punishment:p32"
+  ],
+  "cds": [
+    "37683386039283"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/14nG_wTOxS_2ImaxPq2uHD7MD0hy4eRHr/edit",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-04-21",
+      "timestamp": "20260421084710",
+      "archiveUrl": "https://web.archive.org/web/20260421084710/https://docs.google.com/document/d/14nG_wTOxS_2ImaxPq2uHD7MD0hy4eRHr/edit",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "could not read",
+      "note": "almost no text (147 characters): a link list or a page built by script (974479 bytes saved; the Archive's copy may be cut off)"
+    }
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "could not read",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

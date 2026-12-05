@@ -1,0 +1,36 @@
+{
+  "cds": "34673306118574",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "59b1f90ed126005d",
+      "cds": null,
+      "districtCds": "34673300000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1704849782/fcusdorg/im7t9sjqxvaw0suqhjqo/SpecialEdParentHandbookRUSSIAN.pdf",
+      "title": "SpecialEdParentHandbookRUSSIAN.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:51.410Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "166a50c7114c13cf",
+      "cds": null,
+      "districtCds": "34673300000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1704849648/fcusdorg/nwws64rimpavldszjufa/SpecialEdParentHandbookEnglish.pdf",
+      "title": "Eureka Union School District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:51.381Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

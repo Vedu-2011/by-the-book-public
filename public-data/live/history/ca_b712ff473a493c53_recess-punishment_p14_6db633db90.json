@@ -1,0 +1,27 @@
+{
+  "id": "ca:b712ff473a493c53:recess-punishment:p14:6db633db90",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "b712ff473a493c53",
+  "sourceUrl": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/Willett%20Family%20Handbook%202025-26.pdf",
+  "page": 14,
+  "quote": "Loss of recess-will not interfere with the mandatory 30 minutes of recess.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "57726786056303:b712ff473a493c53:recess-punishment:p14"
+  ],
+  "cds": [
+    "57726786056303"
+  ],
+  "linkUsed": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/Willett%20Family%20Handbook%202025-26.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

@@ -1,0 +1,121 @@
+{
+  "citationId": "ca-edc-56329",
+  "code": "edc",
+  "section": "56329",
+  "status": "in_force",
+  "changeDate": "2007-10-10",
+  "handbooks": [
+    {
+      "handbookId": "4c38f5b2c1127858",
+      "familyId": "CA-school:42692290000000:42692290116921|general-handbook:microsoft word august sbcselpa august sbcselpa",
+      "title": "Microsoft Word - August 2023 SBCSELPA Parent Handbook.doc",
+      "schoolYear": "2019-20",
+      "schoolCds": [
+        "42692290116921"
+      ],
+      "pages": [
+        43,
+        46
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "20a7cc35e5ffcfe9",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:edit",
+      "title": "Parent Handbook 23-24.doc",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "8f86ce5dc6322696",
+      "familyId": "CA-district:43696330000000:|new orchard annual notices orchard handbook annual notices",
+      "title": "New 2025-2026 Orchard Handbook & Annual Notices",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        18
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7d05ca61c7fb810",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:usa edit",
+      "title": "USA Parent Handbook 25-26.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e3d744c0f439a867",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook",
+      "title": "2025-26ParentStudentHandbook-English-3-27-2026.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        33
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "228486813df79b47",
+      "familyId": "CA-district:47704170000000:|general-handbook:26 27 8953ad 92d70e86d78e47ff9c906dba1933f030",
+      "title": "Parent & Student Handbook 26.27.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        17
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "2fbeea64fb8abed8",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook:spanish spanish",
+      "title": "2026-27-Parent-Student-Handbook-Spanish_6-24-2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        37
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "7eacc942a5a91a1b",
+      "familyId": "CA-district:10621660000000:+school:10621660000000:10621660141127|general-handbook:english english",
+      "title": "2026-27ParentStudentHandbook-English_6-24-2026.pdf",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "10621660141127"
+      ],
+      "pages": [
+        32
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "964f51a60d9204d2",
+      "familyId": "CA-district:38103890000000:+district:38684780000000:|general-handbook:sfusd",
+      "title": "Student and Family Handbook | SFUSD",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "19649071996693",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4941a8642ed0e4a9",
+      "cds": "19649071996693",
+      "districtCds": "19649070000000",
+      "scope": "school",
+      "url": "https://thesae.org/wp-content/uploads/2025/07/The-SAE-2025-2026-Student-Parent-Handbook-ver07.28.25-3.pdf",
+      "title": "The SAE 2025-2026 Student + Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:05.598Z",
+      "kind": "pdf",
+      "pages": 135,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

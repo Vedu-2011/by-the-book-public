@@ -1,0 +1,36 @@
+{
+  "cds": "010750030262001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "98814143e8dc1fbb",
+      "cds": null,
+      "districtCds": "01075003026",
+      "scope": "district",
+      "url": "https://www.phwolves.com/vimages/shared/vnews/stories/5339ce675613c/2026-2027%20Student%20Handbook%20Final.pdf",
+      "title": "2026-2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:34.152Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "eecc60b7b07a5cba",
+      "cds": null,
+      "districtCds": "01075003026",
+      "scope": "district",
+      "url": "https://www.phwolves.com/vimages/shared/vnews/stories/67be99b2a2fed/IWCC%20handbook%2006.06.24.pdf",
+      "title": "Handbook013013 letter size",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:34.806Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

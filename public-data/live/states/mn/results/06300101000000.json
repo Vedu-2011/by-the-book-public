@@ -1,0 +1,91 @@
+{
+  "cds": "06300101000000",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "06300101000000:08497d7599ce4503:mn-recess:p20",
+      "cds": "06300101000000",
+      "docId": "08497d7599ce4503",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "The school district must not withhold recess from a student based on incomplete schoolwork.",
+      "page": 20,
+      "sourceUrl": "https://www.redlakefalls.k12.mn.us/_files/ugd/4a6cc9_f4c1e5a8a55c4ab69edca6862594ed53.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:02.041Z",
+      "lastSeen": "2026-11-28T04:21:02.041Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "08497d7599ce4503:mn-recess:20:The school district must not wit"
+      ]
+    },
+    {
+      "id": "06300101000000:08497d7599ce4503:mn-recess:p37",
+      "cds": "06300101000000",
+      "docId": "08497d7599ce4503",
+      "ruleId": "mn-recess",
+      "level": "possible",
+      "quote": "detention loss of school privileges restitution parent notification referral to police lunch/recess period restrictions out of school suspension",
+      "page": 37,
+      "sourceUrl": "https://www.redlakefalls.k12.mn.us/_files/ugd/4a6cc9_f4c1e5a8a55c4ab69edca6862594ed53.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T04:21:02.047Z",
+      "lastSeen": "2026-11-28T04:21:02.047Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "08497d7599ce4503:mn-recess:37:detention loss of school privile"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "b4ba5b257206027b",
+      "cds": null,
+      "districtCds": "06300100000000",
+      "scope": "district",
+      "url": "https://www.redlakefalls.k12.mn.us/_files/ugd/4a6cc9_1bfab4e1cd26481799ee1e43a8c44c8c.pdf",
+      "title": "Microsoft Word - Latch Key Handbook 2025-2026.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:48.300Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "08497d7599ce4503",
+      "cds": null,
+      "districtCds": "06300100000000",
+      "scope": "district",
+      "url": "https://www.redlakefalls.k12.mn.us/_files/ugd/4a6cc9_f4c1e5a8a55c4ab69edca6862594ed53.pdf",
+      "title": "Microsoft Word - JA Hughes Elementary handbook 2025-2026.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:48.853Z",
+      "kind": "pdf",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

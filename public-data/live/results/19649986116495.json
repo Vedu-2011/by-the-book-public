@@ -1,0 +1,36 @@
+{
+  "cds": "19649986116495",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b862d5ec0145a910",
+      "cds": null,
+      "districtCds": "19649980000000",
+      "scope": "district",
+      "url": "https://wsos-cdn.s3.us-west-2.amazonaws.com/uploads/sites/109/Annual-Notification-and-Handbook.pdf",
+      "title": "Annual Notification and Handbook – 2026–2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:22.224Z",
+      "kind": "pdf",
+      "pages": 193,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9cd3c16e01ef0fa3",
+      "cds": null,
+      "districtCds": "19649980000000",
+      "scope": "district",
+      "url": "https://wsos-cdn.s3.us-west-2.amazonaws.com/uploads/sites/109/SCV-Teacher-Induction-Program-Handbook.pdf",
+      "title": "24-25 SCVCTIP Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:25:22.321Z",
+      "kind": "pdf",
+      "pages": 37,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,50 @@
+{
+  "cds": "27738256026397",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c34802789b3008f5",
+      "cds": "27738256026397",
+      "districtCds": "27738250000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1K1__lQ7BFmUualM2f82cvFuXtC3aJPZN/edit",
+      "title": "25-26 CV parent/student handbook ENGLISH.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:21:08.638Z",
+      "kind": "gdoc",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ee1448845b295b60",
+      "cds": "27738256026397",
+      "districtCds": "27738250000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1PoUjRKh_VdFXvTWy1ELncSOhAHpR5XjFFnU89gB2dr8/edit",
+      "title": "25-26 Spanish CV parent/student handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:21:08.846Z",
+      "kind": "gdoc",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "010887302c501ac1",
+      "cds": null,
+      "districtCds": "27738250000000",
+      "scope": "district",
+      "url": "https://www.nmcusd.org/uploaded/District/2024-25PurchasingCodeofConduct.pdf",
+      "title": "2024-25 NMCUSD Procurement Code of Conduct.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:21:09.894Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

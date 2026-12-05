@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-49130",
+  "code": "edc",
+  "section": "49130",
+  "status": "in_force",
+  "changeDate": "1995-01-01",
+  "handbooks": [
+    {
+      "handbookId": "20550638cfdb3b2d",
+      "familyId": "CA-school:37680230000000:37680236037980|mueller board policies mcs board policy manual 08 13",
+      "title": "Mueller Board Policies",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37680236037980"
+      ],
+      "pages": [
+        153
+      ],
+      "quotes": []
+    }
+  ]
+}

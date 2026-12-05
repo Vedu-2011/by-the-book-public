@@ -1,0 +1,36 @@
+{
+  "cds": "52715716053581",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2244d4172295851a",
+      "cds": null,
+      "districtCds": "52715710000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/5b3733aa-b4f7-4336-b262-ca6a00e13c99/LMUSD-Parent-Handbook-Span.%2025-26.pdf",
+      "title": "Parent Information Handbook (SPANISH)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:09.671Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "ee5ff49bd3c86a82",
+      "cds": null,
+      "districtCds": "52715710000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/1e1e64b5-0c55-4fc1-8253-6422d09baf98/LMUSD%20Parent%20Handbook%20-%20English.pdf",
+      "title": "Microsoft Word - Parent Handbook 19-20 English.doc",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:20:09.692Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

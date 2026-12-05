@@ -1,0 +1,106 @@
+{
+  "cds": "39754990139949",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "39754990139949:59f8f08d60d424b3:defiance-suspension:p20",
+      "cds": "39754990139949",
+      "docId": "59f8f08d60d424b3",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Failure to attend Saturday School after assignment will be considered defiance of authority (Education Code 48900) and will result in suspension from school.",
+      "page": 20,
+      "sourceUrl": "https://resources.finalsite.net/images/v1744844429/tracyk12caus/lmxzfyqjtxk4gxh5bqtc/042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:29.728Z",
+      "lastSeen": "2026-11-29T09:00:29.728Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "59f8f08d60d424b3:defiance-suspension:20:Failure to attend Saturday Schoo"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "39754990139949:f12ff3edc90c3fc6:defiance-suspension:p40",
+      "cds": "39754990139949",
+      "docId": "f12ff3edc90c3fc6",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Except for teacher suspensions from class, students in Kindergarten through grade eight may not be suspended for disruption or defiance under Section 48900(k).",
+      "page": 40,
+      "sourceUrl": "https://resources.finalsite.net/images/v1744844481/tracyk12caus/nuesaejjbu2oq5btdpho/042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH21421.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:29.785Z",
+      "lastSeen": "2026-11-29T09:00:29.785Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f12ff3edc90c3fc6:defiance-suspension:40:Except for teacher suspensions f"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "7cd5e1753ea9673e",
+      "cds": null,
+      "districtCds": "39754990000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782323087/tracyk12caus/spwj1mzxl70o6ghedobc/2026-27TracyCharterStudentHandbook.pdf",
+      "title": "2026-27 Tracy Charter School Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:08.925Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "59f8f08d60d424b3",
+      "cds": null,
+      "districtCds": "39754990000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1744844429/tracyk12caus/lmxzfyqjtxk4gxh5bqtc/042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+      "title": "042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:08.936Z",
+      "kind": "pdf",
+      "pages": 142,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f12ff3edc90c3fc6",
+      "cds": null,
+      "districtCds": "39754990000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1744844481/tracyk12caus/nuesaejjbu2oq5btdpho/042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH21421.pdf",
+      "title": "Tracy Unified   School District",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:09.197Z",
+      "kind": "pdf",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

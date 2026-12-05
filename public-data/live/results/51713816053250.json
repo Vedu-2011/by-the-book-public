@@ -1,0 +1,50 @@
+{
+  "cds": "51713816053250",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cd4039e39bbcd288",
+      "cds": null,
+      "districtCds": "51713810000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/a938ff13-66c0-40b7-b9ff-6d82a7ab7189/ASP-ELOP-Parent-Handbook-25-26.pdf",
+      "title": "2025-26 ASP Expanded Learning Opportunites Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:59.570Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0cc7787e111cedd9",
+      "cds": null,
+      "districtCds": "51713810000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1n69GajPlisuSLGcPGOWjhxLwaYwUrCX4/edit",
+      "title": "Parent_Student_Handbook_2026-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:59.607Z",
+      "kind": "gdoc",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "23d1dca8b6bdfcdf",
+      "cds": null,
+      "districtCds": "51713810000000",
+      "scope": "district",
+      "url": "https://www.franklin.k12.ca.us/documents/Parent_Student_Handbook_2022_2023.pdf",
+      "title": "FRANKLIN SCHOOL HANDBOOK",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T03:15:59.786Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "56099030C042006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1799e9dfb6731521",
+      "cds": null,
+      "districtCds": "56099030C04",
+      "scope": "district",
+      "url": "https://www.troy30c.org/student-parent-handbook",
+      "title": "Student/Parent Handbook - Troy Community Consolidated School District 30-C",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:24.284Z",
+      "kind": "html",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "59c8ef9002c22f2b",
+      "cds": "56099030C042006",
+      "districtCds": "56099030C04",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1ppda5Gsnc8rJrTvNKD0EzVw3YjSBDz_oQjnd0XwJYts/edit",
+      "title": "Troy CCSD 30-C MTSS Handbook",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T22:53:24.498Z",
+      "kind": "gdoc",
+      "pages": 58,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

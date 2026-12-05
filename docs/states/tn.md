@@ -1,0 +1,7 @@
+# Tennessee — physical activity
+
+**Official source read:** November 29, 2026.
+
+Tenn. Code Ann. § 49-6-1021, as amended by [2025 Public Chapter 306](https://publications.tnsosfiles.com/acts/114/pub/pc0306.pdf), requires each LEA to integrate at least 40 minutes of physical activity per full school day for elementary students. To meet that requirement, activity must include unstructured outdoor play unless weather negatively affects reasonable execution. It excludes electronic-device time and physical-education class time. A student may not be withheld from participating in physical activity as punishment. The act takes effect July 1, 2025.
+
+The draft card is narrow: it checks a handbook statement that recess or another named activity is withheld as punishment. Recess is not treated as synonymous with every physical-activity period. The statute says “elementary school students” without a numeric grade span in Chapter 306; the draft's K–5 directory scope is a collection assumption pending legal review. Tennessee's official [TNSD public directory](https://tnschooldirectory.tnedu.gov/) is linked from the [TDOE School Directory page](https://www.tn.gov/education/districts/lea-operations/school-resources/school-directory.html). On November 29, 2026, the public site displayed its read-only offline page and no downloadable directory was available to this run. No Tennessee directory import or handbook crawl has been completed.

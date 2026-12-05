@@ -1,0 +1,50 @@
+{
+  "cds": "01612006001291",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fd1188adce7ecf1e",
+      "cds": null,
+      "districtCds": "01612000000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1762464151/livermoreschoolscom/livermoreschoolscom/kr31o2e9f3d1tcongrxy/ChromebookHandbook-Spanish-Updated11625.pdf",
+      "title": "ChromebookHandbook-Spanish-Updated11625.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:57.387Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "80d1a2c6dbe9ce5b",
+      "cds": "01612006001291",
+      "districtCds": "01612000000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787156198/livermoreschoolscom/awaacvpsbtze7jxtsqkd/StudentHandbook26-27TK-5.pdf",
+      "title": "Student Handbook  26-27 TK-5",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:59.902Z",
+      "kind": "pdf",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1b9256b92b6cb979",
+      "cds": "01612006001291",
+      "districtCds": "01612000000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787156214/livermoreschoolscom/ktiu2w3styo3a89ssfym/StudentHandbook26-27MiddleSchool.pdf",
+      "title": "Student Handbook 26-27 Middle School",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:59.951Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

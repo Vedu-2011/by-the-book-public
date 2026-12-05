@@ -1,0 +1,22 @@
+{
+  "cds": "37680236118970",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "850714b1bd34bfeb",
+      "cds": "37680236118970",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1762378603/cvesdorg/le6ogh9upgemkgqducxh/2025-2026Handbook.pdf",
+      "title": "Microsoft Word - EDIT 2025-2026 Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:57.405Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

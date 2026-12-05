@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "findingId": "04970101000000:fc72464129909a32:mn-recess:p20",
+  "findingIds": [
+    "04970101000000:fc72464129909a32:mn-recess:p20"
+  ],
+  "ruleId": "mn-recess",
+  "cardId": "mn-recess",
+  "lawFile": "engine/logic/laws/mn-121a-611.md",
+  "lawHash": "1a5265752e38dbd8149cb112952a005bea7c8790873db9e47f51946bf93e4c2a",
+  "doc": {
+    "id": "fc72464129909a32",
+    "title": "Student/Family Handbook",
+    "url": "https://rst6-livesite.rschooltoday.com/sites/lyle.k12.mn.us/files/files/Private_User/cmaschka/26-27%20Student-Family%20Handbook%20-%20Approved%20(1).pdf",
+    "fileHash": "0a0d8f16d13442fa5f73608672d5e8618fac39e50bffc7dd94794095945c76e0",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/mn/text/fc72464129909a32.jsonl"
+  },
+  "page": 20,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "e8958c35123b"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "a time out on the playground (on the bench)",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "recess_changed",
+      "words": "alternate form of recess",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "will have a logical consequence which may include a time out on the playground (on the bench) or alternate form of recess",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Students who choose not to follow the rules will have a logical consequence",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "a time out on the playground (on the bench)",
+    "lawSays": "Minnesota Statutes § 121A.611 does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "\"Recess detention\" as used in this chapter means excluding or excessively delaying a student from participating in a scheduled recess period as a consequence for student behavior",
+      "a student causes or is likely to cause serious physical harm to other students or staff",
+      "the student's parent or guardian specifically consents to the use of recess detention",
+      "for students receiving special education services, the student's individualized education program team has determined that withholding recess is appropriate"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost",
+          "recess_changed"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "a time out on the playground (on the bench)",
+            "alternate form of recess"
+          ],
+          "force": [
+            "will have a logical consequence which may include a time out on the playground (on the bench) or alternate form of recess"
+          ],
+          "reason": [
+            "Students who choose not to follow the rules will have a logical consequence"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        4
+      ]
+    }
+  },
+  "checkerInputHash": "0e020d020e421b2ca21f7f9574fa62a41ffbc37373c9daa9477f1dad91e1b70b",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "0fc5bdec48bc8581",
+  "defenderPromptHash": "0a03db7a6c8465cc",
+  "checkedAt": "2026-12-01T08:35:35.865Z"
+}

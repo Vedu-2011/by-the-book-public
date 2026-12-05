@@ -1,0 +1,22 @@
+{
+  "cds": "24-I056:105",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4f3f32c84691783b",
+      "cds": null,
+      "districtCds": "24-I056",
+      "scope": "district",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/197/Pioneer_Pleasant_Vale_Schools/3569104/Pleasant_Vale_Handbook_2023-2024.pdf",
+      "title": "Scanned Document",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-28T05:05:49.068Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "42693100138362",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f7b75c9d7bae653d",
+      "cds": "42693100138362",
+      "districtCds": "42693100000000",
+      "scope": "school",
+      "url": "https://www.olivegrovecharter.org/wp-content/uploads/2026/04/OGCS-Inc.-Student-Parent-Handbook-and-Annual-Notices-4-16-2026.pdf",
+      "title": "OGCS Inc. Student-Parent Handbook and Annual Notices",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:21:24.819Z",
+      "kind": "pdf",
+      "pages": 99,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

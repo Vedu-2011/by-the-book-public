@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-8263-sub-a2",
+  "code": "edc",
+  "section": "8263",
+  "status": "in_force",
+  "changeDate": "2023-01-01",
+  "handbooks": [
+    {
+      "handbookId": "fc10f1da2d3ff7e4",
+      "familyId": "CA-district:31103140000000:+school:31103140000000:31103140126904|powerpoint presentation fcchen hs partnership",
+      "title": "PowerPoint Presentation",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "31103140126904"
+      ],
+      "pages": [
+        49
+      ],
+      "quotes": []
+    }
+  ]
+}

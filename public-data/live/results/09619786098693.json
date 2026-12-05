@@ -1,0 +1,36 @@
+{
+  "cds": "09619786098693",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ea1e9e231c544624",
+      "cds": "09619786098693",
+      "districtCds": "09619780000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/10448f7d-b2cf-4be9-b82a-ceccec32b61f/GV%202026%20-%202027%20Handbook.pdf",
+      "title": "2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:49.199Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e40bd7270295073f",
+      "cds": "09619786098693",
+      "districtCds": "09619780000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/6157efa8-c9fb-49dc-b972-76a932c80e6e/GV%202025%20-%202026%20Handbook.pdf",
+      "title": "GV",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:49.226Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "15636106009732",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1c034ad0ee7a4883",
+      "cds": null,
+      "districtCds": "15636100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1LAzh4p95ikPRM7jz7qhxm1UlvsB14MTnI4GAPSyyUIA/edit",
+      "title": "2026-2027 Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:23.072Z",
+      "kind": "gdoc",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

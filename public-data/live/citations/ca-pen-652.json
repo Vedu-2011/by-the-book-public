@@ -1,0 +1,42 @@
+{
+  "citationId": "ca-pen-652",
+  "code": "pen",
+  "section": "652",
+  "status": "in_force",
+  "changeDate": "2007-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a1191e169e69c4e7",
+      "familyId": "CA-district:15633880000000:|cusd cusd",
+      "title": "CUSD handbook.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        15
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ed774daee89f7411",
+      "familyId": "CA-district:10620260000000:|general-handbook:superintendent handbookandannualparentnotice25 26",
+      "title": "Superintendent",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        29
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d38c09446cb0a9b0",
+      "familyId": "CA-district:01751190000000:|general-handbook:26 27 27e0da 3033453b361b4bc0bb8dd93fbe941b4f",
+      "title": "Family Handbook.doc - 26 -27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    }
+  ]
+}

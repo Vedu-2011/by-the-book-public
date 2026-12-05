@@ -1,0 +1,92 @@
+{
+  "cds": "37684526108708",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37684526108708:bb36f40d5b3e3d4f:recess-punishment:p49",
+      "cds": "37684526108708",
+      "docId": "bb36f40d5b3e3d4f",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "restrict for disciplinary purposes the time a pupil is allowed for recess. Recess must be a minimum of 30 minutes on regular instructional days and at least 15 minutes on early release days for all K-8 schools.",
+      "page": 49,
+      "sourceUrl": "https://docs.google.com/document/d/1SfHoOCZgWDaPKRl_07kTtt29tRQLXXPKNTJrHlur7k8/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:31.183Z",
+      "lastSeen": "2026-11-29T09:00:31.183Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "bb36f40d5b3e3d4f:recess-punishment:49:restrict for disciplinary purpos"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "f5b364f76f721d3b",
+      "cds": null,
+      "districtCds": "37684520000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1JQLh9k-4t82ZcrHe6ZJgX308i_stOyNP1WoVI_Cn_W8/edit",
+      "title": "SST Handbook-VUSD",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:55.106Z",
+      "kind": "gdoc",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5fac39536667f8ac",
+      "cds": null,
+      "districtCds": "37684520000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1iySNwq8R23lvsSmFrPWW8OtIHFPrncRpTi0R2FlPjy4/edit",
+      "title": "1- VUSD PBIS District Handbook - Aug. 2025",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:55.570Z",
+      "kind": "gdoc",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c472986f286639c0",
+      "cds": null,
+      "districtCds": "37684520000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1wjUh30u1EctMPMZrco9SlNUXfDQtQveMPQNmwdr2ymE/edit",
+      "title": "Induction Handbook VUSD",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:56.402Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "bb36f40d5b3e3d4f",
+      "cds": "37684526108708",
+      "districtCds": "37684520000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1SfHoOCZgWDaPKRl_07kTtt29tRQLXXPKNTJrHlur7k8/edit",
+      "title": "Empresa Elementary VUSD 2025-26 School Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:57.419Z",
+      "kind": "gdoc",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

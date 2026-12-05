@@ -1,0 +1,22 @@
+{
+  "cds": "37683790137737",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "70ad6259e13cee39",
+      "cds": null,
+      "districtCds": "37683790000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786041098/sysdschoolsorg/mk5udg0f3xpwpjollzs8/ParentHandbook2026-2027-English-Spanish.pdf",
+      "title": "Parent Handbook 2026-2027  - English-Spanish .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:59.709Z",
+      "kind": "pdf",
+      "pages": 107,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "07750103000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "daf0beffe53b462c",
+      "cds": null,
+      "districtCds": "07750100000000",
+      "scope": "district",
+      "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/789/2026/06/16174721/HS-Handbook-8X10-2026-27.pdf",
+      "title": "Mr",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:13.702Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e3396433ba0de55a",
+      "cds": null,
+      "districtCds": "07750100000000",
+      "scope": "district",
+      "url": "https://assets-rst7.rschooltoday.com/rst7files/uploads/sites/789/2026/06/16174732/KMS-Elementary-Handbook-2026-2027.pdf",
+      "title": "*********************************************************************************************",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:14.646Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

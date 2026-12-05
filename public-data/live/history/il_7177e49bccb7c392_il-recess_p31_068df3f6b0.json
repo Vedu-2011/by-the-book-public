@@ -1,0 +1,59 @@
+{
+  "id": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "7177e49bccb7c392",
+  "sourceUrl": "https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+  "page": 31,
+  "quote": "Loss of privileges, including lunch and/or recess Restorative Process Parent Contact Loss of privileges, including lunch and/or recess (up to 3)",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "070161350022001:7177e49bccb7c392:il-recess:p31",
+    "070161350022001:7177e49bccb7c392:il-recess:p33",
+    "070161350022002:7177e49bccb7c392:il-recess:p31",
+    "070161350022002:7177e49bccb7c392:il-recess:p33",
+    "070161350022007:7177e49bccb7c392:il-recess:p31",
+    "070161350022007:7177e49bccb7c392:il-recess:p33",
+    "070161350022008:7177e49bccb7c392:il-recess:p31",
+    "070161350022008:7177e49bccb7c392:il-recess:p33",
+    "070161350022010:7177e49bccb7c392:il-recess:p31",
+    "070161350022010:7177e49bccb7c392:il-recess:p33",
+    "070161350022012:7177e49bccb7c392:il-recess:p31",
+    "070161350022012:7177e49bccb7c392:il-recess:p33",
+    "070161350022013:7177e49bccb7c392:il-recess:p31",
+    "070161350022013:7177e49bccb7c392:il-recess:p33"
+  ],
+  "cds": [
+    "070161350022001",
+    "070161350022002",
+    "070161350022007",
+    "070161350022008",
+    "070161350022010",
+    "070161350022012",
+    "070161350022013"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-08-09",
+      "timestamp": "20260809004058",
+      "archiveUrl": "https://web.archive.org/web/20260809004058/https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "could not read",
+      "note": "Invalid PDF structure. (5242880 bytes saved; the Archive's copy may be cut off)"
+    }
+  ],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "could not read",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

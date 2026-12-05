@@ -1,0 +1,95 @@
+{
+  "cds": "19647330121079",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19647330121079:f586c80a0bf437ee:defiance-suspension:p38",
+      "cds": "19647330121079",
+      "docId": "f586c80a0bf437ee",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Any student who engages in misconduct disrupts school bus travel, disrespects the school bus driver, or jeopardizes the safety of school bus rides is subject to disciplinary action, including suspension.",
+      "page": 38,
+      "sourceUrl": "https://araratcharterschool.com/wp-content/uploads/2026/09/2026-2027-Parent-Student-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:09.122Z",
+      "lastSeen": "2026-11-29T09:00:09.122Z",
+      "status": "open",
+      "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f586c80a0bf437ee:defiance-suspension:38:Any student who engages in misco"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19647330121079:4c0318cfe93f1661:defiance-suspension:p38",
+      "cds": "19647330121079",
+      "docId": "4c0318cfe93f1661",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Any student who engages in misconduct disrupts school bus travel, disrespects the school bus driver, or jeopardizes the safety of school bus rides is subject to disciplinary action, including suspension.",
+      "page": 38,
+      "sourceUrl": "https://araratcharterschool.com/wp-content/uploads/2025/09/2025_2026_Parent_Student_Handbook_Final_Version.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:09.268Z",
+      "lastSeen": "2026-11-29T09:00:09.268Z",
+      "status": "open",
+      "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "4c0318cfe93f1661:defiance-suspension:38:Any student who engages in misco"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "f586c80a0bf437ee",
+      "cds": "19647330121079",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://araratcharterschool.com/wp-content/uploads/2026/09/2026-2027-Parent-Student-Handbook.pdf",
+      "title": "2026-2027 Parent-Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:51.125Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4c0318cfe93f1661",
+      "cds": "19647330121079",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://araratcharterschool.com/wp-content/uploads/2025/09/2025_2026_Parent_Student_Handbook_Final_Version.pdf",
+      "title": "2025-2026 Parent-Student Handbook_at updated",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:12:51.354Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

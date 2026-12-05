@@ -1,0 +1,22 @@
+{
+  "cds": "280881000262002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "890a97f114bf5cd4",
+      "cds": null,
+      "districtCds": "28088100026",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/aec42e9b73de4ec994d062afa3f47f01.pdf",
+      "title": "Bus Driver Handbook for 2026 2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:11.693Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

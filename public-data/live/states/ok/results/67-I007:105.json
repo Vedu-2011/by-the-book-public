@@ -1,0 +1,50 @@
+{
+  "cds": "67-I007:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "23ab332ba11b19c5",
+      "cds": null,
+      "districtCds": "67-I007",
+      "scope": "district",
+      "url": "https://varnum.k12.ok.us/wp-content/uploads/2025/08/Elementary-Student-Handbook-2025-2026.docx.pdf",
+      "title": "Elementary Student Handbook 2025-2026.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:51.612Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8d2744883091c95d",
+      "cds": null,
+      "districtCds": "67-I007",
+      "scope": "district",
+      "url": "https://varnum.k12.ok.us/wp-content/uploads/2025/05/Varnum_HS_Student_Handbook_revised_7_2024.docx.pdf",
+      "title": "Varnum HS Student Handbook revised 7/2024.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:51.617Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a9caab7d766652d2",
+      "cds": null,
+      "districtCds": "67-I007",
+      "scope": "district",
+      "url": "https://varnum.k12.ok.us/wp-content/uploads/2025/05/Varnum-HS-Student-Handbook-revised-7_2025.docx.pdf",
+      "title": "Varnum HS Student Handbook revised 7/2025.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:51.646Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

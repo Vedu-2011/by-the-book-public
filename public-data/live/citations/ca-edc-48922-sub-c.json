@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-edc-48922-sub-c",
+  "code": "edc",
+  "section": "48922",
+  "status": "in_force",
+  "changeDate": "1983-07-28",
+  "handbooks": [
+    {
+      "handbookId": "e4621b0aec2efc14",
+      "familyId": "CA-district:31103140000000:+school:31103140000000:31103140126904|expulsion expulsion appeal",
+      "title": "Expulsion Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "31103140126904"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    }
+  ]
+}

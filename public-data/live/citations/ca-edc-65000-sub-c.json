@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-edc-65000-sub-c",
+  "code": "edc",
+  "section": "65000",
+  "status": "in_force",
+  "changeDate": "2019-01-01",
+  "handbooks": [
+    {
+      "handbookId": "f08376353a9c30b2",
+      "familyId": "CA-district:01612340000000:|ssc revised 06 26 edit",
+      "title": "SSC Handbook - Revised 2023.06.26",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        6
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "6de952d4e7b1e5a8",
+      "familyId": "CA-district:45700030000000:|ssc edit",
+      "title": "SSC Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        5
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "41690050127282",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "743fd0180cbd161b",
+      "cds": "41690050127282",
+      "districtCds": "41690050000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1QaJoGXJHDT5MxyOwy7rvMCaSK0QPEikMVLyJgLv-go8/edit",
+      "title": "2025-26 - Connect Family & Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:20.672Z",
+      "kind": "gdoc",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

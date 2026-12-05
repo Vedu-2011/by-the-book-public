@@ -1,0 +1,36 @@
+{
+  "cds": "56737596118582",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6a7aa10929173875",
+      "cds": null,
+      "districtCds": "56737590000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785865254/conejousdorg/atdvgxkxawmsose8pyx7/DisciplineHandbookCover-English.pdf",
+      "title": "DisciplineHandbookCover-English.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:24.782Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5ab7b12c85908654",
+      "cds": null,
+      "districtCds": "56737590000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1788887025/conejousdorg/pdexbg0iyxkhc0yh8mas/2026-2027DACHandbook.pdf",
+      "title": "2026-2027DACHandbook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:24.880Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,51 @@
+{
+  "cds": "57-C052:105",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "57-C052:105:5691e167acffe465:ok-recess:p33",
+      "cds": "57-C052:105",
+      "docId": "5691e167acffe465",
+      "ruleId": "ok-recess",
+      "level": "clear",
+      "quote": "After the 6th tardy, students will sit out 5 minutes of recess.",
+      "page": 33,
+      "sourceUrl": "https://www.andersontrojans.org/pages/uploaded_files/Student%20Hand%20Book%2027%20ADA%2011%205.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:32:17.605Z",
+      "lastSeen": "2026-11-28T05:32:20.657Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "5691e167acffe465:ok-recess:33:After the 6th tardy, students wi",
+        "57-C052:105:5691e167acffe465:ok-recess:p33"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "5691e167acffe465",
+      "cds": null,
+      "districtCds": "57-C052",
+      "scope": "district",
+      "url": "https://www.andersontrojans.org/pages/uploaded_files/Student%20Hand%20Book%2027%20ADA%2011%205.pdf",
+      "title": "2026 - 2027 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:40.332Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

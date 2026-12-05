@@ -1,0 +1,50 @@
+{
+  "cds": "36678196036412",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0c00f7332480eb47",
+      "cds": null,
+      "districtCds": "36678190000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785784577/omsdnet/qvenknpksm5u9yvqqj3w/ParentHandbook26-27English.pdf",
+      "title": "26-27 Parent Handbook English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:29.294Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f9f565ace3c6bcb3",
+      "cds": null,
+      "districtCds": "36678190000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785784533/omsdnet/fxplu2npklnblmrgecjv/ParentHandbook26-27Spanish.pdf",
+      "title": "26-27 Parent Handbook Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:26.196Z",
+      "kind": "pdf",
+      "pages": 89,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "2db644bd76cbb009",
+      "cds": null,
+      "districtCds": "36678190000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1762539052/bfghjvxdblvfu5e5rp7w/Inter-District_Appeal_Handbook.pdf",
+      "title": "County Appeal Process for Interdistrict Transfers - ENG",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:21:31.926Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

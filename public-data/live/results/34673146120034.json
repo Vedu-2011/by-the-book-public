@@ -1,0 +1,50 @@
+{
+  "cds": "34673146120034",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "27115357f5613930",
+      "cds": null,
+      "districtCds": "34673140000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/b52f5675-f6b8-4ca5-9605-ca02b861a690/2026-27-District-Handbook.pdf",
+      "title": "2026-27 District Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:33.932Z",
+      "kind": "pdf",
+      "pages": 171,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "db9459ab5f4b4228",
+      "cds": null,
+      "districtCds": "34673140000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/4b77073a-bd32-49d0-926f-1e88ceb8ba5e/2025-26-Parent-Handbook-Spanish.pdf",
+      "title": "2025-26 Parent Handbook (Spanish)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:34.110Z",
+      "kind": "pdf",
+      "pages": 166,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "4d97ec1d4bedf25c",
+      "cds": null,
+      "districtCds": "34673140000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/6635c736-efce-4452-81af-4b6125e4eda4/2025-26-Parent-Handbook.pdf",
+      "title": "2025-26 Parent Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:35.002Z",
+      "kind": "pdf",
+      "pages": 166,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

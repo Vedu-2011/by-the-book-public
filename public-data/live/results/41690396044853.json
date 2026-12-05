@@ -1,0 +1,22 @@
+{
+  "cds": "41690396044853",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7e784e7663fe3368",
+      "cds": "41690396044853",
+      "districtCds": "41690390000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787952498/smfcsdnet/gntc0ezeq0lnklovxbnk/CovandExpectationsBookletEnglish_Spanish2026-2027.pdf",
+      "title": "Cov and Expectations Booklet English/Spanish 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:58.582Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

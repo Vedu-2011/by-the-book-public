@@ -1,0 +1,50 @@
+{
+  "cds": "240471150262009",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6cbdb6678236e6e6",
+      "cds": null,
+      "districtCds": "24047115026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1773927623/y115org/oamdyf59mlx0ztyzjrcg/2026-2027StudentHandbookFINALv2.pdf",
+      "title": "2026-2027 Student Handbook (FINAL)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:59.452Z",
+      "kind": "pdf",
+      "pages": 113,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "1ecc8a0bf06a4284",
+      "cds": null,
+      "districtCds": "24047115026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1781622328/y115org/mn45emzqbifbvfeuwpoc/2026-2027StudentHandbookSpanishver2FINAL.pdf",
+      "title": "2026-2027 Student Handbook Spanish ver.2 (FINAL)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:59.776Z",
+      "kind": "pdf",
+      "pages": 113,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "2f8532d195ee8fe5",
+      "cds": null,
+      "districtCds": "24047115026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1712913850/y115org/xdwn9wq33hnjwcfsbhoe/StudentHandbook92022Update.pdf",
+      "title": "StudentHandbook92022Update.pdf",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T22:53:59.901Z",
+      "kind": "pdf",
+      "pages": 117,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

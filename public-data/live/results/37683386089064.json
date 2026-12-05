@@ -1,0 +1,36 @@
+{
+  "cds": "37683386089064",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b7772afb68f141fb",
+      "cds": "37683386089064",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/14VApY-Ke5CYV92X1jsHCTezv_GQ_SI991Ox4HZOpZfA/edit",
+      "title": "Walker Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:10.262Z",
+      "kind": "gdoc",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "394aa11bd07ecdab",
+      "cds": "37683386089064",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/14y8ZtVpy19NXqt4XZdkNp80DXLai4HAao4y80Kxapyo/edit",
+      "title": "Translated  Walker Student Handbook 2025-2026 SPAN",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:11.440Z",
+      "kind": "gdoc",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

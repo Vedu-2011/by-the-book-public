@@ -1,0 +1,36 @@
+{
+  "cds": "19734370115725",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9b744fd6e8db2f29",
+      "cds": "19734370115725",
+      "districtCds": "19734370000000",
+      "scope": "school",
+      "url": "https://www.lifelinecharterschool.com/ourpages/auto/2026/11/11/38008500644670622108/Lifeline-Student-Parent-Handbook-2026-27-English.pdf",
+      "title": "Download 2026–27 handbook (English PDF)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:06.147Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "302cc60b56aaebb8",
+      "cds": "19734370115725",
+      "districtCds": "19734370000000",
+      "scope": "school",
+      "url": "https://www.lifelinecharterschool.com/ourpages/auto/2026/11/11/58937236838707522179/Lifeline-Student-Parent-Handbook-2026-27-Spanish.pdf",
+      "title": "Descargar manual 2026–27 (PDF en español)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:06.175Z",
+      "kind": "pdf",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

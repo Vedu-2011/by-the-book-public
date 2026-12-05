@@ -1,0 +1,22 @@
+{
+  "cds": "12768026008130",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6e008ecd52cc7ed2",
+      "cds": null,
+      "districtCds": "12768020000000",
+      "scope": "district",
+      "url": "https://hdnselpa.org/wp-content/uploads/Handbook-Eligibility-Criteria-for-Special-Education-5-20-21.pdf",
+      "title": "Eligibility Criteria Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:55.707Z",
+      "kind": "pdf",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

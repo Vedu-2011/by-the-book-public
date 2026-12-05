@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "findingId": "19734456014369:743d50d517a42b8a:recess-punishment:p13",
+  "findingIds": [
+    "19734456014369:743d50d517a42b8a:recess-punishment:p13"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "743d50d517a42b8a",
+    "title": "2023.24 parent handbook .docx",
+    "url": "https://resources.finalsite.net/images/v1753719914/hlpschoolsorg/ho29wjfu8ptszaugzdyb/2025-2026ParentHandbook.pdf",
+    "fileHash": "330ed99ceea44e6f04fc3073a3df5574b9721709de128bc7dc7215d5d7342267",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/743d50d517a42b8a.jsonl"
+  },
+  "page": 13,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "ac452f5a91eb"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "recess detention or parent teacher conference by phone or in person",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Students breaking the above rules will be subject to the following actions by the teacher in charge",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Students breaking the above rules will be subject to the following actions by the teacher in charge",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "recess detention or parent teacher conference by phone or in person",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "passages": [
+      {
+        "page": 6,
+        "start": 1331,
+        "end": 2176,
+        "why": "definition"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001849,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "recess detention or parent teacher conference by phone or in person"
+          ],
+          "force": [
+            "Students breaking the above rules will be subject to the following actions by the teacher in charge"
+          ],
+          "reason": [
+            "Students breaking the above rules will be subject to the following actions by the teacher in charge"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        -1,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "d2d33135487193c1f903b7347296a4da4654d2584974ac5053ad162abd473715",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:24.902Z"
+}

@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-wic-601-3",
+  "code": "wic",
+  "section": "601.3",
+  "status": "in_force",
+  "changeDate": "2021-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a50c62d3f4f3ce0f",
+      "familyId": "CA-district:21102150000000:|attendance review board sarbhandbook4",
+      "title": "School Attendance Review Board Handbook",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        34
+      ],
+      "quotes": []
+    }
+  ]
+}

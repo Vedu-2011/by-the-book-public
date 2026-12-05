@@ -1,0 +1,50 @@
+{
+  "cds": "19647330131722",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5ad7874ac3d54bff",
+      "cds": "19647330131722",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1786417317/fentoncharternet/la0uhhipsqmgo4n2jag7/ENGLISHStudentHandbook26-27FINAL.pdf",
+      "title": "ENGLISHStudentHandbook26-27FINAL.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:51.709Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "eef24676ce09f00c",
+      "cds": "19647330131722",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1786417317/fentoncharternet/vffgtj6m8jqpxbwjrkoe/SPANISHStudentHandbook26-27FINAL.pdf",
+      "title": "SPANISHStudentHandbook26-27FINAL.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:51.729Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "5a4fe3039567079e",
+      "cds": "19647330131722",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1754591592/fentoncharternet/txhwjfauw4wbbonthjxr/StudentAgreement_HandbookEnglish25-26.pdf",
+      "title": "StudentAgreement_HandbookEnglish25-26.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:15:52.493Z",
+      "kind": "pdf",
+      "pages": 46,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

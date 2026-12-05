@@ -1,0 +1,50 @@
+{
+  "cds": "36677106110670",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "edfb2f964462ca01",
+      "cds": null,
+      "districtCds": "36677100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790867144/fusdnet/lke8g2jro8t5dv7ubcfj/2026-2027ParentHandbookEnglish.pdf",
+      "title": "PowerPoint Presentation",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:58.056Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ef6717f5da1a9dfe",
+      "cds": null,
+      "districtCds": "36677100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1754679137/fusdnet/ywtph4qsxcqbxjgs1siv/Handbook-Induction2025-26.pdf",
+      "title": "Induction Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:16:58.530Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e48bf46ce65c9d3b",
+      "cds": null,
+      "districtCds": "36677100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790867313/fusdnet/vvjcqxbjj7zrjhnkucue/2026-2027ParentHandbookSpanish.pdf",
+      "title": "PowerPoint Presentation",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:58.382Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

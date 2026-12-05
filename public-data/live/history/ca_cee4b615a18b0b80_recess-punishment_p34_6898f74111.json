@@ -1,0 +1,42 @@
+{
+  "id": "ca:cee4b615a18b0b80:recess-punishment:p34:6898f74111",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "cee4b615a18b0b80",
+  "sourceUrl": "https://lashonacademy.org/wp-content/uploads/2026/06/Lashon-Parent-Student-Handbook-2026-2027-as-of-6-10-2026.pdf",
+  "page": 34,
+  "quote": "Classroom/Campus ● Beautification ● Loss of ● Recess/lunch ● Probationary behavior agreement/contract",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "19101990128025:cee4b615a18b0b80:recess-punishment:p34",
+    "19101990139170:cee4b615a18b0b80:recess-punishment:p34"
+  ],
+  "cds": [
+    "19101990128025",
+    "19101990139170"
+  ],
+  "linkUsed": "https://lashonacademy.org/wp-content/uploads/2026/06/Lashon-Parent-Student-Handbook-2026-2027-as-of-6-10-2026.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2026-07-17",
+      "timestamp": "20260717120958",
+      "archiveUrl": "https://web.archive.org/web/20260717120958/https://lashonacademy.org/wp-content/uploads/2026/06/Lashon-Parent-Student-Handbook-2026-2027-as-of-6-10-2026.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-07-17",
+  "lastSeen": "2026-07-17",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

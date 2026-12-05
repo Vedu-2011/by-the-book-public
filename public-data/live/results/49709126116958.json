@@ -1,0 +1,79 @@
+{
+  "cds": "49709126116958",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "49709126116958:c8a7c1b5ec341544:recess-punishment:p10",
+      "cds": "49709126116958",
+      "docId": "c8a7c1b5ec341544",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "2. Think Sheet which includes a time out period that occurs during the student’s recess. The Think Sheet is sent home to be signed by guardian and if not returned the student continues to miss recesses.",
+      "page": 10,
+      "sourceUrl": "https://www.kstreet.org/_files/ugd/34f37d_37172d49e32644358e0ee20f62cdd5c8.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.319Z",
+      "lastSeen": "2026-11-29T09:00:00.321Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c8a7c1b5ec341544:recess-punishment:10:Think Sheet which includes a tim",
+        "c8a7c1b5ec341544:recess-punishment:10:2. Think Sheet which includes a "
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "ba1febcc66be4e46",
+      "cds": "49709126116958",
+      "districtCds": "49709120000000",
+      "scope": "school",
+      "url": "https://www.kstreet.org/_files/ugd/34f37d_05e64401cd6f4f3e861aa6b6d060197b.pdf",
+      "title": "Manual para padres",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:52.013Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "c8a7c1b5ec341544",
+      "cds": "49709126116958",
+      "districtCds": "49709120000000",
+      "scope": "school",
+      "url": "https://www.kstreet.org/_files/ugd/34f37d_37172d49e32644358e0ee20f62cdd5c8.pdf",
+      "title": "Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T21:35:52.674Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b39776cef6260bd9",
+      "cds": "49709126116958",
+      "districtCds": "49709120000000",
+      "scope": "school",
+      "url": "https://www.kstreet.org/_files/ugd/34f37d_5e24edd4b186446f9992306d1884af3c.pdf",
+      "title": "Parent and Family Handbook 2026-Spanish Version",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:01:06.642Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

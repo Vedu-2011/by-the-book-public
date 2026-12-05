@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-52612",
+  "code": "edc",
+  "section": "52612",
+  "status": "in_force",
+  "changeDate": "2012-01-01",
+  "handbooks": [
+    {
+      "handbookId": "b30f2b3714a7dad9",
+      "familyId": "CA-district:58727440000000:|annual notification to guardians 3600f456 4de5 41d9 a487 b0d61c6c0c34",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        16
+      ],
+      "quotes": []
+    }
+  ]
+}

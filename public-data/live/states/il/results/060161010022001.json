@@ -1,0 +1,36 @@
+{
+  "cds": "060161010022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d642abb866ddbd0f",
+      "cds": "060161010022001",
+      "districtCds": "06016101002",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1bNDRyN_lHqVVdiN4B1zgIts2kxL8eXYRH0yf6mkI56g/edit",
+      "title": "McClure Parent/Student Handbook 2026-2027 (Updated Sept 2026)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:31.131Z",
+      "kind": "gdoc",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c87d7226dfb5d8d0",
+      "cds": "060161010022001",
+      "districtCds": "06016101002",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1So7voIOK6kV2g4vkXoJsBZH6RtNXptQ9/edit",
+      "title": "Elementary Handbook September 2026.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:31.701Z",
+      "kind": "gdoc",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,95 @@
+{
+  "cds": "58-I023:130",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "58-I023:130:ae75279e703642a6:ok-recess:p16",
+      "cds": "58-I023:130",
+      "docId": "ae75279e703642a6",
+      "ruleId": "ok-recess",
+      "level": "possible",
+      "quote": "Loss of special classes, or activities. REMOVE , or recess (all or part)",
+      "page": 16,
+      "sourceUrl": "https://miamiwardogs.com/wp-content/uploads/2026/08/Upper-Elementary-2026-2027-Student-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:33:01.013Z",
+      "lastSeen": "2026-11-28T05:33:01.013Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ae75279e703642a6:ok-recess:16:Loss of special classes, or acti",
+        "58-I023:130:ae75279e703642a6:ok-recess:p16"
+      ]
+    },
+    {
+      "id": "58-I023:130:ae75279e703642a6:ok-recess:p17",
+      "cds": "58-I023:130",
+      "docId": "ae75279e703642a6",
+      "ruleId": "ok-recess",
+      "level": "possible",
+      "quote": "CONSEQUENCE: Classroom management techniques: teacher/student conference, parent contact, detention, and other techniques. Detentions may be after school. REMOVE: or during recess.",
+      "page": 17,
+      "sourceUrl": "https://miamiwardogs.com/wp-content/uploads/2026/08/Upper-Elementary-2026-2027-Student-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:33:06.053Z",
+      "lastSeen": "2026-11-28T05:33:18.674Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ae75279e703642a6:ok-recess:17:CONSEQUENCE: Classroom managemen",
+        "58-I023:130:ae75279e703642a6:ok-recess:p17",
+        "ae75279e703642a6:ok-recess:17:Detentions may be after school. "
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "ae75279e703642a6",
+      "cds": null,
+      "districtCds": "58-I023",
+      "scope": "district",
+      "url": "https://miamiwardogs.com/wp-content/uploads/2026/08/Upper-Elementary-2026-2027-Student-Handbook.pdf",
+      "title": "Upper Elementary",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:08.007Z",
+      "kind": "pdf",
+      "pages": 63,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ee6d892e554e6e89",
+      "cds": null,
+      "districtCds": "58-I023",
+      "scope": "district",
+      "url": "https://miamiwardogs.com/wp-content/uploads/2026/08/Lower-Elementary-Handbook-2026-2027.pdf",
+      "title": "Lower Elementary",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:08.526Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

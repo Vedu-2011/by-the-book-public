@@ -1,0 +1,36 @@
+{
+  "cds": "070161470021001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ad6cb3d6ed3cf79e",
+      "cds": null,
+      "districtCds": "07016147002",
+      "scope": "district",
+      "url": "https://whd147-cdn.fxbrt.com/downloads/whd_district/sy27_student_handbook-_english_1.pdf",
+      "title": "SY27 Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:48.918Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f65136377babe2c8",
+      "cds": null,
+      "districtCds": "07016147002",
+      "scope": "district",
+      "url": "https://whd147-cdn.fxbrt.com/downloads/whd_district/sy27_student_handbook-_spanish_2_1.pdf",
+      "title": "Spanish Copy of 26-17 WHD147 Student Handbook - Updated 08.10.26",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:49.759Z",
+      "kind": "pdf",
+      "pages": 73,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

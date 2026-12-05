@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-64001-sub-g1",
+  "code": "edc",
+  "section": "64001",
+  "status": "in_force",
+  "changeDate": "2019-07-01",
+  "handbooks": [
+    {
+      "handbookId": "b4d68d0cd9fed8b8",
+      "familyId": "CA-school:37683040000000:37683046107999|general-handbook:mt woodson elementary edit",
+      "title": "Mt. Woodson Elementary Parent/Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683046107999"
+      ],
+      "pages": [
+        27
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "f24ddd78717347f2",
+      "familyId": "CA-school:37683040000000:37683040131268|general-handbook:rcms edit",
+      "title": "RCMS Parent/Student Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37683040131268"
+      ],
+      "pages": [
+        30
+      ],
+      "quotes": []
+    }
+  ]
+}

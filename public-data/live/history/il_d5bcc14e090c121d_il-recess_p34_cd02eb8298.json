@@ -1,0 +1,39 @@
+{
+  "id": "il:d5bcc14e090c121d:il-recess:p34:cd02eb8298",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "d5bcc14e090c121d",
+  "sourceUrl": "https://www.qps.org/wp-content/uploads/2026-27-ECFC-Family-Handbook-1.docx.pdf",
+  "page": 34,
+  "quote": "Check-In/Check-Out (CICO) Change in Environment Individualized Instruction-SEL Alternate Recess (PK-5) Loss of Privileges Verbal Apology",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "010011720222004:d5bcc14e090c121d:il-recess:p34",
+    "010011720222006:d5bcc14e090c121d:il-recess:p34",
+    "010011720222009:d5bcc14e090c121d:il-recess:p34",
+    "010011720222016:d5bcc14e090c121d:il-recess:p34",
+    "010011720222017:d5bcc14e090c121d:il-recess:p34",
+    "010011720223004:d5bcc14e090c121d:il-recess:p34",
+    "010011720223005:d5bcc14e090c121d:il-recess:p34"
+  ],
+  "cds": [
+    "010011720222004",
+    "010011720222006",
+    "010011720222009",
+    "010011720222016",
+    "010011720222017",
+    "010011720223004",
+    "010011720223005"
+  ],
+  "linkUsed": "https://www.qps.org/wp-content/uploads/2026-27-ECFC-Family-Handbook-1.docx.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

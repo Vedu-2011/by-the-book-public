@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-edc-56326",
+  "code": "edc",
+  "section": "56326",
+  "status": "in_force",
+  "changeDate": "1992-09-21",
+  "handbooks": [
+    {
+      "handbookId": "20a7cc35e5ffcfe9",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:edit",
+      "title": "Parent Handbook 23-24.doc",
+      "schoolYear": "2023-24",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7d05ca61c7fb810",
+      "familyId": "CA-school:08618200000000:08618200137729|general-handbook:usa edit",
+      "title": "USA Parent Handbook 25-26.docx",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "08618200137729"
+      ],
+      "pages": [
+        24
+      ],
+      "quotes": []
+    }
+  ]
+}

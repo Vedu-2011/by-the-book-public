@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-48911-sub-b",
+  "code": "edc",
+  "section": "48911",
+  "status": "in_force",
+  "changeDate": "2023-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a1fcf11bd76e3018",
+      "familyId": "CA-district:19734370000000:|general-handbook",
+      "title": "26-27 cover english C",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        59
+      ],
+      "quotes": []
+    }
+  ]
+}

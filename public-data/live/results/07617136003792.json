@@ -1,0 +1,52 @@
+{
+  "cds": "07617136003792",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07617136003792:0d385873307e3c86:recess-punishment:p10",
+      "cds": "07617136003792",
+      "docId": "0d385873307e3c86",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Depending on the severity and frequency of incidents, consequences may include but are not limited to the following: warning, verbal or written apology, parent contact by student, teacher, and/or principal, restriction from playground at recess or at lunch",
+      "page": 10,
+      "sourceUrl": "https://docs.google.com/document/d/1RaxN2nhAkoz4r3dh5skiWxEZPildXfCJikbCqJ9AXoM/edit",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:00.359Z",
+      "lastSeen": "2026-11-29T09:00:00.359Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0d385873307e3c86:recess-punishment:10:Depending on the severity and fr"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "0d385873307e3c86",
+      "cds": "07617136003792",
+      "districtCds": "07617130000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1RaxN2nhAkoz4r3dh5skiWxEZPildXfCJikbCqJ9AXoM/edit",
+      "title": "SPR 2025-2026 Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:35:53.510Z",
+      "kind": "gdoc",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

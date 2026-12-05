@@ -1,0 +1,36 @@
+{
+  "cds": "33670906032213",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b7103baeaf765ff9",
+      "cds": null,
+      "districtCds": "33670900000000",
+      "scope": "district",
+      "url": "https://jurupausd.org/schools/RusticLaneElementary/PublishingImages/Pages/Parent%20Handbook/RLE%20Student%20Parent%20Handbook%202025_26.pdf",
+      "title": "RLE Student Parent Handbook 2025/26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:18.106Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "49dd8cef1f84e555",
+      "cds": null,
+      "districtCds": "33670900000000",
+      "scope": "district",
+      "url": "https://jurupausd.org/schools/RusticLaneElementary/PublishingImages/Pages/Parent%20Handbook/RLE%20Student%20Parent%20Handbook%2025-26%20(Spanish).pdf",
+      "title": "RLE Student Parent Handbook 25-26 (Spanish)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:19:18.148Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

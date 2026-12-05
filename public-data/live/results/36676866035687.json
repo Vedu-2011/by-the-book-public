@@ -1,0 +1,36 @@
+{
+  "cds": "36676866035687",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "963215e133a10a8f",
+      "cds": null,
+      "districtCds": "36676860000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1779465351/coltonk12caus/uwsmantwf1xj8tr9qago/CJUSDAIHandbook.pdf",
+      "title": "CJUSDAIHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:58.668Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e7ef7ab1305ecb77",
+      "cds": null,
+      "districtCds": "36676860000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785875331/coltonk12caus/vole9vt07t8vecp1alfd/CJUSDDistrictVolunteerHandbookApplication2026-271.pdf",
+      "title": "CJUSDDistrictVolunteerHandbookApplication2026-271.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:59.155Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

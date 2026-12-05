@@ -1,0 +1,36 @@
+{
+  "cds": "37681146038301",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d4d749589af12559",
+      "cds": "37681146038301",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://www.fuesd.org/wp-content/uploads/2020/01/FUESD-Evaluation-Handbook.pdf",
+      "title": "Evaluation Hand Book",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:16:03.005Z",
+      "kind": "pdf",
+      "pages": 125,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ecfa5271b1f2c8af",
+      "cds": "37681146038301",
+      "districtCds": "37681140000000",
+      "scope": "school",
+      "url": "https://mfp.fuesd.org/wp-content/uploads/2026/07/MFP-Handbook-1.pdf",
+      "title": "Microsoft Word - MFP Student_Parent Handbook 21-22.docx",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:16:15.312Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

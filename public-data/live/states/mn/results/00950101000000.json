@@ -1,0 +1,50 @@
+{
+  "cds": "00950101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c0f0bf7ad601064f",
+      "cds": null,
+      "districtCds": "00950100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1Ey_StF22s9jwEwWmWvz9vvrHiUCUjgg_QXt7BfvquMc/edit",
+      "title": "Student Activities Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:26.650Z",
+      "kind": "gdoc",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0b53d8b6bb59ad2b",
+      "cds": null,
+      "districtCds": "00950100000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1UhBvSEMBQGm1s55SzEVsbQOVdHcnM0JI/edit",
+      "title": "26-27 Student Handbook FINAL.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:26.838Z",
+      "kind": "gdoc",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0900d9e0377d4ebb",
+      "cds": null,
+      "districtCds": "00950100000000",
+      "scope": "district",
+      "url": "https://www.isd95.org/UserFiles/Servers/Server_72005/File/26-27/Data%20Privacy%20Annual%20Notice.pdf",
+      "title": "Annual Parent Notice Regarding Data Privacy",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:39:31.913Z",
+      "kind": "pdf",
+      "pages": 2,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

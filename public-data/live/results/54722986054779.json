@@ -1,0 +1,107 @@
+{
+  "cds": "54722986054779",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "54722986054779:467f7a58dbf1bb4d:recess-punishment:p27",
+      "cds": "54722986054779",
+      "docId": "467f7a58dbf1bb4d",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "A teacher may restrict for disciplinary purposes the time a pupil under his/her supervision is allowed for recess (E.C.44807.5).",
+      "page": 27,
+      "sourceUrl": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:34.383Z",
+      "lastSeen": "2026-11-29T09:00:34.383Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "467f7a58dbf1bb4d:recess-punishment:27:A teacher may restrict for disci"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "54722986054779:467f7a58dbf1bb4d:defiance-suspension:p34",
+      "cds": "54722986054779",
+      "docId": "467f7a58dbf1bb4d",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "The student will be suspended from school for defiance (may be off or on-campus suspension) for one day",
+      "page": 34,
+      "sourceUrl": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:34.393Z",
+      "lastSeen": "2026-11-29T09:00:34.401Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "467f7a58dbf1bb4d:defiance-suspension:34:The student will be suspended fr"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "467f7a58dbf1bb4d",
+      "cds": "54722986054779",
+      "districtCds": "54722980000000",
+      "scope": "school",
+      "url": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/student_handbook_25-26_edition-updated.pdf",
+      "title": "Parent-Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:39.549Z",
+      "kind": "pdf",
+      "pages": 72,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "13ca561cbe92f390",
+      "cds": "54722986054779",
+      "districtCds": "54722980000000",
+      "scope": "school",
+      "url": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/19-20_wes_p_s_handbook_english.pdf",
+      "title": "Parent & student Handbook",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:27:40.746Z",
+      "kind": "pdf",
+      "pages": 58,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d722686395de4259",
+      "cds": "54722986054779",
+      "districtCds": "54722980000000",
+      "scope": "school",
+      "url": "https://home.woodvilleschools.org/uploads/1/1/2/5/11259260/19-20_wes_p_s_handbook_spanish.pdf",
+      "title": "Parent & student Handbook",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-26T03:27:40.928Z",
+      "kind": "pdf",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

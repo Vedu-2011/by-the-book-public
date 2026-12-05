@@ -1,0 +1,22 @@
+{
+  "cds": "49709536111678",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "77f5c0642134242d",
+      "cds": "49709536111678",
+      "districtCds": "49709530000000",
+      "scope": "school",
+      "url": "https://www.sonomacharterschool.org/_files/ugd/c8908d_4020c50d322a40dab27a6e4e34409a6f.pdf",
+      "title": "SCS Student _Parent Handbook 24-25.docx",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-25T21:37:02.917Z",
+      "kind": "pdf",
+      "pages": 32,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

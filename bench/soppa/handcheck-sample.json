@@ -1,0 +1,27 @@
+{
+  "basis": "automated outcomes before manual corrections",
+  "foundSeed": 20261203,
+  "notFoundSeed": 20261202,
+  "found": [
+    24,
+    95,
+    54,
+    75,
+    62,
+    82,
+    63,
+    42
+  ],
+  "notFound": [
+    33,
+    51,
+    19,
+    100,
+    55,
+    25,
+    76,
+    46,
+    66,
+    96
+  ]
+}

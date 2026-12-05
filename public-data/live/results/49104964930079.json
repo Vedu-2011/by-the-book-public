@@ -1,0 +1,51 @@
+{
+  "cds": "49104964930079",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "49104964930079:0b0dacd91a9d3b05:defiance-suspension:p18",
+      "cds": "49104964930079",
+      "docId": "0b0dacd91a9d3b05",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Disrupting school activities, swearing at staff, making threatening remarks, or defying authority will result in disciplinary action, including parent conferences, parent attendance at school and/or suspension.",
+      "page": 18,
+      "sourceUrl": "https://resources.finalsite.net/images/v1791824383/scoeorg/a9yqxhyev2i2irlgrfam/26-27HandbookStudentandFamily.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.048Z",
+      "lastSeen": "2026-11-29T09:00:03.048Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0b0dacd91a9d3b05:defiance-suspension:18:Disrupting school activities, sw"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "0b0dacd91a9d3b05",
+      "cds": null,
+      "districtCds": "49104960000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1791824383/scoeorg/a9yqxhyev2i2irlgrfam/26-27HandbookStudentandFamily.pdf",
+      "title": "26-27 Handbook Student and Family .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:57.083Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

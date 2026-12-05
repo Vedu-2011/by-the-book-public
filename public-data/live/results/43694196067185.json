@@ -1,0 +1,36 @@
+{
+  "cds": "43694196067185",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "645f117be8d216a3",
+      "cds": "43694196067185",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://bluehills.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Blue Hills Elementary School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.285Z",
+      "kind": "html",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "eb8af16b045d75a0",
+      "cds": "43694196067185",
+      "districtCds": "43694190000000",
+      "scope": "school",
+      "url": "https://miller.cusdk8.org/about-us/handbook",
+      "title": "Handbook - Miller Middle School",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.289Z",
+      "kind": "html",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

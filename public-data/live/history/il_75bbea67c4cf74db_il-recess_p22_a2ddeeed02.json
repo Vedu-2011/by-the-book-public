@@ -1,0 +1,27 @@
+{
+  "id": "il:75bbea67c4cf74db:il-recess:p22:a2ddeeed02",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "75bbea67c4cf74db",
+  "sourceUrl": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+  "page": 22,
+  "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "410570020262008:75bbea67c4cf74db:il-recess:p22"
+  ],
+  "cds": [
+    "410570020262008"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

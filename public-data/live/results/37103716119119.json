@@ -1,0 +1,94 @@
+{
+  "cds": "37103716119119",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37103716119119:84775980660c9bb3:recess-punishment:p8",
+      "cds": "37103716119119",
+      "docId": "84775980660c9bb3",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "After 5 tardies, students will be required to make up missed time at recess.",
+      "page": 8,
+      "sourceUrl": "https://www.lfcsinc.org/wp-content/uploads/2026/09/2026-27_LFCS_K-8_Student_Handbook_proof_v4.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.595Z",
+      "lastSeen": "2026-11-29T09:00:20.595Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "84775980660c9bb3:recess-punishment:8:After 5 tardies, students will b"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "37103716119119:84775980660c9bb3:defiance-suspension:p15",
+      "cds": "37103716119119",
+      "docId": "84775980660c9bb3",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "3rd offense – Parent conference, possible suspension Defiance of Authority Defiance refers to the refusal by a student to follow the directions of a school employee.",
+      "page": 15,
+      "sourceUrl": "https://www.lfcsinc.org/wp-content/uploads/2026/09/2026-27_LFCS_K-8_Student_Handbook_proof_v4.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.605Z",
+      "lastSeen": "2026-11-29T09:00:20.605Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "84775980660c9bb3:defiance-suspension:15:3rd offense – Parent conference,"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "84775980660c9bb3",
+      "cds": "37103716119119",
+      "districtCds": "37103710000000",
+      "scope": "school",
+      "url": "https://www.lfcsinc.org/wp-content/uploads/2026/09/2026-27_LFCS_K-8_Student_Handbook_proof_v4.pdf",
+      "title": "Download Now",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:04.032Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "79a16ad5423a8533",
+      "cds": "37103716119119",
+      "districtCds": "37103710000000",
+      "scope": "school",
+      "url": "https://www.lfcsinc.org/wp-content/uploads/2026/09/2026-27_LFCS_High-School_Handbook_proof_v5.pdf",
+      "title": "Download Now",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:05.390Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

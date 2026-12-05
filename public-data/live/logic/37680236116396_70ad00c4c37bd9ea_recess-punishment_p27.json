@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37680236116396:70ad00c4c37bd9ea:recess-punishment:p27",
+  "findingIds": [
+    "37680236116396:70ad00c4c37bd9ea:recess-punishment:p27"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "70ad00c4c37bd9ea",
+    "title": "TMESStudentParentHandbook2026-20271.pdf",
+    "url": "https://resources.finalsite.net/images/v1784133819/cvesdorg/nunjpzujucmoe1qgclvj/TMESStudentParentHandbook2026-20271.pdf",
+    "fileHash": "217153052ec5de27cd892a84ceb3d568ae34042620f4a31377b1cf36c9e5ee73",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/70ad00c4c37bd9ea.jsonl"
+  },
+  "page": 27,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "9209c8d0821c"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Break from recess and lunch recess",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Break from recess and lunch recess",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Behavior Intervention Plan/Agreement Form • Assign student to assist lower-level students • Behavior Reflection Sheets • Break from recess and lunch recess",
+      "page": 27,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Break from recess and lunch recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "passages": [
+      {
+        "page": 24,
+        "start": 0,
+        "end": 897,
+        "why": "except"
+      },
+      {
+        "page": 4,
+        "start": 426,
+        "end": 1326,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0002428,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Break from recess and lunch recess"
+          ],
+          "force": [
+            "Break from recess and lunch recess"
+          ],
+          "reason": [
+            "Behavior Intervention Plan/Agreement Form • Assign student to assist lower-level students • Behavior Reflection Sheets • Break from recess and lunch recess"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "98face81ba6207342eecc29603c1c6898f7be41d2b78d0c3e7f4ee044225d0b6",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:36.429Z"
+}

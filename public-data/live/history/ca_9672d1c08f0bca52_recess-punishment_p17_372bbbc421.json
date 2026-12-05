@@ -1,0 +1,27 @@
+{
+  "id": "ca:9672d1c08f0bca52:recess-punishment:p17:372bbbc421",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "9672d1c08f0bca52",
+  "sourceUrl": "https://docs.google.com/document/d/1JmzllGm03sqzu1JP-5Vym5_3ehw4ojdhO2MVi39u0vE/edit",
+  "page": 17,
+  "quote": "These include (but are not limited to) conferences, counseling, recess restriction, in-school suspension, and/or student student teams.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "44697576049571:9672d1c08f0bca52:recess-punishment:p17"
+  ],
+  "cds": [
+    "44697576049571"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1JmzllGm03sqzu1JP-5Vym5_3ehw4ojdhO2MVi39u0vE/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

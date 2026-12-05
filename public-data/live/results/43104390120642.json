@@ -1,0 +1,50 @@
+{
+  "cds": "43104390120642",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d82c5fe10909c739",
+      "cds": "43104390120642",
+      "districtCds": "43104390000000",
+      "scope": "school",
+      "url": "https://www.rocketshipschools.org/wp-content/uploads/2026/06/RSED-CA-SY-26-27-Student-Parent-Handbook_Vietnamese.pdf",
+      "title": "Family Handbook (Vietnamese)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:45.361Z",
+      "kind": "pdf",
+      "pages": 180,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5617545bb710c58c",
+      "cds": "43104390120642",
+      "districtCds": "43104390000000",
+      "scope": "school",
+      "url": "https://www.rocketshipschools.org/wp-content/uploads/2026/06/RSED-CA-SY-26-27-Student-Parent-Handbook-_Spanish.pdf",
+      "title": "Family Handbook (Spanish)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:46.807Z",
+      "kind": "pdf",
+      "pages": 183,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "0fd7bd0313b44a7f",
+      "cds": "43104390120642",
+      "districtCds": "43104390000000",
+      "scope": "school",
+      "url": "https://www.rocketshipschools.org/wp-content/uploads/2026/06/RSED-CA-SY-26-27-Student-Parent-Handbook-1.pdf",
+      "title": "Family Handbook (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:36:48.949Z",
+      "kind": "pdf",
+      "pages": 193,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

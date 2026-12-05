@@ -1,0 +1,36 @@
+{
+  "cds": "19647330136986",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "78ee793e9a9a1fe4",
+      "cds": "19647330136986",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "http://www.stemprepelementary.org/wp-content/uploads/2026/07/SPES-Family-Student-Handbook-2026-2027-English.pdf",
+      "title": "SPES Family Student Handbook 2026-2027 (English)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:47.677Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "38019d9c3e4aa382",
+      "cds": "19647330136986",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "http://www.stemprepelementary.org/wp-content/uploads/2026/07/SPES-Family-Student-Handbook-2026-2027-Spanish-1.pdf",
+      "title": "SPES Family Student Handbook 2026-2027 (Spanish)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:47.994Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "findingId": "57726786056303:b712ff473a493c53:recess-punishment:p14",
+  "findingIds": [
+    "57726786056303:b712ff473a493c53:recess-punishment:p14"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "b712ff473a493c53",
+    "title": "Copy of Copy of Copy of Willett Handbook 2025-26",
+    "url": "https://willett.djusd.net/UserFiles/Servers/Server_1996790/File/Willett%20Family%20Handbook%202025-26.pdf",
+    "fileHash": "4fd061b2b7fa8188f65663ea15361b951f72558bac4b556d130d7146c3bcc5e7",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/b712ff473a493c53.jsonl"
+  },
+  "page": 14,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "d1061b8790bf"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Loss of recess-will not interfere with the mandatory 30 minutes of recess.",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Consequences for 1st Time or Less Serious Offenses",
+      "page": 14,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Consequences for 1st Time or Less Serious Offenses: ● Loss of recess-will not interfere with the mandatory 30 minutes of recess.",
+      "why": "words are not in the passage",
+      "from": "reader"
+    }
+  ],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "force",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Loss of recess-will not interfere with the mandatory 30 minutes of recess.",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say whether this must or may happen; this case takes \"may happen\".",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "passages": [
+      {
+        "page": 12,
+        "start": 1346,
+        "end": 2246,
+        "why": "in accordance with"
+      },
+      {
+        "page": 12,
+        "start": 2527,
+        "end": 3427,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0002015,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [],
+        "reasons": [
+          "misbehavior"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Loss of recess-will not interfere with the mandatory 30 minutes of recess."
+          ],
+          "reason": [
+            "Consequences for 1st Time or Less Serious Offenses"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "c82246aaebd13667e468fb7ed73e49665c7ab7e08fedd5ae98ae2d080aec0226",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force"
+    ],
+    "cases": 8,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "2e0bb2e04e843d75f1c3f676729f1130a11d0ab7f5fb01ff696f6eca6f2ae57b",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:57.181Z"
+}

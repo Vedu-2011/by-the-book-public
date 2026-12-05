@@ -1,0 +1,35 @@
+{
+  "id": "il:add2af50b9f265a6:il-recess:p4:e1d2d07cbc",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "add2af50b9f265a6",
+  "sourceUrl": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2026-2027%20Student%20Handbook%20Elementary%20-%20FINAL%20.pdf",
+  "page": 4,
+  "quote": "Disciplinary Measures 37 Corporal Punishment 38 Lunch/Recess/After School Detention 38 In-School Suspension 38",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "480723230262002:add2af50b9f265a6:il-recess:p4",
+    "480723230262003:add2af50b9f265a6:il-recess:p4",
+    "480723230262004:add2af50b9f265a6:il-recess:p4",
+    "480723230262005:add2af50b9f265a6:il-recess:p4",
+    "480723230262006:add2af50b9f265a6:il-recess:p4"
+  ],
+  "cds": [
+    "480723230262002",
+    "480723230262003",
+    "480723230262004",
+    "480723230262005",
+    "480723230262006"
+  ],
+  "linkUsed": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2026-2027%20Student%20Handbook%20Elementary%20-%20FINAL%20.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

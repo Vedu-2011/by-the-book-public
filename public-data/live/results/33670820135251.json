@@ -1,0 +1,65 @@
+{
+  "cds": "33670820135251",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "33670820135251:690e7c311351d9d4:recess-punishment:p11",
+      "cds": "33670820135251",
+      "docId": "690e7c311351d9d4",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school.",
+      "page": 11,
+      "sourceUrl": "https://docs.google.com/document/d/1rGjRN8XesJfGPcteEJwcJEKslk6V2yWcO25ktgRyu0k/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:18.304Z",
+      "lastSeen": "2026-11-29T09:00:18.304Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "690e7c311351d9d4:recess-punishment:11:Interventions include Alternativ"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "690e7c311351d9d4",
+      "cds": "33670820135251",
+      "districtCds": "33670820000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1rGjRN8XesJfGPcteEJwcJEKslk6V2yWcO25ktgRyu0k/edit",
+      "title": "HES Parent/Student Handbook 2026-27 English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:19.885Z",
+      "kind": "gdoc",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "12bcf6a244fd0890",
+      "cds": "33670820135251",
+      "districtCds": "33670820000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1sjexAkOocUem9N07hYijuV1Vxfy7PbaJJiRm9mTliHI/edit",
+      "title": "HES Parent/Student Handbook 2026-27 Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:20.310Z",
+      "kind": "gdoc",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

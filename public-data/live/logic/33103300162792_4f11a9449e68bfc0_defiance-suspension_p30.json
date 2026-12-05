@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "findingId": "33103300162792:4f11a9449e68bfc0:defiance-suspension:p30",
+  "findingIds": [
+    "33103300162792:4f11a9449e68bfc0:defiance-suspension:p30"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "4f11a9449e68bfc0",
+    "title": "VCPS Parent Student Handbook 2025-2026",
+    "url": "https://vistalagoglobalacademy.org/files/galleries/VCPS_Parent_Student_Handbook_2025-26_(Final).pdf",
+    "fileHash": "861e2cd264ffe42479876fbc1adb04d1edeb0d01509826cf1759565a70cbad11",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/4f11a9449e68bfc0.jsonl"
+  },
+  "page": 30,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "999b2f6ca689"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "is subject to disciplinary action, including removal from the bus transportation program or suspension",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "other",
+      "words": "removal from the bus transportation program",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "is subject to disciplinary action, including removal from the bus transportation program or suspension",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Any student who engages in misconduct",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "disrupts school bus travel",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "disrespects the school bus driver",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "if the behavior rises to the",
+      "page": 30,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "forbidden",
+      "words": "No student may be suspended or expelled willful defiance or disruption.",
+      "page": 42,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "is subject to disciplinary action, including removal from the bus transportation program or suspension",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121
+    ],
+    "passages": [
+      {
+        "page": 14,
+        "start": 0,
+        "end": 750,
+        "why": "unless"
+      },
+      {
+        "page": 14,
+        "start": 1612,
+        "end": 2512,
+        "why": "unless"
+      },
+      {
+        "page": 41,
+        "start": 953,
+        "end": 1853,
+        "why": "unless"
+      },
+      {
+        "page": 42,
+        "start": 3,
+        "end": 903,
+        "why": "in accordance with"
+      },
+      {
+        "page": 42,
+        "start": 1750,
+        "end": 2497,
+        "why": "except"
+      },
+      {
+        "page": 45,
+        "start": 2486,
+        "end": 3213,
+        "why": "except"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "force",
+        "value": "forbidden",
+        "words": "No student may be suspended or expelled willful defiance or disruption.",
+        "page": 42
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "possible",
+    "costUsd": 0.0007229000000000001,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension",
+          "other"
+        ],
+        "forces": [
+          "allowed",
+          "forbidden"
+        ],
+        "reasons": [
+          "misbehavior",
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "is subject to disciplinary action, including removal from the bus transportation program or suspension",
+            "removal from the bus transportation program"
+          ],
+          "force": [
+            "is subject to disciplinary action, including removal from the bus transportation program or suspension",
+            "No student may be suspended or expelled willful defiance or disruption."
+          ],
+          "reason": [
+            "Any student who engages in misconduct",
+            "disrupts school bus travel",
+            "disrespects the school bus driver"
+          ],
+          "condition": [
+            "if the behavior rises to the"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "976ea1813536ae2df4d85d0c9d730a32d59672d724b89415bce8bc2ee9be6cd4",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force"
+    ],
+    "cases": 2,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "965ce3d7462a040fbf32a26f3a87610350a5c20ab207d6c4e8f7355270ab4185",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:29.419Z"
+}

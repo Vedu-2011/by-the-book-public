@@ -1,0 +1,50 @@
+{
+  "cds": "56726116055834",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cada3fb9ed5cacc5",
+      "cds": null,
+      "districtCds": "56726110000000",
+      "scope": "district",
+      "url": "https://www.somisusd.org/school-info/student-code-of-conduct",
+      "title": "Student Code Of Conduct - Somis Union Elementary School District",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:46.070Z",
+      "kind": "html",
+      "pages": 5,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "574dbd3d93b47b9e",
+      "cds": null,
+      "districtCds": "56726110000000",
+      "scope": "district",
+      "url": "https://www.somisusd.org/uploaded/Somis-Student-and-Parent-Handbook-English-2026-2027-Corrected-Verified-2026-10-09.pdf",
+      "title": "2026&ndash;27 handbook: attendance details &rarr;",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:45.296Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ef7caf31b838a0dc",
+      "cds": null,
+      "districtCds": "56726110000000",
+      "scope": "district",
+      "url": "https://www.somisusd.org/uploaded/Somis-Student-and-Parent-Handbook-Spanish-2026-2027-Corrected-Verified-2026-10-09.pdf",
+      "title": "Espa&ntilde;ol (opens in a new tab)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:45.584Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,107 @@
+{
+  "citationId": "ca-edc-47641",
+  "code": "edc",
+  "section": "47641",
+  "status": "in_force",
+  "changeDate": "1999-07-07",
+  "handbooks": [
+    {
+      "handbookId": "1932ce14676b5b59",
+      "familyId": "CA-school:27738250000000:27738256026447|selpa procedural revised may published edit",
+      "title": "SELPA Procedural Handbook, Revised May 2026 (Published).docx",
+      "schoolYear": null,
+      "schoolCds": [
+        "27738256026447"
+      ],
+      "pages": [
+        255
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "b77c101bb76394bd",
+      "familyId": "CA-district:42104210000000:|charter petition charter school petition handbook",
+      "title": "Charter school petition handbook 2021",
+      "schoolYear": null,
+      "schoolCds": [],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "327fb34b51d0ca5a",
+      "familyId": "CA-school:04614240000000:04614240118042|general-handbook:microsoft word bp3000 revised bp3000 student handbook revised",
+      "title": "Microsoft Word - BP3000 - Student Handbook revised 8-11-11",
+      "schoolYear": "2011-12",
+      "schoolCds": [
+        "04614240118042"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "adb4bec8c2bc5661",
+      "familyId": "CA-district:15636690000000:|annual notice to guardians annual notice to guardians",
+      "title": "2026-27 Annual Notice to Parents-Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        3
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "afc7e41eeec720f8",
+      "familyId": "CA-district:15634040000000:|microsoft word englishhandbook26 27",
+      "title": "Microsoft Word - Final English Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [],
+      "pages": [
+        4
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "d7805b936a44dbcf",
+      "familyId": "CA-district:15751680000000:+school:15751680000000:15751686009476|annual notice to guardians annual notice to guardians",
+      "title": "Annual Notice to Parents/Guardians",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "15751686009476"
+      ],
+      "pages": [
+        13
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e4f7d14e181b3759",
+      "familyId": "CA-school:04614240000000:04614240118042|general-handbook:microsoft word 26 27 frcs student handbook",
+      "title": "Microsoft Word - 26-27  Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "04614240118042"
+      ],
+      "pages": [
+        14
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ebfdee02d32f3366",
+      "familyId": "CA-school:54105460000000:54105460124057|general-handbook:edit",
+      "title": "26-27 Parent Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "54105460124057"
+      ],
+      "pages": [
+        69
+      ],
+      "quotes": []
+    }
+  ]
+}

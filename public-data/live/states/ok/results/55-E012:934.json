@@ -1,0 +1,36 @@
+{
+  "cds": "55-E012:934",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "34dd85ad70394fa3",
+      "cds": null,
+      "districtCds": "55-E012",
+      "scope": "district",
+      "url": "https://kippok.org/wp-content/uploads/2024/02/KIPP-OKC-Student-Parent-Handbook-2023-24.docx.pdf",
+      "title": "KIPP OKC Student & Parent Handbook 2023-24.docx",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-28T05:05:06.445Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "234371f671dc65f8",
+      "cds": null,
+      "districtCds": "55-E012",
+      "scope": "district",
+      "url": "https://kippok.org/wp-content/uploads/2024/09/OK-Dyslexia-and-Dysgraphia-Handbook.pdf",
+      "title": "Oklahoma Dyslexia and Dysgraphia Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:07.044Z",
+      "kind": "pdf",
+      "pages": 185,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

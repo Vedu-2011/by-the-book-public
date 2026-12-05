@@ -1,0 +1,36 @@
+{
+  "cds": "56099201U262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "959620925c13e488",
+      "cds": null,
+      "districtCds": "56099201U26",
+      "scope": "district",
+      "url": "https://cdnsm5-ss14.sharpschool.com/UserFiles/Servers/Server_976073/Image/Quick%20Links/Kindergarten%20Registration/26-27%20Kindergarten%20Handbook.pdf",
+      "title": "26-27 Kindergarten Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:25.829Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "750627afb17b35eb",
+      "cds": null,
+      "districtCds": "56099201U26",
+      "scope": "district",
+      "url": "https://cdnsm5-ss14.sharpschool.com/UserFiles/Servers/Server_976073/Image/Quick%20Links/Kindergarten%20Registration/26-27%20Kindergarten%20Handbook%20-%20Spanish.pdf",
+      "title": "26-27 Kindergarten Handbook - Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:26.034Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

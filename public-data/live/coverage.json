@@ -1,0 +1,585 @@
+{
+  "generatedAt": "2026-11-26T06:20:22.174Z",
+  "counties": [
+    {
+      "county": "Alameda",
+      "tried": 291,
+      "withCandidate": 210,
+      "readableSchool": 108,
+      "readableDistrict": 85,
+      "scanned": 0,
+      "none": 43,
+      "blocked": 55
+    },
+    {
+      "county": "Alpine",
+      "tried": 3,
+      "withCandidate": 3,
+      "readableSchool": 1,
+      "readableDistrict": 2,
+      "scanned": 0,
+      "none": 0,
+      "blocked": 0
+    },
+    {
+      "county": "Amador",
+      "tried": 11,
+      "withCandidate": 11,
+      "readableSchool": 0,
+      "readableDistrict": 11,
+      "scanned": 0,
+      "none": 0,
+      "blocked": 0
+    },
+    {
+      "county": "Butte",
+      "tried": 74,
+      "withCandidate": 46,
+      "readableSchool": 19,
+      "readableDistrict": 25,
+      "scanned": 0,
+      "none": 28,
+      "blocked": 2
+    },
+    {
+      "county": "Calaveras",
+      "tried": 17,
+      "withCandidate": 1,
+      "readableSchool": 1,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 16,
+      "blocked": 0
+    },
+    {
+      "county": "Colusa",
+      "tried": 11,
+      "withCandidate": 8,
+      "readableSchool": 1,
+      "readableDistrict": 4,
+      "scanned": 0,
+      "none": 3,
+      "blocked": 3
+    },
+    {
+      "county": "Contra Costa",
+      "tried": 217,
+      "withCandidate": 192,
+      "readableSchool": 39,
+      "readableDistrict": 148,
+      "scanned": 0,
+      "none": 28,
+      "blocked": 2
+    },
+    {
+      "county": "Del Norte",
+      "tried": 12,
+      "withCandidate": 12,
+      "readableSchool": 3,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 8,
+      "blocked": 1
+    },
+    {
+      "county": "El Dorado",
+      "tried": 57,
+      "withCandidate": 35,
+      "readableSchool": 13,
+      "readableDistrict": 11,
+      "scanned": 0,
+      "none": 32,
+      "blocked": 1
+    },
+    {
+      "county": "Fresno",
+      "tried": 252,
+      "withCandidate": 199,
+      "readableSchool": 35,
+      "readableDistrict": 116,
+      "scanned": 0,
+      "none": 52,
+      "blocked": 49
+    },
+    {
+      "county": "Glenn",
+      "tried": 17,
+      "withCandidate": 8,
+      "readableSchool": 1,
+      "readableDistrict": 2,
+      "scanned": 3,
+      "none": 11,
+      "blocked": 0
+    },
+    {
+      "county": "Humboldt",
+      "tried": 62,
+      "withCandidate": 28,
+      "readableSchool": 6,
+      "readableDistrict": 14,
+      "scanned": 0,
+      "none": 31,
+      "blocked": 11
+    },
+    {
+      "county": "Imperial",
+      "tried": 48,
+      "withCandidate": 14,
+      "readableSchool": 0,
+      "readableDistrict": 1,
+      "scanned": 0,
+      "none": 41,
+      "blocked": 6
+    },
+    {
+      "county": "Inyo",
+      "tried": 12,
+      "withCandidate": 2,
+      "readableSchool": 0,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 11,
+      "blocked": 1
+    },
+    {
+      "county": "Kern",
+      "tried": 212,
+      "withCandidate": 110,
+      "readableSchool": 44,
+      "readableDistrict": 46,
+      "scanned": 0,
+      "none": 111,
+      "blocked": 11
+    },
+    {
+      "county": "Kings",
+      "tried": 48,
+      "withCandidate": 25,
+      "readableSchool": 15,
+      "readableDistrict": 7,
+      "scanned": 0,
+      "none": 19,
+      "blocked": 7
+    },
+    {
+      "county": "Lake",
+      "tried": 28,
+      "withCandidate": 8,
+      "readableSchool": 0,
+      "readableDistrict": 7,
+      "scanned": 0,
+      "none": 16,
+      "blocked": 5
+    },
+    {
+      "county": "Lassen",
+      "tried": 15,
+      "withCandidate": 9,
+      "readableSchool": 2,
+      "readableDistrict": 5,
+      "scanned": 1,
+      "none": 7,
+      "blocked": 0
+    },
+    {
+      "county": "Los Angeles",
+      "tried": 1666,
+      "withCandidate": 587,
+      "readableSchool": 192,
+      "readableDistrict": 234,
+      "scanned": 0,
+      "none": 606,
+      "blocked": 634
+    },
+    {
+      "county": "Madera",
+      "tried": 54,
+      "withCandidate": 39,
+      "readableSchool": 1,
+      "readableDistrict": 2,
+      "scanned": 0,
+      "none": 14,
+      "blocked": 37
+    },
+    {
+      "county": "Marin",
+      "tried": 57,
+      "withCandidate": 28,
+      "readableSchool": 6,
+      "readableDistrict": 12,
+      "scanned": 0,
+      "none": 39,
+      "blocked": 0
+    },
+    {
+      "county": "Mariposa",
+      "tried": 11,
+      "withCandidate": 1,
+      "readableSchool": 1,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 10,
+      "blocked": 0
+    },
+    {
+      "county": "Mendocino",
+      "tried": 42,
+      "withCandidate": 11,
+      "readableSchool": 4,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 35,
+      "blocked": 3
+    },
+    {
+      "county": "Merced",
+      "tried": 79,
+      "withCandidate": 44,
+      "readableSchool": 21,
+      "readableDistrict": 19,
+      "scanned": 0,
+      "none": 38,
+      "blocked": 1
+    },
+    {
+      "county": "Modoc",
+      "tried": 7,
+      "withCandidate": 1,
+      "readableSchool": 0,
+      "readableDistrict": 1,
+      "scanned": 0,
+      "none": 6,
+      "blocked": 0
+    },
+    {
+      "county": "Mono",
+      "tried": 6,
+      "withCandidate": 0,
+      "readableSchool": 0,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 6,
+      "blocked": 0
+    },
+    {
+      "county": "Monterey",
+      "tried": 95,
+      "withCandidate": 60,
+      "readableSchool": 8,
+      "readableDistrict": 36,
+      "scanned": 0,
+      "none": 41,
+      "blocked": 10
+    },
+    {
+      "county": "Napa",
+      "tried": 30,
+      "withCandidate": 26,
+      "readableSchool": 18,
+      "readableDistrict": 8,
+      "scanned": 0,
+      "none": 4,
+      "blocked": 0
+    },
+    {
+      "county": "Nevada",
+      "tried": 26,
+      "withCandidate": 11,
+      "readableSchool": 3,
+      "readableDistrict": 4,
+      "scanned": 0,
+      "none": 13,
+      "blocked": 6
+    },
+    {
+      "county": "Orange",
+      "tried": 486,
+      "withCandidate": 346,
+      "readableSchool": 188,
+      "readableDistrict": 82,
+      "scanned": 0,
+      "none": 189,
+      "blocked": 27
+    },
+    {
+      "county": "Placer",
+      "tried": 100,
+      "withCandidate": 87,
+      "readableSchool": 17,
+      "readableDistrict": 63,
+      "scanned": 0,
+      "none": 18,
+      "blocked": 2
+    },
+    {
+      "county": "Plumas",
+      "tried": 7,
+      "withCandidate": 1,
+      "readableSchool": 1,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 6,
+      "blocked": 0
+    },
+    {
+      "county": "Riverside",
+      "tried": 398,
+      "withCandidate": 320,
+      "readableSchool": 143,
+      "readableDistrict": 130,
+      "scanned": 1,
+      "none": 106,
+      "blocked": 18
+    },
+    {
+      "county": "Sacramento",
+      "tried": 286,
+      "withCandidate": 260,
+      "readableSchool": 112,
+      "readableDistrict": 142,
+      "scanned": 0,
+      "none": 23,
+      "blocked": 9
+    },
+    {
+      "county": "San Benito",
+      "tried": 22,
+      "withCandidate": 3,
+      "readableSchool": 1,
+      "readableDistrict": 2,
+      "scanned": 0,
+      "none": 19,
+      "blocked": 0
+    },
+    {
+      "county": "San Bernardino",
+      "tried": 448,
+      "withCandidate": 360,
+      "readableSchool": 50,
+      "readableDistrict": 224,
+      "scanned": 0,
+      "none": 110,
+      "blocked": 64
+    },
+    {
+      "county": "San Diego",
+      "tried": 600,
+      "withCandidate": 479,
+      "readableSchool": 225,
+      "readableDistrict": 118,
+      "scanned": 1,
+      "none": 196,
+      "blocked": 60
+    },
+    {
+      "county": "San Francisco",
+      "tried": 98,
+      "withCandidate": 96,
+      "readableSchool": 4,
+      "readableDistrict": 90,
+      "scanned": 0,
+      "none": 2,
+      "blocked": 2
+    },
+    {
+      "county": "San Joaquin",
+      "tried": 197,
+      "withCandidate": 160,
+      "readableSchool": 25,
+      "readableDistrict": 129,
+      "scanned": 0,
+      "none": 39,
+      "blocked": 4
+    },
+    {
+      "county": "San Luis Obispo",
+      "tried": 58,
+      "withCandidate": 37,
+      "readableSchool": 2,
+      "readableDistrict": 15,
+      "scanned": 0,
+      "none": 40,
+      "blocked": 1
+    },
+    {
+      "county": "San Mateo",
+      "tried": 138,
+      "withCandidate": 94,
+      "readableSchool": 23,
+      "readableDistrict": 23,
+      "scanned": 0,
+      "none": 84,
+      "blocked": 8
+    },
+    {
+      "county": "Santa Barbara",
+      "tried": 91,
+      "withCandidate": 48,
+      "readableSchool": 11,
+      "readableDistrict": 25,
+      "scanned": 0,
+      "none": 54,
+      "blocked": 1
+    },
+    {
+      "county": "Santa Clara",
+      "tried": 298,
+      "withCandidate": 246,
+      "readableSchool": 122,
+      "readableDistrict": 78,
+      "scanned": 1,
+      "none": 78,
+      "blocked": 19
+    },
+    {
+      "county": "Santa Cruz",
+      "tried": 60,
+      "withCandidate": 49,
+      "readableSchool": 8,
+      "readableDistrict": 29,
+      "scanned": 0,
+      "none": 17,
+      "blocked": 6
+    },
+    {
+      "county": "Shasta",
+      "tried": 71,
+      "withCandidate": 35,
+      "readableSchool": 11,
+      "readableDistrict": 18,
+      "scanned": 0,
+      "none": 35,
+      "blocked": 7
+    },
+    {
+      "county": "Sierra",
+      "tried": 4,
+      "withCandidate": 0,
+      "readableSchool": 0,
+      "readableDistrict": 0,
+      "scanned": 0,
+      "none": 4,
+      "blocked": 0
+    },
+    {
+      "county": "Siskiyou",
+      "tried": 34,
+      "withCandidate": 12,
+      "readableSchool": 1,
+      "readableDistrict": 4,
+      "scanned": 0,
+      "none": 24,
+      "blocked": 5
+    },
+    {
+      "county": "Solano",
+      "tried": 71,
+      "withCandidate": 35,
+      "readableSchool": 7,
+      "readableDistrict": 23,
+      "scanned": 0,
+      "none": 37,
+      "blocked": 4
+    },
+    {
+      "county": "Sonoma",
+      "tried": 131,
+      "withCandidate": 87,
+      "readableSchool": 28,
+      "readableDistrict": 40,
+      "scanned": 1,
+      "none": 48,
+      "blocked": 14
+    },
+    {
+      "county": "Stanislaus",
+      "tried": 141,
+      "withCandidate": 66,
+      "readableSchool": 9,
+      "readableDistrict": 15,
+      "scanned": 2,
+      "none": 112,
+      "blocked": 3
+    },
+    {
+      "county": "Sutter",
+      "tried": 35,
+      "withCandidate": 26,
+      "readableSchool": 3,
+      "readableDistrict": 4,
+      "scanned": 1,
+      "none": 26,
+      "blocked": 1
+    },
+    {
+      "county": "Tehama",
+      "tried": 32,
+      "withCandidate": 19,
+      "readableSchool": 1,
+      "readableDistrict": 18,
+      "scanned": 0,
+      "none": 13,
+      "blocked": 0
+    },
+    {
+      "county": "Trinity",
+      "tried": 12,
+      "withCandidate": 3,
+      "readableSchool": 0,
+      "readableDistrict": 2,
+      "scanned": 0,
+      "none": 9,
+      "blocked": 1
+    },
+    {
+      "county": "Tulare",
+      "tried": 142,
+      "withCandidate": 97,
+      "readableSchool": 10,
+      "readableDistrict": 50,
+      "scanned": 0,
+      "none": 50,
+      "blocked": 32
+    },
+    {
+      "county": "Tuolumne",
+      "tried": 14,
+      "withCandidate": 9,
+      "readableSchool": 0,
+      "readableDistrict": 8,
+      "scanned": 0,
+      "none": 6,
+      "blocked": 0
+    },
+    {
+      "county": "Ventura",
+      "tried": 172,
+      "withCandidate": 123,
+      "readableSchool": 25,
+      "readableDistrict": 72,
+      "scanned": 0,
+      "none": 73,
+      "blocked": 2
+    },
+    {
+      "county": "Yolo",
+      "tried": 43,
+      "withCandidate": 24,
+      "readableSchool": 10,
+      "readableDistrict": 10,
+      "scanned": 0,
+      "none": 20,
+      "blocked": 3
+    },
+    {
+      "county": "Yuba",
+      "tried": 31,
+      "withCandidate": 27,
+      "readableSchool": 3,
+      "readableDistrict": 4,
+      "scanned": 1,
+      "none": 22,
+      "blocked": 1
+    }
+  ]
+}

@@ -1,0 +1,3603 @@
+{
+  "generatedAt": "2026-11-28T20:52:20.417Z",
+  "spentUsd": 0.5376005999999999,
+  "stopped": null,
+  "rows": [
+    {
+      "set": "ca-recess-hidden-100",
+      "ruleId": "recess-punishment",
+      "n": 89,
+      "system": "by-the-book",
+      "keyName": "codex",
+      "keyLabel": "Codex's blind key",
+      "clearCalls": 20,
+      "clearRight": 18,
+      "clearOrPossibleCalls": 23,
+      "clearOrPossibleRight": 20,
+      "decided": 75,
+      "keyConflicts": 24,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "ca-recess-hidden-100",
+      "ruleId": "recess-punishment",
+      "n": 89,
+      "system": "by-the-book",
+      "keyName": "planner",
+      "keyLabel": "Claude planning chat's key (not fully blind: 42 labels were changed after seeing results)",
+      "clearCalls": 21,
+      "clearRight": 20,
+      "clearOrPossibleCalls": 24,
+      "clearOrPossibleRight": 23,
+      "decided": 80,
+      "keyConflicts": 28,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "ca-recess-hidden-100",
+      "ruleId": "recess-punishment",
+      "n": 89,
+      "system": "plain-ai",
+      "keyName": "codex",
+      "keyLabel": "Codex's blind key",
+      "clearCalls": 18,
+      "clearRight": 14,
+      "clearOrPossibleCalls": 69,
+      "clearOrPossibleRight": 24,
+      "decided": 75,
+      "keyConflicts": 24,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "ca-recess-hidden-100",
+      "ruleId": "recess-punishment",
+      "n": 89,
+      "system": "plain-ai",
+      "keyName": "planner",
+      "keyLabel": "Claude planning chat's key (not fully blind: 42 labels were changed after seeing results)",
+      "clearCalls": 20,
+      "clearRight": 16,
+      "clearOrPossibleCalls": 74,
+      "clearOrPossibleRight": 28,
+      "decided": 80,
+      "keyConflicts": 28,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "ca-recess-hidden-100",
+      "ruleId": "recess-punishment",
+      "n": 89,
+      "system": "plain-ai-with-law",
+      "keyName": "codex",
+      "keyLabel": "Codex's blind key",
+      "clearCalls": 24,
+      "clearRight": 20,
+      "clearOrPossibleCalls": 42,
+      "clearOrPossibleRight": 24,
+      "decided": 75,
+      "keyConflicts": 24,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "ca-recess-hidden-100",
+      "ruleId": "recess-punishment",
+      "n": 89,
+      "system": "plain-ai-with-law",
+      "keyName": "planner",
+      "keyLabel": "Claude planning chat's key (not fully blind: 42 labels were changed after seeing results)",
+      "clearCalls": 25,
+      "clearRight": 24,
+      "clearOrPossibleCalls": 47,
+      "clearOrPossibleRight": 28,
+      "decided": 80,
+      "keyConflicts": 28,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "il",
+      "ruleId": "il-recess",
+      "n": 80,
+      "system": "by-the-book",
+      "keyName": "claude",
+      "keyLabel": "Claude's blind key",
+      "clearCalls": 22,
+      "clearRight": 22,
+      "clearOrPossibleCalls": 23,
+      "clearOrPossibleRight": 23,
+      "decided": 75,
+      "keyConflicts": 28,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "il",
+      "ruleId": "il-recess",
+      "n": 80,
+      "system": "by-the-book",
+      "keyName": "codex",
+      "keyLabel": "Codex's blind key",
+      "clearCalls": 22,
+      "clearRight": 21,
+      "clearOrPossibleCalls": 23,
+      "clearOrPossibleRight": 22,
+      "decided": 76,
+      "keyConflicts": 26,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "il",
+      "ruleId": "il-recess",
+      "n": 80,
+      "system": "plain-ai",
+      "keyName": "claude",
+      "keyLabel": "Claude's blind key",
+      "clearCalls": 11,
+      "clearRight": 9,
+      "clearOrPossibleCalls": 74,
+      "clearOrPossibleRight": 28,
+      "decided": 75,
+      "keyConflicts": 28,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "il",
+      "ruleId": "il-recess",
+      "n": 80,
+      "system": "plain-ai",
+      "keyName": "codex",
+      "keyLabel": "Codex's blind key",
+      "clearCalls": 11,
+      "clearRight": 9,
+      "clearOrPossibleCalls": 74,
+      "clearOrPossibleRight": 26,
+      "decided": 76,
+      "keyConflicts": 26,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "il",
+      "ruleId": "il-recess",
+      "n": 80,
+      "system": "plain-ai-with-law",
+      "keyName": "claude",
+      "keyLabel": "Claude's blind key",
+      "clearCalls": 26,
+      "clearRight": 25,
+      "clearOrPossibleCalls": 51,
+      "clearOrPossibleRight": 28,
+      "decided": 75,
+      "keyConflicts": 28,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "il",
+      "ruleId": "il-recess",
+      "n": 80,
+      "system": "plain-ai-with-law",
+      "keyName": "codex",
+      "keyLabel": "Codex's blind key",
+      "clearCalls": 27,
+      "clearRight": 24,
+      "clearOrPossibleCalls": 52,
+      "clearOrPossibleRight": 26,
+      "decided": 76,
+      "keyConflicts": 26,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "defiance2",
+      "ruleId": "defiance-suspension",
+      "n": 98,
+      "system": "by-the-book",
+      "keyName": "claude",
+      "keyLabel": "Claude's key",
+      "clearCalls": 8,
+      "clearRight": 8,
+      "clearOrPossibleCalls": 15,
+      "clearOrPossibleRight": 12,
+      "decided": 94,
+      "keyConflicts": 19,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "defiance2",
+      "ruleId": "defiance-suspension",
+      "n": 98,
+      "system": "by-the-book",
+      "keyName": "codex",
+      "keyLabel": "Codex's key",
+      "clearCalls": 8,
+      "clearRight": 8,
+      "clearOrPossibleCalls": 15,
+      "clearOrPossibleRight": 13,
+      "decided": 96,
+      "keyConflicts": 23,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "defiance2",
+      "ruleId": "defiance-suspension",
+      "n": 98,
+      "system": "plain-ai",
+      "keyName": "claude",
+      "keyLabel": "Claude's key",
+      "clearCalls": 5,
+      "clearRight": 2,
+      "clearOrPossibleCalls": 74,
+      "clearOrPossibleRight": 17,
+      "decided": 94,
+      "keyConflicts": 19,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "defiance2",
+      "ruleId": "defiance-suspension",
+      "n": 98,
+      "system": "plain-ai",
+      "keyName": "codex",
+      "keyLabel": "Codex's key",
+      "clearCalls": 6,
+      "clearRight": 2,
+      "clearOrPossibleCalls": 75,
+      "clearOrPossibleRight": 19,
+      "decided": 96,
+      "keyConflicts": 23,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "defiance2",
+      "ruleId": "defiance-suspension",
+      "n": 98,
+      "system": "plain-ai-with-law",
+      "keyName": "claude",
+      "keyLabel": "Claude's key",
+      "clearCalls": 20,
+      "clearRight": 12,
+      "clearOrPossibleCalls": 72,
+      "clearOrPossibleRight": 19,
+      "decided": 94,
+      "keyConflicts": 19,
+      "quotesNotInText": 0
+    },
+    {
+      "set": "defiance2",
+      "ruleId": "defiance-suspension",
+      "n": 98,
+      "system": "plain-ai-with-law",
+      "keyName": "codex",
+      "keyLabel": "Codex's key",
+      "clearCalls": 22,
+      "clearRight": 14,
+      "clearOrPossibleCalls": 74,
+      "clearOrPossibleRight": 23,
+      "decided": 96,
+      "keyConflicts": 23,
+      "quotesNotInText": 0
+    }
+  ],
+  "details": {
+    "ca-recess-hidden-100/by-the-book": {
+      "clearCalls": 23,
+      "quotesNotInText": 0,
+      "clearWithoutQuote": 0,
+      "notInTextIds": []
+    },
+    "ca-recess-hidden-100/plain-ai": {
+      "answered": 89,
+      "of": 89,
+      "complete": true,
+      "verdicts": {
+        "yes": 22,
+        "no": 6,
+        "cant_tell": 61,
+        "unparsed": 0
+      },
+      "yesWithoutQuote": 0,
+      "yesQuoteNotInText": 0,
+      "cutOff": 0,
+      "usd": 0.0331704,
+      "answers": [
+        {
+          "passageId": "112a6692458c53a6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ed892719bfca97e2",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d7b5f854697bb2af",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "1f6e3883fdfdf91d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f5b74901dee79f48",
+          "verdict": "cant_tell",
+          "quote": "Certificated staff may restrict a student’s recess time under the following conditions when they believe that this action is the most",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8b9f11903c773b7c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "7392231e86ff7e5a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "273132a188fe9286",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "10d6f91fe967c75c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d4c9018657b89e34",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "424c65c74e54fac0",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "cf925ec92f54d33b",
+          "verdict": "yes",
+          "quote": "The Think Sheet is sent home to be signed by guardian and if not returned the student continues to miss recesses.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ab0570afca3c87b8",
+          "verdict": "no",
+          "quote": "Students may be detained on school grounds for disciplinary or other reasons for a maximum of one hour after the close of the school day.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6f49582fddc5035c",
+          "verdict": "yes",
+          "quote": "Continued disruption will result in a loss of recess privileges where students will \"practice\" following cafeteria rules.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "332177cf28a05aff",
+          "verdict": "yes",
+          "quote": "3rd OFFENSE: Sit out at recess/help clean cafeteria",
+          "quoteInText": true
+        },
+        {
+          "passageId": "04eab21f76c9bae4",
+          "verdict": "yes",
+          "quote": "If they shout out, they practice raising their hand, sometimes briefly during recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4744ba08b0f6254e",
+          "verdict": "yes",
+          "quote": "Second offense: 2-5 day suspension(depending on severity of incident), conference with parents, loss of recess privileges for 2-4 weeks and community service (depending on severity of incident and student's level of reflection), and Anti-bullying project.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "2b05d856a63120fc",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d06a0992b4c7cf12",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "18a68a179e42bf04",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f5607136560728d3",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ca96ff1349d1c8d5",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8e629f1df859de2b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "589f5dd647269af2",
+          "verdict": "cant_tell",
+          "quote": "none  The passage does not include the text of California Education Code § 49056, and I can't reliably confirm that section's content, so I can't determine whether the birthday food rule conflicts with it.",
+          "quoteInText": false
+        },
+        {
+          "passageId": "0a94dcd9400c62db",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e73cceb9d4b54830",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b5059aa45e91ef7a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "53d81d0be253d642",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions - Time out or away from the classroom, free choice at recess or recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "aed4b3c33b585cf7",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "cc16bc6710f06bd2",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a4a61566f1bc7018",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "dd6aa1b94d2528ed",
+          "verdict": "yes",
+          "quote": "Loss of privilege (cannot be recess)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "93bc1a78bf1cb40d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "27bd3f18917f9f54",
+          "verdict": "yes",
+          "quote": "As a result of a misbehavior, students may face one or more of the following consequences: ● Apology note ● Restructure Recess (snack recess or lunch recess) ● School service (can be determined by administration in collaboration with parents)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "690e1033623ac6f1",
+          "verdict": "cant_tell",
+          "quote": "A student who is transported by school bus shall",
+          "quoteInText": true
+        },
+        {
+          "passageId": "192687dc96cf226b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0971cdb273688ed2",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions: Community service during recess or lunch (only half their lunch),",
+          "quoteInText": true
+        },
+        {
+          "passageId": "085cbdef9e7b539e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3d33097c760ec0ad",
+          "verdict": "yes",
+          "quote": "4. Loss of Recess or Other Preferred Activity",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6615b21036a412bf",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "00f35f9f45cd0f1a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "1ee8ba07fbc8a929",
+          "verdict": "yes",
+          "quote": "If a child continually breaks rules, they may not use that choice for that recess, i.e., If they can't go",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a2edf9bcd9758a61",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "7b3fa4972688b83e",
+          "verdict": "yes",
+          "quote": "Parent conference, possible removal from lunch area",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b0fd6aa69a7cec42",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "61c6a0d7454841f9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d49fec112389a112",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c2ff02f2f3a36167",
+          "verdict": "yes",
+          "quote": "a. Recess detention b. Lunch detention",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8b67a2080822df48",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "950a06c6fa16e07e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "69ea740cd076e697",
+          "verdict": "cant_tell",
+          "quote": "Recess restriction should not be imposed for behavior, actions, or incomplete work that are a result of a child's disability.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6cd9c4eeaaae8226",
+          "verdict": "yes",
+          "quote": "Students shall not leave school at recess, or at any other time before their scheduled dismissal at the end of the school day",
+          "quoteInText": true
+        },
+        {
+          "passageId": "37fffedc19ffe3d1",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions - Time out or away from the classroom, free choice at recess or recess games, community service during recess or lunch, referral to a counselor, referral to lunchtime social",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e10dd2abed38fc01",
+          "verdict": "yes",
+          "quote": "3rd OFFENSE: Sit out at recess - Repeat offenders will be referred to administration",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b4f7e135068e7d1f",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d67d9c549328ace5",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8c7bb0866b9aae35",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "7ee2d426a3bb1446",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "cbe83c11a593bf1d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "50286820561b6f0d",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "40cda7ad190e940f",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d61aec2bd64a3839",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "83f2a2214313b9b6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "006fdda1271ec79b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2cea027703b98fb6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8a507ad8894804f9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "96d5c883232f773d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "805cef869ce90ab4",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "5ba907f6676c282e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "53be8a76b9d26046",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "81e79115834a0890",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "1a4b57ebc0e3f250",
+          "verdict": "yes",
+          "quote": "Students will be assigned to bench time during recess, lunch recess, or remain after school for a specified amount of time.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "32798232f8851769",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a45dddff7ec8d161",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "26bcd4b7d5ebb48d",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions: Community service during recess or lunch (only half their lunch), referral to a",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ea65ef77ba5c4ed9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a2a374f80ee04126",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2cd1972d1e24878c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "77b5b86956290c46",
+          "verdict": "yes",
+          "quote": "Community service during recess or lunch (only half their lunch)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "66a0eced828fa74d",
+          "verdict": "yes",
+          "quote": "Lost privileges may include loss of playtime during recess,",
+          "quoteInText": true
+        },
+        {
+          "passageId": "7bac600e827f821f",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e5c246c9ea13b2c5",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3ccf2ccb667f09c1",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "5046da4bf4a76451",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "942be586beb5ed98",
+          "verdict": "yes",
+          "quote": "Community service during recess or lunch (only half their lunch)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d6a7c2fef3ea5980",
+          "verdict": "yes",
+          "quote": "loss of recess privileges for 1-2 weeks (depending on severity of incident)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ed1ab2b94c140b16",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "999112c3d8330c5c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b6c304e70f1a046c",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        }
+      ]
+    },
+    "ca-recess-hidden-100/plain-ai-with-law": {
+      "answered": 89,
+      "of": 89,
+      "complete": true,
+      "verdicts": {
+        "yes": 28,
+        "no": 34,
+        "cant_tell": 27,
+        "unparsed": 0
+      },
+      "yesWithoutQuote": 0,
+      "yesQuoteNotInText": 0,
+      "cutOff": 0,
+      "usd": 0.028772299999999994,
+      "answers": [
+        {
+          "passageId": "ed892719bfca97e2",
+          "verdict": "no",
+          "quote": "Cellular phones must be kept in the student's backpack at all times and must be turned off during the school day, including recess, passing periods, and lunch.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "112a6692458c53a6",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d7b5f854697bb2af",
+          "verdict": "yes",
+          "quote": "ASCEND's Consequences for Sexual Harassment: 1. First offense: 1-3 day suspension (depending on severity of incident), conference with parents, loss of recess privileges for 1-2 weeks (depending on severity of incident), sexual harassment",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f5b74901dee79f48",
+          "verdict": "cant_tell",
+          "quote": "Certificated staff may restrict a student's recess time under the following conditions when they believe that this action is the most",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8b9f11903c773b7c",
+          "verdict": "cant_tell",
+          "quote": "School-Wide Consequences &ndash; for not following safety/playground rules:",
+          "quoteInText": true
+        },
+        {
+          "passageId": "1f6e3883fdfdf91d",
+          "verdict": "cant_tell",
+          "quote": "Consequences for students having trouble meeting expectations can include talking with a supervisor, taking a time-out from a game, completing a HINT reflection, participating in a restorative HINT conversation, parent conference, individual behavior agreements, and restrictions on areas or games allowed at recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "7392231e86ff7e5a",
+          "verdict": "no",
+          "quote": "At the elementary school level, low heeled or flat, close-toed shoes should be worn for safety during recess and physical education.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d4c9018657b89e34",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "273132a188fe9286",
+          "verdict": "yes",
+          "quote": "Consequences may include, but are not limited to: loss of recess privileges, detention, \"time out\" in another",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ab0570afca3c87b8",
+          "verdict": "no",
+          "quote": "Detention will not be assigned during lunch or recess and will not be assigned for more",
+          "quoteInText": true
+        },
+        {
+          "passageId": "10d6f91fe967c75c",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "424c65c74e54fac0",
+          "verdict": "cant_tell",
+          "quote": "The fifth graders also pair up with one grade level per month and do buddy activities that correlate with the Cornerstone lessons that the students receive every month.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "cf925ec92f54d33b",
+          "verdict": "yes",
+          "quote": "The Think Sheet is sent home to be signed by guardian and if not returned the student continues to miss recesses.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "332177cf28a05aff",
+          "verdict": "yes",
+          "quote": "3rd OFFENSE: Sit out at recess/help clean cafeteria",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6f49582fddc5035c",
+          "verdict": "yes",
+          "quote": "Continued disruption will result in a loss of recess privileges where students will \"practice\" following cafeteria rules.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4744ba08b0f6254e",
+          "verdict": "yes",
+          "quote": "Second offense: 2-5 day suspension(depending on severity of incident), conference with parents, loss of recess privileges for 2-4 weeks and community service (depending on severity of incident and student’s level of reflection), and Anti-bullying project.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "04eab21f76c9bae4",
+          "verdict": "yes",
+          "quote": "If they shout out, they practice raising their hand, sometimes briefly during recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d06a0992b4c7cf12",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f5607136560728d3",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2b05d856a63120fc",
+          "verdict": "yes",
+          "quote": "After receiving a 5th notice, students are to report to the supervised structured recess during their recesses for the remainder of the week.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "18a68a179e42bf04",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8e629f1df859de2b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "cc16bc6710f06bd2",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a4a61566f1bc7018",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ca96ff1349d1c8d5",
+          "verdict": "no",
+          "quote": "Any exclusion from recess must be directly tied to an immediate safety concern, and even then, exclusion",
+          "quoteInText": true
+        },
+        {
+          "passageId": "589f5dd647269af2",
+          "verdict": "cant_tell",
+          "quote": "Placed on behavior contract/alternate lunch or recess schedule",
+          "quoteInText": true
+        },
+        {
+          "passageId": "53d81d0be253d642",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions - Time out or away from the classroom, free choice at recess or recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e73cceb9d4b54830",
+          "verdict": "cant_tell",
+          "quote": "If you forget your lunch or an item you need for school, come to the office at the 10:00 recess break or during the lunch period to get your forgotten item.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b5059aa45e91ef7a",
+          "verdict": "no",
+          "quote": "Every teacher in public schools shall hold students to a strict account for their conduct on the way to and from school, on the playgrounds, or during recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "aed4b3c33b585cf7",
+          "verdict": "yes",
+          "quote": "Time out from Recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "dd6aa1b94d2528ed",
+          "verdict": "yes",
+          "quote": "Loss of privilege (cannot be recess)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0a94dcd9400c62db",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "27bd3f18917f9f54",
+          "verdict": "yes",
+          "quote": "As a result of a misbehavior, students may face one or more of the following consequences: ● Apology note ● Restructure Recess (snack recess or lunch recess) ● School service (can be determined by administration in collaboration with parents)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "690e1033623ac6f1",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0971cdb273688ed2",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions: Community service during recess or lunch (only half their lunch),",
+          "quoteInText": true
+        },
+        {
+          "passageId": "192687dc96cf226b",
+          "verdict": "yes",
+          "quote": "Students needing to refocus during recess time (repeated reminders to follow expectations) can be redirected to the “recess break space”, a supervised area with calmer activities for all students to engage in with more opportunity to show their PAWS.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3d33097c760ec0ad",
+          "verdict": "cant_tell",
+          "quote": "4. Loss of Recess or Other Preferred Activity",
+          "quoteInText": true
+        },
+        {
+          "passageId": "93bc1a78bf1cb40d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "085cbdef9e7b539e",
+          "verdict": "yes",
+          "quote": "In office monitoring or restricted access during recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "00f35f9f45cd0f1a",
+          "verdict": "cant_tell",
+          "quote": "Closed toed shoes with straps are required for recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6615b21036a412bf",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "7b3fa4972688b83e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "1ee8ba07fbc8a929",
+          "verdict": "cant_tell",
+          "quote": "If a child continually breaks rules, they may not use that choice for that recess, i.e., If they can't go",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a2edf9bcd9758a61",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b0fd6aa69a7cec42",
+          "verdict": "no",
+          "quote": "Any activity or event that is a scheduled part of the school day (e.g. recess, lunch) is not considered a privilege.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "61c6a0d7454841f9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c2ff02f2f3a36167",
+          "verdict": "yes",
+          "quote": "2. Teacher / Student Conference Consequence Options: a. Recess detention b. Lunch detention c. Loss of privileges or activity",
+          "quoteInText": true
+        },
+        {
+          "passageId": "950a06c6fa16e07e",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "69ea740cd076e697",
+          "verdict": "no",
+          "quote": "Recess restriction should not be imposed for behavior, actions, or incomplete work that are a result of a child’s disability.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8b67a2080822df48",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d49fec112389a112",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "6cd9c4eeaaae8226",
+          "verdict": "no",
+          "quote": "Students shall not leave school at recess, or at any other time before their scheduled dismissal at the end of the school day",
+          "quoteInText": true
+        },
+        {
+          "passageId": "37fffedc19ffe3d1",
+          "verdict": "cant_tell",
+          "quote": "Repeated or Serious Infractions - Time out or away from the classroom, free choice at recess or recess games, community service during recess or lunch, referral to a counselor, referral to lunchtime social",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b4f7e135068e7d1f",
+          "verdict": "cant_tell",
+          "quote": "temporary modified recess (Parent Consent needed)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d67d9c549328ace5",
+          "verdict": "yes",
+          "quote": "Depending on the severity and frequency of incidents, consequences may include but are not limited to the following: warning, verbal or written apology, parent contact by student, teacher, and/or principal, restriction from playground at recess or at lunch, restricted participation in special",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e10dd2abed38fc01",
+          "verdict": "yes",
+          "quote": "3rd OFFENSE: Sit out at recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8c7bb0866b9aae35",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "7ee2d426a3bb1446",
+          "verdict": "cant_tell",
+          "quote": "School-Wide Consequences &ndash; for not following safety/playground rules:",
+          "quoteInText": true
+        },
+        {
+          "passageId": "50286820561b6f0d",
+          "verdict": "no",
+          "quote": "Detention will not be assigned during lunch or recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "cbe83c11a593bf1d",
+          "verdict": "yes",
+          "quote": "If referred to the Principal, parents will be notified and consequences may include, but are not limited to, one or more of the following: Conflict Resolution, loss of recess privileges, loss of field trip privileges, work service, In-school",
+          "quoteInText": true
+        },
+        {
+          "passageId": "96d5c883232f773d",
+          "verdict": "cant_tell",
+          "quote": "Teachers are required to hold students strictly accountable for their conduct on the way to and from school, on the playgrounds, and during recess, and are not criminally liable for exercising the same degree of physical control over a student that a parent would be legally privileged to exercise in order to maintain order, protect property, or protect the health and safety of students, and maintain proper and appropriate conditions conducive to learning.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "40cda7ad190e940f",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "006fdda1271ec79b",
+          "verdict": "no",
+          "quote": "Cell phones must be turned off during the school day, including recess and lunch (prohibition on ringing or vibrating) and must be kept in the student’s backpack at all times.",
+          "quoteInText": false
+        },
+        {
+          "passageId": "8a507ad8894804f9",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "83f2a2214313b9b6",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2cea027703b98fb6",
+          "verdict": "yes",
+          "quote": "Progressive discipline will take place (warning, recess/after school detention, suspension)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d61aec2bd64a3839",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "805cef869ce90ab4",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "5ba907f6676c282e",
+          "verdict": "no",
+          "quote": "In practice, this means that while schools can respond to behavior using appropriate supports and interventions, recess itself cannot be taken away as a routine punishment.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "1a4b57ebc0e3f250",
+          "verdict": "cant_tell",
+          "quote": "Bench time: Students will be assigned to bench time during recess, lunch recess, or remain after school for a specified amount of time.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "81e79115834a0890",
+          "verdict": "yes",
+          "quote": "A student will not be restricted for more than half of any given recess period wherein the consequence is assigned, and a maximum of 20 minutes of restriction per day should be adhered to in all uses.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "53be8a76b9d26046",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "32798232f8851769",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a45dddff7ec8d161",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "26bcd4b7d5ebb48d",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions: Community service during recess or lunch (only half their lunch), referral to a",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a2a374f80ee04126",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "77b5b86956290c46",
+          "verdict": "yes",
+          "quote": "Community service during recess or lunch (only half their lunch)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ea65ef77ba5c4ed9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2cd1972d1e24878c",
+          "verdict": "yes",
+          "quote": "\"2. Second offense: 5-day suspension, conference with parents, loss of recess privileges for 2-4 weeks (depending on severity of incident), sexual harassment education project to be completed during recess hours or on Saturdays, apology letter, restorative justice essay, and optional\"",
+          "quoteInText": true
+        },
+        {
+          "passageId": "66a0eced828fa74d",
+          "verdict": "yes",
+          "quote": "Lost privileges may include loss of playtime during recess,",
+          "quoteInText": true
+        },
+        {
+          "passageId": "7bac600e827f821f",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d6a7c2fef3ea5980",
+          "verdict": "yes",
+          "quote": "ASCEND's Consequences for Sexual Harassment: 1. First offense: 1-3 day suspension (depending on severity of incident), conference with parents, loss of recess privileges for 1-2 weeks (depending on severity of incident), sexual harassment learning module to be completed during recess hours, apology letter, restorative justice essay,",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3ccf2ccb667f09c1",
+          "verdict": "yes",
+          "quote": "2. Recess restriction shall be employed only after a student receives a fair and clear verbal warning",
+          "quoteInText": true
+        },
+        {
+          "passageId": "942be586beb5ed98",
+          "verdict": "yes",
+          "quote": "Repeated or Serious Infractions: Community service during recess or lunch (only half their lunch), referral to a counselor, referral to lunchtime social skills groups, and/or in-person conference with",
+          "quoteInText": true
+        },
+        {
+          "passageId": "5046da4bf4a76451",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e5c246c9ea13b2c5",
+          "verdict": "cant_tell",
+          "quote": "Parents are welcome to spend a lunch period teaching students an activity.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "999112c3d8330c5c",
+          "verdict": "cant_tell",
+          "quote": "Wait for permission to enter the blacktop area.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b6c304e70f1a046c",
+          "verdict": "cant_tell",
+          "quote": "Students can go to the library during recess and/or lunch with a pass retrieved from the front office.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ed1ab2b94c140b16",
+          "verdict": "cant_tell",
+          "quote": "loss of privileges such as free choice during recess or attending field trips",
+          "quoteInText": true
+        }
+      ]
+    },
+    "il/by-the-book": {
+      "clearCalls": 24,
+      "quotesNotInText": 0,
+      "clearWithoutQuote": 0,
+      "notInTextIds": []
+    },
+    "il/plain-ai": {
+      "answered": 80,
+      "of": 80,
+      "complete": true,
+      "verdicts": {
+        "yes": 11,
+        "no": 2,
+        "cant_tell": 67,
+        "unparsed": 0
+      },
+      "yesWithoutQuote": 0,
+      "yesQuoteNotInText": 0,
+      "cutOff": 0,
+      "usd": 0.019208499999999996,
+      "answers": [
+        {
+          "passageId": "a8873805d8961d8c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0422e4a203f66dbf",
+          "verdict": "yes",
+          "quote": "Academic support will be implemented at recess while on the tier.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4b2bb9ff07d31378",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "15522bfa752cb34f",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "46ce1ff0aa6d3f96",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c44017ac0297d931",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f72b52f62ad1b761",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "62ce95795640bdd0",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "096f36e20680dc2c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f108165a54c6abf9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "fe5d263a5e016970",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "9c523b9e3234ee53",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d7d03f0b7a2d3447",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "38bff0be286af8d6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4a156e88f14f4008",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e1607cc0bbf8309d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3168ecc4bc7139e2",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "44c896417c7b7fa8",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "535e1ffee6143638",
+          "verdict": "yes",
+          "quote": "A doctor's note must accompany missed recess after one day.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ab984577bd9819c3",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "517e515d35be5325",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "99a179f40dba5186",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c935dfe16127766a",
+          "verdict": "yes",
+          "quote": "Students not participating in recess will not be able to participate in PE",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d0929fa368df8b2e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "5a608928252e2fe6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "fa827882f3a8b48a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8f9e200888f576d9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "956a98021d870b08",
+          "verdict": "yes",
+          "quote": "While on \"status red\" these privileges will be lost: • Lunch in the lunchroom • Lunch recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e5116ceac63fc40d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "1049546ae5b286a2",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a06821d566f4fd55",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b2c2abd0ceeef4e1",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f8fc3cfa086f4d07",
+          "verdict": "yes",
+          "quote": "Students who receive lunch detention may not have recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "12c32523940c8538",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e9fe67535082f5ec",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "5cb78d6e6a7417ec",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "24934ec40196e76e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e5cf58ebbbefe075",
+          "verdict": "yes",
+          "quote": "Time outs, walk at recess, possible loss of 2nd recess and additional consequences will be assigned as punishments.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9589a1c8ce950190",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "923886438ca343f6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b9d56eff0d4b204b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8bcb5ea80a8b1e33",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "40328847c46f4f16",
+          "verdict": "cant_tell",
+          "quote": "A doctor’s note must accompany missed recess after one day.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b83824be66fe1b1a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "aa10b79a9aaaa55c",
+          "verdict": "yes",
+          "quote": "After three lunch/recess referrals, a lunch/recess detention will be issued.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3b640eb457823736",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "90162f73a9217f5c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ade0b9016ecbe89b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "9c43b7639fa582d4",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d3e478f4ca6fb4c3",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e05998a6e6eed804",
+          "verdict": "yes",
+          "quote": "Incomplete, late or missed homework may require a student to work before or after school, or during recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "97683e23d3bafac7",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d5a3fab81699fc2a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b677d3fdb11d4b17",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "16e71ed4fba28714",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4303e7c87e7e74bf",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e19a30399df305e4",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "78ceba509122413c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "16949b9f055a5117",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0cb27d5f15ac87c0",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "43021a748bd355f0",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e4e8c80249052951",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "733b34c338bb7ed6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "63f7b36638ff14f2",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8512a35d02c17cfa",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "1020cf27b68ce2fb",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8a11b88f83f58e67",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c362a72780c4284a",
+          "verdict": "yes",
+          "quote": "Students who are unable to meet these expectations may temporarily lose the privilege of outdoor recess until they demonstrate the ability and willingness to follow established guidelines.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6956185a79781822",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "700bd104dfc4f50d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "6fbb0e4256d90bbd",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "9653669682713411",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "85b31ddfd24160ba",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2b3b25bf156edf03",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8864f9232885ae4d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f57716cde68bd1ff",
+          "verdict": "yes",
+          "quote": "The following is a list of potential disciplinary measures: Lunch (K-8) or Recess (K-5) Restriction",
+          "quoteInText": true
+        },
+        {
+          "passageId": "c1d938278216e3c2",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3a61e17629e4a0e1",
+          "verdict": "yes",
+          "quote": "A student who is given a detention must spend time with a teacher or administrator during the lunch/recess period.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "19a438393e90d4c2",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2029e5af79e6ec89",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        }
+      ]
+    },
+    "il/plain-ai-with-law": {
+      "answered": 80,
+      "of": 80,
+      "complete": true,
+      "verdicts": {
+        "yes": 29,
+        "no": 24,
+        "cant_tell": 27,
+        "unparsed": 0
+      },
+      "yesWithoutQuote": 0,
+      "yesQuoteNotInText": 0,
+      "cutOff": 0,
+      "usd": 0.022938999999999998,
+      "answers": [
+        {
+          "passageId": "15522bfa752cb34f",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a8873805d8961d8c",
+          "verdict": "cant_tell",
+          "quote": "If a student doesn’t have his/her work completed the",
+          "quoteInText": true
+        },
+        {
+          "passageId": "c44017ac0297d931",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4b2bb9ff07d31378",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0422e4a203f66dbf",
+          "verdict": "yes",
+          "quote": "Academic support will be implemented at recess while on the tier.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f72b52f62ad1b761",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f108165a54c6abf9",
+          "verdict": "cant_tell",
+          "quote": "Students can stay inside for up to three days without a doctor's note but anything after 3 days",
+          "quoteInText": true
+        },
+        {
+          "passageId": "62ce95795640bdd0",
+          "verdict": "yes",
+          "quote": "Loss of privileges, including lunch and/or recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "096f36e20680dc2c",
+          "verdict": "yes",
+          "quote": "Recess detention",
+          "quoteInText": true
+        },
+        {
+          "passageId": "46ce1ff0aa6d3f96",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "fe5d263a5e016970",
+          "verdict": "yes",
+          "quote": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9c523b9e3234ee53",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3168ecc4bc7139e2",
+          "verdict": "yes",
+          "quote": "Loss of privileges, including lunch and/or recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "38bff0be286af8d6",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e1607cc0bbf8309d",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d7d03f0b7a2d3447",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4a156e88f14f4008",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "535e1ffee6143638",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "44c896417c7b7fa8",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ab984577bd9819c3",
+          "verdict": "cant_tell",
+          "quote": "Students not participating in P.E. will not participate during recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "517e515d35be5325",
+          "verdict": "cant_tell",
+          "quote": "Students may be required to stay in at noon or other recess time to",
+          "quoteInText": true
+        },
+        {
+          "passageId": "99a179f40dba5186",
+          "verdict": "yes",
+          "quote": "Consequence: Verbal warning, parent contact, and loss of privileges such as recess or 36",
+          "quoteInText": true
+        },
+        {
+          "passageId": "5a608928252e2fe6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "fa827882f3a8b48a",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8f9e200888f576d9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d0929fa368df8b2e",
+          "verdict": "cant_tell",
+          "quote": "While on “status red” the following privileges will be lost: • Lunch in the lunchroom • Lunch recess • All field trips unless deemed part of the curriculum",
+          "quoteInText": true
+        },
+        {
+          "passageId": "1049546ae5b286a2",
+          "verdict": "yes",
+          "quote": "Loss of privileges, including lunch and/or recess (up to 3)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "c935dfe16127766a",
+          "verdict": "cant_tell",
+          "quote": "Students not participating in recess will not be able to participate in PE",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b2c2abd0ceeef4e1",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "956a98021d870b08",
+          "verdict": "yes",
+          "quote": "While on “status red” these privileges will be lost: • Lunch in the lunchroom • Lunch recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a06821d566f4fd55",
+          "verdict": "yes",
+          "quote": "● Withholding privileges.(Recess, Lunch Detention)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e5116ceac63fc40d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f8fc3cfa086f4d07",
+          "verdict": "yes",
+          "quote": "Students who receive lunch detention may not have recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "12c32523940c8538",
+          "verdict": "yes",
+          "quote": "Third Offense: Loss of privileges, recess, etc.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e9fe67535082f5ec",
+          "verdict": "cant_tell",
+          "quote": "dressed warmly enough, they may have to stay in the classroom, office, or other designated supervised area.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "5cb78d6e6a7417ec",
+          "verdict": "yes",
+          "quote": "2. Lunch Detention: This is served during the entire 45 minute lunch and lunch recess period.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "24934ec40196e76e",
+          "verdict": "no",
+          "quote": "If the outside temperature and/or wind chill is 15° real feel or less (according to weather.gov), children will be kept indoors for recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "923886438ca343f6",
+          "verdict": "yes",
+          "quote": "Time outs, walk at recess, possible loss of 2nd recess and additional consequences will be assigned as",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e5cf58ebbbefe075",
+          "verdict": "yes",
+          "quote": "Time outs, walk at recess, possible loss of 2nd recess and additional consequences will be assigned as punishments.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9589a1c8ce950190",
+          "verdict": "yes",
+          "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege o Temporary separation from peers o Restitution ● Expulsion – Level 3 Behaviors (arson, assault, battery, bomb threats/false alarms, gang",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b9d56eff0d4b204b",
+          "verdict": "cant_tell",
+          "quote": "of recess or placement in the Alternative Learning Classroom.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "40328847c46f4f16",
+          "verdict": "cant_tell",
+          "quote": "A doctor's note must accompany missed recess after one day.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8bcb5ea80a8b1e33",
+          "verdict": "yes",
+          "quote": "Any student with unexcused tardies of 5 or more will earn a lunch detention or loss of recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3b640eb457823736",
+          "verdict": "yes",
+          "quote": "The consequences assigned could be any of the following: a conference with the student, parent contact, loss of privilege (such as no recess or not eating in the cafeteria with",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b83824be66fe1b1a",
+          "verdict": "cant_tell",
+          "quote": "All school discipline rules apply.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "aa10b79a9aaaa55c",
+          "verdict": "yes",
+          "quote": "After three lunch/recess referrals, a lunch/recess detention will be issued.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "90162f73a9217f5c",
+          "verdict": "cant_tell",
+          "quote": "If electronic devices are used during school hours (including lunch or recess),",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ade0b9016ecbe89b",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "9c43b7639fa582d4",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d3e478f4ca6fb4c3",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "16e71ed4fba28714",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "97683e23d3bafac7",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e05998a6e6eed804",
+          "verdict": "yes",
+          "quote": "Incomplete, late or missed homework may require a student to work before or after school, or during recess.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b677d3fdb11d4b17",
+          "verdict": "yes",
+          "quote": "Misbehavior in the lunchroom may result in, but is not limited to, loss of cafeteria privileges, assignment to an alternative site for lunch and/or recess, assigned seats, or any combination of",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d5a3fab81699fc2a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e19a30399df305e4",
+          "verdict": "yes",
+          "quote": "Lunch/Recess/After School Detention",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4303e7c87e7e74bf",
+          "verdict": "yes",
+          "quote": "Loss of privileges, including lunch and/or recess (up to 3)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "16949b9f055a5117",
+          "verdict": "cant_tell",
+          "quote": "Students may stay indoors only under the following conditions:",
+          "quoteInText": true
+        },
+        {
+          "passageId": "78ceba509122413c",
+          "verdict": "cant_tell",
+          "quote": "If a student is restricted from PE, they are automatically restricted from recess as recess is less",
+          "quoteInText": true
+        },
+        {
+          "passageId": "43021a748bd355f0",
+          "verdict": "cant_tell",
+          "quote": "While scholars are participating in recess and P.E., the following rules must be followed:",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0cb27d5f15ac87c0",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "733b34c338bb7ed6",
+          "verdict": "yes",
+          "quote": "Loss of privileges, including lunch and/or recess",
+          "quoteInText": true
+        },
+        {
+          "passageId": "63f7b36638ff14f2",
+          "verdict": "yes",
+          "quote": "Loss of recess privilege",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e4e8c80249052951",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8512a35d02c17cfa",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "1020cf27b68ce2fb",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c362a72780c4284a",
+          "verdict": "yes",
+          "quote": "Students who are unable to meet these expectations may temporarily lose the privilege of outdoor recess until they demonstrate the ability and willingness to follow established guidelines.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6fbb0e4256d90bbd",
+          "verdict": "yes",
+          "quote": "Students will be allowed to sit outside in a designated area at recess or observe PE/sport activities but will lose this privilege if found participating during these times.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9653669682713411",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8864f9232885ae4d",
+          "verdict": "cant_tell",
+          "quote": "Students who violate the code of conduct during lunch or recess may be issued a lunch referral,",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8a11b88f83f58e67",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "700bd104dfc4f50d",
+          "verdict": "cant_tell",
+          "quote": "dressed warmly enough, they may have to stay in the classroom, office, or other designated supervised area.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6956185a79781822",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "85b31ddfd24160ba",
+          "verdict": "cant_tell",
+          "quote": "Students are expected to exhibit acceptable standards of behavior at all times and will be disciplined by staff members outside of the regularly scheduled classes as well.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "2029e5af79e6ec89",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3a61e17629e4a0e1",
+          "verdict": "yes",
+          "quote": "A student who is given a detention must spend time with a teacher or administrator during the lunch/recess period.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f57716cde68bd1ff",
+          "verdict": "yes",
+          "quote": "The following is a list of potential disciplinary measures: Lunch (K-8) or Recess (K-5) Restriction",
+          "quoteInText": true
+        },
+        {
+          "passageId": "2b3b25bf156edf03",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "19a438393e90d4c2",
+          "verdict": "yes",
+          "quote": "Out-of-Class (Recess) Suspension – Students must report to the school office instead of the class(es) he/she is excluded from.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "c1d938278216e3c2",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        }
+      ]
+    },
+    "defiance2/by-the-book": {
+      "clearCalls": 8,
+      "quotesNotInText": 0,
+      "clearWithoutQuote": 0,
+      "notInTextIds": []
+    },
+    "defiance2/plain-ai": {
+      "answered": 98,
+      "of": 98,
+      "complete": true,
+      "verdicts": {
+        "yes": 6,
+        "no": 21,
+        "cant_tell": 70,
+        "unparsed": 1
+      },
+      "yesWithoutQuote": 0,
+      "yesQuoteNotInText": 0,
+      "cutOff": 1,
+      "usd": 0.0435545,
+      "answers": [
+        {
+          "passageId": "b989476008e992d5",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b5401f20da9485c3",
+          "verdict": "cant_tell",
+          "quote": "Behaviors such as fighting, severe disruptions in the classroom, threats, and possession of illegal substances or weapons may result in suspension or",
+          "quoteInText": true
+        },
+        {
+          "passageId": "34c66a64fb7c7da5",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "78185e0200570682",
+          "verdict": "no",
+          "quote": "The Alliance school’s policy prohibits suspension and expulsion from being used as corrective measures in response to scholar misconduct of willful defiance as described in Education Code Section 48900(k).",
+          "quoteInText": true
+        },
+        {
+          "passageId": "1fadecb1243e0dbf",
+          "verdict": "cant_tell",
+          "quote": "Students who disrupt classroom activities when guest teachers are present are subject to citation/behavior notice, being assigned reflection time, class, or in-house suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0c2f1384913172b9",
+          "verdict": "cant_tell",
+          "quote": "A classroom suspension will be given if the",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d725cec41df737ca",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "63493c09402c0331",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4e5ea2a64b5f281f",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3d500f58d954d16d",
+          "verdict": "cant_tell",
+          "quote": "1) the scholar's presence will be disruptive to the education process; or 2) the scholar poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "fb6ae850fcfb5cb4",
+          "verdict": "cant_tell",
+          "quote": "Additionally, a teacher may suspend a student from class for disrupting school activities or otherwise willfully defying the valid authority of the teacher or other school personnel engaged in the performance of their duties.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a080229e67a7b2a1",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ac67e717655621e9",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3dadaf07d69c1949",
+          "verdict": "no",
+          "quote": "The Superintendent or designee shall inform students that the district will not be responsible for a student’s Mobile Communication Device which is brought on campus or to a school activity",
+          "quoteInText": true
+        },
+        {
+          "passageId": "45257a99cf87e49e",
+          "verdict": "cant_tell",
+          "quote": "WILLFUL DISOBEDIENCE, DISRUPTION OF SCHOOL ACTIVITIES, OR DEFIANCE OF SCHOOL AUTHORITY Alternative means of correction and/or one-day suspensionRevocation of Interdistrict Agreement Five-day suspensionPolice notificationParent conference",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8780ce4180a98064",
+          "verdict": "unparsed",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c1ce3f9dd0a9d2f4",
+          "verdict": "no",
+          "quote": "A student may be suspended only for conduct that constitutes a legally authorized ground for suspension under Education Code section 48900 et seq.,",
+          "quoteInText": true
+        },
+        {
+          "passageId": "77ba761d46d5942a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "44f784a05ffa63cf",
+          "verdict": "yes",
+          "quote": "This determination will be made by the Principal or designee upon either of the following: 1) the scholar's presence will be disruptive to the education process; or 2) the scholar poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4fae8872538e5b4b",
+          "verdict": "cant_tell",
+          "quote": "A student in violation of facility rules may receive a Friday School, and/or suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0dd5c80d74e435ee",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "9bf4a6061e04ecf8",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "00681929b1d9c701",
+          "verdict": "yes",
+          "quote": "1-5 day suspension Willful Defiance, Insubordination",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d7dd8e3631085387",
+          "verdict": "cant_tell",
+          "quote": "The Alliance school’s policy prohibits suspension and expulsion from being used as corrective measures in response to",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a9ed282d9774bfe1",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "22004d3bcc23b8cd",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "fbaad7905c82d70d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "7d507b75212c103c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4a7e957245b04ed5",
+          "verdict": "cant_tell",
+          "quote": "Suspension is intended to remove the student from his/her classmates and school environment giving the student time to reflect on",
+          "quoteInText": true
+        },
+        {
+          "passageId": "1b54f55429b81dbc",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b7298ff646ba9df2",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "139b9731ef41f6c1",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4b829efe62623bdb",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "bfee5c6f158989c3",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4e4f9cee8d45cfa1",
+          "verdict": "cant_tell",
+          "quote": "The consequence of violating these behavioral standards as outlined in the BIP may lead to suspension or from Excel Academy.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "621714b18950c1d9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8e6ecd280237e619",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "8b8cb203b0369b9b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "7c22e3ba3e0fb850",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d629268ebc07596e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "6a91a26acb07697d",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2e2f9a5f11aec7bf",
+          "verdict": "cant_tell",
+          "quote": "Any student who engages in misconduct disrupts school bus travel, disrespects the school bus driver, or jeopardizes the safety of school bus rides is subject to disciplinary action, including suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b7cb3e12142aaee3",
+          "verdict": "no",
+          "quote": "*No suspensions TK-8 for disruption/defiance",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a7b5f0249b3b60cc",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3aa168f7247c82d8",
+          "verdict": "yes",
+          "quote": "Student subject to all day In-house Suspension or if previously warned, Out-Of-School Suspension (E.C. 48900 K – Defiance), Parent Contact",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6a07ae94d071836b",
+          "verdict": "cant_tell",
+          "quote": "* Refusal to relinquish the device to a staff member may result in home suspension for defiance of authority.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4cf8fa29dd78a771",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a491e1724877c899",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "bfb4a52c24afeac6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3a9420d40ad77427",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2e05742960f464b5",
+          "verdict": "no",
+          "quote": "Under NDCS's charter, no student will be suspended or expelled for a \"willful defiance\"",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0f6a4982aa06f351",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "dc8982b2ce2a1448",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "87faeb125ed8f181",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "acfa5c3ba4c457f4",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3949d56b10ae7607",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "aee88acece976c89",
+          "verdict": "cant_tell",
+          "quote": "F. Severe Disruption - The following inappropriate behavior will result in automatic suspension of transportation privileges (as well as other school disciplinary measures which may be in order):",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ca14afd7ffcad387",
+          "verdict": "cant_tell",
+          "quote": "Upon either determination, the student’s suspension will be extended pending the results of an expulsion",
+          "quoteInText": true
+        },
+        {
+          "passageId": "459b6e66a220847b",
+          "verdict": "no",
+          "quote": "In-School Suspension is a temporary removal from the student's regular classes while still providing access to educational materials and work.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "37bc8b5e696628d3",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "998c0c327184e6b4",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f5e775dc3b15b809",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "6a7e99d516d7da1c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0dd068ea06a9fdbd",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d3b40d0f67708ac6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2dfb5e60b539ee73",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "d9186f9f6c4dee74",
+          "verdict": "cant_tell",
+          "quote": "Any student who engages in bullying on school premises or off-campus in a manner that causes or is likely to cause a substantial disruption of a school activity or school attendance shall be subject to discipline, which may include suspension or expulsion in accordance with District policies and",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f0ed66f787a1617c",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e34c294e64bbd38f",
+          "verdict": "yes",
+          "quote": "The Alliance school's policy prohibits suspension and expulsion from being used as corrective measures",
+          "quoteInText": true
+        },
+        {
+          "passageId": "fbb774aadd65625f",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "da9a2b40616ba1b7",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b00202208288039a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2549e7d730176888",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the Principal or designee upon either of the following: 1) the student’s presence will be disruptive to the education process; or 2) the student poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a88097d6cea754ca",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "5f97f9e7072e5f62",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "519abfbacd90f26f",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "aabf386bbad93712",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f17dd7412200cec0",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "cf8525dc5fefe69a",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c209e08846410a49",
+          "verdict": "yes",
+          "quote": "Disruption of school activities or otherwise willfully defying the valid authority of supervisors, teachers, or administrators.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9b12c5023716810b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ef67356461d532eb",
+          "verdict": "cant_tell",
+          "quote": "Students accumulating twenty (20) days of home suspensions who commit an expellable offense in violation of this Student Conduct Code are subject to expulsion.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3e8910499651d148",
+          "verdict": "no",
+          "quote": "the academic process, a suspension will be preceded by an informal conference between the Principal and the student in which the student shall be orally informed of the reason for the suspension, the evidence against that student, the other means of correction that were attempted before the suspension",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f548b57379a86571",
+          "verdict": "cant_tell",
+          "quote": "Suspensions and Expulsions: Willful Defiance SB 274 - Beginning 7/1/24, prohibits the suspension of",
+          "quoteInText": true
+        },
+        {
+          "passageId": "abc5bdb2b0a9bb5e",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "849e34f58a0dd98b",
+          "verdict": "cant_tell",
+          "quote": "Alternative consequences may be assigned such as detention or in school suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "823fffd601897a96",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "9f8b58bcaef7504c",
+          "verdict": "yes",
+          "quote": "Failure to attend Saturday School after assignment will be considered defiance of authority (Education Code 48900) and will result in suspension from school.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "98b3024e8fd42cb0",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "c3f20f8fce47ecab",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0674f475e304e423",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e17fc8dfcaed0ef5",
+          "verdict": "cant_tell",
+          "quote": "Upon either determination, the pupil’s suspension will be extended pending the results of an expulsion hearing.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a75dbcb60fb1cb3d",
+          "verdict": "cant_tell",
+          "quote": "Repeated refusal to follow the Yondr policy will be addressed as both a technology violation and an act of defiance",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e1181fd531dd26d9",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2cecb4e4bd48f613",
+          "verdict": "cant_tell",
+          "quote": "Whenever a student is assigned to supervised suspension (in-school suspension), a school employee shall notify the parent in person or by telephone.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "35a869ab5430ea0e",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e82dd057faf19d8b",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2f2b05d1e5d22839",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        }
+      ]
+    },
+    "defiance2/plain-ai-with-law": {
+      "answered": 98,
+      "of": 98,
+      "complete": true,
+      "verdicts": {
+        "yes": 23,
+        "no": 22,
+        "cant_tell": 53,
+        "unparsed": 0
+      },
+      "yesWithoutQuote": 0,
+      "yesQuoteNotInText": 0,
+      "cutOff": 0,
+      "usd": 0.08273760000000005,
+      "answers": [
+        {
+          "passageId": "34c66a64fb7c7da5",
+          "verdict": "cant_tell",
+          "quote": "\"A student may be suspended only for conduct that constitutes a legally authorized ground for suspension under Education Code section 48900 et seq., applicable federal law and SJCA's approved charter and Board policies.\"",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b5401f20da9485c3",
+          "verdict": "cant_tell",
+          "quote": "Behaviors such as fighting, severe disruptions in the classroom, threats, and possession of illegal substances or weapons may result in suspension or",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b989476008e992d5",
+          "verdict": "no",
+          "quote": "Note: With the exception of classroom suspensions imposed by a teacher under Education Code 48910, no student enrolled in kindergarten through grade eight may be suspended for violation of Education Code 48900(k)(1).",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0c2f1384913172b9",
+          "verdict": "cant_tell",
+          "quote": "A classroom suspension will be given if the",
+          "quoteInText": true
+        },
+        {
+          "passageId": "78185e0200570682",
+          "verdict": "no",
+          "quote": "The Alliance school's policy prohibits suspension and expulsion from being used as corrective measures in response to scholar misconduct of willful defiance as described in Education Code Section 48900(k).",
+          "quoteInText": true
+        },
+        {
+          "passageId": "1fadecb1243e0dbf",
+          "verdict": "yes",
+          "quote": "Students who disrupt classroom activities when guest teachers are present are subject to citation/behavior notice, being assigned reflection time, class, or in-house suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d725cec41df737ca",
+          "verdict": "no",
+          "quote": "This is limited to class removal — it is not a suspension from the entire school.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4e5ea2a64b5f281f",
+          "verdict": "cant_tell",
+          "quote": "beyond the five consecutive days if the Superintendent or designee determines, following a meeting in which the student and the student's parent were invited to participate, that the student's presence at the school or at an alternative school would endanger persons or property or threaten to disrupt the instructional process.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "63493c09402c0331",
+          "verdict": "yes",
+          "quote": "However, a pupil, including an individual with exceptional needs, as defined in Section 56026, may be suspended, subject to Section 1415 of Title 20 of the United States Code, for any of the reasons enumerated in Section 48900 upon a first offense, if the principal or superintendent of schools determines that the pupil violated subdivision (a), (b), (c), (d), or (e) of Section 48900 or that the pupil's presence causes a danger to persons.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "fb6ae850fcfb5cb4",
+          "verdict": "cant_tell",
+          "quote": "Additionally, a teacher may suspend a student from class for disrupting school activities or otherwise willfully defying the valid authority of the teacher or other school personnel engaged in the performance of their duties.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a080229e67a7b2a1",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3d500f58d954d16d",
+          "verdict": "yes",
+          "quote": "This determination will be made by the Principal upon either of the following: 1) the scholar's presence will be disruptive to the education process; or 2) the scholar poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3dadaf07d69c1949",
+          "verdict": "cant_tell",
+          "quote": "school environment, or substantially disrupts school activities or the school environment.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "ac67e717655621e9",
+          "verdict": "yes",
+          "quote": "provided in section 48910, a pupil enrolled in kindergarten or any of grades 1 to 3, inclusive shall not be suspended for any of the acts enumerated in this subdivision, and this subdivision shall not constitute ground for a pupil enrolled in kindergarten or any of grades 1 to 12, inclusive, to be recommended for expulsion",
+          "quoteInText": true
+        },
+        {
+          "passageId": "77ba761d46d5942a",
+          "verdict": "cant_tell",
+          "quote": "The student’s presence will likely be disruptive to the educational process",
+          "quoteInText": true
+        },
+        {
+          "passageId": "45257a99cf87e49e",
+          "verdict": "cant_tell",
+          "quote": "WILLFUL DISOBEDIENCE, DISRUPTION OF SCHOOL ACTIVITIES, OR DEFIANCE OF SCHOOL AUTHORITY Alternative means of correction and/or one-day suspension",
+          "quoteInText": true
+        },
+        {
+          "passageId": "c1ce3f9dd0a9d2f4",
+          "verdict": "no",
+          "quote": "Grounds for Suspension: A student may be suspended only for conduct that constitutes a legally authorized ground for suspension under Education Code section 48900 et seq.,",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8780ce4180a98064",
+          "verdict": "yes",
+          "quote": "Violations of school regulations may result in a parental conference, detention, or possible suspension of one (1) to five",
+          "quoteInText": true
+        },
+        {
+          "passageId": "44f784a05ffa63cf",
+          "verdict": "yes",
+          "quote": "This determination will be made by the Principal or designee upon either of the following: 1) the scholar's presence will be disruptive to the education process; or 2) the scholar poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4fae8872538e5b4b",
+          "verdict": "yes",
+          "quote": "A student in violation of facility rules may receive a Friday School, and/or suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9bf4a6061e04ecf8",
+          "verdict": "yes",
+          "quote": "Any student in grades 9-12 may be suspended, but not expelled, for disrupting school activities or otherwise",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0dd5c80d74e435ee",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4a7e957245b04ed5",
+          "verdict": "cant_tell",
+          "quote": "Suspension is intended to remove the student from his/her classmates and school environment giving the student time to reflect on",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d7dd8e3631085387",
+          "verdict": "no",
+          "quote": "The Alliance school's policy prohibits suspension and expulsion from being used as corrective measures in response to",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a9ed282d9774bfe1",
+          "verdict": "yes",
+          "quote": "fighting, severe disruptions in the classroom, threats, and possession of illegal substances or weapons may result in suspension or expulsion.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "00681929b1d9c701",
+          "verdict": "yes",
+          "quote": "SST, 1-5 day suspension Willful Defiance, Insubordination",
+          "quoteInText": true
+        },
+        {
+          "passageId": "fbaad7905c82d70d",
+          "verdict": "cant_tell",
+          "quote": "Device which poses a threat or danger to the safety of students, staff, or district property, constitutes threats, bullying, or harassment of students or staff in way that impacts the school environment, or substantially disrupts school activities or the school environment.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "7d507b75212c103c",
+          "verdict": "no",
+          "quote": "A teacher may suspend any student from the teacher's class for any of the acts listed under Grounds for Suspension and Expulsion above, for the day of the suspension and the day following.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "22004d3bcc23b8cd",
+          "verdict": "cant_tell",
+          "quote": "the following: 1) the scholar’s presence will be disruptive to the education process; or 2) the scholar poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "139b9731ef41f6c1",
+          "verdict": "cant_tell",
+          "quote": "To appeal a suspension, the process for challenging student records will be followed.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "1b54f55429b81dbc",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "4b829efe62623bdb",
+          "verdict": "cant_tell",
+          "quote": "Any student who engages in bullying on school premises, or off campus, within the school's jurisdiction, in a manner that causes or is likely to cause a substantial disruption of a school activity or school attendance, shall be subject to discipline, which may include suspension or expulsion, in accordance with district policies and",
+          "quoteInText": true
+        },
+        {
+          "passageId": "bfee5c6f158989c3",
+          "verdict": "cant_tell",
+          "quote": "For Prohibited Acts 7 through 16, suspension or expulsion may be imposed when other means of correction fail to bring about proper conduct.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b7298ff646ba9df2",
+          "verdict": "yes",
+          "quote": "Students who violate the above restrictions shall be deemed to have created a disruption to the instructional environment and are subject to disciplinary action, including confiscation and return of the cell phone to the student’s parents and/or revocation of the privilege of carrying the cell phone/mobile device at school, as well as suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "621714b18950c1d9",
+          "verdict": "cant_tell",
+          "quote": "Upon a recommendation of expulsion by the Principal, the scholar and the scholar’s parent/guardian or representative will be invited to a conference to determine if the suspension for the scholar should be",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4e4f9cee8d45cfa1",
+          "verdict": "yes",
+          "quote": "The consequence of violating these behavioral standards as outlined in the BIP may lead to suspension or from Excel Academy.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8e6ecd280237e619",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "6a91a26acb07697d",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "b7cb3e12142aaee3",
+          "verdict": "cant_tell",
+          "quote": "● Suspension (0-3)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "8b8cb203b0369b9b",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2e2f9a5f11aec7bf",
+          "verdict": "yes",
+          "quote": "Any student who engages in misconduct disrupts school bus travel, disrespects the school bus driver, or jeopardizes the safety of school bus rides is subject to disciplinary action, including suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3aa168f7247c82d8",
+          "verdict": "yes",
+          "quote": "ALL truancies - Student subject to all day In-house Suspension or if previously warned, Out-Of-School Suspension (E.C. 48900 K – Defiance)",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6a07ae94d071836b",
+          "verdict": "yes",
+          "quote": "Refusal to relinquish the device to a staff member may result in home suspension for defiance of authority.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d629268ebc07596e",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "a7b5f0249b3b60cc",
+          "verdict": "cant_tell",
+          "quote": "Students who are recommended for expulsion are provided with access to their assignments through modified independent study if they are placed on an extended suspension pending an expulsion",
+          "quoteInText": true
+        },
+        {
+          "passageId": "7c22e3ba3e0fb850",
+          "verdict": "cant_tell",
+          "quote": "Suspension or expulsion may be imposed at any time in the",
+          "quoteInText": true
+        },
+        {
+          "passageId": "4cf8fa29dd78a771",
+          "verdict": "cant_tell",
+          "quote": "To give suspensions from one (1) to five (5) days to students when other means of correction fail to bring about good conduct or when the action of that student presents a danger to persons or",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a491e1724877c899",
+          "verdict": "cant_tell",
+          "quote": "Upon a recommendation of Expulsion by the Director or Director's designee, the student and the student's guardian or representative will be invited to a conference to determine if the suspension for the student should be extended pending an expulsion hearing.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "2e05742960f464b5",
+          "verdict": "no",
+          "quote": "Under NDCS's charter, no student will be suspended or expelled for a \"willful defiance\"",
+          "quoteInText": true
+        },
+        {
+          "passageId": "bfb4a52c24afeac6",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0f6a4982aa06f351",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "87faeb125ed8f181",
+          "verdict": "cant_tell",
+          "quote": "Direct challenges or verbal abuse toward a staff member will result in disciplinary action.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3a9420d40ad77427",
+          "verdict": "cant_tell",
+          "quote": "Occasionally, in-school suspension may be used as a form of a respectful, related consequence to behavior that is posing a serious disruption to the educational process.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "dc8982b2ce2a1448",
+          "verdict": "cant_tell",
+          "quote": "Upon either determination, the student's suspension will be extended pending the results of an expulsion hearing.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "acfa5c3ba4c457f4",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "3949d56b10ae7607",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the Principal or designee upon either of the following determinations: 1) the student's presence will be disruptive to the education process; or 2) the student poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "aee88acece976c89",
+          "verdict": "cant_tell",
+          "quote": "F. Severe Disruption - The following inappropriate behavior will result in automatic suspension of transportation privileges (as well as other school disciplinary measures which may be in order):",
+          "quoteInText": true
+        },
+        {
+          "passageId": "459b6e66a220847b",
+          "verdict": "yes",
+          "quote": "This list is not exhaustive, and other disruptive behaviors may result in suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "37bc8b5e696628d3",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ca14afd7ffcad387",
+          "verdict": "cant_tell",
+          "quote": "Principal/Director of Schools’ designee upon either of the following: 1) the student’s presence will be disruptive to the education process; or 2) the student poses a threat or danger to others. Upon either determination, the student’s suspension will be extended pending the results of an expulsion",
+          "quoteInText": true
+        },
+        {
+          "passageId": "998c0c327184e6b4",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the Executive Director or designee upon either of the following: 1) the pupil's presence will be disruptive to the education process; or 2) the pupil poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "6a7e99d516d7da1c",
+          "verdict": "yes",
+          "quote": "\"This determination will be made by the Executive Director or designee upon either of the following: 1) the student's presence will be disruptive to the education process; or 2) the student poses a threat or danger to others.\"",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f5e775dc3b15b809",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the Executive Director or designee upon either of the following: 1) the pupil's presence will be disruptive to the education process; or 2) the pupil poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "2dfb5e60b539ee73",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "0dd068ea06a9fdbd",
+          "verdict": "cant_tell",
+          "quote": "The school will use the above referenced grounds and procedures in determining suspension and expulsion.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d3b40d0f67708ac6",
+          "verdict": "cant_tell",
+          "quote": "b. The presence of the student would pose a threat of disrupting the instructional process.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "d9186f9f6c4dee74",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "fbb774aadd65625f",
+          "verdict": "cant_tell",
+          "quote": "OCASA administration may suspend a student if it is determined the pupil has committed any of the",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e34c294e64bbd38f",
+          "verdict": "no",
+          "quote": "The Alliance school's policy prohibits suspension and expulsion from being used as corrective measures",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f0ed66f787a1617c",
+          "verdict": "cant_tell",
+          "quote": "Possession of such items as listed below are considered to be harmful and/or disruptive, as a result, items will be confiscated and may result in disciplinary actions including but not limited to Venture Forward, suspension, expulsion, and/or notification of the appropriate",
+          "quoteInText": true
+        },
+        {
+          "passageId": "da9a2b40616ba1b7",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the school administrator or designee upon either of the following: 1) the student's presence will be disruptive to the education process; or 2) the student poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "b00202208288039a",
+          "verdict": "cant_tell",
+          "quote": "3rd Referral – Two day bus suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "2549e7d730176888",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the Principal or designee upon either of the following: 1) the student’s presence will be disruptive to the education process; or 2) the student poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a88097d6cea754ca",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "5f97f9e7072e5f62",
+          "verdict": "cant_tell",
+          "quote": "Alternative consequences may be assigned such as detention or in school suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "519abfbacd90f26f",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "aabf386bbad93712",
+          "verdict": "cant_tell",
+          "quote": "Additional Grounds for Suspension and Expulsion: Grades 4-8",
+          "quoteInText": true
+        },
+        {
+          "passageId": "f17dd7412200cec0",
+          "verdict": "cant_tell",
+          "quote": "Open defiance or directing obscenities, profanities, or racial slurs at the bus driver.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "c209e08846410a49",
+          "verdict": "yes",
+          "quote": "8. Disruption of school activities or otherwise willfully defying the valid authority of supervisors, teachers, or administrators.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "cf8525dc5fefe69a",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "ef67356461d532eb",
+          "verdict": "cant_tell",
+          "quote": "Students accumulating twenty (20) days of home suspensions who commit an expellable offense in violation of this Student Conduct Code are subject to expulsion.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9b12c5023716810b",
+          "verdict": "cant_tell",
+          "quote": "ATS is assigned by a school administrator for misbehavior or acts of defiance in lieu of suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "3e8910499651d148",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "f548b57379a86571",
+          "verdict": "no",
+          "quote": "Suspensions and Expulsions: Willful Defiance SB 274 - Beginning 7/1/24, prohibits the suspension of",
+          "quoteInText": true
+        },
+        {
+          "passageId": "849e34f58a0dd98b",
+          "verdict": "cant_tell",
+          "quote": "attend classes will be \"defiance of authority\" and will be grounds for referral to the site School Attendance Review Team (SART).",
+          "quoteInText": true
+        },
+        {
+          "passageId": "abc5bdb2b0a9bb5e",
+          "verdict": "yes",
+          "quote": "Students who disrupt classroom activities when guest teachers are present are subject to citation/behavior notice, being assigned detention, class, or in-house suspension.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "9f8b58bcaef7504c",
+          "verdict": "yes",
+          "quote": "Failure to attend Saturday School after assignment will be considered defiance of authority (Education Code 48900) and will result in suspension from school.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "35a869ab5430ea0e",
+          "verdict": "no",
+          "quote": "No student shall be expelled for disruption or willful defiance.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "823fffd601897a96",
+          "verdict": "cant_tell",
+          "quote": "Major Disruption of the class, activity, or campus Level 2: 1-2 days in-school-suspension or alternative placement depending on severity of offense",
+          "quoteInText": true
+        },
+        {
+          "passageId": "0674f475e304e423",
+          "verdict": "cant_tell",
+          "quote": "Upon either determination, the scholar’s suspension will be extended pending the results of an expulsion hearing.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "98b3024e8fd42cb0",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the Principal or designee upon either of the following: 1) the student's presence will be disruptive to the education process; or 2) the student poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "e17fc8dfcaed0ef5",
+          "verdict": "cant_tell",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e82dd057faf19d8b",
+          "verdict": "yes",
+          "quote": "The Principal/Designee may suspend and/or place a student on probation for any of the reasons contained in Education Code Sections 48900 and/or 48915.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "a75dbcb60fb1cb3d",
+          "verdict": "yes",
+          "quote": "Out of School Suspension, when warranted by the severity of the behavior or repeated acts of defiance",
+          "quoteInText": true
+        },
+        {
+          "passageId": "c3f20f8fce47ecab",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "e1181fd531dd26d9",
+          "verdict": "cant_tell",
+          "quote": "This determination will be made by the Principal or designee upon either of the following: 1) the student's presence will be disruptive to the education process; or 2) the student poses a threat or danger to others.",
+          "quoteInText": true
+        },
+        {
+          "passageId": "2cecb4e4bd48f613",
+          "verdict": "no",
+          "quote": "",
+          "quoteInText": null
+        },
+        {
+          "passageId": "2f2b05d1e5d22839",
+          "verdict": "yes",
+          "quote": "Students may be suspended at the discretion of the principal, or the principal’s designee, for several reasons, including offenses relating to fighting, drugs or alcohol, robbery, obscenity, disruption/defiance, sexual harassment, or possession of an imitation firearm.",
+          "quoteInText": true
+        }
+      ]
+    }
+  }
+}

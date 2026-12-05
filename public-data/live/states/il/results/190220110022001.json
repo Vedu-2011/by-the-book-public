@@ -1,0 +1,36 @@
+{
+  "cds": "190220110022001",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "6a048113cc5ff74e",
+      "cds": null,
+      "districtCds": "19022011002",
+      "scope": "district",
+      "url": "https://www.medinah11.org/Downloads/SOCIAL_STUDIES_-_K-8_PARENT_GUIDE_HANDBOOK.pdf",
+      "title": "Social Studies K-8 Guide Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:06.713Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "15a90361b17c6977",
+      "cds": null,
+      "districtCds": "19022011002",
+      "scope": "district",
+      "url": "https://www.medinah11.org/Downloads/GIFTED_RESOURCES_HANDBOOK.pdf",
+      "title": "Gifted Resources Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:07.662Z",
+      "kind": "pdf",
+      "pages": 5,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

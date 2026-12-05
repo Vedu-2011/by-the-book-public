@@ -1,0 +1,31 @@
+{
+  "id": "il:02f948fb5195fc21:il-recess:p15:62f92f3e28",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "02f948fb5195fc21",
+  "sourceUrl": "https://docs.google.com/document/d/1MbGTvn6eIuaOcuF44CK2W_4Q_OuyK-fCq2b357C_-ZY/edit",
+  "page": 15,
+  "quote": "Incomplete, late or missed homework may require a student to work before or after school, or during recess.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "050160350021001:02f948fb5195fc21:il-recess:p15",
+    "050160350022001:02f948fb5195fc21:il-recess:p15",
+    "050160350022002:02f948fb5195fc21:il-recess:p15"
+  ],
+  "cds": [
+    "050160350021001",
+    "050160350022001",
+    "050160350022002"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/1MbGTvn6eIuaOcuF44CK2W_4Q_OuyK-fCq2b357C_-ZY/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

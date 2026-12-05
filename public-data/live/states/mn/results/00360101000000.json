@@ -1,0 +1,22 @@
+{
+  "cds": "00360101000000",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8ca119dfbec969e7",
+      "cds": null,
+      "districtCds": "00360100000000",
+      "scope": "district",
+      "url": "https://content.myconnectsuite.com/api/documents/bd603163afbd4dc4a03b1b5b1d5cf8b7.pdf",
+      "title": "SKM_751i26100211290",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:34.389Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

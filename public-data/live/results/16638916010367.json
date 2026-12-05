@@ -1,0 +1,50 @@
+{
+  "cds": "16638916010367",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8d05d3a0a44df2b8",
+      "cds": null,
+      "districtCds": "16638910000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1757691866/corcoranunifiedcom/osq782mu0ezu3dqunion/CJUSDParentHandbook2025-2026-ENGLISH.pdf",
+      "title": "082025_AgendaFINAL.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:28.286Z",
+      "kind": "pdf",
+      "pages": 69,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "309ce43a4eb47c76",
+      "cds": null,
+      "districtCds": "16638910000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1759938983/corcoranunifiedcom/gfhfn8chxo9skpx5hxsy/CJUSDParentHandbook2025-2026-SPANISH.pdf",
+      "title": "CJUSDParentHandbook2025-2026-SPANISH.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:28.380Z",
+      "kind": "pdf",
+      "pages": 79,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "86c19cf85cc1a7ef",
+      "cds": null,
+      "districtCds": "16638910000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1757970075/corcoranunifiedcom/kcfyunwur0plrpoivgeo/AeriesClassicStudent_ParentPortalHandbook1.pdf",
+      "title": "Aeries Classic Student/Parent Portal Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:14:28.539Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

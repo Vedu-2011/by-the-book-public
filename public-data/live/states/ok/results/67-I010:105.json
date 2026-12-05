@@ -1,0 +1,22 @@
+{
+  "cds": "67-I010:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "30b552555cdcb36c",
+      "cds": null,
+      "districtCds": "67-I010",
+      "scope": "district",
+      "url": "https://www.sasakwaschools.org/student-handbook-policies",
+      "title": "Sasakwa Public Schools - Student Handbook & Policies",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:59.597Z",
+      "kind": "html",
+      "pages": 4,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

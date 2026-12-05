@@ -1,0 +1,74 @@
+{
+  "citationId": "ca-pen-381",
+  "code": "pen",
+  "section": "381",
+  "status": "in_force",
+  "changeDate": "2012-01-01",
+  "handbooks": [
+    {
+      "handbookId": "24fe5c4dd0296b9c",
+      "familyId": "CA-school:33672070000000:33672070101170|finaldraftcmihandbook25 26guardsman finaldraftcmihandbook25 26guardsman",
+      "title": "FinalDraftCMIHandbook25-26Guardsman.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672070101170"
+      ],
+      "pages": [
+        38
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "dbe1a4fe17291ea1",
+      "familyId": "CA-school:33672070000000:33672070101170|cmihandbook25 26guardsmanspanish cmihandbook25 26guardsmanspanish",
+      "title": "CMIHandbook25-26GuardsmanSpanish.pdf",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "33672070101170"
+      ],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "57747f6d4314f591",
+      "familyId": "CA-school:34752830000000:34752836100432|als nusd site als26 27nusdsitehandbook1",
+      "title": "ALS 26-27 NUSD Site Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752836100432"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "944000e59d8d01a7",
+      "familyId": "CA-school:34752830000000:34752830140624|nusd 26 27nusdhandbook",
+      "title": "26-27 NUSD Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752830140624"
+      ],
+      "pages": [
+        29
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "a2008d17b66a9112",
+      "familyId": "CA-school:34752830000000:34752836107981|bcs nusd site bcs26 27nusdsitehandbook",
+      "title": "BCS 26-27 NUSD Site Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "34752836107981"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    }
+  ]
+}

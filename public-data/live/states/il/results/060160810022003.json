@@ -1,0 +1,50 @@
+{
+  "cds": "060160810022003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "753324b5c916bc36",
+      "cds": null,
+      "districtCds": "06016081002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1788972902/sd81org1/zvwgkgdhwuougpmkwteq/WashingtonSchoolStudentHandbook2026-2027.pdf",
+      "title": "Washington School Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:03.330Z",
+      "kind": "pdf",
+      "pages": 48,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d02c6cab3ab9600f",
+      "cds": null,
+      "districtCds": "06016081002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789065798/sd81org1/ter8ehfpvbinnjmvxvxp/KennedyHandbook.pdf",
+      "title": "Kennedy Student Handbook_2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:03.671Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "4a09326cd5fa3a08",
+      "cds": null,
+      "districtCds": "06016081002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789065837/sd81org1/oae8wwsadjggi5omi3ls/LMSHandbook.pdf",
+      "title": "LMS Student Handbook 26-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:03.689Z",
+      "kind": "pdf",
+      "pages": 54,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-gov-11136",
+  "code": "gov",
+  "section": "11136",
+  "status": "in_force",
+  "changeDate": "2022-06-30",
+  "handbooks": [
+    {
+      "handbookId": "607cc6b47a0d097c",
+      "familyId": "CA-school:19647330000000:19647330122242|general-handbook:76c149 c2317965792141a58e4a58b3921261e8",
+      "title": "Student Parent Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "19647330122242"
+      ],
+      "pages": [
+        57
+      ],
+      "quotes": []
+    }
+  ]
+}

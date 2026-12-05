@@ -1,0 +1,64 @@
+{
+  "cds": "30665066028161",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e4e4a49b85a6c32a",
+      "cds": null,
+      "districtCds": "30665060000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783718211/fullertonsdorg/vi9qu4hrrulxsti7v8hn/2026_27ParentHandbookEngFINAL6_26.pdf",
+      "title": "2026_27ParentHandbookEngFINAL6_26.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:33.765Z",
+      "kind": "pdf",
+      "pages": 119,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "52da0786d4e7e0b9",
+      "cds": null,
+      "districtCds": "30665060000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783718260/fullertonsdorg/si7rnqycxtik7ksdythf/2026_27ParentHandbookKorFINAL6_26.pdf",
+      "title": "Microsoft Word - 19-20 Parent Handbook_kor.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:35.341Z",
+      "kind": "pdf",
+      "pages": 124,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fccfd569c376464c",
+      "cds": null,
+      "districtCds": "30665060000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783718300/fullertonsdorg/rok6xdp4hpkycno13gla/2026_27ParentHandbookSpaFINAL6_26.pdf",
+      "title": "ANNUAL NOTICE TO PARENTS/GUARDIANS",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:39.198Z",
+      "kind": "pdf",
+      "pages": 120,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "4374c3a9870bbad8",
+      "cds": "30665066028161",
+      "districtCds": "30665060000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785176432/fullertonsdorg/rtjctrg531m8unyzvd0z/26-27Student_ParentHandbook.pdf",
+      "title": "Student/Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:16:56.839Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

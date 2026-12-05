@@ -1,0 +1,27 @@
+{
+  "id": "ca:1435c18b9b2cb33b:recess-punishment:p18:7cd8aa8529",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "1435c18b9b2cb33b",
+  "sourceUrl": "https://docs.google.com/document/d/19NndgQMiI3xgaw6KW4OhjTXzasYOQ_YDRIKC4JT2lCo/edit",
+  "page": 18,
+  "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "33670826106728:1435c18b9b2cb33b:recess-punishment:p18"
+  ],
+  "cds": [
+    "33670826106728"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/19NndgQMiI3xgaw6KW4OhjTXzasYOQ_YDRIKC4JT2lCo/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "54721406054373",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2a0712118f04785c",
+      "cds": "54721406054373",
+      "districtCds": "54721400000000",
+      "scope": "school",
+      "url": "https://stonecorralschool.com/wp-content/uploads/2017/09/Student-Parent-handbook-Stone-Corral-1718-6.9.17.pdf",
+      "title": "Microsoft Word - Student Parent handbook  Stone Corral 1718 6.9.17.doc",
+      "schoolYear": "2017-18",
+      "fetchedAt": "2026-11-26T03:25:48.616Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "37683536040331",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c37043ba6fc2368a",
+      "cds": null,
+      "districtCds": "37683530000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784237171/sanpasqualschoolwirescom/obtu1j3ecmrvmrwxmyv1/00-FamilyHandbook2026-27-Spanish.pdf",
+      "title": "00 - Family Handbook 2026-27- Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:19.258Z",
+      "kind": "pdf",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "c0c47c4636e89029",
+      "cds": null,
+      "districtCds": "37683530000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1792511401/sanpasqualschoolwirescom/rh16pbagukozd92ukggt/_00-FamilyHandbook2026-27_1.pdf",
+      "title": "00 - Family Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:19.292Z",
+      "kind": "pdf",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

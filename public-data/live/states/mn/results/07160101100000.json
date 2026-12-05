@@ -1,0 +1,22 @@
+{
+  "cds": "07160101100000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "30f4134fc5958399",
+      "cds": null,
+      "districtCds": "07160100000000",
+      "scope": "district",
+      "url": "https://www.isd716.org/_files/ugd/103fd8_e8796f1bfdc6466db95ca219076d42a6.pdf",
+      "title": "Activities Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:11.505Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

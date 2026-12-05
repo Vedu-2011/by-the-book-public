@@ -1,0 +1,22 @@
+{
+  "cds": "55723556054894",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8a9f5e8eabc0cb1c",
+      "cds": null,
+      "districtCds": "55723550000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1759252429/curtiscreekschoolcom/ilyat6r1q3i1pnr56wxu/HealthyFamiliesHandbook.pdf",
+      "title": "HealthyFamiliesHandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:14:55.268Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

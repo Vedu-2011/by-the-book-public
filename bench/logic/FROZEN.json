@@ -1,0 +1,36 @@
+{
+  "frozenAt": "2026-12-03T05:51:35.437Z",
+  "model": "claude-haiku-5-5",
+  "rules": {
+    "ca-recess": {
+      "factPrompt": "aa17f588913e10df",
+      "defenderPrompt": "8938e5d0c5b1a641",
+      "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+      "ruleHash": "bd98eed4ab56b645"
+    },
+    "ca-defiance": {
+      "factPrompt": "9696bcd7807b9ec1",
+      "defenderPrompt": "ee2292880acd366b",
+      "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+      "ruleHash": "3a50ed376c70406f"
+    },
+    "il-recess": {
+      "factPrompt": "02512e9553ecc243",
+      "defenderPrompt": "81eadb1f31e044dd",
+      "lawHash": "6494e59e506410350f1192ab290384ff9ee616884c711372fadfff910162b9d2",
+      "ruleHash": "2e2ca321daa88364"
+    },
+    "mn-recess": {
+      "factPrompt": "0fc5bdec48bc8581",
+      "defenderPrompt": "0a03db7a6c8465cc",
+      "lawHash": "1a5265752e38dbd8149cb112952a005bea7c8790873db9e47f51946bf93e4c2a",
+      "ruleHash": "88dc06ef7d82f6d4"
+    },
+    "ok-recess": {
+      "factPrompt": "1d80463466c2c308",
+      "defenderPrompt": "157dc17f04e609c0",
+      "lawHash": "0eef9e94f480cf377ed9778c7017abd6a553fafde5a0f8f8cf1955d9309cc334",
+      "ruleHash": "2281576ad10e84c8"
+    }
+  }
+}

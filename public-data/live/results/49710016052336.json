@@ -1,0 +1,22 @@
+{
+  "cds": "49710016052336",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9b0a2834d1242cf6",
+      "cds": null,
+      "districtCds": "49710010000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1HLXend7ZJflCI6-Y-OawzDmcekjnJ2ot3sa8mkFZH2A/edit",
+      "title": "2026-2027 Student & Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:33.606Z",
+      "kind": "gdoc",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

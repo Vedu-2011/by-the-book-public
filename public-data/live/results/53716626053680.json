@@ -1,0 +1,22 @@
+{
+  "cds": "53716626053680",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "3043ebea3a285df8",
+      "cds": null,
+      "districtCds": "53716620000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/f8858aca-d8b3-4273-ad7d-cabcc536bff8/2026-2027%20Student%20Parent%20Handbook.pdf",
+      "title": "Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:12.715Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

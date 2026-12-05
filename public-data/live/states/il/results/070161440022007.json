@@ -1,0 +1,36 @@
+{
+  "cds": "070161440022007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "45b15d77179e937a",
+      "cds": "070161440022007",
+      "districtCds": "07016144002",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1709008366/phsd144net/gnwvk9nbvvxcqe4c0hoj/2223studenthandbook-updated.pdf",
+      "title": "2025-2026 Student H",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:52:33.426Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "48238c12e4b8709b",
+      "cds": "070161440022007",
+      "districtCds": "07016144002",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1709008276/phsd144net/ijcyzoqmi8nk1stj8bwd/elbilingualprogramhandbookrev.pdf",
+      "title": "View the Multilingual Program Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:34.052Z",
+      "kind": "pdf",
+      "pages": 68,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

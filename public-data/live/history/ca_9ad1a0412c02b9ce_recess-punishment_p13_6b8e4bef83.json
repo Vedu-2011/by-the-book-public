@@ -1,0 +1,60 @@
+{
+  "id": "ca:9ad1a0412c02b9ce:recess-punishment:p13:6b8e4bef83",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "9ad1a0412c02b9ce",
+  "sourceUrl": "https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+  "page": 13,
+  "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "34765056033419:9ad1a0412c02b9ce:recess-punishment:p13",
+    "34765056033419:9ad1a0412c02b9ce:recess-punishment:p31"
+  ],
+  "cds": [
+    "34765056033419"
+  ],
+  "linkUsed": "https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+  "otherLink": false,
+  "copiesSaved": 4,
+  "copies": [
+    {
+      "date": "2025-10-11",
+      "timestamp": "20251011224133",
+      "archiveUrl": "https://web.archive.org/web/20251011224133/https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "picks": [
+        "oldest",
+        "first-after-law"
+      ],
+      "mark": "could not read",
+      "note": "never mentions \"recess\": a link page or a different file, not the handbook text"
+    },
+    {
+      "date": "2026-01-12",
+      "timestamp": "20260112095304",
+      "archiveUrl": "https://web.archive.org/web/20260112095304/https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "picks": [
+        "middle"
+      ],
+      "mark": "could not read",
+      "note": "never mentions \"recess\": a link page or a different file, not the handbook text"
+    },
+    {
+      "date": "2026-08-13",
+      "timestamp": "20260813095916",
+      "archiveUrl": "https://web.archive.org/web/20260813095916/https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "picks": [
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2026-08-13",
+  "lastSeen": "2026-08-13",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

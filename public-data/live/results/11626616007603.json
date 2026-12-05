@@ -1,0 +1,22 @@
+{
+  "cds": "11626616007603",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "67275a0b62b64da0",
+      "cds": "11626616007603",
+      "districtCds": "11626610000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/23bc6d33-b3f0-4a7a-ba91-4ab1c92dcdcc/26.27.Student.Handbook.pdf",
+      "title": "26.27.Student.Handbook.docx - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:38.096Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

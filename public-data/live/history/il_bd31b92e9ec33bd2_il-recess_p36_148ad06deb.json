@@ -1,0 +1,27 @@
+{
+  "id": "il:bd31b92e9ec33bd2:il-recess:p36:148ad06deb",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "bd31b92e9ec33bd2",
+  "sourceUrl": "https://img1.wsimg.com/blobby/go/e5f3fdf5-779f-4502-86ee-dd8625617d78/downloads/e2f7c187-9e2b-48e5-a37a-5225896e2700/2026-2027%20Tamaroa%20Student%20Handbook.pdf?ver=1795125721110",
+  "page": 36,
+  "quote": "Verbal warning, parent contact, and loss of privileges such as recess or",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "300730050022001:bd31b92e9ec33bd2:il-recess:p36"
+  ],
+  "cds": [
+    "300730050022001"
+  ],
+  "linkUsed": "https://img1.wsimg.com/blobby/go/e5f3fdf5-779f-4502-86ee-dd8625617d78/downloads/e2f7c187-9e2b-48e5-a37a-5225896e2700/2026-2027%20Tamaroa%20Student%20Handbook.pdf?ver=1795125721110",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

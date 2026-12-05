@@ -1,0 +1,20 @@
+{
+  "citationId": "ca-edc-48000-sub-cg",
+  "code": "edc",
+  "section": "48000",
+  "status": "in_force",
+  "changeDate": "2026-07-09",
+  "handbooks": [
+    {
+      "handbookId": "39b15109e635de92",
+      "familyId": "CA-district:43694500000000:|general-handbook:fmsd 25 26 fmsdparent handbook25 26",
+      "title": "FMSD Parent Handbook 25 - 26 - ENGLISH - Final",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        25
+      ],
+      "quotes": []
+    }
+  ]
+}

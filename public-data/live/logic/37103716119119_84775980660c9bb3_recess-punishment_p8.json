@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37103716119119:84775980660c9bb3:recess-punishment:p8",
+  "findingIds": [
+    "37103716119119:84775980660c9bb3:recess-punishment:p8"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "84775980660c9bb3",
+    "title": "Download Now",
+    "url": "https://www.lfcsinc.org/wp-content/uploads/2026/09/2026-27_LFCS_K-8_Student_Handbook_proof_v4.pdf",
+    "fileHash": "d52e48520cd7be49ab3607c5eb7a90e67aee5b1fa186d8f146630ab978b56215",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/84775980660c9bb3.jsonl"
+  },
+  "page": 8,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "1ec86df7cd5d"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "students will be required to make up missed time at recess",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "After 5 tardies, students will be required to make up missed time at recess.",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "After 5 tardies",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "After 5 tardies, students will be required to make up missed time at recess.",
+      "page": 8,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this happens: the student loses recess (or spends it in detention).",
+    "handbookWords": "students will be required to make up missed time at recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "passages": [
+      {
+        "page": 10,
+        "start": 564,
+        "end": 1464,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0001488,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "students will be required to make up missed time at recess"
+          ],
+          "force": [
+            "After 5 tardies, students will be required to make up missed time at recess."
+          ],
+          "reason": [
+            "After 5 tardies"
+          ],
+          "condition": [
+            "After 5 tardies, students will be required to make up missed time at recess."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        12
+      ]
+    }
+  },
+  "checkerInputHash": "8acc85312c59d9acedf7fba4fa4c6b28dc09e16fb9ae53c7f784b108bd5ab680",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:35.518Z"
+}

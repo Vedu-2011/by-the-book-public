@@ -1,0 +1,22 @@
+{
+  "cds": "62-I037:105",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "91640c61473d7b89",
+      "cds": null,
+      "districtCds": "62-I037",
+      "scope": "district",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/4075/RPS/4728368/Roff_Handbook_with_Sudden_Cardiac_Plan.pdf",
+      "title": "Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:05:25.815Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

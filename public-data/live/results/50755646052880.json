@@ -1,0 +1,50 @@
+{
+  "cds": "50755646052880",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "45e5d34773fc043f",
+      "cds": null,
+      "districtCds": "50755640000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784035871/oakdalek12caus/paxsfm9o7zwlzlckwwnl/ParentHandbook2026-27English_1.pdf",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:22.698Z",
+      "kind": "pdf",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "105cdfc6dbfa1a87",
+      "cds": null,
+      "districtCds": "50755640000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783978418/oakdalek12caus/zjbdvwcbyhfd8m70lepp/ParentHandbook2026-27-Spanish.pdf",
+      "title": "Manual de Informacion para el Padre y Estudiante",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:22.252Z",
+      "kind": "pdf",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "6cf6fa9ee0e86480",
+      "cds": null,
+      "districtCds": "50755640000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783978449/oakdalek12caus/kda4f6wrmyonzyn3qtvj/StudentConductCodeTK-6English2026-27.pdf",
+      "title": "STUDENT",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:23.066Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

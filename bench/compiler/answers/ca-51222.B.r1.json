@@ -1,0 +1,13 @@
+{
+  "name": "ca-51222.B",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "42e12e217d094a98",
+  "lawHash": "246c7a7c1fbf466e5621a8be4d5788379358c7fd887f2e9d6b4fd3aedeb7c5fe",
+  "prompt": "4f9205bf443bd7f91bcfab759441479c50aaffb7878cfcdcb4ed446cf676faff",
+  "text": "{\"title\":\"Physical education instructional minutes\",\"lawCite\":\"Cal. Educ. Code § 51222\",\"topic\":\"Minimum physical education instructional minutes and complaint procedures; no pupil discipline bans\",\"covered\":{\"grades\":[-1,12],\"years\":[2026,2099],\"words\":[\"All pupils, except pupils excused or exempted pursuant to Section 51241, shall be required to attend upon the courses of physical education\"]},\"forbids\":[],\"meanings\":[],\"notEncoded\":[{\"words\":\"All pupils, except pupils excused or exempted pursuant to Section 51241, shall be required to attend upon the courses of physical education\",\"why\":\"A attendance duty on the school's program, not a ban on any consequence for a pupil's behavior.\"},{\"words\":\"Any pupil may be excused from physical education classes during one of grades 10, 11, or 12 for not to exceed 24 clock hours in order to participate in automobile driver training.\",\"why\":\"Permission to excuse a pupil from a course for driver training; it is not a ban on a disciplinary action.\"},{\"words\":\"The governing board of a school district that maintains any of grades 6 to 12, inclusive, may adopt a policy providing for an alternate term schedule\",\"why\":\"Optional scheduling power for the district; it does not restrict discipline of pupils.\"},{\"words\":\"shall provide a remedy to all affected pupils, parents, and guardians.\",\"why\":\"Remedy duty for complaint findings about instructional minutes, not a ban on pupil consequences.\"},{\"words\":\"The Legislature finds and declares that neither the original provisions of this section, nor any subsequent amendments to it, were intended to create a private right of action.\",\"why\":\"Statement about private enforcement, not a duty, ban, or exception concerning pupil consequences.\"}],\"newWords\":[]}",
+  "inputTokens": 2578,
+  "outputTokens": 1864,
+  "costUsd": 0.0011898,
+  "at": "2026-11-29T08:34:42.973Z"
+}

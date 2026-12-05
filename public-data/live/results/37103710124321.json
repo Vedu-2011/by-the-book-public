@@ -1,0 +1,36 @@
+{
+  "cds": "37103710124321",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "cd77dd1e80cbfa79",
+      "cds": "37103710124321",
+      "districtCds": "37103710000000",
+      "scope": "school",
+      "url": "https://cdn.prod.website-files.com/6707c5ec70fd6717a6ed2924/686cfebd347b7562819f5711_HGCS%20Family%20Handbook_Safety%20Plan%20(6_25).docx.pdf",
+      "title": "HGCS Family Handbook_Safety Plan (6_25).docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:28.960Z",
+      "kind": "pdf",
+      "pages": 82,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9de6ee5fb402bf2c",
+      "cds": "37103710124321",
+      "districtCds": "37103710000000",
+      "scope": "school",
+      "url": "https://cdn.prod.website-files.com/6707c5ec70fd6717a6ed2924/6a5d2604277c6a6e009bea5a_HGCS%20Family%20Handbook_Safety%20Plan%20(7_26).docx%20(1).pdf",
+      "title": "HGCS Family Handbook_Safety Plan (7_26).docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:29.009Z",
+      "kind": "pdf",
+      "pages": 82,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

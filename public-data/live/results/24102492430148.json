@@ -1,0 +1,52 @@
+{
+  "cds": "24102492430148",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "24102492430148:cdf7852bcabe3fa2:defiance-suspension:p55",
+      "cds": "24102492430148",
+      "docId": "cdf7852bcabe3fa2",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "MCOE staff shall not suspend any student for disruption or willful defiance; unless the suspension is warranted by documented repetitive behavior of the student",
+      "page": 55,
+      "sourceUrl": "https://resources.finalsite.net/images/v1790358610/mcoeorg/squw7bqtigitafginy87/26-27MercedValleyCommunitySchoolStudentFamilyHandbook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:21.359Z",
+      "lastSeen": "2026-11-29T09:00:21.359Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cdf7852bcabe3fa2:defiance-suspension:55:MCOE staff shall not suspend any"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "cdf7852bcabe3fa2",
+      "cds": null,
+      "districtCds": "24102490000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790358610/mcoeorg/squw7bqtigitafginy87/26-27MercedValleyCommunitySchoolStudentFamilyHandbook.pdf",
+      "title": "26-27 Merced Valley Community School Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:25.423Z",
+      "kind": "pdf",
+      "pages": 86,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "34674473430758",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f6136341d7062fc2",
+      "cds": "34674473430758",
+      "districtCds": "34674470000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1687496905/choicescharterorg/euhngyj4dmjlp90mm3yz/Community-service-student-handbook-2020.pdf",
+      "title": "Community service",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:58.302Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fce8865e7bc904b7",
+      "cds": "34674473430758",
+      "districtCds": "34674470000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1755297085/choicescharterorg/k3dk1ezto1nzghnqubz8/Choices-ParentStudentHandbook2025-2681525.pdf",
+      "title": "SAN JUAN CHOICES CHARTER SCHOOL",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:13:58.324Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ca:0b0dacd91a9d3b05:defiance-suspension:p18:f942593d83",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "0b0dacd91a9d3b05",
+  "sourceUrl": "https://resources.finalsite.net/images/v1791824383/scoeorg/a9yqxhyev2i2irlgrfam/26-27HandbookStudentandFamily.pdf",
+  "page": 18,
+  "quote": "Disrupting school activities, swearing at staff, making threatening remarks, or defying authority will result in disciplinary action, including parent conferences, parent attendance at school and/or suspension.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "49104964930079:0b0dacd91a9d3b05:defiance-suspension:p18",
+    "49104964930343:0b0dacd91a9d3b05:defiance-suspension:p18",
+    "49104966069413:0b0dacd91a9d3b05:defiance-suspension:p18"
+  ],
+  "cds": [
+    "49104964930079",
+    "49104964930343",
+    "49104966069413"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1791824383/scoeorg/a9yqxhyev2i2irlgrfam/26-27HandbookStudentandFamily.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

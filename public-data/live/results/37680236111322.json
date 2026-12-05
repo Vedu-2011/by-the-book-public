@@ -1,0 +1,36 @@
+{
+  "cds": "37680236111322",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8964c39913858380",
+      "cds": "37680236111322",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1793643577/cvesdorg/djgsbiu4ssqps8p49xuz/DCSFamilyHandbook2026-27.pdf",
+      "title": "DCSFamilyHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:56.934Z",
+      "kind": "pdf",
+      "pages": 91,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "559721b331536d95",
+      "cds": "37680236111322",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1754673866/cvesdorg/jrd4jo5dcjvlli469xxl/DCSFamilyHandbook2025-26.pdf",
+      "title": "Discovery Charter Elementary School",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:14:57.330Z",
+      "kind": "pdf",
+      "pages": 61,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

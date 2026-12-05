@@ -1,0 +1,22 @@
+{
+  "cds": "56099088A022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "69434fd148366e73",
+      "cds": null,
+      "districtCds": "56099088A02",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1755884029/d88aorg/aae36xplfrkunq0nq2vx/FinalHANDBOOK25-26docx.pdf",
+      "title": "(Final) HANDBOOK 25-26 .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:49:50.118Z",
+      "kind": "pdf",
+      "pages": 56,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

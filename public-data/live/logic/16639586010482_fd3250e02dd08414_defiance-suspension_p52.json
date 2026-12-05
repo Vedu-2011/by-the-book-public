@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "findingId": "16639586010482:fd3250e02dd08414:defiance-suspension:p52",
+  "findingIds": [
+    "16639586010482:fd3250e02dd08414:defiance-suspension:p52",
+    "16639586113120:fd3250e02dd08414:defiance-suspension:p52"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "fd3250e02dd08414",
+    "title": "2026/2027 Parent-Student Handbook",
+    "url": "https://docs.google.com/document/d/1rbAgYHdUOFGYz3CsEnGPIQG911X7oZf4uznrTbacD90/edit",
+    "fileHash": "08bb0431e0d77acf24037f365f686e0553579011a80797eb07a4cbecc544b3df",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/fd3250e02dd08414.jsonl"
+  },
+  "page": 52,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "db6859dc696f"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "is subject to disciplinary action, including suspension or removal from the bus",
+      "page": 52,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "is subject to disciplinary action, including suspension or removal from the bus",
+      "page": 52,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Any student who engages in misconduct",
+      "page": 52,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "disrupts school bus travel, disrespects the school bus driver",
+      "page": 52,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "safety_threat",
+      "words": "jeopardizes the safety of school bus rides",
+      "page": 52,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "grades",
+      "value": "K-3",
+      "words": "eliminated the authority to suspend a pupil enrolled in kindergarten or any grades 1 to 3, inclusive, and the authority to recommend for expulsion",
+      "page": 42,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student is suspended from school.",
+    "handbookWords": "is subject to disciplinary action, including suspension or removal from the bus",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": []
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "passages": [
+      {
+        "page": 34,
+        "start": 1640,
+        "end": 2502,
+        "why": "except"
+      },
+      {
+        "page": 41,
+        "start": 230,
+        "end": 1130,
+        "why": "unless"
+      },
+      {
+        "page": 74,
+        "start": 1204,
+        "end": 2104,
+        "why": "except"
+      },
+      {
+        "page": 85,
+        "start": 526,
+        "end": 1426,
+        "why": "unless"
+      },
+      {
+        "page": 10,
+        "start": 1544,
+        "end": 2444,
+        "why": "grade heading"
+      },
+      {
+        "page": 42,
+        "start": 1725,
+        "end": 2625,
+        "why": "grade heading"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "grades",
+        "value": "K-3",
+        "words": "eliminated the authority to suspend a pupil enrolled in kindergarten or any grades 1 to 3, inclusive, and the authority to recommend for expulsion",
+        "page": 42
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0009256000000000001,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "misbehavior",
+          "defiance",
+          "safety_threat"
+        ],
+        "conditions": [],
+        "grades": [
+          0,
+          3
+        ],
+        "words": {
+          "consequence": [
+            "is subject to disciplinary action, including suspension or removal from the bus"
+          ],
+          "force": [
+            "is subject to disciplinary action, including suspension or removal from the bus"
+          ],
+          "reason": [
+            "Any student who engages in misconduct",
+            "disrupts school bus travel, disrespects the school bus driver",
+            "jeopardizes the safety of school bus rides"
+          ],
+          "grades": [
+            "eliminated the authority to suspend a pupil enrolled in kindergarten or any grades 1 to 3, inclusive, and the authority to recommend for expulsion"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "dd887c5cadbe0ec616f5059c0ec15636c9ce88225998ff9aecc5c53be696508a",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:21.187Z"
+}

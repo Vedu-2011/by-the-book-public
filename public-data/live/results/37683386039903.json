@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039903",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c9be1760ceccabaa",
+      "cds": "37683386039903",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1lpgsPWrthen8-DpMXJlXPtbGc3ZlSH3LyNUso83HUdg/edit",
+      "title": "PARENT 2026-27 LPE Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:01.812Z",
+      "kind": "gdoc",
+      "pages": 9,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-pen-266-sub-c",
+  "code": "pen",
+  "section": "266",
+  "status": "in_force",
+  "changeDate": "2020-01-01",
+  "handbooks": [
+    {
+      "handbookId": "940ab9155dfd387d",
+      "familyId": "CA-school:07617130000000:07617136003768|stanley middle edit",
+      "title": "Stanley Middle School Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "07617136003768"
+      ],
+      "pages": [
+        28
+      ],
+      "quotes": []
+    }
+  ]
+}

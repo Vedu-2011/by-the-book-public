@@ -1,0 +1,74 @@
+{
+  "cds": "050160740022004",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "050160740022004:129eba31fe215909:il-recess:p50",
+      "cds": "050160740022004",
+      "docId": "129eba31fe215909",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Lunch/Recess/After-school detention Academic/extracurricular eligibility considerationOffice-directed consequences for Level II Infractions may include",
+      "page": 50,
+      "sourceUrl": "https://resources.finalsite.net/images/v1784216436/sd74org/qmsatkqtjcmsjmbzt4ob/26-27ParentStudentHandbook_July2026.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:41.007Z",
+      "lastSeen": "2026-11-29T09:00:41.011Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "Lunch/Recess/After-school office- directed detention Academic/extracurricular eligibility consideration",
+          "level": "possible",
+          "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "129eba31fe215909:il-recess:50:Lunch/Recess/After-school detent",
+        "129eba31fe215909:il-recess:50:Lunch/Recess/After-school office"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "b60ce48a7f6e845e",
+      "cds": null,
+      "districtCds": "05016074002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1772723592/sd74org/zkqoz2irzyws5gwgn6pj/iPadStudentParentHandbook26-27.pdf",
+      "title": "iPad Student Parent Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:02.785Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "129eba31fe215909",
+      "cds": null,
+      "districtCds": "05016074002",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1784216436/sd74org/qmsatkqtjcmsjmbzt4ob/26-27ParentStudentHandbook_July2026.pdf",
+      "title": "26-27 Parent Student Handbook_July2026",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:02.803Z",
+      "kind": "pdf",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

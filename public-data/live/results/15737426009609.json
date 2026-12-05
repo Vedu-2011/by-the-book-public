@@ -1,0 +1,22 @@
+{
+  "cds": "15737426009609",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e66ce0aac410b10d",
+      "cds": "15737426009609",
+      "districtCds": "15737420000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/17SVl64el8i6Z8QkxvvQ2_mWupV1z-pZ6/edit",
+      "title": "Revised Parent-Student School Wide Discipline Handbook 26-27 .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:47.286Z",
+      "kind": "gdoc",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

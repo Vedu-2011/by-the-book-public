@@ -1,0 +1,51 @@
+{
+  "cds": "08-I064:105",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "08-I064:105:0522282876652ca0:ok-recess:p11",
+      "cds": "08-I064:105",
+      "docId": "0522282876652ca0",
+      "ruleId": "ok-recess",
+      "level": "clear",
+      "quote": "6 Corporal punishment 7 No recesses 8 Financial restitution 9 In-School Detention 10 Involvement with local authorities 11 Lunch Detention",
+      "page": 11,
+      "sourceUrl": "https://docs.google.com/document/d/1UNZXiShfqoqOsZmcxWVzJd1UHfnvrqDC/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-28T05:32:36.711Z",
+      "lastSeen": "2026-11-28T05:32:36.712Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "0522282876652ca0:ok-recess:11:6 Corporal punishment 7 No reces",
+        "08-I064:105:0522282876652ca0:ok-recess:p11"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "0522282876652ca0",
+      "cds": null,
+      "districtCds": "08-I064",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1UNZXiShfqoqOsZmcxWVzJd1UHfnvrqDC/edit",
+      "title": "CES HANDBOOK UPDATED 2026-2027 0nline.doc",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:52.036Z",
+      "kind": "gdoc",
+      "pages": 23,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

@@ -1,0 +1,118 @@
+{
+  "cds": "27662336026702",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "27662336026702:920c7a20cae2b59e:recess-punishment:p16",
+      "cds": "27662336026702",
+      "docId": "920c7a20cae2b59e",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Category II Infractions Cheating Harassment Defiance of authority Inappropriate behavior in the bathroom Aggressive Behavior Truancy Bus Citation #2 Consequences may include: Referral to the office Written behavior infraction Loss of recess Loss of bus privileges",
+      "page": 16,
+      "sourceUrl": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:34.203Z",
+      "lastSeen": "2026-11-29T09:00:34.206Z",
+      "status": "open",
+      "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "920c7a20cae2b59e:recess-punishment:16:Category II Infractions Cheating",
+        "920c7a20cae2b59e:recess-punishment:16:Consequences may include: Referr"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "27662336026702:920c7a20cae2b59e:recess-punishment:p17",
+      "cds": "27662336026702",
+      "docId": "920c7a20cae2b59e",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "If a student receives three warnings within five school days, a Behavior Infraction will be issued, the student will meet with the principal and will lose one day of recess.",
+      "page": 17,
+      "sourceUrl": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:34.208Z",
+      "lastSeen": "2026-11-29T09:00:34.211Z",
+      "status": "open",
+      "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe.",
+      "alsoOnPage": [
+        {
+          "quote": "A student who receives a Behavior Infraction will also lose one day of recess.",
+          "level": "possible",
+          "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
+        }
+      ],
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "920c7a20cae2b59e:recess-punishment:17:If a student receives three warn",
+        "920c7a20cae2b59e:recess-punishment:17:A student who receives a Behavio"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "58ca88e8d8091ea8",
+      "cds": null,
+      "districtCds": "27662330000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1gk_oQcNymLbuUS70Z_90o3BXEs9DT9Uru2BI4FeCj5o/edit",
+      "title": "SBMS Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:22.540Z",
+      "kind": "gdoc",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "920c7a20cae2b59e",
+      "cds": null,
+      "districtCds": "27662330000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1zP71uRVqylGexREXQzvHqzyZE_spN_YCHzKymK1U-Ig/edit",
+      "title": "Washington Union School Handbook-26/27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:22.960Z",
+      "kind": "gdoc",
+      "pages": 19,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "e7d1d73ae6d5e076",
+      "cds": null,
+      "districtCds": "27662330000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1785341272/washingtonusdorg/jfaup9ptkyxtuahyizrw/26-27_English_NotificationtoParentsGuardiansofyourRightsandResponsibilities.pdf",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:21.793Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

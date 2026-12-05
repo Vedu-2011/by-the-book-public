@@ -1,0 +1,36 @@
+{
+  "cds": "72-E017:977",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bf94b13a16f62b00",
+      "cds": null,
+      "districtCds": "72-E017",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787862007/collegeboundschoolorg/gmlfqkdpasdg5ozyzif9/26-27CBAScholarFamilyHandbook-SPANISH-2.pdf",
+      "title": "26-27 CBA Scholar & Family Handbook- SPANISH",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:49.937Z",
+      "kind": "pdf",
+      "pages": 49,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "cf3b8b160c1499e3",
+      "cds": null,
+      "districtCds": "72-E017",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787945255/collegeboundschoolorg/afpm3h15vpuknzlqixwr/FY27ScholarFamilyHandbook_2.pdf",
+      "title": "FY27 Scholar & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:50.011Z",
+      "kind": "pdf",
+      "pages": 45,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

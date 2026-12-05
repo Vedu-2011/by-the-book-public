@@ -1,0 +1,22 @@
+{
+  "cds": "72-C015:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "88f7a463307fd990",
+      "cds": null,
+      "districtCds": "72-C015",
+      "scope": "district",
+      "url": "https://www.keystonerangers.org/vimages/shared/vnews/stories/6883defd2439b/Handbook%2026-27.pdf",
+      "title": "Policies and Plans - 2026-2027 Keystone Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:05.174Z",
+      "kind": "pdf",
+      "pages": 49,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

@@ -1,0 +1,37 @@
+{
+  "citationId": "ca-hsc-1374-722",
+  "code": "hsc",
+  "section": "1374.722",
+  "status": "in_force",
+  "changeDate": "2021-07-27",
+  "handbooks": [
+    {
+      "handbookId": "63fed80496b7de12",
+      "familyId": "CA-school:37684520000000:37684520124917,37684523730942|general-handbook:gppa bod approved 26 27gppastudent",
+      "title": "26/27 GPPA Handbook BOD approved 5/11/26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520124917",
+        "37684523730942"
+      ],
+      "pages": [
+        69
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "ede7fa9e26af30da",
+      "familyId": "CA-school:37684520000000:37684520124917,37684523730942|general-handbook:gpa bod approved 26 27gpastudent",
+      "title": "26/27 GPA Handbook BOD approved 5/11/26",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520124917",
+        "37684523730942"
+      ],
+      "pages": [
+        80
+      ],
+      "quotes": []
+    }
+  ]
+}

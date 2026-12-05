@@ -1,0 +1,100 @@
+{
+  "cds": "52716476053664",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "52716476053664:a3d7f5a94c015834:recess-punishment:p15",
+      "cds": "52716476053664",
+      "docId": "a3d7f5a94c015834",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "TIME OUT: A disciplinary measure given whereby a student misses out on recess time.",
+      "page": 15,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/ae337f36-6916-46ed-a0ef-03771718cfc6/Handbook%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.957Z",
+      "lastSeen": "2026-11-29T09:00:25.959Z",
+      "status": "open",
+      "alsoOnPage": [
+        {
+          "quote": "Loss of privileges (recess, athletics, field trips, etc.)",
+          "level": "clear"
+        }
+      ],
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a3d7f5a94c015834:recess-punishment:15:Loss of privileges (recess, athl",
+        "a3d7f5a94c015834:recess-punishment:15:TIME OUT: A disciplinary measure"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "52716476053664:a3d7f5a94c015834:recess-punishment:p16",
+      "cds": "52716476053664",
+      "docId": "a3d7f5a94c015834",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "A behavior modification measure resulting in a student spending extended time in the classroom or office (under staff supervision) during recess or after school.",
+      "page": 16,
+      "sourceUrl": "https://d16k74nzx9emoe.cloudfront.net/ae337f36-6916-46ed-a0ef-03771718cfc6/Handbook%202025-26.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.966Z",
+      "lastSeen": "2026-11-29T09:00:25.966Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a3d7f5a94c015834:recess-punishment:16:A behavior modification measure "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "a3d7f5a94c015834",
+      "cds": null,
+      "districtCds": "52716470000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ae337f36-6916-46ed-a0ef-03771718cfc6/Handbook%202025-26.pdf",
+      "title": "Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:23:16.580Z",
+      "kind": "pdf",
+      "pages": 25,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "430a3c1cf2e068a6",
+      "cds": null,
+      "districtCds": "52716470000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/0733e76f-839e-4208-a577-c6b373a95a39/Student-Parent%20Handbook.pdf",
+      "title": "Student Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:23:16.811Z",
+      "kind": "pdf",
+      "pages": 27,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

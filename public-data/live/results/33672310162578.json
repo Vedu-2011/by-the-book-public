@@ -1,0 +1,36 @@
+{
+  "cds": "33672310162578",
+  "state": "unreadable",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7691e8506532ec75",
+      "cds": null,
+      "districtCds": "33672310000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1740088924/romolandnet/hqdl1dydjjn7p2mpqlzo/CopyofParticipantHandbook24-251.pdf",
+      "title": "Copy of Participant Handbook 24-25",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:39.926Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "scanned",
+      "lang": "en"
+    },
+    {
+      "id": "1dfeb50176dab5f4",
+      "cds": null,
+      "districtCds": "33672310000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1740088994/romolandnet/gloyro4kr0eraipf9qdo/CopyofSpanish_ParticipantHandbook24-252.pdf",
+      "title": "Copy of Spanish_Participant Handbook 24-25",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:23:40.309Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

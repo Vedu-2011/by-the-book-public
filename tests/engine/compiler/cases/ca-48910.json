@@ -1,0 +1,126 @@
+{
+  "lawId": "ca-48910",
+  "rule": "bench/compiler/rules/ca-48910.A.json",
+  "cases": [
+    {
+      "consequence": "class_removal",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: not allowed",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is removed from the class by the teacher. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "class_removal",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 12,
+        "behavior": "misbehavior"
+      },
+      "target": "a: top grade",
+      "expect": "sometimes",
+      "sentence": "A grade 12 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is removed from the class by the teacher. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "class_removal",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": -1,
+        "behavior": "misbehavior"
+      },
+      "target": "a: lowest grade",
+      "expect": "sometimes",
+      "sentence": "A TK student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and is removed from the class by the teacher. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "class_removal",
+      "year": 2005,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: first year",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2005-06 school year, and is removed from the class by the teacher. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "class_removal",
+      "year": 2099,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: last year",
+      "expect": "sometimes",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2099-00 school year, and is removed from the class by the teacher. It depends on an open question of the law's meaning."
+    },
+    {
+      "consequence": "class_removal",
+      "year": 2004,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: year before",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2004-05 school year, and is removed from the class by the teacher. The law allows this."
+    },
+    {
+      "consequence": "class_removal",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "incomplete_work"
+      },
+      "target": "a: behavior not named",
+      "expect": "never",
+      "sentence": "A grade 3 student did not finish a schoolwork assignment, in the 2026-27 school year, and is removed from the class by the teacher. The law allows this."
+    },
+    {
+      "consequence": "recess_lost",
+      "year": 2026,
+      "student": {
+        "consent": false,
+        "specialEd": false,
+        "iep": false,
+        "choice": false,
+        "grade": 3,
+        "behavior": "misbehavior"
+      },
+      "target": "a: another consequence",
+      "expect": "never",
+      "sentence": "A grade 3 student broke a class rule (for example, talking out of turn) and put no one in danger, in the 2026-27 school year, and loses recess (or spends it in detention). The law allows this."
+    }
+  ]
+}

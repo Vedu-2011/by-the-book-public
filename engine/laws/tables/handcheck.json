@@ -1,0 +1,344 @@
+{
+  "dateRead": "2026-11-29",
+  "method": "Seeded random sample of California in-force code references. Thirty sections were opened in Chrome on the California Legislature site and each matching section heading was visible. Ten handbook passages with nearby normative language were selected from saved page text and checked for the citation and page.",
+  "sectionSample": [
+    {
+      "citationId": "ca-edc-52075",
+      "code": "edc",
+      "section": "52075",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=52075",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2024, Ch. 38, Sec. 78.   (SB 153)   Effective June 29, 2024."
+    },
+    {
+      "citationId": "ca-edc-48938",
+      "code": "edc",
+      "section": "48938",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48938",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2001, Ch. 430, Sec. 5.   Effective January 1, 2002."
+    },
+    {
+      "citationId": "ca-edc-51220",
+      "code": "edc",
+      "section": "51220",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=51220",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2024, Ch. 810, Sec. 1.5.   (AB 1871)   Effective January 1, 2025."
+    },
+    {
+      "citationId": "ca-edc-8535",
+      "code": "edc",
+      "section": "8535",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=8535",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 1986, Ch. 1123, Sec. 9."
+    },
+    {
+      "citationId": "ca-pen-20170",
+      "code": "pen",
+      "section": "20170",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=20170",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by Stats. 2010, Ch. 711, Sec. 6.   (SB 1080)   Effective January 1, 2011.   Operative January 1, 2012, by Sec. 10 of Ch. 711."
+    },
+    {
+      "citationId": "ca-edc-44865",
+      "code": "edc",
+      "section": "44865",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=44865",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2008, Ch. 223, Sec. 8.   Effective January 1, 2009."
+    },
+    {
+      "citationId": "ca-edc-48207-5",
+      "code": "edc",
+      "section": "48207.5",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48207.5",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by Stats. 2018, Ch. 167, Sec. 5.   (AB 2109)   Effective January 1, 2019."
+    },
+    {
+      "citationId": "ca-edc-38084",
+      "code": "edc",
+      "section": "38084",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=38084",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by Stats. 1996, Ch. 277, Sec. 5.   Effective January 1, 1997.   Operative January 1, 1998."
+    },
+    {
+      "citationId": "ca-edc-8250-sub-d",
+      "code": "edc",
+      "section": "8250",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=8250",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by renumbering Section 8272 by Stats. 2021, Ch. 116, Sec. 98.   (AB 131)   Effective July 23, 2021."
+    },
+    {
+      "citationId": "ca-edc-48666",
+      "code": "edc",
+      "section": "48666",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48666",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by Stats. 1995, Ch. 974, Sec. 2.   Effective January 1, 1996.   Operative July 1, 1996, by Sec. 9 of Ch. 974."
+    },
+    {
+      "citationId": "ca-edc-51225",
+      "code": "edc",
+      "section": "51225",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=51225",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by Stats. 2021, Ch. 41, Sec. 3.   (AB 104)   Effective July 1, 2021."
+    },
+    {
+      "citationId": "ca-edc-44871",
+      "code": "edc",
+      "section": "44871",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=44871",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Enacted by Stats. 1976, Ch. 1010."
+    },
+    {
+      "citationId": "ca-edc-17608",
+      "code": "edc",
+      "section": "17608",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=17608",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2007, Ch. 730, Sec. 10.   Effective January 1, 2008."
+    },
+    {
+      "citationId": "ca-edc-32211",
+      "code": "edc",
+      "section": "32211",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=32211",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2003, Ch. 552, Sec. 11.   Effective January 1, 2004."
+    },
+    {
+      "citationId": "ca-edc-60800",
+      "code": "edc",
+      "section": "60800",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=60800",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2016, Ch. 186, Sec. 59.   (AB 2659)   Effective January 1, 2017."
+    },
+    {
+      "citationId": "ca-edc-200",
+      "code": "edc",
+      "section": "200",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=200",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2024, Ch. 779, Sec. 3.   (SB 1137)   Effective January 1, 2025."
+    },
+    {
+      "citationId": "ca-edc-244",
+      "code": "edc",
+      "section": "244",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=244",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2025, Ch. 428, Sec. 2.   (AB 715)   Effective January 1, 2026."
+    },
+    {
+      "citationId": "ca-edc-56521-1",
+      "code": "edc",
+      "section": "56521.1",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=56521.1",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2024, Ch. 857, Sec. 5.   (SB 483)   Effective January 1, 2025."
+    },
+    {
+      "citationId": "ca-gov-54954",
+      "code": "gov",
+      "section": "54954",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=54954",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2004, Ch. 257, Sec. 1.   Effective January 1, 2005."
+    },
+    {
+      "citationId": "ca-edc-49474",
+      "code": "edc",
+      "section": "49474",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49474",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Enacted by Stats. 1976, Ch. 1010."
+    },
+    {
+      "citationId": "ca-edc-47646",
+      "code": "edc",
+      "section": "47646",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=47646",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2007, Ch. 56, Sec. 2.   Effective January 1, 2008."
+    },
+    {
+      "citationId": "ca-edc-49303",
+      "code": "edc",
+      "section": "49303",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49303",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Enacted by Stats. 1976, Ch. 1010."
+    },
+    {
+      "citationId": "ca-gov-12971",
+      "code": "gov",
+      "section": "12971",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=12971",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by Stats. 1980, Ch. 992."
+    },
+    {
+      "citationId": "ca-edc-49531",
+      "code": "edc",
+      "section": "49531",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49531",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2025, Ch. 467, Sec. 7.   (AB 1264)   Effective January 1, 2026."
+    },
+    {
+      "citationId": "ca-edc-56192",
+      "code": "edc",
+      "section": "56192",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=56192",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 1992, Ch. 759, Sec. 29.   Effective September 21, 1992."
+    },
+    {
+      "citationId": "ca-edc-65001",
+      "code": "edc",
+      "section": "65001",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=65001",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2019, Ch. 51, Sec. 57.   (SB 75)   Effective July 1, 2019."
+    },
+    {
+      "citationId": "ca-edc-49116",
+      "code": "edc",
+      "section": "49116",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49116",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 1995, Ch. 887, Sec. 1.   Effective January 1, 1996."
+    },
+    {
+      "citationId": "ca-wic-300",
+      "code": "wic",
+      "section": "300",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=300",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2022, Ch. 832, Sec. 1.   (SB 1085)   Effective January 1, 2023."
+    },
+    {
+      "citationId": "ca-edc-46604",
+      "code": "edc",
+      "section": "46604",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=46604",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Added by renumbering Section 46612 by Stats. 1986, Ch. 742, Sec. 11."
+    },
+    {
+      "citationId": "ca-pen-1192-7-sub-c",
+      "code": "pen",
+      "section": "1192.7",
+      "officialLink": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PEN&sectionNum=1192.7",
+      "bulkStatus": "in_force",
+      "bulkHistory": "Amended by Stats. 2023, Ch. 230, Sec. 4.   (SB 14)   Effective January 1, 2024.   Note: This section was added on June 8, 1982, by initiative Prop. 8, and amended on March 7, 2000, by initiative Prop. 21."
+    }
+  ],
+  "currentRulePassageSample": [
+    {
+      "citationId": "ca-edc-49431",
+      "code": "edc",
+      "section": "49431",
+      "page": 9,
+      "quote": "Beverages The District shall not enter into or renew a cont",
+      "handbookId": "010887302c501ac1",
+      "familyId": "CA-district:27738250000000:|nmcusd procurement code conduct purchasingcodeofconduct"
+    },
+    {
+      "citationId": "ca-edc-243",
+      "code": "edc",
+      "section": "243",
+      "page": 88,
+      "quote": "Complaints alleging noncompliance with Education Code section 243 or 244 may be filed with the SSPI directly, and the SSPI may directly intervene without waiting for an investigation by MWA. The complainant shall present the SSPI with evidence that supports the basis for the direct filing and why imme",
+      "handbookId": "38e0febc02604c1b",
+      "familyId": "CA-school:07100740000000:07100740114470|general-handbook"
+    },
+    {
+      "citationId": "ca-edc-48900",
+      "code": "edc",
+      "section": "48900",
+      "page": 14,
+      "quote": "Student/Parent Handbook ______________________________________________________________________ SUSPENSION Education code 48900 states that suspension, including supervised suspension, shall be imposed only when other means of correction fail to bring about proper conduct. Parents/guardians will be contacted in situations of serious misbehavior. Educa",
+      "handbookId": "ae7dbe1fd1dfcfbb",
+      "familyId": "CA-school:19646830000000:19646836014799|chaparral elementary version elementary edit"
+    },
+    {
+      "citationId": "ca-edc-49079",
+      "code": "edc",
+      "section": "49079",
+      "page": 92,
+      "quote": "The Charter School shall notify teachers of each student who has engaged in or is reasonably suspected to have engaged in any of the acts listed in Education Code Section 49079 and the corresponding enumerated",
+      "handbookId": "6f38f97a8aa0049a",
+      "familyId": "CA-school:43694270000000:43694274330726|general-handbook:english dl student handbook english dl student handbook"
+    },
+    {
+      "citationId": "ca-edc-48200",
+      "code": "edc",
+      "section": "48200",
+      "page": 22,
+      "quote": "TRANSFER PROCEDURES 1. Residency Requirements (EC 48200, 48204, and 48204.3) A minor between the ages of 6 and 18 years is subject to compulsory education and, unless exempted, must enroll in school in the school district in which the residence of either the parent or legal guardian is located. A",
+      "handbookId": "06253c9bbce63c96",
+      "familyId": "CA-school:41689730000000:41689736044226|general-handbook:parent student handbook final 96 web"
+    },
+    {
+      "citationId": "ca-edc-48260",
+      "code": "edc",
+      "section": "48260",
+      "page": 15,
+      "quote": "Truancy shall be reported to the attendance supervisor or the superintendent as defined in the Education Code 48260. School Attendance Review Board (SARB) letters are sent routinely to parents of students who exceed the absent/tardy rule. Tardiness to Class PROMPTNESS TO CL",
+      "handbookId": "3c394818c40d1008",
+      "familyId": "CA-school:33670820000000:33670826032155|general-handbook:winchester edit"
+    },
+    {
+      "citationId": "ca-edc-32282",
+      "code": "edc",
+      "section": "32282",
+      "page": 87,
+      "quote": "and programs (EC §§52300-52334.7) 19. School plans for student achievement required for the consoli",
+      "handbookId": "851bcf933d8fb2cd",
+      "familyId": "CA-district:43694840000000:+school:43694840000000:43694840100990+school:43694840000000:43694846047294+school:43694840000000:43694846047302+school:43694840000000:43694846047310+school:43694840000000:43694846047328+school:43694840000000:43694846047336+school:43694840000000:43694846098214+school:43694840000000:43694846106991+school:43694840000000:43694846111785|general-handbook:gusd revision aug student handbook gilroy unified school district updated 081926"
+    },
+    {
+      "citationId": "ca-edc-48200",
+      "code": "edc",
+      "section": "48200",
+      "page": 11,
+      "quote": "School attendance is required by law. Parents/guardians of children between the ages of 6 and 18 are responsible for sending their chi",
+      "handbookId": "ede3d371c0c71d16",
+      "familyId": "CA-school:37680230000000:37680236038012|sunnysidehandbook sunnysidehandbook"
+    },
+    {
+      "citationId": "ca-edc-221-8",
+      "code": "edc",
+      "section": "221.8",
+      "page": 65,
+      "quote": "The Superintendent or designee shall also post the definition of sex discrimination and harassment as described in Education Code 230, including the rights set forth in Education Cod",
+      "handbookId": "06253c9bbce63c96",
+      "familyId": "CA-school:41689730000000:41689736044226|general-handbook:parent student handbook final 96 web"
+    },
+    {
+      "citationId": "ca-edc-48900-5",
+      "code": "edc",
+      "section": "48900.5",
+      "page": 53,
+      "quote": "upon a student, including supervised suspension, the Superintendent, principal, or designee shall document the other means of",
+      "handbookId": "a95bd79b812d0103",
+      "familyId": "CA-district:43696170000000:+school:43696170000000:43696176048037+school:43696170000000:43696176048045,43696176067227+school:43696170000000:43696176048060+school:43696170000000:43696176048078|districthandbook english districthandbook english"
+    }
+  ],
+  "checks": {
+    "sectionHeadingsFoundInBrowser": 30,
+    "sectionSampleSize": 30,
+    "currentRulePassagesSelected": 10,
+    "passagesWithCitationAndPage": 10
+  }
+}

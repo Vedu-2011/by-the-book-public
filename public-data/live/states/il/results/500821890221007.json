@@ -1,0 +1,22 @@
+{
+  "cds": "500821890221007",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "8620c9133373b803",
+      "cds": null,
+      "districtCds": "50082189022",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1794493643/estl189com/fdj5hzuamhwxsswxxnzb/MASTERStudentHandbookSY272_2.pdf",
+      "title": "MASTER Student Handbook SY27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:50:40.566Z",
+      "kind": "pdf",
+      "pages": 194,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

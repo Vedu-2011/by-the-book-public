@@ -1,0 +1,147 @@
+{
+  "cds": "36750696109573",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "36750696109573:9ef703f6b3f8f9ed:defiance-suspension:p61",
+      "cds": "36750696109573",
+      "docId": "9ef703f6b3f8f9ed",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Students who disrupt classroom activities when guest teachers are present are subject to citation/behavior notice, being assigned detention, class, or in-house suspension.",
+      "page": 61,
+      "sourceUrl": "https://resources.finalsite.net/images/v1771373735/uplandk12caus/yrrguih4t4ls6ydizqod/peppertreestudentfamilyhandbook2526-1.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:30.833Z",
+      "lastSeen": "2026-11-29T09:00:30.833Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9ef703f6b3f8f9ed:defiance-suspension:61:Students who disrupt classroom a"
+      ]
+    },
+    {
+      "id": "36750696109573:ebb5e067df98a0b0:defiance-suspension:p60",
+      "cds": "36750696109573",
+      "docId": "ebb5e067df98a0b0",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Students who disrupt classroom activities when guest teachers are present are subject to citation/behavior notice, being assigned detention, class, or in-house suspension.",
+      "page": 60,
+      "sourceUrl": "https://resources.finalsite.net/images/v1736264804/uplandk12caus/ujivo3f8mlsvaufdyv20/PeppertreeStudntHandbook-1.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:30.845Z",
+      "lastSeen": "2026-11-29T09:00:30.845Z",
+      "status": "open",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "ebb5e067df98a0b0:defiance-suspension:60:Students who disrupt classroom a"
+      ]
+    },
+    {
+      "id": "36750696109573:8a0de19ffecc0350:defiance-suspension:p30",
+      "cds": "36750696109573",
+      "docId": "8a0de19ffecc0350",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Failure to comply will be considered a form of defiance and may result in disciplinary action up to and including suspension from school.",
+      "page": 30,
+      "sourceUrl": "https://resources.finalsite.net/images/v1781724201/uplandk12caus/zv8hakunlb16jeqzrfvn/26-27UHSClimateCultureGuidebook.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:30.901Z",
+      "lastSeen": "2026-11-29T09:00:30.901Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8a0de19ffecc0350:defiance-suspension:30:Failure to comply will be consid"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "e3e84712baa21324",
+      "cds": "36750696109573",
+      "districtCds": "36750690000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1736280623/uplandk12caus/tunldwsaiwps7kqev3sd/PepperTreeStudentFamilyHandbook2Spanish.pdf",
+      "title": "PepperTree Student Family Handbook 2 (Spanish)",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:26:40.719Z",
+      "kind": "pdf",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "9ef703f6b3f8f9ed",
+      "cds": "36750696109573",
+      "districtCds": "36750690000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1771373735/uplandk12caus/yrrguih4t4ls6ydizqod/peppertreestudentfamilyhandbook2526-1.pdf",
+      "title": "PepperTree Student Family Handbook 25.26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:26:41.277Z",
+      "kind": "pdf",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ebb5e067df98a0b0",
+      "cds": "36750696109573",
+      "districtCds": "36750690000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1736264804/uplandk12caus/ujivo3f8mlsvaufdyv20/PeppertreeStudntHandbook-1.pdf",
+      "title": "PepperTree Student Family Handbook 2",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:26:41.559Z",
+      "kind": "pdf",
+      "pages": 65,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "8a0de19ffecc0350",
+      "cds": null,
+      "districtCds": "36750690000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1781724201/uplandk12caus/zv8hakunlb16jeqzrfvn/26-27UHSClimateCultureGuidebook.pdf",
+      "title": "26-27UHSClimateCultureGuidebook.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:43.374Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

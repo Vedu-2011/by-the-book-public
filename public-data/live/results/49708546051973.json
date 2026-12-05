@@ -1,0 +1,22 @@
+{
+  "cds": "49708546051973",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b662f0c69c368aa5",
+      "cds": null,
+      "districtCds": "49708540000000",
+      "scope": "district",
+      "url": "https://d3g27eodky9jlt.cloudfront.net/PCS-Discipline-Handbook-25-26-For-Families_Caregivers_Website.pdf",
+      "title": "PCS Discipline Handbook 25-26 (For Families/Caregivers/Website)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:36:34.235Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

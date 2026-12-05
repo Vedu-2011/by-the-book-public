@@ -1,0 +1,22 @@
+{
+  "cds": "37683383730959",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f0b8c25dc63bc83f",
+      "cds": "37683383730959",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787787879/altus4ucom/dzx2vu6wxi476yygonyv/2026-27ASSDStudentParentHandbook_062526.pdf",
+      "title": "2026-27ASSDStudentParentHandbook_062526.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:49.210Z",
+      "kind": "pdf",
+      "pages": 194,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

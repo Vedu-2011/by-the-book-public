@@ -1,0 +1,22 @@
+{
+  "cds": "19753090137786",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "5a8cf252a4082449",
+      "cds": "19753090137786",
+      "districtCds": "19753090000000",
+      "scope": "school",
+      "url": "https://missionacademy.elev8schools.org/wp-content/uploads/sites/2/2026/01/Mission-Academy_UCP-Annual-Notice-2026.pdf",
+      "title": "Mission Academy_UCP Annual Notice 2026.docx",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:15:43.651Z",
+      "kind": "pdf",
+      "pages": 3,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

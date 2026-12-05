@@ -1,0 +1,50 @@
+{
+  "cds": "36678436036479",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f0e3dc1ef97b8732",
+      "cds": null,
+      "districtCds": "36678430000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790807798/redlandsusdnet/yjrscxlyzbhvalhlo5vv/2026-2027ParentStudentHandbook-English-UTD-Fall26.pdf",
+      "title": "2026-2027ParentStudentHandbook-English-UTD-Fall26.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:10.856Z",
+      "kind": "pdf",
+      "pages": 100,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "ec2162852b8af6d8",
+      "cds": null,
+      "districtCds": "36678430000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789494315/redlandsusdnet/fivy0tldndmjjnzvdhws/2025-2026ParentStudentHandbook-Spanish.pdf",
+      "title": "2025-2026ParentStudentHandbook-Spanish.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:11.280Z",
+      "kind": "pdf",
+      "pages": 119,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "8469c232937595eb",
+      "cds": "36678436036479",
+      "districtCds": "36678430000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1785183766/redlandsusdnet/hvhmunf7in1m6pvk7u5d/Crafton_Parent__Student_Handbook_2026-27docx1.pdf",
+      "title": "Crafton_Parent__Student_Handbook_2026-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:13.129Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

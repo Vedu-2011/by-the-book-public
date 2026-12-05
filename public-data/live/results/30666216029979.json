@@ -1,0 +1,22 @@
+{
+  "cds": "30666216029979",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "806fadaeca8ea1aa",
+      "cds": "30666216029979",
+      "districtCds": "30666210000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1794091253/orangeusdorg/uprimsppd1row3yne3vv/VPEStudentandFamilyHandbook2026.pdf",
+      "title": "VPE Student and Family Handbook 2026",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:21:53.856Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

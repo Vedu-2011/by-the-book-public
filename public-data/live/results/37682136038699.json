@@ -1,0 +1,50 @@
+{
+  "cds": "37682136038699",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4464433535951498",
+      "cds": null,
+      "districtCds": "37682130000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3002eea7-4a64-41a9-b112-d2a789bf0f1f/MEUSD%20Annual%20Notification%202026-27_Spanish.pdf",
+      "title": "MEUSD Annual Notifcation 2026.2027 Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:29.640Z",
+      "kind": "pdf",
+      "pages": 83,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "5cb9aaf7a7967ce1",
+      "cds": null,
+      "districtCds": "37682130000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/bb83e3ab-c9e3-43cf-a8bb-b9e5485d7fa9/MEUSD%20Annual%20Notification%202026-27.pdf",
+      "title": "Annual-Notification-26.27 English.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:29.723Z",
+      "kind": "pdf",
+      "pages": 68,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "18c75982bd17bfef",
+      "cds": null,
+      "districtCds": "37682130000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/96883503-b272-4f06-abfe-d81f3c7f5166/Annual-Notification-25.26%20English.pdf",
+      "title": "Annual Notification 2025 - 2026 (English)",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:31.159Z",
+      "kind": "pdf",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

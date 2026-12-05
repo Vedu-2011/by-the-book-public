@@ -1,0 +1,27 @@
+{
+  "id": "ca:8f86ce5dc6322696:recess-punishment:p8:6b1320a86a",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "8f86ce5dc6322696",
+  "sourceUrl": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/5376/OSD/5919486/2025-2026_Orchard_Handbook___Annual_Notices.pdf",
+  "page": 8,
+  "quote": "Loss of one or more recesses • Parent contact/meeting • Parent shadow • Referral to the school counselor",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "43696336048185:8f86ce5dc6322696:recess-punishment:p8"
+  ],
+  "cds": [
+    "43696336048185"
+  ],
+  "linkUsed": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/5376/OSD/5919486/2025-2026_Orchard_Handbook___Annual_Notices.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

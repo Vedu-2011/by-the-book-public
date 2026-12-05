@@ -1,0 +1,36 @@
+{
+  "cds": "19647330114884",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a8c9f178068e8547",
+      "cds": "19647330114884",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://aspirepublicschools.org/wp-content/uploads/2026/08/2026-27-Aspire-Student-Family-Handbook-ENGLISH.pdf",
+      "title": "2026-27 Aspire Student & Family Handbook [EDITS].docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:35:11.249Z",
+      "kind": "pdf",
+      "pages": 171,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "6d64f68cd4a070d7",
+      "cds": "19647330114884",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://aspirepublicschools.org/wp-content/uploads/2026/08/2026-27-Aspire-Student-Family-Handbook-SPANISH.pdf",
+      "title": "2026-27 Student & Family Handbook (Spanish)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:12:52.775Z",
+      "kind": "pdf",
+      "pages": 183,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

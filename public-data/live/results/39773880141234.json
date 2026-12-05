@@ -1,0 +1,22 @@
+{
+  "cds": "39773880141234",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "321929a4257162da",
+      "cds": "39773880141234",
+      "districtCds": "39773880000000",
+      "scope": "school",
+      "url": "https://www.riacademies.net/Downloads/Student_Family%20Handbook%202026-2712.pdf",
+      "title": "Student_Family Handbook 2026-27 DRAFT",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:23:17.558Z",
+      "kind": "pdf",
+      "pages": 97,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

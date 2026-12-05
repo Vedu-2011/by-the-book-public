@@ -1,0 +1,50 @@
+{
+  "cds": "310451310222015",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "33e3efd206b3c67e",
+      "cds": null,
+      "districtCds": "31045131022",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789045261/d131org/b1alql2pmquicfefjci6/EastAuroraSchoolDistrict131StudentandParentHandbook2026-2027.pdf",
+      "title": "EASD 131 Student and Parent Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:40.907Z",
+      "kind": "pdf",
+      "pages": 154,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "bcc451b5725e8c1e",
+      "cds": null,
+      "districtCds": "31045131022",
+      "scope": "district",
+      "url": "https://jumpstart.d131.org/students/student-and-parent-handbook",
+      "title": "Student and Parent Handbook - Jumpstart",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:41.169Z",
+      "kind": "html",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9f11f27d83a0c9f2",
+      "cds": null,
+      "districtCds": "31045131022",
+      "scope": "district",
+      "url": "https://www.d131.org/families/student-and-parent-handbook",
+      "title": "Student and Parent Handbook - East Aurora School District 131",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:41.227Z",
+      "kind": "html",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

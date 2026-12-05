@@ -1,0 +1,22 @@
+{
+  "cds": "37684520124917",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a8dad8b5d43b4c66",
+      "cds": "37684520124917",
+      "districtCds": "37684520000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1783554352/guajomenet/vrbbjklngueq7by0kk9e/26-27GLCStudentHandbook.pdf",
+      "title": "2026-2027 GLC Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:03.653Z",
+      "kind": "pdf",
+      "pages": 57,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "070161080022001",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "87fcbf3f5b25fc2b",
+      "cds": null,
+      "districtCds": "07016108002",
+      "scope": "district",
+      "url": "https://www.willowspringsschool.org/wp-content/uploads/2026/10/Student-and-Parent-Handbook-2026-2027.pdf",
+      "title": "Student and Parent Handbook 2026-2027 - Google Docs",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:50.033Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

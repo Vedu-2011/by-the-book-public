@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "findingId": "37683386039259:4794133f71a3c8f3:defiance-suspension:p13",
+  "findingIds": [
+    "37683386039259:4794133f71a3c8f3:defiance-suspension:p13"
+  ],
+  "ruleId": "ca-defiance",
+  "cardId": "defiance-suspension",
+  "lawFile": "engine/laws/edc-48900.md",
+  "lawHash": "81ee9f9d5fefef07cc4f8cdbb07f418099d679dffdf9e8d9a14f98309375456a",
+  "doc": {
+    "id": "4794133f71a3c8f3",
+    "title": "* 2025-2026 Parent Birney Handbook",
+    "url": "https://docs.google.com/document/d/1pAVek_zx5OcrikpNhhEqh9WLY1HtZ1F50KmQ0weIQoU/edit",
+    "fileHash": "d252c3897f5305b9ef9e942a7c735adf3ec751b7bc85b9018af43503510128b8",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/4794133f71a3c8f3.jsonl"
+  },
+  "page": 13,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "1b0bb7b10bb2"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "will warrant immediate referrals and suspensions",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "will warrant immediate referrals and suspensions",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "serious_harm",
+      "words": "as fighting, vandalism, theft, etc.",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "as fighting, vandalism, theft, etc.",
+      "page": 13,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "consequence",
+      "value": "suspension",
+      "words": "also warrant referrals and/or suspensions",
+      "page": 13,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "also warrant referrals and/or suspensions",
+      "page": 13,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "behaviors that continually impede learning, including but not limited to serious defiance",
+      "page": 13,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "including but not limited to serious defiance",
+      "page": 13,
+      "from": "reader",
+      "rule": 1
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "Referrals will be used as a means of intervention in the case of serious violations of school behavior rules.",
+      "page": 13,
+      "from": "defender",
+      "rule": 1
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    },
+    {
+      "rule": 1,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this happens: the student is suspended from school.",
+    "handbookWords": "also warrant referrals and/or suspensions",
+    "lawSays": "California Education Code § 48900(k) does not allow this, and it has no exception for it.",
+    "lawWords": [
+      "a pupil enrolled in kindergarten or any of grades 1 to 5, inclusive, shall not be suspended for any of the acts specified in paragraph (1)"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "passages": [
+      {
+        "page": 13,
+        "start": 0,
+        "end": 857,
+        "why": "definition"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "other",
+        "words": "Referrals will be used as a means of intervention in the case of serious violations of school behavior rules.",
+        "page": 13
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0.0004752,
+    "note": "Saved answer reused. 1 fact(s) returned; 1 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "serious_harm",
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "will warrant immediate referrals and suspensions"
+          ],
+          "force": [
+            "will warrant immediate referrals and suspensions"
+          ],
+          "reason": [
+            "as fighting, vandalism, theft, etc.",
+            "as fighting, vandalism, theft, etc."
+          ]
+        }
+      },
+      {
+        "consequences": [
+          "suspension"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "misbehavior",
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "also warrant referrals and/or suspensions"
+          ],
+          "force": [
+            "also warrant referrals and/or suspensions"
+          ],
+          "reason": [
+            "behaviors that continually impede learning, including but not limited to serious defiance",
+            "including but not limited to serious defiance"
+          ],
+          "condition": [
+            "Referrals will be used as a means of intervention in the case of serious violations of school behavior rules."
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        5
+      ]
+    }
+  },
+  "checkerInputHash": "7c09d24ed67f2c723d03b2938161baddd199523cc38cbfb83cce5fd6c6c38e9c",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 1,
+    "conflictCases": 1
+  },
+  "checkerOutputHash": "16b04bba76e4f446bed0e1694d48179c8c41f2f59e1e0283a4be73c52c8b89a0",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "9696bcd7807b9ec1",
+  "defenderPromptHash": "ee2292880acd366b",
+  "checkedAt": "2026-11-29T19:28:36.958Z"
+}

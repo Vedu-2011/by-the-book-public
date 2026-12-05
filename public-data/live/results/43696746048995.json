@@ -1,0 +1,22 @@
+{
+  "cds": "43696746048995",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "af4a4da3bff28253",
+      "cds": "43696746048995",
+      "districtCds": "43696740000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/17QHfPjHa6Q8zE1fJEiCkVN9vrQxeVA7QTSQ8PFTbG_A/edit",
+      "title": "Ponderosa School Handbook 25-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-25T21:36:52.765Z",
+      "kind": "gdoc",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

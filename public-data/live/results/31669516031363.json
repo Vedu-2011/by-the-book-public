@@ -1,0 +1,36 @@
+{
+  "cds": "31669516031363",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1e1109f5764a42dc",
+      "cds": "31669516031363",
+      "districtCds": "31669510000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1754935504/wpusdk12caus/tt3ufelyzwqkze09raly/UpdatedParentandStudentHandbook2025-2026.pdf",
+      "title": "Updated ParentandStudentHandbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:43.826Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "0632dd4b09956529",
+      "cds": "31669516031363",
+      "districtCds": "31669510000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1756159191/wpusdk12caus/hqprxelxuwvj5bnsvdv3/SpanishUpdatedParentandStudentHandbook2025-2026.pdf",
+      "title": "Spanish Updated ParentandStudentHandbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:27:43.906Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "es"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

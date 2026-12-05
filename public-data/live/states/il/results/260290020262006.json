@@ -1,0 +1,36 @@
+{
+  "cds": "260290020262006",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "e6bb9eb59a537e36",
+      "cds": null,
+      "districtCds": "26029002026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1ErtebJlMggXoyrhcIzr_Ch7q0cN57VIf6BhWBaFtM4E/edit",
+      "title": "Elem Student HANDBOOK",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:28.921Z",
+      "kind": "gdoc",
+      "pages": 77,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "c8f3a5822d904406",
+      "cds": null,
+      "districtCds": "26029002026",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1NXCyqEgb2ux3I_rWmDP-gBur3PWC2lmc6vx0C41E90A/edit",
+      "title": "JH-HS Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:30.335Z",
+      "kind": "gdoc",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

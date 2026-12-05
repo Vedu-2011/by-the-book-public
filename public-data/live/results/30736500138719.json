@@ -1,0 +1,36 @@
+{
+  "cds": "30736500138719",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "01d65db56156afaf",
+      "cds": "30736500138719",
+      "districtCds": "30736500000000",
+      "scope": "school",
+      "url": "https://iusd.org/sites/default/files/documents/26.27%20ANTP%20FINAL_08.07.2026.pdf",
+      "title": "Annual Notification To Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:18:46.324Z",
+      "kind": "pdf",
+      "pages": 80,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "bac413d38bb96f91",
+      "cds": "30736500138719",
+      "districtCds": "30736500000000",
+      "scope": "school",
+      "url": "https://lomaridge.iusd.org/resources/loma-ridge-handbook",
+      "title": "Loma Ridge Handbook | Loma Ridge Elementary",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:18:52.757Z",
+      "kind": "html",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

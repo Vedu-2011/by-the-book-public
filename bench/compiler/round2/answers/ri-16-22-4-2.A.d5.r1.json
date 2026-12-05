@@ -1,0 +1,13 @@
+{
+  "name": "ri-16-22-4-2.A.d5",
+  "round": 1,
+  "model": "claude-haiku-5-5",
+  "promptHash": "934b7c8b0ed6f34a",
+  "lawHash": "ad101999aad9ea3c37181295a9c64408b96369dde389b256940435a39778b601",
+  "prompt": "84322167e77e99433adca255179a825102d240b3a8193d343b9d3f16cbb1c6b7",
+  "text": "{\"title\":\"Free-play recess; no withholding for punitive reasons\",\"lawCite\":\"§ 16-22-4.2\",\"topic\":\"recess withheld as punishment in elementary grades\",\"covered\":{\"grades\":[0,6],\"years\":[2024,2099],\"words\":[\"All children attending public schools, or any other schools managed or controlled by the state, that have elementary grades kindergarten through six (6)\"]},\"forbids\":[{\"id\":\"a\",\"action\":\"recess_lost\",\"behaviors\":[\"misbehavior\",\"defiance\",\"incomplete_work\",\"safety_threat\",\"serious_harm\",\"medical\",\"other\"],\"unless\":[],\"words\":\"Teachers shall make a good-faith effort to not withhold recess for punitive reasons.\"}],\"meanings\":[],\"notEncoded\":[{\"words\":\"shall receive in those schools at least twenty (20) consecutive minutes of supervised, safe, and unstructured free-play recess each day.\",\"why\":\"This is a duty on the schools to provide recess, not a ban on a consequence for a pupil; the vocabulary has no field for a required minimum recess.\"},{\"words\":\"Free-play recess may be considered instructional time for those schools that would be required to extend the current school day in order to meet this requirement.\",\"why\":\"This is a permission about how time is counted, not an exception to a ban on a consequence.\"}],\"newWords\":[{\"words\":\"good-faith effort\",\"need\":\"The vocabulary cannot express a soft ban that requires only a good-faith effort rather than an absolute prohibition; the ban above is encoded as if absolute.\"}]}",
+  "inputTokens": 2052,
+  "outputTokens": 2025,
+  "costUsd": 0.0012177,
+  "at": "2026-11-29T20:35:03.533Z"
+}

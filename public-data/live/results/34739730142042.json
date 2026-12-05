@@ -1,0 +1,36 @@
+{
+  "cds": "34739730142042",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "fdce426ce8d6cbc1",
+      "cds": null,
+      "districtCds": "34739730000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/4750642d-d27b-4001-aa41-53173b7c7111/04-2026%20Attachment%20-%202026-2027%20Annual%20Parent%20Notice%20-%20English.doc%20-1.pdf",
+      "title": "04-2026 Attachment - 2026-2027 Annual Parent Notice - English.doc",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:46.839Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "bd4e5698b5d1c503",
+      "cds": null,
+      "districtCds": "34739730000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1kKM77-acjWP1kde2fa8fJ30Tc8ZoJUXLtrKvJwraMOA/edit",
+      "title": "CJUSD Parent/Guardian SpEd Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:13:47.213Z",
+      "kind": "gdoc",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

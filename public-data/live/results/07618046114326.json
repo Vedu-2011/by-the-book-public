@@ -1,0 +1,64 @@
+{
+  "cds": "07618046114326",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "07618046114326:3a055a60ff7a93a4:defiance-suspension:p39",
+      "cds": "07618046114326",
+      "docId": "3a055a60ff7a93a4",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "any disruption of school activities or otherwise willful defiance of the valid authority of supervisors, teachers, administrators, school officials, or other school personnel engaged in the performance of their duties can also lead to suspension",
+      "page": 39,
+      "sourceUrl": "https://docs.google.com/document/d/1fdUiWnq5HJkXs7YG65vemHMpvQV0B4jsK6Blsl2tPKA/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": false,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.239Z",
+      "lastSeen": "2026-11-29T09:00:03.241Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "3a055a60ff7a93a4:defiance-suspension:39:any disruption of school activit:school:07618046114326"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "4afc935a8524e432",
+      "cds": null,
+      "districtCds": "07618040000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/636bcd49-e10a-47e9-885a-e01800ca502c/26-27%20CSPP%20Handbook.pdf",
+      "title": "26-27 CSPP Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:15.307Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "3a055a60ff7a93a4",
+      "cds": null,
+      "districtCds": "07618040000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1fdUiWnq5HJkXs7YG65vemHMpvQV0B4jsK6Blsl2tPKA/edit",
+      "title": "Annual Parents' Rights and Responsibilities Notice 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:15.346Z",
+      "kind": "gdoc",
+      "pages": 66,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

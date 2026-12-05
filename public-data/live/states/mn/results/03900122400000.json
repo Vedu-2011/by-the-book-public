@@ -1,0 +1,22 @@
+{
+  "cds": "03900122400000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2787cb2c35f05a20",
+      "cds": null,
+      "districtCds": "03900100000000",
+      "scope": "district",
+      "url": "https://lakeofthewoodsschool.org/wp-content/uploads/2026/08/Elementary-Student-Rights-and-Responsibilities-Handbook-2026-27.pdf",
+      "title": "SElem-KM_C625072207220",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:35.204Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

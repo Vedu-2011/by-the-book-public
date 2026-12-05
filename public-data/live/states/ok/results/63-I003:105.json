@@ -1,0 +1,22 @@
+{
+  "cds": "63-I003:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "46ee166829d7911d",
+      "cds": null,
+      "districtCds": "63-I003",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1766071350/bethelk12okus4/eglx0bvvr9chpr64xe95/elementary_handbook_fy26__1.pdf",
+      "title": "Elementary classes begin at 8:10 a",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:05:12.211Z",
+      "kind": "pdf",
+      "pages": 47,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

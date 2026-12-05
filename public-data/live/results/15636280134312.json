@@ -1,0 +1,36 @@
+{
+  "cds": "15636280134312",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "4892e6b9fc830100",
+      "cds": "15636280134312",
+      "districtCds": "15636280000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1765391703/theblueridgeacademycom/z7bgmqddt545wdt9qasd/ParentStudentHandbook2026-2027.pdf",
+      "title": "ParentStudentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:05.214Z",
+      "kind": "pdf",
+      "pages": 89,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5caa38b301d8cda3",
+      "cds": "15636280134312",
+      "districtCds": "15636280000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1757525804/theblueridgeacademycom/osjeecpxmiiydkpt7tmy/Parent-StudentInformationTechnologyAcceptableUsePolicyV3.pdf",
+      "title": "Parent-StudentInformationTechnologyAcceptableUsePolicyV3.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:26:05.517Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

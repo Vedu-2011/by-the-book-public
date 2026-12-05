@@ -1,0 +1,81 @@
+{
+  "cds": "050160570022005",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "050160570022005:c4f3933165c99973:il-recess:p75",
+      "cds": "050160570022005",
+      "docId": "c4f3933165c99973",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Detention – lunch, recess (6-8 only), before school, after school, or Saturday",
+      "page": 75,
+      "sourceUrl": "https://docs.google.com/document/d/1TIy6r1Qd8mnnVFdNINgTuGUQnROXO_upo0UEKYShabE/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:37.002Z",
+      "lastSeen": "2026-11-29T09:00:37.002Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c4f3933165c99973:il-recess:75:Detention – lunch, recess (6-8 o"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "050160570022005:c4f3933165c99973:il-recess:p76",
+      "cds": "050160570022005",
+      "docId": "c4f3933165c99973",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Detention – lunch, recess (6-8 only), before school, after school, or Saturday",
+      "page": 76,
+      "sourceUrl": "https://docs.google.com/document/d/1TIy6r1Qd8mnnVFdNINgTuGUQnROXO_upo0UEKYShabE/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:37.008Z",
+      "lastSeen": "2026-11-29T09:00:37.008Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c4f3933165c99973:il-recess:76:Detention – lunch, recess (6-8 o"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "c4f3933165c99973",
+      "cds": null,
+      "districtCds": "05016057002",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1TIy6r1Qd8mnnVFdNINgTuGUQnROXO_upo0UEKYShabE/edit",
+      "title": "District Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:49:48.619Z",
+      "kind": "gdoc",
+      "pages": 94,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

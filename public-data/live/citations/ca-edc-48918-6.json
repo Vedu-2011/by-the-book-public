@@ -1,0 +1,31 @@
+{
+  "citationId": "ca-edc-48918-6",
+  "code": "edc",
+  "section": "48918.6",
+  "status": "in_force",
+  "changeDate": "2003-01-01",
+  "handbooks": [
+    {
+      "handbookId": "64d7064296217efb",
+      "familyId": "CA-district:10752340000000:|general-handbook:gpusd gpusd",
+      "title": "2019-2020-GPUSD-Student-Parent-Handbook-English-1.pdf",
+      "schoolYear": "2019-20",
+      "schoolCds": [],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        45
+      ],
+      "quotes": []
+    }
+  ]
+}

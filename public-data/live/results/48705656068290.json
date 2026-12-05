@@ -1,0 +1,22 @@
+{
+  "cds": "48705656068290",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "f0da80a8ebb07371",
+      "cds": "48705656068290",
+      "districtCds": "48705650000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1787235285/travisusdorg/appt5qvyvywdw8rimtmp/ScandiaStudentParentHandbook26-27.pdf",
+      "title": "Scandia Student & Parent Handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:23.205Z",
+      "kind": "pdf",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

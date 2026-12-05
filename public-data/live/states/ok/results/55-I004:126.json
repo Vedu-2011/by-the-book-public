@@ -1,0 +1,22 @@
+{
+  "cds": "55-I004:126",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "bde71a4dce054438",
+      "cds": null,
+      "districtCds": "55-I004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786482556/cnpschoolsorg/peyx8w3xhuf8xatzutoc/ChoctawHSHandbook2026-27updated8-7-26.pdf",
+      "title": "ChoctawHSHandbook2026-27updated8-7-26.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:04:49.526Z",
+      "kind": "pdf",
+      "pages": 52,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

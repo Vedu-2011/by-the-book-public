@@ -1,0 +1,65 @@
+{
+  "cds": "19734456014369",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19734456014369:743d50d517a42b8a:recess-punishment:p13",
+      "cds": "19734456014369",
+      "docId": "743d50d517a42b8a",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Students breaking the above rules will be subject to the following actions by the teacher in charge; recess detention or parent teacher conference by phone or in person.",
+      "page": 13,
+      "sourceUrl": "https://resources.finalsite.net/images/v1753719914/hlpschoolsorg/ho29wjfu8ptszaugzdyb/2025-2026ParentHandbook.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:18.424Z",
+      "lastSeen": "2026-11-29T09:00:18.424Z",
+      "status": "open",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "743d50d517a42b8a:recess-punishment:13:Students breaking the above rule"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "743d50d517a42b8a",
+      "cds": "19734456014369",
+      "districtCds": "19734450000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1753719914/hlpschoolsorg/ho29wjfu8ptszaugzdyb/2025-2026ParentHandbook.pdf",
+      "title": "2023.24 parent handbook .docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:18:30.314Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "503a7f02001d9175",
+      "cds": "19734456014369",
+      "districtCds": "19734450000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1753717470/hlpschoolsorg/xvna7ibslgfi3dlgb9hd/HLPUSDHandbook2025-2026.pdf",
+      "title": "HLPUSDHandbook2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:18:30.405Z",
+      "kind": "pdf",
+      "pages": 43,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

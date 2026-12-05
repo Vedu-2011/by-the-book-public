@@ -1,0 +1,33 @@
+{
+  "citationId": "ca-hsc-11550",
+  "code": "hsc",
+  "section": "11550",
+  "status": "in_force",
+  "changeDate": "2015-01-01",
+  "handbooks": [
+    {
+      "handbookId": "ee5ff49bd3c86a82",
+      "familyId": "CA-district:52715710000000:|general-handbook:microsoft word lmusd 20parent 20handbook 20 20english",
+      "title": "Microsoft Word - Parent Handbook 19-20 English.doc",
+      "schoolYear": "2019-20",
+      "schoolCds": [],
+      "pages": [
+        26
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "db76ff625cb8fa79",
+      "familyId": "CA-school:08618200000000:08618206005425|general-handbook:mountain edit",
+      "title": "Mountain Student Handbook 20-21",
+      "schoolYear": "2020-21",
+      "schoolCds": [
+        "08618206005425"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    }
+  ]
+}

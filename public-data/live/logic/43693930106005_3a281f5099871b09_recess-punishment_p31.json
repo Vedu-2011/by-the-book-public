@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "findingId": "43693930106005:3a281f5099871b09:recess-punishment:p31",
+  "findingIds": [
+    "43693930106005:3a281f5099871b09:recess-punishment:p31",
+    "43693930137273:3a281f5099871b09:recess-punishment:p31",
+    "43693936046510:3a281f5099871b09:recess-punishment:p31",
+    "43693936046536:3a281f5099871b09:recess-punishment:p31",
+    "43693936046544:3a281f5099871b09:recess-punishment:p31",
+    "43693936046577:3a281f5099871b09:recess-punishment:p31",
+    "43693936046601:3a281f5099871b09:recess-punishment:p31",
+    "43693936046619:3a281f5099871b09:recess-punishment:p31",
+    "43693936046627:3a281f5099871b09:recess-punishment:p31",
+    "43693936046668:3a281f5099871b09:recess-punishment:p31",
+    "43693936046676:3a281f5099871b09:recess-punishment:p31",
+    "43693936046692:3a281f5099871b09:recess-punishment:p31"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "3a281f5099871b09",
+    "title": "2026-27 Parent/Guardian Handbook",
+    "url": "https://www.campbellusd.org/docs/parent-handbook/pdf",
+    "fileHash": "6ddc747219465a5e3c2a5d87f3c26ec13971fc2b6b4f7f3fabf4191b7456d224",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/text/3a281f5099871b09.jsonl"
+  },
+  "page": 31,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "ebf887c76821"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "A teacher may restrict, for disciplinary purposes",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "other",
+      "words": "providing the student’s physical needs are met",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "defiance",
+      "words": "Discipline is related to behavior that is disruptive",
+      "page": 31,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "clear",
+  "decidingFacts": [],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 disrupted class or refused a teacher's direction, and did nothing else.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": false,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "passages": [],
+    "returned": [],
+    "verdictBefore": "clear",
+    "verdictAfter": "clear",
+    "costUsd": 0,
+    "note": "Nothing in the handbook matched the search, so the AI was not asked."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "defiance"
+        ],
+        "conditions": [
+          "other"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess"
+          ],
+          "force": [
+            "A teacher may restrict, for disciplinary purposes"
+          ],
+          "condition": [
+            "providing the student’s physical needs are met"
+          ],
+          "reason": [
+            "Discipline is related to behavior that is disruptive"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "6820eaa26e6f2059a5e3a80efb020f232f5230197db975568de7b1ecb0bca774",
+  "checkerOutput": {
+    "verdict": "clear",
+    "decidingSet": [],
+    "cases": 4,
+    "conflictCases": 4
+  },
+  "checkerOutputHash": "9aea3800bbd171aa780f95c009b8ad067cf4230a7a86f1ff6cde0483af4ee34f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:46.803Z"
+}

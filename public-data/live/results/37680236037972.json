@@ -1,0 +1,36 @@
+{
+  "cds": "37680236037972",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d3369ae709739fe6",
+      "cds": "37680236037972",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1783525613/cvesdorg/y2ibbhzhgnwfd1cilcfr/PalomarParentHandbookfor2026-2027docxSPAMCFINAL.pdf",
+      "title": "PalomarParentHandbookfor2026-2027docxSPAMCFINAL.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:14:58.746Z",
+      "kind": "pdf",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "33b6fea5014b9708",
+      "cds": "37680236037972",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1781735990/cvesdorg/cm3zf3ook42woyje1n3k/PalomarParentHandbookfor2026-20271.pdf",
+      "title": "PalomarParentHandbookfor2026-20271.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:14:58.863Z",
+      "kind": "pdf",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

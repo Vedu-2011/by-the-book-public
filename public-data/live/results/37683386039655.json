@@ -1,0 +1,50 @@
+{
+  "cds": "37683386039655",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37683386039655:9098abca4e45bbed:recess-punishment:p24",
+      "cds": "37683386039655",
+      "docId": "9098abca4e45bbed",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "the first level of consequence being loss of ability to participate in class weekly rewards and social lunch and recess privileges",
+      "page": 24,
+      "sourceUrl": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_27851090/File/Parents/UPDATED_handbook.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:27.610Z",
+      "lastSeen": "2026-11-29T09:00:27.612Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "9098abca4e45bbed:recess-punishment:24:the first level of consequence b"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "9098abca4e45bbed",
+      "cds": "37683386039655",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_27851090/File/Parents/UPDATED_handbook.pdf",
+      "title": "Student and Family Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:24:45.188Z",
+      "kind": "pdf",
+      "pages": 29,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

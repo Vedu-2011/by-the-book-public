@@ -1,0 +1,93 @@
+{
+  "cds": "34765050108795",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "34765050108795:fb5610dc4b8cfb01:recess-punishment:p45",
+      "cds": "34765050108795",
+      "docId": "fb5610dc4b8cfb01",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+      "page": 45,
+      "sourceUrl": "https://www.trusd.net/StudentsFamilies/Parent-Resources/Student--Family-Handbook/",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:29.907Z",
+      "lastSeen": "2026-11-29T09:00:29.981Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "fb5610dc4b8cfb01:recess-punishment:45:Discipline, which may include re:school:34765050108795"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "34765050108795:fb5610dc4b8cfb01:recess-punishment:p97",
+      "cds": "34765050108795",
+      "docId": "fb5610dc4b8cfb01",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Discipline, which may include restriction from participation in school activities, including recess, field trips, athletics, extracurricular activities, and graduation",
+      "page": 97,
+      "sourceUrl": "https://www.trusd.net/StudentsFamilies/Parent-Resources/Student--Family-Handbook/",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:30.279Z",
+      "lastSeen": "2026-11-29T09:00:30.352Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "fb5610dc4b8cfb01:recess-punishment:97:Discipline, which may include re:school:34765050108795"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "f58baaf2fd4c6874",
+      "cds": null,
+      "districtCds": "34765050000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/cd8da35e-4129-420c-9c1d-9d2dec1475c9/26-27%20Twin%20Rivers%20Unified%20School%20District%20Student%20and%20Family%20Handbook.pdf",
+      "title": "Student and Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:11.377Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "fb5610dc4b8cfb01",
+      "cds": null,
+      "districtCds": "34765050000000",
+      "scope": "district",
+      "url": "https://www.trusd.net/StudentsFamilies/Parent-Resources/Student--Family-Handbook/",
+      "title": "Twin Rivers - Student & Family Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:26:11.655Z",
+      "kind": "html",
+      "pages": 104,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

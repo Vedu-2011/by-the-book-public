@@ -1,0 +1,22 @@
+{
+  "cds": "37683386040091",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "30ecfbaa91cc0f49",
+      "cds": "37683386040091",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_27943866/Image/Family%20Handbook/Family%20Handbook%202021-22_a.pdf",
+      "title": "Family Handbook 2021-22_a.pdf",
+      "schoolYear": "2021-22",
+      "fetchedAt": "2026-11-26T03:25:08.135Z",
+      "kind": "pdf",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

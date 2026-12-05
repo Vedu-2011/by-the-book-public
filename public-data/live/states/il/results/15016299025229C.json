@@ -1,0 +1,95 @@
+{
+  "cds": "15016299025229C",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "15016299025229C:b6cd41e3695c15d1:il-recess:p28",
+      "cds": "15016299025229C",
+      "docId": "b6cd41e3695c15d1",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+      "page": 28,
+      "sourceUrl": "https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.278Z",
+      "lastSeen": "2026-11-29T09:00:35.278Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b6cd41e3695c15d1:il-recess:28:Loss of privilege does not inclu"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "15016299025229C:b6cd41e3695c15d1:il-recess:p29",
+      "cds": "15016299025229C",
+      "docId": "b6cd41e3695c15d1",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "Loss of privilege does not include removal from academic learning or recess except for situations where this is a logical consequence.",
+      "page": 29,
+      "sourceUrl": "https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:35.282Z",
+      "lastSeen": "2026-11-29T09:00:35.282Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b6cd41e3695c15d1:il-recess:29:Loss of privilege does not inclu"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "b6cd41e3695c15d1",
+      "cds": "15016299025229C",
+      "districtCds": "15016299025",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1DrzquSuBUJ0yCFyznGRC9-j1PDsKhcxSuPESnWSgPO4/edit",
+      "title": "2026- 2027 AGC Family Handbook - English",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:48:35.383Z",
+      "kind": "gdoc",
+      "pages": 81,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "70933384cc5e6fc8",
+      "cds": "15016299025229C",
+      "districtCds": "15016299025",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1SLhP18saRR8zqNtKzEI4oDln1PI8usW66lUS4FjBAyA/edit",
+      "title": "ECL Family Handbook 2023-2024 - English",
+      "schoolYear": "2023-24",
+      "fetchedAt": "2026-11-26T22:48:35.383Z",
+      "kind": "gdoc",
+      "pages": 34,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "33670906105837",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "c19b032ed932a08f",
+      "cds": "33670906105837",
+      "districtCds": "33670900000000",
+      "scope": "school",
+      "url": "https://jurupausd.org/schools/IndianHillsElementary/Documents/IH%20parent.student%20handbook%2026-27.pdf",
+      "title": "IH parent.student handbook 26-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:19.957Z",
+      "kind": "pdf",
+      "pages": 40,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

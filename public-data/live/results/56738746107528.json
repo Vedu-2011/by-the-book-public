@@ -1,0 +1,50 @@
+{
+  "cds": "56738746107528",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "56738746107528:f8138268891d4b96:recess-punishment:p10",
+      "cds": "56738746107528",
+      "docId": "f8138268891d4b96",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "During the time that the student is excused from PE, he/she/they will also be restricted to quiet activities during lunchtime and recess.",
+      "page": 10,
+      "sourceUrl": "https://docs.google.com/document/d/1KpNTk5eHgIYzznZIOZSDGrtyXHmlO7k2_Hb_cZTuwX4/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:24.018Z",
+      "lastSeen": "2026-11-29T09:00:24.018Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "f8138268891d4b96:recess-punishment:10:During the time that the student"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "f8138268891d4b96",
+      "cds": "56738746107528",
+      "districtCds": "56738740000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1KpNTk5eHgIYzznZIOZSDGrtyXHmlO7k2_Hb_cZTuwX4/edit",
+      "title": "OHES Handbook 26-27 (final)",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:21:32.794Z",
+      "kind": "gdoc",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

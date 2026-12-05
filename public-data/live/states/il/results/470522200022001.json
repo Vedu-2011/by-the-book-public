@@ -1,0 +1,81 @@
+{
+  "cds": "470522200022001",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "470522200022001:b7f454d0e3beb8aa:il-recess:p12",
+      "cds": "470522200022001",
+      "docId": "b7f454d0e3beb8aa",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "They may have to stay in for recess to make up quizzes, tests, and additional assignmetns.",
+      "page": 12,
+      "sourceUrl": "https://www.stewardschool220.org/uploads/9/1/4/6/91461140/steward_handbook_2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:41.297Z",
+      "lastSeen": "2026-11-29T09:00:41.297Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b7f454d0e3beb8aa:il-recess:12:They may have to stay in for rec"
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    },
+    {
+      "id": "470522200022001:b7f454d0e3beb8aa:il-recess:p38",
+      "cds": "470522200022001",
+      "docId": "b7f454d0e3beb8aa",
+      "ruleId": "il-recess",
+      "level": "possible",
+      "quote": "if a student misses school that they might have to use recess to make up the work, quiz, test, etc.",
+      "page": 38,
+      "sourceUrl": "https://www.stewardschool220.org/uploads/9/1/4/6/91461140/steward_handbook_2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:41.306Z",
+      "lastSeen": "2026-11-29T09:00:41.306Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "b7f454d0e3beb8aa:il-recess:38:if a student misses school that "
+      ],
+      "lastChecked": "2026-11-28T00:49:56.895Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "b7f454d0e3beb8aa",
+      "cds": null,
+      "districtCds": "47052220002",
+      "scope": "district",
+      "url": "https://www.stewardschool220.org/uploads/9/1/4/6/91461140/steward_handbook_2026-2027.pdf",
+      "title": "Steward Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:53:14.186Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

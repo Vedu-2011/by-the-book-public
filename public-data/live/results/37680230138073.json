@@ -1,0 +1,51 @@
+{
+  "cds": "37680230138073",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "37680230138073:c55374beaeded82a:defiance-suspension:p63",
+      "cds": "37680230138073",
+      "docId": "c55374beaeded82a",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "A third violation will result in suspension for one day for defiance.",
+      "page": 63,
+      "sourceUrl": "https://docs.google.com/document/d/1c7YBL4zd3O7okG1Pz4F8TCA6LWI1BPDb099oUkCNo2s/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.545Z",
+      "lastSeen": "2026-11-29T09:00:20.545Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "c55374beaeded82a:defiance-suspension:63:A third violation will result in"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "c55374beaeded82a",
+      "cds": "37680230138073",
+      "districtCds": "37680230000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1c7YBL4zd3O7okG1Pz4F8TCA6LWI1BPDb099oUkCNo2s/edit",
+      "title": "2026-2027 Parent-Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:19:59.948Z",
+      "kind": "gdoc",
+      "pages": 64,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

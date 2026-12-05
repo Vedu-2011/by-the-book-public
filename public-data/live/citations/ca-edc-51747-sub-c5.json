@@ -1,0 +1,23 @@
+{
+  "citationId": "ca-edc-51747-sub-c5",
+  "code": "edc",
+  "section": "51747",
+  "status": "in_force",
+  "changeDate": "2024-06-29",
+  "handbooks": [
+    {
+      "handbookId": "a8dad8b5d43b4c66",
+      "familyId": "CA-school:37684520000000:37684520124917,37684523730942|general-handbook:glc 26 27glcstudent",
+      "title": "2026-2027 GLC Student Handbook",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520124917",
+        "37684523730942"
+      ],
+      "pages": [
+        8
+      ],
+      "quotes": []
+    }
+  ]
+}

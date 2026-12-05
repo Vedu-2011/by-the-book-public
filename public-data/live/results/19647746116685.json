@@ -1,0 +1,36 @@
+{
+  "cds": "19647746116685",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "796732315e5e2922",
+      "cds": null,
+      "districtCds": "19647740000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1759876999/lynwoodk12caus/xd8q9pqven4oyebouaiz/2025-2026ParentStudentHandbook.pdf",
+      "title": "2025-2026ParentStudentHandbook.pdf",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:20:50.725Z",
+      "kind": "pdf",
+      "pages": 200,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "61fc7a265bf50371",
+      "cds": null,
+      "districtCds": "19647740000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786581564/lynwoodk12caus/grygjgqimpjuff1m7pqm/2026_Parent_Student_Handbook_Lynwood_Unified_School_District_20260812_Rev.pdf",
+      "title": "2026_Parent_Student_Handbook_Lynwood_Unified_School_District_20260812_Rev.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:20:51.268Z",
+      "kind": "pdf",
+      "pages": 200,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

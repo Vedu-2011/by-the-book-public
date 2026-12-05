@@ -1,0 +1,27 @@
+{
+  "id": "il:9c4faa6bfd473ded:il-recess:p5:c87b4007f7",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "9c4faa6bfd473ded",
+  "sourceUrl": "https://www.riverbendschools.org/vimages/shared/vnews/stories/5d7129559c0c2/FMS%202026-2027%20Handbook.pdf",
+  "page": 5,
+  "quote": "Students who continue to receive detentions will be subject to the following discipline but not limited to: in school suspension, out of school suspension, loss of recess privileges",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "470980020262005:9c4faa6bfd473ded:il-recess:p5"
+  ],
+  "cds": [
+    "470980020262005"
+  ],
+  "linkUsed": "https://www.riverbendschools.org/vimages/shared/vnews/stories/5d7129559c0c2/FMS%202026-2027%20Handbook.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

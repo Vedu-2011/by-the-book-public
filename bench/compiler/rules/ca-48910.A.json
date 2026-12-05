@@ -1,0 +1,205 @@
+{
+  "draft": true,
+  "note": "Compiled by AI from the law text, then checked by code. A draft until a person has read every line against the law.",
+  "compiledFrom": {
+    "lawFile": "docs/law-audit/official/ca-edc-48910.md",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=48910",
+    "read": "2026-11-29",
+    "lawHash": "04f12ce10241f1c194562ddbf74141ad2de8349a13b8e87fc3d195ab0968a5a2",
+    "model": "claude-haiku-5-5",
+    "instructions": "A",
+    "promptHash": "934b7c8b0ed6f34a",
+    "rounds": 1
+  },
+  "newWords": [
+    {
+      "words": "any of the acts enumerated in Section 48900",
+      "need": "The behaviors are defined by another section (48900) that is not in the given text, so the specific behavior values cannot be determined; the forbids list the general behavior values as a placeholder."
+    }
+  ],
+  "checks": {
+    "parsed": true,
+    "wordMisses": [],
+    "coverageGaps": [],
+    "shape": []
+  },
+  "rule": {
+    "id": "ca-48910",
+    "cardId": "draft",
+    "title": "Teacher suspension from class and limits on return or reassignment",
+    "state": "CA",
+    "lawFile": "docs/law-audit/official/ca-edc-48910.md",
+    "lawCite": "Education Code 48910",
+    "topic": "a teacher suspending a pupil from class and the limits on returning or placing that pupil in other classes during the suspension",
+    "covered": {
+      "grades": [
+        -1,
+        12
+      ],
+      "years": [
+        2005,
+        2099
+      ],
+      "words": [
+        "A teacher may suspend any pupil from class",
+        "Effective January 1, 2005."
+      ],
+      "unknownYears": [
+        2024,
+        2027
+      ]
+    },
+    "reasonMeans": {
+      "misbehavior": [
+        "misbehavior",
+        "defiance",
+        "safety_threat",
+        "serious_harm"
+      ],
+      "defiance": [
+        "defiance"
+      ],
+      "incomplete_work": [
+        "incomplete_work"
+      ],
+      "safety_threat": [
+        "safety_threat"
+      ],
+      "serious_harm": [
+        "serious_harm"
+      ],
+      "medical": [
+        "medical"
+      ],
+      "other": [
+        "other"
+      ]
+    },
+    "conditionMeans": {
+      "safety_threat_only": {
+        "behavior": [
+          "safety_threat"
+        ]
+      },
+      "serious_harm_only": {
+        "behavior": [
+          "serious_harm"
+        ]
+      },
+      "parent_consent": {
+        "consent": true
+      },
+      "iep_team": {
+        "specialEd": true,
+        "iep": true
+      },
+      "student_choice": {
+        "choice": true
+      },
+      "as_law_allows": {
+        "meaning": "lawWordsKeepIt"
+      },
+      "other": {}
+    },
+    "forbids": [
+      {
+        "id": "a",
+        "action": "class_removal",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "safety_threat",
+          "serious_harm",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "a-concur",
+            "when": [
+              {
+                "meaning": "concurred"
+              }
+            ],
+            "words": "without the concurrence of the teacher of the class and the principal"
+          }
+        ],
+        "words": "The pupil shall not be returned to the class from which he or she was suspended, during the period of the suspension, without the concurrence of the teacher of the class and the principal."
+      },
+      {
+        "id": "b",
+        "action": "class_removal",
+        "behaviors": [
+          "misbehavior",
+          "defiance",
+          "safety_threat",
+          "serious_harm",
+          "other"
+        ],
+        "unless": [
+          {
+            "id": "b-diff-time",
+            "when": [
+              {
+                "meaning": "diffTime"
+              }
+            ],
+            "words": "However, if the pupil is assigned to more than one class per day this subdivision shall apply only to other regular classes scheduled at the same time as the class from which the pupil was suspended."
+          }
+        ],
+        "words": "A pupil suspended from a class shall not be placed in another regular class during the period of suspension."
+      }
+    ],
+    "meanings": [
+      {
+        "id": "concurred",
+        "question": "Did both the teacher of the class and the principal concur in returning the pupil to the class during the suspension?",
+        "words": "without the concurrence of the teacher of the class and the principal"
+      },
+      {
+        "id": "diffTime",
+        "question": "Is the pupil assigned to more than one class per day, and is the other regular class scheduled at a different time from the class from which the pupil was suspended?",
+        "words": "this subdivision shall apply only to other regular classes scheduled at the same time as the class from which the pupil was suspended"
+      },
+      {
+        "id": "lawWordsKeepIt",
+        "question": "whether the handbook's own words \"as the law allows\" (or \"when legally authorized\") still leave this consequence in place",
+        "words": "The pupil shall not be returned to the class from which he or she was suspended, during the period of the suspension, without the concurrence of the teacher of the class and the principal."
+      }
+    ],
+    "restates": {
+      "forces": [
+        "forbidden",
+        "defines_only"
+      ],
+      "words": [
+        "The pupil shall not be returned to the class from which he or she was suspended, during the period of the suspension, without the concurrence of the teacher of the class and the principal."
+      ]
+    },
+    "notEncoded": [
+      {
+        "words": "A teacher may suspend any pupil from class, for any of the acts enumerated in Section 48900, for the day of the suspension and the day following.",
+        "why": "A permission to suspend, not a ban or exception; the class removal itself is not a prohibited consequence."
+      },
+      {
+        "words": "The teacher shall immediately report the suspension to the principal of the school and send the pupil to the principal or the designee of the principal for appropriate action.",
+        "why": "A duty on the teacher to report and refer; it does not forbid a consequence to the pupil."
+      },
+      {
+        "words": "If that action requires the continued presence of the pupil at the schoolsite, the pupil shall be under appropriate supervision, as defined in policies and related regulations adopted by the governing board of the school district.",
+        "why": "A duty on the school about supervision; it is not a ban on a consequence and the supervised form is not a listed consequence to encode."
+      },
+      {
+        "words": "As soon as possible, the teacher shall ask the parent or guardian of the pupil to attend a parent-teacher conference regarding the suspension.",
+        "why": "A procedural duty on the teacher to request a conference, not a ban or exception on a pupil consequence."
+      },
+      {
+        "words": "A school administrator shall attend the conference if the teacher or the parent or guardian so requests.",
+        "why": "A procedural duty on administrators about attending a conference, not a consequence to the pupil."
+      },
+      {
+        "words": "A teacher may also refer a pupil, for any of the acts enumerated in Section 48900, to the principal or the designee of the principal for consideration of a suspension from the school.",
+        "why": "A permission to refer for possible suspension from school; it does not itself impose a consequence or a ban."
+      }
+    ]
+  }
+}

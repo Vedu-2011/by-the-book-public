@@ -1,0 +1,36 @@
+{
+  "cds": "070161180042002",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b4594688182e5bde",
+      "cds": null,
+      "districtCds": "07016118004",
+      "scope": "district",
+      "url": "https://www.palos118.org/resources/student-handbook-behavior-plan",
+      "title": "Handbook/Behavior Plans - Palos School District 118",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:52:27.569Z",
+      "kind": "html",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "addd85467cd29385",
+      "cds": null,
+      "districtCds": "07016118004",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1789140782/palos118org/mmtbnxupxxvrkclwrshi/StudentParentTechnologyHandbook26-27.pdf",
+      "title": "StudentParentTechnologyHandbook26-27.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:27.535Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

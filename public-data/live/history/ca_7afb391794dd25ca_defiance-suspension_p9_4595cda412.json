@@ -1,0 +1,27 @@
+{
+  "id": "ca:7afb391794dd25ca:defiance-suspension:p9:4595cda412",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "7afb391794dd25ca",
+  "sourceUrl": "https://docs.google.com/document/d/11PIjoO6kevuY23m2aAFi5uTINBuIvcEB8Xxa2tozfoc/edit",
+  "page": 9,
+  "quote": "Hurting of another student or staff member, defiance, or property damage will be reported to the principal and consequences will be determined and may include suspension or expulsion.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "37683386040166:7afb391794dd25ca:defiance-suspension:p9"
+  ],
+  "cds": [
+    "37683386040166"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/11PIjoO6kevuY23m2aAFi5uTINBuIvcEB8Xxa2tozfoc/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

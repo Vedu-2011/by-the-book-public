@@ -1,0 +1,228 @@
+{
+  "cds": "19647336120471",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19647336120471:cbe1b917d87cf539:defiance-suspension:p37",
+      "cds": "19647336120471",
+      "docId": "cbe1b917d87cf539",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Behaviors such as fighting, severe disruptions in the classroom, threats, and possession of illegal substances or weapons may result in suspension or",
+      "page": 37,
+      "sourceUrl": "https://www.puente.org/wp-content/uploads/2026/07/26-27-parent-student-handbook-rev-bm-docx.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.186Z",
+      "lastSeen": "2026-11-29T09:00:25.190Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cbe1b917d87cf539:defiance-suspension:37:Behaviors such as fighting, seve",
+        "cbe1b917d87cf539:defiance-suspension:37:fighting, severe disruptions in "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19647336120471:cbe1b917d87cf539:defiance-suspension:p39",
+      "cds": "19647336120471",
+      "docId": "cbe1b917d87cf539",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Suspension is intended to remove the student from his/her classmates and school environment giving the student time to reflect on his/her disruptive behavior.",
+      "page": 39,
+      "sourceUrl": "https://www.puente.org/wp-content/uploads/2026/07/26-27-parent-student-handbook-rev-bm-docx.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.203Z",
+      "lastSeen": "2026-11-29T09:00:25.207Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cbe1b917d87cf539:defiance-suspension:39:Suspension is intended to remove"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19647336120471:00b02ba029204e46:defiance-suspension:p35",
+      "cds": "19647336120471",
+      "docId": "00b02ba029204e46",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Behaviors such as fighting, severe disruptions in the classroom, threats, and possession of illegal substances or weapons may result in suspension or",
+      "page": 35,
+      "sourceUrl": "https://www.puente.org/wp-content/uploads/2025/10/25-26-puente-parent-student-handbook-rev-bm.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.342Z",
+      "lastSeen": "2026-11-29T09:00:25.345Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "00b02ba029204e46:defiance-suspension:35:Behaviors such as fighting, seve",
+        "00b02ba029204e46:defiance-suspension:35:fighting, severe disruptions in "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19647336120471:00b02ba029204e46:defiance-suspension:p38",
+      "cds": "19647336120471",
+      "docId": "00b02ba029204e46",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Suspension is intended to remove the student from his/her classmates and school environment giving the student time to reflect on his/her disruptive behavior.",
+      "page": 38,
+      "sourceUrl": "https://www.puente.org/wp-content/uploads/2025/10/25-26-puente-parent-student-handbook-rev-bm.pdf",
+      "schoolYear": "2025-26",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.354Z",
+      "lastSeen": "2026-11-29T09:00:25.357Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "handbookYear": "2025-26",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "00b02ba029204e46:defiance-suspension:38:Suspension is intended to remove"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19647336120471:a3e64867e8684819:defiance-suspension:p30",
+      "cds": "19647336120471",
+      "docId": "a3e64867e8684819",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Behaviors such as fighting, severe disruptions in the classroom, threats, and possession of illegal substances or weapons may result in suspension or",
+      "page": 30,
+      "sourceUrl": "https://www.puente.org/wp-content/uploads/2024/08/24-25-puente-parent-student-handbook.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.492Z",
+      "lastSeen": "2026-11-29T09:00:25.495Z",
+      "status": "open",
+      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a3e64867e8684819:defiance-suspension:30:Behaviors such as fighting, seve",
+        "a3e64867e8684819:defiance-suspension:30:severe disruptions in the classr"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    },
+    {
+      "id": "19647336120471:a3e64867e8684819:defiance-suspension:p33",
+      "cds": "19647336120471",
+      "docId": "a3e64867e8684819",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Suspension is intended to remove the student from his/her classmates and school environment giving the student time to reflect on his/her disruptive behavior.",
+      "page": 33,
+      "sourceUrl": "https://www.puente.org/wp-content/uploads/2024/08/24-25-puente-parent-student-handbook.pdf",
+      "schoolYear": "2024-25",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:25.504Z",
+      "lastSeen": "2026-11-29T09:00:25.507Z",
+      "status": "open",
+      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
+      "handbookYear": "2024-25",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "a3e64867e8684819:defiance-suspension:33:Suspension is intended to remove"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "cbe1b917d87cf539",
+      "cds": "19647336120471",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.puente.org/wp-content/uploads/2026/07/26-27-parent-student-handbook-rev-bm-docx.pdf",
+      "title": "26-27 Parent-Student Handbook  REV. BM__.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:50.196Z",
+      "kind": "pdf",
+      "pages": 62,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "00b02ba029204e46",
+      "cds": "19647336120471",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.puente.org/wp-content/uploads/2025/10/25-26-puente-parent-student-handbook-rev-bm.pdf",
+      "title": "PUENTE Parent-Student Handbook 2025-26",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:22:50.223Z",
+      "kind": "pdf",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a3e64867e8684819",
+      "cds": "19647336120471",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://www.puente.org/wp-content/uploads/2024/08/24-25-puente-parent-student-handbook.pdf",
+      "title": "24-25 PUENTE Parent-Student Handbook - Google Docs",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:22:50.406Z",
+      "kind": "pdf",
+      "pages": 57,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "findingId": "41690056044556:8407b431f8c9db1a:recess-punishment:p2",
+  "findingIds": [
+    "41690056044556:8407b431f8c9db1a:recess-punishment:p2"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "8407b431f8c9db1a",
+    "title": "Student Handbook - McKinley Institute of Technology",
+    "url": "https://mit.rcsdk8.net/parent-hub/student-handbook",
+    "fileHash": "98809c87097f396e165a00adf2662d5f08cd31f2e51f77c09e9355060c3809ab",
+    "schoolYear": null,
+    "textFile": "$DATA_DIR/text/8407b431f8c9db1a.jsonl"
+  },
+  "page": 2,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "2fb30b8e9cf2"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Progressive discipline will take place (warning, recess/after school detention, suspension)",
+      "page": 2,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Progressive discipline will take place (warning, recess/after school detention, suspension)",
+      "page": 2,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "If a student is using a cell phone (ANY OF ITS FUNCTIONS) for any reason during this restricted time",
+      "page": 2,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "grade6Exempt",
+      "question": "whether this school's grade 6 is part of a middle school (or a grade 6–12 school) and gets physical education under Section 51222"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 6",
+    "whatHappened": "A student in grade 6 broke a school rule of another kind (for example, a dress or device rule).",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Progressive discipline will take place (warning, recess/after school detention, suspension)",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers",
+      "the provisions of this section do not apply to pupils in grade 6 of a school that maintains grade 6 as part of a middle school or that solely maintains some or all of grades 6 to 12, inclusive, if the grade 6 pupils receive physical education pursuant to the requirements of Section 51222"
+    ],
+    "assumptions": [
+      "The handbook rule does not name grades; this case takes grade 6."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "passages": [
+      {
+        "page": 2,
+        "start": 915,
+        "end": 1815,
+        "why": "except"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0002921,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "allowed"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Progressive discipline will take place (warning, recess/after school detention, suspension)"
+          ],
+          "force": [
+            "Progressive discipline will take place (warning, recess/after school detention, suspension)"
+          ],
+          "reason": [
+            "If a student is using a cell phone (ANY OF ITS FUNCTIONS) for any reason during this restricted time"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": null,
+      "schoolGrades": [
+        6,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "860e999f7d78de83fa1e15641906d7073df895f85e7694c35fc3df11071e49ac",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "grade6Exempt"
+    ],
+    "cases": 16,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "6a5efa1e8fa21feefe4d148071146c3c0f84b80e23e0adfc06512979c6fb27ef",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-11-29T19:28:43.408Z"
+}

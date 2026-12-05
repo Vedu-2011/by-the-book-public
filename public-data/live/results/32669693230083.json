@@ -1,0 +1,50 @@
+{
+  "cds": "32669693230083",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "1f7d0584bd23bfa5",
+      "cds": "32669693230083",
+      "districtCds": "32669690000000",
+      "scope": "school",
+      "url": "https://www.plumascharterschool.org/UserFiles/Servers/Server_281861/File/Parent%20Student%20Resources/Parent-Student%20Handbook%202026-27.pdf",
+      "title": "Parent-Student Handbook 2025-26",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:40.946Z",
+      "kind": "pdf",
+      "pages": 20,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "51a51313bb7625a4",
+      "cds": "32669693230083",
+      "districtCds": "32669690000000",
+      "scope": "school",
+      "url": "https://www.plumascharterschool.org/UserFiles/Servers/Server_281861/File/Parent%20Student%20Resources/Annual%20Notice%20to%20Parents%202026.pdf",
+      "title": "Annual Notice to Parents 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:38.795Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "5162114325a13bd5",
+      "cds": "32669693230083",
+      "districtCds": "32669690000000",
+      "scope": "school",
+      "url": "https://www.plumascharterschool.org/UserFiles/Servers/Server_281861/File/Parent%20Student%20Resources/Legislative%20Updates%20-%2026-27.pdf",
+      "title": "Legislative Updates",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:39.856Z",
+      "kind": "pdf",
+      "pages": 17,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

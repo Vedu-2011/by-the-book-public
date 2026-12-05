@@ -1,0 +1,22 @@
+{
+  "cds": "37682966038970",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7fe6aaf39497d4d2",
+      "cds": "37682966038970",
+      "districtCds": "37682960000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1L9yANRazzJC6WcKTDF9AE4gnK9TDykb7/edit",
+      "title": "GRES Parent_Student Handbook 2026-27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:43.221Z",
+      "kind": "gdoc",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

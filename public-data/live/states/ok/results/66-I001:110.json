@@ -1,0 +1,22 @@
+{
+  "cds": "66-I001:110",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "728dc040dbcca40c",
+      "cds": null,
+      "districtCds": "66-I001",
+      "scope": "district",
+      "url": "https://core-docs.s3.amazonaws.com/documents/asset/uploaded_file/408661/WRJH_Student_Handbook_19-20.pdf",
+      "title": "Will Rogers Jr High Handbook",
+      "schoolYear": "2019-20",
+      "fetchedAt": "2026-11-28T05:05:27.043Z",
+      "kind": "pdf",
+      "pages": 38,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

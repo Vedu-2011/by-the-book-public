@@ -1,0 +1,36 @@
+{
+  "cds": "090100030262003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "34cc2661f5d2af7d",
+      "cds": null,
+      "districtCds": "09010003026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1782412613/msk12ilus4/gkc9k5j0sjzxoltl7ffx/25-26_District_Handbook.pdf",
+      "title": "26-27 District Handbook.docx - Google Docs",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T22:52:05.181Z",
+      "kind": "pdf",
+      "pages": 53,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a012a8529dc16dfb",
+      "cds": null,
+      "districtCds": "09010003026",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1779217458/msk12ilus4/liti5kalcdgoascizj0e/AIGuidebook.pdf",
+      "title": "AI Guidebook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T22:52:05.399Z",
+      "kind": "pdf",
+      "pages": 15,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "09619786005706",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0dcd44e16082901b",
+      "cds": "09619786005706",
+      "districtCds": "09619780000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/13256c0e-9c49-4f27-b309-152b5ba1e7ad/2026-2027%20Jackson%20Elementary%20Student_Parent%20Handbook.pdf",
+      "title": "2026-2027 Jackson Elementary Student/Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:20:49.239Z",
+      "kind": "pdf",
+      "pages": 26,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "findingId": "01100176002000:57d998abd3dddd2b:recess-punishment:p20",
+  "findingIds": [
+    "01100176002000:57d998abd3dddd2b:recess-punishment:p20"
+  ],
+  "ruleId": "ca-recess",
+  "cardId": "recess-punishment",
+  "lawFile": "engine/logic/laws/edc-49056.md",
+  "lawHash": "2241b99411ab048544c1b4385a7a06e7c28dfc08943471b5687ec8404ff2b535",
+  "doc": {
+    "id": "57d998abd3dddd2b",
+    "title": "25-26 LAZEAR FAMILY HANDBOOK.English",
+    "url": "https://resources.finalsite.net/images/v1761260701/efcpsorg/aeobekb7zkoomekidead/25-26LAZEARFAMILYHANDBOOKEnglish.pdf",
+    "fileHash": "3007a19ea16710342b9d735cbfa62c401cf47149a168bcb64df3cee7659896b7",
+    "schoolYear": "2025-26",
+    "textFile": "$DATA_DIR/text/57d998abd3dddd2b.jsonl"
+  },
+  "page": 20,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "f204b3ed4df3"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Level 1: Office referral, one or multiple lunch/recess detentions, parent phone call or meeting",
+      "page": 20,
+      "from": "reader",
+      "rule": 0
+    }
+  ],
+  "rejected": [
+    {
+      "slot": "force",
+      "value": "allowed",
+      "words": "Key of Possible Consequences Level 1: Office referral, one or multiple lunch/recess detentions",
+      "why": "words are not in the passage",
+      "from": "reader"
+    },
+    {
+      "slot": "reason",
+      "value": "misbehavior",
+      "words": "Key of Possible Consequences Level 1",
+      "why": "words are not in the passage",
+      "from": "reader"
+    }
+  ],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "force",
+        "reason",
+        "condition",
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "possible",
+  "decidingFacts": [
+    {
+      "id": "force",
+      "question": "whether the handbook says this must happen, may happen, or only defines a word"
+    },
+    {
+      "id": "reasons",
+      "question": "what the consequence is for (ordinary misbehavior, a safety threat, or a medical reason)"
+    }
+  ],
+  "testCase": {
+    "grade": "grade 3",
+    "whatHappened": "A student in grade 3 broke a class rule (for example, talking out of turn) and put no one in danger.",
+    "handbookSays": "The handbook says this may happen: the student loses recess (or spends it in detention).",
+    "handbookWords": "Level 1: Office referral, one or multiple lunch/recess detentions, parent phone call or meeting",
+    "lawSays": "California Education Code § 49056 (as amended by Stats. 2024, Ch. 38, Sec. 54, effective June 29, 2024) does not allow this, and none of its exceptions fits this student.",
+    "lawWords": [
+      "A public elementary school pupil shall not be denied recess by a member of the school’s staff",
+      "unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers"
+    ],
+    "assumptions": [
+      "The handbook does not say whether this must or may happen; this case takes \"may happen\".",
+      "The handbook does not say what the consequence is for; this case takes ordinary misbehavior.",
+      "The handbook rule does not name grades; this case takes grade 3."
+    ]
+  },
+  "todaysDecision": "possible",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "passages": [
+      {
+        "page": 15,
+        "start": 1325,
+        "end": 1972,
+        "why": "unless"
+      }
+    ],
+    "returned": [],
+    "verdictBefore": "possible",
+    "verdictAfter": "possible",
+    "costUsd": 0.0001369,
+    "note": "Saved answer reused. 0 fact(s) returned; 0 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [],
+        "reasons": [],
+        "conditions": [],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Level 1: Office referral, one or multiple lunch/recess detentions, parent phone call or meeting"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2025,
+      "schoolGrades": [
+        0,
+        8
+      ]
+    }
+  },
+  "checkerInputHash": "c8dc02c3212e630e626be482e2a03e1d795ca92fbcefe433989869e27359bb78",
+  "checkerOutput": {
+    "verdict": "possible",
+    "decidingSet": [
+      "force",
+      "reasons"
+    ],
+    "cases": 24,
+    "conflictCases": 8
+  },
+  "checkerOutputHash": "0e340d889d7a0610f727c04092afcd1bb378a6734570e6d0b37105e9d90cfa6f",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "aa17f588913e10df",
+  "defenderPromptHash": "8938e5d0c5b1a641",
+  "checkedAt": "2026-12-01T08:34:59.937Z"
+}

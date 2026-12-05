@@ -1,0 +1,22 @@
+{
+  "cds": "190220410022003",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "d68620885a7133af",
+      "cds": null,
+      "districtCds": "19022041002",
+      "scope": "district",
+      "url": "https://www.d41.org/studenthandbook",
+      "title": "Student Handbook - Glen Ellyn School District 41",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T22:49:47.042Z",
+      "kind": "html",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:30.914Z"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "ca:e945ce48fcd109f0:recess-punishment:p26:c215f0e690",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "recess-punishment",
+  "docId": "e945ce48fcd109f0",
+  "sourceUrl": "https://www.pioneerunion.org/wp-content/uploads/2026/07/puesd_parent-student-handbook_elementary.pdf",
+  "page": 26,
+  "quote": "Examples of consequences may be: • Time out at recess or in office for reflection • Think Sheets to write out choices and its impact on others",
+  "lawStart": "2024-07-01",
+  "findingIds": [
+    "16639900116699:e945ce48fcd109f0:recess-punishment:p26",
+    "16639906010557:e945ce48fcd109f0:recess-punishment:p26",
+    "16639906110233:e945ce48fcd109f0:recess-punishment:p26"
+  ],
+  "cds": [
+    "16639900116699",
+    "16639906010557",
+    "16639906110233"
+  ],
+  "linkUsed": "https://www.pioneerunion.org/wp-content/uploads/2026/07/puesd_parent-student-handbook_elementary.pdf",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

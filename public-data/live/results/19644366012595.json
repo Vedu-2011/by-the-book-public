@@ -1,0 +1,65 @@
+{
+  "cds": "19644366012595",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "19644366012595:677896c5f888fd6c:defiance-suspension:p7",
+      "cds": "19644366012595",
+      "docId": "677896c5f888fd6c",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Repeated offenses can lead to suspension for defiance of authority.",
+      "page": 7,
+      "sourceUrl": "https://resources.finalsite.net/images/v1784665265/cvusdorg/l1srvolxrt7gb6rsye4s/SchoolHandbook-2.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:11.896Z",
+      "lastSeen": "2026-11-29T09:00:11.896Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "677896c5f888fd6c:defiance-suspension:7:Repeated offenses can lead to su"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "7f90dddfc944c9b0",
+      "cds": "19644366012595",
+      "districtCds": "19644360000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784665818/cvusdorg/zcs4imqdx1s0utzut6ev/2026-2027SchoolHandbookSVMSSpanishFinalDraftdocx.pdf",
+      "title": "School Handbook 2026-2027 SVMS Spanish Final Draft .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:23.680Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "677896c5f888fd6c",
+      "cds": "19644366012595",
+      "districtCds": "19644360000000",
+      "scope": "school",
+      "url": "https://resources.finalsite.net/images/v1784665265/cvusdorg/l1srvolxrt7gb6rsye4s/SchoolHandbook-2.pdf",
+      "title": "School Handbook 2026-2027 SVMS Final Draft.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:23.835Z",
+      "kind": "pdf",
+      "pages": 16,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

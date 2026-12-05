@@ -1,0 +1,48 @@
+{
+  "frozenAt": "2026-11-29T20:16:22.562Z",
+  "model": "claude-haiku-5-5",
+  "drafts": [
+    "A",
+    "B",
+    "A",
+    "B",
+    "A"
+  ],
+  "prompts": {
+    "A": "934b7c8b0ed6f34a",
+    "B": "42e12e217d094a98"
+  },
+  "code": {
+    "engine/compiler/compile.ts": "4b2b4c9e1ba8d9be",
+    "engine/compiler/prompt.ts": "4bb2ef9ddc5d9341",
+    "engine/compiler/schema.ts": "85945a63ec81e7bf",
+    "engine/compiler/checks.ts": "fc832ef1a8ad3f32",
+    "engine/compiler/equiv.ts": "c6372a3df64eb485",
+    "engine/compiler/vote.ts": "2cf3d4b7c53ad687",
+    "scripts/compile.ts": "dea25fe5ad650c9e",
+    "scripts/compile-round2.ts": "4ebbb3a088c9dc8c"
+  },
+  "roundOneLaws": {
+    "ca-49056": "2241b99411ab0485",
+    "ca-48900": "ab6a68c782a20341",
+    "il-27-715": "71026d111f5d5c46",
+    "mn-121a-611": "90e2d6f363ee6484",
+    "ca-48901-1": "1701a5714297799f",
+    "ca-48900-5": "b1ae7ca88e958acd",
+    "ca-48910": "04f12ce10241f1c1",
+    "ca-51222": "246c7a7c1fbf466e",
+    "ct-10-221o": "36a1c8c5bd4e8f96",
+    "ca-49056-older": "882595892dbc0d9c",
+    "ca-49056-changed": "09bf4dc3ba1beff5"
+  },
+  "freshLaws": {
+    "oh-3313-668": "5d9a091487861e6f",
+    "ri-16-22-4-2": "ad101999aad9ea3c",
+    "az-15-118": "6ac4986f57536f4f",
+    "wa-28a-600-015": "a35dc13a4eaa2f0b",
+    "ma-71-37h34": "7226986e2c501264",
+    "va-22-1-277-04": "4ccf2cfe14d461c0",
+    "fl-1003-455": "c3f782daac71f009",
+    "ct-10-233c": "98321539dc099f27"
+  }
+}

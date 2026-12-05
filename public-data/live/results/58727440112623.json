@@ -1,0 +1,22 @@
+{
+  "cds": "58727440112623",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "b30f2b3714a7dad9",
+      "cds": null,
+      "districtCds": "58727440000000",
+      "scope": "district",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3600f456-4de5-41d9-a487-b0d61c6c0c34.pdf",
+      "title": "Annual Notification to Parents / Guardians",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:41.737Z",
+      "kind": "pdf",
+      "pages": 33,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

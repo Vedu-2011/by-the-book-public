@@ -1,0 +1,36 @@
+{
+  "cds": "27661346026470",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "7d5aad74d7d08919",
+      "cds": "27661346026470",
+      "districtCds": "27661340000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/d708c030-b5ef-4ab5-9fb5-738bad0ece3c/Forest%20Grove%20Handbook%202026-27%20-%20updated%209-10-26.pdf",
+      "title": "Forest Grove Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:22:25.841Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "9c5dd6a5c15abd17",
+      "cds": "27661346026470",
+      "districtCds": "27661340000000",
+      "scope": "school",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/fbea2923-922e-4170-b247-ca8521044ee2/Monarch%20Club%20Parent%20Handbook.pdf",
+      "title": "Monarch Club Parent Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:26.101Z",
+      "kind": "pdf",
+      "pages": 18,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

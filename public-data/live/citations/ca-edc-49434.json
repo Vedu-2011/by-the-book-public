@@ -1,0 +1,66 @@
+{
+  "citationId": "ca-edc-49434",
+  "code": "edc",
+  "section": "49434",
+  "status": "in_force",
+  "changeDate": "2014-01-01",
+  "handbooks": [
+    {
+      "handbookId": "01766fd3ff7eb469",
+      "familyId": "CA-district:07617960000000:|general-handbook:edit",
+      "title": "25-26 Parent-Student Handbook - English",
+      "schoolYear": "2025-26",
+      "schoolCds": [],
+      "pages": [
+        161
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c82d2c5fb3e50b2c",
+      "familyId": "CA-school:50755640000000:50755640107979|general-handbook:notification finalparent",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2025-26",
+      "schoolCds": [
+        "50755640107979"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "45e5d34773fc043f",
+      "familyId": "CA-district:50755640000000:+school:50755640000000:50755640107979+school:50755640000000:50755646052880+school:50755640000000:50755646052898|general-handbook:notification english",
+      "title": "Parent and Student Notification",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "50755640107979",
+        "50755646052880",
+        "50755646052898"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "e51a860d78c2dde5",
+      "familyId": "CA-district:43693690000000:+school:43693690000000:43693690107748+school:43693690000000:43693696046221+school:43693690000000:43693696046247+school:43693690000000:43693696046270+school:43693690000000:43693696046304+school:43693690000000:43693696089270|general-handbook:sy handbooksy englishdocx1",
+      "title": "Parent Handbook SY 2026-2027 English.docx",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "43693690107748",
+        "43693696046221",
+        "43693696046247",
+        "43693696046270",
+        "43693696046304",
+        "43693696089270"
+      ],
+      "pages": [
+        35
+      ],
+      "quotes": []
+    }
+  ]
+}

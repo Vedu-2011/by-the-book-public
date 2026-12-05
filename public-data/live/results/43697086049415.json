@@ -1,0 +1,51 @@
+{
+  "cds": "43697086049415",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "43697086049415:8afc22b791d832e7:recess-punishment:p19",
+      "cds": "43697086049415",
+      "docId": "8afc22b791d832e7",
+      "ruleId": "recess-punishment",
+      "level": "clear",
+      "quote": "Repeated or Serious Infractions - Time out or away from the classroom, free choice at recess or recess games, community service during recess or lunch",
+      "page": 19,
+      "sourceUrl": "https://docs.google.com/document/d/1tZfaZbBK2pYl3xl3cRv6696jJ6x2DQ8xupducwualSw/edit",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:03.336Z",
+      "lastSeen": "2026-11-29T09:00:03.338Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8afc22b791d832e7:recess-punishment:19:Repeated or Serious Infractions "
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "8afc22b791d832e7",
+      "cds": "43697086049415",
+      "districtCds": "43697080000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1tZfaZbBK2pYl3xl3cRv6696jJ6x2DQ8xupducwualSw/edit",
+      "title": "Oster Handbook: Upd 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-25T21:37:25.993Z",
+      "kind": "gdoc",
+      "pages": 22,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

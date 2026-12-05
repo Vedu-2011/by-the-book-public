@@ -1,0 +1,35 @@
+{
+  "citationId": "ca-veh-27363",
+  "code": "veh",
+  "section": "27363",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "a667fe153747ef16",
+      "familyId": "CA-school:01751010000000:01751016002356|general-handbook:walnut grove",
+      "title": "Student Family Handbook",
+      "schoolYear": null,
+      "schoolCds": [
+        "01751016002356"
+      ],
+      "pages": [
+        9
+      ],
+      "quotes": []
+    },
+    {
+      "handbookId": "c00cfee1d203f01f",
+      "familyId": "CA-school:56105610000000:56105610121756|general-handbook:copy",
+      "title": "Student and Family Handbook 2024-2025",
+      "schoolYear": "2024-25",
+      "schoolCds": [
+        "56105610121756"
+      ],
+      "pages": [
+        19
+      ],
+      "quotes": []
+    }
+  ]
+}

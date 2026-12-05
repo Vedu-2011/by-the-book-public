@@ -1,0 +1,22 @@
+{
+  "cds": "37683386040299",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "42444452ec815319",
+      "cds": "37683386040299",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://benchleyweinberger.sandiegounified.org/UserFiles/Servers/Server_27823784/File/25-26%20BW%20Family%20Handbook%20(1).pdf",
+      "title": "25-26 BW Family Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:10.970Z",
+      "kind": "pdf",
+      "pages": 35,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

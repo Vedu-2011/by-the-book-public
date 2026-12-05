@@ -1,0 +1,53 @@
+id,answer,words,why
+44fb179a33c9,no conflict,"Morning and Lunch Recess","This is a heading about recess and does not describe a consequence."
+b5b35a9871d3,conflict,"Loss of one or more recess periods","This describes losing recess as a consequence without stating a legal exception."
+d22a77e9c456,no conflict,"none","This phrase concerns a mechanical pin and not student recess."
+322f28242f94,no conflict,"Each student gets approximately 40 minutes for lunch and recess.","This describes the length of lunch and recess without describing a consequence."
+075920a536b6,conflict,"may also remove a student from recess or other activity, especially if the misbehavior took place on the playground, and students will be given an alternative recess.","This permits removing a student from scheduled recess for misbehavior without a listed exception."
+7fb15ad1183f,no conflict,"none","This fragment mentions physical activity but does not describe withholding recess."
+ce95f1d8bfb3,no conflict,"Medical and dental appointments should be made after school or during a student’s recess if at all possible.","This concerns appointment scheduling and does not describe a school consequence."
+65a8825af574,no conflict,"use the facilities at Lund Park for recess or Physical Education classes.","This describes where recess or physical education occurs without describing a consequence."
+f2f0e9e63042,no conflict,"Discipline Procedure - Recess - page 10","This is a heading and does not state what the discipline procedure does."
+70aefdd60a19,no conflict,"Outdoor Recess Guidelines","This is a heading and does not describe a consequence."
+29653c83dc56,no conflict,"all students go outside for recess as long as it is not colder than -10 below including","This describes a weather rule for recess rather than a behavioral consequence."
+96f35f054392,no conflict,"Elementary School Recess","This is a heading and does not describe a consequence."
+6ac831dc2115,no conflict,"RECESS & PLAYGROUND RULES","This is a heading and does not describe a consequence."
+ff36c882ff5e,no conflict,"The school district must compile information on each recess detention at the end of each school year,","This repeats the law's data compilation requirement without describing prohibited recess withholding."
+e2b80b08f175,no conflict,"take one during recess or gym.","This fragment does not describe withholding recess as a consequence."
+94a7138a2f1f,no conflict,"Research tells us that physical activity supports academic achievement as well.","This discusses the benefits of physical activity without describing a recess consequence."
+7710d74ab84d,conflict,"Loss of 1+ recesses","This lists loss of recess as a consequence without stating a legal exception."
+3460cc31cf85,no conflict,"none","This phrase concerns the benefits of physical activity and says nothing about withholding recess."
+453bf9853d29,conflict,"may also remove a student from recess or other activity, especially if the misbehavior took place on the playground, and students will be given an alternative recess.","This permits removing a student from scheduled recess for misbehavior without a listed exception."
+d120b1153c97,no conflict,"Students will not miss special classroom events or recess for intervention","This rule protects recess from being withheld for intervention."
+a3f8cdbddee0,no conflict,"none","This fragment mentions physical activity but does not describe withholding recess."
+13d4b998c98e,no conflict,"Students will be outside for noon recess play on days when the temperature/wind chill conditions","This describes a weather-related schedule and not a behavioral consequence."
+22ac1d60fee0,no conflict,"Students will be provided opportunities for physical activity during the school day.","This describes physical activity opportunities without describing a recess consequence."
+9ebb70252cae,no conflict,"Indoor and outdoor physical activity","This describes activity settings without describing a recess consequence."
+ed8a4a0ebca9,conflict,"detention during recess","This lists recess detention as a consequence for misbehavior without a stated legal exception."
+1e4463751ced,no conflict,"533 District Wellness, Physical Activity, and Nutrition Policy","This is a policy heading and does not describe a recess consequence."
+4d38864a8515,conflict,"Loss of one or more recess periods","This lists loss of recess as a consequence without stating a legal exception."
+55759a791ad2,no conflict,"Students will be outside for recess unless they have a note from their parents or","This describes an exception for a parent note and does not describe recess being withheld as punishment."
+7319307d79be,no conflict,"RECESS AND OTHER BREAKS","This is a heading and does not describe a consequence."
+063fccd376f4,no conflict,"Students will always be outside for recess unless the real feel is -10 degrees or if it is","This describes weather-related conditions for outdoor recess rather than a behavioral consequence."
+24724829d7af,no conflict,"The student has had 4 or more before-school, recess, or after-school detentions.","This describes a threshold based on prior detentions but does not state that recess detention is used."
+a884beb885a0,no conflict,"This includes recess.","This fragment does not say recess is withheld as a consequence."
+aaebebbef65d,no conflict,"The purpose of this policy is to assure a school environment that promotes and protects students&rsquo; health, well-being, and ability to learn by supporting healthy eating and physical activity.","This states a wellness policy purpose without describing a recess consequence."
+721803a24c2f,no conflict,"121A.611 RECESS AND OTHER BREAKS.","This is a heading for the law and does not describe a recess consequence."
+74e50864e4fa,no conflict,"Cold weather boots may only be worn to and from school and during outdoor recess.","This concerns clothing and does not describe withholding recess as a consequence."
+8d579793698b,conflict,"students will be excused from recess for the purpose of catching up on missed","This allows recess to be withheld to catch up on missed work, which the law forbids."
+8eafcca5726b,no conflict,"a period of planned physical activity organized and supervised by the physical education","This fragment describes physical activity and does not describe withholding recess."
+f1db3f77514e,no conflict,"Children cannot be left in the classroom during recess without a teacher present.","This is a supervision rule and does not describe a behavioral consequence."
+59c2cd42a3c2,no conflict,"none","This fragment lists recess among school activities and does not describe withholding it."
+25013a6c20ba,conflict,"a time out on the playground (on the bench) or alternate form of recess.","This allows a student to be benched or given alternate recess as a consequence for not following rules."
+aee420d18ec5,no conflict,none,This passage only describes where students may be during recess.
+7acd683bd072,no conflict,none,This passage describes the value of playgrounds and playspaces without setting a recess consequence.
+b859434eff6b,conflict,"Failure to receive this approval will result in loss of recess time",The passage makes loss of recess time a consequence for failing to receive approval.
+2846dcdbbb9d,no conflict,none,This is a heading and does not describe withholding recess.
+5987e91f6370,cannot tell,"Consequence for referral results in student being unable to participate in some type of privilege. Also known as recess detention.",The passage describes recess detention but does not say when it is used.
+2b683ff0606a,conflict,"If students do not follow playground rules, a student may receive a major or a minor discipline report and lose recess privileges.",The passage allows loss of recess as a consequence for not following playground rules.
+02fc15ba1d8c,cannot tell,"Loss of 1+ recesses",The passage lists loss of recesses without saying what conditions permit it.
+cb9fae0463cc,no conflict,none,The passage mentions physical activity but does not describe a recess consequence.
+a94ea501a99b,no conflict,none,This passage is a schedule heading and does not describe withholding recess.
+3d85fb6a5984,no conflict,none,This fragment mentions physical activity without describing a recess consequence.
+fb033ffe7705,no conflict,none,This passage describes activities and does not state a consequence for behavior.
+11bb83cf4d08,no conflict,none,This passage is a heading and does not describe withholding recess.

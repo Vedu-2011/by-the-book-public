@@ -1,0 +1,27 @@
+{
+  "citationId": "ca-edc-44279-25",
+  "code": "edc",
+  "section": "44279.25",
+  "status": "in_force",
+  "changeDate": "2007-01-01",
+  "handbooks": [
+    {
+      "handbookId": "c472986f286639c0",
+      "familyId": "CA-district:37684520000000:+school:37684520000000:37684520111237+school:37684520000000:37684520126300+school:37684520000000:37684523730207+school:37684520000000:37684526040604+school:37684520000000:37684526040620+school:37684520000000:37684526040638|induction vusd edit",
+      "title": "Induction Handbook VUSD",
+      "schoolYear": null,
+      "schoolCds": [
+        "37684520111237",
+        "37684520126300",
+        "37684523730207",
+        "37684526040604",
+        "37684526040620",
+        "37684526040638"
+      ],
+      "pages": [
+        11
+      ],
+      "quotes": []
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "cds": "37683380140384",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "32bb6cf38ede0b08",
+      "cds": "37683380140384",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1JxF8_kkbgWxw8A68WZYzWw7jvAyLw88hO_6Oqu0KogY/edit",
+      "title": "25-26 Mountain View Student and Family Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-26T03:24:03.164Z",
+      "kind": "gdoc",
+      "pages": 24,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

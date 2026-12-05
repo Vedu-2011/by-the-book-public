@@ -1,0 +1,77 @@
+{
+  "cds": "43695186047377",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "43695186047377:cb15dd65878bcd9c:recess-punishment:p4",
+      "cds": "43695186047377",
+      "docId": "cb15dd65878bcd9c",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "Tardy students are often required to make up time they are late either at recess or after school.",
+      "page": 4,
+      "sourceUrl": "https://www.almondschool.org/policies-handbook",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:06.843Z",
+      "lastSeen": "2026-11-29T09:00:06.843Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cb15dd65878bcd9c:recess-punishment:4:Tardy students are often require"
+      ]
+    },
+    {
+      "id": "43695186047377:cb15dd65878bcd9c:recess-punishment:p11",
+      "cds": "43695186047377",
+      "docId": "cb15dd65878bcd9c",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "2. Teacher / Student Conference Consequence Options: a. Recess detention b. Lunch detention c. Loss of privileges or activity",
+      "page": 11,
+      "sourceUrl": "https://www.almondschool.org/policies-handbook",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:06.847Z",
+      "lastSeen": "2026-11-29T09:00:06.847Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "cb15dd65878bcd9c:recess-punishment:11:2. Teacher / Student Conference "
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "cb15dd65878bcd9c",
+      "cds": "43695186047377",
+      "districtCds": "43695180000000",
+      "scope": "school",
+      "url": "https://www.almondschool.org/policies-handbook",
+      "title": "Almond Elementary School - Policies / Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-25T22:07:37.197Z",
+      "kind": "html",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

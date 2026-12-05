@@ -1,0 +1,22 @@
+{
+  "cds": "19647336119531",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "88ac35c90b9920b7",
+      "cds": "19647336119531",
+      "districtCds": "19647330000000",
+      "scope": "school",
+      "url": "https://chimeinstitute.org/wp-content/uploads/2026/10/Student_Parent-Handbook.pdf",
+      "title": "26-27 Student-Parent Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:13:57.571Z",
+      "kind": "pdf",
+      "pages": 44,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

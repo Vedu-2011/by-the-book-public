@@ -1,0 +1,40 @@
+{
+  "id": "ca:59f8f08d60d424b3:defiance-suspension:p20:1bb58f2c9e",
+  "kind": "finding",
+  "state": "CA",
+  "ruleId": "defiance-suspension",
+  "docId": "59f8f08d60d424b3",
+  "sourceUrl": "https://resources.finalsite.net/images/v1744844429/tracyk12caus/lmxzfyqjtxk4gxh5bqtc/042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+  "page": 20,
+  "quote": "Failure to attend Saturday School after assignment will be considered defiance of authority (Education Code 48900) and will result in suspension from school.",
+  "lawStart": "2015-01-01",
+  "findingIds": [
+    "39754990139949:59f8f08d60d424b3:defiance-suspension:p20"
+  ],
+  "cds": [
+    "39754990139949"
+  ],
+  "linkUsed": "https://resources.finalsite.net/images/v1744844429/tracyk12caus/lmxzfyqjtxk4gxh5bqtc/042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+  "otherLink": false,
+  "copiesSaved": 1,
+  "copies": [
+    {
+      "date": "2025-06-22",
+      "timestamp": "20250622024837",
+      "archiveUrl": "https://web.archive.org/web/20250622024837/https://resources.finalsite.net/images/v1744844429/tracyk12caus/lmxzfyqjtxk4gxh5bqtc/042225EDSVSADOPTTUSDK-8ANDHIGHSCHOOLSTUDENTHANDBOOKCHANGES25-26_ATTACH11421.pdf",
+      "picks": [
+        "oldest",
+        "first-after-law",
+        "newest"
+      ],
+      "mark": "present",
+      "note": null
+    }
+  ],
+  "firstSeen": "2025-06-22",
+  "lastSeen": "2025-06-22",
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "present",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

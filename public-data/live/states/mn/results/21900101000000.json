@@ -1,0 +1,50 @@
+{
+  "cds": "21900101000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "0c07e5681913dd0c",
+      "cds": null,
+      "districtCds": "21900100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1755522548/isd2190org/bwihbtzruqiouyhjd8ic/25_26YMEMS-HSStudentHandbook.pdf",
+      "title": "25/26 YME MS-HS Student Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:03.757Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a3cad1f5b151a56a",
+      "cds": null,
+      "districtCds": "21900100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1755522664/isd2190org/ijep6byqz2yvgoajozxu/YMEMS-HSAcceptableUsePolicyHandbook2025-2026docx1.pdf",
+      "title": "YME MS-HS Acceptable Use Policy Handbook 2025-2026.docx",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T01:39:03.768Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "cc6dd0f467c3ad98",
+      "cds": null,
+      "districtCds": "21900100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1698779443/isd2190org/pgqo0zovdabokscj1vbz/ymetoacceptableusepolicyhandbook.pdf",
+      "title": "ymetoacceptableusepolicyhandbook.pdf",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T01:39:03.813Z",
+      "kind": "pdf",
+      "pages": 6,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

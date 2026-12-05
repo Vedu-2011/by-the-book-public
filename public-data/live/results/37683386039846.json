@@ -1,0 +1,22 @@
+{
+  "cds": "37683386039846",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "9aa99143cc6146c6",
+      "cds": "37683386039846",
+      "districtCds": "37683380000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/1T1ViV-hnRlXyyfjN9GIjy3o6CS2nEtt6T56j02ofI50/edit",
+      "title": "2026-2027 LJES Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:24:57.447Z",
+      "kind": "gdoc",
+      "pages": 36,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

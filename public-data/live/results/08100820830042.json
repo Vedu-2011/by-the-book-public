@@ -1,0 +1,22 @@
+{
+  "cds": "08100820830042",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "308a2aba8f562df5",
+      "cds": "08100820830042",
+      "districtCds": "08100820000000",
+      "scope": "school",
+      "url": "https://docs.google.com/document/d/117pNBunMKPfPnMErw0W9TdcT2f6VyTym_ScnKB7W72w/edit",
+      "title": "DNCS Handbook 2021-22",
+      "schoolYear": "2022-23",
+      "fetchedAt": "2026-11-26T03:15:24.957Z",
+      "kind": "gdoc",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

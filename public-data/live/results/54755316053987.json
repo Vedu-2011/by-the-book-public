@@ -1,0 +1,36 @@
+{
+  "cds": "54755316053987",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "a48d1719622e697d",
+      "cds": null,
+      "districtCds": "54755310000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783959300/dinubak12caus/xr621f0zpecf2breskah/DUSDParentHandbook26-27SPANISH.pdf",
+      "title": "DUSDParentHandbook26-27SPANISH.pdf",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:06.080Z",
+      "kind": "pdf",
+      "pages": 60,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "22b74cef4fca2c79",
+      "cds": null,
+      "districtCds": "54755310000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1783959301/dinubak12caus/fpzwyakkqm5ynarm1jxd/DUSDParentHandbook26-27ENGLISH.pdf",
+      "title": "Dinuba Unified School District",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:15:06.081Z",
+      "kind": "pdf",
+      "pages": 58,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

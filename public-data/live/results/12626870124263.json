@@ -1,0 +1,50 @@
+{
+  "cds": "12626870124263",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "12626870124263:147d5eb6b469b0c0:recess-punishment:p7",
+      "cds": "12626870124263",
+      "docId": "147d5eb6b469b0c0",
+      "ruleId": "recess-punishment",
+      "level": "possible",
+      "quote": "We try to use natural and logical consequences whenever possible: Possible consequences for misbehavior: 1) Loss of recess",
+      "page": 7,
+      "sourceUrl": "https://www.laureltreecs.org/_files/ugd/0e20fe_6b65276e2cc947a0bf1372a5ecd1b754.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:20.456Z",
+      "lastSeen": "2026-11-29T09:00:20.456Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "147d5eb6b469b0c0:recess-punishment:7:We try to use natural and logica"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "147d5eb6b469b0c0",
+      "cds": "12626870124263",
+      "districtCds": "12626870000000",
+      "scope": "school",
+      "url": "https://www.laureltreecs.org/_files/ugd/0e20fe_6b65276e2cc947a0bf1372a5ecd1b754.pdf",
+      "title": "Whole School Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:19:57.162Z",
+      "kind": "pdf",
+      "pages": 8,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "63-C027:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "95397d3a81ed594b",
+      "cds": null,
+      "districtCds": "63-C027",
+      "scope": "district",
+      "url": "https://irp.cdn-website.com/058986fd/files/uploaded/Student+Handbook+FY27.docx.pdf",
+      "title": "Student Handbook FY27.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:41.854Z",
+      "kind": "pdf",
+      "pages": 75,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "462fe0a240091add",
+      "cds": null,
+      "districtCds": "63-C027",
+      "scope": "district",
+      "url": "https://irp.cdn-website.com/058986fd/files/uploaded/District+Devices+Handbook+for+Families+FY27+%281%29.pdf",
+      "title": "District Devices Handbook for Families FY27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:05:43.747Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

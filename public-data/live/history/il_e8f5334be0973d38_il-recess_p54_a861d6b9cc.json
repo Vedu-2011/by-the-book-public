@@ -1,0 +1,29 @@
+{
+  "id": "il:e8f5334be0973d38:il-recess:p54:a861d6b9cc",
+  "kind": "finding",
+  "state": "IL",
+  "ruleId": "il-recess",
+  "docId": "e8f5334be0973d38",
+  "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+  "page": 54,
+  "quote": "Lunch Detention: This is served during the entire 45 minute lunch and lunch recess period.",
+  "lawStart": "2021-08-13",
+  "findingIds": [
+    "500821600042001:e8f5334be0973d38:il-recess:p54",
+    "500821600042002:e8f5334be0973d38:il-recess:p54"
+  ],
+  "cds": [
+    "500821600042001",
+    "500821600042002"
+  ],
+  "linkUsed": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+  "otherLink": false,
+  "copiesSaved": 0,
+  "copies": [],
+  "firstSeen": null,
+  "lastSeen": null,
+  "thereBeforeLaw": "no copy before the law",
+  "newestCopy": "no copy",
+  "removedInLaterCopy": false,
+  "checkedAt": "2026-11-29T08:48:12.089Z"
+}

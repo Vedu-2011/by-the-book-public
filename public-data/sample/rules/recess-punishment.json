@@ -1,0 +1,48 @@
+{
+  "id": "recess-punishment",
+  "title": "Taking away recess as a punishment",
+  "status": "draft",
+  "law": {
+    "cite": "California Education Code § 49056",
+    "url": "https://codes.findlaw.com/ca/education-code/edc-sect-49056/",
+    "textFile": "",
+    "fetchedAt": ""
+  },
+  "appliesFrom": "2024-25",
+  "scope": {
+    "gradeLow": "TK",
+    "gradeHigh": "6",
+    "charters": true
+  },
+  "find": {
+    "must": [
+      "recess"
+    ],
+    "near": [
+      "lose",
+      "loss",
+      "miss",
+      "sit out",
+      "consequence"
+    ],
+    "window": 40
+  },
+  "overrides": [
+    "will not be taken away",
+    "will not lose recess"
+  ],
+  "ignore": [
+    "indoor recess",
+    "rainy day",
+    "air quality"
+  ],
+  "question": "Does this passage list losing, missing or sitting out recess as a consequence for behavior or unfinished work?",
+  "plain": {
+    "en": "Since the 2024–25 school year, California says staff at a public elementary school may not take recess away from a student, unless the student is an immediate threat to someone's physical safety. Schools are not forced to offer recess, but the recess they do offer can't be used as a punishment.",
+    "es": ""
+  },
+  "whatToDo": {
+    "en": "You can ask the school, politely and in writing, whether this handbook rule is still in use and whether it will be updated to match Education Code § 49056.",
+    "es": ""
+  }
+}

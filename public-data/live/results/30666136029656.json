@@ -1,0 +1,22 @@
+{
+  "cds": "30666136029656",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "2a44ea5d3051bd2f",
+      "cds": null,
+      "districtCds": "30666130000000",
+      "scope": "district",
+      "url": "https://docs.google.com/document/d/1PR_WIyRZ045ugU6DD9MGEF2NF8bfuKb0a2xvcZmpKzY/edit",
+      "title": "OVSD Childcare Handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:22:02.348Z",
+      "kind": "gdoc",
+      "pages": 14,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

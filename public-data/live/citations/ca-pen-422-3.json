@@ -1,0 +1,22 @@
+{
+  "citationId": "ca-pen-422-3",
+  "code": "pen",
+  "section": "422.3",
+  "status": "in_force",
+  "changeDate": "2026-01-01",
+  "handbooks": [
+    {
+      "handbookId": "c8ed5f734336abfc",
+      "familyId": "CA-school:37684520000000:37684520100933|general-handbook:hannalei edit",
+      "title": "Student Handbook Hannalei 2026-27",
+      "schoolYear": "2026-27",
+      "schoolCds": [
+        "37684520100933"
+      ],
+      "pages": [
+        40
+      ],
+      "quotes": []
+    }
+  ]
+}

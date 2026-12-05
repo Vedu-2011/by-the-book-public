@@ -1,0 +1,36 @@
+{
+  "cds": "36738900111096",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "ea4b6ff37a821cf4",
+      "cds": null,
+      "districtCds": "36738900000000",
+      "scope": "district",
+      "url": "https://cdnsm5-ss11.sharpschool.com/UserFiles/Servers/Server_176283/Image/For%20the%20Parents/2026-2027%20Parent_Guardian%20and%20Pupil%20Notification%20Handbook.pdf",
+      "title": "23.24 Handbook Revisions 4.17.23 .docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:25:53.995Z",
+      "kind": "pdf",
+      "pages": 82,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "527c02fa9bbf75cb",
+      "cds": null,
+      "districtCds": "36738900000000",
+      "scope": "district",
+      "url": "https://www.svusdk12.net/UserFiles/Servers/Server_176283/File/For%20the%20Parents/Parent%20Handbook/1312.3%20.BP%20Uniform%20Complaint%20Procedures.pdf",
+      "title": "Board Policy",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:25:54.543Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

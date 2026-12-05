@@ -1,0 +1,22 @@
+{
+  "cds": "09619296106678",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "82eb3edc9d7504cc",
+      "cds": null,
+      "districtCds": "09619290000000",
+      "scope": "district",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2737/HGMS/4658213/Student_Parent_Handbook_2024-2025.pdf",
+      "title": "2024-2025 Student Parent Handbook",
+      "schoolYear": "2024-25",
+      "fetchedAt": "2026-11-26T03:20:36.384Z",
+      "kind": "pdf",
+      "pages": 30,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

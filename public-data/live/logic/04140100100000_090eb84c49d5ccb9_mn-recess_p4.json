@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "findingId": "04140100100000:090eb84c49d5ccb9:mn-recess:p4",
+  "findingIds": [
+    "04140100100000:090eb84c49d5ccb9:mn-recess:p4"
+  ],
+  "ruleId": "mn-recess",
+  "cardId": "mn-recess",
+  "lawFile": "engine/logic/laws/mn-121a-611.md",
+  "lawHash": "1a5265752e38dbd8149cb112952a005bea7c8790873db9e47f51946bf93e4c2a",
+  "doc": {
+    "id": "090eb84c49d5ccb9",
+    "title": "Minneota Elementary Student and Family Handbook 26-27",
+    "url": "https://resources.finalsite.net/images/v1786558876/minneotaschoolsorg/bgt2fdawmpjsczrfkphu/MinneotaElementaryStudentandFamilyHandbook26-27.pdf",
+    "fileHash": "5b226323068dbabdd07671027df93dd0bc9077ea7066d35db9f1599b766451a0",
+    "schoolYear": "2026-27",
+    "textFile": "$DATA_DIR/states/mn/text/090eb84c49d5ccb9.jsonl"
+  },
+  "page": 4,
+  "passage": {
+    "start": -1,
+    "end": -1,
+    "hash": "3e80af0165bb"
+  },
+  "facts": [
+    {
+      "slot": "consequence",
+      "value": "recess_lost",
+      "words": "Failure to receive this approval will result in loss of recess time",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "force",
+      "value": "required",
+      "words": "Failure to receive this approval will result in loss of recess time",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "reason",
+      "value": "other",
+      "words": "Students cannot leave the school grounds during the day without prior approval from school personnel.",
+      "page": 4,
+      "from": "reader",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "serious_harm_only",
+      "words": "A student causes or is likely to cause serious physical harm to other students",
+      "page": 17,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "parent_consent",
+      "words": "The student’s parent or guardian specifically consents to the use of recess detention",
+      "page": 17,
+      "from": "defender",
+      "rule": 0
+    },
+    {
+      "slot": "condition",
+      "value": "iep_team",
+      "words": "For students receiving special education services, the student’s individualized education program team has determined that withholding recess is appropriate based on the needs of the student",
+      "page": 17,
+      "from": "defender",
+      "rule": 0
+    }
+  ],
+  "rejected": [],
+  "notStated": [
+    {
+      "rule": 0,
+      "slots": [
+        "grades"
+      ]
+    }
+  ],
+  "verdict": "none",
+  "decidingFacts": [],
+  "testCase": null,
+  "todaysDecision": "clear",
+  "defender": {
+    "asked": true,
+    "searchedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "passages": [
+      {
+        "page": 7,
+        "start": 0,
+        "end": 627,
+        "why": "unless"
+      },
+      {
+        "page": 11,
+        "start": 116,
+        "end": 1016,
+        "why": "unless"
+      },
+      {
+        "page": 17,
+        "start": 884,
+        "end": 1784,
+        "why": "unless"
+      }
+    ],
+    "returned": [
+      {
+        "slot": "condition",
+        "value": "serious_harm_only",
+        "words": "A student causes or is likely to cause serious physical harm to other students",
+        "page": 17
+      },
+      {
+        "slot": "condition",
+        "value": "parent_consent",
+        "words": "The student’s parent or guardian specifically consents to the use of recess detention",
+        "page": 17
+      },
+      {
+        "slot": "condition",
+        "value": "iep_team",
+        "words": "For students receiving special education services, the student’s individualized education program team has determined that withholding recess is appropriate based on the needs of the student",
+        "page": 17
+      }
+    ],
+    "verdictBefore": "clear",
+    "verdictAfter": "none",
+    "costUsd": 0.0006258,
+    "note": "Saved answer reused. 3 fact(s) returned; 3 kept after the word check, 0 rejected."
+  },
+  "solverAgrees": true,
+  "checkerInput": {
+    "rules": [
+      {
+        "consequences": [
+          "recess_lost"
+        ],
+        "forces": [
+          "required"
+        ],
+        "reasons": [
+          "other"
+        ],
+        "conditions": [
+          "serious_harm_only",
+          "parent_consent",
+          "iep_team"
+        ],
+        "grades": null,
+        "words": {
+          "consequence": [
+            "Failure to receive this approval will result in loss of recess time"
+          ],
+          "force": [
+            "Failure to receive this approval will result in loss of recess time"
+          ],
+          "reason": [
+            "Students cannot leave the school grounds during the day without prior approval from school personnel."
+          ],
+          "condition": [
+            "A student causes or is likely to cause serious physical harm to other students",
+            "The student’s parent or guardian specifically consents to the use of recess detention",
+            "For students receiving special education services, the student’s individualized education program team has determined that withholding recess is appropriate based on the needs of the student"
+          ]
+        }
+      }
+    ],
+    "context": {
+      "schoolYear": 2026,
+      "schoolGrades": [
+        -1,
+        6
+      ]
+    }
+  },
+  "checkerInputHash": "c6529f83fd821ed1181ffdf7f5cd5a170df84501aefaa8300f5987370a793f71",
+  "checkerOutput": {
+    "verdict": "none",
+    "decidingSet": [],
+    "cases": 2,
+    "conflictCases": 0
+  },
+  "checkerOutputHash": "76592359860bd94f8add71cc1bf149444984d415d3900326243824b15313f8d8",
+  "model": "claude-haiku-5-5",
+  "factPromptHash": "0fc5bdec48bc8581",
+  "defenderPromptHash": "0a03db7a6c8465cc",
+  "checkedAt": "2026-12-01T08:35:35.688Z"
+}

@@ -1,0 +1,36 @@
+{
+  "cds": "06560103000000",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "16e9377aaa633f25",
+      "cds": null,
+      "districtCds": "06560100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787923302/faribaultk12mnus/waubhithhji8vqckzqfi/26-27ALCStudentHandbook.pdf",
+      "title": "ALC Student Handbook 2026-2027",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:39:59.488Z",
+      "kind": "pdf",
+      "pages": 7,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "53fac138964741eb",
+      "cds": null,
+      "districtCds": "06560100000000",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1787923303/faribaultk12mnus/vfzwlfex4z156vbriyel/26-27JeffersonHandbook.pdf",
+      "title": "26-27 Jefferson Student Handbook",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T01:40:03.160Z",
+      "kind": "pdf",
+      "pages": 31,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:42.691Z"
+}

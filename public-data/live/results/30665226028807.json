@@ -1,0 +1,92 @@
+{
+  "cds": "30665226028807",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "30665226028807:75f1f21a168c1540:defiance-suspension:p10",
+      "cds": "30665226028807",
+      "docId": "75f1f21a168c1540",
+      "ruleId": "defiance-suspension",
+      "level": "possible",
+      "quote": "Students who participate in organized disruption of school activities by leaving campus may also be subject to such consequences as loss of privileges, suspension, or expulsion as per Education Code 48900(k).",
+      "page": 10,
+      "sourceUrl": "https://ggusd.us/assets/files/departments/PIO/Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:16.828Z",
+      "lastSeen": "2026-11-29T09:00:16.911Z",
+      "status": "open",
+      "handbookYear": null,
+      "newerVersionUnread": false,
+      "formerIds": [
+        "75f1f21a168c1540:defiance-suspension:10:Students who participate in orga:school:30665226028807"
+      ]
+    }
+  ],
+  "docs": [
+    {
+      "id": "75f1f21a168c1540",
+      "cds": null,
+      "districtCds": "30665220000000",
+      "scope": "district",
+      "url": "https://ggusd.us/assets/files/departments/PIO/Parent-Student-Handbook-English.pdf",
+      "title": "in English",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-26T03:17:03.584Z",
+      "kind": "pdf",
+      "pages": 42,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "b82b96c95b0bd0fa",
+      "cds": "30665226028807",
+      "districtCds": "30665220000000",
+      "scope": "school",
+      "url": "https://paine.ggusd.us/media/1238/paine-parent-student-handbook_26-27.pdf",
+      "title": "Paine Parent-Student-School Handbook 2026-27",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:17:47.731Z",
+      "kind": "pdf",
+      "pages": 10,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "502caafa3ce1bd22",
+      "cds": "30665226028807",
+      "districtCds": "30665220000000",
+      "scope": "school",
+      "url": "https://paine.ggusd.us/media/1240/paine-parent-student-handbook_26-27_spanish-final.pdf",
+      "title": "Paine Parent-Student-School Handbook 2026-27 Spanish",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:17:48.818Z",
+      "kind": "pdf",
+      "pages": 12,
+      "textStatus": "ok",
+      "lang": "es"
+    },
+    {
+      "id": "74d96ce2a54b6489",
+      "cds": "30665226028807",
+      "districtCds": "30665220000000",
+      "scope": "school",
+      "url": "https://paine.ggusd.us/media/1241/paine-parent-student-handbook_26-27_viet.pdf",
+      "title": "Paine Parent-Student-School Handbook 2026-27 Vietnamese",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:17:49.838Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}

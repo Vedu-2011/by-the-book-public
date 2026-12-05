@@ -1,0 +1,50 @@
+{
+  "cds": "60-I016:120",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "de6d96052d64b66a",
+      "cds": null,
+      "districtCds": "60-I016",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1786980300/stillwaterschoolscom/xhzhgzg3qscbz4shqtkc/26-27Handbook.pdf",
+      "title": "Working Copy of SPS 26-27 Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-28T05:06:01.986Z",
+      "kind": "pdf",
+      "pages": 13,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d4026cea5d0b515a",
+      "cds": null,
+      "districtCds": "60-I016",
+      "scope": "district",
+      "url": "https://resources.finalsite.net/images/v1790088243/stillwaterschoolscom/xlfr8yck3kz3btcbvt7h/StudentParentHandbook.pdf",
+      "title": "HANDBOOK",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:06:02.757Z",
+      "kind": "pdf",
+      "pages": 71,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "f268011857dd7bc4",
+      "cds": null,
+      "districtCds": "60-I016",
+      "scope": "district",
+      "url": "https://www.stillwaterschools.com/handbooks/student-handbook-full",
+      "title": "Handbooks",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:06:02.771Z",
+      "kind": "html",
+      "pages": 84,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

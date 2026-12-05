@@ -1,0 +1,50 @@
+{
+  "cds": "26-I099:105",
+  "state": "none_found",
+  "findings": [],
+  "docs": [
+    {
+      "id": "504f67e7aa8b04d0",
+      "cds": null,
+      "districtCds": "26-I099",
+      "scope": "district",
+      "url": "https://www.verdenschools.org/vimages/shared/vnews/stories/62a892ec5ca59/Elementary%20Handbook%202025-2026.pdf",
+      "title": "Elementary & Middle School Info - 2025-26 Handbook",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:06:05.776Z",
+      "kind": "pdf",
+      "pages": 21,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "a6cdab29e52e7929",
+      "cds": null,
+      "districtCds": "26-I099",
+      "scope": "district",
+      "url": "https://www.verdenschools.org/vimages/shared/vnews/stories/688fc3a1ea4c2/HS%20Handbook%202025-2026.pdf",
+      "title": "HS Handbook 2025-2026",
+      "schoolYear": "2025-26",
+      "fetchedAt": "2026-11-28T05:06:07.847Z",
+      "kind": "pdf",
+      "pages": 28,
+      "textStatus": "ok",
+      "lang": "en"
+    },
+    {
+      "id": "d1d885f90efdd1fa",
+      "cds": null,
+      "districtCds": "26-I099",
+      "scope": "district",
+      "url": "https://www.verdenschools.org/vimages/shared/vnews/stories/667c87445e881/verden%20Ag%20Dept_20240626_171750.pdf",
+      "title": "Extra Curricular - FFA - Judging handbook",
+      "schoolYear": null,
+      "fetchedAt": "2026-11-28T05:06:08.093Z",
+      "kind": "pdf",
+      "pages": 11,
+      "textStatus": "scanned",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T23:57:43.235Z"
+}

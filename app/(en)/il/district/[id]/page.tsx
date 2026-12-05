@@ -1,0 +1,28 @@
+// /il/district/<id>: a Illinois district's schools, each linking to its Illinois school page; once Illinois is live each
+// school shows its status (components/state-pages.tsx StateDistrict).
+import type { Metadata } from "next";
+import { StateDistrict, stateDistrictMeta } from "@/components/state-pages";
+import { loadStateDistrictIds } from "@/lib/ui/state-data";
+
+const PRERENDER_CAP = 100;
+// Cache Components needs at least one prerendered path; this id has the right shape and matches no district.
+const PLACEHOLDER_ID = "00000000000";
+
+export function generateStaticParams() {
+  const ids = loadStateDistrictIds("IL").slice(0, PRERENDER_CAP);
+  return (ids.length > 0 ? ids : [PLACEHOLDER_ID]).map((id) => ({ id }));
+}
+
+export async function generateMetadata({ params }: PageProps<"/il/district/[id]">): Promise<Metadata> {
+  return stateDistrictMeta("IL", decodeURIComponent((await params).id));
+}
+
+// params are awaited outside Suspense, like the California pages: one finished HTML page per id (docs/AUDIT-1.md P2).
+export default function IllinoisDistrictPage({ params }: PageProps<"/il/district/[id]">) {
+  return <Content params={params} />;
+}
+
+async function Content({ params }: { params: PageProps<"/il/district/[id]">["params"] }) {
+  const { id } = await params;
+  return <StateDistrict code="IL" id={decodeURIComponent(id)} />;
+}

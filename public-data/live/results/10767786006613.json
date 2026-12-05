@@ -1,0 +1,51 @@
+{
+  "cds": "10767786006613",
+  "state": "findings",
+  "findings": [
+    {
+      "id": "10767786006613:8416675f9c94583f:defiance-suspension:p50",
+      "cds": "10767786006613",
+      "docId": "8416675f9c94583f",
+      "ruleId": "defiance-suspension",
+      "level": "clear",
+      "quote": "Obvious or clear defiance in this area may also warrant school suspension.",
+      "page": 50,
+      "sourceUrl": "https://www.washingtonunified.org/wp-content/uploads/2026/08/2026-27-Annual-Notification_Handbook.docx.pdf",
+      "schoolYear": "2026-27",
+      "checks": {
+        "quoteInText": true,
+        "scopeOk": true,
+        "yearOk": true,
+        "noOverride": true,
+        "noPersonalData": true
+      },
+      "humanChecked": false,
+      "firstSeen": "2026-11-29T09:00:34.193Z",
+      "lastSeen": "2026-11-29T09:00:34.193Z",
+      "status": "open",
+      "handbookYear": "2026-27",
+      "newerVersionUnread": false,
+      "formerIds": [
+        "8416675f9c94583f:defiance-suspension:50:Obvious or clear defiance in thi"
+      ],
+      "lastChecked": "2026-11-28T00:47:28.651Z"
+    }
+  ],
+  "docs": [
+    {
+      "id": "8416675f9c94583f",
+      "cds": null,
+      "districtCds": "10767780000000",
+      "scope": "district",
+      "url": "https://www.washingtonunified.org/wp-content/uploads/2026/08/2026-27-Annual-Notification_Handbook.docx.pdf",
+      "title": "2026-27 Annual Notification/Handbook.docx",
+      "schoolYear": "2026-27",
+      "fetchedAt": "2026-11-26T03:27:17.947Z",
+      "kind": "pdf",
+      "pages": 67,
+      "textStatus": "ok",
+      "lang": "en"
+    }
+  ],
+  "checkedAt": "2026-11-30T04:45:19.990Z"
+}
