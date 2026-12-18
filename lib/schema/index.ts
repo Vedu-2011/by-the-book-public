@@ -492,3 +492,6 @@ export type RecheckState = z.infer<typeof RecheckStateSchema>;
 
 // The logic check (engine/logic): facts and check files.
 export * from "./logic";
+
+// "Did schools fix it?" (docs/HISTORY-FIX.md).
+export * from "./history-fix";

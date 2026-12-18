@@ -26,6 +26,7 @@ import { headlineDoubleConfirmed } from "@/lib/ui/self-checks";
 import { upcomingLaws } from "@/lib/ui/laws";
 import { ilLaws, isStateLive, loadIlBench, loadIlIndex, loadOtherStateResults, loadStateIndex } from "@/lib/ui/state-data";
 import { formatDate, formatNumber, href, t, tCount, tList, translator } from "@/lib/ui/i18n";
+import { loadSuspensionSummary, schoolYearLabel } from "@/lib/ui/suspension";
 
 export function generateMetadata(): Metadata {
   return { title: t("method.title"), description: t("meta.method") };
@@ -181,6 +182,7 @@ export default function MethodPage() {
     .filter((s): s is { code: "MN" | "OK"; spent: number } => s.spent !== undefined);
   // The defiance law's test is shown only once its own public file says it passed.
   const defianceBench = loadDefianceBench();
+  const writtenVsReal = loadSuspensionSummary();
   // "Two ways to decide": the logic check's generated report and its doc (read at build).
   const logicDocs = loadLogicDocs();
   // Shown only when it was built after the findings it counts (claude-d, Nov 29: a stale file showed pre-law-fix counts).
@@ -249,6 +251,28 @@ export default function MethodPage() {
               <li key={item}>{item}</li>
             ))}
           </ul>
+          {writtenVsReal && (
+            <div className="mt-6 max-w-[62ch] rounded-md bg-chalk-deep p-5 sm:p-6" data-testid="method-written-vs-real">
+              <h3 className="text-[1.2rem] font-semibold">{t("method.writtenVsRealTitle")}</h3>
+              <p className="mt-2">{t("method.writtenVsRealWhy")}</p>
+              <p className="mt-2 font-semibold tnum">
+                {t("method.writtenVsRealCounts", {
+                  flagged: n(writtenVsReal.flaggedSchools),
+                  any: n(writtenVsReal.reportedAny),
+                  none: n(writtenVsReal.reportedNone),
+                  missing: n(writtenVsReal.noStateNumber),
+                  year: schoolYearLabel(writtenVsReal.year),
+                })}
+              </p>
+              <p className="mt-2 text-[0.95rem] text-ink-soft">{t("method.writtenVsRealCaveat")}</p>
+              <p className="mt-2 text-[0.95rem] text-ink-soft">
+                {t("method.writtenVsRealSource", { date: formatDate(writtenVsReal.source.downloadedOn) })}{" "}
+                <a href={writtenVsReal.source.url} className="font-semibold text-ink underline" rel="noopener noreferrer">
+                  {t("suspensionNote.sourceLink")}
+                </a>
+              </p>
+            </div>
+          )}
         </Section>
 
         <Section id="coverage" title={t("method.coverageTitle")}>

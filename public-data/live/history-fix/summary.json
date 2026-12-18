@@ -1,0 +1,88 @@
+{
+  "generatedAt": "2026-11-29T08:48:12.089Z",
+  "counts": {
+    "rows": {
+      "still-there": 38,
+      "removed": 0,
+      "added-after-law": 0,
+      "cant-tell": 97
+    },
+    "findings": {
+      "still-there": 193,
+      "removed": 0,
+      "added-after-law": 0,
+      "cant-tell": 189
+    },
+    "cantTellFindingsBy": {
+      "no-saved-copy": 122,
+      "none-readable": 39,
+      "never-in-a-readable-copy": 0,
+      "other-file": 28
+    },
+    "repealedRuleRows": {
+      "still-there": 10,
+      "removed": 0,
+      "added-after-law": 0,
+      "cant-tell": 4
+    }
+  },
+  "byState": {
+    "CA": {
+      "rows": {
+        "still-there": 37,
+        "removed": 0,
+        "added-after-law": 0,
+        "cant-tell": 58
+      },
+      "findings": {
+        "still-there": 189,
+        "removed": 0,
+        "added-after-law": 0,
+        "cant-tell": 104
+      },
+      "cantTellFindingsBy": {
+        "no-saved-copy": 74,
+        "none-readable": 4,
+        "never-in-a-readable-copy": 0,
+        "other-file": 26
+      },
+      "repealedRuleRows": {
+        "still-there": 10,
+        "removed": 0,
+        "added-after-law": 0,
+        "cant-tell": 4
+      }
+    },
+    "IL": {
+      "rows": {
+        "still-there": 1,
+        "removed": 0,
+        "added-after-law": 0,
+        "cant-tell": 39
+      },
+      "findings": {
+        "still-there": 4,
+        "removed": 0,
+        "added-after-law": 0,
+        "cant-tell": 85
+      },
+      "cantTellFindingsBy": {
+        "no-saved-copy": 48,
+        "none-readable": 35,
+        "never-in-a-readable-copy": 0,
+        "other-file": 2
+      },
+      "repealedRuleRows": {
+        "still-there": 0,
+        "removed": 0,
+        "added-after-law": 0,
+        "cant-tell": 0
+      }
+    }
+  },
+  "statesNotCovered": [
+    "MN",
+    "OK"
+  ],
+  "method": "Each flagged sentence is looked up word for word in up to five dated copies of the same handbook link that the Internet Archive saved (oldest, last before the law, first after, one from the middle, newest). No AI. A copy that could not be read never counts as there or gone. If the Archive has no readable copy of that exact link, we do not borrow the school's other file: the answer is can't tell. We never say a school fixed anything: we only say whether the sentence is in an older or newer saved copy."
+}

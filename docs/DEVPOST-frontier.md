@@ -1,0 +1,91 @@
+# By the Book — FRONTIER//26 (SHIP)
+
+**What it does:** compares selected public school handbook passages with the laws that apply and shows the evidence, source, and limits.
+
+**Track:** SHIP — Buildathon.
+
+<!-- Planning note (rules re-read Dec 17): one track only (SHIP); "Participants may not submit the same project to multiple tracks". Previously developed projects are allowed only if new work made during the challenge is clearly identified, which is the job of the "Built during" section. Disclose third-party tools, datasets, APIs and AI-generated resources (see Tools section). The Devpost listing (API, Dec 17) still shows "Dec 04 - 24, 2026". -->
+<!-- Planning note: Use Thursday, Dec 24, 2026 at 8:45 PM PT, the deadline Vedhanth chose from the Devpost event header (https://frontier26.devpost.com/). The rules page (https://frontier26.devpost.com/rules) still gives Dec 11 AoE in its body. The challenge work dates from Dec 4 onward. -->
+
+**Live prototype:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
+
+**Public source code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public). This is a clean, one-commit copy published during FRONTIER//26. The timeline below identifies later production changes and drafts on the private integration branch.
+
+**The current snapshot:** 2,085 handbooks read across four states. In 120 current handbooks, at least one clear finding appears to conflict with the applicable law. In California and Illinois, 106 current handbooks have a clear finding backed by both AI readers' review of a representative passage. Similar passages can share that review. Of those 106, 89 are California or Illinois recess handbooks covered by rules whose accuracy benchmarks passed. Minnesota has 9 handbooks with clear findings and Oklahoma has 5. Neither state has a separate accuracy benchmark. The indexes show 0 marked fixed. See the four linked indexes: [California](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/index.json), [Illinois](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/states/il/index.json), [Minnesota](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/states/mn/index.json), and [Oklahoma](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/states/ok/index.json).
+
+## Problem Identification and Relevance (15%)
+
+Families and advocates may need to compare a short statement in a school or district handbook with a state law. The controlling language can be hard to find in a long PDF, and the same district handbook may serve several schools. By the Book searches public handbooks for selected, law-related passages and puts the passage beside its source page and the relevant law so a reader can inspect both.
+
+The snapshot covers California, Illinois, Minnesota, and Oklahoma. A clear result identifies handbook wording for a closer look. Coverage depends on which handbooks are available and readable and which laws the project checks.
+
+The California checks cover recess restrictions under Education Code § 49056 and willful-defiance suspension restrictions under §§ 48900(k) and 48901.1. Illinois checks recess under 105 ILCS 5/27-715(e). Minnesota and Oklahoma currently have published handbook results and reader-confirmation snapshots; neither has a separate accuracy benchmark.
+
+## Innovation and Originality (20%)
+
+A search step selects passages for a rule card. An AI reader proposes a preliminary conflict, no-conflict, or unclear label. TypeScript then checks whether the quote appears in the source text, whether the grade and school year fit the rule, whether nearby context changes its meaning, and whether the evidence is complete enough to publish. A passage can remain possible, be omitted, or be marked unclear. AI does not make a legal decision.
+
+Two AI readers, Claude and Codex, independently reviewed shuffled California and Illinois passages with the engine's labels hidden. Each reviewed passage can stand for a group of near-duplicates. Within this set, a finding stays clear when the engine marks it clear and both readers label the representative passage as a conflict. A separate Z3 checker compares logic results on a defined test set. [Two-reader review method](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/CENSUS.md)
+
+Cassie Creswell commented on examples from Illinois. Rebecca London and Hannah R. Thompson also gave feedback on example findings. Each gave permission to share the words below. [Quote record](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/SOURCES.md#people-quoted-permission-given-by-email)
+
+> “This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level.”
+>
+> — Cassie Creswell, executive director, Illinois Families for Public Schools (quoted with her permission, Nov 30, 2026)
+
+> “This is really great work.”
+>
+> — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz (quoted with her permission, Dec 1, 2026)
+
+> “What amazing work... this could be incredibly useful.”
+>
+> — Hannah R. Thompson, Director, Nutrition Policy Institute, University of California (quoted with her permission, Dec 1, 2026)
+
+On saved California recess sets, clear-match precision was 20/21 against the planner key, 18/20 against the blind Codex key, and 6/6 against one person's practice labels. These ratios count calls with a decisive reference label. The planner key includes 42 of 150 labels revised after the results. For Illinois recess, the two AI reference keys yielded 22/22 and 21/22. For California defiance, the eight clear calls with a decisive label from both AI keys matched both keys. That fell short of the ten shared calls required to pass its benchmark. These tests measure precision on selected sets. [California recess](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/bench.json) · [Illinois recess](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/states/il/bench.json) · [California defiance](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/bench-defiance-suspension.json)
+
+## Technical Implementation and Functionality (25%)
+
+The TypeScript application uses public school-directory information to find handbook links, save readable documents, extract page text, select passages, run the AI reader on selected text, and validate candidate evidence. Libraries, tools, and licenses are listed in [public credits](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/CREDITS.md); published findings link to the source handbook and law. The public site serves checked-in snapshots. It includes school, district, law, map, method, and family pages, English and Spanish navigation, and a handbook-link check form.
+
+A production read-only API exposes the four published state snapshots. It reads saved data, makes no AI call, and does not modify the published snapshots; requests can increment a Redis rate-limit counter. The codebase uses Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Base UI, Zod, MiniSearch, the Anthropic TypeScript SDK, unpdf/pdf.js, Mammoth, Z3, Vitest, Playwright, and axe. The reader uses Claude Haiku. Hosting and supporting services include Vercel, Upstash Redis, GitHub, and Internet Archive captures. Full sources, versions, and licenses are listed in [public credits](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/CREDITS.md) and [public sources](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/SOURCES.md).
+
+## Practical Application and Impact (20%)
+
+A family can open a finding, read the exact passage on its cited page, open the linked handbook, and compare it with the law text. The app shows optional next steps tied to a rule card, such as asking a school to review a quoted passage. The published evidence describes the wording in the handbook. Families can use the cited sources to ask about the school's current policy. **This is not legal advice.**
+
+## Presentation and Demonstration (20%)
+
+The judge page leads to the story walkthrough and the live handbook checker. Open the example to see the exact passage, cited page, original file, read date, and law. [Judge page](https://getbythebook.vercel.app/judges)
+
+The demo video (under 3 minutes) opens on one real handbook sentence and the law beside it, then walks through a school page, the live handbook check, the method and the accuracy test. Every clip was recorded from the live site. Video: _add the YouTube link here_.
+
+The gallery contains seven 1600×900 production screenshots taken on Dec 5 after the redesign and before the polish release. It shows the earlier home page, a finding beside its handbook page, saved check details, a sentence family, the self-check page, the idle handbook-check form, and California county coverage. [Production gallery](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/gallery/devpost/README.md)
+
+## Built during FRONTIER//26 (from Dec 4, 2026)
+
+The challenge began Dec 4. The work below is dated Dec 5 in Git history and the project release log. The public code snapshot contains the morning release. Later production changes and research drafts are identified by their release status.
+
+- Added the Illinois legislative-district snapshot and matching Minnesota and Oklahoma reader-confirmation summaries so readers can inspect those results by geography or state. Dec 5 commits: `571b26577` (sources), `9e96013cf`, `dbd72ef49`, and `8281e0bef` (data). The changes are in production and in the public source snapshot.
+- Updated the home-page example and several navigation/status details in `a93764104` (Dec 5, 12:44 AM PT); the merged `main` snapshot is `69156e161` (Git timestamp Dec 5, 1:42 AM PT; BOARD records the polish release at 2:25 AM). The update changes the example shown on the home page and links `/ca` to the California map.
+- Corrected event-facing counts and claims and refreshed the production gallery in `20ffe8b85` (Dec 5, 1:18 AM PT), merged to `next` as `5537588cf` (1:41 AM). BOARD records “writeup fixed on next.”
+- Published a clean public source-code copy as one commit, `5acd18b3` (Dec 5, 2:16 PM PT). The public repository lets judges inspect the code, data, and reproducibility checks.
+- Updated the story walkthrough and judge demo to use the same handbook example as the home page, with the source file and read date visible. Dec 5 commits: `0df275764`, `65c0ee7d0`, and `f5fccadf7`, merged as `5a54d00e6`. These changes are live and came after the public code snapshot.
+- Corrected how the site labels a school-specific handbook hosted on a district website. The home example now identifies it as the school's own handbook, and finding counts stayed the same. The fix went live Dec 5 at `cb90bf3f9`, with the home label restored in `3c7a3fd47`.
+- Built a draft California restraint and seclusion rule card and a passage set for human review. The card and research landed Dec 5 on the private integration branch in `474780bc4`, `790f0afea`, and `af548839a`. The card is off, so it contributes no published findings or counts.
+- Wrote a draft study comparing handbook findings with school-level California defiance suspension data. The study found too few schools with clear findings to establish a difference in rates. Dec 5 commit `bd400e333`, integrated as `c6cca8197`. The report and analysis are on the private integration branch.
+
+### Written Dec 5–17, 2026, on branches, not live yet
+
+These commits are in Git history but are not in production or the public code copy. Before submitting, check which ones were merged and move them into the list above. Leave anything that isn't live out of the description.
+
+- [ ] **Ask your handbook** (`/ask`): pick a school, ask a question, and get an answer only when an exact handbook sentence backs it. A fake quote is rejected. Branch `feat/ask-slim`: first written Dec 5 (`ecf593f1b`, `1cd56d502`, `96f182027`; rebased Dec 17), then slimmed and finished Dec 17 (`7c75b7c15` through `62005c01c`).
+- [ ] **Written vs. real**: under a school's clear defiance finding, the school page shows the state's own 2025–26 count of defiance-only suspensions at that school. The state counts were added Dec 6 (`ceed306c7`) and the school-page view Dec 17 (`165b72a86`, `c83b2140d`, `52abad3da`, `e1378945f`). Reached `next` on Dec 17; not on the live site yet.
+- [ ] Refresh the public code copy with `scripts/public-copy.sh` so it matches production, then change the `5acd18b3` links on this page to the new commit.
+
+## Before the challenge (started Nov 25, 2026)
+
+By the Book began as a California handbook checker built with Next.js, TypeScript, a document pipeline, and saved accuracy benchmarks. Before FRONTIER//26 began, the project added Illinois recess results, California willful-defiance and suspension checks, separate human- and AI-labeled benchmark sets, citations and archive links, and English/Spanish navigation. Before the challenge, it also published data for California, Illinois, Minnesota, and Oklahoma and added logic checks with Z3. The read-only API and MCP tools gained four-state support on Dec 1 (`7f1b72c37`), which reached the integration branch Dec 2 (`886faa3b5`). The major visual redesign reached production Dec 3 (`340ec9c9c`).
+
+## Tools, datasets, and sources
+
+State education directories supplied school records. Public school and district handbooks supplied the text. Illinois district boundaries came from Census TIGER/Line and school locations from NCES EDGE. I used Claude Code, Claude, and OpenAI Codex to build and review the project. Claude Haiku labels shortlisted passages. Claude and Codex supplied separate AI review labels, and both readers for the Dec 5 restraint and seclusion draft were Claude models. The full library, data, and AI disclosures are in the project credits. [Credits](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/CREDITS.md) · [Source catalog](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/SOURCES.md)

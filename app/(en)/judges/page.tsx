@@ -8,6 +8,7 @@ import { DEFIANCE_LAW, FEATURED_DEFIANCE_CDS, pickLawProof, pickProof } from "@/
 import { labelledBenchRows } from "@/components/accuracy-test";
 import type { BenchFile } from "@/lib/ui/bench";
 import { caRepealTotal } from "@/lib/ui/deadlaw";
+import { pickExamples } from "@/lib/ui/check-view";
 import { loadAllResults, loadBench, loadDeadlaw, loadIndex, loadSavedTimeline, loadSchool, loadSourcesDoc } from "@/lib/ui/data";
 import { personEntry } from "@/lib/ui/source-refs";
 import { formatDate, formatNumber as n, href, t, tCount } from "@/lib/ui/i18n";
@@ -112,6 +113,8 @@ export default function JudgesPage() {
   const proof = pickProof(results);
   const proofSchool = proof ? loadSchool(proof.finding.cds) : null;
   const saved = proof ? loadSavedTimeline([proof.finding]) : null;
+  // Demo 3 names the same handbook that /check?example=clear submits (the home page's example).
+  const checkClear = pickExamples(results, loadSchool).find((e) => e.kind === "clear") ?? null;
   const second = pickLawProof(results, DEFIANCE_LAW, FEATURED_DEFIANCE_CDS);
   const secondSchool = second ? loadSchool(second.finding.cds) : null;
   const repealed = caRepealTotal(loadDeadlaw());
@@ -229,11 +232,11 @@ export default function JudgesPage() {
               to={href(`/school/${secondSchool.cds}`)}
             />
           )}
-          {proofSchool && (
+          {checkClear && (
             <DemoCard
               step={3}
               title={t("judges.demo3Title")}
-              body={t("judges.demo3Body", { school: proofSchool.name })}
+              body={t("judges.demo3Body", { school: checkClear.schoolName })}
               to={href("/check?example=clear")}
             />
           )}

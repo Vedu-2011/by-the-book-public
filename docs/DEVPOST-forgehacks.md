@@ -1,0 +1,115 @@
+# By the Book — ForgeHacks December 2026
+
+<!-- Planner notes (do not paste). Live Overview + Rules read Dec 17, 2026 (https://forgehacks-december-2026.devpost.com/
+and /rules). Submissions open Sun Dec 20, 12:00 PM ET (9:00 AM PT) and close Sun Dec 27, 12:00 PM ET (9:00 AM PT).
+Teams of 1–4 students, ages 13+, under-18s need a parent's OK. One submission per team (only the newest one is judged).
+Required, or the entry is not judged: title + short description, ONE track, a public demo video of 3 minutes or less
+(YouTube/Vimeo), a public GitHub repo with a clear README, and a written description covering: problem + target users,
+technical approach + how AI is used, real-world impact, and — because this project existed before — WHAT WAS ADDED DURING
+THE HACKATHON. The rules say: "Projects must be substantially created during the hackathon period. Pre-existing projects
+are not eligible unless the submission clearly states what was added during the event." That makes the "What I added"
+section below the most important part of this entry; fill it from git log on Dec 27 and keep it honest. Rubric: five
+criteria, weighted equally — Real-World Impact & Relevance, Technical Implementation & AI Use ("not just a wrapper"),
+Innovation & Creativity, Execution & Completeness ("how much was actually shipped during the hackathon"), Presentation &
+Communication. Track: AI for Social Good ("support communities", "resources for underserved groups"). AI + Education is the
+other fit. Pick one. Numbers: the four live state indexes in public-data/live/ (also /api/v1/stats, checked Dec 17). -->
+
+**Track:** AI for Social Good
+
+**Short description:** By the Book reads public school handbooks and finds rules that appear to conflict with state law. Every finding shows the exact sentence, the page, the school's own file and the law, so a family can check it in a minute.
+
+**Live site:** [getbythebook.vercel.app](https://getbythebook.vercel.app/) · **Public code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public) · **Video (under 3 minutes):** _add the YouTube link here_
+
+## What I added during ForgeHacks (Dec 20–27, 2026)
+
+By the Book existed before ForgeHacks. I started it on Nov 25, 2026. This section lists only work dated Dec 20 or later in the project's Git history. Everything else on this page was built before the event.
+
+<!-- Fill on Sun Dec 27 before 9:00 AM PT. Count only work WRITTEN on or after Dec 20, 9:00 AM PT — check the AUTHOR date,
+     not the commit date (a rebase after Dec 20 gives old work a new commit date). Run:
+       git log origin/main --no-merges --since=2026-12-19 --format='%h author %ad commit %cd %s' --date=format:'%b %d %H:%M'
+     (and the same for origin/next), then keep only lines whose AUTHOR date is Dec 20 or later and that are LIVE on
+     getbythebook.vercel.app. Work written before Dec 20 (for example the /ask page, first written Dec 5, and the
+     written-vs-real suspension counts, first written Dec 6–17) does NOT count, even if it goes live during the event:
+     list it under "Before Dec 20" instead. If little was added, say so plainly. The rules make this section decide
+     whether the entry is judged at all. -->
+
+- [ ] Dec __ — _what changed, in one plain sentence_ — commit `_______` (author date Dec __)
+- [ ] Dec __ — _what changed_ — commit `_______` (author date Dec __)
+- [ ] Dec __ — _what changed_ — commit `_______` (author date Dec __)
+
+Before Dec 20 the project already had: the handbook pipeline, the California, Illinois, Minnesota and Oklahoma results, the accuracy tests, the logic checker, the map, the Spanish pages and the read-only API. _(If the Ask your handbook page or the written-vs-real suspension counts are live by Dec 27, add them here: both were first written before Dec 20.)_
+
+## The problem, and who it's for
+
+Many state laws protect students in ways families never hear about. California, for example, says staff can't take away an elementary student's recess unless the student is a safety risk. But the rule a family actually reads is the school handbook, and some handbooks still say the opposite.
+
+Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
+
+California Education Code § 49056 says: “A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers.”
+
+That handbook text appears to conflict with the law. It was sitting in a public PDF.
+
+**Who it's for:** parents and students who want to know if a school rule matches the law, and the advocates and researchers who help them. A family doesn't need a lawyer to read a sentence next to a law. They need someone to find the sentence first.
+
+## How it uses AI (and why it isn't just a wrapper)
+
+**AI reads, code decides.** The hard part isn't finding the word “recess.” It's telling “staff may take away recess” apart from “staff may not take away recess,” “recess may be shortened for safety,” or a rule that only covers middle school.
+
+1. **Find the files.** A TypeScript crawler starts from each state's official school directory, finds handbook links on school and district sites, and saves the files. unpdf/pdf.js and Mammoth pull out text page by page.
+2. **Pick passages.** Each law is a “rule card”: the law text, the words to search for, the grades and years it covers, and its exceptions. Search narrows a 60-page handbook down to a few passages.
+3. **AI reads.** Claude Haiku reads only those passages and fills in a strict form: what the sentence allows, who it applies to, any exception. It does not decide anything.
+4. **Code decides.** Plain TypeScript checks that the quote really is on the cited page, that the grades and school year fit the law, and that nearby text doesn't change the meaning. If anything is missing, the result stays “possible” or is left out.
+5. **A second checker.** Each law is also written as logic. Code tries every way the facts the handbook leaves open could be filled: a conflict in every case is clear, in some is possible, in none is no finding. The Z3 solver answers the same question a different way, and the site shows both next to the published decision.
+6. **Two blind readers.** In California and Illinois, two separate AI readers (Claude and Codex) labeled 550 shuffled passages without seeing the engine's answer. A finding only shows as clear when the engine says clear and both readers call it a conflict. 99 earlier clear findings dropped to “possible” because of this rule.
+
+**I test it like a model, not like a demo.** Each law is scored on saved passages against answer keys before it goes live.
+
+- California recess: 20 of 21 clear calls right on one AI answer key and 18 of 20 on a second, blind one.
+- Illinois recess: 22 of 22 and 21 of 22 on two AI answer keys.
+- California defiance: the 8 clear calls that both keys decided all matched, but that is under my 10-call minimum, so I say it has not passed yet.
+
+These measure precision on chosen sets, not every miss. Both answer keys were made with AI, and one includes labels revised after results; the method page says so.
+
+**I compared it with the simple way.** On 20 whole handbooks, plain AI without the law found 0 of 10 known sentences in round 1. When I gave plain AI the exact law text in round 2, it found the known sentence in 10 of 10 handbooks too, but only 34 of 36 of its quotes were on the page it named, and it flagged 6 of 10 clean handbooks. By the Book's saved quotes were on the cited page in 12 of 12 cases. It's a small test, and I say so.
+
+## Real-world impact
+
+So far it has read 2,085 handbooks across four states. 120 current handbooks print a rule that appears to conflict with state law:
+
+- California: 1,294 handbooks read, 76 handbooks with a clear finding
+- Illinois: 388 handbooks read, 30 handbooks with a clear finding
+- Minnesota: 296 handbooks read, 9 handbooks with a clear finding
+- Oklahoma: 107 handbooks read, 5 handbooks with a clear finding
+
+None are marked fixed yet. It also found 14 of 1,308 scanned California handbooks, used by 34 schools, that still cite § 44807.5, a recess law the state repealed; 8 of those (used by 30 schools) still state the former rule.
+
+People who study this looked at example findings. These are their exact words, quoted with their permission:
+
+> “This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level.”
+>
+> — Cassie Creswell, executive director, Illinois Families for Public Schools (Nov 30, 2026)
+
+> “What amazing work... this could be incredibly useful.”
+>
+> — Hannah R. Thompson, Director, Nutrition Policy Institute, University of California (Dec 1, 2026)
+
+> “This is really great work.”
+>
+> — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz (Dec 1, 2026)
+
+Derek Black, a law professor at the University of South Carolina who wrote *Ending Zero Tolerance*, wrote that he was “flattered and very impressed” after reading three examples (email, Dec 2, 2026).
+
+It never says a school “broke the law.” It says the text “appears to conflict,” shows its evidence, and says when it can't tell. This is not legal advice, and a handbook sentence is not proof of what any school actually does.
+
+## Try it in one minute
+
+1. Open the [home page](https://getbythebook.vercel.app/). The example is Charles F. Brown Elementary.
+2. Click “Open the school's PDF at page 19” and read the sentence in the school's own file.
+3. Read the law text right below it, or follow the link to § 49056.
+4. Type your own school or city in the search box, or paste any handbook link into the live check.
+
+The site works in Spanish at `/es`. A Nov 28 crawl of 1,248 pages (624 on the live site and the same 624 on a local build), at phone and desktop sizes, found no broken links and no serious or critical accessibility issues. Two Spanish pages still have some English text left on them.
+
+## Built with
+
+TypeScript · Next.js · React · Tailwind CSS · shadcn/ui · Base UI · Zod · MiniSearch · Anthropic Claude Haiku · unpdf / pdf.js · Mammoth · Z3 · Vitest · Playwright · axe · Vercel · Upstash Redis · GitHub · Internet Archive · Census TIGER/Line · NCES EDGE. I used Claude Code, Claude and OpenAI Codex to help build and review the code. Versions, licenses and every source link: `docs/CREDITS.md` and `docs/SOURCES.md` in the repo.

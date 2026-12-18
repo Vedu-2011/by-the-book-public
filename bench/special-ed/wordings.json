@@ -1,0 +1,18 @@
+{
+  "card": "restraint-seclusion",
+  "shortlistedPassages": 126,
+  "wordings": {
+    "proneTreatedAsAllowed": {
+      "passages": 4,
+      "handbooks": 2
+    },
+    "violentPersonSelfOthersProperty": {
+      "passages": 16,
+      "handbooks": 16
+    },
+    "necessaryToProtectOthers": {
+      "passages": 2,
+      "handbooks": 2
+    }
+  }
+}

@@ -1,84 +1,104 @@
-# By the Book — Arbiter Hacks V1
+# By the Book — Arbiter Hacks V1 (General Track)
 
-**What it does:** compares selected public school handbook sentences with the state law and shows the evidence.
-**For whom:** families, students, educators and judges who want to check a handbook statement themselves.
-**The number:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Neither state index has a separate accuracy benchmark. None are marked fixed.
-**Live link:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
-**Check one finding yourself:** open [Capri Elementary](https://getbythebook.vercel.app/school/43693936046536), inspect the page 31 quote and handbook link, then open California Education Code § 49056 beside it.
+<!-- Planner notes (do not paste). Live Overview + Rules read Dec 17, 2026 with a browser: deadline Dec 20, 2026 @ 9:00pm PST;
+one submission per team, one track; General Track rubric: technical execution 35, innovation and originality 25,
+completeness and polish 25, presentation and demo clarity 15. Required: public code repository, a 2–3 minute demo video on
+YouTube or Vimeo, and a written description of what it does, how it was built and what comes next. Missing the repo or the
+video makes an entry ineligible. Field-by-field paste guide: DEVPOST-PASTE-arbiter.md. Numbers: the four live state indexes
+in public-data/live/ (also served at https://getbythebook.vercel.app/api/v1/stats, checked Dec 17). -->
 
-## What an advocate said
+**Live site:** [getbythebook.vercel.app](https://getbythebook.vercel.app/) · **Public code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public) · **60-second judge path:** [getbythebook.vercel.app/judges](https://getbythebook.vercel.app/judges)
 
-Cassie Creswell looked at some Illinois findings and shared this comment:
+## What it does
+
+Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
+
+California Education Code § 49056 says: “A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers.”
+
+That handbook text appears to conflict with the law. Nobody had to sue anyone to find it. It was sitting in a public PDF.
+
+By the Book reads public school handbooks and finds sentences like that one. Every finding shows the exact quote, the page, a link to the school's own file, the date I read it, and the law text with its link. A parent can check it in a minute without a lawyer.
+
+So far it has read 2,085 handbooks across four states. 120 current handbooks print a rule that appears to conflict with state law:
+
+- California: 1,294 handbooks read, 76 handbooks with a clear finding
+- Illinois: 388 handbooks read, 30 handbooks with a clear finding
+- Minnesota: 296 handbooks read, 9 handbooks with a clear finding
+- Oklahoma: 107 handbooks read, 5 handbooks with a clear finding
+
+None are marked fixed yet. The laws it checks today: California recess (§ 49056), California willful-defiance suspensions (§§ 48900(k) and 48901.1), Illinois play time (105 ILCS 5/27-715(e)), Minnesota recess detention (§ 121A.611) and Oklahoma recess (70 O.S. § 11-103.9(D)). By rule, that is 59 California recess handbooks, 19 California defiance handbooks and 30 Illinois recess handbooks; two handbook families appear under both California laws, so the California total is 76.
+
+It also finds a quieter problem: 14 of 1,308 scanned California handbooks, used by 34 schools, still cite § 44807.5, a recess law the state repealed, and 8 of those (used by 30 schools) still state the former rule.
+
+It never says a school “broke the law.” It says the text “appears to conflict,” shows its evidence, and says when it can't tell. This is not legal advice, and a handbook sentence is not proof of what any school actually does.
+
+## How I built it
+
+**AI reads, code decides.** The hard part is not finding the word “recess.” It's telling “staff may take away recess” apart from “staff may not take away recess,” “recess may be shortened for safety,” or a rule that only covers middle school.
+
+1. **Find the files.** A TypeScript crawler starts from each state's official school directory, finds handbook links on school and district sites, and saves the files. unpdf/pdf.js and Mammoth pull out text page by page.
+2. **Pick passages.** Each law is a “rule card”: the law text, the words to search for, the grades and years it covers, and its exceptions. Search narrows a 60-page handbook down to a few passages.
+3. **AI reads.** Claude Haiku reads only those passages and fills in a strict form: what the sentence allows, who it applies to, any exception. It does not decide anything.
+4. **Code decides.** Plain TypeScript checks that the quote really is on the cited page, that the grades and school year fit the law, and that nearby text doesn't change the meaning. If anything is missing, the result stays “possible” or is left out.
+5. **A second checker.** Each law is also written as logic. Code tries every way the facts the handbook leaves open could be filled: a conflict in every case is clear, in some is possible, in none is no finding. The Z3 solver answers the same question a different way, and the logic panel shows both next to the published decision. Agreement doesn't prove either one is right, so I show the work.
+6. **Two blind readers.** In California and Illinois, two separate AI readers (Claude and Codex) labeled 550 shuffled passages without seeing the engine's answer. A finding only shows as clear when the engine says clear and both readers call it a conflict. 99 earlier clear findings dropped to “possible” because of this rule.
+
+**I test it like a model, not like a demo.** Each law is scored on saved passages against answer keys before it goes live.
+
+- California recess: 20 of 21 clear calls right on one AI answer key and 18 of 20 on a second, blind one.
+- Illinois recess: 22 of 22 and 21 of 22 on two AI answer keys.
+- California defiance: the 8 clear calls that both keys decided all matched, but that is under my 10-call minimum, so I say it has not passed yet.
+
+These measure precision on chosen sets, not every miss. Both answer keys were made with AI, and one includes labels revised after results; the method page says so.
+
+**I compared it with the simple way.** On 20 whole handbooks, plain AI without the law found 0 of 10 known sentences in round 1. When I gave plain AI the exact law text in round 2, it found the known sentence in 10 of 10 handbooks too, but only 34 of 36 of its quotes were on the page it named, and it flagged 6 of 10 clean handbooks. By the Book's saved quotes were on the cited page in 12 of 12 cases. It's a small test, and I say so.
+
+**The stack.** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Base UI, Zod and MiniSearch; Claude Haiku through the Anthropic SDK; unpdf/pdf.js and Mammoth; Z3; Vitest, Playwright and axe for tests; Vercel, GitHub and Upstash Redis. Data comes from state school directories, public handbooks, Census TIGER/Line, NCES EDGE and Internet Archive captures. I used Claude Code, Claude and OpenAI Codex to build and review the code. The public repo runs `npm run reproduce` to re-check the saved results with no API key.
+
+## What you can do on the site
+
+- **Find a school.** Type a school, district or city. Each school page shows its handbooks, every finding, the page picture, and the law.
+- **Check a handbook yourself.** Paste any handbook link and the site checks it live, with a sample “match” and a sample “clean” file to try.
+- **See older copies.** Where the Internet Archive saved a handbook, a timeline shows which dated copies still contain the sentence. It doesn't say why wording changed.
+- **Map and data.** A California county map, Illinois results by legislative district, and a free read-only JSON API (start at `/api/v1/stats`).
+- **Spanish.** The site works in Spanish at `/es`, with the same evidence. Two pages still have some English text left on them.
+
+## Completeness and polish
+
+A Nov 28 crawl of 1,248 pages (624 on the live site and the same 624 on a local build of the next release), each at 375px and 1440px, found no broken links, no serious or critical axe issues, and no sideways scroll on phones. It did find two Spanish pages with some English text left on them. Local mobile Lighthouse performance scored 100 on the home and check pages. Details: `docs/SITE-QA.md` and `docs/AUDIT-1.md` in the repo.
+
+## What people who study this said
+
+I sent example findings to researchers and advocates whose work the app builds on. These are their exact words, quoted with their permission.
 
 > "This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level."
 
 Cassie Creswell, executive director, Illinois Families for Public Schools (quoted with her permission, Nov 30, 2026).
 
-Rebecca London looked at example findings and shared:
+> “What amazing work... this could be incredibly useful.”
+>
+> — Hannah R. Thompson, Director, Nutrition Policy Institute, University of California (Dec 1, 2026)
 
-> "This is really great work."
+> “This is really great work.”
+>
+> — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz (Dec 1, 2026)
 
-Rebecca London, Professor and Chair of Sociology, UC Santa Cruz (quoted with her permission, Dec 1, 2026).
+Derek Black, a law professor at the University of South Carolina who wrote *Ending Zero Tolerance*, wrote that he was “flattered and very impressed” after reading three examples (email, Dec 2, 2026).
 
-Hannah R. Thompson looked at example findings and shared:
+## What's next
 
-> "What amazing work... this could be incredibly useful."
+- **Written vs. real.** Put each school's published suspension numbers next to its handbook rule, so a reader can see what the school reports, not only what it prints. My first draft study found too few schools with clear findings to show a difference in rates, so I'll present it as context, not proof.
+- **Ask your handbook.** A family types a plain question (“Can they take away recess?”) and gets back the exact sentence, with code checking that the quote is really in the file.
+- **Did schools fix it?** Re-read each handbook every school year and compare the old and new copies, so “0 marked fixed” becomes a real measure.
+- **More laws, carefully.** Draft rule cards for Connecticut, New Jersey, Tennessee and West Virginia recess and California fee, Social Security number and immigration-question rules are written but off. Each one goes live only after it passes the same accuracy test.
 
-Hannah R. Thompson, Director, Nutrition Policy Institute, University of California (quoted with her permission, Dec 1, 2026).
+## Try it in one minute
 
-## Technical Execution
+1. Open the [home page](https://getbythebook.vercel.app/). The example is Charles F. Brown Elementary.
+2. Click “Open the school's PDF at page 19” and read the sentence in the school's own file.
+3. Read the law text right below it, or follow the link to § 49056.
+4. Type your own school or city in the search box, or paste any handbook link into the live check.
 
-I built a TypeScript pipeline to find public handbooks, extract text and search for rule-related passages. Claude Haiku reads selected passages into structured fields; TypeScript checks the quote, grade and year scope, context and contact details before publishing. Incomplete evidence can remain possible or be omitted. The site says it is not legal advice.
+## Built with
 
-California checks recess restrictions under Education Code § 49056 and willful-defiance suspension restrictions under §§ 48900(k) and 48901.1. Illinois checks recess under 105 ILCS 5/27-715(e). Each finding links the quote, handbook and law. The product says “appears to conflict”; it does not determine what staff did.
-
-State counts, snapshot dates and per-rule benchmark limits are summarized under Results and limits.
-
-On saved California recess sets, clear precision was 20/21 on the planner key (95.2%; Wilson 77.3–99.2%), 18/20 on the blind Codex key (90%; 69.9–97.2%), and 6/6 on the human-labeled practice set (100%; 61.0–100%), over 80, 75 and 28 decided passages. One person labeled the practice set; 6 of 41 labels were excluded before scoring, leaving 35 scored passages (28 decided, 7 unclear). The planner key includes 42 revised labels and is not fully blind. Illinois recess scored 22/22 and 21/22 on two AI answer keys (Wilson intervals 85.1–100% and 78.2–99.2%). These finite precision checks do not measure every miss. CA defiance is not benchmark-passed: only 8 clear calls were decided by both keys, below the 10-call minimum. See `public-data/live/bench.json`, `bench-defiance-suspension.json`, `states/il/bench.json`, and `docs/COUNTS.md`.
-
-Two blind AI readers labeled 550 CA/IL census rows: 159 distinct clear passages covering 481 school finding rows, plus 391 other passages. Of the 481 finding rows, 382 are census-confirmed (CA 293, IL 89); 99 prior clear rows became possible. Separately, 106 census-confirmed CA/IL handbooks (CA 76, IL 30). The census readers were AI systems, not people; the census informs labels but does not replace legal review.
-
-## Innovation & Originality
-
-The design shows the cited sentence, source page and law together. Where available, an Internet Archive timeline shows dated captures, but not why wording changed.
-
-AI proposes a preliminary conflict, no-conflict, or unclear label for a selected passage. Code checks whether the quote is on the cited page and whether the rule applies to the grades and handbook year. Missing context leaves a result uncertain or omitted. The system does not contact schools or advise families on legal action.
-
-A logic panel compares TypeScript decisions with an independent Z3 checker. Agreement on the defined set does not prove either checker is right.
-
-## Completeness & Polish
-
-The site has English and Spanish navigation, school and law pages, search, a map, source links, an archive timeline, a method page and a handbook-link check. Family pages group similar wording without implying identical school actions.
-
-The check page lets a person submit a handbook link for a live check. The gallery shows the production page idle; it does not imply that a check was run for the screenshot. The link check does not certify a policy; the map shows coverage, not every school or handbook.
-
-The Nov 28 QA crawl checked 1,248 pages at 375px and 1440px: no broken links, serious/critical axe issues or mobile overflow; two Spanish pages still contained English. Local Lighthouse scored 100 in four categories on home, school and check. Details: `docs/SITE-QA.md` and `docs/AUDIT-1.md`.
-
-## Presentation & Demo Clarity
-
-Open the [live home page](https://getbythebook.vercel.app/), then Capri Elementary. Follow its page 31 quote to the district handbook and compare it with § 49056. A text match does not prove how the school applied the wording.
-
-Seven production screenshots in `docs/gallery/devpost/` show the home page, a real Capri finding and page image, its saved check details, a law-related sentence family, the self-check page, the idle check form, and California county coverage. Captions identify the page and the evidence shown.
-
-## Results and limits
-
-Across four states, the snapshot reports 2,085 handbooks read and 120 current handbooks with a clear finding that appears to conflict with a law. Of these, 106 census-confirmed handbooks are in California and Illinois; 89 California and Illinois recess handbooks are under passed accuracy benchmarks. Minnesota has 9 current handbooks with a clear finding and Oklahoma has 5; neither state index has a separate accuracy benchmark. None are marked fixed. District handbooks can serve multiple schools, so counts differ. “Clear” means project checks passed, not a legal ruling. Online availability limits coverage. See the four indexes and `docs/COUNTS.md`.
-
-### One example
-
-Capri Elementary links to the Campbell Union 2026–27 Parent/Guardian Handbook. The page 31 quote reads: “A teacher may restrict, for disciplinary purposes, the time a student is allowed for recess providing the student’s physical needs are met.” Open the district PDF and read the full page, then compare § 49056. The result says this wording appears to conflict under the app’s checks; it does not establish what happened in practice.
-
-### Baseline comparison
-
-On a saved 20-handbook comparison, plain AI given the exact law text recovered all 10 sentences By the Book had already identified in the positive handbooks; this is not an independent recall test. Quotes were on-page in 12/12 By the Book and 34/36 plain-AI cases; plain AI flagged 6/10 clean handbooks. Plain AI without law text found 0/10 known sentences in round one. This sample is not a general accuracy guarantee. Details: `docs/BASELINE.md`.
-
-### Built With
-
-- TypeScript, Next.js, React, Tailwind CSS, shadcn/ui, Base UI, Zod and MiniSearch
-- Claude Haiku via Anthropic SDK; unpdf/pdf.js and Mammoth for document text; Z3 for logic checks
-- Vitest, Playwright and axe; state school directories, public handbooks, Census boundaries and Internet Archive captures
-- Vercel, GitHub and Upstash Redis
-
-Versions, licenses and source links are in `docs/CREDITS.md` and `docs/SOURCES.md`.
-
-This write-up is for Arbiter Hacks V1, General Track. By the Book is also entered in GenHacks and Teens in AI Global Challenge 2027; each event has its own project description.
+TypeScript · Next.js · React · Tailwind CSS · shadcn/ui · Base UI · Zod · MiniSearch · Anthropic Claude Haiku · unpdf / pdf.js · Mammoth · Z3 · Vitest · Playwright · axe · Vercel · Upstash Redis · GitHub · Internet Archive · Census TIGER/Line · NCES EDGE. Versions, licenses and every source link: `docs/CREDITS.md` and `docs/SOURCES.md` in the repo.

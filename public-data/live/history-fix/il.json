@@ -1,0 +1,1693 @@
+{
+  "state": "IL",
+  "generatedAt": "2026-11-29T08:48:12.089Z",
+  "counts": {
+    "rows": {
+      "still-there": 1,
+      "removed": 0,
+      "added-after-law": 0,
+      "cant-tell": 39
+    },
+    "findings": {
+      "still-there": 4,
+      "removed": 0,
+      "added-after-law": 0,
+      "cant-tell": 85
+    },
+    "cantTellFindingsBy": {
+      "no-saved-copy": 48,
+      "none-readable": 35,
+      "never-in-a-readable-copy": 0,
+      "other-file": 2
+    },
+    "repealedRuleRows": {
+      "still-there": 0,
+      "removed": 0,
+      "added-after-law": 0,
+      "cant-tell": 0
+    }
+  },
+  "byFinding": {
+    "010010020262002:e0cf4487d65646a0:il-recess:p11": {
+      "rowId": "il:e0cf4487d65646a0:il-recess:p11:f146718005",
+      "outcome": "cant-tell"
+    },
+    "010010020262002:e0cf4487d65646a0:il-recess:p16": {
+      "rowId": "il:e0cf4487d65646a0:il-recess:p16:ba6de4e57b",
+      "outcome": "cant-tell"
+    },
+    "010010020262002:e0cf4487d65646a0:il-recess:p28": {
+      "rowId": "il:e0cf4487d65646a0:il-recess:p28:ef649d1632",
+      "outcome": "cant-tell"
+    },
+    "010010020262002:fef4571e5a816292:il-recess:p11": {
+      "rowId": "il:fef4571e5a816292:il-recess:p11:f146718005",
+      "outcome": "cant-tell"
+    },
+    "010010020262002:fef4571e5a816292:il-recess:p16": {
+      "rowId": "il:fef4571e5a816292:il-recess:p16:ba6de4e57b",
+      "outcome": "cant-tell"
+    },
+    "010010020262002:fef4571e5a816292:il-recess:p28": {
+      "rowId": "il:fef4571e5a816292:il-recess:p28:ef649d1632",
+      "outcome": "cant-tell"
+    },
+    "010090150260007:1ced40ebbe8aa1fb:il-recess:p55": {
+      "rowId": "il:1ced40ebbe8aa1fb:il-recess:p55:536c14cd8b",
+      "outcome": "cant-tell"
+    },
+    "010090150262003:1ced40ebbe8aa1fb:il-recess:p55": {
+      "rowId": "il:1ced40ebbe8aa1fb:il-recess:p55:536c14cd8b",
+      "outcome": "cant-tell"
+    },
+    "030680030262003:5cde458c31393f6f:il-recess:p16": {
+      "rowId": "il:5cde458c31393f6f:il-recess:p16:17fa6eebb4",
+      "outcome": "cant-tell"
+    },
+    "050160310022002:67b048af9c1a1f81:il-recess:p84": {
+      "rowId": "il:67b048af9c1a1f81:il-recess:p84:d3bfb377cb",
+      "outcome": "cant-tell"
+    },
+    "050160350021001:02f948fb5195fc21:il-recess:p15": {
+      "rowId": "il:02f948fb5195fc21:il-recess:p15:62f92f3e28",
+      "outcome": "cant-tell"
+    },
+    "050160350022001:02f948fb5195fc21:il-recess:p15": {
+      "rowId": "il:02f948fb5195fc21:il-recess:p15:62f92f3e28",
+      "outcome": "cant-tell"
+    },
+    "050160350022002:02f948fb5195fc21:il-recess:p15": {
+      "rowId": "il:02f948fb5195fc21:il-recess:p15:62f92f3e28",
+      "outcome": "cant-tell"
+    },
+    "050160735022002:91bb89e625ef3523:il-recess:p18": {
+      "rowId": "il:91bb89e625ef3523:il-recess:p18:7869f86a60",
+      "outcome": "cant-tell"
+    },
+    "050160735022002:d4b97cab5e227dbc:il-recess:p15": {
+      "rowId": "il:d4b97cab5e227dbc:il-recess:p15:7869f86a60",
+      "outcome": "still-there"
+    },
+    "050160735022002:d4b97cab5e227dbc:il-recess:p55": {
+      "rowId": "il:d4b97cab5e227dbc:il-recess:p15:7869f86a60",
+      "outcome": "still-there"
+    },
+    "050160735022003:91bb89e625ef3523:il-recess:p18": {
+      "rowId": "il:91bb89e625ef3523:il-recess:p18:7869f86a60",
+      "outcome": "cant-tell"
+    },
+    "050160735022003:d4b97cab5e227dbc:il-recess:p15": {
+      "rowId": "il:d4b97cab5e227dbc:il-recess:p15:7869f86a60",
+      "outcome": "still-there"
+    },
+    "050160735022003:d4b97cab5e227dbc:il-recess:p55": {
+      "rowId": "il:d4b97cab5e227dbc:il-recess:p15:7869f86a60",
+      "outcome": "still-there"
+    },
+    "060160900022005:9b47accb12b4f04d:il-recess:p58": {
+      "rowId": "il:9b47accb12b4f04d:il-recess:p58:c7e50642ce",
+      "outcome": "cant-tell"
+    },
+    "060160900022005:ef764b4ae3de8259:il-recess:p59": {
+      "rowId": "il:ef764b4ae3de8259:il-recess:p59:c7e50642ce",
+      "outcome": "cant-tell"
+    },
+    "070161350022001:7177e49bccb7c392:il-recess:p29": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022001:7177e49bccb7c392:il-recess:p30": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022001:7177e49bccb7c392:il-recess:p31": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022001:7177e49bccb7c392:il-recess:p32": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022001:7177e49bccb7c392:il-recess:p33": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022002:7177e49bccb7c392:il-recess:p29": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022002:7177e49bccb7c392:il-recess:p30": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022002:7177e49bccb7c392:il-recess:p31": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022002:7177e49bccb7c392:il-recess:p32": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022002:7177e49bccb7c392:il-recess:p33": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022007:7177e49bccb7c392:il-recess:p29": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022007:7177e49bccb7c392:il-recess:p30": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022007:7177e49bccb7c392:il-recess:p31": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022007:7177e49bccb7c392:il-recess:p32": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022007:7177e49bccb7c392:il-recess:p33": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022008:7177e49bccb7c392:il-recess:p29": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022008:7177e49bccb7c392:il-recess:p30": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022008:7177e49bccb7c392:il-recess:p31": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022008:7177e49bccb7c392:il-recess:p32": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022008:7177e49bccb7c392:il-recess:p33": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022010:7177e49bccb7c392:il-recess:p29": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022010:7177e49bccb7c392:il-recess:p30": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022010:7177e49bccb7c392:il-recess:p31": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022010:7177e49bccb7c392:il-recess:p32": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022010:7177e49bccb7c392:il-recess:p33": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022012:7177e49bccb7c392:il-recess:p29": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022012:7177e49bccb7c392:il-recess:p30": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022012:7177e49bccb7c392:il-recess:p31": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022012:7177e49bccb7c392:il-recess:p32": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022012:7177e49bccb7c392:il-recess:p33": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022013:7177e49bccb7c392:il-recess:p29": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022013:7177e49bccb7c392:il-recess:p30": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022013:7177e49bccb7c392:il-recess:p31": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "070161350022013:7177e49bccb7c392:il-recess:p32": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "outcome": "cant-tell"
+    },
+    "070161350022013:7177e49bccb7c392:il-recess:p33": {
+      "rowId": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "outcome": "cant-tell"
+    },
+    "080083990262001:48152606cbd8af59:il-recess:p15": {
+      "rowId": "il:48152606cbd8af59:il-recess:p15:14b47967ff",
+      "outcome": "cant-tell"
+    },
+    "130140570022001:4ebf76cf35608845:il-recess:p28": {
+      "rowId": "il:4ebf76cf35608845:il-recess:p28:1e368eee53",
+      "outcome": "cant-tell"
+    },
+    "170534290042002:4249086da993febd:il-recess:p62": {
+      "rowId": "il:4249086da993febd:il-recess:p62:2444fb2046",
+      "outcome": "cant-tell"
+    },
+    "170534290042004:4249086da993febd:il-recess:p62": {
+      "rowId": "il:4249086da993febd:il-recess:p62:2444fb2046",
+      "outcome": "cant-tell"
+    },
+    "170534290042005:4249086da993febd:il-recess:p62": {
+      "rowId": "il:4249086da993febd:il-recess:p62:2444fb2046",
+      "outcome": "cant-tell"
+    },
+    "170540610042001:37cf19c2a7bacd68:il-recess:p36": {
+      "rowId": "il:37cf19c2a7bacd68:il-recess:p36:603151e2c4",
+      "outcome": "cant-tell"
+    },
+    "210281150042001:5ee09217ad5e8a14:il-recess:p26": {
+      "rowId": "il:5ee09217ad5e8a14:il-recess:p26:2c85bfc6a8",
+      "outcome": "cant-tell"
+    },
+    "210281150042001:5ee09217ad5e8a14:il-recess:p27": {
+      "rowId": "il:5ee09217ad5e8a14:il-recess:p27:6ba89a1368",
+      "outcome": "cant-tell"
+    },
+    "240470900042001:0245fd6453bffed2:il-recess:p17": {
+      "rowId": "il:0245fd6453bffed2:il-recess:p17:1c19770dd5",
+      "outcome": "cant-tell"
+    },
+    "260621850262004:487e4d5eb91b8305:il-recess:p8": {
+      "rowId": "il:487e4d5eb91b8305:il-recess:p8:5c7401d7f4",
+      "outcome": "cant-tell"
+    },
+    "260621850262004:487e4d5eb91b8305:il-recess:p9": {
+      "rowId": "il:487e4d5eb91b8305:il-recess:p9:aaf8521065",
+      "outcome": "cant-tell"
+    },
+    "260621850262008:487e4d5eb91b8305:il-recess:p8": {
+      "rowId": "il:487e4d5eb91b8305:il-recess:p8:5c7401d7f4",
+      "outcome": "cant-tell"
+    },
+    "260621850262008:487e4d5eb91b8305:il-recess:p9": {
+      "rowId": "il:487e4d5eb91b8305:il-recess:p9:aaf8521065",
+      "outcome": "cant-tell"
+    },
+    "300730050022001:bd31b92e9ec33bd2:il-recess:p36": {
+      "rowId": "il:bd31b92e9ec33bd2:il-recess:p36:148ad06deb",
+      "outcome": "cant-tell"
+    },
+    "350501500022001:09ab5d35b1fecf45:il-recess:p55": {
+      "rowId": "il:09ab5d35b1fecf45:il-recess:p55:cde19d4928",
+      "outcome": "cant-tell"
+    },
+    "390741000262003:52b92677c4df8950:il-recess:p40": {
+      "rowId": "il:52b92677c4df8950:il-recess:p40:a16ea8309f",
+      "outcome": "cant-tell"
+    },
+    "410570020262003:28d104866c70edd2:il-recess:p23": {
+      "rowId": "il:28d104866c70edd2:il-recess:p23:f6ab2ee766",
+      "outcome": "cant-tell"
+    },
+    "410570020262004:218e425a36c9c73b:il-recess:p23": {
+      "rowId": "il:218e425a36c9c73b:il-recess:p23:f6ab2ee766",
+      "outcome": "cant-tell"
+    },
+    "410570020262005:39a9c073b51bfd48:il-recess:p23": {
+      "rowId": "il:39a9c073b51bfd48:il-recess:p23:f6ab2ee766",
+      "outcome": "cant-tell"
+    },
+    "410570020262008:75bbea67c4cf74db:il-recess:p22": {
+      "rowId": "il:75bbea67c4cf74db:il-recess:p22:a2ddeeed02",
+      "outcome": "cant-tell"
+    },
+    "410570020262008:75bbea67c4cf74db:il-recess:p23": {
+      "rowId": "il:75bbea67c4cf74db:il-recess:p23:f6ab2ee766",
+      "outcome": "cant-tell"
+    },
+    "470980020262005:9c4faa6bfd473ded:il-recess:p5": {
+      "rowId": "il:9c4faa6bfd473ded:il-recess:p5:c87b4007f7",
+      "outcome": "cant-tell"
+    },
+    "480720660022001:651aaa328bdc497c:il-recess:p59": {
+      "rowId": "il:651aaa328bdc497c:il-recess:p59:897b306571",
+      "outcome": "cant-tell"
+    },
+    "500821600042001:e8f5334be0973d38:il-recess:p54": {
+      "rowId": "il:e8f5334be0973d38:il-recess:p54:a861d6b9cc",
+      "outcome": "cant-tell"
+    },
+    "500821600042001:e8f5334be0973d38:il-recess:p55": {
+      "rowId": "il:e8f5334be0973d38:il-recess:p55:70f5aedd12",
+      "outcome": "cant-tell"
+    },
+    "500821600042001:e8f5334be0973d38:il-recess:p56": {
+      "rowId": "il:e8f5334be0973d38:il-recess:p56:34f0496367",
+      "outcome": "cant-tell"
+    },
+    "500821600042002:e8f5334be0973d38:il-recess:p54": {
+      "rowId": "il:e8f5334be0973d38:il-recess:p54:a861d6b9cc",
+      "outcome": "cant-tell"
+    },
+    "500821600042002:e8f5334be0973d38:il-recess:p55": {
+      "rowId": "il:e8f5334be0973d38:il-recess:p55:70f5aedd12",
+      "outcome": "cant-tell"
+    },
+    "500821600042002:e8f5334be0973d38:il-recess:p56": {
+      "rowId": "il:e8f5334be0973d38:il-recess:p56:34f0496367",
+      "outcome": "cant-tell"
+    },
+    "531020020042001:5a785c6cd812f691:il-recess:p27": {
+      "rowId": "il:5a785c6cd812f691:il-recess:p27:e04c26b486",
+      "outcome": "cant-tell"
+    },
+    "560990920022003:8e186a232f1f714f:il-recess:p32": {
+      "rowId": "il:8e186a232f1f714f:il-recess:p32:39d4795c73",
+      "outcome": "cant-tell"
+    },
+    "560990920022004:8e186a232f1f714f:il-recess:p32": {
+      "rowId": "il:8e186a232f1f714f:il-recess:p32:39d4795c73",
+      "outcome": "cant-tell"
+    },
+    "560990920022005:8e186a232f1f714f:il-recess:p32": {
+      "rowId": "il:8e186a232f1f714f:il-recess:p32:39d4795c73",
+      "outcome": "cant-tell"
+    }
+  },
+  "rows": [
+    {
+      "id": "il:0245fd6453bffed2:il-recess:p17:1c19770dd5",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "0245fd6453bffed2",
+      "page": 17,
+      "quote": "a teacher may find it necessary to have a student stay in from recess, PE, or music to complete the assigned work if not turned in",
+      "sourceUrl": "https://lisbon.k12.il.us/wp-content/uploads/2025/09/student-parent-handbook-2025-2026.pdf",
+      "linkUsed": "https://lisbon.k12.il.us/wp-content/uploads/2025/09/student-parent-handbook-2025-2026.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "240470900042001:0245fd6453bffed2:il-recess:p17"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:02f948fb5195fc21:il-recess:p15:62f92f3e28",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "02f948fb5195fc21",
+      "page": 15,
+      "quote": "Incomplete, late or missed homework may require a student to work before or after school, or during recess.",
+      "sourceUrl": "https://docs.google.com/document/d/1MbGTvn6eIuaOcuF44CK2W_4Q_OuyK-fCq2b357C_-ZY/edit",
+      "linkUsed": "https://docs.google.com/document/d/1MbGTvn6eIuaOcuF44CK2W_4Q_OuyK-fCq2b357C_-ZY/edit",
+      "otherLink": false,
+      "findingIds": [
+        "050160350021001:02f948fb5195fc21:il-recess:p15",
+        "050160350022001:02f948fb5195fc21:il-recess:p15",
+        "050160350022002:02f948fb5195fc21:il-recess:p15"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:09ab5d35b1fecf45:il-recess:p55:cde19d4928",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "09ab5d35b1fecf45",
+      "page": 55,
+      "quote": "Phone call to parents - Recess/lunch detentions - Social Probation Type 3",
+      "sourceUrl": "https://resources.finalsite.net/images/v1786562242/mes150org/gzuceegitnwcibvdphbx/Student-Handbook.pdf",
+      "linkUsed": "https://resources.finalsite.net/images/v1786562242/mes150org/gzuceegitnwcibvdphbx/Student-Handbook.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "350501500022001:09ab5d35b1fecf45:il-recess:p55"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:1ced40ebbe8aa1fb:il-recess:p55:536c14cd8b",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "1ced40ebbe8aa1fb",
+      "page": 55,
+      "quote": "Teacher issued detention before/after school/during recess",
+      "sourceUrl": "https://www.beardstown.com/vimages/shared/vnews/stories/58bec9ffdaf48/26.27%20Beardstown%20District%20Handbook%20.pdf",
+      "linkUsed": "https://www.beardstown.com/vimages/shared/vnews/stories/58bec9ffdaf48/26.27%20Beardstown%20District%20Handbook%20.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "010090150260007:1ced40ebbe8aa1fb:il-recess:p55",
+        "010090150262003:1ced40ebbe8aa1fb:il-recess:p55"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:218e425a36c9c73b:il-recess:p23:f6ab2ee766",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "218e425a36c9c73b",
+      "page": 23,
+      "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+      "sourceUrl": "https://docs.google.com/document/d/1SCli5ZxzfeftsZDCtnALFs9KwUffyJG-4ttCU5iO2L0/edit",
+      "linkUsed": "https://docs.google.com/document/d/1SCli5ZxzfeftsZDCtnALFs9KwUffyJG-4ttCU5iO2L0/edit",
+      "otherLink": false,
+      "findingIds": [
+        "410570020262004:218e425a36c9c73b:il-recess:p23"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:28d104866c70edd2:il-recess:p23:f6ab2ee766",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "28d104866c70edd2",
+      "page": 23,
+      "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+      "sourceUrl": "https://docs.google.com/document/d/1p5Q4a3dCFSl3NSyulGukhmG9DbAljV68dEgrBVCXAXo/edit",
+      "linkUsed": "https://docs.google.com/document/d/1p5Q4a3dCFSl3NSyulGukhmG9DbAljV68dEgrBVCXAXo/edit",
+      "otherLink": false,
+      "findingIds": [
+        "410570020262003:28d104866c70edd2:il-recess:p23"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:37cf19c2a7bacd68:il-recess:p36:603151e2c4",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "37cf19c2a7bacd68",
+      "page": 36,
+      "quote": "loss of privilege (such as no recess or not eating in the cafeteria with",
+      "sourceUrl": "https://cdnsm5-ss1.sharpschool.com/UserFiles/Servers/Server_21008878/File/Student%20Handbook/2026-2027%20Student%20Handbook.pdf",
+      "linkUsed": "https://cdnsm5-ss1.sharpschool.com/UserFiles/Servers/Server_21008878/File/Student%20Handbook/2026-2027%20Student%20Handbook.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "170540610042001:37cf19c2a7bacd68:il-recess:p36"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:39a9c073b51bfd48:il-recess:p23:f6ab2ee766",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "39a9c073b51bfd48",
+      "page": 23,
+      "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+      "sourceUrl": "https://docs.google.com/document/d/1BdpA6ewgp59-OqxtxH8CuDNOlCYKeVQRAfv5EcXBYAo/edit",
+      "linkUsed": "https://docs.google.com/document/d/1BdpA6ewgp59-OqxtxH8CuDNOlCYKeVQRAfv5EcXBYAo/edit",
+      "otherLink": false,
+      "findingIds": [
+        "410570020262005:39a9c073b51bfd48:il-recess:p23"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:4249086da993febd:il-recess:p62:2444fb2046",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "4249086da993febd",
+      "page": 62,
+      "quote": "Withholding privileges.(Recess, Lunch Detention) ● Seizure of contraband. ● Removal from classroom. ● Detention.",
+      "sourceUrl": "https://docs.google.com/document/d/1skRjF2zPw9l4S94aLrlgoZFYpAfcrKYZXujKxjEZTEA/edit",
+      "linkUsed": "https://docs.google.com/document/d/1skRjF2zPw9l4S94aLrlgoZFYpAfcrKYZXujKxjEZTEA/edit",
+      "otherLink": false,
+      "findingIds": [
+        "170534290042002:4249086da993febd:il-recess:p62",
+        "170534290042004:4249086da993febd:il-recess:p62",
+        "170534290042005:4249086da993febd:il-recess:p62"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:48152606cbd8af59:il-recess:p15:14b47967ff",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "48152606cbd8af59",
+      "page": 15,
+      "quote": "If a student doesn’t have his/her work completed the teacher may direct the student to stay in the classroom to study.",
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/b6175578b69f4c7794553089385715c4.pdf",
+      "linkUsed": "https://content.myconnectsuite.com/api/documents/b6175578b69f4c7794553089385715c4.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "080083990262001:48152606cbd8af59:il-recess:p15"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:487e4d5eb91b8305:il-recess:p8:5c7401d7f4",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "487e4d5eb91b8305",
+      "page": 8,
+      "quote": "The behavioral consequences are designed not only to deter misbehavior, but also to act as a learning tool to correct detrimental behavior. All office referrals will include a parent contact. Consequences may include missed recess,",
+      "sourceUrl": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+      "linkUsed": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+      "otherLink": false,
+      "findingIds": [
+        "260621850262004:487e4d5eb91b8305:il-recess:p8",
+        "260621850262008:487e4d5eb91b8305:il-recess:p8"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:487e4d5eb91b8305:il-recess:p9:aaf8521065",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "487e4d5eb91b8305",
+      "page": 9,
+      "quote": "Other Level II consequences _____ Parent contact _____ Loss of recesses _____ Time in office",
+      "sourceUrl": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+      "linkUsed": "https://www.macomb185.org/DocumentCenter/View/12437/Handbook-2026-2027?bidId=",
+      "otherLink": false,
+      "findingIds": [
+        "260621850262004:487e4d5eb91b8305:il-recess:p9",
+        "260621850262008:487e4d5eb91b8305:il-recess:p9"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:4ebf76cf35608845:il-recess:p28:1e368eee53",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "4ebf76cf35608845",
+      "page": 28,
+      "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules",
+      "sourceUrl": "https://www.bartelsobraves.com/uploads/2/9/4/6/29464495/bartelso_student-parent_handbook_2026-2027.pdf",
+      "linkUsed": "https://www.bartelsobraves.com/uploads/2/9/4/6/29464495/bartelso_student-parent_handbook_2026-2027.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "130140570022001:4ebf76cf35608845:il-recess:p28"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:52b92677c4df8950:il-recess:p40:a16ea8309f",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "52b92677c4df8950",
+      "page": 40,
+      "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess.",
+      "sourceUrl": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+      "linkUsed": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "390741000262003:52b92677c4df8950:il-recess:p40"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:5a785c6cd812f691:il-recess:p27:e04c26b486",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "5a785c6cd812f691",
+      "page": 27,
+      "quote": "Consequences can include but are not limited to the following depending upon the severity of the offense: ● Loss of recess privileges",
+      "sourceUrl": "https://docs.google.com/document/d/1fbwzcu9CJPIU6GHTE-DZRMSvyXQfaodCiTu_u3DE90s/edit",
+      "linkUsed": "https://docs.google.com/document/d/1fbwzcu9CJPIU6GHTE-DZRMSvyXQfaodCiTu_u3DE90s/edit",
+      "otherLink": false,
+      "findingIds": [
+        "531020020042001:5a785c6cd812f691:il-recess:p27"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:5cde458c31393f6f:il-recess:p16:17fa6eebb4",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "5cde458c31393f6f",
+      "page": 16,
+      "quote": "Loss of recess • After School Detention • Rote writing • Supervised Study",
+      "sourceUrl": "https://resources.finalsite.net/images/v1784237616/hillsboroschoolsnet/ehx0e5vn2ekpd18gzmis/26-27HillsboroElementarySchoolHandbook.pdf",
+      "linkUsed": "https://resources.finalsite.net/images/v1784237616/hillsboroschoolsnet/ehx0e5vn2ekpd18gzmis/26-27HillsboroElementarySchoolHandbook.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "030680030262003:5cde458c31393f6f:il-recess:p16"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:5ee09217ad5e8a14:il-recess:p26:2c85bfc6a8",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "5ee09217ad5e8a14",
+      "page": 26,
+      "quote": "The student is required to sit out for 10 minutes at recess or PE for behavior and/or misconduct if the student has lost Dojo points (Loss of 1 to 5 points).",
+      "sourceUrl": "https://www.ewinggradeschool.org/UserFiles/Servers/Server_20448887/Image/Ewing%20Grade%20School%20Final%2026-27%20Handbook.docx",
+      "linkUsed": "https://www.ewinggradeschool.org/UserFiles/Servers/Server_20448887/Image/Ewing%20Grade%20School%20Final%2026-27%20Handbook.docx",
+      "otherLink": false,
+      "findingIds": [
+        "210281150042001:5ee09217ad5e8a14:il-recess:p26"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:5ee09217ad5e8a14:il-recess:p27:6ba89a1368",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "5ee09217ad5e8a14",
+      "page": 27,
+      "quote": "Due to behavior and/or misconduct in a school day, the student will lose 20 minutes of recess or PE.",
+      "sourceUrl": "https://www.ewinggradeschool.org/UserFiles/Servers/Server_20448887/Image/Ewing%20Grade%20School%20Final%2026-27%20Handbook.docx",
+      "linkUsed": "https://www.ewinggradeschool.org/UserFiles/Servers/Server_20448887/Image/Ewing%20Grade%20School%20Final%2026-27%20Handbook.docx",
+      "otherLink": false,
+      "findingIds": [
+        "210281150042001:5ee09217ad5e8a14:il-recess:p27"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:651aaa328bdc497c:il-recess:p59:897b306571",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "651aaa328bdc497c",
+      "page": 59,
+      "quote": "Minor Behavior Report, Conference with student about unacceptable behavior, Warning, Behavior/Classroom Management Plan, Contract, Teacher Detention (recess, PE, or after school)",
+      "sourceUrl": "https://www.bgs66.org/uploads/2/6/6/8/26686290/26-27_student_handbook_for_planner.pdf",
+      "linkUsed": "https://www.bgs66.org/uploads/2/6/6/8/26686290/26-27_student_handbook_for_planner.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "480720660022001:651aaa328bdc497c:il-recess:p59"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:67b048af9c1a1f81:il-recess:p84:d3bfb377cb",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "67b048af9c1a1f81",
+      "page": 84,
+      "quote": "A student who is given a detention must spend time with a teacher or administrator during the lunch/recess period.",
+      "sourceUrl": "https://resources.finalsite.net/images/v1792604144/district31net/n4fvaupzyc4slwty9pie/2026-2027HandbookFamily2.pdf",
+      "linkUsed": "https://resources.finalsite.net/images/v1792604144/district31net/n4fvaupzyc4slwty9pie/2026-2027HandbookFamily2.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "050160310022002:67b048af9c1a1f81:il-recess:p84"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:7177e49bccb7c392:il-recess:p29:b72d5dcb0c",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "7177e49bccb7c392",
+      "page": 29,
+      "quote": "Loss of privileges, including lunch and/or recess (up to 3)",
+      "sourceUrl": "https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+      "linkUsed": "https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "070161350022001:7177e49bccb7c392:il-recess:p29",
+        "070161350022001:7177e49bccb7c392:il-recess:p30",
+        "070161350022001:7177e49bccb7c392:il-recess:p32",
+        "070161350022002:7177e49bccb7c392:il-recess:p29",
+        "070161350022002:7177e49bccb7c392:il-recess:p30",
+        "070161350022002:7177e49bccb7c392:il-recess:p32",
+        "070161350022007:7177e49bccb7c392:il-recess:p29",
+        "070161350022007:7177e49bccb7c392:il-recess:p30",
+        "070161350022007:7177e49bccb7c392:il-recess:p32",
+        "070161350022008:7177e49bccb7c392:il-recess:p29",
+        "070161350022008:7177e49bccb7c392:il-recess:p30",
+        "070161350022008:7177e49bccb7c392:il-recess:p32",
+        "070161350022010:7177e49bccb7c392:il-recess:p29",
+        "070161350022010:7177e49bccb7c392:il-recess:p30",
+        "070161350022010:7177e49bccb7c392:il-recess:p32",
+        "070161350022012:7177e49bccb7c392:il-recess:p29",
+        "070161350022012:7177e49bccb7c392:il-recess:p30",
+        "070161350022012:7177e49bccb7c392:il-recess:p32",
+        "070161350022013:7177e49bccb7c392:il-recess:p29",
+        "070161350022013:7177e49bccb7c392:il-recess:p30",
+        "070161350022013:7177e49bccb7c392:il-recess:p32"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "none-readable",
+      "copiesSaved": 1,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [
+        {
+          "date": "2026-08-09",
+          "archiveUrl": "https://web.archive.org/web/20260809004058/https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+          "mark": "could not read"
+        }
+      ],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:7177e49bccb7c392:il-recess:p31:068df3f6b0",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "7177e49bccb7c392",
+      "page": 31,
+      "quote": "Loss of privileges, including lunch and/or recess Restorative Process Parent Contact Loss of privileges, including lunch and/or recess (up to 3)",
+      "sourceUrl": "https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+      "linkUsed": "https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "070161350022001:7177e49bccb7c392:il-recess:p31",
+        "070161350022001:7177e49bccb7c392:il-recess:p33",
+        "070161350022002:7177e49bccb7c392:il-recess:p31",
+        "070161350022002:7177e49bccb7c392:il-recess:p33",
+        "070161350022007:7177e49bccb7c392:il-recess:p31",
+        "070161350022007:7177e49bccb7c392:il-recess:p33",
+        "070161350022008:7177e49bccb7c392:il-recess:p31",
+        "070161350022008:7177e49bccb7c392:il-recess:p33",
+        "070161350022010:7177e49bccb7c392:il-recess:p31",
+        "070161350022010:7177e49bccb7c392:il-recess:p33",
+        "070161350022012:7177e49bccb7c392:il-recess:p31",
+        "070161350022012:7177e49bccb7c392:il-recess:p33",
+        "070161350022013:7177e49bccb7c392:il-recess:p31",
+        "070161350022013:7177e49bccb7c392:il-recess:p33"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "none-readable",
+      "copiesSaved": 1,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [
+        {
+          "date": "2026-08-09",
+          "archiveUrl": "https://web.archive.org/web/20260809004058/https://resources.finalsite.net/images/v1785945349/orland135org/qgyldb2vurfkeu0tceos/2026-27Student_ParentHandbookDraft.pdf",
+          "mark": "could not read"
+        }
+      ],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:75bbea67c4cf74db:il-recess:p22:a2ddeeed02",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "75bbea67c4cf74db",
+      "page": 22,
+      "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence",
+      "sourceUrl": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+      "linkUsed": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+      "otherLink": false,
+      "findingIds": [
+        "410570020262008:75bbea67c4cf74db:il-recess:p22"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:75bbea67c4cf74db:il-recess:p23:f6ab2ee766",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "75bbea67c4cf74db",
+      "page": 23,
+      "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+      "sourceUrl": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+      "linkUsed": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+      "otherLink": false,
+      "findingIds": [
+        "410570020262008:75bbea67c4cf74db:il-recess:p23"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:8e186a232f1f714f:il-recess:p32:39d4795c73",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "8e186a232f1f714f",
+      "page": 32,
+      "quote": "Recess detention ● Parent contact ● Office intervention DISCIPLINE TERMS Detention - the length, time and location will be determined by each school.",
+      "sourceUrl": "https://resources.finalsite.net/images/v1784813109/d92org/egjqriqoacva0vgljqfb/2026-2027StudentParentHandbookFINAL_7_2026.pdf",
+      "linkUsed": "https://resources.finalsite.net/images/v1784813109/d92org/egjqriqoacva0vgljqfb/2026-2027StudentParentHandbookFINAL_7_2026.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "560990920022003:8e186a232f1f714f:il-recess:p32",
+        "560990920022004:8e186a232f1f714f:il-recess:p32",
+        "560990920022005:8e186a232f1f714f:il-recess:p32"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:91bb89e625ef3523:il-recess:p18:7869f86a60",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "91bb89e625ef3523",
+      "page": 18,
+      "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+      "sourceUrl": "https://www.sd735.org/handbook/files/documents/PRINT_2627.pdf",
+      "linkUsed": "https://www.sd735.org/handbook",
+      "otherLink": true,
+      "findingIds": [
+        "050160735022002:91bb89e625ef3523:il-recess:p18",
+        "050160735022003:91bb89e625ef3523:il-recess:p18"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "other-file",
+      "copiesSaved": 5,
+      "copiesRead": 3,
+      "firstSeen": "2025-07-20",
+      "lastSeen": "2026-05-10",
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": "2026-05-10",
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [
+        {
+          "date": "2024-08-12",
+          "archiveUrl": "https://web.archive.org/web/20240812163452/https://www.sd735.org/handbook",
+          "mark": "could not read"
+        },
+        {
+          "date": "2025-07-20",
+          "archiveUrl": "https://web.archive.org/web/20250720092649/https://www.sd735.org/handbook",
+          "mark": "present"
+        },
+        {
+          "date": "2026-01-22",
+          "archiveUrl": "https://web.archive.org/web/20260122223524/https://www.sd735.org/handbook",
+          "mark": "present"
+        },
+        {
+          "date": "2026-05-10",
+          "archiveUrl": "https://web.archive.org/web/20260510232446/https://www.sd735.org/handbook",
+          "mark": "present"
+        }
+      ],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:9b47accb12b4f04d:il-recess:p58:c7e50642ce",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "9b47accb12b4f04d",
+      "page": 58,
+      "quote": "After three lunch/recess referrals, a lunch/recess detention will be issued.",
+      "sourceUrl": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2025%2026.pdf",
+      "linkUsed": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2025%2026.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "060160900022005:9b47accb12b4f04d:il-recess:p58"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:9c4faa6bfd473ded:il-recess:p5:c87b4007f7",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "9c4faa6bfd473ded",
+      "page": 5,
+      "quote": "Students who continue to receive detentions will be subject to the following discipline but not limited to: in school suspension, out of school suspension, loss of recess privileges",
+      "sourceUrl": "https://www.riverbendschools.org/vimages/shared/vnews/stories/5d7129559c0c2/FMS%202026-2027%20Handbook.pdf",
+      "linkUsed": "https://www.riverbendschools.org/vimages/shared/vnews/stories/5d7129559c0c2/FMS%202026-2027%20Handbook.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "470980020262005:9c4faa6bfd473ded:il-recess:p5"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:bd31b92e9ec33bd2:il-recess:p36:148ad06deb",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "bd31b92e9ec33bd2",
+      "page": 36,
+      "quote": "Verbal warning, parent contact, and loss of privileges such as recess or",
+      "sourceUrl": "https://img1.wsimg.com/blobby/go/e5f3fdf5-779f-4502-86ee-dd8625617d78/downloads/e2f7c187-9e2b-48e5-a37a-5225896e2700/2026-2027%20Tamaroa%20Student%20Handbook.pdf?ver=1795125721110",
+      "linkUsed": "https://img1.wsimg.com/blobby/go/e5f3fdf5-779f-4502-86ee-dd8625617d78/downloads/e2f7c187-9e2b-48e5-a37a-5225896e2700/2026-2027%20Tamaroa%20Student%20Handbook.pdf?ver=1795125721110",
+      "otherLink": false,
+      "findingIds": [
+        "300730050022001:bd31b92e9ec33bd2:il-recess:p36"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:d4b97cab5e227dbc:il-recess:p15:7869f86a60",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "d4b97cab5e227dbc",
+      "page": 15,
+      "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+      "sourceUrl": "https://www.sd735.org/handbook",
+      "linkUsed": "https://www.sd735.org/handbook",
+      "otherLink": false,
+      "findingIds": [
+        "050160735022002:d4b97cab5e227dbc:il-recess:p15",
+        "050160735022002:d4b97cab5e227dbc:il-recess:p55",
+        "050160735022003:d4b97cab5e227dbc:il-recess:p15",
+        "050160735022003:d4b97cab5e227dbc:il-recess:p55"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "still-there",
+      "reason": null,
+      "copiesSaved": 5,
+      "copiesRead": 3,
+      "firstSeen": "2025-07-20",
+      "lastSeen": "2026-05-10",
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": "2026-05-10",
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [
+        {
+          "date": "2024-08-12",
+          "archiveUrl": "https://web.archive.org/web/20240812163452/https://www.sd735.org/handbook",
+          "mark": "could not read"
+        },
+        {
+          "date": "2025-07-20",
+          "archiveUrl": "https://web.archive.org/web/20250720092649/https://www.sd735.org/handbook",
+          "mark": "present"
+        },
+        {
+          "date": "2026-01-22",
+          "archiveUrl": "https://web.archive.org/web/20260122223524/https://www.sd735.org/handbook",
+          "mark": "present"
+        },
+        {
+          "date": "2026-05-10",
+          "archiveUrl": "https://web.archive.org/web/20260510232446/https://www.sd735.org/handbook",
+          "mark": "present"
+        }
+      ],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:e0cf4487d65646a0:il-recess:p11:f146718005",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "e0cf4487d65646a0",
+      "page": 11,
+      "quote": "Any student with unexcused tardies of 5 or more will earn a lunch detention or loss of recess.",
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "linkUsed": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "010010020262002:e0cf4487d65646a0:il-recess:p11"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:e0cf4487d65646a0:il-recess:p16:ba6de4e57b",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "e0cf4487d65646a0",
+      "page": 16,
+      "quote": "A consequence may range, but is not limited to, reduction in playtime, a call to parents, a parent-teacher conference, student reflection, in school suspension or out",
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "linkUsed": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "010010020262002:e0cf4487d65646a0:il-recess:p16"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:e0cf4487d65646a0:il-recess:p28:ef649d1632",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "e0cf4487d65646a0",
+      "page": 28,
+      "quote": "Time outs, walk at recess, possible loss of 2nd recess and additional consequences will be assigned as punishments.",
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "linkUsed": "https://content.myconnectsuite.com/api/documents/05e4f084ea754e33903c1dd19ac656fc.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "010010020262002:e0cf4487d65646a0:il-recess:p28"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:e8f5334be0973d38:il-recess:p54:a861d6b9cc",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "e8f5334be0973d38",
+      "page": 54,
+      "quote": "Lunch Detention: This is served during the entire 45 minute lunch and lunch recess period.",
+      "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "linkUsed": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "otherLink": false,
+      "findingIds": [
+        "500821600042001:e8f5334be0973d38:il-recess:p54",
+        "500821600042002:e8f5334be0973d38:il-recess:p54"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:e8f5334be0973d38:il-recess:p55:70f5aedd12",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "e8f5334be0973d38",
+      "page": 55,
+      "quote": "Loss of privileges (recess, class activity, etc.) ● Reflection sheet ● Implementation of Behavior Plan",
+      "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "linkUsed": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "otherLink": false,
+      "findingIds": [
+        "500821600042001:e8f5334be0973d38:il-recess:p55",
+        "500821600042002:e8f5334be0973d38:il-recess:p55"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:e8f5334be0973d38:il-recess:p56:34f0496367",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "e8f5334be0973d38",
+      "page": 56,
+      "quote": "Loss of privileges (recess, activity, Chromebook, etc.)",
+      "sourceUrl": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "linkUsed": "https://docs.google.com/document/d/12jTf3gxL8COXO39OwsLX9f5Bmn9aFmXTbmu22PAKq0E/edit",
+      "otherLink": false,
+      "findingIds": [
+        "500821600042001:e8f5334be0973d38:il-recess:p56",
+        "500821600042002:e8f5334be0973d38:il-recess:p56"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:ef764b4ae3de8259:il-recess:p59:c7e50642ce",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "ef764b4ae3de8259",
+      "page": 59,
+      "quote": "After three lunch/recess referrals, a lunch/recess detention will be issued.",
+      "sourceUrl": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2026%2027%208_1_26.pdf",
+      "linkUsed": "https://www.district90.org/files/Resource%20Docments/D90%20Handbook%2026%2027%208_1_26.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "060160900022005:ef764b4ae3de8259:il-recess:p59"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:fef4571e5a816292:il-recess:p11:f146718005",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "fef4571e5a816292",
+      "page": 11,
+      "quote": "Any student with unexcused tardies of 5 or more will earn a lunch detention or loss of recess.",
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "linkUsed": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "010010020262002:fef4571e5a816292:il-recess:p11"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:fef4571e5a816292:il-recess:p16:ba6de4e57b",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "fef4571e5a816292",
+      "page": 16,
+      "quote": "A consequence may range, but is not limited to, reduction in playtime, a call to parents, a parent-teacher conference, student reflection, in school suspension or out",
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "linkUsed": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "010010020262002:fef4571e5a816292:il-recess:p16"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    },
+    {
+      "id": "il:fef4571e5a816292:il-recess:p28:ef649d1632",
+      "kind": "finding",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "docId": "fef4571e5a816292",
+      "page": 28,
+      "quote": "Time outs, walk at recess, possible loss of 2nd recess and additional consequences will be assigned as punishments.",
+      "sourceUrl": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "linkUsed": "https://content.myconnectsuite.com/api/documents/a64b11fced7f4191a96e40e1ca7eea96.pdf",
+      "otherLink": false,
+      "findingIds": [
+        "010010020262002:fef4571e5a816292:il-recess:p28"
+      ],
+      "lawStart": "2021-08-13",
+      "outcome": "cant-tell",
+      "reason": "no-saved-copy",
+      "copiesSaved": 0,
+      "copiesRead": 0,
+      "firstSeen": null,
+      "lastSeen": null,
+      "firstCopyWithout": null,
+      "lastCopyWithout": null,
+      "newestReadableDate": null,
+      "thereBeforeLaw": "no copy before the law",
+      "changeOnOrAfterLaw": null,
+      "olderCopyLackedIt": false,
+      "copies": [],
+      "checkedAt": "2026-11-29T08:48:12.089Z"
+    }
+  ]
+}

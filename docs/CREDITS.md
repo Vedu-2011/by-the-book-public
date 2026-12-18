@@ -56,7 +56,7 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 |---|---|---|---|
 | [Vitest](https://vitest.dev) | 5.1.2 | Unit tests | MIT |
 | [@modelcontextprotocol/client](https://github.com/modelcontextprotocol/typescript-sdk) | 2.4.0 | In-memory MCP client used to exercise every published tool in tests | Apache-2.0 |
-| [tsx](https://tsx.is) | 4.23.15 | Runs TypeScript scripts (pipeline and engine) | MIT |
+| [tsx](https://tsx.hirok.io) | 4.23.15 | Runs TypeScript scripts (pipeline and engine) | MIT |
 | [ESLint](https://eslint.org) + eslint-config-next | 9.39.5 / 16.4.6 | Linting | MIT |
 | TypeScript type packages (`@types/node`, `@types/react`, `@types/react-dom`, `@types/d3-geo`, `@types/topojson-client`, `@types/topojson-specification`) | 24.19.4, 19.3.3, 19.3.0, 3.1.1, 3.1.5, 1.0.5 | Type checking for Node.js, React, D3 geo and TopoJSON | MIT |
 | [Playwright for Python](https://playwright.dev/python/) | 1.65.2 | Screenshots and keyboard smoke test (run locally, not in the repo) | Apache-2.0 |
@@ -76,10 +76,11 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 | What | Used for |
 |---|---|
 | [California Department of Education public school directory](https://www.cde.ca.gov/ds/si/ds/pubschls.asp) | Source for the real school names, CDS codes, grades and websites in `public-data/live/`; downloaded Nov 25, 2026. The pipeline drops the phone, fax and administrator-name columns. |
-| [California Department of Education suspension data](https://www.cde.ca.gov/ds/ad/filessd.asp) | Source for the defiance-only suspension counts beside handbook findings in `public-data/live/practice/defiance.json`; raw files and hashes are documented in `docs/PRACTICE.md`. |
+| [California Department of Education suspension data](https://www.cde.ca.gov/ds/ad/filessd.asp) | Source for the defiance-only suspension counts beside handbook findings in `public-data/live/practice/defiance.json` and `public-data/live/suspension/ca.json` (school pages, /method); raw files and hashes are documented in `docs/PRACTICE.md`. |
 | Public school handbooks | The public handbook links and the short, cited passages in `public-data/live/results/`. Each result links to the school's source file. The app does not publish a whole handbook. |
 | [U.S. Census Bureau cartographic boundary files](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html) | County outlines used by the California and Illinois maps, and the state outlines on the home page US map; 2017 files at 1:10,000,000 scale. |
 | [California Education Code § 49056](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49056.&lawCode=EDC) (official text) | The active recess rule. The official text and source details are saved in `engine/laws/edc-49056.md`. |
+| [California Education Code §§ 49005–49005.8](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49005.8&lawCode=EDC) (official text; read Dec 5, 2026) | Restraint and seclusion. A draft rule, still being tested, so the site doesn't show what it finds yet. Text saved in `engine/laws/edc-49005.md`; § 56521.1 and § 48915.5 saved too. |
 | [Illinois School Code § 27-715](https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-715.htm) (official text; read Nov 26, 2026) | Illinois play-time rule. Formerly § 27-6.3; renumbered by P.A. 104-391. |
 | [Illinois State Board of Education Directory of Educational Entities](https://www.isbe.net/Pages/Data-Analysis-Directories.aspx) ([download](https://www.isbe.net/_layouts/Download.aspx?SourceUrl=/Documents/dir_ed_entities.xls)) | Illinois public school and district records. File downloaded Nov 26, 2026; its `LastUpdated` field was Nov 25, 2026. The NCES ID is retained for a possible join to NCES Common Core of Data geography; NCES was not used as the Illinois school list. |
 | [NCES EDGE Public School Locations 2024–25](https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0) | Coordinates joined by NCES ID to place Illinois schools in legislative districts; retrieved Dec 1, 2026. |
@@ -103,6 +104,6 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 | What | Model / price | Used for |
 |---|---|---|
 | [Anthropic Claude Haiku](https://www.anthropic.com/claude/haiku) | `claude-haiku-5-5` · $0.10 / $0.50 per million input / output tokens | Drafts a law's rule in the logic format from the saved official text, twice, with two differently worded instructions (engine/compiler); code checks every line |
-| [Anthropic Claude Sonnet](https://www.anthropic.com/claude/sonnet) | `claude-sonnet-5-5` · $2 / $10 per million input / output tokens (checked Nov 29, 2026 on platform.claude.com/docs/en/about-claude/pricing) | One second-model compilation of Education Code 49056, compared with the Haiku drafts by Z3 |
+| [Anthropic Claude Sonnet](https://www.anthropic.com/claude/sonnet) | `claude-sonnet-5-5` · $2 / $10 per million input / output tokens (checked Nov 29, 2026 on platform.claude.com/docs/en/about-claude/pricing) | One second-model compilation of Education Code 49056, compared with the Haiku drafts by Z3; reader two for the DRAFT special-ed label set (bench/special-ed, one call, $0.0472) |
 
 The current published data is in `public-data/live/`; unlike `public-data/sample/`, it contains real school records and handbook links. See [`docs/SOURCES.md`](SOURCES.md) for additional laws, source notes and example handbooks.

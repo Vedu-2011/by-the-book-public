@@ -12,7 +12,9 @@ export function currentFamilyByDocId(results: readonly SchoolResult[]): Map<stri
     for (const doc of result.docs) {
       if (doc.textStatus !== "ok") continue;
       docs.set(doc.id, doc);
-      const ownerKey = `${doc.scope}:${doc.districtCds}`;
+      // Not the scope: it is only a label (a district-site file named for one school is shown as that school's own),
+      // so two editions of one handbook must group the same whichever label each one shows.
+      const ownerKey = `${doc.districtCds}`;
       const owners = schoolsByDoc.get(doc.id) ?? new Map<string, Set<string>>();
       owners.set(ownerKey, new Set([...(owners.get(ownerKey) ?? []), result.cds]));
       schoolsByDoc.set(doc.id, owners);
@@ -25,7 +27,7 @@ export function currentFamilyByDocId(results: readonly SchoolResult[]): Map<stri
       .map(([scope, schools]) => `${scope}:${[...schools].sort().join(",")}`)
       .sort()
       .join("+");
-    const family = handbookFamilyKey(doc.title, doc.url, owner || `${doc.scope}:${doc.districtCds}:${doc.cds ?? ""}`);
+    const family = handbookFamilyKey(doc.title, doc.url, owner || `${doc.districtCds}`);
     familyById.set(id, family);
     newest.set(family, Math.max(newest.get(family) ?? -1, handbookYearRank(doc.schoolYear, doc.title, doc.url)));
   }

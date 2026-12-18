@@ -9,11 +9,11 @@ test("/story steps with the arrow keys and fits each step on screen", async ({ p
   await page.goto("/story");
   const slides = page.locator("[data-slide]");
   const count = await slides.count();
-  expect(count).toBe(11); // how it was checked is step 3; the second California law step 6, the repealed rule 7, Illinois 8
+  expect(count).toBe(10); // the saved copies sit under the sentence (step 1); how it was checked is step 3
   const counter = page.locator("[data-slide] ~ nav [aria-live]");
   await expect(counter).toHaveText(`1 of ${count}`);
   // The deck focuses its region in a client effect; wait for that hydration signal before sending keys.
-  const deck = page.getByRole("region", { name: /^Story, eleven steps/ });
+  const deck = page.getByRole("region", { name: /^Story, ten steps/ });
   await expect(deck).toBeFocused();
   for (let i = 1; i < count; i++) {
     await page.keyboard.press("ArrowDown");
@@ -32,7 +32,7 @@ test("/story steps with the arrow keys and fits each step on screen", async ({ p
 
 test("/story shows 'not legal advice' once, never 'illegal', and passes axe", async ({ page }) => {
   await page.goto("/story");
-  const text = await page.getByRole("region", { name: /^Story, eleven steps/ }).innerText();
+  const text = await page.getByRole("region", { name: /^Story, ten steps/ }).innerText();
   expect(text.match(/not legal advice/gi)?.length).toBe(1);
   expect(text).not.toMatch(/illegal|violat|broke the law/i);
   const axe = await new AxeBuilder({ page }).analyze();
@@ -58,4 +58,21 @@ test("/story's accuracy step shows California's test beside Illinois's, each fro
   const [caBox, ilBox] = [await ca.boundingBox(), await il.boundingBox()];
   expect(Math.round(caBox!.y)).toBe(Math.round(ilBox!.y)); // side by side, not stacked
   await expect(il.locator("li")).toHaveCount(2);
+});
+
+test("/story's first step names the handbook, the day it was read and links the school's own file", async ({ page }) => {
+  await page.goto("/story");
+  const source = page.getByTestId("story-source");
+  await expect(source).toContainText(/Read on /);
+  const link = source.getByRole("link", { name: "Open the school's file" });
+  await expect(link).toHaveAttribute("href", /^https?:\/\//);
+});
+
+test("/judges demo 3 names the handbook that /check?example=clear runs", async ({ page }) => {
+  await page.goto("/check");
+  const clear = page.locator("button", { hasText: "Has a clear match" }).first();
+  const school = (await clear.locator(".font-bold").first().innerText()).trim();
+  await page.goto("/judges");
+  const demo = page.locator("a[href='/check?example=clear']").first();
+  await expect(demo).toContainText(school);
 });

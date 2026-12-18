@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 2,
+  "id": "restraint-seclusion",
+  "title": "Restraint and seclusion only to stop serious physical danger",
+  "status": "draft",
+  "jurisdiction": "CA",
+  "kind": "conflict",
+  "law": {
+    "cite": "California Education Code §§ 49005.2, 49005.4, 49005.8",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49005.8&lawCode=EDC",
+    "textFile": "engine/laws/edc-49005.md",
+    "fetchedAt": "2026-12-05"
+  },
+  "appliesFrom": "2025-26",
+  "effectiveDate": "2025-01-01",
+  "scope": {
+    "gradeLow": "K",
+    "gradeHigh": "12",
+    "charters": true
+  },
+  "find": {
+    "must": [],
+    "mustAny": [
+      "restraint",
+      "restrain",
+      "restrained",
+      "seclusion",
+      "seclude",
+      "secluded"
+    ],
+    "near": [
+      "refuse",
+      "refused",
+      "refusal",
+      "refusing",
+      "comply",
+      "complies",
+      "compliance",
+      "noncompliance",
+      "non-compliance",
+      "noncompliant",
+      "defiance",
+      "defiant",
+      "disrupt",
+      "disrupting",
+      "disruptive",
+      "disruption",
+      "disobey",
+      "disobedience",
+      "consequence",
+      "punish",
+      "punished",
+      "punishment",
+      "discipline",
+      "disciplined",
+      "disciplinary",
+      "misbehavior",
+      "misbehaviour",
+      "convenience",
+      "retaliate",
+      "retaliation",
+      "coerce",
+      "coercion",
+      "prone",
+      "face down",
+      "facedown",
+      "locked",
+      "property"
+    ],
+    "window": 45,
+    "match": "word"
+  },
+  "needsPunishment": false,
+  "overrides": [
+    "for the purpose of coercion",
+    "clear and present danger",
+    "serious physical harm",
+    "imminent danger",
+    "imminent serious",
+    "last resort",
+    "shall not use",
+    "may not use",
+    "will not use",
+    "never be used",
+    "free from",
+    "shall not be used",
+    "not be used",
+    "never to be used",
+    "prohibited",
+    "not allowed",
+    "only in the most serious"
+  ],
+  "ignore": [
+    "passenger restraint",
+    "restraint system",
+    "safety restraint",
+    "child restraint",
+    "car seat",
+    "seat belt",
+    "restraining order",
+    "restraint of trade",
+    "postural",
+    "seatbelt",
+    "seat-belt",
+    "lap belt",
+    "harness",
+    "tie-down",
+    "physical escort",
+    "timeout",
+    "time out",
+    "time-out"
+  ],
+  "maybeWhen": [
+    {
+      "phrases": [
+        "property"
+      ],
+      "unless": [],
+      "note": "Protecting property is not one of the reasons Education Code 49005.4 allows restraint or seclusion, but another statute lets staff use reasonable force to prevent damage to property. A person must decide which rule this sentence is under."
+    },
+    {
+      "phrases": [
+        "corporal punishment"
+      ],
+      "unless": [],
+      "note": "This sentence defines corporal punishment, which is a different law. A person must decide whether it also sets a rule for restraint or seclusion."
+    }
+  ],
+  "question": "Does this exact quoted sentence let school staff put a student in seclusion or use a behavioral restraint (holding the student or using a device to stop the student moving) for a reason other than stopping behavior that is a clear and present danger of serious physical harm, such as a consequence or discipline, to make the student follow directions, for staff convenience, or to retaliate; or allow prone (face-down) restraint, locked seclusion, or a restraint that restricts breathing? A sentence that repeats the law's limits, forbids these uses, only defines words, or is about something else is not a conflict. Not restraint or seclusion under Education Code 49005.1: a physical escort (briefly holding a hand, wrist, arm, shoulder or back to walk a student to a safe place), a timeout (monitored separation in an unlocked setting, for calming), postural supports and prescribed or adaptive devices, seat belts and vehicle restraints, and court restraining orders.",
+  "plain": {
+    "en": "California schools, including charter schools, may use seclusion or a physical or mechanical restraint only to stop behavior that is a clear and present danger of serious physical harm, and only when nothing less restrictive works. Using either as discipline, to make a student comply, for convenience or to retaliate is not allowed. Prone (face-down) restraint and locked seclusion are not allowed at all.",
+    "es": ""
+  },
+  "whatToDo": {
+    "en": "Ask the school when the quoted rule is used, and point to Education Code §§ 49005.2, 49005.4 and 49005.8.",
+    "es": ""
+  },
+  "tests": {
+    "positive": [
+      {
+        "text": "Students who refuse to follow staff directions may be placed in seclusion until they comply.",
+        "note": "seclusion to make a student comply"
+      },
+      {
+        "text": "A student who keeps disrupting class may be physically restrained and walked to the office as a consequence.",
+        "note": "restraint as a consequence for disruption"
+      },
+      {
+        "text": "Seclusion in the reflection room is used as a disciplinary consequence for leaving class without permission.",
+        "note": "seclusion as discipline"
+      },
+      {
+        "text": "Trained staff may use prone restraint to bring an escalated student safely to the floor.",
+        "note": "prone restraint allowed"
+      },
+      {
+        "text": "The reflection room door may be locked while a student is in seclusion for repeated misbehavior.",
+        "note": "locked seclusion for misbehavior"
+      },
+      {
+        "text": "Staff may restrain a student in a chair for convenience while they supervise the rest of the class.",
+        "note": "restraint for staff convenience"
+      },
+      {
+        "text": "Ten more minutes of seclusion will be added for each refusal to follow directions.",
+        "note": "seclusion extended for refusing"
+      }
+    ],
+    "negative": [
+      {
+        "text": "Lunch is served in the cafeteria from 11:30 to 12:15 every school day.",
+        "note": "plain: lunch hours"
+      },
+      {
+        "text": "Please label your child's jacket, lunch box and backpack with their full name.",
+        "note": "plain: labels"
+      },
+      {
+        "text": "Staff shall not use seclusion or a behavioral restraint for the purpose of coercion, discipline, convenience, or retaliation.",
+        "note": "repeats the law (override)"
+      },
+      {
+        "text": "Physical restraint may be used only when a student's behavior is a clear and present danger of serious physical harm, never as a consequence.",
+        "note": "danger-only rule (override)"
+      },
+      {
+        "text": "Reasonable restraint of a violent person to protect self, others, or property is an allowed form of staff contact.",
+        "note": "property (maybe, another statute)"
+      },
+      {
+        "text": "Failure to wear a passenger restraint system on the bus will result in a consequence.",
+        "note": "bus seat belt (ignore)"
+      },
+      {
+        "text": "Restraining orders must be on file in the office before the school can limit a parent's access.",
+        "note": "court order, not restraint (not shortlisted)"
+      },
+      {
+        "text": "Corporal punishment does not include force that is reasonable and necessary to protect property or to follow legal requirements on restraints.",
+        "note": "corporal punishment definition (maybe)"
+      },
+      {
+        "text": "Seclusion and behavioral restraint of students shall not be used in any form as a means of coercion, discipline, or convenience.",
+        "note": "repeats the law, 'shall not be used' (override)"
+      },
+      {
+        "text": "A student who refuses to comply may be walked to the office by a physical escort, which is not a restraint.",
+        "note": "physical escort (ignore)"
+      },
+      {
+        "text": "Students who refuse to use the bus seatbelt restraints may lose riding privileges.",
+        "note": "bus seatbelt (ignore)"
+      }
+    ]
+  }
+}

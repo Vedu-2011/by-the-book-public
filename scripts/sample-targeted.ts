@@ -141,7 +141,7 @@ async function replayForRule(dataDir: string, ruleId: string, rows: Candidate[])
   }
 }
 
-async function candidatesFor(dataDir: string, card: RuleCard): Promise<Candidate[]> {
+export async function candidatesFor(dataDir: string, card: RuleCard): Promise<Candidate[]> {
   const manualRows = await readJsonl(join(dataDir, "manual/documents.jsonl"));
   const manualIds = new Set(manualRows.map((row) => DocSchema.parse(row).id));
   const currentIds = await readCurrentDocIds(dataDir);

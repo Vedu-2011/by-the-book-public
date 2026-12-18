@@ -124,6 +124,36 @@ export function districtFileSchools(doc: Pick<Doc, "title" | "url">, districtSch
   return isHighSchoolFile(doc) ? districtSchools.filter(servesHighSchool) : districtSchools;
 }
 
+/**
+ * The one school a district-level file's title or file name names ("Marigold_Creek_Handbook_25-26.pdf" on the Sample
+ * Valley site → Marigold F. Creek Elementary): that school's own book. Null when it names none or several, and
+ * also when the file still reads as a district book: "District" in its title or file name ("2026-2027 Elementary
+ * District Handbook"), a school matched only by a district abbreviation ("LSUSD Home School" ← "LSUSD Parent
+ * Handbook"), or a high-school file named after a school without high-school grades ("Pinecrest High School" →
+ * Pinecrest Elementary).
+ * Never for a web page: its title often names the school site hosting it, not who wrote the policy ("Code of Conduct -
+ * <School>"). And never when any other district school is named too ("Marigold Creek and Foxglove Handbook").
+ */
+export function districtFileOwnSchool(doc: Pick<Doc, "title" | "url"> & { kind?: string }, districtSchools: School[]): School | null {
+  if (doc.kind === "html") return null;
+  // Only the title and the file's own name count, not a folder it sits in (/schools/<School>/files/Handbook.pdf can
+  // hold a district book).
+  const nameOnly = { title: doc.title, url: `https://file.invalid/${encodeURIComponent(fileName(doc))}` };
+  const named = districtSchools.length > 1 ? schoolsNamedInFile(nameOnly, districtSchools) : [];
+  if (named.length !== 1) return null;
+  const school = named[0];
+  if (namedSchools(doc, districtSchools).some((other) => other.cds !== school.cds)) return null;
+  if (/district/.test(squash(`${doc.title} ${fileName(doc)}`))) return null;
+  const others = districtSchools.filter((other) => other.cds !== school.cds);
+  if (distinctiveTokens(school, others).every((token) => /^[a-z]{1,4}sd$/.test(token))) return null;
+  if (isHighSchoolFile(doc) && !servesHighSchool(school)) return null;
+  return school;
+}
+
+function fileName(doc: Pick<Doc, "url">): string {
+  try { return decodeURIComponent(new URL(doc.url).pathname.split("/").pop() ?? ""); } catch { return doc.url; }
+}
+
 // File-name words that are not names ("…Handbook-2026-27-FINAL-ENG.pdf").
 const FILE_WORDS = new Set(["final", "english", "eng", "spanish", "espanol", "update", "updated", "draft", "version", "revised",
   "copy", "approved", "board", "year", "guide", "policy", "policies", "rules", "code", "conduct", "discipline", "annual",

@@ -325,7 +325,12 @@
     "testDefianceTitle": "The defiance law's own test",
     "rangeLow": "With a test this small, the true rate could be as low as {pct}.",
     "rangeHigh": "With a test this small, the true rate could still be up to about {pct}.",
-    "costState": "AI spent reading {state}'s handbooks so far: {spent}."
+    "costState": "AI spent reading {state}'s handbooks so far: {spent}.",
+    "writtenVsRealTitle": "Written vs. real",
+    "writtenVsRealWhy": "Suggested by Prof. Derek Black (law, University of South Carolina): put what a handbook says next to what the school reports to the state.",
+    "writtenVsRealCounts": "Of the {flagged} California schools whose handbook clearly lists suspension for willful defiance, {any} reported at least one defiance-only suspension to the state in {year}, {none} reported none, and for {missing} we found no state number.",
+    "writtenVsRealCaveat": "These are the state's own counts. Side by side, they don't show that a handbook caused any suspension. Each of these schools shows its own number on its page.",
+    "writtenVsRealSource": "Source: California Department of Education suspension data, downloaded {date}."
   },
   "notFound": {
     "title": "Page not found",
@@ -640,8 +645,8 @@
   },
   "story": {
     "title": "The story",
-    "description": "By the Book in eleven steps: one sentence, the law, how it was checked, the saved copies, California's numbers, the second law, a repealed rule still printed, Illinois, how it works, how often it is right, and what is next.",
-    "deckLabel": "Story, eleven steps. Use the arrow keys or the buttons to move.",
+    "description": "By the Book in ten steps: one sentence and its saved copies, the law, how it was checked, California's numbers, the second law, a repealed rule still printed, Illinois, how it works, how often it is right, and what is next.",
+    "deckLabel": "Story, ten steps. Use the arrow keys or the buttons to move.",
     "prev": "Previous step",
     "next": "Next step",
     "counter": "{i} of {n}",
@@ -692,7 +697,7 @@
       "next": "Next"
     },
     "ending": "Rules kids live under should follow the law. Now anyone can check.",
-    "methodLink": "The story in eleven steps (made for the video)",
+    "methodLink": "The story in ten steps (made for the video)",
     "ilTitle": "The next state: Illinois has its own recess law",
     "ilSoon": "Illinois: coming soon"
   },
@@ -917,6 +922,25 @@
     "definition": "The state's definition: {text}",
     "source": "Source: {name}, read {date}.",
     "sourceLink": "State data file {i}"
+  },
+  "suspensionNote": {
+    "label": "Written vs. real",
+    "lead": "This handbook lists suspension for willful defiance.",
+    "reportedRate": {
+      "one": "In {year} this school reported {n} defiance-only suspension ({rate} per 100 students).",
+      "other": "In {year} this school reported {n} defiance-only suspensions ({rate} per 100 students)."
+    },
+    "reported": {
+      "one": "In {year} this school reported {n} defiance-only suspension.",
+      "other": "In {year} this school reported {n} defiance-only suspensions."
+    },
+    "rateUnder": "under 0.1",
+    "noneYear": "For {year}, no state number found for this school.",
+    "none": "No state number found for this school.",
+    "caveat": "This is the state's own count, side by side with the handbook. It doesn't show that the handbook caused any suspension.",
+    "source": "Source: California Department of Education suspension data, downloaded {date}.",
+    "sourceLink": "State data file",
+    "more": "More of the state's data below"
   },
   "judges": {
     "title": "By the Book in 60 seconds",
@@ -1284,5 +1308,53 @@
     },
     "schoolsTitle": "Schools in this district",
     "lawFetched": "Saved on {date} from the source linked above."
+  },
+  "ask": {
+    "title": "Ask a handbook",
+    "metaDescription": "Ask a question about a school's handbook in plain words. See the exact sentence, its page and the law beside it.",
+    "lead": "Ask about a school's rules in your own words. I show the handbook's exact sentence, its page, and the law beside it.",
+    "pickSchool": "Which school?",
+    "pickPlaceholder": "School, district or city",
+    "pickHelp": "Pick a school, then type your question.",
+    "asking": "Asking the handbook of",
+    "otherSchool": "Pick another school",
+    "schoolPage": "This school's page",
+    "label": "Your question",
+    "placeholder": "Can my kid lose recess for not finishing homework?",
+    "submit": "Ask",
+    "running": "Reading the handbook…",
+    "try": "Try one:",
+    "ex1": "Can my kid lose recess for not finishing homework?",
+    "ex2": "Can my child be suspended for being defiant?",
+    "ex3": "What happens if my child is late to school?",
+    "resultTitle": "What the handbook says",
+    "page": "Page {page}",
+    "from": "From {title}",
+    "fromYear": "From {title}, {year}",
+    "open": "Open the school's file",
+    "verdictClear": "This handbook text appears to conflict with {cite}.",
+    "verdictPossible": "This handbook text might conflict with {cite}. Our checks couldn't confirm it, so treat it as a maybe.",
+    "verdictChecked": "I check this topic under {cite}. My check did not mark this sentence as appearing to conflict with it.",
+    "verdictNotChecked": "This question isn't one of the rules I check yet.",
+    "lawSays": "What {cite} says",
+    "lawSaved": "Saved on {date} from the official source.",
+    "readLaw": "Read {cite}",
+    "notFound": "I couldn't find that in this handbook.",
+    "notFoundHelp": "I only saved the parts of each handbook about discipline and school-day rules (recess, suspension, attendance, phones, dress code and similar). Try other words, or open the school's file and search it yourself.",
+    "noText": "I don't have this school's handbook text saved, so I can't answer questions about it yet.",
+    "resting": "Ask is resting until tomorrow. Everything else on the site still works.",
+    "slowDown": "One question every 10 seconds, please. Try again in a moment.",
+    "error": "Something went wrong while reading the handbook. Please try again.",
+    "badQuestion": "Please type a question (4 to 300 characters).",
+    "dropped": {
+      "one": "The AI suggested {n} quote I couldn't find word for word on its page, so it isn't shown.",
+      "other": "The AI suggested {n} quotes I couldn't find word for word on their pages, so they aren't shown."
+    },
+    "howTitle": "How this works",
+    "how1": "I saved only the parts of each handbook about discipline and school-day rules: recess, homework, suspension, detention, attendance, phones, dress code, bullying, the bus. Code finds the sentences there that share words with your question.",
+    "how2": "An AI picks the ones that answer it. Code then checks that each quote is on its page word for word. A quote it can't find is dropped.",
+    "how3": "Whether a sentence appears to conflict with a law comes from the same checks as the rest of the site, never from the AI.",
+    "notAdvice": "This is not legal advice. It shows what the posted handbook says, not what the school does.",
+    "schoolLink": "Ask this handbook a question"
   }
 }

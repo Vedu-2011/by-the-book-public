@@ -3,6 +3,7 @@
 import { pickProof } from "@/app/_lib/proof";
 import type { Doc, Finding, RuleCard, School, SchoolResult } from "@/lib/schema";
 import type { CheckStage } from "@/lib/ui/check";
+import { HOME_EXAMPLE_CDS } from "@/lib/ui/home-example";
 import { i18n, type Translator } from "@/lib/ui/i18n";
 import { onLaws } from "@/lib/ui/laws";
 
@@ -40,7 +41,7 @@ export function pickExamples(
     return { kind, url, schoolName: school.name, district: school.district, doc };
   };
 
-  const proof = pickProof(results);
+  const proof = pickProof(results, HOME_EXAMPLE_CDS);
   const clear = proof ? make("clear", proof.finding.cds, proof.finding.sourceUrl, docOf(proof.finding.cds, proof.finding.docId)) : null;
 
   let clean: CheckExample | null = null;

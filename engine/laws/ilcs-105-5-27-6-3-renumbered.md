@@ -3,14 +3,14 @@ Status: renumbered as 105 ILCS 5/27-715 by Public Act 104-391, effective August 
 Date read: 2026-11-28
 
 ## 1. The old number's page
-Official URL: https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K27-6.3
+Official URL: https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-6.3.htm
 Exact text, as shown on that page (all of it):
 > (105 ILCS 5/27-6.3)
 > Sec. 27-6.3. (Renumbered).
 > (Source: Renumbered as 105 ILCS 5/27-715 by P.A. 104-391.)
 
 ## 2. The new number's page
-Official URL: https://www.ilga.gov/legislation/ilcs/fulltext.asp?DocName=010500050K27-715
+Official URL: https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-715.htm
 Exact text, as shown on that page:
 > (105 ILCS 5/27-715)
 > (was 105 ILCS 5/27-6.3)

@@ -24,7 +24,7 @@ import { liveIndexDates, loadStateResults, stateSummaries, totalHeadline } from 
 import { OTHER_STATES } from "@/lib/ui/states";
 import { formatDate, formatNumber, getLang, href, t, tCount } from "@/lib/ui/i18n";
 import { prefetchFor } from "@/lib/ui/prefetch";
-import { HOME_EXAMPLE_CDS, SCOPE_IN_QUESTION_DOC } from "@/lib/ui/home-example";
+import { HOME_EXAMPLE_CDS } from "@/lib/ui/home-example";
 
 /** "{n} handbooks read." with the number in the accent colour (polish 2: no tinted box behind it). */
 function Count({ text, n }: { text: string; n: number }) {
@@ -189,9 +189,6 @@ export default function HomePage() {
                 rule={proofRule}
                 excerpt={lawExcerptFor(proofRule)}
                 picture={picture}
-                // The saved record calls this one file a district handbook, but its name is the school's own
-                // (Charles_Brown_Handbook_25-26.pdf). Until the data owner checks it, only this file doesn't say whose.
-                showWhose={proof.doc?.id !== SCOPE_IN_QUESTION_DOC}
               />
             </div>
           )}

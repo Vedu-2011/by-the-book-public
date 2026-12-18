@@ -10,7 +10,7 @@ import { readCurrentDocLinks, readReplacements } from "@/engine/current-picks";
 import { recheckFields } from "@/engine/recheck";
 import { RecheckStateSchema } from "@/lib/schema";
 import { dedupeFindings, findingId, legacyFindingId } from "@/engine/decide";
-import { booksOfOtherSchools, districtFileSchools, gradesFit, linkedSchools, sameWebsite, schoolsForSchoolDoc } from "@/engine/doc-schools";
+import { booksOfOtherSchools, districtFileOwnSchool, districtFileSchools, gradesFit, linkedSchools, sameWebsite, schoolsForSchoolDoc } from "@/engine/doc-schools";
 import { RuleCardSchema } from "@/lib/schema";
 import { readSchoolList, schoolJurisdiction } from "@/engine/schools";
 import { applyCensus, hasCensusRow, readCensusVerdicts, type CensusVerdicts } from "@/engine/census-join";
@@ -210,7 +210,16 @@ export async function buildPublicData(options: BuildPublicOptions = {}) {
       cds: school.cds,
       state: schoolFindings.length ? "findings" : readable ? "none_found" : applicable.length ? "unreadable" : "no_handbook",
       findings: schoolFindings,
-      docs: applicable,
+      // Label only: a district-site file whose title or file name names exactly this school is shown as the school's
+      // own handbook. Which findings and editions count was decided above with the crawler's district label.
+      // Only when the file is attached to this one school alone (a crawled district link narrowed to it), so the same
+      // file never shows "school" here and "district" at another school.
+      docs: applicable.map((doc) => doc.scope === "district"
+        && (linksByDocId.get(doc.id) ?? []).some((link) => link.scope === "district" && link.districtCds === school.districtCds)
+        && [...districtOwnersOf(doc, school.districtCds)].join() === school.cds
+        && districtFileOwnSchool(doc, schoolsByDistrict.get(school.districtCds) ?? [])?.cds === school.cds
+        ? { ...doc, cds: school.cds, scope: "school" as const }
+        : doc),
       checkedAt: now,
     });
     await mkdir(join(outputDir, "results"), { recursive: true });

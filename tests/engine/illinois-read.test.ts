@@ -149,6 +149,28 @@ describe("public build of a state folder", () => {
     expect((await result(ilCharter.cds)).docs).toEqual([]);
   });
 
+  it("a district-site file named for one school is published as that school's own handbook; the other district file stays 'district'", async () => {
+    const lakeDoc = { ...districtDoc, id: "1a2b3c4d5e6f7081", title: "Parent Student Handbook", url: "https://maple.example.org/files/Maple_Sample_Lake_Handbook.pdf" };
+    await writeFile(join(dataDir, "documents.jsonl"), [districtDoc, lakeDoc].map((x) => JSON.stringify(x)).join("\n") + "\n");
+    await writeFile(join(dataDir, "text", `${lakeDoc.id}.jsonl`), pages.map((p) => JSON.stringify({ ...p, docId: lakeDoc.id })).join("\n") + "\n");
+    await writeFile(join(dataDir, "raw", "doc-links.jsonl"), [
+      { docId: districtDoc.id, scope: "district", cds: [], districtCds: ilSchool.districtCds, site: "https://maple.example.org/", url: districtDoc.url },
+      { docId: lakeDoc.id, scope: "district", cds: [], districtCds: ilSchool.districtCds, site: "https://maple.example.org/", url: lakeDoc.url },
+    ].map((x) => JSON.stringify(x)).join("\n") + "\n");
+    // A finding on the named file that was saved under another school of the district: the label change must not
+    // stop it from showing at the named school (it is still copied there as a district file's finding).
+    const saved = JSON.parse((await readFile(join(dataDir, "findings.jsonl"), "utf8")).trim());
+    const lakeFinding = { ...saved, id: `${ilSchool.cds}:${lakeDoc.id}:il-recess:p2`, docId: lakeDoc.id, sourceUrl: lakeDoc.url };
+    await writeFile(join(dataDir, "findings.jsonl"), [saved, lakeFinding].map((x) => JSON.stringify(x)).join("\n") + "\n");
+    await buildPublicData({ dataDir, outputDir, now: "2026-11-27T00:00:00.000Z" });
+    const lakeResult = JSON.parse(await readFile(join(outputDir, "results", `${lakeSchool.cds}.json`), "utf8"));
+    expect(lakeResult.findings.some((f: { docId: string }) => f.docId === lakeDoc.id)).toBe(ilRecess.status === "on");
+    const docsOf = async (cds: string) => (JSON.parse(await readFile(join(outputDir, "results", `${cds}.json`), "utf8")).docs as Array<{ id: string; scope: string; cds: string | null }>)
+      .map((doc) => `${doc.id}:${doc.scope}:${doc.cds}`).sort();
+    expect(await docsOf(lakeSchool.cds)).toEqual([`${districtDoc.id}:district:null`, `${lakeDoc.id}:school:${lakeSchool.cds}`].sort());
+    expect(await docsOf(ilSchool.cds)).toEqual([`${districtDoc.id}:district:null`]); // not named → not its book
+  });
+
   it("a charter that is its own district (the only school in it) gets that district's file: it is its own handbook (Prairie Crossing)", async () => {
     const own = { ...ilSchool, cds: "990020020252001", name: "Maple Sample Own Charter", district: "Maple Sample Own Charter", districtCds: "99002002025", gradeLow: "K", gradeHigh: "8", charter: true };
     const ownDoc = { ...districtDoc, id: "0a0b0c0d0e0f1011", districtCds: own.districtCds, url: "https://own.example.org/handbook.pdf" };

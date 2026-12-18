@@ -9,6 +9,8 @@ import { lawExcerptFor } from "@/app/_lib/law";
 import { FindingCard } from "@/components/finding-card";
 import { ReportMistake } from "@/components/report-mistake";
 import { StatePractice } from "@/components/state-practice";
+import { SuspensionNote } from "@/components/suspension-note";
+import { loadSuspension, suspensionForSchool } from "@/lib/ui/suspension";
 import { RepealedNote } from "@/components/repealed-note";
 import { repealedForSchool } from "@/lib/ui/deadlaw";
 import { DEFIANCE_LAW } from "@/app/_lib/proof";
@@ -135,6 +137,9 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
   const defiance = open.find((f) => f.ruleId === DEFIANCE_LAW && f.level === "clear");
   const practice = defiance ? loadDefiancePractice() : null;
   const practiceRows = defiance ? practiceForSchool(practice, school.cds, school.districtCds) : [];
+  // "Written vs. real": the state's own 2025–26 count, right under the first clear defiance finding (raw count only).
+  // No data file → no note (null), never a made-up "no state number".
+  const suspension = defiance ? suspensionForSchool(loadSuspension(), school.cds) : null;
   const deadlaw = loadDeadlaw();
   const repealedRows = repealedForSchool(deadlaw, result);
   // Clear matches lead the summary; "possible" ones are only ever a maybe.
@@ -199,7 +204,7 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
               {lawFindings.map((finding) => {
                 const n = findingNumber.get(finding.id) ?? 0;
                 const history = loadSavedHistory([finding]);
-                return (
+                const card = (
                   <FindingCard
                     key={finding.id}
                     finding={finding}
@@ -225,6 +230,16 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
                       )
                     }
                   />
+                );
+                if (!suspension || finding.id !== defiance?.id) return card;
+                return (
+                  <div key={finding.id} className="flex flex-col gap-4">
+                    {card}
+                    <SuspensionNote
+                      data={suspension}
+                      moreId={practice && practiceRows.length > 0 ? "state-data" : undefined}
+                    />
+                  </div>
                 );
               })}
             </section>

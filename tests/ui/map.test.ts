@@ -92,3 +92,13 @@ describe("map shading", () => {
     expect(clear.size).toBe(loadIndex()!.counts.handbooksWithConflict);
   });
 });
+
+describe("handbook families ignore the scope label (cfb-scope, Dec 5)", () => {
+  it("an older 'district'-labelled edition and a newer 'school'-labelled one of the same handbook stay one family", () => {
+    const cds = "99000010100001";
+    const older = { ...doc("aaaa000000000001"), title: "Sample Student Handbook", url: "https://example.org/Sample-Handbook-2024-25.pdf", schoolYear: "2024-25" };
+    const newer = { ...doc("aaaa000000000002"), title: "Sample Student Handbook", url: "https://example.org/Sample-Handbook-2025-26.pdf", schoolYear: "2025-26", scope: "school" as const, cds };
+    const families = currentFamilyByDocId([result(cds, [older, newer], [])]);
+    expect([...families.keys()]).toEqual([newer.id]); // only the newest edition counts
+  });
+});

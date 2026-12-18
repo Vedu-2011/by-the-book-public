@@ -35,8 +35,8 @@ function levelFor(card: RuleCard, t: TestPassage): "clear" | "possible" | "none"
 }
 
 describe("draft cards", () => {
-  it("there are three draft cards", () => {
-    expect(californiaDrafts.map((d) => d.card.id).sort()).toEqual(["immigration-questions", "pupil-fees", "ssn-collection"]);
+  it("there are four California draft cards", () => {
+    expect(californiaDrafts.map((d) => d.card.id).sort()).toEqual(["immigration-questions", "pupil-fees", "restraint-seclusion", "ssn-collection"]);
   });
 
   for (const { file, card } of californiaDrafts) {

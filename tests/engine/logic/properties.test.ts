@@ -6,9 +6,11 @@ import { LOGIC_RULE_IDS, loadLogicRule, type LogicRule } from "@/engine/logic/ru
 import { BEHAVIORS, GRADE_BANDS } from "@/engine/logic/vocab";
 import { CASES, DEFAULT_CTX } from "./cases";
 
-// Properties the logic must keep (prompts/RESEARCH-NOTES.md part 2), on seeded made-up cases (TypeScript checker).
+// Properties the logic must keep on seeded made-up cases (TypeScript checker).
 const RANK: Record<Verdict, number> = { none: 0, possible: 1, clear: 2 };
 const N = 300;
+// The California recess rule alone needs about two minutes of processor time, so a slower or busy computer would pass the old 120 s limit only by luck.
+const PROPERTY_TIMEOUT_MS = 600_000;
 const rules = Object.fromEntries(LOGIC_RULE_IDS.map((id) => [id, loadLogicRule(id).rule])) as Record<string, LogicRule>;
 
 describe("filling in an unknown never moves a clear", () => {
@@ -30,7 +32,7 @@ describe("filling in an unknown never moves a clear", () => {
         checked += 1;
       }
       expect(checked).toBeGreaterThan(10);
-    }, 120_000);
+    }, PROPERTY_TIMEOUT_MS);
   }
 });
 
@@ -46,7 +48,7 @@ describe("adding an exception to the law never raises the answer", () => {
         const loosened: LogicRule = { ...rules[id], forbids: rules[id].forbids.map((c, j) => (j === k ? { ...c, unless: [...c.unless, { id: "extra", when: [{ behavior: [behavior] }], words: "x" }] } : c)) };
         expect(RANK[checkHandbookRule(loosened, hr, ctx).verdict]).toBeLessThanOrEqual(RANK[before]);
       }
-    }, 120_000);
+    }, PROPERTY_TIMEOUT_MS);
   }
 });
 

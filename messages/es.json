@@ -325,7 +325,12 @@
     "testDefianceTitle": "La prueba propia de la ley sobre desafío a la autoridad",
     "rangeLow": "Con una prueba tan pequeña, la tasa real podría ser tan baja como {pct}.",
     "rangeHigh": "Con una prueba tan pequeña, la tasa real todavía podría llegar a cerca de {pct}.",
-    "costState": "Gasto de IA en leer los manuales de {state} hasta ahora: {spent}."
+    "costState": "Gasto de IA en leer los manuales de {state} hasta ahora: {spent}.",
+    "writtenVsRealTitle": "Lo escrito y lo real",
+    "writtenVsRealWhy": "Sugerido por el profesor Derek Black (derecho, Universidad de Carolina del Sur): poner lo que dice un manual al lado de lo que la escuela reporta al estado.",
+    "writtenVsRealCounts": "De las {flagged} escuelas de California cuyo manual incluye claramente la suspensión por desafío intencional: con al menos una suspensión solo por desafío intencional reportada al estado en {year}, {any}; sin ninguna, {none}; sin dato del estado, {missing}.",
+    "writtenVsRealCaveat": "Son los conteos del propio estado. Puestos al lado de los manuales, no demuestran que un manual haya causado ninguna suspensión. Cada una de estas escuelas muestra su propio número en su página.",
+    "writtenVsRealSource": "Fuente: datos de suspensiones del Departamento de Educación de California, descargados el {date}."
   },
   "notFound": {
     "title": "No encontramos la página",
@@ -634,8 +639,8 @@
   },
   "story": {
     "title": "La historia",
-    "description": "By the Book en once pasos: una oración, la ley, cómo se revisó, las copias guardadas, las cifras de California, la segunda ley de California, una regla derogada todavía impresa, Illinois, cómo funciona, con qué frecuencia acierta y qué sigue.",
-    "deckLabel": "Historia en once pasos. Use las flechas del teclado o los botones para avanzar.",
+    "description": "By the Book en diez pasos: una oración y sus copias guardadas, la ley, cómo se revisó, las cifras de California, la segunda ley de California, una regla derogada todavía impresa, Illinois, cómo funciona, con qué frecuencia acierta y qué sigue.",
+    "deckLabel": "Historia en diez pasos. Use las flechas del teclado o los botones para avanzar.",
     "ilTitle": "El siguiente estado: Illinois tiene su propia ley sobre el recreo",
     "ilSoon": "Illinois: próximamente",
     "prev": "Paso anterior",
@@ -688,7 +693,7 @@
       "next": "Próximamente"
     },
     "ending": "Las reglas que afectan a los niños deben cumplir la ley. Ahora cualquiera puede revisar.",
-    "methodLink": "La historia en once pasos (hecha para el video)"
+    "methodLink": "La historia en diez pasos (hecha para el video)"
   },
   "og": {
     "source": "Página {page} de {title}",
@@ -917,6 +922,25 @@
     "definition": "Definición del estado: {text}",
     "source": "Fuente: {name}, consultada el {date}.",
     "sourceLink": "Archivo de datos del estado {i}"
+  },
+  "suspensionNote": {
+    "label": "Lo escrito y lo real",
+    "lead": "Este manual incluye la suspensión por desafío intencional.",
+    "reportedRate": {
+      "one": "En {year}, esta escuela reportó {n} suspensión solo por desafío intencional ({rate} por cada 100 estudiantes).",
+      "other": "En {year}, esta escuela reportó {n} suspensiones solo por desafío intencional ({rate} por cada 100 estudiantes)."
+    },
+    "reported": {
+      "one": "En {year}, esta escuela reportó {n} suspensión solo por desafío intencional.",
+      "other": "En {year}, esta escuela reportó {n} suspensiones solo por desafío intencional."
+    },
+    "rateUnder": "menos de 0.1",
+    "noneYear": "Para {year}, no encontramos un dato del estado para esta escuela.",
+    "none": "No encontramos un dato del estado para esta escuela.",
+    "caveat": "Es el conteo del propio estado, al lado del manual. No demuestra que el manual haya causado ninguna suspensión.",
+    "source": "Fuente: datos de suspensiones del Departamento de Educación de California, descargados el {date}.",
+    "sourceLink": "Archivo de datos del estado",
+    "more": "Más datos del estado, más abajo"
   },
   "judges": {
     "title": "By the Book en 60 segundos",
@@ -1284,5 +1308,53 @@
     },
     "schoolsTitle": "Escuelas de este distrito",
     "lawFetched": "Guardado el {date} desde la fuente enlazada arriba."
+  },
+  "ask": {
+    "title": "Pregúntele a un manual",
+    "metaDescription": "Haga una pregunta sobre el manual de una escuela con sus propias palabras. Vea la frase exacta, su página y la ley al lado.",
+    "lead": "Pregunte sobre las reglas de una escuela con sus propias palabras. Le muestro la frase exacta del manual, su página y la ley al lado.",
+    "pickSchool": "¿Qué escuela?",
+    "pickPlaceholder": "Escuela, distrito o ciudad",
+    "pickHelp": "Elija una escuela y luego escriba su pregunta.",
+    "asking": "Preguntando al manual de",
+    "otherSchool": "Elegir otra escuela",
+    "schoolPage": "Página de esta escuela",
+    "label": "Su pregunta",
+    "placeholder": "¿Le pueden quitar el recreo a mi hijo por no terminar la tarea?",
+    "submit": "Preguntar",
+    "running": "Leyendo el manual…",
+    "try": "Pruebe una:",
+    "ex1": "¿Le pueden quitar el recreo a mi hijo por no terminar la tarea?",
+    "ex2": "¿Pueden suspender a mi hijo por desafiar al maestro?",
+    "ex3": "¿Qué pasa si mi hijo llega tarde a la escuela?",
+    "resultTitle": "Lo que dice el manual",
+    "page": "Página {page}",
+    "from": "De {title}",
+    "fromYear": "De {title}, {year}",
+    "open": "Abrir el archivo de la escuela",
+    "verdictClear": "Este texto del manual parece estar en conflicto con {cite}.",
+    "verdictPossible": "Este texto del manual podría estar en conflicto con {cite}. Nuestras revisiones no pudieron confirmarlo, así que tómelo como un quizás.",
+    "verdictChecked": "Reviso este tema según {cite}. Mi revisión no marcó esta frase como en aparente conflicto con esa ley.",
+    "verdictNotChecked": "Esta pregunta todavía no es una de las reglas que reviso.",
+    "lawSays": "Lo que dice {cite}",
+    "lawSaved": "Guardado el {date} de la fuente oficial.",
+    "readLaw": "Leer {cite}",
+    "notFound": "No encontré eso en este manual.",
+    "notFoundHelp": "Solo guardé las partes de cada manual sobre disciplina y las reglas del día escolar (recreo, suspensión, asistencia, teléfonos, código de vestimenta y temas parecidos). Pruebe con otras palabras, o abra el archivo de la escuela y búsquelo usted.",
+    "noText": "No tengo guardado el texto del manual de esta escuela, así que todavía no puedo responder preguntas sobre él.",
+    "resting": "Las preguntas descansan hasta mañana. Todo lo demás del sitio sigue funcionando.",
+    "slowDown": "Una pregunta cada 10 segundos, por favor. Inténtelo de nuevo en un momento.",
+    "error": "Algo salió mal al leer el manual. Inténtelo de nuevo.",
+    "badQuestion": "Escriba una pregunta (de 4 a 300 caracteres).",
+    "dropped": {
+      "one": "La IA sugirió {n} cita que no encontré palabra por palabra en su página, así que no se muestra.",
+      "other": "La IA sugirió {n} citas que no encontré palabra por palabra en sus páginas, así que no se muestran."
+    },
+    "howTitle": "Cómo funciona",
+    "how1": "Solo guardé las partes de cada manual sobre disciplina y las reglas del día escolar: recreo, tareas, suspensión, detención, asistencia, teléfonos, código de vestimenta, acoso, el autobús. El código busca ahí las oraciones que comparten palabras con su pregunta.",
+    "how2": "Una IA elige las que la responden. Luego el código comprueba que cada cita esté en su página palabra por palabra. Una cita que no encuentra se descarta.",
+    "how3": "Si una frase parece estar en conflicto con una ley lo deciden las mismas revisiones que el resto del sitio, nunca la IA.",
+    "notAdvice": "Esto no es asesoría legal. Muestra lo que dice el manual publicado, no lo que hace la escuela.",
+    "schoolLink": "Hágale una pregunta a este manual"
   }
 }

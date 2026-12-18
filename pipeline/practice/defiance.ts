@@ -48,7 +48,8 @@ function hasSuppressedCell(row: CdeRow): boolean {
 }
 
 export function parseCdeTsv(contents: string): CdeRow[] {
-  const [headerLine, ...lines] = contents.replace(/^\uFEFF/, "").trimEnd().split(/\r?\n/);
+  // Strip only trailing line breaks: trimEnd() would also eat an empty last cell (a trailing tab) in the last row.
+  const [headerLine, ...lines] = contents.replace(/^\uFEFF/, "").replace(/(?:\r?\n)+$/, "").split(/\r?\n/);
   if (!headerLine) throw new Error("CDE file is empty");
   const headers = headerLine.split("\t");
   const required = ["AcademicYear", "AggregateLevel", "CountyCode", "DistrictCode", "SchoolCode", "CountyName", "DistrictName", "SchoolName", "CharterYN", "ReportingCategory", "CumulativeEnrollment", "Total Suspensions", "Unduplicated Count of Students Suspended (Defiance-Only)", "Suspension Count Defiance-Only"];

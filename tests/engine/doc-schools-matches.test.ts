@@ -1,7 +1,7 @@
 // School ↔ file matches from the defiance hand-check (docs/HANDCHECK-defiance.md, Nov 27, 2026). Real names, made-up rows.
 import { describe, expect, it } from "vitest";
 import type { School } from "@/lib/schema";
-import { booksOfOtherSchools, districtFileSchools, schoolsForSchoolDoc } from "@/engine/doc-schools";
+import { booksOfOtherSchools, districtFileOwnSchool, districtFileSchools, schoolsForSchoolDoc } from "@/engine/doc-schools";
 import { quoteGradeBand } from "@/engine/validate";
 
 const school = (cds: string, name: string, gradeLow: string, gradeHigh: string, charter: boolean, district: string, districtCds: string, website: string | null = null): School =>
@@ -32,6 +32,47 @@ describe("a file that names one school belongs to that school", () => {
   it("school file linked to a charter but naming another district school goes to the named school", () => {
     const losBanos = file("26-27 Los Banos Valley Student & Family Handbook", "26-27LosBanosValleyStudentFamilyHandbook.pdf");
     expect(byName(schoolsForSchoolDoc(losBanos, [merced[0]], [merced[0]], merced))).toEqual(["Valley Los Banos Community"]);
+  });
+});
+
+describe("a district-site file that names one school is shown as that school's own book (made-up names, Dec 5)", () => {
+  const sv = "Sample Valley Union Elementary";
+  const valley = [
+    school("99000000000101", "Marigold F. Creek Elementary", "K", "5", false, sv, "99000000000100"),
+    school("99000000000102", "Foxglove C. Hollow Middle", "6", "8", false, sv, "99000000000100"),
+    school("99000000000103", "Juniper Ridge Elementary", "K", "5", false, sv, "99000000000100"),
+  ];
+  it("'Marigold_Creek_Handbook_25-26.pdf' (a generic title) → Marigold F. Creek Elementary", () => {
+    expect(districtFileOwnSchool(file("Parent Student Handbook", "Marigold_Creek_Handbook_25-26.pdf"), valley)?.name).toBe("Marigold F. Creek Elementary");
+  });
+  it("a file that names no school, or a one-school district, has no own school", () => {
+    expect(districtFileOwnSchool(file("2024-2025 Student Parent Handbook", "Student_Parent_Handbook_2024-2025.pdf"), valley)).toBeNull();
+    expect(districtFileOwnSchool(file("Parent Student Handbook", "Marigold_Creek_Handbook_25-26.pdf"), [valley[0]])).toBeNull();
+  });
+  it("a file that names another school too has no single own school, even when one name scores higher", () => {
+    expect(districtFileOwnSchool(file("Marigold Creek and Juniper Ridge Handbook", "MarigoldCreek_JuniperRidge.pdf"), valley)).toBeNull();
+    expect(districtFileOwnSchool(file("Marigold Creek and Foxglove Elementary Student Handbook", "handbook.pdf"), valley)).toBeNull();
+  });
+  it("a school folder in the link does not make a generic district file the school's own", () => {
+    expect(districtFileOwnSchool(file("Student Handbook", "schools/MarigoldCreek/files/Student_Handbook.pdf"), valley)).toBeNull();
+  });
+  it("a web page titled after the school site hosting it is not the school's own book", () => {
+    const page = { ...file("Code of Conduct - Marigold F. Creek Elementary", "code-of-conduct"), kind: "html" };
+    expect(districtFileOwnSchool(page, valley)).toBeNull();
+    expect(districtFileOwnSchool({ ...page, kind: "pdf" }, valley)?.name).toBe("Marigold F. Creek Elementary");
+  });
+  it("still a district book: 'District' in the name, a district abbreviation, or a high-school file at a K-5 school", () => {
+    const lakeside = [
+      school("99000000000201", "LSUSD Home School", "K", "12", false, "Lakeside Sample Unified", "99000000000200"),
+      school("99000000000202", "Sample Lakeside Elementary", "K", "5", false, "Lakeside Sample Unified", "99000000000200"),
+    ];
+    expect(districtFileOwnSchool(file("LSUSD Parent Handbook 2026-27", "LSUSDParentHandbook2026-27EnglishFINAL.pdf"), lakeside)).toBeNull();
+    expect(districtFileOwnSchool(file("2026-2027 Marigold Creek District Handbook", "Marigold_Creek_District_Handbook.pdf"), valley)).toBeNull();
+    const pinecrest = [
+      school("99000000000301", "Pinecrest Elementary", "K", "6", false, "Sample Rapids", "99000000000300"),
+      school("99000000000302", "Sample Rapids Middle", "6", "8", false, "Sample Rapids", "99000000000300"),
+    ];
+    expect(districtFileOwnSchool(file("Pinecrest High School Student Handbook 2026-27", "PinecrestHighSchoolStudentHandbook2026-27FINAL.pdf"), pinecrest)).toBeNull();
   });
 });
 

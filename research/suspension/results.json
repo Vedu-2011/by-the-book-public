@@ -1,0 +1,98 @@
+{
+  "year": "2025-26",
+  "handbookSchoolsRead": 130,
+  "clearFindingSchools": 3,
+  "noDefianceFindingSchools": 121,
+  "eligibleHandbookSchools": 124,
+  "ambiguousFindingSchoolsExcluded": 6,
+  "exactCDSMatches": 122,
+  "noExactCDSMatch": 2,
+  "matchedWithObservedDefianceCount": 122,
+  "matchedWithFRPM": 122,
+  "completeCaseN": 122,
+  "groups": {
+    "clearFinding": {
+      "n": 3,
+      "meanDefianceSuspensionsPer100": 0.0
+    },
+    "noDefianceFinding": {
+      "n": 119,
+      "meanDefianceSuspensionsPer100": 0.06337094538768218
+    }
+  },
+  "olsDistrictFixedEffects": {
+    "n": 122,
+    "clusters": 36,
+    "estimable": true,
+    "effectPer100": -0.07995208059202186,
+    "ci95": [
+      -0.5350342936932226,
+      0.3751301325091789
+    ],
+    "se": 0.23218480260265348,
+    "parameters": [
+      "intercept",
+      "clearHandbook",
+      "logEnrollment",
+      "gradeSpan",
+      "frpmShare",
+      "asian",
+      "black",
+      "americanIndian",
+      "filipino",
+      "hispanic",
+      "pacificIslander",
+      "twoOrMore",
+      "notReported",
+      "district:0161143",
+      "district:0161200",
+      "district:0175101",
+      "district:0461523",
+      "district:0761713",
+      "district:0761739",
+      "district:0761754",
+      "district:0961903",
+      "district:0961978",
+      "district:1663891",
+      "district:1964311",
+      "district:1964733",
+      "district:1964881",
+      "district:1973445",
+      "district:2465862",
+      "district:2766134",
+      "district:2866266",
+      "district:3066464",
+      "district:3166951",
+      "district:3367231",
+      "district:3667587",
+      "district:3667710",
+      "district:3667843",
+      "district:3667850",
+      "district:3767991",
+      "district:3768296",
+      "district:3768338",
+      "district:3768452",
+      "district:4169039",
+      "district:4369674",
+      "district:4469815",
+      "district:4870565",
+      "district:4970706",
+      "district:4973882",
+      "district:5673759"
+    ]
+  },
+  "districtClusteredDistrictFixedEffects": {
+    "n": 122,
+    "clusters": 36,
+    "districtsWithBothGroups": 1,
+    "estimable": false,
+    "reason": "district-clustered inference is not supported: fewer than two districts contain both handbook groups"
+  },
+  "treatmentDistricts": 2,
+  "districtsWithBothGroups": 1,
+  "limitations": [
+    "CDE suspension counts are school-level and include TK where offered, so a K\u20135-only outcome cannot be isolated",
+    "district-clustered inference is not supported with only one district containing both handbook groups",
+    "Census Day race groups must reconcile to the reported TA enrollment total; explicit suppressed values stay missing"
+  ]
+}

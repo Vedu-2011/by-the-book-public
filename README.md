@@ -2,13 +2,26 @@
 
 Live site: https://getbythebook.vercel.app
 
+Built from Nov 25, 2026. Day-by-day build log: [docs/BUILD-LOG.md](docs/BUILD-LOG.md).
+
+## Start here: one finding, two minutes
+
+Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599) on the live site. Read the page 19 quote in the school's own 2025–26 handbook ("Loss of recess may be issued by any staff member…"), then open California Education Code § 49056 beside it. This handbook text appears to conflict with that law. A text match does not prove how the school applied the wording.
+
+- **Demo video:** (link added when the video is posted)
+- **Live site:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
+- **Reproduce my numbers:** `npm ci`, then `npm run reproduce`. It needs Node.js 22.12 or newer (I ran it on Node 26.3) and no API keys.
+
+Live site: https://getbythebook.vercel.app
+
 Built from Nov 25, 2026; this public copy has one commit. Day-by-day build log: [docs/BUILD-LOG.md](docs/BUILD-LOG.md).
 
 **What it does:** compares selected public school handbook sentences with the state law and shows the evidence.
 **For whom:** families, students, educators and judges who want to check a handbook statement themselves.
 **The number:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Neither index has a separate accuracy benchmark. None are marked fixed.
 **Live link:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
-**Check one finding yourself:** open [Capri Elementary](https://getbythebook.vercel.app/school/43693936046536), inspect the page 31 quote and handbook link, then open California Education Code § 49056 beside it.
+**Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)
+**Check one finding yourself:** open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599) (Mother Lode Union Elementary, El Dorado), read the page 19 quote in the school's own 2025–26 handbook ("Loss of recess may be issued by any staff member…"), then open California Education Code § 49056 beside it. A text match does not prove how the school applied the wording. [Capri Elementary](https://getbythebook.vercel.app/school/43693936046536) is a separate example with saved copies of its handbook pages.
 
 Read the [technical overview](docs/TECHNICAL.md), [Arbiter write-up](docs/DEVPOST-arbiter.md), and [gallery captions](docs/gallery/devpost/README.md).
 
@@ -36,15 +49,13 @@ Hannah R. Thompson, Director, Nutrition Policy Institute, University of Californ
 
 ## Check my numbers yourself
 
-After installing dependencies, run one command:
+You need Node.js 22.12 or newer (the test runner, Vitest 5, requires 22.12+, 24, or 26+; the reproduction below was run on Node 26.3 and npm 11.16 with no API keys). After `npm ci`, run one command:
 
 ```sh
 npm run reproduce
 ```
 
 It prints one table and checks the saved passage benchmarks for all three rules, both plain-AI comparison rounds, whole-handbook answers, the word-search comparison, repealed/renumbered-law totals, the README/Devpost number checker, and 32 adversarial traps. It uses committed saved answers and makes no AI calls. A passing run means the reproduced values match the checked-in snapshots, including any reported trap failures.
-
-[![CI](https://github.com/Vedu-2011/by-the-book/actions/workflows/ci.yml/badge.svg?branch=next)](https://github.com/Vedu-2011/by-the-book/actions/workflows/ci.yml)
 
 ## How it works
 
@@ -66,7 +77,7 @@ graph LR
 
 ## Limits
 
-The snapshots cover California, Illinois, Minnesota, and Oklahoma, not every handbook or every law. Online availability and text quality limit what can be read. A clear match is an evidence flag, not a legal determination or proof of how a school applied a policy. The checks can miss passages outside their rule-card scope; possible results call for a closer look at the source and law. A nightly no-AI workflow checks whether published quotes remain in their source files and opens a pull request with dated results; absence is reported as “not there now,” not as a legal outcome. Some saved law text may be outdated, including the California recess text called out in [`prompts/RESEARCH-NOTES.md`](prompts/RESEARCH-NOTES.md). This is not legal advice.
+The snapshots cover California, Illinois, Minnesota, and Oklahoma, not every handbook or every law. Online availability and text quality limit what can be read. A clear match is an evidence flag, not a legal determination or proof of how a school applied a policy. The checks can miss passages outside their rule-card scope; possible results call for a closer look at the source and law. A nightly no-AI workflow checks whether published quotes remain in their source files and opens a pull request with dated results; absence is reported as “not there now,” not as a legal outcome. Saved law text is the official text as read on the date recorded in each file in [`engine/laws/`](engine/laws/) (the California recess text was replaced with the official text on Nov 28, 2026; see [`docs/LAW-AUDIT.md`](docs/LAW-AUDIT.md)); a law can be amended after that date. This is not legal advice.
 
 ## Credits
 
@@ -106,6 +117,8 @@ To verify the README and Devpost number claims against the checked-in sources, r
 **More current evidence.** The California repealed-law scan found 14 files citing Education Code § 44807.5 among 1,308 distinct readable files. Eight files print the former rule, covering 30 schools; six are for school years after repeal and two are older copies. Six other files cite only the section number. The 1,308 scanned files are a separate measure from the index’s 1,294 handbook groups, grouped by link owner. Illinois had 0 of 376 scanned files citing old section 27-6.3. The production read-only API serves all four states; its API and four read-only MCP tools use published data and make no AI calls or writes. See `docs/DEADLAW.md` and `docs/API.md`.
 
 ## Run it locally
+
+Node.js 22.12 or newer.
 
 ```sh
 npm ci

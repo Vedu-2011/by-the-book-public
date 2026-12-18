@@ -1,5 +1,5 @@
 // /story — made to be screen-recorded for the video (docs/VIDEO-SCRIPT.md), one full-screen step per shot:
-// 1 the Campbell sentence · 2 the law · 3 the saved copies · 4 California's numbers + map · 5 Illinois (its numbers,
+// 1 the home page's example sentence · 2 the law · 3 the saved copies · 4 California's numbers + map · 5 Illinois (its numbers,
 // one quote and its law; "coming soon" until its card is on) · 6 how it works · 7 how often it's right (California's
 // test beside Illinois's) · 8 the laws next. Every number and sentence comes from public-data or the rule cards.
 // Not in the nav; linked from /method only. A step whose data is missing is left out rather than faked.
@@ -9,6 +9,7 @@ import type { SchoolResult } from "@/lib/schema";
 import { lawExcerptFor } from "@/app/_lib/law";
 import { DEFIANCE_LAW, FEATURED_DEFIANCE_CDS, pickLawProof, pickProof } from "@/app/_lib/proof";
 import { labelledBenchRows } from "@/components/accuracy-test";
+import { HOME_EXAMPLE_CDS } from "@/lib/ui/home-example";
 import { HandbookPage, LawSlip, ProofPair } from "@/components/handbook-page";
 import { CheckNext, lawName } from "@/components/laws";
 import { SavedCopies } from "@/components/saved-copies";
@@ -270,7 +271,7 @@ function repealedSlide(results: readonly SchoolResult[]): Slide | null {
 export default function StoryPage() {
   const results = loadAllResults();
   const index = loadIndex();
-  const proof = pickProof(results);
+  const proof = pickProof(results, HOME_EXAMPLE_CDS);
   const school = proof ? loadSchool(proof.finding.cds) : null;
   const rule = proof ? loadRule(proof.finding.ruleId) : null;
   const history = proof ? loadSavedHistory([proof.finding]) : null;
@@ -329,6 +330,15 @@ export default function StoryPage() {
           </div>
           <p className="mt-8 text-[clamp(1rem,1.3vw,1.4rem)] text-paper/85">
             {t("story.s1Caption", { school: school.name, district: school.district, page: pageLabel })}
+          </p>
+          {/* Which handbook, the day it was read, and the school's own file (the wording rule: always show the source). */}
+          <p data-testid="story-source" className="mt-2 text-[clamp(0.95rem,1.1vw,1.2rem)] text-paper/85">
+            {displayTitle(proof.doc)}
+            {proof.doc?.fetchedAt && <> · {t("school.readOn", { date: formatDate(proof.doc.fetchedAt) })}</>}
+            {" · "}
+            <a href={proof.finding.sourceUrl} className="text-paper underline">
+              {t("school.openFile")}
+            </a>
           </p>
           {sentenceTimes && (
             <div className="mt-5 text-[clamp(0.95rem,1.1vw,1.2rem)]">

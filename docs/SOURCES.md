@@ -11,6 +11,13 @@ Planner opened or searched each of these on Nov 24–25, 2026. "Snippet only" = 
 - Illinois play time, School Code § 27-715 (formerly § 27-6.3; renumbered by P.A. 104-391)
   - Official text: https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-715.htm (read Nov 26, 2026)
   - The former section number is now a stub: https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-6.3.htm
+- Restraint and seclusion, Education Code §§ 49005–49005.8 (DRAFT card only, off on the site)
+  - Official text, read Dec 5, 2026 in a real browser: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=49005.8&lawCode=EDC (and 49005, 49005.1, 49005.2, 49005.4, 49005.6). Saved word for word in engine/laws/edc-49005.md; notes in docs/laws/restraint-seclusion.md.
+  - Also read the same day (no card): § 56521.1 (emergency interventions, engine/laws/edc-56521-1.md) and § 48915.5 (discipline of students with exceptional needs, engine/laws/edc-48915-5.md). Why no card: docs/SPECIAL-ED.md.
+- Minnesota recess detention, Minnesota Statutes § 121A.611
+  - Official text (Office of the Revisor of Statutes): https://www.revisor.mn.gov/statutes/2026/cite/121A.611 — the link the live /mn page uses (checked Dec 17, 2026)
+- Oklahoma recess, 70 O.S. § 11-103.9(D): “No student shall be prohibited from participating in recess as a form of discipline.”
+  - Enrolled bill on the Oklahoma Legislature site: https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1481%20ENR.PDF — the link the live /ok page uses (checked Dec 17, 2026)
 - Recess, Education Code § 49056
   - Section text (unofficial copy): https://codes.findlaw.com/ca/education-code/edc-sect-49056/ (snippet only)
   - Bill that added it, SB 291, chaptered text: https://legiscan.com/CA/text/SB291/2023 (snippet only)
@@ -51,8 +58,25 @@ Planner opened or searched each of these on Nov 24–25, 2026. "Snippet only" = 
   `labels-claude.csv` and `labels-codex.csv` (the two readers), and `GUIDE.md` (what the readers were told). Method and
   results: [docs/CENSUS.md](CENSUS.md), section "Minnesota and Oklahoma". These are our own files, not an outside source.
 
+- California school suspension counts, 2025–26 ("Written vs. real" note on school pages + one line on /method):
+  California Department of Education [suspension data page](https://www.cde.ca.gov/ds/ad/filessd.asp), file
+  [suspension26.txt](https://www3.cde.ca.gov/demo-downloads/discipline/suspension26.txt), field definitions
+  https://www.cde.ca.gov/ds/ad/fssd.asp. Downloaded Dec 5, 2026 (same SHA-256 `d367d6b6…52ee4` as the Nov 28 copy in
+  docs/PRACTICE.md; the publisher refuses any other file). Columns used: `CumulativeEnrollment`,
+  `Total Suspensions`, `Suspension Count Defiance-Only` (school rows, all students). Built into
+  `public-data/live/suspension/ca.json` by `research/suspension/build-site-data.ts`; the /method line comes from
+  `public-data/live/suspension/summary.json` (`research/suspension/build-summary.ts`). A `*` (hidden by the state for
+  privacy) stays empty and the page says no state number was found.
+
 - Saved copies of handbook pages: Internet Archive Wayback Machine, https://web.archive.org (CDX API; how we used it
   and its terms: docs/ARCHIVE.md). Shown on school/district pages with a link to every copy.
+
+- Showcase handbook (home page, /story and the saved clear example on /check): Charles F. Brown Elementary (Mother Lode
+  Union Elementary, El Dorado), Parent Student Handbook 2025–26, 21 pages:
+  https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2737/cbala/3305509/Charles_Brown_Handbook_25-26.pdf
+  Read Nov 25, 2026 (fetched Nov 26 UTC); the school's own file. The page 19 sentence "Loss of recess may be issued by
+  any staff member…" is the published finding in `public-data/live/results/09619296005599.json`, checked against
+  California Education Code § 49056. Capri Elementary is the separate example for saved copies (see /judges).
 
 ## Real handbooks already seen (use these as the first real tests)
 1. Mesa Union School, 2025–26 student/parent handbook (TK–8, Ventura County):
@@ -93,6 +117,14 @@ address is listed here.
   looked at example findings. Exact words: "This is really great work." (Her permission covers this one line only.)
 - **Hannah R. Thompson**, Director, Nutrition Policy Institute, University of California. Permission given by email,
   Dec 1, 2026. She looked at example findings. Exact words: "What amazing work... this could be incredibly useful."
+- **Derek Black**, law professor, University of South Carolina, author of *Ending Zero Tolerance*. He read three example
+  findings and wrote in an email on Dec 2, 2026 that he was "flattered and very impressed". He approved quoting that
+  Dec 2 email in writing on Dec 6, 2026 (planner record, `_coord/BY-THE-BOOK-STORY.md`). Only words from that email may
+  be quoted; nothing from the Dec 3 phone call.
+
+- **Derek Black**, law professor, University of South Carolina. Email of Dec 2, 2026 (permission on file per the
+  planner): he suggested comparing what handbooks say with the suspensions schools actually report. The site says
+  only "suggested by Prof. Derek Black" on /method; no quote of his words is used.
 
 ## Numbers we might quote (open the original and confirm the wording before any goes public)
 - An Assembly committee analysis of SB 291 cites a Gallup poll in which 77% of principals reported taking recess

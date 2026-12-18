@@ -6,6 +6,7 @@ import { HandbookPreview } from "@/components/handbook-preview";
 import { pickProof } from "@/app/_lib/proof";
 import { loadAllResults, loadRule, loadRules, loadSchool } from "@/lib/ui/data";
 import { checkedLaws, pickExamples } from "@/lib/ui/check-view";
+import { HOME_EXAMPLE_CDS } from "@/lib/ui/home-example";
 import { href, t } from "@/lib/ui/i18n";
 import { prefetchFor } from "@/lib/ui/prefetch";
 
@@ -14,7 +15,7 @@ export function generateMetadata(): Metadata {
 }
 
 function Preview() {
-  const proof = pickProof(loadAllResults());
+  const proof = pickProof(loadAllResults(), HOME_EXAMPLE_CDS);
   const rule = proof && loadRule(proof.finding.ruleId);
   if (!proof || !rule) return null;
   return (

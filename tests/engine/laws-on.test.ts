@@ -30,7 +30,8 @@ describe("needsPunishment", () => {
   });
   it("only non-punishment laws and the assignment-protection policy switch it off", async () => {
     const off = (await loadAllCards()).filter((card) => card.needsPunishment === false).map((card) => card.id).sort();
-    expect(off).toEqual(["immigration-questions", "pupil-fees", "ssn-collection", "wv-recess"]);
+    // restraint-seclusion: prone restraint and locked seclusion are banned even when they are not a punishment.
+    expect(off).toEqual(["immigration-questions", "pupil-fees", "restraint-seclusion", "ssn-collection", "wv-recess"]);
   });
 });
 
