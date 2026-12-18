@@ -1356,5 +1356,73 @@
     "how3": "Si una frase parece estar en conflicto con una ley lo deciden las mismas revisiones que el resto del sitio, nunca la IA.",
     "notAdvice": "Esto no es asesoría legal. Muestra lo que dice el manual publicado, no lo que hace la escuela.",
     "schoolLink": "Hágale una pregunta a este manual"
+  },
+  "fixCheck": {
+    "title": "¿Sigue ahí la frase?",
+    "answer": {
+      "still-there": "Sigue en la copia guardada más reciente",
+      "removed": "No está en una copia guardada posterior",
+      "added-after-law": "Se agregó después de que entró en vigor la ley",
+      "cant-tell": "No se puede saber"
+    },
+    "reason": {
+      "no-saved-copy": "El Internet Archive nunca guardó este enlace del manual, así que no hay una copia anterior para comparar.",
+      "none-readable": "El Internet Archive guardó este enlace, pero no se pudo leer ninguna de sus copias (un escaneo sin texto, un archivo cortado o una página de enlaces).",
+      "never-in-a-readable-copy": "Las copias guardadas que se pudieron leer son otras versiones del archivo y ninguna tiene esta frase, así que no puedo decir cuándo apareció.",
+      "other-file": "Las únicas copias legibles son de otro archivo de manual de esta escuela (otro año o una página de inicio), así que no dicen nada sobre este."
+    },
+    "older": "Copia guardada anterior",
+    "newer": "Copia guardada posterior",
+    "newest": "Copia guardada más reciente que se pudo leer",
+    "has": "la frase está.",
+    "hasNot": "la frase no está.",
+    "open": "Abrir la copia del {date}",
+    "single": "Solo se pudo leer una copia guardada, así que no hay una copia anterior para comparar. Muestra que la frase estaba ese día, no que nunca cambió.",
+    "lawStart": "La ley entró en vigor el {date}.",
+    "sentenceLabel": "La frase que busqué, palabra por palabra:",
+    "credit": "Copias del Internet Archive, revisadas palabra por palabra con código, sin IA. Una copia guardada muestra lo que decía el archivo ese día. No muestra por qué cambió una frase ni quién la cambió. Puede que la escuela tenga hoy un archivo más nuevo.",
+    "allSchools": "Ver esta revisión para todas las escuelas",
+    "olderLacked": "Una copia guardada anterior no tenía la frase."
+  },
+  "fixed": {
+    "title": "¿Siguen las frases señaladas en copias guardadas posteriores?",
+    "metaDescription": "Para cada frase de manual que By the Book señala, copias anteriores y posteriores guardadas por el Internet Archive, revisadas palabra por palabra: sigue ahí, no está en una copia posterior o no se puede saber.",
+    "lead": "Para cada frase de manual que señalo, la busqué palabra por palabra en las copias fechadas del mismo archivo que guardó el Internet Archive. Sin IA. Una copia que no se pudo leer nunca cuenta como que la frase está o no está.",
+    "headlineNone": "Hasta ahora, a ninguna copia guardada le falta una frase señalada que sí tenía una copia anterior.",
+    "headline": {
+      "one": "{n} hallazgo señalado no está en una copia guardada posterior.",
+      "other": "{n} hallazgos señalados no están en una copia guardada posterior."
+    },
+    "tableTitle": "Hallazgos señalados, por estado",
+    "tableNote": "Un hallazgo = una frase señalada en una escuela. Muchas escuelas pueden compartir un manual, así que {findings} hallazgos vienen de {rows} frases de manuales.",
+    "colState": "Estado",
+    "colTotal": "Total",
+    "total": "Todos",
+    "outcome": {
+      "still-there": "Sigue ahí",
+      "removed": "No está en una copia posterior",
+      "added-after-law": "Agregado después de la ley",
+      "cant-tell": "No se puede saber"
+    },
+    "reasonsTitle": "Por qué \"no se puede saber\"",
+    "reason": {
+      "no-saved-copy": "el Internet Archive nunca guardó ese enlace del manual",
+      "none-readable": "guardado, pero no se pudo leer ninguna copia",
+      "never-in-a-readable-copy": "las copias legibles son otras versiones y ninguna tiene la frase",
+      "other-file": "solo se pudo leer otro archivo de la escuela"
+    },
+    "reasonLine": "{n}: {reason}",
+    "removedTitle": "Escuelas cuya frase señalada no está en una copia guardada posterior",
+    "removedNone": "Ninguna por ahora: ninguna copia anterior con la frase va seguida de una copia posterior legible sin ella.",
+    "removedThen": "En la copia del {date}",
+    "removedNow": "No está en la copia del {date}",
+    "limitsTitle": "Lo que esto puede y no puede mostrar",
+    "limitSingle": "{n} de las {m} frases de manuales que siguen ahí dependen de una sola copia guardada legible. Eso muestra que la frase estaba ese día, no que nunca cambió.",
+    "limitNoCopy": "\"No se puede saber\" por falta de copia guardada significa que el Internet Archive nunca guardó el archivo, no que la frase nunca estuvo.",
+    "limitWhy": "Una copia guardada muestra lo que decía el archivo ese día. No muestra por qué ya no está una frase ni quién cambió el archivo, y no muestra lo que hace la escuela.",
+    "limitNewer": "La copia guardada más reciente puede ser más antigua que la página de la escuela hoy. Puede que la escuela haya cambiado el archivo después.",
+    "limitStates": "{states} todavía no están en esta revisión.",
+    "checkedOn": "Copias guardadas revisadas el {date}.",
+    "noData": "Esta revisión no está disponible ahora."
   }
 }

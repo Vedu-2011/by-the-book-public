@@ -27,6 +27,7 @@ The daily commit totals and test total above are a historical snapshot through N
 
 - **Dec 6–16, 2026:** no new commits on `origin/next` or `origin/main`. Production stayed at the Dec 5 release (`cb90bf3f9`). On a branch, California school suspension counts were added Dec 6 (`ceed306c7`, `feat/suspension-data`).
 - **Dec 17, 2026, branches (not live yet):** the Ask your handbook page (`feat/ask-slim`; first written Dec 5 in `ecf593f1b`, `1cd56d502` and `96f182027`, rebased and finished Dec 17 through `62005c01c`) and written vs. real suspension counts on school pages (`165b72a86` through `e1378945f`, which reached `next` on Dec 17 but not production). The nightly re-check job (built before Nov 30) also refreshed its saved results on a branch (`a9efed995`); that is a data refresh, not new code. Move each one up into a dated line when it reaches `next`.
+- **Dec 17, 2026, FRONTIER//26 and ForgeHacks new work:** "Did schools fix it?" — the saved-copy data (`b761c29c2` through `84a43fcf3`, docs/HISTORY-FIX.md) and its screens: an "Is the sentence still there?" block under each covered finding on California and Illinois school pages, and the `/fixed` page (EN + ES) with counts by state recomputed from the data and the list of schools whose flagged sentence is not in a later saved copy (none so far) (`13bef7c7e` onward, branch `feat/history-fix-ui`).
 
 ## Current published snapshot
 

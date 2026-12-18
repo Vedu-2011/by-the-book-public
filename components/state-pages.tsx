@@ -6,6 +6,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DocFile } from "@/components/doc-file";
 import { FindingCard } from "@/components/finding-card";
+import { FixCheck } from "@/components/fix-check";
+import { FIX_STATES, fixForFinding, loadFixState, type FixStateCode } from "@/lib/ui/history-fix";
 import { IlLegislativeSection } from "@/components/il-legislative";
 import { LawSlip } from "@/components/handbook-page";
 import { LawCountList, LawHeading, LawsWeCheck } from "@/components/laws";
@@ -201,6 +203,8 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
   const open = findings.filter((f) => f.status === "open");
   const groups = groupByLaw(findings, stateLaws(code));
   const readHandbook = result?.state === "findings" || result?.state === "none_found";
+  // "Is the sentence still there?" (history-fix covers California and Illinois only).
+  const fixFile = (FIX_STATES as readonly string[]).includes(code) ? loadFixState(code as FixStateCode) : null;
 
   let panel: { title: string; body: string } | null = null;
   if (!live) panel = { title: t("laws.state.soon"), body: t(`${m}.soonSchool`) };
@@ -253,7 +257,9 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
             elsewhere={openElsewhere(groups, rule.id)}
             grades={partialGrades(rule, school)}
           />
-          {lawFindings.map((finding) => (
+          {lawFindings.map((finding) => {
+            const fix = fixForFinding(fixFile, finding);
+            return (
             <FindingCard
               key={finding.id}
               finding={finding}
@@ -264,6 +270,7 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
               lawExcerpt={loadStateLawText(rule)}
               pictures={evidenceFor(loadEvidence(), finding.id)}
               timeRow={timeRow(loadHistoryRow(finding))}
+              fixCheck={fix && <FixCheck view={fix} />}
               howChecked={howChecked(loadLogicChecks(), finding)}
               sameWords={sameWordsFor(loadReuse(), finding)}
               alsoIn={(repeats.get(finding.id) ?? []).map((r) => ({
@@ -271,7 +278,8 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
                 page: r.page,
               }))}
             />
-          ))}
+            );
+          })}
         </section>
       ))}
 

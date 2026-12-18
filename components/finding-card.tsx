@@ -31,6 +31,8 @@ interface FindingCardProps {
   history?: ReactNode;
   /** The dated saved copies of this sentence (public-data/live/history), or null: then no row. */
   timeRow?: TimeRowData | null;
+  /** "Is the sentence still there?" (public-data/live/history-fix): older vs newer saved copy. School pages only. */
+  fixCheck?: ReactNode;
   /** "How this was checked" (the logic check), only where both paths say clear; null hides it. */
   howChecked?: HowCheckedData | null;
   /** The sentence family this quote belongs to, when it is in two or more handbooks. */
@@ -124,6 +126,7 @@ export function FindingCard({
   lawExcerpt,
   history,
   timeRow = null,
+  fixCheck,
   howChecked = null,
   sameWords = null,
   readAt,
@@ -305,6 +308,8 @@ export function FindingCard({
       )}
 
       {timeRow && <TimeRow row={timeRow} />}
+
+      {fixCheck}
 
       {howChecked && rule && (
         <HowChecked data={howChecked} lawCite={rule.law.cite} lawUrl={rule.law.url} idSuffix={finding.id.replace(/[^A-Za-z0-9_-]/g, "-")} />

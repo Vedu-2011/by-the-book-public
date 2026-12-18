@@ -68,6 +68,17 @@ Planner opened or searched each of these on Nov 24–25, 2026. "Snippet only" = 
   `public-data/live/suspension/summary.json` (`research/suspension/build-summary.ts`). A `*` (hidden by the state for
   privacy) stays empty and the page says no state number was found.
 
+- "Written vs. real" check for Illinois, Minnesota, Oklahoma (research only; nothing from these is shown on the site;
+  full write-up and verdicts in [docs/WRITTEN-VS-REAL-STATES.md](WRITTEN-VS-REAL-STATES.md)), read Dec 17, 2026:
+  - Illinois State Board of Education, 2026 Report Card Public Data Set (sheet "Discipline", school year 2025–26):
+    https://www.isbe.net/Pages/Illinois-State-Report-Card-Data.aspx. District discipline files: https://www.isbe.net/discipline.
+  - Minnesota Department of Education, Report to the Legislature on Disciplinary Incidents and Resulting Actions:
+    https://www.lrl.mn.gov/docs/2026/mandated/261038.pdf and https://www.lrl.mn.gov/docs/2023/mandated/230739.pdf.
+    MDE's discipline web page answered with a captcha and was not read.
+  - Oklahoma State Department of Education, Annual Incident and Firearms Report (firearms only), and the oklaschools.com
+    school report card "School climate and safety" page (federal Civil Rights Data Collection, 2021; OSDE says it does
+    not collect or validate it): https://oklaschools.com.
+
 - Saved copies of handbook pages: Internet Archive Wayback Machine, https://web.archive.org (CDX API; how we used it
   and its terms: docs/ARCHIVE.md). Shown on school/district pages with a link to every copy.
 

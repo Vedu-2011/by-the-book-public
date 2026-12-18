@@ -16,6 +16,8 @@ import { repealedForSchool } from "@/lib/ui/deadlaw";
 import { DEFIANCE_LAW } from "@/app/_lib/proof";
 import { practiceForSchool } from "@/lib/ui/practice";
 import { SavedCopies } from "@/components/saved-copies";
+import { FixCheck } from "@/components/fix-check";
+import { fixForFinding, loadFixState } from "@/lib/ui/history-fix";
 import type { SchoolResult } from "@/lib/schema";
 import { LawHeading, LawsWeCheck } from "@/components/laws";
 import { firstSentence, openElsewhere, partialGrades } from "@/lib/ui/laws";
@@ -140,6 +142,8 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
   // "Written vs. real": the state's own 2025–26 count, right under the first clear defiance finding (raw count only).
   // No data file → no note (null), never a made-up "no state number".
   const suspension = defiance ? suspensionForSchool(loadSuspension(), school.cds) : null;
+  // "Is the sentence still there?": older vs newer saved copy, for each finding the history-fix file covers.
+  const fixFile = loadFixState("CA");
   const deadlaw = loadDeadlaw();
   const repealedRows = repealedForSchool(deadlaw, result);
   // Clear matches lead the summary; "possible" ones are only ever a maybe.
@@ -204,6 +208,7 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
               {lawFindings.map((finding) => {
                 const n = findingNumber.get(finding.id) ?? 0;
                 const history = loadSavedHistory([finding]);
+                const fix = fixForFinding(fixFile, finding);
                 const card = (
                   <FindingCard
                     key={finding.id}
@@ -218,6 +223,7 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
                     showPlain={hasMoreThanFirstSentence(cardText(rule.plain, getLang()).text)}
                     pictures={evidenceFor(loadEvidence(), finding.id)}
                     timeRow={history ? null : timeRow(loadHistoryRow(finding))}
+                    fixCheck={fix && <FixCheck view={fix} />}
                     howChecked={howChecked(loadLogicChecks(), finding)}
                     sameWords={sameWordsFor(loadReuse(), finding)}
                     alsoIn={(repeats.get(finding.id) ?? []).map((r) => ({

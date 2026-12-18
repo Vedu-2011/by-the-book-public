@@ -1356,5 +1356,73 @@
     "how3": "Whether a sentence appears to conflict with a law comes from the same checks as the rest of the site, never from the AI.",
     "notAdvice": "This is not legal advice. It shows what the posted handbook says, not what the school does.",
     "schoolLink": "Ask this handbook a question"
+  },
+  "fixCheck": {
+    "title": "Is the sentence still there?",
+    "answer": {
+      "still-there": "Still there in the newest saved copy",
+      "removed": "Not in a later saved copy",
+      "added-after-law": "Added after the law took effect",
+      "cant-tell": "Can't tell"
+    },
+    "reason": {
+      "no-saved-copy": "The Internet Archive never saved this handbook link, so there is no older copy to compare with.",
+      "none-readable": "The Internet Archive saved this link, but none of its saved copies could be read (a scan with no text, a cut-off file or a page of links).",
+      "never-in-a-readable-copy": "The saved copies that could be read are other versions of the file, and none of them has this sentence, so I can't say when it showed up.",
+      "other-file": "The only readable saved copies are of a different handbook file from this school (another year or a landing page), so they say nothing about this one."
+    },
+    "older": "Older saved copy",
+    "newer": "Later saved copy",
+    "newest": "Newest saved copy that could be read",
+    "has": "the sentence is there.",
+    "hasNot": "the sentence is not there.",
+    "open": "Open the {date} copy",
+    "single": "Only one saved copy could be read, so there is no older copy to compare it with. It shows the sentence was there that day, not that it never changed.",
+    "lawStart": "The law took effect on {date}.",
+    "sentenceLabel": "The sentence I looked for, word for word:",
+    "credit": "Copies from the Internet Archive, checked word for word by code, no AI. A saved copy shows what the file said that day. It doesn't show why a sentence changed or who changed it. The school may have a newer file today.",
+    "allSchools": "See this check for every school",
+    "olderLacked": "An older saved copy did not have the sentence."
+  },
+  "fixed": {
+    "title": "Are the flagged sentences still in later saved copies?",
+    "metaDescription": "For each handbook sentence By the Book flags, older and newer copies saved by the Internet Archive, checked word for word: still there, not in a later copy, or can't tell.",
+    "lead": "For each handbook sentence I flag, I looked for it word for word in the dated copies of the same file that the Internet Archive saved. No AI. A copy that could not be read never counts as there or gone.",
+    "headlineNone": "No saved copy so far is missing a flagged sentence that an older copy had.",
+    "headline": {
+      "one": "{n} flagged finding is not in a later saved copy.",
+      "other": "{n} flagged findings are not in a later saved copy."
+    },
+    "tableTitle": "Flagged findings, by state",
+    "tableNote": "One finding = one flagged sentence at one school. Many schools can share one handbook, so {findings} findings come from {rows} handbook sentences.",
+    "colState": "State",
+    "colTotal": "Total",
+    "total": "All",
+    "outcome": {
+      "still-there": "Still there",
+      "removed": "Not in a later copy",
+      "added-after-law": "Added after the law",
+      "cant-tell": "Can't tell"
+    },
+    "reasonsTitle": "Why \"can't tell\"",
+    "reason": {
+      "no-saved-copy": "the Internet Archive never saved that handbook link",
+      "none-readable": "saved, but no copy could be read",
+      "never-in-a-readable-copy": "readable copies are other versions, none has the sentence",
+      "other-file": "only a different file from the school could be read"
+    },
+    "reasonLine": "{n}: {reason}",
+    "removedTitle": "Schools whose flagged sentence is not in a later saved copy",
+    "removedNone": "None yet: no older saved copy with the sentence is followed by a later readable copy without it.",
+    "removedThen": "In the copy from {date}",
+    "removedNow": "Not in the copy from {date}",
+    "limitsTitle": "What this can and can't show",
+    "limitSingle": "{n} of the {m} handbook sentences that are still there rest on a single readable saved copy. That shows the sentence was there that day, not that it never changed.",
+    "limitNoCopy": "When the answer is \"can't tell\" for lack of a saved copy, it means the Internet Archive never saved the file, not that the sentence was never there.",
+    "limitWhy": "A saved copy shows what the file said that day. It doesn't show why a sentence is gone or who changed the file, and it doesn't show what the school does.",
+    "limitNewer": "The newest saved copy can be older than the school's page today. The school may have changed the file since.",
+    "limitStates": "{states} are not in this check yet.",
+    "checkedOn": "Saved copies checked {date}.",
+    "noData": "This check isn't available right now."
   }
 }
