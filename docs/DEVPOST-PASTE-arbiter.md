@@ -29,7 +29,7 @@ Other options (all 14–15 words, all keep "appear(s) to"):
 
 **Track** — General Track
 
-**About the project** — copy everything in `docs/DEVPOST-arbiter.md` from the line `**Earlier projects by me:**` (just under `## What it does`) down to the end of the file, exactly as written. Skip the title, the hidden planner note and the links line above it (those links go in the fields below). Each `<!-- IMAGE: file.png -->` marker is a spot to upload that picture in Devpost's editor (files in `docs/devpost-inline/`; delete the marker text after uploading). Do not paste the marker comments themselves.
+**About the project** — copy everything in `docs/DEVPOST-arbiter.md` from the line `**Earlier projects by me:**` (just under `## What it does`) down to the end of the file, exactly as written (the line starts: `**Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look …`). Skip the title, the hidden planner note and the links line above it (those links go in the fields below). Each `<!-- IMAGE: file.png -->` marker is a spot to upload that picture in Devpost's editor (files in `docs/devpost-inline/`; delete the marker text after uploading). Do not paste the marker comments themselves.
 
 **Built with** (type each one as a tag)
 

@@ -7,5 +7,16 @@
       "next": true,
       "main": true
     }
-  }
+  },
+  "headers": [
+    {
+      "source": "/devpost-gallery/(.*)",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ]
+    }
+  ]
 }

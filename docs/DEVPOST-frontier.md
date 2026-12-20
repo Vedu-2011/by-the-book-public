@@ -7,7 +7,9 @@
 <!-- Planning note (rules re-read Dec 17): one track only (SHIP); "Participants may not submit the same project to multiple tracks". Previously developed projects are allowed only if new work made during the challenge is clearly identified, which is the job of the "Built during" section. Disclose third-party tools, datasets, APIs and AI-generated resources (see Tools section). The Devpost listing (API, Dec 17) still shows "Dec 04 - 24, 2026". -->
 <!-- Planning note: Use Thursday, Dec 24, 2026 at 8:45 PM PT, the deadline Vedhanth chose from the Devpost event header (https://frontier26.devpost.com/). The rules page (https://frontier26.devpost.com/rules) still gives Dec 11 AoE in its body. The challenge work dates from Dec 4 onward. -->
 
-**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+**Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -139,6 +141,7 @@ The challenge began Dec 4. The work below is dated Dec 5 in Git history and the 
 Both pages below were merged on Dec 17 and are live on the site (checked Dec 19). They came after the public code snapshot.
 
 - **Ask a handbook** (`/ask`): pick a school, ask a question, and get an answer only when an exact handbook sentence backs it. A fake quote is rejected. Branch `feat/ask-slim`: first written Dec 5 (`ecf593f1b`, `1cd56d502`, `96f182027`; rebased Dec 17), then slimmed and finished Dec 17 (`7c75b7c15` through `62005c01c`).
+- **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link (`docs/EXTENSION.md`).
 - **Written vs. real**: under a school's clear defiance finding, the school page shows the state's own 2025–26 count of defiance-only suspensions at that school. The state counts were added Dec 6 (`ceed306c7`) and the school-page view Dec 17 (`165b72a86`, `c83b2140d`, `52abad3da`, `e1378945f`). Reached `next` on Dec 17; now live.
 - [ ] Refresh the public code copy with `scripts/public-copy.sh` so it matches production, then change the `5acd18b3` links on this page to the new commit.
 

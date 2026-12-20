@@ -2,7 +2,9 @@
 
 # By the Book — GenHacks
 
-**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+**Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -145,6 +147,7 @@ Sources: the four state indexes in `public-data/live/`. School-directory counts 
 3. Read the page 31 quote and open the handbook link. The quote in the result is the sentence extracted from that public file. The surrounding PDF page remains available from the original source.
 4. Open the law link beside it. The app's language is “appears to conflict with.” It links the rule text and keeps a “This is not legal advice” notice beside the explanation.
 5. Open the method page and its accuracy section and inspect the test split, answer keys, counts of decided passages, and known limits. Then use the map or change the interface to Spanish.
+- **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link (`docs/EXTENSION.md`).
 
 
 ## One real case

@@ -20,7 +20,9 @@ other fit. Pick one. Numbers: the four live state indexes in public-data/live/ (
 
 **Live site:** [getbythebook.vercel.app](https://getbythebook.vercel.app/) · **Public code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public) · **Video (under 3 minutes):** _add the YouTube link here_
 
-**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+**Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -58,6 +60,8 @@ By the Book shows the exact quote, the page, a link to the school's own file, th
 ## What I added during ForgeHacks (Dec 20–27, 2026)
 
 By the Book existed before ForgeHacks. I started it on Nov 25, 2026. This section lists only work dated Dec 20 or later in the project's Git history. Everything else on this page was built before the event.
+
+- **Chrome extension.** Open any school handbook, click the By the Book icon, and it checks that handbook against the laws I track and drafts a note you can copy. It sends only the page's link. Install steps: `docs/EXTENSION.md`.
 
 <!-- Fill on Sun Dec 27 before 9:00 AM PT. Count only work WRITTEN on or after Dec 20, 9:00 AM PT — check the AUTHOR date,
      not the commit date (a rebase after Dec 20 gives old work a new commit date). Run:

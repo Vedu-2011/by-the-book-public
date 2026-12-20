@@ -11,7 +11,9 @@ in public-data/live/ (also served at https://getbythebook.vercel.app/api/v1/stat
 
 ## What it does
 
-**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+**Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -96,6 +98,7 @@ These measure precision on chosen sets, not every miss. Both answer keys were ma
 - **Find a school.** Type a school, district or city. Each school page shows its handbooks, every finding, the page picture, and the law.
 - **Check a handbook yourself.** Paste any handbook link and the site checks it live, with a sample “match” and a sample “clean” file to try.
 - **See older copies.** Where the Internet Archive saved a handbook, a timeline shows which dated copies still contain the sentence. It doesn't say why wording changed.
+- **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link (`docs/EXTENSION.md`).
 - **Map and data.** A California county map, Illinois results by legislative district, and a free read-only JSON API (start at `/api/v1/stats`).
 - **Spanish.** The site works in Spanish at `/es`, with the same evidence. Two pages still have some English text left on them.
 

@@ -2,7 +2,9 @@
 
 <!-- Numbers re-checked Dec 17, 2026 against the live https://getbythebook.vercel.app/api/v1/stats and public-data/live/ (handbooks read, clear handbooks, per-rule counts, benchmarks, repealed-law scan, school counts): all match, so no number changed. Production data has not changed since the Dec 5 release. Re-check again if a new data snapshot ships before submitting. -->
 
-**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+**Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -151,6 +153,7 @@ The source snapshots are generated Nov 30, 2026 from California and Illinois sna
 3. Read the page 31 sentence, then open the linked public PDF. Compare the sentence in context instead of relying only on the app's summary.
 4. Open the California law text linked by the finding. The page uses cautious wording, provides the date and source, and says it is not legal advice.
 5. Open the method and benchmark views. Check what the AI does, what the validator checks, how many passages each answer key scored, and what the benchmark cannot measure.
+- **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link (`docs/EXTENSION.md`).
 
 *Image: A passage with its official law link*
 
