@@ -32,6 +32,12 @@ export function SuspensionNote({ data, moreId }: SuspensionNoteProps) {
       <p className="mt-2 max-w-[62ch] text-[1.1rem] leading-snug">
         {t("suspensionNote.lead")} <strong className="tnum">{sentence}</strong>
       </p>
+      {data.kind === "count" && data.disabilityCount !== null && (
+        <p className="mt-2 max-w-[62ch] text-[1.1rem] leading-snug" data-disability-line>
+          {t("suspensionNote.disabilityLead")}{" "}
+          <strong className="tnum">{tCount("suspensionNote.disability", data.disabilityCount)}</strong>
+        </p>
+      )}
       {data.kind === "count" && (
         <p className="mt-2 max-w-[62ch] text-[0.95rem] text-ink-soft">{t("suspensionNote.caveat")}</p>
       )}

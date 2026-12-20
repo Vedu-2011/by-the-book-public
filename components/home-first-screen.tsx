@@ -260,69 +260,85 @@ export interface RuleRow {
   handbooks: number | null;
 }
 
-/** "The rules we check": every switched-on law with its count, then the drafts (named, never counted). */
+/** "The rules we check": every switched-on law with its count; the drafts (named, never counted) fold away below. */
 export function RulesTable({ rows }: { rows: readonly RuleRow[] }) {
   if (rows.length === 0) return null;
+  const live = rows.filter((row) => row.on);
+  const drafts = rows.filter((row) => !row.on);
   return (
     <section aria-labelledby="rules" data-testid="rules-table">
       <h2 id="rules" className="rule-top display text-[1.75rem] leading-tight sm:text-[2.25rem]">
         {t("home.rulesTitle")}
       </h2>
-      <div className="mt-5 overflow-x-auto" tabIndex={0} role="region" aria-labelledby="rules">
-        <table className="w-full min-w-[40rem] text-left">
-          <thead>
-            <tr className="text-[0.95rem] text-ink-soft shadow-[inset_0_-2px_0_var(--ink)]">
-              {(["rulesRule", "rulesCite", "rulesState", "rulesStatus", "rulesFound"] as const).map((k) => (
-                <th key={k} scope="col" className="px-4 font-semibold">
-                  {t(`home.${k}`)}
-                </th>
-              ))}
-            </tr>
-          </thead>
-          <tbody>
-            {rows.map((row) => {
-              const name = lawName(row);
-              return (
-                <tr key={row.id} className={row.on ? "even:bg-chalk-deep" : "text-ink-soft even:bg-chalk-deep"}>
-                  <th scope="row" className="px-4 py-3 font-semibold">
-                    {row.on ? (
-                      <Link href={href(`/rule/${row.id}`)} className="text-ink underline" lang={name.lang}>
-                        {name.text}
-                      </Link>
-                    ) : (
-                      <span lang={name.lang}>{name.text}</span>
-                    )}
-                  </th>
-                  <td className="px-4 py-3 text-[0.95rem]">
-                    {row.url ? (
-                      <a href={row.url} className="text-ink underline" rel="noopener noreferrer" lang="en">
-                        {row.cite}
-                      </a>
-                    ) : (
-                      <span lang="en">{row.cite}</span>
-                    )}
-                  </td>
-                  <td className="px-4 py-3">{lawStateName(row) ?? row.jurisdiction}</td>
-                  <td className="px-4 py-3">
-                    <span
-                      className="tag"
-                    >
-                      {t(row.on ? "home.rulesOn" : "home.rulesDraft")}
-                    </span>
-                  </td>
-                  <td className="px-4 py-3 tnum">
-                    {row.handbooks === null ? (
-                      <span className="text-ink-soft">{t("home.rulesDraftCount")}</span>
-                    ) : (
-                      formatNumber(row.handbooks)
-                    )}
-                  </td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
+      {live.length > 0 && (
+        <div className="mt-5 overflow-x-auto" tabIndex={0} role="region" aria-labelledby="rules">
+          <RulesRows rows={live} />
+        </div>
+      )}
+      {drafts.length > 0 && (
+        <details className="mt-5" data-testid="rules-drafts">
+          <summary className="cursor-pointer font-semibold text-ink underline">
+            {t("home.rulesDraftsToggle", { n: formatNumber(drafts.length) })}
+          </summary>
+          <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-label={t("home.rulesDraftsToggle", { n: formatNumber(drafts.length) })}>
+            <RulesRows rows={drafts} />
+          </div>
+        </details>
+      )}
     </section>
+  );
+}
+
+function RulesRows({ rows }: { rows: readonly RuleRow[] }) {
+  return (
+    <table className="w-full min-w-[40rem] text-left">
+      <thead>
+        <tr className="text-[0.95rem] text-ink-soft shadow-[inset_0_-2px_0_var(--ink)]">
+          {(["rulesRule", "rulesCite", "rulesState", "rulesStatus", "rulesFound"] as const).map((k) => (
+            <th key={k} scope="col" className="px-4 font-semibold">
+              {t(`home.${k}`)}
+            </th>
+          ))}
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((row) => {
+          const name = lawName(row);
+          return (
+            <tr key={row.id} className={row.on ? "even:bg-chalk-deep" : "text-ink-soft even:bg-chalk-deep"}>
+              <th scope="row" className="px-4 py-3 font-semibold">
+                {row.on ? (
+                  <Link href={href(`/rule/${row.id}`)} className="text-ink underline" lang={name.lang}>
+                    {name.text}
+                  </Link>
+                ) : (
+                  <span lang={name.lang}>{name.text}</span>
+                )}
+              </th>
+              <td className="px-4 py-3 text-[0.95rem]">
+                {row.url ? (
+                  <a href={row.url} className="text-ink underline" rel="noopener noreferrer" lang="en">
+                    {row.cite}
+                  </a>
+                ) : (
+                  <span lang="en">{row.cite}</span>
+                )}
+              </td>
+              <td className="px-4 py-3">{lawStateName(row) ?? row.jurisdiction}</td>
+              <td className="px-4 py-3">
+                <span className="tag">{t(row.on ? "home.rulesOn" : "home.rulesDraft")}</span>
+              </td>
+              <td className="px-4 py-3 tnum">
+                {row.handbooks === null ? (
+                  <span className="text-ink-soft">{t("home.rulesDraftCount")}</span>
+                ) : (
+                  formatNumber(row.handbooks)
+                )}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
   );
 }

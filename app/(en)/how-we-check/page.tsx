@@ -2,6 +2,8 @@
 // number, what did not pass, and the file. Every number is read from a data file; a file made from older findings
 // shows "being rebuilt" instead of a number. Never "proof", "proved", "guaranteed", "first" or "copied".
 import type { Metadata } from "next";
+import { ThreeCounts } from "@/components/three-counts";
+import { loadThreeCounts } from "@/lib/ui/three-counts";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import {
@@ -12,6 +14,7 @@ import {
   loadSelfCheckFiles,
 } from "@/lib/ui/data";
 import { formatNumber as n, href, t, tCount, translator } from "@/lib/ui/i18n";
+import { dataText } from "@/lib/ui/data-es";
 import { findingsWithPanel } from "@/lib/ui/logic";
 import {
   censusSummary,
@@ -152,6 +155,7 @@ export default function HowWeCheckPage() {
             {t("selfChecks.headlineConfirmed", { n: n(siteClear) })}
           </p>
         )}
+        <ThreeCounts counts={loadThreeCounts()} className="mt-3 text-[1.08rem]" />
       </header>
 
       <div className="grid gap-5 lg:grid-cols-2">
@@ -204,11 +208,17 @@ export default function HowWeCheckPage() {
             ) : (
               <>
                 <p className="font-semibold">{t("selfChecks.trapFails")}</p>
-                <ul className="mt-1 flex list-disc flex-col gap-1 pl-5" lang="en" data-testid="trap-fails">
+                <ul className="mt-1 flex list-disc flex-col gap-1 pl-5" data-testid="trap-fails">
                   {trap.failed.map((f) => (
                     <li key={f.id}>
-                      <code className="text-[0.92rem]">{f.id}</code>
-                      {f.why && <>: {f.why}</>}
+                      <code className="text-[0.92rem]" lang="en">
+                        {f.id}
+                      </code>
+                      {f.why && (
+                        <>
+                          : <span lang={dataText(f.why).lang}>{dataText(f.why).text}</span>
+                        </>
+                      )}
                     </li>
                   ))}
                 </ul>

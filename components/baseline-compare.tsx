@@ -107,7 +107,8 @@ function SearchRows({ rows, rules }: { rows: readonly BaselineSearchRow[]; rules
 }
 
 function passageSentence(row: BaselinePassageRow): string {
-  const vars = { system: systemName(row.system), key: row.keyName };
+  const keyKey = `twoWays.key.${row.keyName}`;
+  const vars = { system: systemName(row.system), key: hasMessage(keyKey) ? t(keyKey) : row.keyName };
   const main =
     row.clearCalls === 0
       ? t("baseline.passageSentenceNone", vars)

@@ -20,7 +20,8 @@
     "langLabel": "Language",
     "langEn": "English",
     "langEs": "Español",
-    "judgesLink": "For judges: 60 seconds"
+    "judgesLink": "For judges: 60 seconds",
+    "researchLink": "For researchers"
   },
   "banner": {
     "sample": "Sample data. These schools and quotes are made up so you can see how the site works. Real results are coming.",
@@ -117,6 +118,7 @@
     "rulesOn": "On",
     "rulesDraft": "Draft",
     "rulesDraftCount": "not counted yet",
+    "rulesDraftsToggle": "{n} more laws still in draft (not counted yet)",
     "searchTitle": "Find a school",
     "statesJoin": " and ",
     "headlinePhone": {
@@ -136,7 +138,8 @@
       "4": "four",
       "5": "five",
       "6": "six"
-    }
+    },
+    "researchLink": "Researchers: download the data, see the measured error rates and the limits"
   },
   "school": {
     "grades": "Grades {low} to {high}",
@@ -255,7 +258,7 @@
     ],
     "decideTitle": "Clear or possible",
     "decideBody": "Only clear results count toward the numbers on the home page. Possible results are shown, labelled as possible.",
-    "doubleConfirmed": "The numbers on the home page count only findings that two separate AI readers, who did not see the engine's answer, both confirmed: {n} today. A finding they did not both confirm is shown as possible.",
+    "doubleConfirmed": "A finding counts as clear only if two separate AI readers, who did not see the engine's answer, both confirmed it: {n} clear findings today, counted school by school. A finding they did not both confirm is shown as possible.",
     "testTitle": "The accuracy test",
     "testIlTitle": "Illinois: {law}",
     "testPending": "Not passed yet.",
@@ -265,6 +268,7 @@
     "privacyBody": "No student or staff names, emails or phone numbers. Only the flagged sentence and a little context, never a whole handbook. Always a link to the school's own file.",
     "creditsTitle": "Tools we used",
     "creditsBody": "Every library, data source and AI tool we used, from the project's credits file.",
+    "creditsEnglish": "The list is in English, copied from the project's credits file.",
     "limitsTitle": "What this can't do",
     "limits": [
       "We only see handbooks a school or district posts publicly on its website. Many schools post theirs under another name, or not at all.",
@@ -276,7 +280,7 @@
       "This is not legal advice."
     ],
     "coverageTitle": "How many schools we could check",
-    "coverageBody": "Counted by the pipeline on {date}. Each school is counted once.",
+    "coverageBody": "What the crawl found on {date}: files it could open, before files that were not handbooks were dropped. The map counts only handbooks we read, so a county can show fewer there. Each school is counted once.",
     "coverageSample": "These numbers appear once real data is published. The sample data has no coverage numbers.",
     "coveragePending": "Coverage numbers will appear here when the first run finishes.",
     "coverageCols": {
@@ -330,7 +334,13 @@
     "writtenVsRealWhy": "Suggested by Prof. Derek Black (law, University of South Carolina): put what a handbook says next to what the school reports to the state.",
     "writtenVsRealCounts": "Of the {flagged} California schools whose handbook clearly lists suspension for willful defiance, {any} reported at least one defiance-only suspension to the state in {year}, {none} reported none, and for {missing} we found no state number.",
     "writtenVsRealCaveat": "These are the state's own counts. Side by side, they don't show that a handbook caused any suspension. Each of these schools shows its own number on its page.",
-    "writtenVsRealSource": "Source: California Department of Education suspension data, downloaded {date}."
+    "writtenVsRealDisabilityWhy": "Also suggested by Prof. Derek Black: for rules that students with ADHD or other disabilities may be more likely to break, look at the state's numbers for students with disabilities too.",
+    "writtenVsRealDisabilityCounts": "At those {flagged} schools, {any} reported at least one defiance-only suspension of a student with a disability in {year}, {none} reported none, and for {missing} we found no state number.",
+    "writtenVsRealDisabilityShare": "At the {both} schools where the state published both counts, students with disabilities were {swdEnrolled} of the {allEnrolled} students enrolled and {swdDefiance} of the {allDefiance} defiance-only suspensions.",
+    "writtenVsRealDisabilitySmall": "The numbers are small, so a few suspensions change the picture.",
+    "writtenVsRealDisabilityCaveat": "These are the state's own counts for one group of students, side by side. They don't show why any student was suspended, or that a handbook caused it.",
+    "writtenVsRealSource": "Source: California Department of Education suspension data, downloaded {date}.",
+    "researchLink": "Researchers: the dataset, the measured error rates and the limits are on the research page."
   },
   "notFound": {
     "title": "Page not found",
@@ -338,6 +348,11 @@
     "home": "Go to school search"
   },
   "note": {
+    "seeIt": "See the note it drafts",
+    "judgesLine": "Every finding comes with a polite note the reader can copy or open in their own email. We never send anything.",
+    "subject": "Question about the \"{title}\" handbook",
+    "draft": "Draft a note to the school",
+    "email": "Open in email",
     "label": "A note you can send",
     "help": "Copy it and send it yourself, for example to the school office. We don't send anything.",
     "body": "Hello,\n\nI was reading the {school} handbook, \"{title}\". On page {page} it says:\n\n\"{quote}\"\n\nThis text appears to conflict with {cite}: {lawUrl}\n\nCould you let me know whether this rule is still in use, and whether the handbook will be updated?\n\nThe handbook: {fileUrl}\n\nThank you.",
@@ -404,7 +419,7 @@
   },
   "data": {
     "title": "Download the data",
-    "intro": "Everything the site shows about California schools, in files you can open yourself.",
+    "intro": "Files you can open yourself: every California and Illinois result, plus summaries for Minnesota and Oklahoma.",
     "sampleNote": "These files hold the made-up sample data for now. Real data replaces it when it is published.",
     "asOf": "Data checked on {date}.",
     "csvTitle": "Findings (CSV)",
@@ -427,13 +442,14 @@
     "download": "Download",
     "termsTitle": "Using this data",
     "termsBody": "Each result is a sentence that appears to conflict with state law, not a legal finding. Quote it with the link to the school's own file and the date we read it. This is not legal advice.",
-    "countsTitle": "What we found so far",
+    "countsTitle": "What we found in California so far",
     "ilResultsTitle": "Illinois results by school (JSON)",
     "ilSchoolsTitle": "Illinois school list (JSON)",
     "ilSchoolsBody": "Illinois's public school list, as we used it.",
     "ilIndexTitle": "Illinois summary (JSON)",
     "benchTitle": "Accuracy tests (JSON)",
-    "benchBody": "The score sheets for California's and Illinois's accuracy tests."
+    "benchBody": "The score sheets for California's and Illinois's accuracy tests.",
+    "stateIndexTitle": "{state} summary (JSON)"
   },
   "map": {
     "title": "California, county by county",
@@ -483,7 +499,7 @@
   },
   "check": {
     "title": "Check any handbook",
-    "intro": "Paste a link to a school handbook. We read it the same way we read every California handbook, and show you the exact sentences we find, next to the law.",
+    "intro": "Paste a link to a school handbook. We read it the same way we read every handbook, and show you the exact sentences we find, next to the law.",
     "introMore": "It takes about a minute. You can check 3 handbooks a day.",
     "methodLink": "How the checking works",
     "urlLabel": "Link to the handbook",
@@ -645,7 +661,7 @@
   },
   "story": {
     "title": "The story",
-    "description": "By the Book in ten steps: one sentence and its saved copies, the law, how it was checked, California's numbers, the second law, a repealed rule still printed, Illinois, how it works, how often it is right, and what is next.",
+    "description": "By the Book in ten steps: one sentence and its saved copies, the law, how it was checked, California's numbers, the second law, a repealed rule still cited, Illinois, how it works, how often it is right, and what is next.",
     "deckLabel": "Story, ten steps. Use the arrow keys or the buttons to move.",
     "prev": "Previous step",
     "next": "Next step",
@@ -677,7 +693,7 @@
       "shortlist": "Shortlist",
       "shortlistBody": "Code picks out only the sentences about the law, like ones that mention recess.",
       "ai": "AI reads",
-      "aiBody": "An AI model reads just those sentences and says if one might conflict. That is the total AI cost so far.",
+      "aiBody": "An AI model reads just those sentences and says if one might conflict. That is California's AI cost so far; the method page lists all four states.",
       "prove": "Prove",
       "proveBody": "Code checks the exact quote is on that page of the school’s own file. If it isn’t, the finding is dropped.",
       "result": "Result",
@@ -707,7 +723,8 @@
     "method": "How By the Book finds handbooks, what the AI does, how every quote is checked against the school’s own file, and how often it is right.",
     "data": "Download every result as a spreadsheet or JSON: each school, each handbook read, and each sentence that appears to conflict with state law.",
     "school": "What the {school} handbook ({district}) says, compared with California law, with the exact quote and a link to the school’s own file.",
-    "district": "Every {district} school handbook, compared with California law, with the exact quote and a link to each school’s own file."
+    "district": "Every {district} school handbook, compared with California law, with the exact quote and a link to each school’s own file.",
+    "explore": "Filter every handbook sentence we flagged by state, law, level, district and school level, then download exactly those rows."
   },
   "docTitle": {
     "kind": {
@@ -754,7 +771,12 @@
       "ssn-collection": "Schools can't ask for Social Security numbers",
       "immigration-questions": "Schools can't collect citizenship or immigration information",
       "mn-recess": "Recess detention only in limited cases",
-      "ok-recess": "Recess (kindergarten to grade 5) can't be withheld as discipline"
+      "ok-recess": "Recess (kindergarten to grade 5) can't be withheld as discipline",
+      "ct-recess": "Connecticut elementary students cannot lose exercise time for unfinished work or grades",
+      "nj-recess": "New Jersey public schools must provide daily recess to grades K–5",
+      "tn-recess": "Tennessee elementary students may not lose physical activity as punishment",
+      "wv-recess": "West Virginia schools may not withhold recess or informal physical activity",
+      "restraint-seclusion": "Restraint and seclusion only to stop serious physical danger"
     },
     "line": {
       "recess-punishment": "At a public elementary school (kindergarten to grade 6), staff may not deny a student recess unless the student's taking part is an immediate threat to the physical safety of that student or other students.",
@@ -881,8 +903,8 @@
       "decided": "Decided",
       "quotes": "Quotes not word for word"
     },
-    "passageSentence": "{system}: {right} of {calls} clear calls were right, checked against {key}.",
-    "passageSentenceNone": "{system} made no clear calls, checked against {key}.",
+    "passageSentence": "{system}: {right} of {calls} clear calls were right, checked against the {key} answer key.",
+    "passageSentenceNone": "{system} made no clear calls, checked against the {key} answer key.",
     "passageQuotes": {
       "one": "{n} quote was not word for word in the passage.",
       "other": "{n} quotes were not word for word in the passage."
@@ -934,6 +956,11 @@
       "one": "In {year} this school reported {n} defiance-only suspension.",
       "other": "In {year} this school reported {n} defiance-only suspensions."
     },
+    "disabilityLead": "Students with disabilities:",
+    "disability": {
+      "one": "{n} defiance-only suspension.",
+      "other": "{n} defiance-only suspensions."
+    },
     "rateUnder": "under 0.1",
     "noneYear": "For {year}, no state number found for this school.",
     "none": "No state number found for this school.",
@@ -967,7 +994,7 @@
     },
     "copiesSince": "The same sentence, back to {year}",
     "fromFile": "From",
-    "demosTitle": "Try it: three clicks",
+    "demosTitle": "Try it: four clicks",
     "open": "Open",
     "demo1Title": "One sentence, {n} saved copies",
     "demo1Body": "{school}, {district}. The handbook sentence, the law beside it, and every copy the Internet Archive saved.",
@@ -980,6 +1007,7 @@
     "moreTest": "How I tested it",
     "moreData": "All the data",
     "dataDate": "Data from {date}.",
+    "dataDatePart": "{date} ({states})",
     "rightFigure": "{right} of {of}",
     "byStateItem": "{state} {n}",
     "advocateTitle": "What an advocate said",
@@ -988,11 +1016,11 @@
     "advocateCredit": "Cassie Creswell, executive director, Illinois Families for Public Schools (quoted with her permission, Nov 30, 2026)."
   },
   "repealed": {
-    "title": "Still printing a repealed rule",
-    "metaDescription": "California school handbooks that still print a recess rule the state repealed: each one with its page, the quote and the law.",
+    "title": "Still citing a repealed rule",
+    "metaDescription": "California school handbooks that still cite a recess rule the state repealed: each one with its page, the quote and the law.",
     "headline": {
-      "one": "{n} California handbook, used by {schools}, still prints a recess rule the state repealed.",
-      "other": "{n} California handbooks, used by {schools}, still print a recess rule the state repealed."
+      "one": "{n} California handbook, used by {schools}, still cites a recess rule the state repealed.",
+      "other": "{n} California handbooks, used by {schools}, still cite a recess rule the state repealed."
     },
     "schools": {
       "one": "{n} school",
@@ -1046,25 +1074,25 @@
     },
     "renumbered": "That law got a new number ({new}); it was not repealed.",
     "otherLink": "The law",
-    "noteTitle": "Still prints a repealed rule",
+    "noteTitle": "Still cites a repealed rule",
     "noteSchool": {
-      "one": "{n} handbook this school uses still prints {old}, a recess rule the state repealed on {date}.",
-      "other": "{n} handbooks this school uses still print {old}, a recess rule the state repealed on {date}."
+      "one": "{n} handbook this school uses still cites {old}, a recess rule the state repealed on {date}.",
+      "other": "{n} handbooks this school uses still cite {old}, a recess rule the state repealed on {date}."
     },
     "noteDistrict": {
-      "one": "{n} handbook used in this district still prints {old}, a recess rule the state repealed on {date}.",
-      "other": "{n} handbooks used in this district still print {old}, a recess rule the state repealed on {date}."
+      "one": "{n} handbook used in this district still cites {old}, a recess rule the state repealed on {date}.",
+      "other": "{n} handbooks used in this district still cite {old}, a recess rule the state repealed on {date}."
     },
     "noteLink": "See the page and the exact words",
     "homeLine": {
-      "one": "Also: {n} handbook, used by {schools}, still prints a recess rule the state repealed.",
-      "other": "Also: {n} handbooks, used by {schools}, still print a recess rule the state repealed."
+      "one": "Also: {n} handbook, used by {schools}, still cites a recess rule the state repealed.",
+      "other": "Also: {n} handbooks, used by {schools}, still cite a recess rule the state repealed."
     },
     "homeLink": "See them",
-    "judgesTitle": "A repealed rule, still printed",
+    "judgesTitle": "A repealed rule, still cited",
     "judgesBody": {
-      "one": "{n} handbook, used by {schools}, still prints a recess rule the state repealed on {date}. Page, quote and link for each.",
-      "other": "{n} handbooks, used by {schools}, still print a recess rule the state repealed on {date}. Page, quote and link for each."
+      "one": "{n} handbook, used by {schools}, still cites a recess rule the state repealed on {date}. Page, quote and link for each.",
+      "other": "{n} handbooks, used by {schools}, still cite a recess rule the state repealed on {date}. Page, quote and link for each."
     }
   },
   "howChecked": {
@@ -1164,7 +1192,7 @@
     "colSet": "Passages",
     "colKey": "Answer key",
     "worseTitle": "Where the logic check is worse",
-    "bothTitle": "If a finding were shown only when both ways say clear, the handbooks with a clear finding would be:",
+    "bothTitle": "If a finding were shown only when both ways say clear, the handbook files with a clear finding would be (here each saved file counts once, so a number can be one higher than the home page's count):",
     "bothRow": "{law}: {today} today → {both}",
     "bothNote": "The site still shows today's decision. This rule was picked after seeing these results, so it will be tested on a new set first.",
     "set": {
@@ -1237,15 +1265,15 @@
     "reproduceTitle": "One command reruns the published test numbers",
     "reproduceWhat": "It rebuilds the saved test answers, the word-search comparison, the repealed-rule finder, the trap tests and the number checker from saved files, with no AI, and says PASS or FAIL for each.",
     "censusTitle": "Census check",
-    "censusWhat": "Every clear finding goes into one set with three times as many other passages, shuffled. Two AI readers (Claude and Codex), not lawyers, label all of it without seeing the engine's answers.",
-    "censusNumber": "Both AI readers agree with the engine on {confirmed} of {of} clear findings.",
+    "censusWhat": "Every clear finding goes into one set with about two and a half times as many other passages (391 to 159), shuffled. Two AI readers (Claude and Codex), not lawyers, label all of it without seeing the engine's answers.",
+    "censusNumber": "Both AI readers agree with the engine on {confirmed} of {of} clear findings in California and Illinois, counted school by school.",
     "censusFail": "{n} did not get that from both readers. The census is a check on the engine, not part of its decision, so the published findings are not changed by it.",
     "censusApplied": "{n} did not get that from both readers. They are now shown as possible and are not counted in the headline.",
     "badgePass": "Passes",
     "badgeFail": "Not all pass",
     "badgeNone": "No number yet",
-    "summary": "Today: {pass} pass · {fail} do not all pass · {none} have no number yet.",
-    "headlineConfirmed": "The headline counts only findings both AI readers confirmed without seeing the engine's answer: {n} today."
+    "summary": "Today: {pass} pass · {fail} do not all pass · {none} without a number yet.",
+    "headlineConfirmed": "A finding counts as clear only if both AI readers confirmed it without seeing the engine's answer: {n} clear findings today, counted school by school."
   },
   "mn": {
     "metaDescription": "Minnesota school handbooks, checked against Minnesota law on recess detention.",
@@ -1357,6 +1385,11 @@
     "notAdvice": "This is not legal advice. It shows what the posted handbook says, not what the school does.",
     "schoolLink": "Ask this handbook a question"
   },
+  "threeCounts": {
+    "line": "How the numbers fit: {handbooks} handbooks have at least one clear finding (the number on the home page). One handbook can cover several schools, and a school can have more than one finding, so counted school by school that is {rows} clear findings. {caIl} of them are in California and Illinois, which both census AI readers confirmed; the other {other} are in Minnesota and Oklahoma, confirmed by those states' own two-reader check.",
+    "homeLine": "{handbooks} counts handbooks. Counted school by school, the same findings come to {rows}.",
+    "link": "How the numbers fit"
+  },
   "fixCheck": {
     "title": "Is the sentence still there?",
     "answer": {
@@ -1424,5 +1457,183 @@
     "limitStates": "{states} are not in this check yet.",
     "checkedOn": "Saved copies checked {date}.",
     "noData": "This check isn't available right now."
+  },
+  "research": {
+    "title": "For researchers",
+    "metaDescription": "An open dataset of what California, Illinois, Minnesota and Oklahoma school handbooks say about student rules, with the checks, error rates and limits written out.",
+    "intro": "By the Book is a dataset as well as a website. Every sentence it flags is saved with its page, its law and its date, and we publish how often the checks were right, and where they were not.",
+    "versionLine": "Release {version}. Files are listed with a SHA-256 so you can check that a copy is unchanged.",
+    "whatTitle": "What the data is",
+    "whatBody": "Two kinds of table, one file pair (CSV and JSON) per state.",
+    "whatFindings": "Findings: one row per school and rule where a handbook sentence appears to conflict with the law (or might). It holds the exact quote (60 words at most), the page, the law and its link, the level (clear or possible), whether two readers agreed, the saved copy and the read date.",
+    "whatPanel": "School-by-law panel: one row per school and law for every school whose handbook we could read, including the schools where nothing was found. This is the table to use if you need a denominator.",
+    "whatCounts": "Rows in this release",
+    "countsCols": {
+      "state": "State",
+      "findings": "Findings",
+      "clear": "Clear",
+      "possible": "Possible",
+      "panel": "Panel rows",
+      "schools": "Schools"
+    },
+    "countsNote": "The findings counts match /api/v1/stats; a test checks that on every build. Schools whose handbook was not found or could not be read are not in the panel.",
+    "howTitle": "How it was made",
+    "how": [
+      "AI reads. Code finds the few passages in a handbook that could matter for a law, and a small AI model fills in a short form about each one.",
+      "Code decides. Code checks the form: the quote must really be in the saved file, the grades and school year must fit the law, and nothing nearby may say the opposite. Only then is a result \"clear\"; otherwise it is \"possible\".",
+      "A second reader. A clear result is published as clear only if two separate AI readers, who did not see the engine's answer, also say it conflicts. When they do not both agree it is shown as possible and flagged readers_disagreed.",
+      "People check. A person read samples of the quotes (below). Nobody reads every row."
+    ],
+    "howLink": "The full steps are on",
+    "methodLinkLabel": "How we check",
+    "valTitle": "How accurate it is, measured",
+    "valIntro": "Every number below is recomputed from files in the repository by research/validation/validate.ts, and a test fails if the table and the files disagree. Intervals are 95% Wilson intervals. \"Can't tell\" means the answer key could not decide a passage; those are left out of precision.",
+    "valEngineTitle": "Clear results against answer keys",
+    "valEngineNote": "Precision = of the passages we called clear, how many the key also says conflict. Recall = of the passages the key says conflict, how many we called clear. Recall is only measured where a labelled set exists. The sets are passages kept fixed for this table (the human recess key is a 35-passage hand-checked set that may overlap the passages used while tuning); the AI keys are other AI readers, not people, except where marked.",
+    "valCols": {
+      "rule": "Rule",
+      "key": "Answer key",
+      "precision": "Clear precision",
+      "recall": "Clear recall",
+      "cannot": "Can't tell"
+    },
+    "keyPerson": "{key} (a person)",
+    "keyAi": "{key} (AI)",
+    "rules": {
+      "recess-punishment": "California: recess taken away",
+      "defiance-suspension": "California: willful defiance",
+      "il-recess": "Illinois: recess taken away"
+    },
+    "valReadersTitle": "Do the two readers agree?",
+    "valReadersNote": "The two blind census readers on the same passages. Cohen's kappa corrects for agreement by chance (0 is chance, 1 is perfect).",
+    "readersCols": {
+      "set": "Passages",
+      "agree": "Agree",
+      "kappa": "Cohen's kappa",
+      "cannot": "Can't tell (reader 1 / 2)"
+    },
+    "valHandTitle": "People checking samples",
+    "valHandNote": "Verdicts from the hand-check documents in docs/. These samples were picked by the checker (mostly the strongest quotes), not drawn at random, so read them as spot checks and not as an error rate for the whole dataset. Two of them are for draft rules that are not published.",
+    "handCols": {
+      "check": "Sample",
+      "rows": "Rows",
+      "real": "Real",
+      "notReal": "Not real",
+      "unclear": "Unclear",
+      "share": "Real, of those decided"
+    },
+    "valTrapsTitle": "Built-in traps",
+    "valTrapsBody": "{passed} of {total} written trap passages come out right. The two that do not are listed so you can see what the code gets wrong: {failed}.",
+    "valMissing": "Minnesota and Oklahoma have not passed the accuracy test yet. Their findings are in the data, marked possible unless the readers agreed, and should be treated as less certain.",
+    "limitsTitle": "Known limits",
+    "limits": [
+      "Coverage. We only read handbooks we could find on a school or district website and turn into text. Schools with no handbook found, or only scanned pages, are not in the panel, and they may differ from the ones that are.",
+      "A snapshot. Each row has the date we read the file. Handbooks change; use the saved copy and the read date, not the school's live page.",
+      "Not legal findings. A row means a sentence appears to conflict with the law as we read it. It does not say what the school does in practice, or that anyone is at fault. This is not legal advice.",
+      "Recall is lower than precision. The checks are built to avoid false alarms, so some real conflicts are missed. Counts are floors, not totals.",
+      "AI answer keys. Most keys are other AI readers. Only the recess key and the hand checks involve people, and the samples are small.",
+      "Context the code can miss. A handbook can state an exception on another page. Two trap tests for that fail, listed above.",
+      "Few rows in Minnesota and Oklahoma, and those rules have not passed the accuracy test. Do not compare states without the panel.",
+      "Rule status is always \"open\" in this release: we have not asked schools to confirm or correct anything."
+    ],
+    "dlTitle": "Download",
+    "dlBody": "The files are plain CSV and JSON. Each one has its own bytes and SHA-256 in the manifest.",
+    "dlFindings": "Findings",
+    "dlPanel": "School-by-law panel",
+    "dlRows": "{n} rows",
+    "dlOther": "Documentation",
+    "dlCodebook": "Codebook: every column, its values and how it was made",
+    "dlLicense": "Licence note",
+    "dlCitation": "CITATION.cff",
+    "dlManifest": "Manifest with SHA-256 for every file",
+    "dlSums": "SHA256SUMS.txt (check with shasum -a 256 -c)",
+    "dlValidation": "Validation numbers (JSON)",
+    "dlMethods": "Methods write-up (PDF)",
+    "dlMethodsMd": "Read the methods write-up",
+    "citeTitle": "How to cite",
+    "citeBody": "By the Book contributors. By the Book research dataset, version {version}. {url}. Please give the version and the read dates you used. A machine-readable citation is in CITATION.cff.",
+    "licenceBody": "Our own work is MIT-licensed. The quotes belong to the schools and districts that wrote them and the law text belongs to the state; we do not relicense either. Read the licence note before you republish quotes.",
+    "apiTitle": "The API",
+    "apiBody": "The same findings are served live as JSON, with no key needed. Start with the stats and the OpenAPI file.",
+    "apiStats": "/api/v1/stats",
+    "apiSpec": "/api/v1/openapi.json",
+    "questionsTitle": "Open questions a study could test",
+    "questionsIntro": "These are questions the data could help answer. We have not answered them and make no claim about the answers. Each names the columns it would use.",
+    "questions": [
+      "Written rules and real suspensions. Do schools whose handbook lists willful-defiance suspension report more defiance-only suspensions than schools without such a rule? Use findings (rule_id, level, school_id) with the state's suspension counts. A first, small comparison is on the How we check page.",
+      "Clustering by district. Are recess-taken-away rules concentrated in a few districts, or spread evenly? Use the panel (district, county, rule_id, level) and compare a district's schools with each other.",
+      "How fast handbooks change after a law changes. When a law took effect, how long did flagged sentences stay in later saved copies? This release cannot answer it yet: every row has first_seen equal to last_seen, so it needs repeated saved copies over time. The site's history-fix page shows a first look.",
+      "Charter or not. Are findings more common at charter schools than at district schools, with grade span held constant? Use charter, grade_low, grade_high and the panel as the denominator.",
+      "Two readers disagreeing. Which kinds of sentences make the two readers disagree? Use reader_agreement = readers_disagreed against both_confirmed and read the quotes.",
+      "Spreading rules. Do schools in one district copy a shared policy, so the same sentence repeats? Use quote and district; a shared sentence in many schools suggests a district template.",
+      "Differences between states. Do the four states differ in how often handbooks appear to conflict with their law? Use the panel by state and law as the denominator, and read the limits above first.",
+      "Future, not in the data yet: Title I status, enrolment size and student demographics. None of these is a column today; they would have to be joined from the state's own school files by school_id."
+    ],
+    "questionsMethodLink": "How we check",
+    "questionsFixedLink": "Are the flagged sentences still in later saved copies?",
+    "seeAlso": "Related pages"
+  },
+  "explore": {
+    "title": "Explore the findings",
+    "metaDescription": "Filter every handbook sentence we flagged by state, law, level, district and school level, then download exactly those rows.",
+    "intro": "Pick a few filters. The table and the count change as you go, and you can download exactly the rows you see.",
+    "filtersLabel": "Filters",
+    "state": "State",
+    "allStates": "All states",
+    "rule": "Law",
+    "allRules": "All laws",
+    "level": "How sure",
+    "allLevels": "Clear and possible",
+    "levelClear": "Clear",
+    "levelPossible": "Possible",
+    "district": "District name contains",
+    "districtPlaceholder": "Type part of a name",
+    "schoolLevel": "School level",
+    "allSchoolLevels": "All school levels",
+    "schoolLevels": {
+      "elementary": "Elementary (up to grade 6)",
+      "middle": "Middle (grades 5–8)",
+      "high": "High (grades 9–12)",
+      "mixed": "Other grade spans"
+    },
+    "band": "California written vs. real",
+    "allBands": "Any",
+    "bandHelp": "California defiance rows only. The band is the school's own defiance-only suspension count for 2025–26, per 100 students, from the state's file. It is a number beside the handbook text, not a label for the school.",
+    "bands": {
+      "zero": "None counted",
+      "under1": "Under 1 per 100",
+      "oneTo5": "1 to under 5 per 100",
+      "fiveUp": "5 or more per 100",
+      "noNumber": "No state number"
+    },
+    "reset": "Clear filters",
+    "summary": {
+      "one": "{n} finding at {schools} school",
+      "other": "{n} findings at {schools} schools"
+    },
+    "summarySchools": {
+      "one": "{n} school",
+      "other": "{n} schools"
+    },
+    "colSchool": "School",
+    "colDistrict": "District",
+    "colLaw": "Law",
+    "colLevel": "How sure",
+    "colPage": "Page",
+    "colLink": "School page",
+    "openSchool": "Open {school}",
+    "pageNumber": "p. {n}",
+    "showMore": "Show {n} more",
+    "noRows": "No findings match these filters. Clear a filter to see more.",
+    "download": "Download these rows (CSV)",
+    "downloadBusy": "Preparing the file…",
+    "downloadError": "We couldn't prepare the file. Try again in a moment.",
+    "downloadNote": "{n} rows, with the same columns as the dataset on the For researchers page.",
+    "chartTitle": "Findings by state and law",
+    "chartIntro": "Every finding on the site, counted from the same data as the table. Dark is clear; light is possible.",
+    "chartCount": "{clear} clear, {possible} possible",
+    "notLegalAdvice": "This is not legal advice. Each row appears to conflict with the law named; open the school page for the exact quote, the page and the law text.",
+    "linkFromMethod": "Slice the findings yourself: filter by state, law, district or school level, and download the rows.",
+    "linkFromResearch": "Slice the findings yourself: filter by state, law, district or school level, and download exactly those rows."
   }
 }

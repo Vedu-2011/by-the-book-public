@@ -36,6 +36,7 @@ import {
   loadSchool,
   loadSchools,
 } from "@/lib/ui/data";
+import { dataText } from "@/lib/ui/data-es";
 import { cardText, formatDate, formatNumber, getLang, t, tCount } from "@/lib/ui/i18n";
 import { BUCKET_FILL, countyKey, countyStats } from "@/lib/ui/map";
 import { type LawCount, lawCounts, onLaws, upcomingLaws } from "@/lib/ui/laws";
@@ -584,8 +585,8 @@ export default function StoryPage() {
                   )}
                 </h3>
                 {group.wording && (
-                  <p className="mt-2 max-w-[60ch] text-[clamp(1rem,1.15vw,1.25rem)] leading-snug" lang="en">
-                    {group.wording}
+                  <p className="mt-2 max-w-[60ch] text-[clamp(1rem,1.15vw,1.25rem)] leading-snug" lang={dataText(group.wording).lang}>
+                    {dataText(group.wording).text}
                   </p>
                 )}
                 <ul

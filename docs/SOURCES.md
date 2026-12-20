@@ -67,6 +67,12 @@ Planner opened or searched each of these on Nov 24–25, 2026. "Snippet only" = 
   `public-data/live/suspension/ca.json` by `research/suspension/build-site-data.ts`; the /method line comes from
   `public-data/live/suspension/summary.json` (`research/suspension/build-summary.ts`). A `*` (hidden by the state for
   privacy) stays empty and the page says no state number was found.
+  Students with disabilities (suggested by Prof. Derek Black, Dec 6, 2026): the same file, same schools, same columns,
+  rows with `ReportingCategory=SD` ("SD = Students with Disabilities" on the CDE layout page above). Built into
+  `public-data/live/suspension/ca-disability.json` by `research/suspension/build-disability.ts`; the /method sentences
+  come from `public-data/live/suspension/ca-disability-summary.json` (`research/suspension/build-disability-summary.ts`;
+  a test recomputes it, and recomputes every row from the saved raw file). The school page shows only the
+  `Suspension Count Defiance-Only` count for this group, and only when the state published it.
 
 - "Written vs. real" check for Illinois, Minnesota, Oklahoma (research only; nothing from these is shown on the site;
   full write-up and verdicts in [docs/WRITTEN-VS-REAL-STATES.md](WRITTEN-VS-REAL-STATES.md)), read Dec 17, 2026:

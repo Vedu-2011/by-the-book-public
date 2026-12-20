@@ -7,6 +7,41 @@
 <!-- Planning note (rules re-read Dec 17): one track only (SHIP); "Participants may not submit the same project to multiple tracks". Previously developed projects are allowed only if new work made during the challenge is clearly identified, which is the job of the "Built during" section. Disclose third-party tools, datasets, APIs and AI-generated resources (see Tools section). The Devpost listing (API, Dec 17) still shows "Dec 04 - 24, 2026". -->
 <!-- Planning note: Use Thursday, Dec 24, 2026 at 8:45 PM PT, the deadline Vedhanth chose from the Devpost event header (https://frontier26.devpost.com/). The rules page (https://frontier26.devpost.com/rules) still gives Dec 11 AoE in its body. The challenge work dates from Dec 4 onward. -->
 
+**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+
+Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
+
+California Education Code § 49056 says: “A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers.”
+
+That handbook text appears to conflict with the law. Nobody had to sue anyone to find it. It was sitting in a public PDF.
+
+<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school handbooks print a rule that appears to conflict with state law", 2,085 read, and the page-19 sentence beside the law. -->
+
+By the Book shows the exact quote, the page, a link to the school's own file, the date I read it, and the law text with its link. A parent can check it in a minute without a lawyer. It never sends anything: the note is yours to copy and send.
+
+> **Try it in 60 seconds (3 clicks)**
+>
+> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's PDF at page 19” and read the sentence in the school's own file. Then click “Copy the note”.
+> 2. **Check a handbook.** Open the [live check](https://getbythebook.vercel.app/check?example=clear) (a sample handbook, no typing), or paste any handbook link into [the check page](https://getbythebook.vercel.app/check).
+> 3. **See every number.** Open [/judges](https://getbythebook.vercel.app/judges): each number links to the data file it comes from.
+
+<!-- IMAGE: 2-finding-page.png — A finding page: "One sentence in this school's handbook appears to conflict with state law", the law, and the sentence with its page picture. -->
+
+## Judge's map
+
+**Where a judge sees each part of the FRONTIER//26 SHIP rubric.**
+
+| Criterion | Where to look |
+|---|---|
+| Problem identification and relevance (15) | [a finding page](https://getbythebook.vercel.app/school/09619296005599): a real sentence beside the law it appears to conflict with. [/judges](https://getbythebook.vercel.app/judges): 120 of 2,085 handbooks. |
+| Innovation and originality (20) | [/how-we-check](https://getbythebook.vercel.app/how-we-check): AI reads, code decides, and a second logic checker. [/repealed](https://getbythebook.vercel.app/repealed): repealed rules still in print. |
+| Technical implementation and functionality (25) | [/judges](https://getbythebook.vercel.app/judges): answer-key results with data links. [/check](https://getbythebook.vercel.app/check?example=clear): a live check. Public repo: `npm run reproduce`. Built-during section below. |
+| Practical application and impact (20) | [a finding page](https://getbythebook.vercel.app/school/09619296005599): “Copy the note” drafts a note to the school. [/map](https://getbythebook.vercel.app/map): county map. |
+| Presentation and demonstration (20) | The demo video (Devpost video box), [/judges](https://getbythebook.vercel.app/judges), and this write-up. |
+
+
 **Live prototype:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
 
 **Public source code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public). This is a clean, one-commit copy published during FRONTIER//26. The timeline below identifies later production changes and drafts on the private integration branch.
@@ -43,15 +78,21 @@ Cassie Creswell commented on examples from Illinois. Rebecca London and Hannah R
 
 On saved California recess sets, clear-match precision was 20/21 against the planner key, 18/20 against the blind Codex key, and 6/6 against one person's practice labels. These ratios count calls with a decisive reference label. The planner key includes 42 of 150 labels revised after the results. For Illinois recess, the two AI reference keys yielded 22/22 and 21/22. For California defiance, the eight clear calls with a decisive label from both AI keys matched both keys. That fell short of the ten shared calls required to pass its benchmark. These tests measure precision on selected sets. [California recess](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/bench.json) · [Illinois recess](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/states/il/bench.json) · [California defiance](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/bench-defiance-suspension.json)
 
+<!-- IMAGE: 4-method-accuracy.png — How we check: AI reads and proposes, code decides. -->
+
 ## Technical Implementation and Functionality (25%)
 
 The TypeScript application uses public school-directory information to find handbook links, save readable documents, extract page text, select passages, run the AI reader on selected text, and validate candidate evidence. Libraries, tools, and licenses are listed in [public credits](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/CREDITS.md); published findings link to the source handbook and law. The public site serves checked-in snapshots. It includes school, district, law, map, method, and family pages, English and Spanish navigation, and a handbook-link check form.
 
 A production read-only API exposes the four published state snapshots. It reads saved data, makes no AI call, and does not modify the published snapshots; requests can increment a Redis rate-limit counter. The codebase uses Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Base UI, Zod, MiniSearch, the Anthropic TypeScript SDK, unpdf/pdf.js, Mammoth, Z3, Vitest, Playwright, and axe. The reader uses Claude Haiku. Hosting and supporting services include Vercel, Upstash Redis, GitHub, and Internet Archive captures. Full sources, versions, and licenses are listed in [public credits](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/CREDITS.md) and [public sources](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/SOURCES.md).
 
+<!-- IMAGE: 3-check-result.png — The live check: one passage appears to conflict with California law. -->
+
 ## Practical Application and Impact (20%)
 
 A family can open a finding, read the exact passage on its cited page, open the linked handbook, and compare it with the law text. The app shows optional next steps tied to a rule card, such as asking a school to review a quoted passage. The published evidence describes the wording in the handbook. Families can use the cited sources to ask about the school's current policy. **This is not legal advice.**
+
+<!-- IMAGE: 5-judges-page.png — /judges: every number linked to its data file. -->
 
 ## Presentation and Demonstration (20%)
 

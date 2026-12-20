@@ -1,0 +1,223 @@
+{
+ "name": "By the Book research dataset",
+ "version": "1.0.0",
+ "states": [
+  {
+   "state": "CA",
+   "name": "California",
+   "dataDate": "2026-11-26",
+   "generatedAt": "2026-11-30T04:45:19.990Z",
+   "findings": 798,
+   "clear": 293,
+   "possible": 505,
+   "panelRows": 5412,
+   "schoolsRead": 2706
+  },
+  {
+   "state": "IL",
+   "name": "Illinois",
+   "dataDate": "2026-11-26",
+   "generatedAt": "2026-11-30T04:45:30.914Z",
+   "findings": 153,
+   "clear": 89,
+   "possible": 64,
+   "panelRows": 720,
+   "schoolsRead": 720
+  },
+  {
+   "state": "MN",
+   "name": "Minnesota",
+   "dataDate": "2026-11-28",
+   "generatedAt": "2026-11-30T23:57:42.691Z",
+   "findings": 45,
+   "clear": 14,
+   "possible": 31,
+   "panelRows": 356,
+   "schoolsRead": 356
+  },
+  {
+   "state": "OK",
+   "name": "Oklahoma",
+   "dataDate": "2026-11-28",
+   "generatedAt": "2026-11-30T23:57:43.235Z",
+   "findings": 15,
+   "clear": 6,
+   "possible": 9,
+   "panelRows": 170,
+   "schoolsRead": 170
+  }
+ ],
+ "files": [
+  {
+   "file": "findings-ca.csv",
+   "kind": "findings",
+   "state": "CA",
+   "format": "csv",
+   "rows": 798,
+   "bytes": 651355,
+   "sha256": "9f09f3a9a7fd079065fbfa994c5c935d0bdbe311da7f9a366e2c64e931e25d1b"
+  },
+  {
+   "file": "findings-ca.json",
+   "kind": "findings",
+   "state": "CA",
+   "format": "json",
+   "rows": 798,
+   "bytes": 1118868,
+   "sha256": "aec143707b52c43824595f0d5b303da0dc3c47d017a8c137b5d66e1f838b8c59"
+  },
+  {
+   "file": "panel-ca.csv",
+   "kind": "panel",
+   "state": "CA",
+   "format": "csv",
+   "rows": 5412,
+   "bytes": 1035483,
+   "sha256": "42b5cfdc7bae31f2efb50c43e869dfbbfdb8f872cc4bbd0aaa2600b241dc8d8e"
+  },
+  {
+   "file": "panel-ca.json",
+   "kind": "panel",
+   "state": "CA",
+   "format": "json",
+   "rows": 5412,
+   "bytes": 2843286,
+   "sha256": "3afff1c257a8fa96c53c4629dc0db6a1d821dbf5eed1fe52a2e4a68414e3ccd0"
+  },
+  {
+   "file": "findings-il.csv",
+   "kind": "findings",
+   "state": "IL",
+   "format": "csv",
+   "rows": 153,
+   "bytes": 112746,
+   "sha256": "ff9e46447ba4b719816691db8c4acbb46390059b0fe7f6227baba5a88ecf05d4"
+  },
+  {
+   "file": "findings-il.json",
+   "kind": "findings",
+   "state": "IL",
+   "format": "json",
+   "rows": 153,
+   "bytes": 202347,
+   "sha256": "141d75e42ee37cc02f12928a2e717ec9036f2daa2c4534698d6ff54d53304c73"
+  },
+  {
+   "file": "panel-il.csv",
+   "kind": "panel",
+   "state": "IL",
+   "format": "csv",
+   "rows": 720,
+   "bytes": 130537,
+   "sha256": "43a19b6ebf9a5071e58112bb039644e9525072dd05b07d958a11f42cc1c96df5"
+  },
+  {
+   "file": "panel-il.json",
+   "kind": "panel",
+   "state": "IL",
+   "format": "json",
+   "rows": 720,
+   "bytes": 369812,
+   "sha256": "724ce3dc1b24d9452114e05c709cde52d65b26132a505661021ce2ce880ba92c"
+  },
+  {
+   "file": "findings-mn.csv",
+   "kind": "findings",
+   "state": "MN",
+   "format": "csv",
+   "rows": 45,
+   "bytes": 32840,
+   "sha256": "8cb1b99340f826473c5218bbb19d6fdd8ad57d2e9d83cf76819bc300df210624"
+  },
+  {
+   "file": "findings-mn.json",
+   "kind": "findings",
+   "state": "MN",
+   "format": "json",
+   "rows": 45,
+   "bytes": 59515,
+   "sha256": "881c9866b6d1ba9cd4e0c2268a547905691e3363144a3763dc4fa72f94cbbe09"
+  },
+  {
+   "file": "panel-mn.csv",
+   "kind": "panel",
+   "state": "MN",
+   "format": "csv",
+   "rows": 356,
+   "bytes": 60545,
+   "sha256": "71f29fc47ecce0c9c3a8cf702575e2c8968318b900511bbb17dee2069b330eb9"
+  },
+  {
+   "file": "panel-mn.json",
+   "kind": "panel",
+   "state": "MN",
+   "format": "json",
+   "rows": 356,
+   "bytes": 179682,
+   "sha256": "42f2c1d2eaee53f9393f76f249c3dd89aa30da7958eeaa47230bb2bc6c5e60c5"
+  },
+  {
+   "file": "findings-ok.csv",
+   "kind": "findings",
+   "state": "OK",
+   "format": "csv",
+   "rows": 15,
+   "bytes": 10106,
+   "sha256": "1183e3670964a8d65fcfd3d203ecf8e2d73807cf03b982102074b2be5f4ca468"
+  },
+  {
+   "file": "findings-ok.json",
+   "kind": "findings",
+   "state": "OK",
+   "format": "json",
+   "rows": 15,
+   "bytes": 19187,
+   "sha256": "15c29cc1856db630efe37a8b8c99c69a9af14aeb0a464c132ee1cf0fee2d07f7"
+  },
+  {
+   "file": "panel-ok.csv",
+   "kind": "panel",
+   "state": "OK",
+   "format": "csv",
+   "rows": 170,
+   "bytes": 24477,
+   "sha256": "1cdb95d8102427369e7acfeb83dfff2d0026c750c1dfc7fb3c6f6614243958e2"
+  },
+  {
+   "file": "panel-ok.json",
+   "kind": "panel",
+   "state": "OK",
+   "format": "json",
+   "rows": 170,
+   "bytes": 81492,
+   "sha256": "0ac8ceb7a88c044cfd7a3ded494baee63b5c6bbf196ffa96f22c2af764dc57b6"
+  }
+ ],
+ "extras": [
+  {
+   "file": "CODEBOOK.md",
+   "bytes": 5820,
+   "sha256": "85afa396ed595c8809c4c517ea3c821283ad44bcf0cef7ddfbb713a3174a927b"
+  },
+  {
+   "file": "LICENSE.md",
+   "bytes": 1040,
+   "sha256": "636e50b527639519c1d3748c355890b14125346da454a24441699a97cd8f7931"
+  },
+  {
+   "file": "CITATION.cff",
+   "bytes": 663,
+   "sha256": "5f4e34cf59c87738e264a6abd37c01854b37546888e65ab0813e052e58a3ca19"
+  },
+  {
+   "file": "validation.json",
+   "bytes": 6115,
+   "sha256": "ee265c71f69cf7b34140722234b6d879e5f209278bc0cb097a43af76bcf55b8c"
+  },
+  {
+   "file": "methods.pdf",
+   "bytes": 214641,
+   "sha256": "c181ad68235b4fadb4138c0cc9898993be3bc9a074cecbf8059a0d01cd2b374a"
+  }
+ ]
+}

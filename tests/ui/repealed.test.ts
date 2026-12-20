@@ -1,5 +1,5 @@
 // /repealed and its notes: every number comes from public-data/live/deadlaw.json, every law quote is in the saved law
-// file, and the wording never goes past "still prints a repealed rule".
+// file, and the wording never goes past "still cites a repealed rule".
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
@@ -87,7 +87,7 @@ describe("/repealed page", () => {
     expect(html.match(/data-testid="repealed-row"/g)).toHaveLength(total.handbooks);
     expect(html).toContain("This handbook may have been updated since the date shown.");
     expect(html).toContain(`${total.handbooks} California handbooks, used by ${total.schools} schools`);
-    // Our own words never go past "still prints a repealed rule" (handbook quotes are the schools' words).
+    // Our own words never go past "still cites a repealed rule" (handbook quotes are the schools' words).
     const ours = html.replace(/<blockquote[\s\S]*?<\/blockquote>/g, "");
     expect(ours).not.toMatch(BANNED);
     expect(html).toContain('lang="es"'); // a Spanish handbook is quoted in Spanish

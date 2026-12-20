@@ -4,6 +4,7 @@ import type { HowChecked as HowCheckedData } from "@/lib/ui/logic";
 import { TimeRow } from "@/components/time-row";
 import type { TimeRowData } from "@/lib/ui/history";
 import type { ReactNode } from "react";
+import { noteAnchorId } from "@/lib/ui/note-mailto";
 import { CopyNote } from "@/components/copy-note";
 import { AlsoOnPage, HandbookPage, LawSlip, ProofPair } from "@/components/handbook-page";
 import type { Doc, Finding, RuleCard } from "@/lib/schema";
@@ -161,6 +162,14 @@ export function FindingCard({
         )}
       </div>
 
+      {showNote && rule && !isFixed && (
+        <p>
+          <a href={`#${noteAnchorId(finding.id)}`} className="btn" data-testid="draft-note">
+            {t("note.draft")}
+          </a>
+        </p>
+      )}
+
       <ProofPair
         layout="side"
         label={t("school.compareLaw")}
@@ -283,6 +292,8 @@ export function FindingCard({
           </div>
           {showNote && (
             <CopyNote
+              anchorId={noteAnchorId(finding.id)}
+              subject={t("note.subject", { title: displayTitle(doc, tr.lang) })}
               note={buildNote(finding, doc, rule, schoolName, tr)}
               text={{
                 label: t("note.label"),
@@ -290,6 +301,7 @@ export function FindingCard({
                 copy: t("note.copy"),
                 copied: t("note.copied"),
                 copyFailed: t("note.copyFailed"),
+                email: t("note.email"),
               }}
             />
           )}

@@ -3,6 +3,7 @@
 // the facts with their words, the made-up cases tried, the answer, the test case, what was searched for an excuse, and
 // which checkers ran. A checker that did not run is never shown. The engine's own sentences are English, marked so.
 import type { LogicEvent, LogicSummaryEvent } from "@/engine/check/logic";
+import { LogicLine, LogicLines } from "@/components/logic-line";
 import {
   checkerState,
   oneCheckerReason,
@@ -33,7 +34,7 @@ export function CheckLogic({
   event: LogicEvent;
   idSuffix: string;
 }) {
-  const { t, tCount, formatNumber: n } = useT();
+  const { t, tCount, formatNumber: n, lang } = useT();
   const slot = (s: string) => {
     const key = slotKey(s);
     return key ? t(key) : s;
@@ -97,20 +98,22 @@ export function CheckLogic({
         </Row>
         {event.decidingFacts.length > 0 && (
           <Row label={t("checkLogic.settle")}>
-            <ul className="flex list-disc flex-col gap-1 pl-5" lang="en">
+            <ul className="flex list-disc flex-col gap-1 pl-5">
               {event.decidingFacts.map((d) => (
-                <li key={d.id}>{d.question}</li>
+                <li key={d.id}>
+                  <LogicLine text={d.question} lang={lang} />
+                </li>
               ))}
             </ul>
           </Row>
         )}
         {tc && (
           <Row label={t("checkLogic.testCase")}>
-            <span lang="en">
-              {tc.whatHappened} {tc.handbookSays}
+            <span>
+              <LogicLines lines={[tc.whatHappened, tc.handbookSays]} lang={lang} />
             </span>
-            <span className="mt-1 block" lang="en">
-              {tc.lawSays}
+            <span className="mt-1 block">
+              <LogicLine text={tc.lawSays} lang={lang} />
             </span>
             {tc.lawWords.length > 0 && (
               <span className="mt-1 block text-[0.95rem]" lang="en">
@@ -118,11 +121,8 @@ export function CheckLogic({
               </span>
             )}
             {tc.assumptions.length > 0 && (
-              <span
-                className="mt-1 block text-[0.92rem] text-ink-soft"
-                lang="en"
-              >
-                {tc.assumptions.join(" ")}
+              <span className="mt-1 block text-[0.92rem] text-ink-soft">
+                <LogicLines lines={tc.assumptions} lang={lang} />
               </span>
             )}
           </Row>

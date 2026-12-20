@@ -1,5 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { ThreeCounts } from "@/components/three-counts";
+import { loadThreeCounts } from "@/lib/ui/three-counts";
 import type { Coverage, CountyCoverage } from "@/lib/schema";
 import { parseCredits } from "@/lib/ui/credits";
 import { AccuracyTest } from "@/components/accuracy-test";
@@ -25,8 +27,8 @@ import {
 import { headlineDoubleConfirmed } from "@/lib/ui/self-checks";
 import { upcomingLaws } from "@/lib/ui/laws";
 import { ilLaws, isStateLive, loadIlBench, loadIlIndex, loadOtherStateResults, loadStateIndex } from "@/lib/ui/state-data";
-import { formatDate, formatNumber, href, t, tCount, tList, translator } from "@/lib/ui/i18n";
-import { loadSuspensionSummary, schoolYearLabel } from "@/lib/ui/suspension";
+import { formatDate, formatNumber, getLang, href, t, tCount, tList, translator } from "@/lib/ui/i18n";
+import { loadDisabilitySummary, loadSuspensionSummary, schoolYearLabel } from "@/lib/ui/suspension";
 
 export function generateMetadata(): Metadata {
   return { title: t("method.title"), description: t("meta.method") };
@@ -57,6 +59,8 @@ const SECTION_TITLE: Record<(typeof SECTIONS)[number], string> = {
   credits: "method.creditsTitle",
 };
 const n = formatNumber;
+/** Below this many defiance-only suspensions, the /method disability sentence says the numbers are small. */
+const SMALL_COUNT = 100;
 
 const COVERAGE_COLUMNS: (keyof Omit<CountyCoverage, "county">)[] = [
   "tried",
@@ -183,6 +187,7 @@ export default function MethodPage() {
   // The defiance law's test is shown only once its own public file says it passed.
   const defianceBench = loadDefianceBench();
   const writtenVsReal = loadSuspensionSummary();
+  const disabilityCounts = writtenVsReal ? loadDisabilitySummary() : null;
   // "Two ways to decide": the logic check's generated report and its doc (read at build).
   const logicDocs = loadLogicDocs();
   // Shown only when it was built after the findings it counts (claude-d, Nov 29: a stale file showed pre-law-fix counts).
@@ -202,6 +207,11 @@ export default function MethodPage() {
       <header className="lg:col-span-2">
         <h1 className="display text-[2.6rem] leading-[1] sm:text-[4rem]">{t("method.title")}</h1>
         <p className="mt-4 max-w-[48ch] text-[1.35rem] leading-snug font-semibold">{t("method.intro")}</p>
+        <p className="mt-3 max-w-[48ch]">
+          <Link href={href("/explore")} className="font-semibold text-ink underline">
+            {t("explore.linkFromMethod")}
+          </Link>
+        </p>
       </header>
 
       <nav aria-label={t("method.tocLabel")} className="hidden lg:block">
@@ -243,6 +253,7 @@ export default function MethodPage() {
               {t("method.doubleConfirmed", { n: formatNumber(siteClear) })}
             </p>
           )}
+          <ThreeCounts counts={loadThreeCounts()} className="mt-3" />
         </Section>
 
         <Section id="limits" title={t("method.limitsTitle")}>
@@ -265,6 +276,33 @@ export default function MethodPage() {
                 })}
               </p>
               <p className="mt-2 text-[0.95rem] text-ink-soft">{t("method.writtenVsRealCaveat")}</p>
+              {disabilityCounts && (
+                <div className="mt-4" data-testid="method-disability">
+                  <p>{t("method.writtenVsRealDisabilityWhy")}</p>
+                  <p className="mt-2 font-semibold tnum">
+                    {t("method.writtenVsRealDisabilityCounts", {
+                      flagged: n(disabilityCounts.flaggedSchools),
+                      any: n(disabilityCounts.reportedAny),
+                      none: n(disabilityCounts.reportedNone),
+                      missing: n(disabilityCounts.noStateNumber),
+                      year: schoolYearLabel(disabilityCounts.year),
+                    })}
+                  </p>
+                  {disabilityCounts.bothPublishedSchools > 0 && (
+                    <p className="mt-2 font-semibold tnum">
+                      {t("method.writtenVsRealDisabilityShare", {
+                        both: n(disabilityCounts.bothPublishedSchools),
+                        swdEnrolled: n(disabilityCounts.disabilityEnrollment),
+                        allEnrolled: n(disabilityCounts.allStudentsEnrollment),
+                        swdDefiance: n(disabilityCounts.disabilityDefianceOnly),
+                        allDefiance: n(disabilityCounts.allStudentsDefianceOnly),
+                      })}
+                      {disabilityCounts.allStudentsDefianceOnly < SMALL_COUNT && <> {t("method.writtenVsRealDisabilitySmall")}</>}
+                    </p>
+                  )}
+                  <p className="mt-2 text-[0.95rem] text-ink-soft">{t("method.writtenVsRealDisabilityCaveat")}</p>
+                </div>
+              )}
               <p className="mt-2 text-[0.95rem] text-ink-soft">
                 {t("method.writtenVsRealSource", { date: formatDate(writtenVsReal.source.downloadedOn) })}{" "}
                 <a href={writtenVsReal.source.url} className="font-semibold text-ink underline" rel="noopener noreferrer">
@@ -324,6 +362,12 @@ export default function MethodPage() {
           </Link>
         </p>
 
+        <p className="-mt-4 text-[1.1rem]">
+          <Link href={href("/research")} className="font-semibold text-ink underline" data-testid="method-research">
+            {t("method.researchLink")}
+          </Link>
+        </p>
+
         <Section id="cost" title={t("method.costTitle")}>
           <p className="max-w-[62ch]">{t("method.costBody", { budget: `$${AI_BUDGET_USD}` })}</p>
           <p className="mt-1 max-w-[62ch]" data-testid="cost-ca">
@@ -348,7 +392,8 @@ export default function MethodPage() {
 
         <Section id="credits" title={t("method.creditsTitle")}>
           <p className="max-w-[62ch]">{t("method.creditsBody")}</p>
-          <div className="mt-6 flex flex-col gap-8">
+          {getLang() === "es" && <p className="mt-2 max-w-[62ch] text-ink-soft">{t("method.creditsEnglish")}</p>}
+          <div className="mt-6 flex flex-col gap-8" lang="en">
             {credits.map((section) => (
               <div key={section.title}>
                 <h3 className="text-[1.1rem] font-bold">{section.title}</h3>

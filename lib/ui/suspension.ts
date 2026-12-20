@@ -5,8 +5,12 @@
 import path from "node:path";
 import { publicRoot, readOptional } from "@/lib/ui/data";
 import {
+  DisabilityFileSchema,
+  DisabilitySummarySchema,
   SuspensionFileSchema,
   SuspensionSummarySchema,
+  type DisabilityFile,
+  type DisabilitySummary,
   type SuspensionFile,
   type SuspensionSummary,
 } from "@/research/suspension/site-schema";
@@ -14,7 +18,15 @@ import {
 export type SuspensionRow = SuspensionFile["rows"][number];
 
 export type SchoolSuspension =
-  | { kind: "count"; year: string; count: number; per100: number | null; source: SuspensionFile["source"] }
+  | {
+      kind: "count";
+      year: string;
+      count: number;
+      per100: number | null;
+      /** Defiance-only suspensions of students with disabilities (state's own count); null when hidden or missing. */
+      disabilityCount: number | null;
+      source: SuspensionFile["source"];
+    }
   | { kind: "none"; year: string | null; source: SuspensionFile["source"] };
 
 export function loadSuspension(): SuspensionFile | null {
@@ -26,11 +38,28 @@ export function loadSuspensionSummary(): SuspensionSummary | null {
   return readOptional(path.join(publicRoot(), "live", "suspension", "summary.json"), SuspensionSummarySchema);
 }
 
+/** Same schools, students with disabilities only (research/suspension/build-disability.ts), or null without the file. */
+export function loadDisability(): DisabilityFile | null {
+  return readOptional(path.join(publicRoot(), "live", "suspension", "ca-disability.json"), DisabilityFileSchema);
+}
+
+/** The /method students-with-disabilities counts (research/suspension/build-disability-summary.ts), or null. */
+export function loadDisabilitySummary(): DisabilitySummary | null {
+  return readOptional(
+    path.join(publicRoot(), "live", "suspension", "ca-disability-summary.json"),
+    DisabilitySummarySchema,
+  );
+}
+
 /**
  * What the page may say about this school. Never fills a hidden count or makes up a rate. Null when our own data file
  * is missing or broken: then the page shows no note at all (saying "no state number" would blame the state for it).
  */
-export function suspensionForSchool(file: SuspensionFile | null, cds: string): SchoolSuspension | null {
+export function suspensionForSchool(
+  file: SuspensionFile | null,
+  cds: string,
+  disability: DisabilityFile | null = null,
+): SchoolSuspension | null {
   if (!file) return null;
   const row = file.rows.find((r) => r.cds === cds);
   const year = row?.year ?? file.rows[0]?.year ?? null;
@@ -40,6 +69,7 @@ export function suspensionForSchool(file: SuspensionFile | null, cds: string): S
     year: row.year,
     count: row.defianceOnlySuspensions,
     per100: row.defianceOnlySuspensionsPer100,
+    disabilityCount: disability?.rows.find((r) => r.cds === cds)?.defianceOnlySuspensions ?? null,
     source: file.source,
   };
 }

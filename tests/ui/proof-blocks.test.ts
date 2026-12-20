@@ -84,12 +84,12 @@ describe("baseline.json → Compared with the simple ways", () => {
     );
     // Plain AI got more clear calls right in the fixture; it is shown as it is.
     expect(html).toContain(
-      "Plain AI: 30 of 30 clear calls were right, checked against Key A. 4 quotes were not word for word in the passage.",
+      "Plain AI: 30 of 30 clear calls were right, checked against the Key A answer key. 4 quotes were not word for word in the passage.",
     );
     expect(html).toContain(
-      "By the Book: 19 of 20 clear calls were right, checked against Key A. 0 quotes were not word for word",
+      "By the Book: 19 of 20 clear calls were right, checked against the Key A answer key. 0 quotes were not word for word",
     );
-    expect(html).toContain("Plain AI, given the law text made no clear calls, checked against Key A.");
+    expect(html).toContain("Plain AI, given the law text made no clear calls, checked against the Key A answer key.");
     expect(html).toContain("not measured");
     expect(html).toContain("By the Book found 10 of 10 known sentences.");
     expect(html).toContain("It flagged 2 of 10 handbooks that have none, at $0.05 and 8.3 s per handbook.");

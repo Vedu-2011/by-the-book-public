@@ -1,8 +1,9 @@
 // "How this was checked": short rows from the finding's logic-check file (docs/LOGIC.md, "Six lines for the design
 // lane"). Open on a laptop, closed on a phone (a <details>). The check file's own sentences are English, marked so.
 import type { HowChecked as HowCheckedData } from "@/lib/ui/logic";
+import { LogicLines } from "@/components/logic-line";
 import { pageRanges } from "@/lib/ui/logic";
-import { formatNumber, t } from "@/lib/ui/i18n";
+import { formatNumber, getLang, t } from "@/lib/ui/i18n";
 
 interface HowCheckedProps {
   data: HowCheckedData;
@@ -38,12 +39,12 @@ function Rows({ data, lawCite, lawUrl }: Omit<HowCheckedProps, "idSuffix">) {
           </a>
         </Row>
         <Row label={t("howChecked.testCase")}>
-          <span lang="en">
-            {data.whatHappened} {data.handbookSays}
+          <span>
+            <LogicLines lines={[data.whatHappened, data.handbookSays]} lang={getLang()} />
           </span>
           {data.assumptions.length > 0 && (
-            <span className="mt-1 block text-[0.92rem] text-ink-soft" lang="en">
-              {data.assumptions.join(" ")}
+            <span className="mt-1 block text-[0.92rem] text-ink-soft">
+              <LogicLines lines={data.assumptions} lang={getLang()} />
             </span>
           )}
         </Row>

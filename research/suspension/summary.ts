@@ -15,12 +15,18 @@ const FlagTargetSchema = z
   })
   .strip();
 
-export function buildSuspensionSummary(file: SuspensionFile, results: unknown[]): SuspensionSummary {
+/** The 14-digit codes of schools with an open, clear defiance-suspension finding. */
+export function flaggedDefianceSchools(results: unknown[]): Set<string> {
   const flagged = new Set<string>();
   for (const result of results) {
     const { cds, findings } = FlagTargetSchema.parse(result);
     if (findings.some((f) => f.ruleId === DEFIANCE_RULE && f.level === "clear" && f.status === "open")) flagged.add(cds);
   }
+  return flagged;
+}
+
+export function buildSuspensionSummary(file: SuspensionFile, results: unknown[]): SuspensionSummary {
+  const flagged = flaggedDefianceSchools(results);
   const byCds = new Map(file.rows.map((row) => [row.cds, row]));
   let reportedAny = 0;
   let reportedNone = 0;

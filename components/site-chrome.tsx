@@ -70,7 +70,10 @@ export function SiteHeader() {
 }
 
 // Footer only (not the top nav): the 60-second page for judges.
-const FOOTER_ONLY = [{ href: "/judges", label: "site.judgesLink" }] as const;
+const FOOTER_ONLY = [
+  { href: "/research", label: "site.researchLink" },
+  { href: "/judges", label: "site.judgesLink" },
+] as const;
 
 export function SiteFooter() {
   return (

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { noteAnchorId } from "@/lib/ui/note-mailto";
+import { loadThreeCounts } from "@/lib/ui/three-counts";
 import { reuseIsCurrent, shareInWords } from "@/lib/ui/reuse";
 import { lawExcerptFor } from "@/app/_lib/law";
 import { pickProof } from "@/app/_lib/proof";
@@ -190,6 +192,11 @@ export default function HomePage() {
                 excerpt={lawExcerptFor(proofRule)}
                 picture={picture}
               />
+              <p className="mt-3 text-[0.95rem]" data-testid="home-note-link">
+                <Link href={`${href(`/school/${proof.finding.cds}`)}#${noteAnchorId(proof.finding.id)}`} className="font-semibold text-ink underline">
+                  {t("note.seeIt")}
+                </Link>
+              </p>
             </div>
           )}
           {/* The two numbers, as plain figures under a short ink rule (no boxes). Laptop only; a phone has one line. */}
@@ -206,6 +213,12 @@ export default function HomePage() {
               {headline.handbooksFixed > 0 && <>{tCount("home.fixed", headline.handbooksFixed)} </>}
               {latest && t("home.dataDate", { date: formatDate(latest) })}
               {index && !index.benchmarked && <> {t("home.pendingTest")}</>}
+            </p>
+            <p className="mt-2 max-w-[48ch] text-[0.95rem] text-ink-soft" data-testid="home-three-counts">
+              {t("threeCounts.homeLine", { handbooks: conflict, rows: formatNumber(loadThreeCounts().rows) })}{" "}
+              <Link href={`${href("/method")}#three-counts`} prefetch={prefetchFor("/method")} className="text-ink underline">
+                {t("threeCounts.link")}
+              </Link>
             </p>
           </div>
         </section>
@@ -265,6 +278,11 @@ export default function HomePage() {
         <p className="mt-4">
           <Link href={href("/how-we-check")} className="font-semibold text-ink underline" data-testid="home-self-checks">
             {t("selfChecks.linkFromMethod")}
+          </Link>
+        </p>
+        <p className="mt-4">
+          <Link href={href("/research")} className="font-semibold text-ink underline" data-testid="home-research">
+            {t("home.researchLink")}
           </Link>
         </p>
       </section>

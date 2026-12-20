@@ -2,7 +2,11 @@
 // The headline numbers, each linking to the published file it comes from (/data/*.json), then three one-click demos
 // that need no typing. No new claims: every number is read from the same files the rest of the site uses.
 import Link from "next/link";
+import { noteAnchorId } from "@/lib/ui/note-mailto";
 import type { Metadata } from "next";
+import { ThreeCounts } from "@/components/three-counts";
+import { loadThreeCounts } from "@/lib/ui/three-counts";
+import { dataDateLine } from "@/lib/ui/data-dates";
 import type { ReactNode } from "react";
 import { DEFIANCE_LAW, FEATURED_DEFIANCE_CDS, pickLawProof, pickProof } from "@/app/_lib/proof";
 import { labelledBenchRows } from "@/components/accuracy-test";
@@ -95,6 +99,7 @@ function hiddenRows(bench: BenchFile | null, benchmarked: boolean | undefined) {
 export default function JudgesPage() {
   const results = loadAllResults();
   const index = loadIndex();
+  const dataDates = dataDateLine();
   // The advocate's words show only once docs/SOURCES.md lists them in her own entry under the permission section (the project's rule for anything
   // the site shows). Compared with line breaks and runs of spaces flattened (the source list wraps long quotes), and
   // only in prose readers can see (not inside an HTML comment or a code example).
@@ -188,11 +193,8 @@ export default function JudgesPage() {
             />
           )}
         </ul>
-        {index && (
-          <p className="mt-4 text-[0.95rem] text-ink-soft">
-            {t("judges.dataDate", { date: formatDate(index.dataDate) })}
-          </p>
-        )}
+        {dataDates && <p className="mt-4 text-[0.95rem] text-ink-soft">{dataDates}</p>}
+        <ThreeCounts counts={loadThreeCounts()} className="mt-3" />
       </section>
 
       {advocateListed && (
@@ -252,6 +254,17 @@ export default function JudgesPage() {
             />
           )}
         </ol>
+        {second && secondSchool && (
+          <p className="mt-4 max-w-[70ch]" data-testid="judges-note-link">
+            {t("note.judgesLine")}{" "}
+            <Link
+              href={`${href(`/school/${secondSchool.cds}`)}#${noteAnchorId(second.finding.id)}`}
+              className="font-semibold text-ink underline"
+            >
+              {t("note.seeIt")}
+            </Link>
+          </p>
+        )}
       </section>
 
       <nav aria-labelledby="more">

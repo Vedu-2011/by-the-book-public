@@ -17,15 +17,19 @@ Do not submit until Vedhanth says so. Every number below comes from `DEVPOST-arb
 By the Book
 ```
 
-**Elevator pitch / tagline** (Devpost limit 200 characters)
+**Elevator pitch / tagline** (15 words; Devpost limit 200 characters)
 
 ```
-I read 2,085 public school handbooks. 120 print a rule that appears to conflict with state law. Every finding shows the sentence, the page and the law.
+Finds handbook rules that appear to conflict with state law, then drafts your note.
 ```
+
+Other options (all 14–15 words, all keep "appear(s) to"):
+- "Finds school handbook rules that appear to break state law and drafts your note." (14)
+- "Checks school handbooks against state law and drafts a note to fix what appears wrong." (15)
 
 **Track** — General Track
 
-**About the project** — copy everything in `docs/DEVPOST-arbiter.md` from the line `## What it does` down to the end of the file, exactly as written. Skip the title, the hidden planner note and the links line above it (those links go in the fields below).
+**About the project** — copy everything in `docs/DEVPOST-arbiter.md` from the line `**Earlier projects by me:**` (just under `## What it does`) down to the end of the file, exactly as written. Skip the title, the hidden planner note and the links line above it (those links go in the fields below). Each `<!-- IMAGE: file.png -->` marker is a spot to upload that picture in Devpost's editor (files in `docs/devpost-inline/`; delete the marker text after uploading). Do not paste the marker comments themselves.
 
 **Built with** (type each one as a tag)
 
@@ -47,7 +51,7 @@ https://github.com/Vedu-2011/by-the-book-public
 <paste the YouTube or Vimeo link here after upload>
 ```
 
-**Image gallery** — upload from `docs/gallery/devpost/` (1600×900 production screenshots). Upload all seven in file-name order (`01-home-first-screen.png` to `07-method-table.png`); captions are in that folder's `README.md`. These were taken Dec 5 before the polish release, so the home picture shows the earlier example. If the new video clips are ready, a still from `GenHacks/_video/clips/` of today's home page can go first.
+**Image gallery** — upload all cards from `GenHacks/_video/gallery-v2/` (the designed cards, in file-name order); captions are in that folder's captions file. If gallery-v2 is not finished, say so to the planner before submitting: the old Dec 5 screenshots in `docs/gallery/devpost/` show an earlier home page and must not be used. The 5 pictures inside the write-up (`docs/devpost-inline/`, taken from the live site Dec 19) go in the text, not the gallery.
 
 ## Last checks right before submitting
 

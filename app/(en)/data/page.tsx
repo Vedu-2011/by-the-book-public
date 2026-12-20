@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { LawCountList } from "@/components/laws";
-import { dataSource, loadAllResults, loadHeadline, loadIndex, loadRules, loadSchools } from "@/lib/ui/data";
+import { dataSource, loadAllResults, loadHeadline, loadRules, loadSchools } from "@/lib/ui/data";
 import { lawCounts } from "@/lib/ui/laws";
-import { loadIlResults } from "@/lib/ui/state-data";
-import { formatDate, formatNumber, t, tCount } from "@/lib/ui/i18n";
+import { dataDateLine } from "@/lib/ui/data-dates";
+import { isStateLive, loadIlResults } from "@/lib/ui/state-data";
+import { formatNumber, t, tCount } from "@/lib/ui/i18n";
 
 export function generateMetadata(): Metadata {
   return { title: t("data.title"), description: t("meta.data") };
@@ -18,7 +19,7 @@ interface Download {
 
 export default function DataPage() {
   const isSample = dataSource() === "sample";
-  const index = loadIndex();
+  const dataDates = dataDateLine();
   const results = loadAllResults();
   const headline = loadHeadline();
   const byLaw = lawCounts(results, loadRules());
@@ -56,6 +57,15 @@ export default function DataPage() {
           { href: "/data/il-index.json", title: t("data.ilIndexTitle"), body: t("data.indexBody"), format: "JSON" },
           { href: "/data/bench.json", title: t("data.benchTitle"), body: t("data.benchBody"), format: "JSON" },
         ];
+  // Minnesota and Oklahoma publish a summary file each (round-5 judge B: /judges linked them, /data did not).
+  const otherSummaries: Download[] = (["MN", "OK"] as const)
+    .filter((code) => isStateLive(code))
+    .map((code) => ({
+      href: `/data/${code.toLowerCase()}-index.json`,
+      title: t("data.stateIndexTitle", { state: t(`states.${code}`) }),
+      body: t("data.indexBody"),
+      format: "JSON",
+    }));
 
   return (
     <article className="flex flex-col gap-12">
@@ -65,7 +75,7 @@ export default function DataPage() {
         {isSample && (
           <p className="mt-4 max-w-2xl rounded-xl bg-marker-soft px-4 py-3 font-bold">{t("data.sampleNote")}</p>
         )}
-        {index && <p className="mt-3 text-ink-soft">{t("data.asOf", { date: formatDate(index.dataDate) })}</p>}
+        {dataDates && <p className="mt-3 text-ink-soft">{dataDates}</p>}
       </header>
 
       <section aria-labelledby="counts" className="max-w-3xl">
@@ -86,7 +96,7 @@ export default function DataPage() {
       </section>
 
       <ul className="grid gap-x-10 gap-y-12 sm:grid-cols-2">
-        {[...downloads, ...ilDownloads].map((d, i) => (
+        {[...downloads, ...ilDownloads, ...otherSummaries].map((d, i) => (
           <li
             key={d.href}
             className="rule-top flex flex-col gap-2"

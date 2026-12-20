@@ -33,7 +33,7 @@ scan() {
     hits=1
   fi
 
-  # Any common US format: (212) 555-0123, (212)555-0123, 212.555.0123, 2125550123. Area code or exchange 555 = fake.
+  # Any common US format: (555) 234-0123, (555)234-0123, 555.234.0123, 5552340123. Area code or exchange 555 = fake.
   local phones
   # Not counted: digits right after . _ : / (file ids), mixed separators like 341.6916308 (decimals), and the PRNG/hash constants 2^31-1, 2^32, FNV-1a.
   phones=$(text_files | xargs -0 perl -ne 'while (/(?<![0-9A-Za-z._:\/])(\()?([2-9][0-9]{2})(?(1)\))([-. ]?)([2-9][0-9]{2})([-. ]?)([0-9]{4})(?![0-9A-Za-z])/g) { next if $2 eq "555" || $4 eq "555" || $& =~ /^(2147483647|4294967296|2166136261)$/; next if !defined $1 && $3 ne $5; print "$ARGV\n" }' \

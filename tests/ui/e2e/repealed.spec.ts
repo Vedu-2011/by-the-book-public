@@ -1,6 +1,6 @@
 // /repealed: handbooks that still print the recess rule SB 291 repealed. Numbers match /data/deadlaw.json, both
 // languages load, every handbook has its "may have been updated" line, and the page is linked from home, /judges,
-// /story and an affected school's page. Wording never goes past "still prints a repealed rule".
+// /story and an affected school's page. Wording never goes past "still cites a repealed rule".
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test } from "@playwright/test";
 

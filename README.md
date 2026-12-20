@@ -2,24 +2,13 @@
 
 Live site: https://getbythebook.vercel.app
 
-Built from Nov 25, 2026. Day-by-day build log: [docs/BUILD-LOG.md](docs/BUILD-LOG.md).
-
-## Start here: one finding, two minutes
-
-Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599) on the live site. Read the page 19 quote in the school's own 2025–26 handbook ("Loss of recess may be issued by any staff member…"), then open California Education Code § 49056 beside it. This handbook text appears to conflict with that law. A text match does not prove how the school applied the wording.
-
-- **Demo video:** (link added when the video is posted)
-- **Live site:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
-- **Reproduce my numbers:** `npm ci`, then `npm run reproduce`. It needs Node.js 22.12 or newer (I ran it on Node 26.3) and no API keys.
-
-Live site: https://getbythebook.vercel.app
-
 Built from Nov 25, 2026; this public copy has one commit. Day-by-day build log: [docs/BUILD-LOG.md](docs/BUILD-LOG.md).
 
 **What it does:** compares selected public school handbook sentences with the state law and shows the evidence.
 **For whom:** families, students, educators and judges who want to check a handbook statement themselves.
-**The number:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Neither index has a separate accuracy benchmark. None are marked fixed.
+**The number:** 2,085 handbooks read across four states. 120 current handbooks have a clear finding that appears to conflict with a law (California 76, Illinois 30, Minnesota 9, Oklahoma 5). Every one of the 120 was confirmed by two separate AI readers who did not see the engine's answer. 89 of them (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed; Minnesota and Oklahoma have no separate benchmark yet. None are marked fixed.
 **Live link:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
+**Demo video:** will be added on Sunday, Dec 20, before the Arbiter Hacks deadline.
 **Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)
 **Check one finding yourself:** open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599) (Mother Lode Union Elementary, El Dorado), read the page 19 quote in the school's own 2025–26 handbook ("Loss of recess may be issued by any staff member…"), then open California Education Code § 49056 beside it. A text match does not prove how the school applied the wording. [Capri Elementary](https://getbythebook.vercel.app/school/43693936046536) is a separate example with saved copies of its handbook pages.
 
@@ -96,7 +85,7 @@ California has 59 recess and 19 defiance handbooks, with two counted under both 
 | Minnesota | 595 | 296 | 9 census-confirmed handbooks |
 | Oklahoma | 1,020 | 107 | 5 census-confirmed handbooks |
 
-Together, the state snapshots report **2,085 handbooks read** and **120 current handbooks with a clear finding that appears to conflict with a law**. Of these, there are 106 census-confirmed CA/IL handbooks; 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. The California defiance benchmark did not pass its minimum sample gate: only 8 clear calls were decided by both keys, below the required 10. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. The Minnesota and Oklahoma indexes have no separate accuracy benchmark. In California, two handbooks appear in both law-specific counts, so 59 + 19 − 2 gives 76 unique handbooks. A district handbook may supply results for multiple schools, so handbook-file counts and school-level result rows are different measures. Totals come from the California [`index`](public-data/live/index.json), Illinois [`index`](public-data/live/states/il/index.json), Minnesota [`index`](public-data/live/states/mn/index.json), and Oklahoma [`index`](public-data/live/states/ok/index.json); law-specific counts are distinct handbook IDs in the published result files.
+Together, the state snapshots report **2,085 handbooks read** and **120 current handbooks with a clear finding that appears to conflict with a law**. Of these, there are 106 census-confirmed CA/IL handbooks; 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. The California defiance benchmark did not pass its minimum sample gate: only 8 clear calls were decided by both keys, below the required 10. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. The Minnesota and Oklahoma indexes have no separate accuracy benchmark. In California, two handbooks appear in both law-specific counts, so 59 + 19 − 2 gives 76 unique handbooks. A district handbook may supply results for multiple schools, so handbook-file counts and school-level result rows are different measures. Totals come from the California [`index`](public-data/live/index.json), Illinois [`index`](public-data/live/states/il/index.json), Minnesota [`index`](public-data/live/states/mn/index.json), and Oklahoma [`index`](public-data/live/states/ok/index.json); law-specific counts are current handbook families (the newest edition per school or district), the same grouping as the indexes. The /method "if both ways had to agree" list counts each saved file once instead, so its California numbers are 60 and 20.
 The recess check's clear-match precision on the frozen set is:
 
 | Answer key | Correct clear matches / clear matches | Precision | Scored passages |
@@ -109,7 +98,7 @@ The California clear-match badge gate requires at least **90% clear precision ag
 
 California and Illinois recess gates passed; Illinois had 22/22 and 21/22 clear calls right on its two AI keys (95% Wilson intervals 85.1–100% and 78.2–99.2%). On frozen California defiance passages, each key rated 8/8 clear predictions correct; the gate did not pass because both keys decided only 8 shared clear calls, below the 10-call minimum. The keys decided 94 and 96 passages. This finite sample does not measure every conflict the system may miss. The planner recess key is not fully blind: 42 of 150 labels changed after results were seen. Vedhanth labeled 41 practice passages; 6 were excluded before scoring, leaving 35 scored (28 decided and 7 unclear); Codex's hidden key has 100 blind labels. See [`public-data/live/bench.json`](public-data/live/bench.json), [`public-data/live/bench-defiance-suspension.json`](public-data/live/bench-defiance-suspension.json), and [`public-data/live/states/il/bench.json`](public-data/live/states/il/bench.json).
 
-The interface and navigation are available in English and Spanish. The Nov 28 site QA crawl checked 1,248 pages across production and next at 375px and 1440px. It found zero broken pages, broken links, serious or critical axe issues, or sideways-scrolling pages at 375px; two Spanish pages had English text. See `docs/SITE-QA.md`. A local mobile Lighthouse recheck scored **100** in Performance, Accessibility, Best Practices, and SEO on the home, school, and check routes; the /judges route scored 100 in the first three and 60 in SEO because it is intentionally noindex. These are bounded local checks, not production measurements. The earlier route audit is in [`docs/AUDIT-1.md`](docs/AUDIT-1.md).
+The interface and navigation are available in English and Spanish. The Nov 28 site QA crawl checked 1,248 pages across production and next at 375px and 1440px. It found zero broken pages, broken links, serious or critical axe issues, or sideways-scrolling pages at 375px; two Spanish pages had English text. See `docs/SITE-QA.md`. Mobile Lighthouse 12.8.2 on production, Dec 17, 2026: the home page and Charles F. Brown Elementary's school page each scored **96** Performance, **100** Accessibility, **100** Best Practices and **100** SEO. That is one run per page from a busy laptop, so the Performance number can move a few points between runs. The earlier route audit is in [`docs/AUDIT-1.md`](docs/AUDIT-1.md).
 
 To verify the README and Devpost number claims against the checked-in sources, run `npx tsx scripts/check-doc-numbers.ts`. To reproduce the saved analyses, run `npm run reproduce`; it uses committed answers and makes no AI calls.
 

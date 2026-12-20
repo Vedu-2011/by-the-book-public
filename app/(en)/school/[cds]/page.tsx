@@ -10,7 +10,7 @@ import { FindingCard } from "@/components/finding-card";
 import { ReportMistake } from "@/components/report-mistake";
 import { StatePractice } from "@/components/state-practice";
 import { SuspensionNote } from "@/components/suspension-note";
-import { loadSuspension, suspensionForSchool } from "@/lib/ui/suspension";
+import { loadDisability, loadSuspension, suspensionForSchool } from "@/lib/ui/suspension";
 import { RepealedNote } from "@/components/repealed-note";
 import { repealedForSchool } from "@/lib/ui/deadlaw";
 import { DEFIANCE_LAW } from "@/app/_lib/proof";
@@ -141,7 +141,7 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
   const practiceRows = defiance ? practiceForSchool(practice, school.cds, school.districtCds) : [];
   // "Written vs. real": the state's own 2025–26 count, right under the first clear defiance finding (raw count only).
   // No data file → no note (null), never a made-up "no state number".
-  const suspension = defiance ? suspensionForSchool(loadSuspension(), school.cds) : null;
+  const suspension = defiance ? suspensionForSchool(loadSuspension(), school.cds, loadDisability()) : null;
   // "Is the sentence still there?": older vs newer saved copy, for each finding the history-fix file covers.
   const fixFile = loadFixState("CA");
   const deadlaw = loadDeadlaw();

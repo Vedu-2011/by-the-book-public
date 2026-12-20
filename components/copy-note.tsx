@@ -1,15 +1,19 @@
 "use client";
 
-import { useId, useState } from "react";
+import { useState } from "react";
+import { buildMailto } from "@/lib/ui/note-mailto";
 
 interface CopyNoteProps {
   note: string;
-  text: { label: string; help: string; copy: string; copied: string; copyFailed: string };
+  /** Anchor id so the "Draft a note" button near the top can jump here. */
+  anchorId: string;
+  subject: string;
+  text: { label: string; help: string; copy: string; copied: string; copyFailed: string; email: string };
 }
 
 /** A ready-made polite note the reader can copy and send themselves. We never send anything. */
-export function CopyNote({ note, text }: CopyNoteProps) {
-  const id = useId();
+export function CopyNote({ note, subject, anchorId, text }: CopyNoteProps) {
+  const id = `${anchorId}-text`;
   const [status, setStatus] = useState<"idle" | "copied" | "failed">("idle");
 
   async function copy() {
@@ -22,7 +26,7 @@ export function CopyNote({ note, text }: CopyNoteProps) {
   }
 
   return (
-    <div>
+    <div id={anchorId} className="scroll-mt-24">
       <label htmlFor={id} className="text-[1.15rem] font-bold">
         {text.label}
       </label>
@@ -43,6 +47,9 @@ export function CopyNote({ note, text }: CopyNoteProps) {
         >
           {text.copy}
         </button>
+        <a href={buildMailto(subject, note)} className="btn-quiet" data-testid="note-mailto">
+          {text.email}
+        </a>
         <span role="status" className="text-[0.95rem] font-bold">
           {status === "copied" ? text.copied : status === "failed" ? text.copyFailed : ""}
         </span>

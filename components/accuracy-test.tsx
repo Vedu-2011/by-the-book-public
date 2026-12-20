@@ -9,6 +9,7 @@ import {
   type BenchRow,
 } from "@/lib/ui/bench";
 import { formatNumber as n, t } from "@/lib/ui/i18n";
+import { dataText } from "@/lib/ui/data-es";
 
 /** Each scored answer key with its plain label ("Labels by Vedhanth…", "AI answer key 1", …). */
 export function labelledBenchRows(bench: BenchFile): (BenchRow & { label: string })[] {
@@ -42,7 +43,7 @@ function KeyMakers({ bench, keyId, kind }: { bench: BenchFile; keyId: string; ki
       {makers.map((m, i) => (
         <span key={m.who}>
           {i > 0 && "; "}
-          <span lang="en">{m.who}</span>
+          <span lang={dataText(m.who).lang}>{dataText(m.who).text}</span>
           {m.count !== null && <>, {t("method.keyPassages", { n: n(m.count) })}</>}
         </span>
       ))}
@@ -90,8 +91,8 @@ export function AccuracyTest({ bench, benchmarked }: { bench: BenchFile | null; 
   return (
     <>
       {/* The bench report's own sentence, written in English by the engine (data, not site text). */}
-      <p className="mt-3 max-w-[62ch] font-semibold" lang="en">
-        {bench.publicWording}
+      <p className="mt-3 max-w-[62ch] font-semibold" lang={dataText(bench.publicWording).lang}>
+        {dataText(bench.publicWording).text}
       </p>
       <div className="paper mt-5 overflow-x-auto" tabIndex={0} aria-label={t("method.testTableCaption")}>
         <table className="tnum w-full min-w-[30rem] text-left text-[0.98rem]">

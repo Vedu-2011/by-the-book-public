@@ -2,6 +2,41 @@
 
 <!-- Numbers re-checked Dec 17, 2026 against the live https://getbythebook.vercel.app/api/v1/stats and public-data/live/ (handbooks read, clear handbooks, per-rule counts, benchmarks, repealed-law scan, school counts): all match, so no number changed. Production data has not changed since the Dec 5 release. Re-check again if a new data snapshot ships before submitting. -->
 
+**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+
+Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
+
+California Education Code § 49056 says: “A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers.”
+
+That handbook text appears to conflict with the law. Nobody had to sue anyone to find it. It was sitting in a public PDF.
+
+<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school handbooks print a rule that appears to conflict with state law", 2,085 read, and the page-19 sentence beside the law. -->
+
+By the Book shows the exact quote, the page, a link to the school's own file, the date I read it, and the law text with its link. A parent can check it in a minute without a lawyer. It never sends anything: the note is yours to copy and send.
+
+> **Try it in 60 seconds (3 clicks)**
+>
+> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's PDF at page 19” and read the sentence in the school's own file. Then click “Copy the note”.
+> 2. **Check a handbook.** Open the [live check](https://getbythebook.vercel.app/check?example=clear) (a sample handbook, no typing), or paste any handbook link into [the check page](https://getbythebook.vercel.app/check).
+> 3. **See every number.** Open [/judges](https://getbythebook.vercel.app/judges): each number links to the data file it comes from.
+
+<!-- IMAGE: 2-finding-page.png — A finding page: "One sentence in this school's handbook appears to conflict with state law", the law, and the sentence with its page picture. -->
+
+## Judge's map
+
+**Where a judge sees each part of the Teens in AI rubric.**
+
+| Criterion | Where to look |
+|---|---|
+| Best AI use and ethics | [/how-we-check](https://getbythebook.vercel.app/how-we-check): what AI does, what code decides, and what it never says (“broke the law”). |
+| Social impact | [a finding page](https://getbythebook.vercel.app/school/09619296005599): a real sentence, the law, and a note you can send. |
+| Coding and implementation | [/judges](https://getbythebook.vercel.app/judges): answer-key results with data links. Public repo: `npm run reproduce`. |
+| User experience and accessibility | [/check](https://getbythebook.vercel.app/check?example=clear), [/es](https://getbythebook.vercel.app/es) (Spanish), and a phone-size view of every page. |
+| Creativity | [/repealed](https://getbythebook.vercel.app/repealed), and a second logic checker (Z3). |
+
+
 **Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)
 
 **AT A GLANCE** — By the Book compares public school handbook sentences with state law and lets families inspect the source and evidence. **Real data:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Neither state index has a separate accuracy benchmark. None marked fixed. Counts: the four state indexes in `public-data/live/`, generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. **Try it in 60 seconds:** [the judge page](https://getbythebook.vercel.app/judges). **Video:** not yet recorded. In a 20-handbook comparison, By the Book had already identified 10 positive handbooks; plain AI given the exact law text found all 10 of those sentences, so this is not an independent recall test. By the Book’s quotes were on-page in 12/12 cases; plain AI with law text was on-page in 34/36 and flagged 6/10 clean handbooks. Without the law, plain AI found 0/10 in round 1. Baseline details and limits.
@@ -33,6 +68,8 @@ The current data covers California, Illinois, Minnesota, and Oklahoma. Californi
 
 The American Academy of Pediatrics' 2026 policy statement describes benefits of recess and recommends protecting it from academic or punitive withholding. By the Book does not turn that health guidance into a legal rule. It checks only the laws saved in its law cards. The AAP statement is a reason the question matters; the linked statutes are what the checker compares against.
 
+<!-- IMAGE: 4-method-accuracy.png — How we check: AI reads and proposes, code decides. -->
+
 ## Coding & implementation
 
 I built the site, pipeline, and checking engine in TypeScript. The pipeline uses public school directories, finds handbook links, downloads public files, extracts page-by-page text, and saves source details. Search narrows the text. The AI reader returns a preliminary conflict, no-conflict, or unclear label for a selected passage. The validator checks the quote, grade range, handbook year, nearby context, and contact details. A decision step keeps clear, possible, and uncertain outcomes separate. Published JSON files power the site; the original stays at its public source.
@@ -53,6 +90,8 @@ The video has not been recorded. Round 1 plain AI without the law found 0/10 kno
 
 This write-up is for the Teens in AI Global Challenge 2027. The entrant must meet the event’s age rules at entry.
 
+<!-- IMAGE: 5-judges-page.png — /judges: every number linked to its data file. -->
+
 ## Results
 
 | Measure | Current snapshot | Where to verify |
@@ -68,6 +107,8 @@ This write-up is for the Teens in AI Global Challenge 2027. The entrant must mee
 The source snapshots are generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. The counts refer to handbook files and published results, not individual students. Some district handbooks are attached to several schools; California's 76 current handbooks combine 59 recess and 19 defiance handbooks, with two counted under both laws. A “clear” match means the code checks passed for that result. It does not establish what happened to a student or how a school applied a policy.
 
 *Image: The current snapshot at a glance*
+
+<!-- IMAGE: 3-check-result.png — The live check: one passage appears to conflict with California law. -->
 
 ## Check it yourself in 5 minutes
 

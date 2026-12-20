@@ -20,8 +20,9 @@ async function load(root = FIXTURE) {
   const lib = await import("@/lib/ui/suspension");
   const { SuspensionNote } = await import("@/components/suspension-note");
   const file = lib.loadSuspension();
+  const disability = lib.loadDisability();
   const render = (cds: string) =>
-    renderToStaticMarkup(createElement(SuspensionNote, { data: lib.suspensionForSchool(file, cds)! }));
+    renderToStaticMarkup(createElement(SuspensionNote, { data: lib.suspensionForSchool(file, cds, disability)! }));
   return { lib, file, render };
 }
 
@@ -49,6 +50,14 @@ describe("suspensionForSchool", () => {
   it("reads the /method summary file", async () => {
     const { lib } = await load();
     expect(lib.loadSuspensionSummary()).toMatchObject({ flaggedSchools: 3, reportedAny: 1, reportedNone: 1, noStateNumber: 1 });
+  });
+
+  it("reads the /method students-with-disabilities summary, and null when the file is missing", async () => {
+    const { lib } = await load();
+    expect(lib.loadDisabilitySummary()).toMatchObject({ flaggedSchools: 3, reportedAny: 1, bothPublishedSchools: 2, disabilityDefianceOnly: 2 });
+    const empty = await load(mkdtempSync(path.join(tmpdir(), "btb-empty-")));
+    expect(empty.lib.loadDisabilitySummary()).toBeNull();
+    expect(empty.lib.loadDisability()).toBeNull();
   });
 
   it("rounds the rate to one decimal and never rounds a real suspension down to 0", async () => {
@@ -84,6 +93,58 @@ describe("SuspensionNote", () => {
     expect(none).not.toMatch(/\d+ defiance-only/);
     expect(none).not.toContain("state&#x27;s own count"); // no caveat about a count that isn't there
     expect(render("99999999999999")).toContain("no state number found");
+  });
+
+  it("adds one 'Students with disabilities' line only when the state number exists (0 counts, hidden does not)", async () => {
+    const { render } = await load();
+    const two = render("11111111111111");
+    expect(two).toContain("Students with disabilities:");
+    expect(two).toContain("2 defiance-only suspensions.");
+    expect(render("22222222222222")).toContain("0 defiance-only suspensions.");
+    // Whole-school count shown, but the disability cell is hidden → no disability line, no invented number.
+    const hidden = render("44444444444444");
+    expect(hidden).toContain("reported 1 defiance-only suspension");
+    expect(hidden).not.toContain("Students with disabilities");
+    expect(render("33333333333333")).not.toContain("Students with disabilities");
+    expect(two).not.toMatch(BANNED);
+  });
+
+  it("shows no disability line when the disability file is missing", async () => {
+    const { lib, file } = await load();
+    const html = renderToStaticMarkup(
+      createElement((await import("@/components/suspension-note")).SuspensionNote, {
+        data: lib.suspensionForSchool(file, "11111111111111", null)!,
+      }),
+    );
+    expect(html).not.toContain("Students with disabilities");
+    expect(html).toContain("reported 3 defiance-only suspensions");
+  });
+
+  it("words the /method disability sentences with raw counts, credit to Prof. Black, in both languages", () => {
+    const vars = { flagged: "45", any: "3", none: "40", missing: "2", year: "2025–26", both: "43", swdEnrolled: "3,800", allEnrolled: "20,947", swdDefiance: "5", allDefiance: "15" };
+    const en = translator("en");
+    expect(en.t("method.writtenVsRealDisabilityWhy")).toContain("Prof. Derek Black");
+    expect(en.t("method.writtenVsRealDisabilityCounts", vars)).toBe(
+      "At those 45 schools, 3 reported at least one defiance-only suspension of a student with a disability in 2025–26, 40 reported none, and for 2 we found no state number.",
+    );
+    expect(en.t("method.writtenVsRealDisabilityShare", vars)).toContain("students with disabilities were 3,800 of the 20,947 students enrolled and 5 of the 15 defiance-only suspensions.");
+    expect(en.t("method.writtenVsRealDisabilitySmall")).toBe("The numbers are small, so a few suspensions change the picture.");
+    const es = translator("es");
+    expect(es.t("method.writtenVsRealDisabilityWhy")).toContain("profesor Derek Black");
+    expect(es.t("method.writtenVsRealDisabilityShare", vars)).toContain("5 de las 15 suspensiones");
+    for (const lang of [enMessages, esMessages]) {
+      const text = Object.entries(lang.method).filter(([k]) => k.startsWith("writtenVsRealDisability")).map(([, v]) => v).join(" ");
+      expect(text).not.toMatch(BANNED);
+      expect(text).not.toMatch(/\bcause[sd]? by|\bdue to\b|\bresult of\b|\bcausa(do|n)? por\b/i);
+    }
+    expect(Object.keys(esMessages.method).sort()).toEqual(Object.keys(enMessages.method).sort());
+  });
+
+  it("has the Spanish disability line", () => {
+    const es = translator("es");
+    expect(es.t("suspensionNote.disabilityLead")).toBe("Estudiantes con discapacidades:");
+    expect(es.tCount("suspensionNote.disability", 1)).toBe("1 suspensión solo por desafío intencional.");
+    expect(es.tCount("suspensionNote.disability", 2)).toBe("2 suspensiones solo por desafío intencional.");
   });
 
   // React's per-request cache (which carries setLang) is not active outside a server render, so the Spanish wording is

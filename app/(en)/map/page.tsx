@@ -29,13 +29,14 @@ export default function MapPage() {
         </p>
         {unlinked > 0 && <p className="mt-1 text-ink-soft">{tCount("map.unlinked", unlinked)}</p>}
         <p className="mt-1 text-ink-soft">{tCount("map.countiesRead", readCounties)}</p>
-        <LawCountList counts={byLaw} className="mt-5" />
         {dataSource() === "sample" && offMap.length > 0 && (
           <p className="mt-4 rounded-xl bg-marker-soft px-4 py-3 font-bold">{t("map.sampleNote")}</p>
         )}
       </header>
 
       <StateMap geo={geo} schools={schools} results={results} />
+
+      <LawCountList counts={byLaw} className="max-w-3xl" />
     </article>
   );
 }

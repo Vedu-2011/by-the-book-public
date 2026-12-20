@@ -20,6 +20,41 @@ other fit. Pick one. Numbers: the four live state indexes in public-data/live/ (
 
 **Live site:** [getbythebook.vercel.app](https://getbythebook.vercel.app/) · **Public code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public) · **Video (under 3 minutes):** _add the YouTube link here_
 
+**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+
+Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
+
+California Education Code § 49056 says: “A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers.”
+
+That handbook text appears to conflict with the law. Nobody had to sue anyone to find it. It was sitting in a public PDF.
+
+<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school handbooks print a rule that appears to conflict with state law", 2,085 read, and the page-19 sentence beside the law. -->
+
+By the Book shows the exact quote, the page, a link to the school's own file, the date I read it, and the law text with its link. A parent can check it in a minute without a lawyer. It never sends anything: the note is yours to copy and send.
+
+> **Try it in 60 seconds (3 clicks)**
+>
+> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's PDF at page 19” and read the sentence in the school's own file. Then click “Copy the note”.
+> 2. **Check a handbook.** Open the [live check](https://getbythebook.vercel.app/check?example=clear) (a sample handbook, no typing), or paste any handbook link into [the check page](https://getbythebook.vercel.app/check).
+> 3. **See every number.** Open [/judges](https://getbythebook.vercel.app/judges): each number links to the data file it comes from.
+
+<!-- IMAGE: 2-finding-page.png — A finding page: "One sentence in this school's handbook appears to conflict with state law", the law, and the sentence with its page picture. -->
+
+## Judge's map
+
+**Where a judge sees each part of the ForgeHacks (five equal parts) rubric.**
+
+| Criterion | Where to look |
+|---|---|
+| Real-world impact and relevance | [a finding page](https://getbythebook.vercel.app/school/09619296005599): a real sentence, the law, and a note you can send. [/judges](https://getbythebook.vercel.app/judges). |
+| Technical implementation and AI use | [/how-we-check](https://getbythebook.vercel.app/how-we-check): AI reads, code decides. [/judges](https://getbythebook.vercel.app/judges): answer-key results with data links. |
+| Innovation and creativity | A second logic checker (Z3) and two blind AI readers. [/repealed](https://getbythebook.vercel.app/repealed). |
+| Execution and completeness | “What I added during ForgeHacks” below, the live site and the public repo. |
+| Presentation and communication | The demo video (Devpost video box), [/judges](https://getbythebook.vercel.app/judges), and this write-up. |
+
+
 ## What I added during ForgeHacks (Dec 20–27, 2026)
 
 By the Book existed before ForgeHacks. I started it on Nov 25, 2026. This section lists only work dated Dec 20 or later in the project's Git history. Everything else on this page was built before the event.
@@ -50,6 +85,8 @@ California Education Code § 49056 says: “A public elementary school pupil sha
 That handbook text appears to conflict with the law. It was sitting in a public PDF.
 
 **Who it's for:** parents and students who want to know if a school rule matches the law, and the advocates and researchers who help them. A family doesn't need a lawyer to read a sentence next to a law. They need someone to find the sentence first.
+
+<!-- IMAGE: 4-method-accuracy.png — How we check: AI reads and proposes, code decides. -->
 
 ## How it uses AI (and why it isn't just a wrapper)
 
@@ -101,12 +138,7 @@ Derek Black, a law professor at the University of South Carolina who wrote *Endi
 
 It never says a school “broke the law.” It says the text “appears to conflict,” shows its evidence, and says when it can't tell. This is not legal advice, and a handbook sentence is not proof of what any school actually does.
 
-## Try it in one minute
-
-1. Open the [home page](https://getbythebook.vercel.app/). The example is Charles F. Brown Elementary.
-2. Click “Open the school's PDF at page 19” and read the sentence in the school's own file.
-3. Read the law text right below it, or follow the link to § 49056.
-4. Type your own school or city in the search box, or paste any handbook link into the live check.
+<!-- IMAGE: 5-judges-page.png — /judges: By the Book in 60 seconds. -->
 
 The site works in Spanish at `/es`. A Nov 28 crawl of 1,248 pages (624 on the live site and the same 624 on a local build), at phone and desktop sizes, found no broken links and no serious or critical accessibility issues. Two Spanish pages still have some English text left on them.
 

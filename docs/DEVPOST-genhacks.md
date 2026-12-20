@@ -2,6 +2,40 @@
 
 # By the Book — GenHacks
 
+**Earlier projects by me:** Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
+
+**I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+
+Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
+
+California Education Code § 49056 says: “A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers.”
+
+That handbook text appears to conflict with the law. Nobody had to sue anyone to find it. It was sitting in a public PDF.
+
+<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school handbooks print a rule that appears to conflict with state law", 2,085 read, and the page-19 sentence beside the law. -->
+
+By the Book shows the exact quote, the page, a link to the school's own file, the date I read it, and the law text with its link. A parent can check it in a minute without a lawyer. It never sends anything: the note is yours to copy and send.
+
+> **Try it in 60 seconds (3 clicks)**
+>
+> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's PDF at page 19” and read the sentence in the school's own file. Then click “Copy the note”.
+> 2. **Check a handbook.** Open the [live check](https://getbythebook.vercel.app/check?example=clear) (a sample handbook, no typing), or paste any handbook link into [the check page](https://getbythebook.vercel.app/check).
+> 3. **See every number.** Open [/judges](https://getbythebook.vercel.app/judges): each number links to the data file it comes from.
+
+<!-- IMAGE: 2-finding-page.png — A finding page: "One sentence in this school's handbook appears to conflict with state law", the law, and the sentence with its page picture. -->
+
+## Judge's map
+
+**Where a judge sees each part of the GenHacks rubric.**
+
+| Criterion | Where to look |
+|---|---|
+| Impact (25) | [a finding page](https://getbythebook.vercel.app/school/09619296005599): a real sentence, the law, and a note you can send. [/judges](https://getbythebook.vercel.app/judges): 120 of 2,085 handbooks. |
+| Technical execution (25) | [/how-we-check](https://getbythebook.vercel.app/how-we-check), [/judges](https://getbythebook.vercel.app/judges) (answer-key results with data links), [/check](https://getbythebook.vercel.app/check?example=clear) (live check). Public repo: `npm run reproduce`. “What I built during the hackathon” below. |
+| Creativity (25) | AI reads, code decides, and a second logic checker. [/repealed](https://getbythebook.vercel.app/repealed): repealed rules still in print. |
+| Presentation (25) | The demo video (Devpost video box), [/judges](https://getbythebook.vercel.app/judges), and this write-up. |
+
+
 **Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)
 
 **AT A GLANCE** — By the Book compares public school handbook sentences with state law and lets families inspect the source and evidence. **Real data:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Neither state index has a separate accuracy benchmark. None marked fixed. Counts: the four state indexes in `public-data/live/`, generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. **Try it in 60 seconds:** [the judge page](https://getbythebook.vercel.app/judges). **Video (under 3 minutes):** _add the YouTube link here_. **Simple-method comparison:** in a 20-handbook comparison, By the Book had already identified 10 positive handbooks; plain AI without the law found 0/10 of those known sentences in round 1, then recovered all 10 when given the exact law text in round 2. Quotes were on the cited page in 12/12 By the Book cases and 34/36 plain-AI cases; plain AI flagged 6/10 clean handbooks. This was a small, bounded comparison, not a general accuracy result. See `docs/BASELINE.md`.
@@ -38,6 +72,8 @@ Together, the current snapshots report 2,085 handbooks read and 120 current hand
 
 California's first check looks at recess restrictions under Education Code § 49056. Its second check looks at suspension for willful defiance under Education Code §§ 48900(k) and 48901.1. Illinois's check uses 105 ILCS 5/27-715(e). By the Book keeps each state's law and evidence separate. A family can follow the law link and handbook link without taking the app's word for it.
 
+<!-- IMAGE: 4-method-accuracy.png — How we check: AI reads and proposes, code decides. -->
+
 ## Technical execution
 
 ### What I built during the hackathon
@@ -71,6 +107,8 @@ By the Book is entered in the **AI, Agentic Systems, Cybersecurity, and Dev Tool
 
 I used Claude Haiku 5.5 to read selected handbook passages; Claude Code, Claude, and OpenAI Codex to help plan and build the project. The app is made with Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Base UI, Zod, and MiniSearch. The pipeline uses unpdf/pdf.js for PDF text and Mammoth for DOCX text. Vitest, Playwright, and axe are used for checks. The project uses the California Department of Education school directory, Illinois State Board of Education directory, U.S. Census county boundary files, Minnesota and Oklahoma school directories, public handbooks, the Internet Archive, Vercel, GitHub, and Upstash Redis. The complete versions, licenses, data sources, and service details are in `docs/CREDITS.md`.
 
+<!-- IMAGE: 5-judges-page.png — /judges: every number linked to its data file. -->
+
 ## Results
 
 | Measure | California | Illinois | Minnesota | Oklahoma | Combined |
@@ -83,6 +121,8 @@ I used Claude Haiku 5.5 to read selected handbook passages; Claude Code, Claude,
 
 Sources: the four state indexes in `public-data/live/`. School-directory counts can be summed because states are separate; a district handbook can serve several schools, so the 120 current handbooks with clear findings are not counts of schools or students. California's 76 unique current handbooks combine 59 recess and 19 defiance handbooks, with two counted under both laws. Zero marked fixed describes the data state, not whether any school changed its handbook.
 
+
+<!-- IMAGE: 3-check-result.png — The live check: one passage appears to conflict with California law. -->
 
 ## Check it yourself in 5 minutes
 

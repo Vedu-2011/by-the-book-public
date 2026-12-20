@@ -1,0 +1,13 @@
+{
+  "year": "2025-26",
+  "source": { "url": "https://example.org/suspension26.txt", "downloadedOn": "2026-12-05", "layoutUrl": "https://example.org/layout" },
+  "flaggedSchools": 3,
+  "reportedAny": 1,
+  "reportedNone": 1,
+  "noStateNumber": 1,
+  "bothPublishedSchools": 2,
+  "disabilityEnrollment": 90,
+  "allStudentsEnrollment": 500,
+  "disabilityDefianceOnly": 2,
+  "allStudentsDefianceOnly": 3
+}

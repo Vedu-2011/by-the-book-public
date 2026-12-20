@@ -1,0 +1,304 @@
+{
+ "generatedFrom": [
+  "recess-punishment@2026-11-28",
+  "defiance-suspension@2026-11-30",
+  "il-recess@2026-11-28"
+ ],
+ "engineVsKeys": [
+  {
+   "rule": "recess-punishment",
+   "key": "planner",
+   "keyKind": "ai",
+   "blind": false,
+   "set": "frozen",
+   "labeled": 89,
+   "decided": 80,
+   "cannotTell": 9,
+   "cannotTellRate": 0.101,
+   "clearDecided": 21,
+   "clearCorrect": 20,
+   "clearPrecision": 0.952,
+   "clearPrecisionCi": {
+    "low": 0.773,
+    "high": 0.992
+   },
+   "conflictsInKey": 28,
+   "clearRecall": 0.714,
+   "clearOrPossibleRecall": 0.821
+  },
+  {
+   "rule": "recess-punishment",
+   "key": "codex",
+   "keyKind": "ai",
+   "blind": true,
+   "set": "frozen",
+   "labeled": 89,
+   "decided": 75,
+   "cannotTell": 14,
+   "cannotTellRate": 0.157,
+   "clearDecided": 20,
+   "clearCorrect": 18,
+   "clearPrecision": 0.9,
+   "clearPrecisionCi": {
+    "low": 0.699,
+    "high": 0.972
+   },
+   "conflictsInKey": 24,
+   "clearRecall": 0.75,
+   "clearOrPossibleRecall": 0.833
+  },
+  {
+   "rule": "recess-punishment",
+   "key": "human",
+   "keyKind": "person",
+   "blind": true,
+   "set": "all",
+   "labeled": 35,
+   "decided": 28,
+   "cannotTell": 7,
+   "cannotTellRate": 0.2,
+   "clearDecided": 6,
+   "clearCorrect": 6,
+   "clearPrecision": 1,
+   "clearPrecisionCi": {
+    "low": 0.61,
+    "high": 1
+   },
+   "conflictsInKey": 11,
+   "clearRecall": 0.545,
+   "clearOrPossibleRecall": 0.818
+  },
+  {
+   "rule": "defiance-suspension",
+   "key": "claude",
+   "keyKind": "ai",
+   "blind": null,
+   "set": "frozen",
+   "labeled": 98,
+   "decided": 94,
+   "cannotTell": 4,
+   "cannotTellRate": 0.041,
+   "clearDecided": 8,
+   "clearCorrect": 8,
+   "clearPrecision": 1,
+   "clearPrecisionCi": {
+    "low": 0.676,
+    "high": 1
+   },
+   "conflictsInKey": 19,
+   "clearRecall": 0.421,
+   "clearOrPossibleRecall": 0.632
+  },
+  {
+   "rule": "defiance-suspension",
+   "key": "codex",
+   "keyKind": "ai",
+   "blind": null,
+   "set": "frozen",
+   "labeled": 98,
+   "decided": 96,
+   "cannotTell": 2,
+   "cannotTellRate": 0.02,
+   "clearDecided": 8,
+   "clearCorrect": 8,
+   "clearPrecision": 1,
+   "clearPrecisionCi": {
+    "low": 0.676,
+    "high": 1
+   },
+   "conflictsInKey": 23,
+   "clearRecall": 0.348,
+   "clearOrPossibleRecall": 0.565
+  },
+  {
+   "rule": "il-recess",
+   "key": "claude",
+   "keyKind": "ai",
+   "blind": null,
+   "set": "frozen",
+   "labeled": 80,
+   "decided": 75,
+   "cannotTell": 5,
+   "cannotTellRate": 0.063,
+   "clearDecided": 22,
+   "clearCorrect": 22,
+   "clearPrecision": 1,
+   "clearPrecisionCi": {
+    "low": 0.851,
+    "high": 1
+   },
+   "conflictsInKey": 28,
+   "clearRecall": 0.786,
+   "clearOrPossibleRecall": 0.821
+  },
+  {
+   "rule": "il-recess",
+   "key": "codex",
+   "keyKind": "ai",
+   "blind": null,
+   "set": "frozen",
+   "labeled": 80,
+   "decided": 76,
+   "cannotTell": 4,
+   "cannotTellRate": 0.05,
+   "clearDecided": 22,
+   "clearCorrect": 21,
+   "clearPrecision": 0.955,
+   "clearPrecisionCi": {
+    "low": 0.782,
+    "high": 0.992
+   },
+   "conflictsInKey": 26,
+   "clearRecall": 0.808,
+   "clearOrPossibleRecall": 0.846
+  }
+ ],
+ "censusReaders": [
+  {
+   "set": "California + Illinois (550 passages)",
+   "rows": 550,
+   "agree": 452,
+   "agreeRate": 0.822,
+   "kappa": 0.688,
+   "readerOneCannotTell": 63,
+   "readerTwoCannotTell": 72,
+   "readerOneCannotTellRate": 0.115,
+   "readerTwoCannotTellRate": 0.131,
+   "bothConflict": 147
+  },
+  {
+   "set": "Minnesota",
+   "rows": 52,
+   "agree": 49,
+   "agreeRate": 0.942,
+   "kappa": 0.847,
+   "readerOneCannotTell": 1,
+   "readerTwoCannotTell": 2,
+   "readerOneCannotTellRate": 0.019,
+   "readerTwoCannotTellRate": 0.038,
+   "bothConflict": 10
+  },
+  {
+   "set": "Oklahoma",
+   "rows": 28,
+   "agree": 25,
+   "agreeRate": 0.893,
+   "kappa": 0.742,
+   "readerOneCannotTell": 1,
+   "readerTwoCannotTell": 2,
+   "readerOneCannotTellRate": 0.036,
+   "readerTwoCannotTellRate": 0.071,
+   "bothConflict": 5
+  }
+ ],
+ "benchKeyAgreement": [
+  {
+   "rule": "recess-punishment (CA)",
+   "keyOne": "planner",
+   "keyTwo": "codex",
+   "passages": 100,
+   "agree": 84,
+   "agreeRate": 0.84,
+   "kappa": 0.717
+  },
+  {
+   "rule": "defiance-suspension (CA)",
+   "keyOne": "claude",
+   "keyTwo": "codex",
+   "passages": 80,
+   "agree": 66,
+   "agreeRate": 0.825,
+   "kappa": 0.486
+  },
+  {
+   "rule": "il-recess (IL)",
+   "keyOne": "claude",
+   "keyTwo": "codex",
+   "passages": 80,
+   "agree": 75,
+   "agreeRate": 0.938,
+   "kappa": 0.879
+  }
+ ],
+ "handChecks": [
+  {
+   "doc": "docs/HANDCHECK-il.md",
+   "what": "Illinois play time: 10 strongest clear quotes + 1 extra",
+   "rows": 11,
+   "real": 9,
+   "notReal": 1,
+   "unclear": 1,
+   "realOfDecided": 0.9,
+   "realOfDecidedCi": {
+    "low": 0.596,
+    "high": 0.982
+   }
+  },
+  {
+   "doc": "docs/HANDCHECK-defiance.md",
+   "what": "California willful defiance: 12 hidden-set + 7 practice-set quotes",
+   "rows": 19,
+   "real": 12,
+   "notReal": 4,
+   "unclear": 3,
+   "realOfDecided": 0.75,
+   "realOfDecidedCi": {
+    "low": 0.505,
+    "high": 0.898
+   }
+  },
+  {
+   "doc": "docs/HANDCHECK-fees.md",
+   "what": "California pupil fees (draft card, not published)",
+   "rows": 16,
+   "real": 5,
+   "notReal": 2,
+   "unclear": 9,
+   "realOfDecided": 0.714,
+   "realOfDecidedCi": {
+    "low": 0.359,
+    "high": 0.918
+   }
+  },
+  {
+   "doc": "docs/HANDCHECK-mn.md",
+   "what": "Minnesota recess: one row per handbook (draft, not benchmarked)",
+   "rows": 13,
+   "real": 6,
+   "notReal": 2,
+   "unclear": 5,
+   "realOfDecided": 0.75,
+   "realOfDecidedCi": {
+    "low": 0.409,
+    "high": 0.929
+   }
+  },
+  {
+   "doc": "docs/HANDCHECK-deadlaw.md",
+   "what": "Repealed-law finder: every hit",
+   "rows": 14,
+   "real": 14,
+   "notReal": 0,
+   "unclear": 0,
+   "realOfDecided": 1,
+   "realOfDecidedCi": {
+    "low": 0.785,
+    "high": 1
+   }
+  }
+ ],
+ "traps": {
+  "total": 32,
+  "passed": 30,
+  "failed": [
+   {
+    "id": "document-exception-later",
+    "why": "A document-level exception must keep the passage uncertain."
+   },
+   {
+    "id": "defiance-exception-later",
+    "why": "A teacher-only suspension note elsewhere in the document prevents a clear label."
+   }
+  ]
+ }
+}

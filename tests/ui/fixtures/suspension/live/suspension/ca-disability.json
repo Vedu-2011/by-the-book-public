@@ -1,0 +1,10 @@
+{
+  "source": { "url": "https://example.org/suspension26.txt", "downloadedOn": "2026-12-05", "layoutUrl": "https://example.org/layout" },
+  "studentGroup": "SD",
+  "rows": [
+    { "cds": "11111111111111", "year": "2025-26", "enrollment": 40, "totalSuspensions": 5, "defianceOnlySuspensions": 2, "defianceOnlySuspensionsPer100": 5 },
+    { "cds": "22222222222222", "year": "2025-26", "enrollment": 50, "totalSuspensions": 1, "defianceOnlySuspensions": 0, "defianceOnlySuspensionsPer100": 0 },
+    { "cds": "33333333333333", "year": "2025-26", "enrollment": null, "totalSuspensions": null, "defianceOnlySuspensions": null, "defianceOnlySuspensionsPer100": null },
+    { "cds": "44444444444444", "year": "2025-26", "enrollment": 20, "totalSuspensions": null, "defianceOnlySuspensions": null, "defianceOnlySuspensionsPer100": null }
+  ]
+}

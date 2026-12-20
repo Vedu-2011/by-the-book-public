@@ -4,6 +4,7 @@
 import type { Consensus } from "@/lib/ui/data";
 import type { TwoWaysRow } from "@/lib/ui/logic";
 import { formatNumber, hasMessage, t } from "@/lib/ui/i18n";
+import { dataText } from "@/lib/ui/data-es";
 
 interface TwoWaysProps {
   rows: readonly TwoWaysRow[];
@@ -59,9 +60,11 @@ export function TwoWays({ rows, worse, consensus }: TwoWaysProps) {
       {worse.length > 0 && (
         <>
           <h3 className="mt-6 text-[1.2rem] font-bold">{t("twoWays.worseTitle")}</h3>
-          <ul className="mt-2 flex max-w-[70ch] list-disc flex-col gap-2 pl-5" lang="en" data-testid="where-worse">
+          <ul className="mt-2 flex max-w-[70ch] list-disc flex-col gap-2 pl-5" data-testid="where-worse">
             {worse.map((line) => (
-              <li key={line}>{line}</li>
+              <li key={line} lang={dataText(line).lang}>
+                {dataText(line).text}
+              </li>
             ))}
           </ul>
         </>
