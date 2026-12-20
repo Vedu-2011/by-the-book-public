@@ -340,7 +340,8 @@
     "writtenVsRealDisabilitySmall": "Las cifras son pequeñas: unas pocas suspensiones cambian el panorama.",
     "writtenVsRealDisabilityCaveat": "Son los conteos del propio estado para un grupo de estudiantes, puestos uno al lado del otro. No demuestran por qué se suspendió a ningún estudiante, ni que un manual lo haya causado.",
     "writtenVsRealSource": "Fuente: datos de suspensiones del Departamento de Educación de California, descargados el {date}.",
-    "researchLink": "Investigadores: el conjunto de datos, las tasas de error medidas y los límites están en la página para investigadores."
+    "researchLink": "Investigadores: el conjunto de datos, las tasas de error medidas y los límites están en la página para investigadores.",
+    "expertsIntro": "Investigadores y defensores también revisaron mis hallazgos:"
   },
   "notFound": {
     "title": "No encontramos la página",
@@ -1013,7 +1014,33 @@
     "advocateTitle": "Lo que dijo una defensora",
     "advocateIntro": "Cassie Creswell revisó algunos hallazgos de Illinois y compartió este comentario, en inglés:",
     "advocateQuote": "This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level.",
-    "advocateCredit": "Cassie Creswell, directora ejecutiva, Illinois Families for Public Schools (citada con su permiso, 30 de noviembre de 2026)."
+    "advocateCredit": "Cassie Creswell, directora ejecutiva, Illinois Families for Public Schools (citada con su permiso, 30 de noviembre de 2026).",
+    "experts": {
+      "title": "Lo que me dijeron los expertos, y lo que cambié",
+      "lead": "Seis investigadores y defensores leyeron mis hallazgos. Tres de ellos me pidieron trabajar juntos.",
+      "blackHead": "Un profesor de derecho dijo que la herramienta podría ayudar a su propia investigación.",
+      "blackIntro": "Derek Black, profesor de derecho de la Universidad de Carolina del Sur y autor de *Ending Zero Tolerance*, leyó tres ejemplos:",
+      "blackQuote": "I am both flattered and very impressed by what you have done here. In fact, I could imagine your tool being very useful in my own research and would be interested to chat with you about other types of potential application. Second, yes, these three examples, as I read them, are inconsistent with California regs.",
+      "blackWarnBefore": "También advirtió que un manual solo *permite* un castigo, así que",
+      "blackWarnQuote": "it is possible that no violations occur in practice.",
+      "changedLabel": "Lo que cambié:",
+      "blackChanged": "hablamos por teléfono y construí su siguiente idea. Cada página de una escuela de California con un hallazgo ahora pone las cifras de suspensiones que la propia escuela reporta al estado junto a la regla de su manual («Lo escrito y lo real»), y una segunda línea muestra las cifras de los estudiantes con discapacidades, algo que él también sugirió. Cada hallazgo dice «parece estar en conflicto» y aclara que una frase de un manual no prueba lo que hace una escuela.",
+      "nextLabel": "Lo que sigue con él:",
+      "blackNext": "su asistente de investigación está revisando el código de disciplina de California para elegir las reglas que más vale la pena revisar después; yo las aplicaré a todos los manuales y le enviaré los resultados.",
+      "ucHead": "Dos equipos de investigación de la Universidad de California me invitaron a reunirme con ellos.",
+      "thompsonQuote": "What amazing work... this could be incredibly useful.",
+      "thompsonCredit": "Hannah R. Thompson, directora, Nutrition Policy Institute, Universidad de California",
+      "londonQuote": "This is really great work.",
+      "londonCredit": "Rebecca London, profesora y directora del Departamento de Sociología, UC Santa Cruz",
+      "ucBody": "La investigación de la Dra. Thompson ayudó a dar forma a la ley de recreo de California, la ley que revisa By the Book. Ella señaló que uno de mis tres ejemplos era una regla de suspensión, no de recreo.",
+      "ucChanged": "cada ley es su propia tarjeta de regla con su propia prueba de precisión, y el informe cuenta los hallazgos ley por ley. Después, ella y la Prof. London me pidieron reunirme con ellas y sus equipos para conocer cómo funciona; uno de sus estudiantes de posgrado usa IA para reunir los horarios de recreo de las escuelas, lo que podría conectarse con estos datos. Esa reunión es el lunes 21 de diciembre de 2026.",
+      "ilHead": "Una defensora de Illinois revisó los hallazgos de Illinois.",
+      "creswellCredit": "Cassie Creswell, directora ejecutiva, Illinois Families for Public Schools",
+      "ilChanged": "sugirió ordenar los resultados de Illinois por distrito legislativo estatal, para que los defensores puedan llevarlos a sus propios legisladores. El sitio ya lo hace. También sugirió la siguiente ley a revisar: la ley de privacidad de datos estudiantiles de Illinois, que exige a los distritos publicar sus contratos de tecnología educativa.",
+      "moreHead": "Dos investigadores más; diré sus nombres solo cuando acepten.",
+      "moreBody": "Una investigadora del recreo que coescribió una declaración de política pediátrica sobre el recreo dijo que, a simple vista, los hallazgos parecían correctos y que podría ayudar a líderes escolares y defensores del recreo; pidió compartirlo con los miembros y el boletín de una red internacional de defensa del recreo, y le dije que sí. También señaló que la frase de un manual “as long as the student's physical needs are met” (cita original en inglés) necesita cuidado extra. Un profesor de kinesiología que estudia el juego de los niños en la escuela escribió que debería usarse para investigar y para impulsar cambios en escuelas y distritos, y se ofreció a presentarme a una organización de patios de recreo y recreo.",
+      "quoteNote": "(cita original en inglés)"
+    }
   },
   "repealed": {
     "title": "Todavía citan una regla derogada",

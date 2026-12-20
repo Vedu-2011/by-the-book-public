@@ -15,8 +15,14 @@ function strings(node: unknown, where: string): { where: string; text: string }[
   return [];
 }
 
+// One exact expert quote may hold a banned word: Prof. Derek Black's own caution, in his own words and in quote marks
+// on /judges, that a school may never use a handbook penalty (docs/SOURCES.md lists it with his written permission).
+// Only this key with exactly this text is allowed; any other wording in it still fails.
+const EXPERT_QUOTES = new Map([["judges.experts.blackWarnQuote", "it is possible that no violations occur in practice."]]);
+
 export function findBanned(messages: unknown): string[] {
   return strings(messages, "")
+    .filter(({ where, text }) => EXPERT_QUOTES.get(where) !== text)
     .filter(({ text }) => BANNED.some((re) => re.test(text)))
     .map(({ where, text }) => `${where}: ${text}`);
 }
@@ -41,5 +47,8 @@ describe("banned words in UI text", () => {
     expect(findBanned({ a: { b: "The school broke the law" } })).toHaveLength(1);
     expect(findBanned({ a: "Breaking the law" })).toHaveLength(1);
     expect(findBanned({ a: "This handbook text appears to conflict with the law." })).toHaveLength(0);
+    expect(findBanned({ judges: { experts: { blackWarnQuote: "it is possible that no violations occur in practice." } } })).toHaveLength(0);
+    expect(findBanned({ judges: { experts: { blackWarnQuote: "the school violates the law" } } })).toHaveLength(1);
+    expect(findBanned({ judges: { other: "it is possible that no violations occur in practice." } })).toHaveLength(1);
   });
 });

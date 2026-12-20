@@ -160,13 +160,14 @@ describe("how a state's clear matches were checked (ui-5)", () => {
 describe("/judges advocate quote (ui-5)", () => {
   it("is word for word the quote and credit in docs/DEVPOST-arbiter.md, the same English words in Spanish", () => {
     const doc = readFileSync(path.resolve(__dirname, "../../docs/DEVPOST-arbiter.md"), "utf8");
-    const quote = doc.match(/^> "(.*)"$/m)?.[1];
-    const credit = doc.match(/^(Cassie Creswell, executive director,.*)$/m)?.[1];
+    // Since job btbx1 010 the write-up quotes her inside "What experts told me, and what I changed", credit on its own line.
+    const quote = doc.match(/^> “(This seems like a helpful tool for Illinois families\..*)”$/m)?.[1];
+    const credit = doc.match(/^> — (Cassie Creswell, executive director,.*)$/m)?.[1];
     const msgs = (lang: string) => JSON.parse(readFileSync(path.resolve(__dirname, `../../messages/${lang}.json`), "utf8")).judges;
     expect(quote).toBeTruthy();
     expect(msgs("en").advocateQuote).toBe(quote);
     expect(msgs("es").advocateQuote).toBe(quote);
-    expect(msgs("en").advocateCredit).toBe(credit);
+    expect(msgs("en").experts.creswellCredit).toBe(credit);
     expect(JSON.stringify([msgs("en"), msgs("es")])).not.toMatch(/@|\(\d{3}\)|\d{3}-\d{4}/);
   });
 });

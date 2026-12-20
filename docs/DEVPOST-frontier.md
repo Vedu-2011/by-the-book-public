@@ -41,7 +41,6 @@ By the Book shows the exact quote, the page, a link to the school's own file, th
 | Practical application and impact (20) | [a finding page](https://getbythebook.vercel.app/school/09619296005599): “Copy the note” drafts a note to the school. [/map](https://getbythebook.vercel.app/map): county map. |
 | Presentation and demonstration (20) | The demo video (Devpost video box), [/judges](https://getbythebook.vercel.app/judges), and this write-up. |
 
-
 **Live prototype:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
 
 **Public source code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public). This is a clean, one-commit copy published during FRONTIER//26. The timeline below identifies later production changes and drafts on the private integration branch.
@@ -62,20 +61,6 @@ A search step selects passages for a rule card. An AI reader proposes a prelimin
 
 Two AI readers, Claude and Codex, independently reviewed shuffled California and Illinois passages with the engine's labels hidden. Each reviewed passage can stand for a group of near-duplicates. Within this set, a finding stays clear when the engine marks it clear and both readers label the representative passage as a conflict. A separate Z3 checker compares logic results on a defined test set. [Two-reader review method](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/CENSUS.md)
 
-Cassie Creswell commented on examples from Illinois. Rebecca London and Hannah R. Thompson also gave feedback on example findings. Each gave permission to share the words below. [Quote record](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/SOURCES.md#people-quoted-permission-given-by-email)
-
-> “This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level.”
->
-> — Cassie Creswell, executive director, Illinois Families for Public Schools (quoted with her permission, Nov 30, 2026)
-
-> “This is really great work.”
->
-> — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz (quoted with her permission, Dec 1, 2026)
-
-> “What amazing work... this could be incredibly useful.”
->
-> — Hannah R. Thompson, Director, Nutrition Policy Institute, University of California (quoted with her permission, Dec 1, 2026)
-
 On saved California recess sets, clear-match precision was 20/21 against the planner key, 18/20 against the blind Codex key, and 6/6 against one person's practice labels. These ratios count calls with a decisive reference label. The planner key includes 42 of 150 labels revised after the results. For Illinois recess, the two AI reference keys yielded 22/22 and 21/22. For California defiance, the eight clear calls with a decisive label from both AI keys matched both keys. That fell short of the ten shared calls required to pass its benchmark. These tests measure precision on selected sets. [California recess](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/bench.json) · [Illinois recess](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/states/il/bench.json) · [California defiance](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/public-data/live/bench-defiance-suspension.json)
 
 <!-- IMAGE: 4-method-accuracy.png — How we check: AI reads and proposes, code decides. -->
@@ -91,6 +76,35 @@ A production read-only API exposes the four published state snapshots. It reads 
 ## Practical Application and Impact (20%)
 
 A family can open a finding, read the exact passage on its cited page, open the linked handbook, and compare it with the law text. The app shows optional next steps tied to a rule card, such as asking a school to review a quoted passage. The published evidence describes the wording in the handbook. Families can use the cited sources to ask about the school's current policy. **This is not legal advice.**
+
+### What experts told me, and what I changed
+
+**Six researchers and advocates read my findings. Three of them asked to work with me.**
+
+**A law professor said the tool could help his own research.** Derek Black, a law professor at the University of South Carolina who wrote *Ending Zero Tolerance*, read three examples:
+
+> “I am both flattered and very impressed by what you have done here. In fact, I could imagine your tool being very useful in my own research and would be interested to chat with you about other types of potential application. Second, yes, these three examples, as I read them, are inconsistent with California regs.”
+
+He also warned that a handbook only *allows* a penalty, so “it is possible that no violations occur in practice.” **What I changed:** we talked by phone, and I built his next idea. Each California school page with a finding now puts the school's own state-reported suspension numbers next to its handbook rule (“Written vs. real”), and a second line shows the numbers for students with disabilities, which he also suggested. Every finding says “appears to conflict” and that a handbook sentence is not proof of what a school does. **What's next with him:** his research assistant is reviewing the California discipline code to pick the rules most worth checking next, and I'll run them across every handbook and send him the results.
+
+**Two University of California research teams invited me to meet them.**
+
+> “What amazing work... this could be incredibly useful.”
+> — Hannah R. Thompson, Director, Nutrition Policy Institute, University of California
+
+> “This is really great work.”
+> — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz
+
+Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. That meeting is on Monday, December 21, 2026.
+
+**An Illinois advocate checked the Illinois findings.**
+
+> “This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level.”
+> — Cassie Creswell, executive director, Illinois Families for Public Schools
+
+**What I changed:** she suggested sorting Illinois results by state legislative district, so advocates can bring them to their own lawmakers. The site now does that. She also suggested a next law to check: Illinois' student data privacy law, which requires districts to post their ed-tech contracts.
+
+**Two more researchers, named here only once they say yes.** A recess researcher who co-wrote a pediatrics policy statement on recess said that at a glance the findings seemed accurate and that it could help school leaders and recess advocates; she asked to share it with an international recess advocacy network's members and newsletter, and I said yes. She also pointed out that one handbook's “as long as the student's physical needs are met” wording needs extra care. A kinesiology professor who studies children's play at school wrote that it should be used for research and to push for change at schools and districts, and offered to introduce me to a playground and recess organization.
 
 <!-- IMAGE: 5-judges-page.png — /judges: every number linked to its data file. -->
 
@@ -115,13 +129,25 @@ The challenge began Dec 4. The work below is dated Dec 5 in Git history and the 
 - Built a draft California restraint and seclusion rule card and a passage set for human review. The card and research landed Dec 5 on the private integration branch in `474780bc4`, `790f0afea`, and `af548839a`. The card is off, so it contributes no published findings or counts.
 - Wrote a draft study comparing handbook findings with school-level California defiance suspension data. The study found too few schools with clear findings to establish a difference in rates. Dec 5 commit `bd400e333`, integrated as `c6cca8197`. The report and analysis are on the private integration branch.
 
-### Written Dec 5–17, 2026, on branches, not live yet
+### Written Dec 5–17, 2026, live on the site now
 
-These commits are in Git history but are not in production or the public code copy. Before submitting, check which ones were merged and move them into the list above. Leave anything that isn't live out of the description.
+Both pages below were merged on Dec 17 and are live on the site (checked Dec 19). They came after the public code snapshot.
 
-- [ ] **Ask your handbook** (`/ask`): pick a school, ask a question, and get an answer only when an exact handbook sentence backs it. A fake quote is rejected. Branch `feat/ask-slim`: first written Dec 5 (`ecf593f1b`, `1cd56d502`, `96f182027`; rebased Dec 17), then slimmed and finished Dec 17 (`7c75b7c15` through `62005c01c`).
-- [ ] **Written vs. real**: under a school's clear defiance finding, the school page shows the state's own 2025–26 count of defiance-only suspensions at that school. The state counts were added Dec 6 (`ceed306c7`) and the school-page view Dec 17 (`165b72a86`, `c83b2140d`, `52abad3da`, `e1378945f`). Reached `next` on Dec 17; not on the live site yet.
+- **Ask a handbook** (`/ask`): pick a school, ask a question, and get an answer only when an exact handbook sentence backs it. A fake quote is rejected. Branch `feat/ask-slim`: first written Dec 5 (`ecf593f1b`, `1cd56d502`, `96f182027`; rebased Dec 17), then slimmed and finished Dec 17 (`7c75b7c15` through `62005c01c`).
+- **Written vs. real**: under a school's clear defiance finding, the school page shows the state's own 2025–26 count of defiance-only suspensions at that school. The state counts were added Dec 6 (`ceed306c7`) and the school-page view Dec 17 (`165b72a86`, `c83b2140d`, `52abad3da`, `e1378945f`). Reached `next` on Dec 17; now live.
 - [ ] Refresh the public code copy with `scripts/public-copy.sh` so it matches production, then change the `5acd18b3` links on this page to the new commit.
+
+## What's next
+
+**Already built:** “Written vs. real” (each California school page with a finding shows the school's own state-reported suspension numbers next to its handbook rule) and “Ask a handbook” (a family asks a plain question and gets back the exact handbook sentence, with code checking that the quote is really on its page) are both live on the site now.
+
+**Five things, in order.**
+
+- **Prof. Black's list.** His research assistant is reviewing the California discipline code to pick the rules most worth checking next. I'll run them across every handbook and send him the results.
+- **Meeting the UC teams.** On Monday, December 21, 2026, I meet Dr. Thompson's and Prof. London's teams to show them how it works.
+- **Did schools fix it?** Re-read every handbook each school year and compare the old and new copies, so “0 marked fixed” becomes a real measure.
+- **More states and laws, carefully.** Draft rule cards for Connecticut, New Jersey, Tennessee and West Virginia recess and California fee, Social Security number and immigration-question rules are written but off. Each one goes live only after it passes the same accuracy test.
+- **Illinois student data privacy.** Ms. Creswell suggested checking Illinois' student data privacy law (SOPPA), which requires districts to post their ed-tech contracts.
 
 ## Before the challenge (started Nov 25, 2026)
 

@@ -135,13 +135,23 @@ address is listed here.
 - **Hannah R. Thompson**, Director, Nutrition Policy Institute, University of California. Permission given by email,
   Dec 1, 2026. She looked at example findings. Exact words: "What amazing work... this could be incredibly useful."
 - **Derek Black**, law professor, University of South Carolina, author of *Ending Zero Tolerance*. He read three example
-  findings and wrote in an email on Dec 2, 2026 that he was "flattered and very impressed". He approved quoting that
-  Dec 2 email in writing on Dec 6, 2026 (planner record, `_coord/BY-THE-BOOK-STORY.md`). Only words from that email may
-  be quoted; nothing from the Dec 3 phone call.
+  findings and wrote in an email on Dec 2, 2026. He approved quoting that Dec 2 email in writing on Dec 6, 2026 ("yes,
+  you may quote my Dec. 2 email"; planner record, `_coord/by-the-book/EXPERT-SHOWCASE.md`). Only words from that email
+  may be quoted; nothing from the Dec 3 phone call. Exact words: "First, let me say I am both flattered and very
+  impressed by what you have done here. In fact, I could imagine your tool being very useful in my own research and
+  would be interested to chat with you about other types of potential application. Second, yes, these three examples,
+  as I read them, are inconsistent with California regs. Because the handbooks only “authorize” school officials (in
+  their discretion) to impose these penalties, it is possible that no violations occur in practice. But on their
+  face, the handbooks would permit the violations."
+- Two more experts read example findings but have not given written permission to be named or quoted (asked Dec 5,
+  Dec 17 and Dec 19, 2026): a recess researcher who co-wrote a pediatrics policy statement on recess, and a kinesiology
+  professor who studies children's play at school. They are described by role only, never named or quoted word for
+  word. Log: `docs/FEEDBACK.md`.
 
 - **Derek Black**, law professor, University of South Carolina. Email of Dec 2, 2026 (permission on file per the
   planner): he suggested comparing what handbooks say with the suspensions schools actually report. The site says
-  only "suggested by Prof. Derek Black" on /method; no quote of his words is used.
+  only "suggested by Prof. Derek Black" on /method. His exact Dec 2 words (entry above) are quoted on /judges and in
+  the Devpost write-ups.
 
 ## Numbers we might quote (open the original and confirm the wording before any goes public)
 - An Assembly committee analysis of SB 291 cites a Gallup poll in which 77% of principals reported taking recess

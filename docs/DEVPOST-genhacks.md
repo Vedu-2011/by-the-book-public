@@ -44,25 +44,34 @@ The American Academy of Pediatrics' 2026 policy says recess supports children's 
 
 Rule-specific findings: 59 California recess handbooks, 19 California defiance handbooks, and 30 Illinois recess handbooks; two handbooks appear under both California laws, so the California total is 76. The California recess and Illinois recess benchmark gates passed; the defiance gate did not meet its 10-case minimum, with 8 shared clear calls. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks; neither state index has a separate accuracy benchmark.
 
-## What an advocate said
+## What experts told me, and what I changed
 
-Cassie Creswell looked at some Illinois findings and shared this comment:
+**Six researchers and advocates read my findings. Three of them asked to work with me.**
 
-> "This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level."
+**A law professor said the tool could help his own research.** Derek Black, a law professor at the University of South Carolina who wrote *Ending Zero Tolerance*, read three examples:
 
-Cassie Creswell, executive director, Illinois Families for Public Schools (quoted with her permission, Nov 30, 2026).
+> “I am both flattered and very impressed by what you have done here. In fact, I could imagine your tool being very useful in my own research and would be interested to chat with you about other types of potential application. Second, yes, these three examples, as I read them, are inconsistent with California regs.”
 
-Rebecca London looked at example findings and shared:
+He also warned that a handbook only *allows* a penalty, so “it is possible that no violations occur in practice.” **What I changed:** we talked by phone, and I built his next idea. Each California school page with a finding now puts the school's own state-reported suspension numbers next to its handbook rule (“Written vs. real”), and a second line shows the numbers for students with disabilities, which he also suggested. Every finding says “appears to conflict” and that a handbook sentence is not proof of what a school does. **What's next with him:** his research assistant is reviewing the California discipline code to pick the rules most worth checking next, and I'll run them across every handbook and send him the results.
 
-> "This is really great work."
+**Two University of California research teams invited me to meet them.**
 
-Rebecca London, Professor and Chair of Sociology, UC Santa Cruz (quoted with her permission, Dec 1, 2026).
+> “What amazing work... this could be incredibly useful.”
+> — Hannah R. Thompson, Director, Nutrition Policy Institute, University of California
 
-Hannah R. Thompson looked at example findings and shared:
+> “This is really great work.”
+> — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz
 
-> "What amazing work... this could be incredibly useful."
+Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. That meeting is on Monday, December 21, 2026.
 
-Hannah R. Thompson, Director, Nutrition Policy Institute, University of California (quoted with her permission, Dec 1, 2026).
+**An Illinois advocate checked the Illinois findings.**
+
+> “This seems like a helpful tool for Illinois families. Even though our Right to Play law was passed and went into effect more than five years ago, we continue to hear from families in school districts that aren't in compliance, and having a way to search across multiple schools for instances where schools' own policies are in conflict with the School Code would be helpful for advocates talking to policymakers at the state level.”
+> — Cassie Creswell, executive director, Illinois Families for Public Schools
+
+**What I changed:** she suggested sorting Illinois results by state legislative district, so advocates can bring them to their own lawmakers. The site now does that. She also suggested a next law to check: Illinois' student data privacy law, which requires districts to post their ed-tech contracts.
+
+**Two more researchers, named here only once they say yes.** A recess researcher who co-wrote a pediatrics policy statement on recess said that at a glance the findings seemed accurate and that it could help school leaders and recess advocates; she asked to share it with an international recess advocacy network's members and newsletter, and I said yes. She also pointed out that one handbook's “as long as the student's physical needs are met” wording needs extra care. A kinesiology professor who studies children's play at school wrote that it should be used for research and to push for change at schools and districts, and offered to introduce me to a playground and recess organization.
 
 ## Impact
 
@@ -149,6 +158,18 @@ The production gallery contains seven screenshots: the home page; a real Capri f
 ## What this does not show
 
 The 2,085 handbook count is not a count of every school handbook in these four states, and it is not national coverage. Online availability and file quality limit what can be read. A “clear match” is the output of this project's checks, not a court or agency decision. Benchmarks test a defined set of passages; they do not measure all possible misses. The zero fixed count means this snapshot marks no handbook fixed. It does not mean that no school has updated a policy. The app does not contact schools or tell a family what legal step to take. “This is not legal advice.”
+
+## What's next
+
+**Already built:** “Written vs. real” (each California school page with a finding shows the school's own state-reported suspension numbers next to its handbook rule) and “Ask a handbook” (a family asks a plain question and gets back the exact handbook sentence, with code checking that the quote is really on its page) are both live on the site now.
+
+**Five things, in order.**
+
+- **Prof. Black's list.** His research assistant is reviewing the California discipline code to pick the rules most worth checking next. I'll run them across every handbook and send him the results.
+- **Meeting the UC teams.** On Monday, December 21, 2026, I meet Dr. Thompson's and Prof. London's teams to show them how it works.
+- **Did schools fix it?** Re-read every handbook each school year and compare the old and new copies, so “0 marked fixed” becomes a real measure.
+- **More states and laws, carefully.** Draft rule cards for Connecticut, New Jersey, Tennessee and West Virginia recess and California fee, Social Security number and immigration-question rules are written but off. Each one goes live only after it passes the same accuracy test.
+- **Illinois student data privacy.** Ms. Creswell suggested checking Illinois' student data privacy law (SOPPA), which requires districts to post their ed-tech contracts.
 
 ## Also entered in
 

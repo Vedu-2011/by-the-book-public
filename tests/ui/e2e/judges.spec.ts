@@ -6,6 +6,8 @@ import { liveIndex } from "./live-data";
 
 const READY_MS = 3000;
 const n = (x: number) => x.toLocaleString("en-US");
+// Prof. Black's exact words (quoted with permission, docs/SOURCES.md). The only allowed match of the wording scan.
+const EXPERT_QUOTE = "it is possible that no violations occur in practice.";
 
 test("/judges is linked from the footer (English and Spanish) and not from the top nav", async ({ page }) => {
   await page.goto("/");
@@ -53,7 +55,8 @@ test("/judges numbers match the files they link to, and every file link responds
 test("/judges passes axe, has no banned wording and no sideways scroll", async ({ page }) => {
   await page.goto("/judges");
   const text = await page.locator("main").innerText();
-  expect(text).not.toMatch(/illegal|violat|broke the law/i);
+  expect(text.split(EXPERT_QUOTE).length - 1).toBeLessThanOrEqual(1);
+  expect(text.replace(EXPERT_QUOTE, "")).not.toMatch(/illegal|violat|broke the law/i);
   const axe = await new AxeBuilder({ page }).analyze();
   expect(axe.violations).toEqual([]);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);

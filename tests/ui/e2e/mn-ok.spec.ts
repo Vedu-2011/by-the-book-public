@@ -153,15 +153,15 @@ test("/judges shows the advocate's words with her name and permission line, once
   // The site's rule: the exact words inside her own entry in docs/SOURCES.md.
   const entry = personEntry(readFileSync(path.resolve(__dirname, "../../../docs/SOURCES.md"), "utf8"), "Cassie Creswell", "People quoted (permission given by email)");
   const listed = entry !== null && flat(entry).includes(flat(quote));
-  for (const [url, title] of [["/judges", "What an advocate said"], ["/es/judges", "Lo que dijo una defensora"]] as const) {
+  for (const [url, title] of [["/judges", "What experts told me, and what I changed"], ["/es/judges", "Lo que me dijeron los expertos, y lo que cambié"]] as const) {
     await page.goto(url);
-    const section = page.getByTestId("advocate");
+    const section = page.getByTestId("experts");
     if (!listed) {
-      await expect(section).toHaveCount(0);
+      await expect(section.locator("blockquote", { hasText: "Illinois families" })).toHaveCount(0);
       continue;
     }
-    await expect(section.getByRole("heading", { name: title })).toBeVisible();
-    await expect(section.locator("blockquote")).toContainText("This seems like a helpful tool for Illinois families.");
+    await expect(section.getByRole("heading", { name: title, level: 2 })).toBeVisible();
+    await expect(section.locator("blockquote", { hasText: "This seems like a helpful tool for Illinois families." })).toHaveCount(1);
     await expect(section).toContainText("Illinois Families for Public Schools");
     await noAxeErrors(page);
   }

@@ -13,8 +13,8 @@ import { labelledBenchRows } from "@/components/accuracy-test";
 import type { BenchFile } from "@/lib/ui/bench";
 import { caRepealTotal } from "@/lib/ui/deadlaw";
 import { pickExamples } from "@/lib/ui/check-view";
-import { loadAllResults, loadBench, loadDeadlaw, loadIndex, loadSavedTimeline, loadSchool, loadSourcesDoc } from "@/lib/ui/data";
-import { personEntry } from "@/lib/ui/source-refs";
+import { loadAllResults, loadBench, loadDeadlaw, loadIndex, loadSavedTimeline, loadSchool } from "@/lib/ui/data";
+import { ExpertShowcase } from "@/components/expert-showcase";
 import { formatDate, formatNumber as n, href, t, tCount } from "@/lib/ui/i18n";
 import { isIlLive, loadIlBench, loadIlIndex, stateSummaries, totalHeadline } from "@/lib/ui/state-data";
 
@@ -85,11 +85,6 @@ function DemoCard({ step, title, body, to }: DemoCardProps) {
   );
 }
 
-/** The advocate whose words /judges quotes; her entry in docs/SOURCES.md, under the section that records written
- * permission, must hold the exact quote. */
-const ADVOCATE = "Cassie Creswell";
-const PERMISSION_SECTION = "People quoted (permission given by email)";
-
 /** Hidden-set rows only (the practice-set row is a different, smaller test). */
 function hiddenRows(bench: BenchFile | null, benchmarked: boolean | undefined) {
   if (!bench || !benchmarked) return [];
@@ -100,12 +95,6 @@ export default function JudgesPage() {
   const results = loadAllResults();
   const index = loadIndex();
   const dataDates = dataDateLine();
-  // The advocate's words show only once docs/SOURCES.md lists them in her own entry under the permission section (the project's rule for anything
-  // the site shows). Compared with line breaks and runs of spaces flattened (the source list wraps long quotes), and
-  // only in prose readers can see (not inside an HTML comment or a code example).
-  const flat = (text: string) => text.replace(/\s+/g, " ");
-  const advocateEntry = personEntry(loadSourcesDoc() ?? "", ADVOCATE, PERMISSION_SECTION);
-  const advocateListed = advocateEntry !== null && flat(advocateEntry).includes(flat(t("judges.advocateQuote")));
   const summaries = stateSummaries();
   const total = totalHeadline(summaries);
   // Each live state's own counts, for the "California 1,294 · Illinois 388 · …" line under each total.
@@ -197,21 +186,7 @@ export default function JudgesPage() {
         <ThreeCounts counts={loadThreeCounts()} className="mt-3" />
       </section>
 
-      {advocateListed && (
-        <section aria-labelledby="advocate" data-testid="advocate">
-          <h2 id="advocate" className="display text-[1.75rem] leading-tight sm:text-[2rem]">
-            {t("judges.advocateTitle")}
-          </h2>
-          <p className="mt-3 max-w-[70ch]">{t("judges.advocateIntro")}</p>
-          <figure className="mt-4 max-w-[70ch] rule-top">
-            {/* Her exact words (docs/DEVPOST-arbiter.md), in English on both languages. */}
-            <blockquote lang="en" className="text-[1.1rem] leading-relaxed">
-              “{t("judges.advocateQuote")}”
-            </blockquote>
-            <figcaption className="mt-4 font-semibold text-ink">{t("judges.advocateCredit")}</figcaption>
-          </figure>
-        </section>
-      )}
+      <ExpertShowcase />
 
       <section aria-labelledby="demos">
         <h2 id="demos" className="display text-[1.75rem] leading-tight sm:text-[2rem]">

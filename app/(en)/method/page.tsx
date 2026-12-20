@@ -29,6 +29,7 @@ import { upcomingLaws } from "@/lib/ui/laws";
 import { ilLaws, isStateLive, loadIlBench, loadIlIndex, loadOtherStateResults, loadStateIndex } from "@/lib/ui/state-data";
 import { formatDate, formatNumber, getLang, href, t, tCount, tList, translator } from "@/lib/ui/i18n";
 import { loadDisabilitySummary, loadSuspensionSummary, schoolYearLabel } from "@/lib/ui/suspension";
+import { EXPERTS_ANCHOR } from "@/components/expert-showcase";
 
 export function generateMetadata(): Metadata {
   return { title: t("method.title"), description: t("meta.method") };
@@ -392,6 +393,12 @@ export default function MethodPage() {
 
         <Section id="credits" title={t("method.creditsTitle")}>
           <p className="max-w-[62ch]">{t("method.creditsBody")}</p>
+          <p className="mt-2 max-w-[62ch]" data-testid="method-experts-link">
+            {t("method.expertsIntro")}{" "}
+            <Link href={`${href("/judges")}#${EXPERTS_ANCHOR}`} className="font-semibold text-ink underline">
+              {t("judges.experts.title")}
+            </Link>
+          </p>
           {getLang() === "es" && <p className="mt-2 max-w-[62ch] text-ink-soft">{t("method.creditsEnglish")}</p>}
           <div className="mt-6 flex flex-col gap-8" lang="en">
             {credits.map((section) => (
