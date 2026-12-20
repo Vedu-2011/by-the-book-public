@@ -28,6 +28,7 @@ Every lane adds to this list in the same commit that adds the tool. Versions are
 | [Atkinson Hyperlegible](https://fonts.google.com/specimen/Atkinson+Hyperlegible) (via Google Fonts) | — | Font used by the pipeline's local review page (`pipeline/live/page.html`) | SIL OFL 1.1 |
 | [Barlow Condensed](https://fonts.google.com/specimen/Barlow+Condensed) (via Google Fonts) | — | Font used by the pipeline's local review page (`pipeline/live/page.html`) | SIL OFL 1.1 |
 | [Fontsource](https://fontsource.org) static .woff files of Archivo (600, 800) and Literata (400), saved in app/_og/fonts | — | Fonts for the generated share images (Open Graph), design pass 2, Nov 26 | SIL OFL 1.1 (the fonts) |
+| [Fontsource](https://fontsource.org) static .woff file of Archivo 400, saved in extension/fonts | — | Body text in the Chrome extension popup (with the Archivo 600/800 and Literata files above), Dec 20 | SIL OFL 1.1 (the font) |
 | `next/og` ImageResponse (Vercel OG / Satori, bundled with Next.js) | — | Draws the share images for the home and school pages from the data | MIT / MPL-2.0 |
 | [us-atlas](https://github.com/topojson/us-atlas) (Mike Bostock) | 3.0.1 | The Census county and state shapes as TopoJSON (used once to make lib/ui/geo/ca-counties.json, il-counties.json, us-covered.json and public/us-states.svg) | ISC |
 | [topojson-client](https://github.com/topojson/topojson-client) | 3.1.0 | Turns that TopoJSON into county outlines (one-time script) | ISC |
@@ -56,6 +57,8 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 |---|---|---|---|
 | [Vitest](https://vitest.dev) | 5.1.2 | Unit tests | MIT |
 | [@modelcontextprotocol/client](https://github.com/modelcontextprotocol/typescript-sdk) | 2.4.0 | In-memory MCP client used to exercise every published tool in tests | Apache-2.0 |
+| [esbuild](https://esbuild.github.io) (already installed with tsx and Vitest, no new package) | 0.28.2 | Bundles the Chrome extension popup (extension/build.mjs), Dec 20 | MIT |
+| Chrome extension APIs, Manifest V3 (Google) | — | The extension's popup and its activeTab permission (extension/manifest.json), Dec 20 | — |
 | [tsx](https://tsx.hirok.io) | 4.23.15 | Runs TypeScript scripts (pipeline and engine) | MIT |
 | [ESLint](https://eslint.org) + eslint-config-next | 9.39.5 / 16.4.6 | Linting | MIT |
 | TypeScript type packages (`@types/node`, `@types/react`, `@types/react-dom`, `@types/d3-geo`, `@types/topojson-client`, `@types/topojson-specification`) | 24.19.4, 19.3.3, 19.3.0, 3.1.1, 3.1.5, 1.0.5 | Type checking for Node.js, React, D3 geo and TopoJSON | MIT |

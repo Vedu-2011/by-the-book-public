@@ -10,6 +10,7 @@ Built from Nov 25, 2026; this public copy has one commit. Day-by-day build log: 
 **Live link:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
 **Demo video:** will be added on Sunday, Dec 20, before the Arbiter Hacks deadline.
 **Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)
+**Chrome extension (new, Dec 20):** check the handbook open in your tab and draft the note from the toolbar. [Install it in 4 steps](docs/EXTENSION.md) from [the zip](extension/by-the-book-extension.zip) ("Load unpacked"; not on the Chrome Web Store yet).
 **Check one finding yourself:** open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599) (Mother Lode Union Elementary, El Dorado), read the page 19 quote in the school's own 2025–26 handbook ("Loss of recess may be issued by any staff member…"), then open California Education Code § 49056 beside it. A text match does not prove how the school applied the wording. [Capri Elementary](https://getbythebook.vercel.app/school/43693936046536) is a separate example with saved copies of its handbook pages.
 
 Read the [technical overview](docs/TECHNICAL.md), [Arbiter write-up](docs/DEVPOST-arbiter.md), and [gallery captions](docs/gallery/devpost/README.md).

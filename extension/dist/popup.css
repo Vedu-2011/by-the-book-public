@@ -1,0 +1,240 @@
+/* The site's look ("Public record", app/globals.css): Archivo for our words, Literata for the handbook's own words,
+   paper and chalk, one red-brown accent, the highlighter on the found sentence. No hairline borders, no shadows. */
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/archivo-latin-400-normal.woff") format("woff");
+  font-weight: 400 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/archivo-latin-600-normal.woff") format("woff");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/archivo-latin-800-normal.woff") format("woff");
+  font-weight: 700 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Literata";
+  src: url("fonts/literata-latin-400-normal.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --ink: #1c1b19;
+  --ink-soft: #57534e;
+  --chalk: #faf8f3;
+  --chalk-deep: #f1eee6;
+  --paper: #ffffff;
+  --brick: #a33a1a;
+  --marker: #fbe3d6;
+  --fixed: #1a6b4f;
+  --fixed-soft: #ddf2e8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 400px;
+  max-height: 590px;
+  background: var(--chalk);
+  color: var(--ink);
+  font-family: "Archivo", system-ui, sans-serif;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+main {
+  padding: 18px 20px 20px;
+}
+
+p {
+  margin: 0 0 10px;
+  text-wrap: pretty;
+}
+
+.top {
+  margin-bottom: 16px;
+}
+.brand {
+  margin: 0;
+  font-weight: 800;
+  font-size: 20px;
+  letter-spacing: -0.01em;
+}
+.tagline {
+  color: var(--ink-soft);
+  margin: 2px 0 12px;
+}
+.tab {
+  background: var(--chalk-deep);
+  border-radius: 4px;
+  padding: 8px 10px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.tab span {
+  color: var(--ink-soft);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 4px;
+  background: var(--ink);
+  color: var(--paper);
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn:hover {
+  background: color-mix(in srgb, var(--ink) 88%, white);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.btn.big {
+  width: 100%;
+  padding: 13px 16px;
+  font-size: 16px;
+}
+.btn-quiet {
+  border: 0;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.25em;
+  cursor: pointer;
+}
+.btn-quiet:hover {
+  text-decoration-color: var(--brick);
+}
+:focus-visible {
+  outline: 2px solid var(--brick);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.progress {
+  margin-top: 12px;
+  font-weight: 600;
+}
+.small {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+.privacy {
+  margin-top: 14px;
+}
+.link {
+  color: var(--ink);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+}
+
+.verdict-label {
+  margin: 0 0 2px;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brick);
+}
+.verdict {
+  margin: 0 0 10px;
+  font-weight: 800;
+  font-size: 21px;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.result.found .verdict {
+  color: var(--brick);
+}
+.result.none .verdict {
+  color: var(--fixed);
+}
+
+.finding {
+  background: var(--paper);
+  border-radius: 4px;
+  padding: 14px 14px 12px;
+  margin: 12px 0;
+}
+.level {
+  margin: 0 0 6px;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.finding.possible .level {
+  color: var(--ink-soft);
+}
+.quote {
+  margin: 0 0 10px;
+  font-family: "Literata", Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+.quote mark {
+  background: var(--marker);
+  color: var(--ink);
+  padding: 0 2px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.finding.possible .quote mark {
+  background: var(--chalk-deep);
+}
+.law {
+  margin-bottom: 6px;
+}
+
+.note {
+  margin-top: 10px;
+}
+.note-label {
+  margin: 0 0 2px;
+  font-weight: 800;
+}
+.note-text {
+  width: 100%;
+  margin: 4px 0 8px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--chalk);
+  color: var(--ink);
+  font: inherit;
+  font-size: 13.5px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+}
+.status {
+  font-weight: 600;
+  font-size: 13.5px;
+}

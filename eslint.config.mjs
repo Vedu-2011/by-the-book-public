@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The built Chrome extension (made by extension/build.mjs from extension/src).
+    "extension/dist/**",
   ]),
 ]);
 

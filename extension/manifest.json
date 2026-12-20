@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "By the Book: check this handbook",
+  "short_name": "By the Book",
+  "version": "0.1.0",
+  "description": "Checks the school handbook in this tab against California laws and shows any sentence that appears to conflict, with its page and the law.",
+  "action": {
+    "default_title": "Check this handbook",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" }
+  },
+  "icons": { "16": "icons/icon-16.png", "32": "icons/icon-32.png", "48": "icons/icon-48.png", "128": "icons/icon-128.png" },
+  "permissions": ["activeTab"],
+  "host_permissions": ["https://getbythebook.vercel.app/*"],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'; connect-src https://getbythebook.vercel.app"
+  }
+}

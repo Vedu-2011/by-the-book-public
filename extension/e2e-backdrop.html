@@ -1,0 +1,30 @@
+<style>
+  /* Screenshot dressing for extension/e2e.mjs only (never shipped in dist): a plain stand-in for a PDF tab, with the
+     real popup placed where Chrome opens it. The page lines are blank bars, not school content. */
+  html.e2e-scene { background: #3c3f41; height: 100%; overflow: hidden; }
+  html.e2e-scene body {
+    position: fixed; top: 58px; right: 22px; max-height: 724px; overflow: auto;
+    box-shadow: 0 10px 34px rgb(0 0 0 / 0.38); border-radius: 8px;
+  }
+  #e2e-backdrop { position: fixed; inset: 0; font-family: system-ui, sans-serif; }
+  #e2e-backdrop .bar {
+    height: 46px; background: #202124; color: #e8eaed; display: flex; align-items: center; gap: 14px; padding: 0 18px;
+    font-size: 14px;
+  }
+  #e2e-backdrop .bar .file { opacity: 0.9; }
+  #e2e-backdrop .bar .ext {
+    margin-left: auto; width: 24px; height: 24px; border-radius: 5px;
+    outline: 2px solid #8ab4f8; outline-offset: 2px;
+  }
+  #e2e-backdrop .sheet {
+    position: absolute; top: 74px; left: 120px; width: 600px; height: 780px; background: #fff; padding: 64px 56px;
+  }
+  #e2e-backdrop .sheet i { display: block; height: 11px; background: #e6e4df; border-radius: 3px; margin: 0 0 16px; }
+  #e2e-backdrop .sheet i.h { height: 18px; width: 52%; background: #cfccc5; margin-bottom: 30px; }
+  #e2e-backdrop .sheet i.s { width: 70%; }
+</style>
+<div class="bar"><span class="file">{label}</span><img class="ext" src="icons/icon-32.png" alt="" /></div>
+<div class="sheet" aria-hidden="true">
+  <i class="h"></i><i></i><i></i><i class="s"></i><i></i><i></i><i></i><i class="s"></i><i></i><i></i><i class="s"></i>
+  <i></i><i></i><i></i><i class="s"></i><i></i><i></i><i></i><i class="s"></i><i></i><i></i><i class="s"></i>
+</div>
