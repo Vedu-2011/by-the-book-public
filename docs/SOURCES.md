@@ -131,7 +131,9 @@ address is listed here.
   and having a way to search across multiple schools for instances where schools' own policies are in conflict with
   the School Code would be helpful for advocates talking to policymakers at the state level."
 - **Rebecca London**, Professor and Chair of Sociology, UC Santa Cruz. Permission given by email, Dec 1, 2026. She
-  looked at example findings. Exact words: "This is really great work." (Her permission covers this one line only.)
+  looked at example findings. Exact words: "This is really great work." Permission for a second line given by email, Dec 19, 2026 ("You can use my
+  quote. Enjoy the hackathon."). Exact words: "You uncovered a source of data that Hannah Thompson and I had not thought
+  of... We are thinking seriously about this and will be back in touch."
 - **Hannah R. Thompson**, Director, Nutrition Policy Institute, University of California. Permission given by email,
   Dec 1, 2026. She looked at example findings. Exact words: "What amazing work... this could be incredibly useful."
 - **Derek Black**, law professor, University of South Carolina, author of *Ending Zero Tolerance*. He read three example

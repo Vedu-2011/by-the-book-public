@@ -86,6 +86,11 @@ He also warned that a handbook only *allows* a penalty, so “it is possible tha
 > “This is really great work.”
 > — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz
 
+Prof. London's team is evaluating California's Recess for All law. She wrote:
+
+> “You uncovered a source of data that Hannah Thompson and I had not thought of... We are thinking seriously about this and will be back in touch.”
+> — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz
+
 Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. That meeting is on Monday, December 21, 2026.
 
 **An Illinois advocate checked the Illinois findings.**

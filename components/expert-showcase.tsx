@@ -67,6 +67,7 @@ export function ExpertShowcase() {
   const black = quoteListed(doc, "Derek Black", t(`${K}.blackQuote`)) && quoteListed(doc, "Derek Black", t(`${K}.blackWarnQuote`));
   const thompson = quoteListed(doc, "Hannah R. Thompson", t(`${K}.thompsonQuote`));
   const london = quoteListed(doc, "Rebecca London", t(`${K}.londonQuote`));
+  const london2 = quoteListed(doc, "Rebecca London", t(`${K}.londonQuote2`));
   const creswell = quoteListed(doc, "Cassie Creswell", t("judges.advocateQuote"));
   const changed = t(`${K}.changedLabel`);
 
@@ -95,6 +96,12 @@ export function ExpertShowcase() {
           <Group title={t(`${K}.ucHead`)}>
             {thompson && <Quote quote={t(`${K}.thompsonQuote`)} credit={t(`${K}.thompsonCredit`)} />}
             {london && <Quote quote={t(`${K}.londonQuote`)} credit={t(`${K}.londonCredit`)} />}
+            {london2 && (
+              <>
+                <p className="mt-4 max-w-[70ch]">{t(`${K}.londonIntro`)}</p>
+                <Quote quote={t(`${K}.londonQuote2`)} credit={t(`${K}.londonCredit`)} />
+              </>
+            )}
             <p className="mt-4 max-w-[70ch]">{t(`${K}.ucBody`)}</p>
             <Changed label={changed} body={t(`${K}.ucChanged`)} />
           </Group>

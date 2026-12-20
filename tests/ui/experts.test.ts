@@ -25,6 +25,7 @@ const QUOTES = {
   blackWarnQuote: "Derek Black",
   thompsonQuote: "Hannah R. Thompson",
   londonQuote: "Rebecca London",
+  londonQuote2: "Rebecca London",
 } as const;
 
 function files(dir: string): string[] {
