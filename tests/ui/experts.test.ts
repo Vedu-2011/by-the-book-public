@@ -15,7 +15,6 @@ const DEVPOSTS = ["arbiter", "frontier", "genhacks", "forgehacks", "teens-in-ai"
 // People who have not said yes in writing: never named in the app, the messages or the write-ups. Stored only as the
 // SHA-256 of each lower-case surname, so this test never writes their names either.
 const UNNAMED = new Set([
-  "6b92ebec0abaa6b2e44507dd32f5a6a5f6b244322a957b62e7cf703532a9ff7f",
   "422a2d365f17039a28fc1b39933279f510bf1f1d8baa48215533dc0cd7bc1513",
 ]);
 const sha = (word: string) => createHash("sha256").update(word.toLowerCase()).digest("hex");
@@ -65,7 +64,7 @@ describe("expert quotes are exact and allowed", () => {
     }
   });
 
-  it("never names the two people who haven't said yes", () => {
+  it("never names the person who hasn't said yes", () => {
     const scanned = [
       ...files(path.join(ROOT, "app")),
       ...files(path.join(ROOT, "components")),

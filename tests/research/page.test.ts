@@ -33,7 +33,7 @@ describe("/research page", () => {
     setLang("en");
     const html = renderToStaticMarkup(Page());
     const m = loadManifest();
-    for (const f of m.files.filter((x) => x.kind === "findings" && x.format === "csv")) {
+    for (const f of m.files.filter((x) => x.kind === "findings" && x.format === "csv" && x.state !== "ALL")) {
       expect(html).toContain(`${f.rows!.toLocaleString("en-US")}`);
     }
     const census = loadValidation().censusReaders[0]!;

@@ -1,0 +1,254 @@
+// The /data research tables (handbooks.csv, findings.csv, laws.csv + Parquet + zip): counts match /api/v1/stats,
+// no private fields, ids filled where known, CSV quoting is clean, files equal a fresh build, the codebook covers
+// every column, and the /data and /data/codebook pages take their numbers from the manifest.
+import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import { existsSync, readFileSync } from "node:fs";
+import path from "node:path";
+import { renderToStaticMarkup } from "react-dom/server";
+import { describe, expect, it, vi } from "vitest";
+import { GET as getStats } from "@/app/api/v1/stats/route";
+import { GET as getFile } from "@/app/(en)/data/files/[file]/route";
+import DataPage from "@/app/(en)/data/page";
+import CodebookPage from "@/app/(en)/data/codebook/page";
+import { setLang } from "@/lib/ui/i18n";
+import { combinedFiles, loadManifest } from "@/lib/ui/research";
+import { COLUMNS, TABLES } from "@/research/dataset/codebook";
+import { ALL_FINDING_COLUMNS, HANDBOOK_COLUMNS, LAW_COLUMNS } from "@/research/dataset/tables";
+import { buildTables, load } from "@/research/dataset/load";
+import { suggestedCitation } from "@/components/research-dataset";
+
+vi.mock("server-only", () => ({}));
+vi.mock("react", async (orig) => ({
+  ...(await orig<typeof import("react")>()),
+  cache: <T,>(fn: () => T) => {
+    let value: T | undefined;
+    let done = false;
+    return () => {
+      if (!done) {
+        value = fn();
+        done = true;
+      }
+      return value as T;
+    };
+  },
+}));
+
+const dir = path.join(process.cwd(), "public-data", "research");
+const read = (file: string) => readFileSync(path.join(dir, file), "utf8");
+const DUCKDB = [process.env.DUCKDB_BIN, path.join(process.env.HOME ?? "", ".local/bin/duckdb")].find((p) => p && existsSync(p));
+
+/** Strict RFC 4180 reader: throws on a stray quote, so a broken file cannot pass. */
+function parseCsv(text: string): string[][] {
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let cell = "";
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; }
+      else if (c === '"') {
+        quoted = false;
+        if (![",", "\n", undefined].includes(text[i + 1])) throw new Error(`text after a closing quote at ${i}`);
+      } else cell += c;
+    } else if (c === '"') {
+      if (cell !== "") throw new Error(`quote inside an unquoted cell at ${i}`);
+      quoted = true;
+    } else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n") { row.push(cell); rows.push(row); row = []; cell = ""; }
+    else cell += c;
+  }
+  if (quoted) throw new Error("file ends inside a quoted cell");
+  if (cell !== "" || row.length) throw new Error("file does not end with a newline");
+  return rows;
+}
+
+function table(file: string): { head: string[]; rows: Record<string, string>[] } {
+  const [head, ...body] = parseCsv(read(file));
+  return { head: head!, rows: body.map((r) => Object.fromEntries(head!.map((h, i) => [h, r[i] ?? ""]))) };
+}
+
+async function apiStats(): Promise<{ code: string; clearFindings: number; possibleFindings: number }[]> {
+  const res = await getStats(new Request("https://example.test/api/v1/stats", { headers: { "x-forwarded-for": "10.9.0.2" } }));
+  return ((await res.json()) as { states: { code: string; clearFindings: number; possibleFindings: number }[] }).states;
+}
+
+const handbooks = table("handbooks.csv");
+const findings = table("findings.csv");
+const laws = table("laws.csv");
+const manifest = loadManifest();
+
+describe("research tables for /data", () => {
+  it("has exactly the documented columns, and every CSV line has the same number of cells", () => {
+    expect(handbooks.head).toEqual([...HANDBOOK_COLUMNS]);
+    expect(findings.head).toEqual([...ALL_FINDING_COLUMNS]);
+    expect(laws.head).toEqual([...LAW_COLUMNS]);
+    for (const file of ["handbooks.csv", "findings.csv", "laws.csv"]) {
+      const rows = parseCsv(read(file));
+      for (const r of rows) expect(r.length, file).toBe(rows[0]!.length);
+    }
+  });
+
+  it("findings.csv has one row per finding in /api/v1/stats, state by state", async () => {
+    const stats = await apiStats();
+    const inRelease = new Set(manifest.states.map((s) => s.state));
+    // A state outside the release must have nothing to export; a state in it may have zero findings.
+    for (const s of stats.filter((x) => !inRelease.has(x.code))) expect(s.clearFindings + s.possibleFindings, s.code).toBe(0);
+    for (const s of stats.filter((x) => inRelease.has(x.code))) {
+      const rows = findings.rows.filter((r) => r.state === s.code);
+      expect(rows.filter((r) => r.decision === "clear").length, `${s.code} clear`).toBe(s.clearFindings);
+      expect(rows.filter((r) => r.decision === "possible").length, `${s.code} possible`).toBe(s.possibleFindings);
+    }
+  }, 60_000);
+
+  it("every finding belongs to a handbook row, and the handbook counts add up", () => {
+    const key = (r: Record<string, string>) => `${r.state}|${r.state_school_id}|${r.handbook_id}`;
+    const byKey = new Map(handbooks.rows.map((r) => [key(r), r]));
+    expect(byKey.size, "school × handbook pairs are unique").toBe(handbooks.rows.length);
+    for (const f of findings.rows) expect(byKey.has(key(f)), f.finding_id).toBe(true);
+    const clear = handbooks.rows.reduce((n, r) => n + Number(r.findings_clear), 0);
+    const possible = handbooks.rows.reduce((n, r) => n + Number(r.findings_possible), 0);
+    expect(clear).toBe(findings.rows.filter((r) => r.decision === "clear").length);
+    expect(possible).toBe(findings.rows.filter((r) => r.decision === "possible").length);
+    expect(handbooks.rows.filter((r) => r.findings_clear === "0" && r.findings_possible === "0").length).toBeGreaterThan(0);
+    for (const s of manifest.states) {
+      const ids = new Set(handbooks.rows.filter((r) => r.state === s.state).map((r) => r.handbook_id));
+      expect(ids.size, `${s.state} distinct handbook files`).toBe(s.handbookFiles);
+    }
+  });
+
+  it("laws.csv has one row per switched-on law, and every rule_id in findings is in it", () => {
+    const ruleIds = new Set(laws.rows.map((r) => r.rule_id));
+    expect(ruleIds.size).toBe(laws.rows.length);
+    for (const f of findings.rows) expect(ruleIds.has(f.rule_id), f.rule_id).toBe(true);
+    for (const h of handbooks.rows) for (const id of h.laws_checked.split(";").filter(Boolean)) expect(ruleIds.has(id), id).toBe(true);
+    for (const l of laws.rows) {
+      expect(l.law_url, l.rule_id).toMatch(/^https:\/\//);
+      if (l.key1_clear_precision) expect(Number(l.key1_clear_precision)).toBeCloseTo(Number(l.key1_clear_correct) / Number(l.key1_clear_calls), 3);
+    }
+  });
+
+  it("fills ids where the source has them", () => {
+    for (const r of [...handbooks.rows, ...findings.rows]) {
+      expect(r.state_school_id, "state_school_id").not.toBe("");
+      expect(r.handbook_id).toMatch(/^[0-9a-f]{16}$/);
+      if (r.nces_school_id) expect(r.nces_school_id).toMatch(/^\d{12}$/);
+      if (r.nces_district_id) expect(r.nces_district_id).toMatch(/^\d{7}$/);
+      if (r.nces_school_id && r.nces_district_id) expect(r.nces_school_id.startsWith(r.nces_district_id)).toBe(true);
+      expect(r.handbook_url).toMatch(/^https?:\/\//);
+      expect(r.read_date).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+    for (const st of ["CA", "IL", "MN"]) {
+      const rows = handbooks.rows.filter((r) => r.state === st);
+      const filled = rows.filter((r) => r.nces_school_id).length;
+      expect(filled / rows.length, `${st} NCES coverage`).toBeGreaterThan(0.98);
+    }
+  });
+
+  it("holds no private fields and no contact details", () => {
+    const cols = [...handbooks.head, ...findings.head, ...laws.head].join(" ");
+    expect(cols).not.toMatch(/email|phone|lat\b|lng|latitude|longitude|address|why|checks|cost|prompt/i);
+    const email = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
+    const phone = /\(?\b\d{3}\)?[-. ]\d{3}[-. ]\d{4}\b/;
+    for (const r of findings.rows) {
+      expect(email.test(r.quote), r.finding_id).toBe(false);
+      expect(phone.test(r.quote), r.finding_id).toBe(false);
+      expect(r.quote.split(/\s+/).length, r.finding_id).toBeLessThanOrEqual(60);
+    }
+  });
+
+  it("keeps spreadsheets safe from formula cells", () => {
+    for (const r of [...handbooks.rows, ...findings.rows]) for (const v of Object.values(r)) expect(/^[=+@\t\r]/.test(v), v.slice(0, 40)).toBe(false);
+  });
+
+  it("the committed tables equal a fresh build from the site's data", () => {
+    const { tables } = buildTables(load());
+    expect(tables.handbooks.text === read("handbooks.csv"), "handbooks.csv is stale: rerun research/dataset/build.ts").toBe(true);
+    expect(tables.findings.text === read("findings.csv"), "findings.csv is stale").toBe(true);
+    expect(tables.laws.text === read("laws.csv"), "laws.csv is stale").toBe(true);
+  }, 60_000);
+
+  it("the manifest lists each table, its Parquet copy and the zip with true rows, bytes and SHA-256", () => {
+    const files = combinedFiles(manifest);
+    expect(files.map((f) => f.file).sort()).toEqual(
+      ["by-the-book-data-" + manifest.version + ".zip", "findings.csv", "findings.parquet", "handbooks.csv", "handbooks.parquet", "laws.csv", "laws.parquet"].sort(),
+    );
+    const rows: Record<string, number> = { handbooks: handbooks.rows.length, findings: findings.rows.length, laws: laws.rows.length };
+    for (const f of files) {
+      const bytes = readFileSync(path.join(dir, f.file));
+      expect(createHash("sha256").update(bytes).digest("hex"), f.file).toBe(f.sha256);
+      if (f.format !== "zip") expect(f.rows, f.file).toBe(rows[f.kind!]);
+    }
+    expect(manifest.license).toBe("CC-BY-4.0");
+    expect(read("CITATION.cff")).toContain(`version: ${manifest.version}`);
+    expect(read("CITATION.cff")).toContain(`date-released: ${manifest.released}`);
+    expect(read("CITATION.cff")).toContain("license: CC-BY-4.0");
+  });
+
+  it.runIf(Boolean(DUCKDB))("the Parquet copies have the same rows as the CSVs", () => {
+    for (const name of ["handbooks", "findings", "laws"]) {
+      const out = execFileSync(DUCKDB!, ["-csv", "-noheader", "-c", `SELECT count(*) FROM read_parquet('${path.join(dir, name + ".parquet")}')`], { encoding: "utf8" });
+      expect(Number(out.trim()), name).toBe(rows(name));
+    }
+    function rows(name: string): number {
+      return { handbooks: handbooks.rows.length, findings: findings.rows.length, laws: laws.rows.length }[name]!;
+    }
+  });
+
+  it("the codebook documents every column of every table, with a type and a missing-value rule", () => {
+    const md = read("CODEBOOK.md");
+    for (const t of TABLES) {
+      for (const col of t.columns) {
+        expect(COLUMNS[col], col).toBeDefined();
+        expect(COLUMNS[col]!.missing.length, col).toBeGreaterThan(0);
+        expect(md, col).toContain(`\`${col}\``);
+      }
+    }
+    expect(md).toContain("CC BY 4.0");
+  });
+});
+
+describe("/data and /data/codebook pages", () => {
+  it("/data shows the release, the row counts and the citation from the manifest", () => {
+    setLang("en");
+    const html = renderToStaticMarkup(DataPage());
+    expect(html).toContain(`Release ${manifest.version}`);
+    for (const f of combinedFiles(manifest).filter((x) => x.format === "csv")) {
+      expect(html).toContain(`>${f.rows!.toLocaleString("en-US")}<`);
+      expect(html).toContain(`/data/files/${f.file}`);
+    }
+    expect(html).toContain(suggestedCitation(manifest));
+    expect(html).toContain("/data/codebook");
+    expect(html).toContain("CC BY 4.0");
+    expect(html).toContain("by-the-book-public/issues/new");
+    expect(html).not.toMatch(/illegal|violat|broke the law/i);
+  });
+
+  it("/es/data renders in Spanish with the same numbers", () => {
+    setLang("es");
+    const html = renderToStaticMarkup(DataPage());
+    expect(html).toContain(`Versión ${manifest.version}`);
+    expect(html).toContain("Cómo citar");
+    setLang("en");
+  });
+
+  it("/data/codebook lists every column", () => {
+    setLang("en");
+    const html = renderToStaticMarkup(CodebookPage());
+    for (const t of TABLES) for (const col of t.columns) expect(html, col).toContain(`>${col}<`);
+  });
+
+  it("serves each release file at /data/files and refuses names outside the manifest", async () => {
+    for (const f of combinedFiles(manifest)) {
+      const res = await getFile(new Request(`https://example.test/data/files/${f.file}`), { params: Promise.resolve({ file: f.file }) });
+      expect(res.status, f.file).toBe(200);
+      // Saved under the manifest's own name, so `shasum -a 256 -c SHA256SUMS.txt` finds it.
+      expect(res.headers.get("content-disposition"), f.file).toBe(`attachment; filename="${f.file}"`);
+      if (f.format === "parquet") expect(res.headers.get("content-type")).toBe("application/vnd.apache.parquet");
+      if (f.format === "zip") expect(res.headers.get("content-type")).toBe("application/zip");
+    }
+    const bad = await getFile(new Request("https://example.test/data/files/..%2F.env.local"), { params: Promise.resolve({ file: "../.env.local" }) });
+    expect(bad.status).toBe(404);
+  });
+});

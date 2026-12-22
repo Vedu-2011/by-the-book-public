@@ -1,79 +1,186 @@
-# By the Book research dataset — codebook (version 1.0.0)
+# By the Book research dataset — codebook (version 1.1.0)
 
-Every file here is made by `npx tsx --conditions=react-server research/dataset/build.ts` from the published data in
-`public-data/live/`. No AI runs in that step. `MANIFEST.json` lists every file with its row count, size and SHA-256;
-`SHA256SUMS.txt` is the same list for `shasum -a 256 -c SHA256SUMS.txt`.
+Made by `npx tsx --conditions=react-server research/dataset/build.ts` from the published data in `public-data/live/`.
+No AI runs in that step. `MANIFEST.json` lists every file with its row count, size and SHA-256; `SHA256SUMS.txt` is
+the same list for `shasum -a 256 -c SHA256SUMS.txt`. This file is generated from `research/dataset/codebook.ts`.
 
-**What a row is.** A sentence in a school's public handbook that *appears to conflict* with a state law, as found by an
-AI reader, checked by code, and (for "clear") confirmed by two more AI readers. It is never a legal finding. Do not
-write "illegal", "violation" or "broke the law" about a school from this data.
+**What a row means.** Every row is a sentence that appears to conflict with a state law, found by an AI reader and checked by code. It is never a legal finding. Do not write "illegal", "violation" or "broke the law" about a school from this data. Not legal advice.
+
+**Missing values.** In CSV a missing value is an empty cell. In Parquet it is NULL. Ids are text: never let a spreadsheet turn them into numbers.
 
 ## Files
 
-| File | One row is | States |
-|---|---|---|
-| `findings-<st>.csv` / `.json` | one visible finding (a quote in one handbook for one law) | CA, IL, MN, OK |
-| `panel-<st>.csv` / `.json` | one school whose handbook we could read × one law switched on for that state, with level `clear`, `possible` or `none` | CA, IL, MN, OK |
-
-The number of rows in `findings-<st>` equals `clearFindings + possibleFindings` from `GET /api/v1/stats?state=<ST>`.
-A test (`tests/research/dataset.test.ts`) checks this on every build.
-
-## Columns shared by both tables
-
-| Column | Meaning |
+| File | One row is |
 |---|---|
-| `dataset_version` | Dataset version, e.g. `1.0.0`. |
-| `state` | `CA`, `IL`, `MN` or `OK`. |
-| `school_id` | The state's own school id: California CDS (14 digits), Illinois RCDTS, Minnesota (14 digits), Oklahoma OSDE (e.g. `01-C019:105`). Minnesota ids look like California's, so always read `school_id` together with `state`. |
-| `school_name`, `district`, `county`, `city` | From the state's public school file. |
-| `grade_low`, `grade_high` | Lowest and highest grade the school serves, as in the state file (e.g. `K`, `5`, `12`). |
-| `charter` | `true` if the state file marks it a charter. |
-| `rule_id` | The law card: `recess-punishment` (CA Education Code § 49056), `defiance-suspension` (CA § 48900(k)), `il-recess` (105 ILCS 5/27-715), plus the Minnesota and Oklahoma recess cards. |
-| `law_citation` | The law's citation as shown on the site. |
+| `handbooks.csv` | One school × one handbook file we could read (text found), with or without findings. This is the denominator for rates. For one law, keep only rows whose `laws_checked` lists that `rule_id` (a law is checked only when it covers the school's grades and the handbook's school year); other rows were not checked for that law and are not negatives. Count flagged rows in the same unit: rows of that subset with a finding for that law in findings.csv (join on `state`, `state_school_id`, `handbook_id`). |
+| `findings.csv` | One visible finding: a quote on one page of one handbook that appears to conflict with one law, at one school. |
+| `laws.csv` | One law the engine checks (a switched-on rule card), with its accuracy test. |
+| `findings-<st>.csv / .json` | One visible finding, one file per state. |
+| `panel-<st>.csv / .json` | One school whose handbook we could read × one law switched on for that state. |
 
-## `findings-<st>` columns
+Each CSV also has a Parquet copy with the same name and columns (typed: integers, booleans and decimals are numbers).
+`by-the-book-data-<version>.zip` holds the three main CSVs, their Parquet copies, this codebook, the license and the citation file.
+Row counts of the findings tables equal `clearFindings + possibleFindings` from `GET /api/v1/stats` (checked by a test on every build).
 
-| Column | Meaning |
-|---|---|
-| `finding_id` | Stable id: `<school_id>:<saved_copy_id>:<rule_id>:p<page>`. |
-| `law_url` | Link to the official law text. |
-| `level` | `clear` — passed the reader, the code checks, and both second readers. `possible` — a maybe: show it, do not count it as a finding. |
-| `status` | `open` — still in the newest copy we read. `fixed` — a newer copy no longer has the sentence. (`hidden` findings are not in the data.) |
-| `reader_agreement` | `both_confirmed` — two separate AI readers who did not see the engine's answer both said "conflict" (all `clear` rows). `readers_disagreed` — the engine said clear but the two readers did not both agree, so it was lowered to `possible`. `not_second_read` — a `possible` row the second readers were not asked about. Derived from the build rule in `docs/CENSUS.md` and the finding's note. |
-| `quote` | The flagged sentence plus a little context, at most 60 words. E-mails and phone numbers are rejected before publishing. |
-| `page` | Page number in the saved copy. For a Word file a "page" is a ~3,000-character part. |
-| `handbook_url` | The school's own file. Always check it: schools can change or remove it. |
-| `handbook_title` | The file's title as read. |
-| `handbook_year` | School year of the handbook (e.g. `2026-27`); empty if the file does not say. |
-| `handbook_scope` | `school` or `district` — a district file is shared by all its schools, so the same sentence can appear for many `school_id`s. Count distinct `saved_copy_id` to count handbooks. |
-| `saved_copy_id` | First 16 hex characters of the SHA-256 of the file we saved. Two rows with the same id came from byte-identical files. |
-| `read_date` | The day we last read (or re-downloaded and re-read) that file. |
-| `first_seen`, `last_seen` | First and last day the sentence was seen. |
-| `checked_by_person` | `true` if a person has checked this finding. |
-| `proof_page_url` | The school's page on the site, with the quote, a picture of the page where one exists, and the law. |
-| `note` | Plain-words reason a finding is only `possible`, if any. |
+## Handbooks — `handbooks.csv`
 
-## `panel-<st>` columns
+One school × one handbook file we could read (text found), with or without findings. This is the denominator for rates. For one law, keep only rows whose `laws_checked` lists that `rule_id` (a law is checked only when it covers the school's grades and the handbook's school year); other rows were not checked for that law and are not negatives. Count flagged rows in the same unit: rows of that subset with a finding for that law in findings.csv (join on `state`, `state_school_id`, `handbook_id`).
 
-| Column | Meaning |
-|---|---|
-| `handbook_state` | `findings` or `none_found`. Schools with no handbook or one we could not read are **left out**: `none` means "we read it and found nothing", never "we could not look". |
-| `level` | The strongest visible finding for that school and law: `clear`, `possible` or `none`. |
-| `findings_clear`, `findings_possible` | Visible findings for that school and law. |
-| `read_date` | Latest read date among the school's files. |
+| Column | Type | Meaning | Allowed values | Missing |
+|---|---|---|---|---|
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
+| `nces_school_id` | string | NCES school id (12 digits): the federal id used by the Common Core of Data. Kept as text so leading zeros survive. | 12 digits. | Empty when the state file gives none. Oklahoma's school file has no NCES ids, so Oklahoma rows are always empty. |
+| `nces_district_id` | string | NCES district (LEA) id: the first 7 digits of the NCES school id (California: the CDE file's NCESDist). | 7 digits. | Empty when not known (always for Oklahoma). |
+| `state_school_id` | string | The state's own school id: California CDS (14 digits), Illinois RCDTS (15 digits), Minnesota (14 digits), Oklahoma OSDE (e.g. `01-C019:105`). Minnesota ids look like California's: always read it with `state`. | Text, unique within a state. | Never empty. |
+| `school_name` | string | School name from the state's public school file. | Text. | Empty when the source does not give it. |
+| `district_name` | string | District name from the state's public school file. | Text. | Empty when the source does not give it. |
+| `grade_span` | string | Lowest and highest grade the school serves, as in the state file, joined by `-`. | For example `K-5`, `6-8`, `PK-12`, `EC-6`. | Empty when the source does not give it. |
+| `charter` | boolean | The state file marks the school a charter. | `true`, `false`. | Never empty. |
+| `handbook_id` | string | First 16 hex characters of the SHA-256 of the handbook file we saved. Two rows with the same id came from byte-identical files. Count distinct ids to count handbook files. | 16 hex characters. | Never empty. |
+| `handbook_scope` | string | Whose file it is. A district file is shared by its schools, so one file can appear on many rows. | `school`, `district`. | Never empty. |
+| `school_year` | string | School year the handbook is for, read from its title, link or text. | `YYYY-YY`, e.g. `2026-27`. | Empty when the file does not say. |
+| `pages` | integer | Pages in the saved file. For Word and web files a page is a part of about 3,000 characters. | 0 or more. | Never empty. |
+| `handbook_url` | string | The school's or district's own link to the file. Schools can change or remove it: check before you quote. | `http(s)://` URL. | Never empty. |
+| `archive_url` | string | Newest Internet Archive (Wayback Machine) copy of the same link that we found and checked. | `https://web.archive.org/web/<timestamp>/<link>`. | Empty when we have not looked up or found a saved copy (most rows). Empty never means the file was not archived. |
+| `read_date` | date | Day we downloaded and read the file (for a finding: the last day we re-read it). | `YYYY-MM-DD`. | Never empty. |
+| `laws_checked` | string | Laws (`rule_id`s) the engine applies to this handbook at this school: the law covers the school's grades (and charters), and the handbook's school year is not before the law's first school year. A handbook with no year is checked. Finer grade rules inside a law (e.g. California 48900(k) grade bands) can narrow it further. | `rule_id`s joined by `;`. | Empty when no published law applies (e.g. a high school in a state whose only law covers grades K-5). |
+| `findings_clear` | integer | Visible `clear` findings in this row's school and handbook (handbooks.csv) or school and law (panel files). | 0 or more. | Never empty. |
+| `findings_possible` | integer | Visible `possible` findings in this row's school and handbook (handbooks.csv) or school and law (panel files). | 0 or more. | Never empty. |
 
-The panel does **not** check whether the law covers that school's grades or year; use `grade_low` / `grade_high` for that.
-It is built for rates ("what share of read handbooks have a clear sentence"), where `none` is the denominator.
+## Findings — `findings.csv`
+
+One visible finding: a quote on one page of one handbook that appears to conflict with one law, at one school.
+
+| Column | Type | Meaning | Allowed values | Missing |
+|---|---|---|---|---|
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
+| `nces_school_id` | string | NCES school id (12 digits): the federal id used by the Common Core of Data. Kept as text so leading zeros survive. | 12 digits. | Empty when the state file gives none. Oklahoma's school file has no NCES ids, so Oklahoma rows are always empty. |
+| `nces_district_id` | string | NCES district (LEA) id: the first 7 digits of the NCES school id (California: the CDE file's NCESDist). | 7 digits. | Empty when not known (always for Oklahoma). |
+| `state_school_id` | string | The state's own school id: California CDS (14 digits), Illinois RCDTS (15 digits), Minnesota (14 digits), Oklahoma OSDE (e.g. `01-C019:105`). Minnesota ids look like California's: always read it with `state`. | Text, unique within a state. | Never empty. |
+| `school_name` | string | School name from the state's public school file. | Text. | Empty when the source does not give it. |
+| `district_name` | string | District name from the state's public school file. | Text. | Empty when the source does not give it. |
+| `grade_span` | string | Lowest and highest grade the school serves, as in the state file, joined by `-`. | For example `K-5`, `6-8`, `PK-12`, `EC-6`. | Empty when the source does not give it. |
+| `school_year` | string | School year the handbook is for, read from its title, link or text. | `YYYY-YY`, e.g. `2026-27`. | Empty when the file does not say. |
+| `handbook_id` | string | First 16 hex characters of the SHA-256 of the handbook file we saved. Two rows with the same id came from byte-identical files. Count distinct ids to count handbook files. | 16 hex characters. | Never empty. |
+| `handbook_url` | string | The school's or district's own link to the file. Schools can change or remove it: check before you quote. | `http(s)://` URL. | Never empty. |
+| `archive_url` | string | Newest Internet Archive (Wayback Machine) copy of the same link that we found and checked. | `https://web.archive.org/web/<timestamp>/<link>`. | Empty when we have not looked up or found a saved copy (most rows). Empty never means the file was not archived. |
+| `read_date` | date | Day we downloaded and read the file (for a finding: the last day we re-read it). | `YYYY-MM-DD`. | Never empty. |
+| `finding_id` | string | Stable finding id: `<state_school_id>:<handbook_id>:<rule_id>:p<page>`. Unique within a state. | Text. | Never empty. |
+| `page` | integer | Page of the saved file where the quote is. | 1 or more. | Never empty. |
+| `quote` | string | The flagged sentence plus a little context, at most 60 words. E-mail addresses and phone numbers are rejected before publishing. | Text. | Never empty. |
+| `law_citation` | string | The law's citation as shown on the site. | Text. | Never empty. |
+| `law_url` | string | Official source of the law text. | `https://` URL. | Never empty. |
+| `rule_id` | string | The law card the engine used. Join to laws.csv. | `recess-punishment`, `defiance-suspension` (CA), `il-recess`, `mn-recess`, `ok-recess`. | Never empty. |
+| `decision` | string | `clear` = the AI reader said conflict, every code check passed, and (for clear) two more AI readers confirmed it. `possible` = a maybe: show it, do not count it as a finding. Handbooks read with no finding have no row here (see handbooks.csv). | `clear`, `possible`. | Never empty. |
+| `status` | string | `open` = still in the newest copy we read. `fixed` = a newer copy no longer has the sentence. Hidden findings are never published. | `open`, `fixed`. | Never empty. |
+| `engine_version` | string | Publish date of the state's results and the AI reader model: `<YYYY-MM-DD>/claude-haiku-5-5`. The code rules are the repository at that date. | `YYYY-MM-DD/<model>`. | Never empty. |
+| `reader_agreement` | string | `both_confirmed` = two separate AI readers who did not see the engine's answer both said conflict (every `clear` row). `readers_disagreed` = the engine said clear but the two readers did not both agree, so it was lowered to `possible`. `not_second_read` = a `possible` row the second readers were not asked about. | `both_confirmed`, `readers_disagreed`, `not_second_read`. | Never empty. |
+| `checked_by_person` | boolean | A person has checked this finding by hand. | `true`, `false`. | Never empty. |
+| `proof_page_url` | string | The school's page on the site, with the quote, the file link and the law text. | `https://` URL. | Never empty. |
+
+## Laws — `laws.csv`
+
+One law the engine checks (a switched-on rule card), with its accuracy test.
+
+| Column | Type | Meaning | Allowed values | Missing |
+|---|---|---|---|---|
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `rule_id` | string | The law card the engine used. Join to laws.csv. | `recess-punishment`, `defiance-suspension` (CA), `il-recess`, `mn-recess`, `ok-recess`. | Never empty. |
+| `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
+| `citation` | string | Same as `law_citation` (laws.csv). | Text. | Never empty. |
+| `law_url` | string | Official source of the law text. | `https://` URL. | Never empty. |
+| `effective_date` | date | Day the law took effect, when the law names a calendar day. | `YYYY-MM-DD`. | Empty when the law names a school year instead (see `first_school_year`). |
+| `first_school_year` | string | First school year whose handbooks the engine checks against this law. Older handbooks are not checked against it. | `YYYY-YY`. | Never empty. |
+| `grades` | string | Grades the law covers, as the rule card reads it. | For example `K-5`, `K-8`, `PK-12`. | Never empty. |
+| `charters` | boolean | The law covers charter schools. | `true`, `false`. | Never empty. |
+| `type` | string | What the engine checks: `conflict` = flags handbook text that appears to conflict with the law. | `conflict`. | Never empty. |
+| `recess_law_type` | string | For recess laws, the kind of law in the official 50-state list (data/laws/recess-withholding-states.csv): BAN = may not take recess away as punishment (with listed exceptions); LIMIT = allowed only within limits; POLICY_ONLY = districts must adopt a policy; NONE = no state rule. | `BAN`, `LIMIT`, `POLICY_ONLY`, `NONE`. | Empty for laws that are not about recess (defiance-suspension). |
+| `accuracy_test_set` | string | Which passages the key columns are scored on. `hidden` = a frozen set the engine was never tuned on. | `hidden`. | Empty when the law has no accuracy test yet (Minnesota, Oklahoma). |
+| `accuracy_test_passed` | boolean | The law passed the site's bar: precision of `clear` ≥ 0.9 against both AI keys on the hidden set, with at least 10 clear calls both keys decided. | `true`, `false`. | Empty when the law has no accuracy test yet. |
+| `key1_id` | string | Name of AI answer key 1 used in the law's accuracy test (labelled the same passages the engine read). | For example `planner`, `codex`, `claude`. | Empty when the law has no accuracy test yet. |
+| `key1_decided` | integer | Hidden-set passages where key 1 gave a yes/no answer (not "can't tell"). | 0 or more. | Empty when the law has no accuracy test yet. |
+| `key1_clear_calls` | integer | Of those, passages the engine called `clear`. | 0 or more. | Empty when the law has no accuracy test yet. |
+| `key1_clear_correct` | integer | Of the engine's `clear` calls, how many key 1 also called a conflict. | 0 to key1_clear_calls. | Empty when the law has no accuracy test yet. |
+| `key1_clear_precision` | decimal | key1_clear_correct ÷ key1_clear_calls, rounded to 4 places. | 0 to 1. | Empty when the law has no accuracy test yet, or the engine made no clear call. |
+| `key2_id` | string | Name of AI answer key 2 used in the law's accuracy test (labelled the same passages the engine read). | For example `planner`, `codex`, `claude`. | Empty when the law has no accuracy test yet. |
+| `key2_decided` | integer | Hidden-set passages where key 2 gave a yes/no answer (not "can't tell"). | 0 or more. | Empty when the law has no accuracy test yet. |
+| `key2_clear_calls` | integer | Of those, passages the engine called `clear`. | 0 or more. | Empty when the law has no accuracy test yet. |
+| `key2_clear_correct` | integer | Of the engine's `clear` calls, how many key 2 also called a conflict. | 0 to key2_clear_calls. | Empty when the law has no accuracy test yet. |
+| `key2_clear_precision` | decimal | key2_clear_correct ÷ key2_clear_calls, rounded to 4 places. | 0 to 1. | Empty when the law has no accuracy test yet, or the engine made no clear call. |
+
+## Per-state findings (v1.0 layout) — `findings-<st>.csv / .json`
+
+One visible finding, one file per state.
+
+| Column | Type | Meaning | Allowed values | Missing |
+|---|---|---|---|---|
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
+| `school_id` | string | Same as `state_school_id` (name used in the per-state files). | Text, unique within a state. | Never empty. |
+| `school_name` | string | School name from the state's public school file. | Text. | Empty when the source does not give it. |
+| `district` | string | Same as `district_name` (per-state files). | Text. | Empty when the source does not give it. |
+| `county` | string | County from the state file. | Text. | Empty when the source does not give it. |
+| `city` | string | City from the state file. | Text. | Empty when the source does not give it. |
+| `grade_low` | string | Lowest grade the school serves, as in the state file. | For example `PK`, `K`, `1`…`12`. | Empty when the source does not give it. |
+| `grade_high` | string | Highest grade the school serves, as in the state file. | For example `5`, `8`, `12`. | Empty when the source does not give it. |
+| `charter` | boolean | The state file marks the school a charter. | `true`, `false`. | Never empty. |
+| `finding_id` | string | Stable finding id: `<state_school_id>:<handbook_id>:<rule_id>:p<page>`. Unique within a state. | Text. | Never empty. |
+| `rule_id` | string | The law card the engine used. Join to laws.csv. | `recess-punishment`, `defiance-suspension` (CA), `il-recess`, `mn-recess`, `ok-recess`. | Never empty. |
+| `law_citation` | string | The law's citation as shown on the site. | Text. | Never empty. |
+| `law_url` | string | Official source of the law text. | `https://` URL. | Never empty. |
+| `level` | string | Findings files: same as `decision`. Panel files: the strongest visible finding for that school and law, or `none`. | `clear`, `possible`, `none` (panel only). | Never empty. |
+| `status` | string | `open` = still in the newest copy we read. `fixed` = a newer copy no longer has the sentence. Hidden findings are never published. | `open`, `fixed`. | Never empty. |
+| `reader_agreement` | string | `both_confirmed` = two separate AI readers who did not see the engine's answer both said conflict (every `clear` row). `readers_disagreed` = the engine said clear but the two readers did not both agree, so it was lowered to `possible`. `not_second_read` = a `possible` row the second readers were not asked about. | `both_confirmed`, `readers_disagreed`, `not_second_read`. | Never empty. |
+| `quote` | string | The flagged sentence plus a little context, at most 60 words. E-mail addresses and phone numbers are rejected before publishing. | Text. | Never empty. |
+| `page` | integer | Page of the saved file where the quote is. | 1 or more. | Never empty. |
+| `handbook_url` | string | The school's or district's own link to the file. Schools can change or remove it: check before you quote. | `http(s)://` URL. | Never empty. |
+| `handbook_title` | string | The file's title as read. | Text. | Empty when the file has no title. |
+| `handbook_year` | string | Same as `school_year` (per-state files). | `YYYY-YY`. | Empty when the file does not say. |
+| `handbook_scope` | string | Whose file it is. A district file is shared by its schools, so one file can appear on many rows. | `school`, `district`. | Never empty. |
+| `saved_copy_id` | string | Same as `handbook_id` (per-state files). | 16 hex characters. | Never empty. |
+| `read_date` | date | Day we downloaded and read the file (for a finding: the last day we re-read it). | `YYYY-MM-DD`. | Never empty. |
+| `first_seen` | date | First day the sentence was seen. | `YYYY-MM-DD`. | Never empty. |
+| `last_seen` | date | Last day the sentence was seen. | `YYYY-MM-DD`. | Never empty. |
+| `checked_by_person` | boolean | A person has checked this finding by hand. | `true`, `false`. | Never empty. |
+| `proof_page_url` | string | The school's page on the site, with the quote, the file link and the law text. | `https://` URL. | Never empty. |
+| `note` | string | Plain-words reason a finding is only `possible`. | Text. | Empty when there is no note. |
+
+## Per-state school × law panel (v1.0 layout) — `panel-<st>.csv / .json`
+
+One school whose handbook we could read × one law switched on for that state.
+
+| Column | Type | Meaning | Allowed values | Missing |
+|---|---|---|---|---|
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
+| `school_id` | string | Same as `state_school_id` (name used in the per-state files). | Text, unique within a state. | Never empty. |
+| `school_name` | string | School name from the state's public school file. | Text. | Empty when the source does not give it. |
+| `district` | string | Same as `district_name` (per-state files). | Text. | Empty when the source does not give it. |
+| `county` | string | County from the state file. | Text. | Empty when the source does not give it. |
+| `city` | string | City from the state file. | Text. | Empty when the source does not give it. |
+| `grade_low` | string | Lowest grade the school serves, as in the state file. | For example `PK`, `K`, `1`…`12`. | Empty when the source does not give it. |
+| `grade_high` | string | Highest grade the school serves, as in the state file. | For example `5`, `8`, `12`. | Empty when the source does not give it. |
+| `charter` | boolean | The state file marks the school a charter. | `true`, `false`. | Never empty. |
+| `rule_id` | string | The law card the engine used. Join to laws.csv. | `recess-punishment`, `defiance-suspension` (CA), `il-recess`, `mn-recess`, `ok-recess`. | Never empty. |
+| `law_citation` | string | The law's citation as shown on the site. | Text. | Never empty. |
+| `handbook_state` | string | What we found for the school. Schools with no handbook, or one we could not read, are left out of the panel. | `findings`, `none_found`. | Never empty. |
+| `level` | string | Findings files: same as `decision`. Panel files: the strongest visible finding for that school and law, or `none`. | `clear`, `possible`, `none` (panel only). | Never empty. |
+| `findings_clear` | integer | Visible `clear` findings in this row's school and handbook (handbooks.csv) or school and law (panel files). | 0 or more. | Never empty. |
+| `findings_possible` | integer | Visible `possible` findings in this row's school and handbook (handbooks.csv) or school and law (panel files). | 0 or more. | Never empty. |
+| `read_date` | date | Day we downloaded and read the file (for a finding: the last day we re-read it). | `YYYY-MM-DD`. | Never empty. |
 
 ## Known limits (read before you publish a number)
 
-- A **sample of handbooks we could find and read**, not a census of every school. Schools that publish no handbook online are missing.
-- `clear` precision was measured on small hand-checked and double-labelled samples; see `/research` and `docs/METHODS.md`. It is not 100%.
-- Minnesota and Oklahoma have not passed the accuracy test. Their `clear` rows are only those both readers confirmed.
+- A sample of handbooks we could find and read online, not a census of every school. Schools that publish no handbook online are missing.
+- `clear` precision was measured on small double-labelled samples (laws.csv, /method). It is not 100%.
+- Minnesota and Oklahoma have not passed the accuracy test yet. Their `clear` rows are only those both second readers confirmed.
 - A sentence can be softened by a later page. The readers see one passage at a time.
-- District handbooks repeat across schools, so rows are not independent. Cluster by `saved_copy_id` or district.
+- District handbooks repeat across schools, so rows are not independent. Cluster by `handbook_id` or district.
 - Spanish and English copies of the same handbook are separate files.
+- The site's headline "handbooks read" counts each handbook once per title and owner, keeping the newest edition; handbooks.csv lists every readable file attached to a school, so its distinct `handbook_id` count differs from the headline (it can be higher or lower; MANIFEST.json gives both numbers per state).
 
 ## Reuse
 
-See `LICENSE.md`. Quote the school's own file and link to it. This is not legal advice.
+Data: CC BY 4.0 (see `LICENSE.md`). Quote the school's own file and link to it. Not legal advice.

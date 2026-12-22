@@ -22,10 +22,16 @@ export interface ManifestState {
   possible: number;
   panelRows: number;
   schoolsRead: number;
+  /** Headline count: newest edition per handbook title and owner (matches /api/v1/stats). */
+  handbooksRead?: number;
+  /** Distinct readable handbook files attached to a school (the handbooks.csv denominator). */
+  handbookFiles?: number;
 }
 export interface Manifest {
   name: string;
   version: string;
+  released?: string;
+  license?: string;
   states: ManifestState[];
   files: ManifestFile[];
   extras: ManifestFile[];
@@ -94,5 +100,15 @@ const TYPES: Record<string, string> = {
   cff: "text/plain; charset=utf-8",
   txt: "text/plain; charset=utf-8",
   pdf: "application/pdf",
+  parquet: "application/vnd.apache.parquet",
+  zip: "application/zip",
 };
 export const contentType = (name: string): string => TYPES[name.split(".").pop() ?? ""] ?? "application/octet-stream";
+
+/** The download name: always starts with "by-the-book-", never twice. */
+export const downloadName = (name: string): string => (name.startsWith("by-the-book-") ? name : `by-the-book-${name}`);
+
+/** The all-state research tables (handbooks, findings, laws) and the zip, as listed in the manifest. */
+export function combinedFiles(m: Manifest): ManifestFile[] {
+  return m.files.filter((f) => f.state === "ALL");
+}

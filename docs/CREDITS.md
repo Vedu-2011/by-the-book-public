@@ -65,6 +65,8 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 | [Playwright for Python](https://playwright.dev/python/) | 1.65.2 | Screenshots and keyboard smoke test (run locally, not in the repo) | Apache-2.0 |
 | [Playwright Test](https://playwright.dev) | 1.65.1 | Browser checks: search speed with 10,000 made-up schools, keyboard path, screenshots | Apache-2.0 |
 | [axe-core](https://github.com/dequelabs/axe-core) + [@axe-core/playwright](https://github.com/dequelabs/axe-core-npm) (Deque) | 4.14.1 | Accessibility check on the main pages | MPL-2.0 |
+| [DuckDB CLI](https://duckdb.org) (not an npm package; run at build time only) | v2.0.1 | Writes the Parquet copies of the research tables (`research/dataset/build-tables.ts`), Dec 21 | MIT |
+| Info-ZIP `zip` (macOS built-in) | 3.0 | Packs the research release zip (`by-the-book-data-*.zip`), Dec 21 | Info-ZIP license |
 
 ## Hosting and services
 | What | Used for |
@@ -78,7 +80,7 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 
 | What | Used for |
 |---|---|
-| [California Department of Education public school directory](https://www.cde.ca.gov/ds/si/ds/pubschls.asp) | Source for the real school names, CDS codes, grades and websites in `public-data/live/`; downloaded Nov 25, 2026. The pipeline drops the phone, fax and administrator-name columns. |
+| [California Department of Education public school directory](https://www.cde.ca.gov/ds/si/ds/pubschls.asp) | Source for the real school names, CDS codes, grades and websites in `public-data/live/`; downloaded Nov 25, 2026. The pipeline drops the phone, fax and administrator-name columns. Its `NCESDist` and `NCESSchool` columns give the NCES ids in the research tables (`research/dataset/ca-nces.json`, made by `research/dataset/ca-nces.ts`, Dec 21). |
 | [California Department of Education suspension data](https://www.cde.ca.gov/ds/ad/filessd.asp) | Source for the defiance-only suspension counts beside handbook findings in `public-data/live/practice/defiance.json` `public-data/live/suspension/ca.json` and `public-data/live/suspension/ca-disability.json` (the "students with disabilities" rows of the same file; school pages, /method); raw files and hashes are documented in `docs/PRACTICE.md`. |
 | [Illinois State Board of Education Report Card data](https://www.isbe.net/Pages/Illinois-State-Report-Card-Data.aspx), [Minnesota Department of Education DIRS reports](https://www.lrl.mn.gov/docs/2026/mandated/261038.pdf), [Oklahoma State Department of Education](https://oklaschools.com) | Read for the "written vs. real" check beyond California (Dec 17, 2026). Research only: no data from them is published or shown on the site. Findings and why: `docs/WRITTEN-VS-REAL-STATES.md`. |
 | Public school handbooks | The public handbook links and the short, cited passages in `public-data/live/results/`. Each result links to the school's source file. The app does not publish a whole handbook. |
@@ -91,6 +93,8 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 | [U.S. Census Bureau TIGER/Line 2026 State Legislative District files](https://www.census.gov/geographies/mapping-files/2026/geo/tiger-line-file.html) ([Illinois House](https://www2.census.gov/geo/tiger/TIGER2026/SLDL/tl_2026_17_sldl.zip); [Illinois Senate](https://www2.census.gov/geo/tiger/TIGER2026/SLDU/tl_2026_17_sldu.zip)) | Illinois House and Senate district boundary polygons for the school-location assignment; 2026 vintage, retrieved Dec 1, 2026. |
 | [U.S. Census Geocoder API](https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html) | Official coordinate geography lookup used to independently check ten Illinois school points against the TIGER/Line district assignments; retrieved Dec 1, 2026. |
 | Made-up sample data | `public-data/sample/` supplies fictional examples for development; it is separate from the real published school records in `public-data/live/`. |
+
+Research dataset licence (Dec 21, 2026): the tables in `public-data/research/` (served at /data) are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); the code stays MIT; quoted handbook text stays the schools'.
 
 ## AI tools
 | What | Used for |

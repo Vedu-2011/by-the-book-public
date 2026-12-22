@@ -369,6 +369,12 @@ export default function MethodPage() {
           </Link>
         </p>
 
+        <p className="-mt-4 text-[1.1rem]">
+          <Link href={href("/data")} className="font-semibold text-ink underline" data-testid="method-data">
+            {t("method.dataLink")}
+          </Link>
+        </p>
+
         <Section id="cost" title={t("method.costTitle")}>
           <p className="max-w-[62ch]">{t("method.costBody", { budget: `$${AI_BUDGET_USD}` })}</p>
           <p className="mt-1 max-w-[62ch]" data-testid="cost-ca">

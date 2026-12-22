@@ -71,3 +71,7 @@ top projects for the overall top 3.
 
 Link sweep (Dec 20, 12:30 PM PT, logged out): every link in both write-ups returned 200, except the Devpost rules pages and
 the AAP pediatrics article. Those return 403 to scripts (bot blocks), not dead links. Open them once by hand.
+
+## ForgeHacks video rule (added Dec 21)
+
+- The ForgeHacks video's **first 20 seconds must show the Dec 20–27 work, extension first** (open a handbook, click the icon, see the result and the drafted note). Judges score "how much was actually shipped during the hackathon" and the rules say the project must be mainly built during the event. Match the write-up's first line.

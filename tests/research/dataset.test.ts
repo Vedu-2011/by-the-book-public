@@ -57,10 +57,10 @@ describe("research dataset", () => {
   it("lists every file with its true size, row count and SHA-256", () => {
     expect(manifest.version).toMatch(/^\d+\.\d+\.\d+$/);
     for (const f of manifest.files) {
-      const text = read(f.file);
-      expect(createHash("sha256").update(text).digest("hex"), f.file).toBe(f.sha256);
-      expect(Buffer.byteLength(text), f.file).toBe(f.bytes);
-      if (f.file.endsWith(".csv")) expect(parseCsv(text).length - 1, f.file).toBe(f.rows);
+      const bytes = readFileSync(path.join(dir, f.file));
+      expect(createHash("sha256").update(bytes).digest("hex"), f.file).toBe(f.sha256);
+      expect(bytes.length, f.file).toBe(f.bytes);
+      if (f.file.endsWith(".csv")) expect(parseCsv(bytes.toString("utf8")).length - 1, f.file).toBe(f.rows);
     }
     for (const f of manifest.extras) {
       const bytes = readFileSync(path.join(dir, f.file));

@@ -5,6 +5,8 @@ import { lawCounts } from "@/lib/ui/laws";
 import { dataDateLine } from "@/lib/ui/data-dates";
 import { isStateLive, loadIlResults } from "@/lib/ui/state-data";
 import { formatNumber, t, tCount } from "@/lib/ui/i18n";
+import { ResearchDataset } from "@/components/research-dataset";
+import { loadManifest } from "@/lib/ui/research";
 
 export function generateMetadata(): Metadata {
   return { title: t("data.title"), description: t("meta.data") };
@@ -78,6 +80,8 @@ export default function DataPage() {
         {dataDates && <p className="mt-3 text-ink-soft">{dataDates}</p>}
       </header>
 
+      <ResearchDataset manifest={loadManifest()} />
+
       <section aria-labelledby="counts" className="max-w-3xl">
         <h2 id="counts" className="display text-[1.75rem] leading-tight">
           {t("data.countsTitle")}
@@ -95,13 +99,20 @@ export default function DataPage() {
         <p className="mt-2 max-w-[62ch]">{t("data.termsBody")}</p>
       </section>
 
-      <ul className="grid gap-x-10 gap-y-12 sm:grid-cols-2">
+      <section aria-labelledby="site-files" className="flex flex-col gap-2">
+        <h2 id="site-files" className="display text-[1.75rem] leading-tight sm:text-[2rem]">
+          {t("data.siteFilesTitle")}
+        </h2>
+        <p className="max-w-[62ch] text-ink-soft">{t("data.siteFilesIntro")}</p>
+      </section>
+
+      <ul className="-mt-6 grid gap-x-10 gap-y-12 sm:grid-cols-2">
         {[...downloads, ...ilDownloads, ...otherSummaries].map((d, i) => (
           <li
             key={d.href}
             className="rule-top flex flex-col gap-2"
           >
-            <h2 className="display text-[1.6rem] leading-tight">{d.title}</h2>
+            <h3 className="display text-[1.6rem] leading-tight">{d.title}</h3>
             <p className="text-ink-soft">{d.body}</p>
             <p className="mt-auto pt-3">
               <a

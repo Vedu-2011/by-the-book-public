@@ -16,6 +16,11 @@ other fit. Pick one. Numbers: the four live state indexes in public-data/live/ (
 
 **Track:** AI for Social Good
 
+**Built during ForgeHacks (Dec 20–27):** a Chrome extension that checks any open school handbook against the laws I track and drafts a note you can send (live Dec 20, commit `be317e501`, [code](https://github.com/Vedu-2011/by-the-book-public/tree/main/extension)).
+<!-- FILL Dec 27: add ONLY items that are live, each with commit + live link (author date Dec 20, 9:00 AM PT or later). Still building, do NOT list yet: the recess-law list for every state + DC (written Dec 21, docs/LAWS-RECESS-ALL-STATES.md, not on the live site), new states, the /data page for researchers. -->
+
+By the Book existed before ForgeHacks. I started it on Nov 25, 2026. Most of what you see on this page was built before Dec 20; the list under "What I added during ForgeHacks" is the part built during the event.
+
 **Short description:** By the Book reads public school handbooks and finds rules that appear to conflict with state law. Every finding shows the exact sentence, the page, the school's own file and the law, so a family can check it in a minute.
 
 **Live site:** [getbythebook.vercel.app](https://getbythebook.vercel.app/) · **Public code:** [github.com/Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public) · **Video (under 3 minutes):** _add the YouTube link here_
@@ -147,7 +152,7 @@ Prof. London's team is evaluating California's Recess for All law. She wrote:
 > “You uncovered a source of data that Hannah Thompson and I had not thought of... We are thinking seriously about this and will be back in touch.”
 > — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz
 
-Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. That meeting is on Monday, December 21, 2026.
+Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. I met with both teams on December 21. They asked me to expand the recess check to every state with a law against taking away recess, and to publish a separate page of clean data their teams can analyze. The longer-term goal we talked about is peer-reviewed papers built on this data.
 
 **An Illinois advocate checked the Illinois findings.**
 
@@ -156,7 +161,7 @@ Dr. Thompson's research helped shape California's recess law, the law By the Boo
 
 **What I changed:** she suggested sorting Illinois results by state legislative district, so advocates can bring them to their own lawmakers. The site now does that. She also suggested a next law to check: Illinois' student data privacy law, which requires districts to post their ed-tech contracts.
 
-**Two more researchers, named here only once they say yes.** A recess researcher who co-wrote a pediatrics policy statement on recess said that at a glance the findings seemed accurate and that it could help school leaders and recess advocates; she asked to share it with an international recess advocacy network's members and newsletter, and I said yes. She also pointed out that one handbook's “as long as the student's physical needs are met” wording needs extra care. A kinesiology professor who studies children's play at school wrote that it should be used for research and to push for change at schools and districts, and offered to introduce me to a playground and recess organization.
+**Two more researchers.** Dr. Catherine Ramstetter, a school health consultant at Successful Healthy Children, a founding member of the Global Recess Alliance and a co-author of the American Academy of Pediatrics policy statement on recess and author of Why Recess Matters, wrote: “At a glance, it seems accurate. I especially appreciate the information about how it works and how it checks accuracy.” She added: “It could be a helpful tool for other school leaders and recess advocates.” She gave me written permission to name her. She asked to share it with the Alliance's members and newsletter, and I said yes. She also pointed out that one handbook's “as long as the student's physical needs are met” wording needs extra care, and asked to keep seeing updates as it grows. A kinesiology professor who studies children's play at school (not named, no written permission) wrote that it should be used for research and to push for change at schools and districts, and offered to introduce me to a playground and recess organization.
 
 It never says a school “broke the law.” It says the text “appears to conflict,” shows its evidence, and says when it can't tell. This is not legal advice, and a handbook sentence is not proof of what any school actually does.
 
@@ -171,7 +176,8 @@ The site works in Spanish at `/es`. A Nov 28 crawl of 1,248 pages (624 on the li
 **Five things, in order.**
 
 - **Prof. Black's list.** His research assistant is reviewing the California discipline code to pick the rules most worth checking next. I'll run them across every handbook and send him the results.
-- **Meeting the UC teams.** On Monday, December 21, 2026, I meet Dr. Thompson's and Prof. London's teams to show them how it works.
+- **Every state with a recess law.** Dr. Thompson's and Prof. London's teams asked me to expand the recess check to every state with a law against taking away recess.
+- **A data page for researchers.** A separate page of clean data their teams can analyze (link to /data once it is live).
 - **Did schools fix it?** Re-read every handbook each school year and compare the old and new copies, so “0 marked fixed” becomes a real measure.
 - **More states and laws, carefully.** Draft rule cards for Connecticut, New Jersey, Tennessee and West Virginia recess and California fee, Social Security number and immigration-question rules are written but off. Each one goes live only after it passes the same accuracy test.
 - **Illinois student data privacy.** Ms. Creswell suggested checking Illinois' student data privacy law (SOPPA), which requires districts to post their ed-tech contracts.
