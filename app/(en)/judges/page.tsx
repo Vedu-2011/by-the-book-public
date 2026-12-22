@@ -13,7 +13,10 @@ import { labelledBenchRows } from "@/components/accuracy-test";
 import type { BenchFile } from "@/lib/ui/bench";
 import { caRepealTotal } from "@/lib/ui/deadlaw";
 import { pickExamples } from "@/lib/ui/check-view";
-import { loadAllResults, loadBench, loadDeadlaw, loadIndex, loadSavedTimeline, loadSchool } from "@/lib/ui/data";
+import { loadAllResults, loadBaseline, loadBench, loadCalls, loadDeadlaw, loadDefianceBenchAnyGate, loadIndex, loadSavedTimeline, loadSchool } from "@/lib/ui/data";
+import { AiSteps } from "@/components/ai-steps";
+import { ExtensionGet } from "@/components/extension-get";
+import { BaselineCiTable, CoverageTable, RightWithRange, type PrecisionRow } from "@/components/rigor-tables";
 import { ExpertShowcase } from "@/components/expert-showcase";
 import { formatDate, formatNumber as n, href, t, tCount } from "@/lib/ui/i18n";
 import { isIlLive, loadIlBench, loadIlIndex, stateSummaries, totalHeadline } from "@/lib/ui/state-data";
@@ -120,6 +123,16 @@ export default function JudgesPage() {
       state: t("states.IL"),
     })),
   ];
+  // Precision per live law for the coverage table: every answer key's hidden-set row (defiance included, gate or not).
+  const frozenRows = (bench: BenchFile | null, ruleId: string): PrecisionRow[] =>
+    bench ? labelledBenchRows(bench).filter((r) => r.group === "frozen" && r.clearPredicted > 0).map((r) => ({ ruleId, right: r.clearRight, of: r.clearPredicted })) : [];
+  const precision: PrecisionRow[] = [
+    ...frozenRows(loadBench(), "recess-punishment"),
+    ...frozenRows(loadDefianceBenchAnyGate(), "defiance-suspension"),
+    ...(isIlLive() ? frozenRows(loadIlBench(), "il-recess") : []),
+  ];
+  const calls = loadCalls();
+  const baseline = loadBaseline();
   // The headline is the lowest of the checks (never a sum: two keys score the same calls); every check is listed under it.
   const lowest = [...benchRows].sort((a, b) => (a.precision ?? 0) - (b.precision ?? 0))[0];
 
@@ -163,14 +176,18 @@ export default function JudgesPage() {
                   {benchRows.map((r) => (
                     <li key={`${r.state}-${r.keyId}`}>
                       {t("judges.rightRow", { state: r.state, key: r.label })}{" "}
-                      <span className="whitespace-nowrap font-semibold text-ink">
-                        {t("judges.rightFigure", { right: n(r.clearRight), of: n(r.clearPredicted) })}
+                      <span className="text-ink">
+                        <RightWithRange right={r.clearRight} of={r.clearPredicted} />
                       </span>
                     </li>
                   ))}
                 </ul>
               }
-              files={[{ label: "bench.json", href: "/data/bench.json" }]}
+              files={[
+                { label: "bench.json", href: "/data/bench.json" },
+                { label: "calls.json", href: "/data/calls.json" },
+                { label: "baseline.json", href: "/data/baseline.json" },
+              ]}
             />
           )}
           {saved && (
@@ -186,7 +203,7 @@ export default function JudgesPage() {
         <ThreeCounts counts={loadThreeCounts()} className="mt-3" />
       </section>
 
-      <ExpertShowcase />
+      <AiSteps />
 
       <section aria-labelledby="demos">
         <h2 id="demos" className="display text-[1.75rem] leading-tight sm:text-[2rem]">
@@ -241,6 +258,14 @@ export default function JudgesPage() {
           </p>
         )}
       </section>
+
+      <ExtensionGet />
+
+      {calls && <CoverageTable calls={calls} precision={precision} />}
+
+      {baseline && <BaselineCiTable file={baseline} />}
+
+      <ExpertShowcase />
 
       <nav aria-labelledby="more">
         <h2 id="more" className="text-[1.2rem] font-bold">

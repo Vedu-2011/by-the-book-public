@@ -1707,5 +1707,67 @@
     "oneRow": "One row:",
     "back": "Back to the data downloads",
     "download": "Download CODEBOOK.md"
+  },
+  "aiSteps": {
+    "title": "How the AI works",
+    "step1Title": "Search picks the passages",
+    "step1Body": "Code searches each handbook for the words a law is about (recess, suspension, defiance) and keeps only those passages. Most of a handbook never goes to the AI.",
+    "step2Title": "{model} fills in a fixed form",
+    "step2Body": "For each passage, the AI ({id}) answers set questions: does it appear to conflict, can't tell, or not; the exact sentence; is it a punishment; which grades it names.",
+    "step3Title": "Code checks every answer",
+    "step3Body": "TypeScript checks that the sentence is word for word on that page, that the grades and school year fit the law, that nearby words don't change the meaning, and that there are no email addresses or phone numbers. The AI is also told to leave out names.",
+    "step4Title": "Only then is it published",
+    "step4Body": "Every check passes: a clear finding. One check fails: “worth a look”, or dropped. If the AI says it can't tell, it is never a clear finding.",
+    "mayNotTitle": "What the AI may not decide:",
+    "mayNotBody": "whether anything is published, which label it gets, which law it is compared with, or any number on this site. The note to the school is fixed text, not written by AI."
+  },
+  "rigor": {
+    "range": "95% range: {low} to {high}",
+    "law": {
+      "recess-punishment": "{state} recess (Ed. Code § 49056)",
+      "defiance-suspension": "{state} suspension for defiance (§§ 48900(k), 48901.1)",
+      "il-recess": "{state} recess (105 ILCS 5/27-715)",
+      "mn-recess": "{state} recess detention (Minn. Stat. § 121A.611)",
+      "ok-recess": "{state} recess (70 O.S. § 11-103.9(D))"
+    },
+    "key": {
+      "planner": "Claude key (not fully blind)",
+      "codex": "Codex key (blind)",
+      "claude": "Claude key (blind)"
+    },
+    "colLaw": "Law",
+    "colRead": "Passages decided",
+    "colClear": "Clear",
+    "colPossible": "Worth a look (AI saw a conflict)",
+    "colCantTell": "AI said can't tell",
+    "colNone": "No finding",
+    "colPrecision": "Clear calls right on the hidden test",
+    "colKey": "Answer key",
+    "colBtb": "By the Book",
+    "colPlain": "Plain AI given the law text",
+    "colVerdict": "Do the ranges overlap?",
+    "coverageTitle": "What the AI called on every passage it read",
+    "coverageIntro": "A score alone hides how often the AI says it can't tell. This counts every passage in the engine's current decision file for each live law. Only “Clear” becomes a finding. Older saved AI answers that are not in the current decision file are not counted.",
+    "coverageNote": "“Worth a look” means the AI saw a conflict but a code check failed. A passage where the AI said it can't tell is shown as “worth a look” only if every check passes, never as a finding. “AI said can't tell” also counts answers that came back in the wrong shape. “No finding” counts passages the AI called no conflict, conflicts a code check dropped (for example, a quote not found on the page), and the few passages with no saved answer. The last column is the hidden answer-key test, one line per key (AI answer keys, not lawyers). Minnesota and Oklahoma have no hidden test yet. The defiance test has only 8 clear calls, below its own minimum of 10, so treat that law with more care.",
+    "baselineTitle": "Plain AI vs. By the Book, with 95% ranges",
+    "baselineIntro": "Same hidden passages, same answer keys, same model. Plain AI was given the exact law text. Each cell: clear calls that were right, and the range the true rate is likely in.",
+    "overlap": "Yes",
+    "apart": "No",
+    "allOverlap": "On every law the ranges overlap. These tests are too small to say By the Book is more accurate than plain AI given the law. What it does add: every quote is checked against its page, and it costs far less to read every handbook.",
+    "someApart": "Where the ranges overlap, these tests are too small to say which one is more accurate.",
+    "wholeLine": "Real use: {n} real, whole handbooks, end to end. By the Book's quotes were on the page it named {btbQuotes} of {btbGiven} times; plain AI with the law text, {plainQuotes} of {plainGiven}, and it flagged {plainFlags} of {ofClean} handbooks By the Book left clear. Plain AI was asked about all of the recess law, including minutes; By the Book checks only recess taken away as punishment, and most of those extra flags are about minutes. That is a difference in scope, not a count of mistakes. It is a small test, and By the Book's 10 known handbooks came from its own findings.",
+    "noHidden": "No hidden test yet",
+    "shownAsLook": "{n} of these shown as worth a look"
+  },
+  "extension": {
+    "title": "Get the Chrome extension",
+    "body": "Open any school handbook in Chrome, click the By the Book button, and it checks that handbook and drafts a note you can send. It sends only the page's link, and only when you press the button.",
+    "download": "Download the extension (zip)",
+    "step1": "Unzip the file you downloaded.",
+    "step2": "In Chrome, open chrome://extensions and turn on Developer mode (top right).",
+    "step3": "Click Load unpacked and pick the unzipped folder (the one with manifest.json in it).",
+    "step4": "Pin By the Book from the puzzle-piece menu, open a handbook, click the By the Book icon, then press “Check this handbook”. Only then is the tab's link sent.",
+    "limits": "California laws only, English only, not on the Chrome Web Store yet.",
+    "docLink": "Full install guide and privacy notes"
   }
 }

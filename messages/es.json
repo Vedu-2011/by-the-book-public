@@ -1707,5 +1707,67 @@
     "oneRow": "Cada fila:",
     "back": "Volver a las descargas",
     "download": "Descargar CODEBOOK.md"
+  },
+  "aiSteps": {
+    "title": "Cómo funciona la IA",
+    "step1Title": "La búsqueda elige los pasajes",
+    "step1Body": "El código busca en cada manual las palabras de las que trata una ley (recreo, suspensión, desafío) y solo guarda esos pasajes. La mayor parte de un manual nunca llega a la IA.",
+    "step2Title": "{model} llena un formulario fijo",
+    "step2Body": "Para cada pasaje, la IA ({id}) responde preguntas fijas: si parece estar en conflicto, si no se puede saber o si no; la oración exacta; si es un castigo; qué grados nombra.",
+    "step3Title": "El código revisa cada respuesta",
+    "step3Body": "TypeScript revisa que la oración esté palabra por palabra en esa página, que los grados y el año escolar correspondan a la ley, que las palabras cercanas no cambien el sentido y que no haya correos ni teléfonos. Además, se le pide a la IA que no incluya nombres.",
+    "step4Title": "Solo entonces se publica",
+    "step4Body": "Si pasa todas las revisiones: un hallazgo claro. Si falla una: “vale la pena revisarlo”, o se descarta. Si la IA dice que no se puede saber, nunca es un hallazgo claro.",
+    "mayNotTitle": "Lo que la IA no puede decidir:",
+    "mayNotBody": "si algo se publica, qué etiqueta recibe, con qué ley se compara ni ningún número de este sitio. La nota a la escuela es un texto fijo, no escrito por IA."
+  },
+  "rigor": {
+    "range": "rango del 95%: {low} a {high}",
+    "law": {
+      "recess-punishment": "{state}, recreo (Cód. de Educación § 49056)",
+      "defiance-suspension": "{state}, suspensión por desafío (§§ 48900(k), 48901.1)",
+      "il-recess": "{state}, recreo (105 ILCS 5/27-715)",
+      "mn-recess": "{state}, detención en el recreo (Minn. Stat. § 121A.611)",
+      "ok-recess": "{state}, recreo (70 O.S. § 11-103.9(D))"
+    },
+    "key": {
+      "planner": "Clave de Claude (no del todo a ciegas)",
+      "codex": "Clave de Codex (a ciegas)",
+      "claude": "Clave de Claude (a ciegas)"
+    },
+    "colLaw": "Ley",
+    "colRead": "Pasajes decididos",
+    "colClear": "Claro",
+    "colPossible": "Vale la pena revisarlo (la IA vio un conflicto)",
+    "colCantTell": "La IA dijo que no se puede saber",
+    "colNone": "Sin hallazgo",
+    "colPrecision": "Coincidencias claras correctas en la prueba oculta",
+    "colKey": "Clave de respuestas",
+    "colBtb": "By the Book",
+    "colPlain": "IA sola con el texto de la ley",
+    "colVerdict": "¿Se superponen los rangos?",
+    "coverageTitle": "Lo que dijo la IA de cada pasaje que leyó",
+    "coverageIntro": "Un puntaje solo oculta cuántas veces la IA dice que no se puede saber. Aquí se cuenta cada pasaje del archivo actual de decisiones del sistema para cada ley activa. Solo “Claro” se convierte en hallazgo. No se cuentan respuestas antiguas de la IA que no están en el archivo actual de decisiones.",
+    "coverageNote": "“Vale la pena revisarlo” significa que la IA vio un conflicto pero falló una revisión del código. Un pasaje en el que la IA dijo que no se puede saber se muestra como “vale la pena revisarlo” solo si pasa todas las revisiones, nunca como hallazgo. “La IA dijo que no se puede saber” también cuenta respuestas que llegaron con un formato incorrecto. “Sin hallazgo” cuenta pasajes que la IA consideró sin conflicto, conflictos que descartó una revisión del código (por ejemplo, una cita que no está en la página) y los pocos pasajes sin respuesta guardada. La última columna es la prueba oculta con claves de respuestas, una línea por clave (claves hechas por IA, no por abogados). Minnesota y Oklahoma todavía no tienen prueba oculta. La prueba de desafío tiene solo 8 coincidencias claras, por debajo de su mínimo de 10, así que esa ley merece más cuidado.",
+    "baselineTitle": "IA sola vs. By the Book, con rangos del 95%",
+    "baselineIntro": "Los mismos pasajes ocultos, las mismas claves, el mismo modelo. A la IA sola se le dio el texto exacto de la ley. Cada celda: coincidencias claras correctas y el rango donde probablemente está la tasa real.",
+    "overlap": "Sí",
+    "apart": "No",
+    "allOverlap": "En cada ley los rangos se superponen. Estas pruebas son demasiado pequeñas para decir que By the Book es más preciso que la IA sola con la ley. Lo que sí agrega: cada cita se revisa contra su página, y leer todos los manuales cuesta mucho menos.",
+    "someApart": "Donde los rangos se superponen, estas pruebas son demasiado pequeñas para decir cuál es más preciso.",
+    "wholeLine": "Uso real: {n} manuales reales y completos, de principio a fin. Las citas de By the Book estaban en la página que nombró {btbQuotes} de {btbGiven} veces; la IA sola con la ley, {plainQuotes} de {plainGiven}, y marcó {plainFlags} de {ofClean} manuales que By the Book dejó sin hallazgos. A la IA sola se le preguntó por toda la ley del recreo, incluidos los minutos; By the Book solo revisa el recreo quitado como castigo, y la mayoría de esas marcas extra son sobre minutos. Es una diferencia de alcance, no un conteo de errores. Es una prueba pequeña, y los 10 manuales conocidos de By the Book salieron de sus propios hallazgos.",
+    "noHidden": "Todavía sin prueba oculta",
+    "shownAsLook": "{n} de estos se muestran como “vale la pena revisarlo”"
+  },
+  "extension": {
+    "title": "Consigue la extensión de Chrome",
+    "body": "Abre cualquier manual escolar en Chrome, haz clic en el botón de By the Book y revisa ese manual y prepara una nota que puedes enviar. Solo envía el enlace de la página, y solo cuando presionas el botón.",
+    "download": "Descargar la extensión (zip)",
+    "step1": "Descomprime el archivo que descargaste.",
+    "step2": "En Chrome, abre chrome://extensions y activa el Modo de desarrollador (arriba a la derecha).",
+    "step3": "Haz clic en Cargar descomprimida y elige la carpeta descomprimida (la que tiene manifest.json).",
+    "step4": "Fija By the Book desde el menú de la pieza de rompecabezas, abre un manual, haz clic en el ícono de By the Book y presiona “Check this handbook”. Solo entonces se envía el enlace de la pestaña.",
+    "limits": "Solo leyes de California, solo en inglés, todavía no está en Chrome Web Store.",
+    "docLink": "Guía completa de instalación y privacidad (en inglés)"
   }
 }

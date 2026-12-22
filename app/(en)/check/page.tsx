@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { CheckForm, CheckFormFromSearch } from "@/components/check-form";
 import { HandbookPreview } from "@/components/handbook-preview";
+import { ExtensionGet } from "@/components/extension-get";
 import { pickProof } from "@/app/_lib/proof";
 import { loadAllResults, loadRule, loadRules, loadSchool } from "@/lib/ui/data";
 import { checkedLaws, pickExamples } from "@/lib/ui/check-view";
@@ -52,6 +53,7 @@ export default function CheckPage() {
       <Suspense fallback={<CheckForm examples={examples} laws={laws} />}>
         <CheckFormFromSearch examples={examples} laws={laws} />
       </Suspense>
+      <ExtensionGet />
     </article>
   );
 }

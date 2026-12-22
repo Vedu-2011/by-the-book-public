@@ -2,6 +2,7 @@
 // Uses public-data/live/ once public-data/live/index.json exists (written by the engine lane),
 // otherwise the made-up files in public-data/sample/.
 // Rule cards come from engine/cards/<id>.json when the engine lane has published one, else the sample card.
+import { CallsFileSchema, type CallsFile } from "@/lib/ui/calls";
 import "server-only";
 import { ArchiveIndexSchema, TimelineSchema, type ArchiveIndex, type Timeline } from "@/engine/archive/timeline";
 import { savedHistory, type SavedHistory } from "@/lib/ui/archive";
@@ -181,6 +182,12 @@ export function loadDefianceBench(): BenchFile | null {
   return gate?.gate.passed ? readOptional(file, BenchFileSchema) : null;
 }
 
+/** The defiance test report even before it passes its gate (for honest "8 of 8, below the minimum" lines only). */
+export function loadDefianceBenchAnyGate(): BenchFile | null {
+  if (dataSource() !== "live") return null;
+  return readOptional(path.join(publicRoot(), "live", "bench-defiance-suspension.json"), BenchFileSchema);
+}
+
 /** The accuracy test report (public-data/live/bench.json), or null when it isn't there yet. */
 export function loadBench(): BenchFile | null {
   if (dataSource() !== "live") return null;
@@ -196,6 +203,8 @@ const RAW_LIVE_FILES = {
   "mn-index": "states/mn/index.json",
   "ok-index": "states/ok/index.json",
   deadlaw: "deadlaw.json",
+  calls: "calls.json",
+  baseline: "baseline.json",
   trap: "trap.json",
   consistency: "consistency.json",
 } as const;
@@ -203,6 +212,12 @@ const RAW_LIVE_FILES = {
 /** One of the published live files above, as parsed JSON, or null when it isn't there. */
 export function loadRawLiveFile(name: keyof typeof RAW_LIVE_FILES): unknown {
   return readOptional(path.join(publicRoot(), "live", RAW_LIVE_FILES[name]), z.unknown());
+}
+
+/** What the engine called on every passage it read, per live law (public-data/live/calls.json), or null. */
+export function loadCalls(): CallsFile | null {
+  if (dataSource() !== "live") return null;
+  return readOptional(path.join(publicRoot(), "live", "calls.json"), CallsFileSchema);
 }
 
 /** "Compared with the simple ways" (public-data/live/baseline.json), or null until the lead publishes it. */

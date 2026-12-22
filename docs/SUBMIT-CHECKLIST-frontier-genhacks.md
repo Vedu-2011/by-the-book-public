@@ -12,7 +12,7 @@ signed-in browser.
 |---|---|---|
 | Deadline | Thu Dec 24, 2026, 8:45 PM PT (11:45 PM EST, Devpost header). **CHECK:** the rules page body still says Dec 11 AoE. | Sat Dec 26, 2026, 2:00 PM PT (5:00 PM Eastern) |
 | Feature freeze (row 3.16) | **7:45 PM PT Dec 24** | **1:00 PM PT Dec 26** |
-| Our submit target | Dec 24 evening, after Vedhanth says so | Dec 24 evening, after Vedhanth says so |
+| Our submit target | Dec 24 evening, after Vedhanth says so | **After the freeze: Sat Dec 26, 1:00 PM PT** (changed Dec 22; keep improving until then) |
 | Track | **SHIP — Buildathon** (one track only; the same project may not go in two tracks) | **AI, Agentic Systems, Cybersecurity and Dev Tools**, plus **Open** in the "Sponsor / Special Prizes" multi-select |
 | Video | Length cap not in our notes. **CHECK** on the page. Plan for ≤ 3:00 (same video as GenHacks). | ≤ 3:00, YouTube or Vimeo, embedding ON |
 | Code | Public repo link (github.com/Vedu-2011/by-the-book-public) | Public repo link (same) |
@@ -55,6 +55,14 @@ Past LovHack lesson (S3 study): first place led its tagline with a hard number f
 **Judging criteria (25% each):** Impact · Technical execution (does it work, and how much was built during the hackathon) ·
 Creativity · Presentation (video + project page, easy to understand). Judges rank inside the track first, then compare the
 top projects for the overall top 3.
+
+## GenHacks submit rules (added Dec 22, job btbx1 072)
+
+- [ ] **GenHacks: pick the track in Additional info → Sponsor / Special Prizes dropdown** (Dec 21 organizer email, as
+  summarized in the job file; this lane could not open Gmail). Pick **AI, Agentic Systems, Cybersecurity, and Dev Tools**.
+- [ ] **Submit only after freeze, Sat Dec 26 1 PM PT; keep improving until then.** (Vedhanth, Dec 22 1:09 AM PT.) Deadline
+  is 2:00 PM PT, so the submit hour is 1:00–2:00 PM PT: write-up, links, gallery, video, form only.
+- Ranked fixes before the freeze: `docs/GENHACKS-JUDGE-REVIEW.md`.
 
 ## What each entry still needs (from the gate score, `_coord/winner-study/gates/GenHacks.md`)
 

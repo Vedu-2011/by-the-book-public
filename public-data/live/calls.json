@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-22T18:50:21.686Z",
+  "basis": "Every passage the engine's AI reader read for each live law (its saved label in bench-predictions.jsonl joined to the reader's saved answer in recordings/). One row per passage; a passage read for several schools counts once.",
+  "laws": [
+    {
+      "ruleId": "recess-punishment",
+      "state": "CA",
+      "read": 803,
+      "clear": 152,
+      "possible": 32,
+      "cantTell": 89,
+      "cantTellShown": 23,
+      "none": 530,
+      "noSavedAnswer": 16
+    },
+    {
+      "ruleId": "defiance-suspension",
+      "state": "CA",
+      "read": 833,
+      "clear": 49,
+      "possible": 39,
+      "cantTell": 97,
+      "cantTellShown": 29,
+      "none": 648,
+      "noSavedAnswer": 3
+    },
+    {
+      "ruleId": "il-recess",
+      "state": "IL",
+      "read": 297,
+      "clear": 88,
+      "possible": 7,
+      "cantTell": 15,
+      "cantTellShown": 4,
+      "none": 187,
+      "noSavedAnswer": 0
+    },
+    {
+      "ruleId": "mn-recess",
+      "state": "MN",
+      "read": 417,
+      "clear": 25,
+      "possible": 4,
+      "cantTell": 38,
+      "cantTellShown": 14,
+      "none": 350,
+      "noSavedAnswer": 1
+    },
+    {
+      "ruleId": "ok-recess",
+      "state": "OK",
+      "read": 57,
+      "clear": 10,
+      "possible": 0,
+      "cantTell": 3,
+      "cantTellShown": 1,
+      "none": 44,
+      "noSavedAnswer": 2
+    }
+  ]
+}
