@@ -13,6 +13,8 @@
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
+**Tested against plain AI (20 handbooks, `docs/BASELINE.md`):** every By the Book quote was on the page it cited (12 of 12). Plain AI given the same law text got 34 of 36 on the page, and flagged 6 of 10 handbooks judged clean.
+
 Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
 
 California Education Code § 49056 says: “A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers.”
@@ -119,7 +121,7 @@ Dr. Thompson's research helped shape California's recess law, the law By the Boo
 
 The judge page leads to the story walkthrough and the live handbook checker. Open the example to see the exact passage, cited page, original file, read date, and law. [Judge page](https://getbythebook.vercel.app/judges)
 
-The demo video (under 3 minutes) opens on one real handbook sentence and the law beside it, then walks through a school page, the live handbook check, the method and the accuracy test. Every clip was recorded from the live site. Video: _add the YouTube link here_.
+The demo video (under 3 minutes) opens on one real handbook sentence and the law beside it, then walks through a school page, the live handbook check, the method, the accuracy test and the Chrome extension. Every clip was recorded from the live site. Video: _add the YouTube link here_.
 
 The gallery contains seven 1600×900 production screenshots taken on Dec 5 after the redesign and before the polish release. It shows the earlier home page, a finding beside its handbook page, saved check details, a sentence family, the self-check page, the idle handbook-check form, and California county coverage. [Production gallery](https://github.com/Vedu-2011/by-the-book-public/blob/5acd18b3/docs/gallery/devpost/README.md)
 
@@ -141,8 +143,12 @@ The challenge began Dec 4. The work below is dated Dec 5 in Git history and the 
 Both pages below were merged on Dec 17 and are live on the site (checked Dec 19). They came after the public code snapshot.
 
 - **Ask a handbook** (`/ask`): pick a school, ask a question, and get an answer only when an exact handbook sentence backs it. A fake quote is rejected. Branch `feat/ask-slim`: first written Dec 5 (`ecf593f1b`, `1cd56d502`, `96f182027`; rebased Dec 17), then slimmed and finished Dec 17 (`7c75b7c15` through `62005c01c`).
-- **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link (`docs/EXTENSION.md`).
 - **Written vs. real**: under a school's clear defiance finding, the school page shows the state's own 2025–26 count of defiance-only suspensions at that school. The state counts were added Dec 6 (`ceed306c7`) and the school-page view Dec 17 (`165b72a86`, `c83b2140d`, `52abad3da`, `e1378945f`). Reached `next` on Dec 17; now live.
+
+### Built Dec 20, 2026
+
+- **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link. Built Dec 20 (`be317e501`, `a7718f788`, `5846338eb`), merged to `main` the same day; it calls the live site. Install steps: `docs/EXTENSION.md`.
+
 - [ ] Refresh the public code copy with `scripts/public-copy.sh` so it matches production, then change the `5acd18b3` links on this page to the new commit.
 
 ## What's next

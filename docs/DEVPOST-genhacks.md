@@ -2,11 +2,15 @@
 
 # By the Book — GenHacks
 
+**Track:** AI, Agentic Systems, Cybersecurity, and Dev Tools
+
 **Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
 
 **Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+
+**Tested against plain AI (20 handbooks, `docs/BASELINE.md`):** every By the Book quote was on the page it cited (12 of 12). Plain AI given the same law text got 34 of 36 on the page, and flagged 6 of 10 handbooks judged clean.
 
 Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
 
@@ -94,7 +98,7 @@ California's first check looks at recess restrictions under Education Code § 49
 
 ### What I built during the hackathon
 
-I started this project on Nov 25, 2026. Since then, I built a TypeScript site, a school and handbook data pipeline, a passage search step, an AI-assisted reader, and code that checks each proposed match. I added data for California, Illinois, Minnesota, and Oklahoma, a county map, school pages, an explanation of the method, a Spanish interface, and a way to check a handbook link. I also added an Internet Archive timeline that shows saved versions of a handbook page. The Git history records these dated changes; `docs/BUILD-LOG.md` lists work by day.
+I started this project on Nov 25, 2026. Since then, I built a TypeScript site, a school and handbook data pipeline, a passage search step, an AI-assisted reader, and code that checks each proposed match. I added data for California, Illinois, Minnesota, and Oklahoma, a county map, school pages, an explanation of the method, a Spanish interface, and a way to check a handbook link. I also added an Internet Archive timeline that shows saved versions of a handbook page. On Dec 20 I added a Chrome extension that checks the handbook open in your tab and drafts the note (`docs/EXTENSION.md`). The Git history records these dated changes; `docs/BUILD-LOG.md` lists work by day.
 
 The reader uses Claude Haiku to fill in structured fields about passages selected by search. It does not decide what is published. TypeScript code checks that the quote appears in the extracted text, that grades and handbook year fit the rule, and that nearby text does not change the meaning. It also checks for personal contact details. AI can rule a passage out; TypeScript applies the documented checks before assigning the published label. If evidence is incomplete, a result may be marked possible or omitted. The app does not store or display student or staff names, emails, or phone numbers.
 
@@ -115,7 +119,7 @@ AI can help with reading lots of text, but its answer can be wrong. I use the mo
 
 Try the [judge page](https://getbythebook.vercel.app/judges), which is meant to show a result and the checking steps in about a minute. You can follow the quote to the handbook and open the law alongside it. The site has English and Spanish navigation. The seven production gallery screenshots show the home page, Capri finding and page image, its saved check details, a real sentence family, the self-check page, the idle check form, and the method coverage table. The check screenshot shows no submitted URL or generated result.
 
-The demo video runs under 3 minutes. It opens on one real handbook sentence from Charles F. Brown Elementary and the California law beside it, then walks through a school page, the live handbook check, the method and the accuracy test. Every clip was recorded from the live site. In the 20-handbook baseline, plain AI given the exact law text recovered all 10 sentences By the Book had already identified in the positive handbooks; this is not an independent recall test. By the Book quotes were on the cited page in 12/12 cases; plain AI with law text got 34/36 on-page, and flagged 6/10 handbooks judged clean. Plain AI without the law found 0/10 in round 1. These are small tests; see `docs/BASELINE.md` for the prompts, dates, costs, and misses.
+The demo video runs under 3 minutes. It opens on one real handbook sentence from Charles F. Brown Elementary and the California law beside it, then walks through a school page, the live handbook check, the method, the accuracy test and the Chrome extension. Every clip was recorded from the live site. In the 20-handbook baseline, plain AI given the exact law text recovered all 10 sentences By the Book had already identified in the positive handbooks; this is not an independent recall test. By the Book quotes were on the cited page in 12/12 cases; plain AI with law text got 34/36 on-page, and flagged 6/10 handbooks judged clean. Plain AI without the law found 0/10 in round 1. These are small tests; see `docs/BASELINE.md` for the prompts, dates, costs, and misses.
 
 By the Book is entered in the **AI, Agentic Systems, Cybersecurity, and Dev Tools** track. The tools and data sources used are listed below.
 
@@ -147,7 +151,7 @@ Sources: the four state indexes in `public-data/live/`. School-directory counts 
 3. Read the page 31 quote and open the handbook link. The quote in the result is the sentence extracted from that public file. The surrounding PDF page remains available from the original source.
 4. Open the law link beside it. The app's language is “appears to conflict with.” It links the rule text and keeps a “This is not legal advice” notice beside the explanation.
 5. Open the method page and its accuracy section and inspect the test split, answer keys, counts of decided passages, and known limits. Then use the map or change the interface to Spanish.
-- **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link (`docs/EXTENSION.md`).
+6. Install the Chrome extension (`docs/EXTENSION.md`), open a handbook and click the By the Book icon. It checks that handbook and drafts a note. It sends only the page's link.
 
 
 ## One real case
