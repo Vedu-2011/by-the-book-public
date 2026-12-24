@@ -5,6 +5,10 @@ import Page, {
 } from "@/app/(en)/il/school/[id]/page";
 import { setLang } from "@/lib/ui/i18n";
 
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
+
 // Same params as the English route; Next types each route's props by its path, hence the one cast.
 const asEnglish = (props: PageProps<"/es/il/school/[id]">) => props as unknown as PageProps<"/il/school/[id]">;
 

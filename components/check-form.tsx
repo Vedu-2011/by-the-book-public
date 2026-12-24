@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { useEffect, useId, useRef, useState, type FormEvent } from "react";
+import { Suspense, useEffect, useId, useRef, useState, type FormEvent } from "react";
 import { CheckProgress } from "@/components/check-progress";
 import { CheckResult } from "@/components/check-result";
 import type { Finding, RuleCard } from "@/lib/schema";
@@ -9,12 +9,13 @@ import type { LogicEvent, LogicSummaryEvent } from "@/engine/check/logic";
 import { isWordFileName, type CheckError, type CheckStreamEvent } from "@/lib/ui/check";
 import {
   nextProgress,
+  viewAfterProgress,
   type CheckedLaw,
   type CheckExample,
-  type ExampleKind,
   type ProgressSoFar,
 } from "@/lib/ui/check-view";
 import { useT } from "@/lib/ui/use-lang";
+import { useTypedEarly } from "@/lib/ui/use-typed-early";
 
 const MAX_UPLOAD_MB = 4;
 
@@ -57,30 +58,26 @@ async function* readEvents(res: Response): AsyncGenerator<CheckStreamEvent> {
 }
 
 export interface CheckFormProps {
-  initialUrl?: string;
-  /** /check?example=clear (the /judges page): runs that published example once, with no typing. */
-  autoExample?: ExampleKind;
   /** Real handbooks from the published data, one per kind of answer. */
   examples: CheckExample[];
   /** The laws the check looks for (listed when nothing is found). */
   laws: CheckedLaw[];
 }
 
-/** The home-page search sends pasted handbook links here as /check?url=…; this fills them in. */
-export function CheckFormFromSearch(props: Omit<CheckFormProps, "initialUrl">) {
+/** The home-page search sends pasted handbook links here as /check?url=…, and /judges sends ?example=clear. */
+function ReadSearch({ onArrive }: { onArrive: (link: string, example: string | null) => void }) {
   const search = useSearchParams();
-  const fromSearch = search.get("url") ?? "";
-  const example = search.get("example");
-  return (
-    <CheckForm
-      {...props}
-      initialUrl={/^https?:\/\//i.test(fromSearch) ? fromSearch.slice(0, 2000) : ""}
-      autoExample={example === "clear" || example === "clean" || example === "maybe" ? example : undefined}
-    />
-  );
+  useEffect(() => {
+    // Started from a timer (not inside the effect body); cleared if the effect is torn down before it fires.
+    const timer = setTimeout(() => onArrive(search.get("url") ?? "", search.get("example")), 0);
+    return () => clearTimeout(timer);
+    // Runs on arrival and when the address changes; onArrive is a plain function of the form's render.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [search]);
+  return null;
 }
 
-export function CheckForm({ initialUrl = "", autoExample, examples, laws }: CheckFormProps) {
+export function CheckForm({ examples, laws }: CheckFormProps) {
   const { t } = useT();
   const urlId = useId();
   const fileId = useId();
@@ -88,9 +85,12 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
   const resultRef = useRef<HTMLDivElement>(null);
   const urlRef = useRef<HTMLInputElement>(null);
   const fileRef = useRef<HTMLInputElement>(null);
-  const [url, setUrl] = useState(initialUrl);
+  const [url, setUrl] = useState("");
   const [file, setFile] = useState<File | null>(null);
+  useTypedEarly(urlRef, setUrl);
   const [view, setView] = useState<View>({ kind: "idle" });
+  /** The check whose stream this form is listening to (null when none). */
+  const activeRun = useRef<AbortController | null>(null);
   const running = view.kind === "running";
 
   /** Drops the chosen PDF so the link box works again. */
@@ -100,6 +100,13 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
   }
 
   async function run(link: string, upload: File | null, example: CheckExample | null = null) {
+    // A new check stops listening to the one before it, so that stream's late events can't change this view.
+    activeRun.current?.abort();
+    const controller = new AbortController();
+    activeRun.current = controller;
+    const show = (next: View | ((v: View) => View)) => {
+      if (activeRun.current === controller) setView(next);
+    };
     if (!upload && !link.trim()) return setView({ kind: "error", error: "bad_url" });
     // A file we can't take is let go right away, so the visitor can paste a link instead.
     if (upload && isWordFileName(upload.name)) {
@@ -111,7 +118,7 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
       return setView({ kind: "error", error: "too_big" });
     }
     let progress = nextProgress(null, { stage: "fetching" });
-    setView({ kind: "running", progress, example });
+    show({ kind: "running", progress, example });
     // On a phone the steps would be below the fold: bring them up (instantly, so reduced motion is respected).
     requestAnimationFrame(() => resultRef.current?.scrollIntoView({ block: "start" }));
     try {
@@ -126,17 +133,18 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
         body = JSON.stringify({ url: link.trim(), logic: true });
         headers["Content-Type"] = "application/json";
       }
-      const res = await fetch("/api/check", { method: "POST", body, headers });
+      const res = await fetch("/api/check", { method: "POST", body, headers, signal: controller.signal });
       if (!res.ok || !res.body) {
         const err = (await res.json().catch(() => null)) as { error?: CheckError } | null;
-        return setView({ kind: "error", error: err?.error ?? (res.status === 413 ? "too_big" : "failed") });
+        return show({ kind: "error", error: err?.error ?? (res.status === 413 ? "too_big" : "failed") });
       }
       for await (const e of readEvents(res)) {
         if (e.type === "progress") {
           progress = nextProgress(progress, e);
-          setView({ kind: "running", progress, example });
+          const running: View = { kind: "running", progress, example };
+          show((v) => viewAfterProgress(v, running));
         } else if (e.type === "result") {
-          setView({
+          show({
             kind: "result",
             findings: e.findings,
             pagesRead: e.pagesRead,
@@ -152,21 +160,22 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
             done: false,
           });
         } else if (e.type === "logic") {
-          setView((v) => (v.kind === "result" ? { ...v, logic: [...v.logic, e] } : v));
+          show((v) => (v.kind === "result" ? { ...v, logic: [...v.logic, e] } : v));
         } else if (e.type === "logic-summary") {
-          setView((v) => (v.kind === "result" ? { ...v, logicSummary: e } : v));
+          show((v) => (v.kind === "result" ? { ...v, logicSummary: e } : v));
         } else if (e.type === "error") {
           // An error after the answer keeps the answer on screen.
           const error = e.error;
-          setView((v) => (v.kind === "result" ? { ...v, done: true } : { kind: "error", error }));
+          show((v) => (v.kind === "result" ? { ...v, done: true } : { kind: "error", error }));
         }
       }
-      setView((v) => (v.kind === "result" ? { ...v, done: true } : v));
+      // A stream that ends with no answer and no error must not leave the steps spinning.
+      show((v) => (v.kind === "result" ? { ...v, done: true } : v.kind === "running" ? { kind: "error", error: "failed" } : v));
     } catch {
       // A broken stream after the answer keeps the answer; before it, it is an error.
-      setView((v) => (v.kind === "result" ? { ...v, done: true } : { kind: "error", error: "failed" }));
+      show((v) => (v.kind === "result" ? { ...v, done: true } : { kind: "error", error: "failed" }));
     } finally {
-      requestAnimationFrame(() => resultRef.current?.focus());
+      if (activeRun.current === controller) requestAnimationFrame(() => resultRef.current?.focus());
     }
   }
 
@@ -181,23 +190,31 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
     void run(example.url, null, example);
   }
 
-  // Only a published example runs by itself (answered from the saved results, no AI call); never a pasted link.
-  const autoRan = useRef(false);
-  useEffect(() => {
-    if (autoRan.current || !autoExample) return;
-    const example = examples.find((e) => e.kind === autoExample);
-    if (!example) return;
-    // Started from a timer (not inside the effect body); cleared if the effect is torn down before it fires.
-    const timer = setTimeout(() => {
-      autoRan.current = true;
-      tryExample(example);
-    }, 0);
-    return () => clearTimeout(timer);
-    // Runs once on arrival; tryExample is a plain function of this render.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [autoExample, examples]);
+  // Next keeps this form alive when the visitor leaves and comes back, so remember which address was handled last:
+  // the same one again changes nothing, a new one is followed.
+  const handled = useRef<string | null>(null);
+  function arrive(link: string, kind: string | null) {
+    const address = JSON.stringify([link, kind]);
+    if (handled.current === address) return;
+    const first = handled.current === null;
+    handled.current = address;
+    // Only a published example runs by itself (answered from the saved results, no AI call); never a pasted link.
+    const example = kind ? examples.find((e) => e.kind === kind) : undefined;
+    if (example) return tryExample(example);
+    if (!/^(https?:\/\/|www\.)/i.test(link)) return;
+    const arrivedLink = link.slice(0, 2000);
+    // On the first load, what the visitor already typed wins over the link in the address.
+    if (first) return setUrl((typed) => typed || arrivedLink);
+    activeRun.current?.abort();
+    activeRun.current = null;
+    setView({ kind: "idle" });
+    clearFile();
+    setUrl(arrivedLink);
+  }
 
   function again() {
+    activeRun.current?.abort();
+    activeRun.current = null;
     setView({ kind: "idle" });
     setUrl("");
     clearFile();
@@ -206,6 +223,10 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
 
   return (
     <div className="flex flex-col gap-10">
+      {/* Only this reader waits for the address; the form itself is never swapped, so typed text stays put. */}
+      <Suspense fallback={null}>
+        <ReadSearch onArrive={arrive} />
+      </Suspense>
       <div className="flex max-w-3xl flex-col gap-6">
         <form onSubmit={onSubmit} noValidate className="flex flex-col gap-4">
           <label htmlFor={urlId} className="block text-[1.15rem] font-bold">
@@ -215,6 +236,8 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
             <input
               ref={urlRef}
               id={urlId}
+              // A tap on "Check it" before the page is awake reloads as /check?url=…, which fills the box again.
+              name="url"
               type="url"
               inputMode="url"
               value={url}
@@ -278,17 +301,17 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
                     type="button"
                     disabled={running}
                     onClick={() => tryExample(example)}
-                    className="flex h-full w-full flex-col items-start gap-1 rounded-xl bg-paper px-4 py-3.5 text-left hover:bg-marker-soft disabled:opacity-60"
+                    className="flex h-full w-full flex-col items-start gap-1 rounded-xl bg-paper px-4 py-3.5 text-left hover:bg-pen-wash disabled:opacity-60"
                   >
                     <span className="font-bold">{example.schoolName}</span>
                     <span className="text-[0.92rem] text-ink-soft">{example.district}</span>
                     <span
                       className={`mt-1 tag ${
                         example.kind === "clear"
-                          ? "bg-ink text-marker"
+                          ? "bg-ink text-pen-tint"
                           : example.kind === "maybe"
-                            ? "bg-marker-soft text-ink"
-                            : "bg-chalk-deep text-ink"
+                            ? "bg-pen-wash text-ink"
+                            : "bg-desk text-ink"
                       }`}
                     >
                       {t(`check.example.${example.kind}`)}
@@ -316,7 +339,7 @@ export function CheckForm({ initialUrl = "", autoExample, examples, laws }: Chec
           <div
             role="alert"
             data-testid="check-error"
-            className="flex max-w-2xl flex-col gap-2 rounded-md bg-chalk-deep p-5 sm:p-7 "
+            className="flex max-w-2xl flex-col gap-2 rounded-md bg-desk p-5 sm:p-7 "
           >
             <h2 className="display text-[1.5rem] leading-tight">{t(`check.errorTitles.${view.error}`)}</h2>
             <p>{t(`check.errors.${view.error}`)}</p>

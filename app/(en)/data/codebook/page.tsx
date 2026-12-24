@@ -2,9 +2,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DataTable, withCode } from "@/components/data-table";
-import { href, t } from "@/lib/ui/i18n";
+import { getLang, href, t } from "@/lib/ui/i18n";
 import { loadManifest } from "@/lib/ui/research";
-import { COLUMNS, KNOWN_LIMITS, MISSING_RULE, TABLES, WORDING_RULE } from "@/research/dataset/codebook";
+import { KNOWN_LIMITS, MISSING_RULE, TABLES, WORDING_RULE, columnDoc } from "@/research/dataset/codebook";
+import { CODEBOOK_ES } from "@/research/dataset/codebook-es";
+
+/** Spanish text when the page is in Spanish and a translation exists; otherwise the English codebook text. */
+function say(text: string): string {
+  return getLang() === "es" ? (CODEBOOK_ES[text] ?? text) : text;
+}
+
+/** lang="en" only where the English text is still showing on a Spanish page. */
+function langOf(text: string): "en" | undefined {
+  return getLang() === "es" && !CODEBOOK_ES[text] ? "en" : undefined;
+}
 
 export function generateMetadata(): Metadata {
   return { title: t("codebook.title"), description: t("codebook.metaDescription") };
@@ -44,42 +55,44 @@ export default function CodebookPage() {
 
       <section aria-labelledby="missing" className="flex max-w-4xl flex-col gap-3">
         <h2 id="missing" className="display text-[1.75rem] leading-tight">{t("codebook.missingTitle")}</h2>
-        <p className="max-w-[68ch]" lang="en">{MISSING_RULE}</p>
+        <p className="max-w-[68ch]" lang={langOf(MISSING_RULE)}>{say(MISSING_RULE)}</p>
         <h2 className="display mt-4 text-[1.75rem] leading-tight">{t("codebook.wordingTitle")}</h2>
-        <p className="max-w-[68ch] rounded-md bg-marker-soft px-4 py-3 font-semibold" lang="en">{WORDING_RULE}</p>
+        <p className="max-w-[68ch] rounded-md bg-pen-wash px-4 py-3 font-semibold" lang={langOf(WORDING_RULE)}>{say(WORDING_RULE)}</p>
       </section>
 
       {TABLES.map((table) => (
-        <section key={table.file} aria-labelledby={anchor(table.file)} className="flex flex-col gap-3 scroll-mt-8" lang="en">
+        <section key={table.file} aria-labelledby={anchor(table.file)} className="flex flex-col gap-3 scroll-mt-8">
           <h2 id={anchor(table.file)} className="display text-[1.75rem] leading-tight">
-            {table.title} <span className="font-mono text-[1rem] font-normal text-ink-soft">{table.file}</span>
+            {say(table.title)} <span className="font-mono text-[1rem] font-normal text-ink-soft">{table.file}</span>
           </h2>
           <p className="max-w-[68ch]">
-            <strong>{t("codebook.oneRow")}</strong> {table.row}
+            <strong>{t("codebook.oneRow")}</strong> <span lang={langOf(table.row)}>{withCode(say(table.row))}</span>
           </p>
           <DataTable
-            label={table.title}
+            label={say(table.title)}
             head={head}
             minWidth="min-w-[52rem]"
             rows={table.columns.map((col) => {
-              const doc = COLUMNS[col];
+              const doc = columnDoc(table, col)!;
               return [
-                <code key="c" className="font-mono font-semibold">{col}</code>,
+                <code key="c" className="font-mono font-semibold" lang="en">
+                  {col}
+                </code>,
                 doc?.type ?? "",
-                withCode(doc?.meaning ?? ""),
-                withCode(doc?.allowed ?? ""),
-                withCode(doc?.missing ?? ""),
+                <span key="m" lang={langOf(doc?.meaning ?? "")}>{withCode(say(doc?.meaning ?? ""))}</span>,
+                <span key="a" lang={langOf(doc?.allowed ?? "")}>{withCode(say(doc?.allowed ?? ""))}</span>,
+                <span key="x" lang={langOf(doc?.missing ?? "")}>{withCode(say(doc?.missing ?? ""))}</span>,
               ];
             })}
           />
         </section>
       ))}
 
-      <section aria-labelledby="limits" className="flex max-w-4xl flex-col gap-3" lang="en">
+      <section aria-labelledby="limits" className="flex max-w-4xl flex-col gap-3">
         <h2 id="limits" className="display text-[1.75rem] leading-tight">{t("codebook.limitsTitle")}</h2>
         <ul className="flex max-w-[68ch] list-disc flex-col gap-2 pl-6">
           {KNOWN_LIMITS.map((limit) => (
-            <li key={limit}>{withCode(limit)}</li>
+            <li key={limit} lang={langOf(limit)}>{withCode(say(limit))}</li>
           ))}
         </ul>
       </section>

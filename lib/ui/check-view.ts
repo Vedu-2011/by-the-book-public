@@ -23,7 +23,7 @@ const openAt = (r: SchoolResult, level: Finding["level"]) =>
   r.findings.filter((f) => f.status === "open" && f.level === level && isWebLink(f.sourceUrl));
 
 /**
- * One handbook with a clear match (the home page's hand-checked one when it is there), one where nothing was found,
+ * One handbook with a clear match (the home page's one when it is there), one where nothing was found,
  * and one with only a "possible" match. Each is a real, published result; any kind with no example is left out.
  */
 export function pickExamples(
@@ -112,6 +112,12 @@ export interface Step {
 }
 
 const STAGES: Exclude<CheckStage, "done">[] = ["fetching", "reading", "shortlisting", "checking"];
+
+/** The view after a progress event. Once an answer is on screen it stays: the live check still sends progress
+ * ("done") after the result, while the logic check finishes. */
+export function viewAfterProgress<V extends { kind: string }>(current: V, running: V): V {
+  return current.kind === "result" ? current : running;
+}
 
 /** Folds one progress event into what we know so far (counts are kept after their stage ends). */
 export function nextProgress(

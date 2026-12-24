@@ -1,0 +1,1039 @@
+{
+  "seed": "heldout-v3-2026-12-23",
+  "frozenAt": "2026-12-23T18:14:38.577Z",
+  "madeFromCommit": "8e02e8a9397731c22af5f50c29ad77e30e094ac0",
+  "total": 100,
+  "usedIdsExcluded": 2474,
+  "pools": {
+    "CA": {
+      "published": 1340,
+      "inScope": 1340,
+      "used": 554,
+      "skipped": 85,
+      "noText": 0,
+      "noRecessWord": 457,
+      "pool": 244
+    },
+    "IL": {
+      "published": 385,
+      "inScope": 385,
+      "used": 111,
+      "skipped": 6,
+      "noText": 0,
+      "noRecessWord": 174,
+      "pool": 94
+    }
+  },
+  "allocation": {
+    "CA": 72,
+    "IL": 28
+  },
+  "rules": [
+    "Published handbook linked to at least one school whose grades touch the law's grades (CA TK-6, IL K-5).",
+    "Not skipped on purpose (scripts/bench.ts skippedDocReasons), saved text exists, and the text uses the word 'recess'.",
+    "Never used: its id appears in no file under bench/ or data/bench/ (all answer keys, label sets, splits, rounds 1-3, logic runs).",
+    "No strata and no system's answers: a plain seeded draw (sha256 order of `<seed>:<state>\\0<docId>`), split CA/IL by pool size."
+  ],
+  "docs": [
+    {
+      "docId": "e3da1776cad0bd47",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Edison Family Student Handbook 2026-27",
+      "url": "https://docs.google.com/document/d/1FHFfrdNpkkT68JWQH_bfP-rx8Eujf0JcreX_V2VVdZA/edit",
+      "schoolYear": "2026-27",
+      "pages": 18,
+      "textSha256": "643c4c6a4a8533eee67523a0592f754950613d9352af64c2b2183bad8ada2805"
+    },
+    {
+      "docId": "1e1109f5764a42dc",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Updated ParentandStudentHandbook 2025-2026",
+      "url": "https://resources.finalsite.net/images/v1754935504/wpusdk12caus/tt3ufelyzwqkze09raly/UpdatedParentandStudentHandbook2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "pages": 17,
+      "textSha256": "fa2a06fc7d71d3d0307cb59ed79baf1796e58086a5268a549cb5dd5591a8d196"
+    },
+    {
+      "docId": "3cf8aa4e29091102",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "JMES Student and Family Handbook 2025-2026 - English",
+      "url": "https://resources.finalsite.net/images/v1776794970/srcschoolsorg/hbymdnia6feu2aughpik/JMESStudentandFamilyHandbook2025-2026-English.pdf",
+      "schoolYear": "2025-26",
+      "pages": 10,
+      "textSha256": "fd66c31fe63b15f4f122eaa87c1bf8e7449f3a17beb521ac504586092c06ceee"
+    },
+    {
+      "docId": "7c73e7f689cf079d",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Middle School Handbook | Plaza Vista K-8",
+      "url": "https://plazavista.iusd.org/about/guidelines-and-procedures/middle-school-handbook",
+      "schoolYear": null,
+      "pages": 7,
+      "textSha256": "9d320eb8f33840fe1c19b4d91021f1073d74d6b60193022f72d1f9df6712fbaf"
+    },
+    {
+      "docId": "78ee793e9a9a1fe4",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "SPES Family Student Handbook 2026-2027 (English)",
+      "url": "http://www.stemprepelementary.org/wp-content/uploads/2026/07/SPES-Family-Student-Handbook-2026-2027-English.pdf",
+      "schoolYear": "2026-27",
+      "pages": 42,
+      "textSha256": "739467105d6ed1087f95434b417a528166bcaa3f8a4c3849c27e7ca1ec450a40"
+    },
+    {
+      "docId": "c8ed5f734336abfc",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Student Handbook Hannalei 2026-27",
+      "url": "https://docs.google.com/document/d/1gESmbCoHtYg6BpMK8xD_h9D879YJd77MaJygDEKtOME/edit",
+      "schoolYear": "2026-27",
+      "pages": 70,
+      "textSha256": "9875af9954e715d0f99ad3b4c75771a46f72fa87b401b57d2fd9ea57ddd2b6ec"
+    },
+    {
+      "docId": "adfd93f3af056695",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Richman Parent/Student Handbook 26-27",
+      "url": "https://resources.finalsite.net/images/v1784832402/fullertonsdorg/gdot0dpe4mk5rvokuvk2/RichmanParent_StudentHandbook26-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 18,
+      "textSha256": "636d9e98da4ad680bc41c7d289248e8ca734e85197b8c09021e2efabe06fae5d"
+    },
+    {
+      "docId": "454b960f147e3235",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "CURRENT TLC PARENT HANDBOOK- Internal",
+      "url": "https://www.svusd.org/uploaded/SVUSD_Department_Files/Child_Care_Serivces/Documents/2026-2027/parent-handbook-english.pdf",
+      "schoolYear": null,
+      "pages": 18,
+      "textSha256": "d13b1a988132bf0fccde465b8fd4f4368bfa381143010fadbfd308947b7de787"
+    },
+    {
+      "docId": "f93e3f499b71e9ab",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Handbook - Eisenhower Elementary School",
+      "url": "https://eisenhower.cusdk8.org/about-us/handbook",
+      "schoolYear": null,
+      "pages": 6,
+      "textSha256": "bc4b98a7cb9c6042f8c8ea993a238963b359d491d6e0e10aef7ae21129fbe76c"
+    },
+    {
+      "docId": "ccdb35eaa7bb299d",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "RRES_FAMILY_HANDBOOK 2026-27 updated",
+      "url": "https://cdnsm5-ss18.sharpschool.com/UserFiles/Servers/Server_222463/File/Parents/RRES_FAMILY_HANDBOOK%202026-27%20updated.pdf",
+      "schoolYear": "2026-27",
+      "pages": 14,
+      "textSha256": "084f1f8fdf918d243d39560eada89472aa9c0070494f85f82756108ce06a0150"
+    },
+    {
+      "docId": "f11c5500c2e4e15f",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Copy of Official 2026-2027 ECMS Inglewood Parent/Student Handbook (English) Doc",
+      "url": "https://ecsonline.org/wp-content/uploads/2026/10/ECMSI-Parent-Student-Handbook-2026-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 53,
+      "textSha256": "bf5da5f0a16a18343875bc4e89626ca392ce6aacb4b1b0eeb8b10ecf5067f0ac"
+    },
+    {
+      "docId": "c52c17100a7bc9a9",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Family Handbook 26.27 - Google Docs",
+      "url": "https://jones.sandiegounified.org/UserFiles/Servers/Server_27873662/File/Parents/Parents%20Handbook/Family%20Handbook%2026.27%20-%20Google%20Docs.pdf",
+      "schoolYear": "2026-27",
+      "pages": 20,
+      "textSha256": "02ed3aca1566d34b8b6378ca05d2bfb85d43b6c8d69280ea008e2105287e7f04"
+    },
+    {
+      "docId": "47db2c91c217a2c0",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Microsoft Word - Romoland AN 24-25 FINAL 8-15-24",
+      "url": "https://resources.finalsite.net/images/v1726775442/romolandnet/asy9qrfiywoyaam3agtb/AnnualNotification-1.pdf",
+      "schoolYear": "2024-25",
+      "pages": 77,
+      "textSha256": "792527b68d5a2b90ee0ecaee69fba3f4860b59fae090b3f7b0ce1d0ba8f3d9c0"
+    },
+    {
+      "docId": "0e8949f63372f914",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "26_27HandbookWebsite.pdf",
+      "url": "https://resources.finalsite.net/images/v1786982432/tcoek12org8/ubfhc39ojgla8knjfjwp/26_27HandbookWebsite.pdf",
+      "schoolYear": "2026-27",
+      "pages": 16,
+      "textSha256": "7708c3ff1cbe6cc821969aaf3a959b28f9deacafd2edb5f230bb08365cd97cc5"
+    },
+    {
+      "docId": "70ad6259e13cee39",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent Handbook 2026-2027  - English-Spanish .docx",
+      "url": "https://resources.finalsite.net/images/v1786041098/sysdschoolsorg/mk5udg0f3xpwpjollzs8/ParentHandbook2026-2027-English-Spanish.pdf",
+      "schoolYear": "2026-27",
+      "pages": 107,
+      "textSha256": "00b019dccca74605f8adfd443b5547fd26765e53c844b958464211dea5e459f6"
+    },
+    {
+      "docId": "d356d0e6b74d6d8f",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "LV 25-26 Parent Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/24c4a1ab-3199-44f7-9255-2b647977a9b3/LV%2025-26%20Parent%20Handbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 35,
+      "textSha256": "7e6a404bdd00f27f2472f5f3e9b191cd619cf96c8c29c16bce0b4792b51b3f1a"
+    },
+    {
+      "docId": "301f5185d3369d00",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/454eee8e-d81a-4975-be89-dd574cfe6711/2026-2027ParentHandbookRevised8-11-2027%20-1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 36,
+      "textSha256": "a22aa0e86ff4ab947ae77f46301ef95289213b1e13a023666bf9b503a63bed28"
+    },
+    {
+      "docId": "ac85b7d91080ce36",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "26-27 OCASA Middle School Student Parent Handbook",
+      "url": "https://www.ocasa.org/hubfs/26-27%20OCASA%20Middle%20School%20Student%20Parent%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 30,
+      "textSha256": "4ba36be2e0b48a2e1309b6a5b3708e3d67a87c90c210297275e745a6a8fb936d"
+    },
+    {
+      "docId": "5f6a67962bccbb74",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Yerba Buena Elementary Student/Parent Handbook 2026-27",
+      "url": "https://docs.google.com/document/d/1rIyy7jHEkMcfAHU9T2wTzkU-33AIUwGgVwFQ3nilSXM/edit",
+      "schoolYear": "2026-27",
+      "pages": 25,
+      "textSha256": "b01c6ec157349eefc0041efe56edd2d4db949c1b7dc694fb758bf22ccf182c50"
+    },
+    {
+      "docId": "cc1e9f64814f56c4",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Eastwood Handbook | Eastwood Elementary",
+      "url": "https://eastwood.iusd.org/resources/eastwood-handbook",
+      "schoolYear": null,
+      "pages": 11,
+      "textSha256": "09a3d6cbeafaa00ad33a0a2be651ead85be49590c7ea3d0d8764a0503f96d8d4"
+    },
+    {
+      "docId": "2d75ab799625109e",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "SME Parent Handbook",
+      "url": "https://resources.finalsite.net/images/v1783533663/pusdus/reamb5upioelyrsg9nbh/SMEParentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 22,
+      "textSha256": "7bef6a9053a9dc5dafac32c6573cb2f8a8e7b4e30f604f736ca248e4453b75d3"
+    },
+    {
+      "docId": "aeb9a67efb85390e",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "2025-2026 Parent-Student Handbook.docx",
+      "url": "https://www.clayschool.k12.ca.us//files/user/4/file/2025-2026-Parent-Student-Handbook.docx-(1)1.pdf",
+      "schoolYear": "2025-26",
+      "pages": 20,
+      "textSha256": "4c47c4521721d0ffcfb4d06d24d25fe95d0e54481065399d6f87778a768600d3"
+    },
+    {
+      "docId": "f17da72c2ed87e5d",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Vista Verde Handbook | Vista Verde K-8",
+      "url": "https://vistaverde.iusd.org/resources/vista-verde-handbook",
+      "schoolYear": null,
+      "pages": 13,
+      "textSha256": "3b6e589cb03ee48433b7016b2b378619c25e97b1a0e5a3d1d63e0051269cb064"
+    },
+    {
+      "docId": "d682a5a33e1143fe",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Eastshore Handbook | Eastshore Elementary",
+      "url": "https://eastshore.iusd.org/resources/eastshore-handbook",
+      "schoolYear": null,
+      "pages": 8,
+      "textSha256": "6b0a7f8ca391d4ca4f0c16c7cc26b14b7e88fa67180e848fd0759568ec68648a"
+    },
+    {
+      "docId": "7926f2f309ebfb49",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Eng Parent Handbook 26-27 .docx",
+      "url": "https://resources.finalsite.net/images/v1787244135/eurekacityschoolsorg/r9neceymeyvgi4hqyops/ParentHandbook26-271.pdf",
+      "schoolYear": "2026-27",
+      "pages": 43,
+      "textSha256": "2c68bb00b5ddcc99c56a278e763ca8eb5414d07b57c861f796d117a9a05cd18c"
+    },
+    {
+      "docId": "972c9ed883980532",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "PBVUSD Annual Notice/Parent Handbook 2026-2027",
+      "url": "https://resources.finalsite.net/images/v1791488332/pbvusdk12caus/c5hr9ugyr81lcaasaamw/PBVUSDAnnualNotice_ParentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 126,
+      "textSha256": "fcd5e9d4560466005aa3073dcaa71127b68dc0e0fdffed50e174eca18c96d786"
+    },
+    {
+      "docId": "050837b8070c372c",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Palmyra Student Handbook",
+      "url": "https://www.orangeusd.org/uploaded/SCHOOLS/256-Palmyra/Palmyra_Student_Handbook_.pdf",
+      "schoolYear": null,
+      "pages": 19,
+      "textSha256": "d9bb92582782e7d11d189a515509c259ba2ae4cd1fff6f696457329108f6ee21"
+    },
+    {
+      "docId": "1a898388e0ff672d",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Beacon Park Handbook | Beacon Park K-8",
+      "url": "https://beaconpark.iusd.org/resources/beacon-park-handbook",
+      "schoolYear": null,
+      "pages": 10,
+      "textSha256": "3014c3eeb655d09c098add5c7980e31748c095eb10dbcce3a3bb6e102a8fab2f"
+    },
+    {
+      "docId": "ad124801e20c7208",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent-Student Handbook 2025-2026 Del Sol English_Spanish .docx",
+      "url": "https://jurupausd.org/schools/DelSolAcademy/Documents/Parent-Student%20Handbook%202025-2026%20Del%20Sol%20English_Spanish.pdf",
+      "schoolYear": "2025-26",
+      "pages": 59,
+      "textSha256": "f3d595b3d3114f9a0da297afae14bf1dedba35589410d9da78ecee3233578803"
+    },
+    {
+      "docId": "f272d0487907058f",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "MVA - Parent Handbook",
+      "url": "https://docs.google.com/document/d/1qI2qoGmJV0jx9M8pvzF7pKGUxj-fqKbv0aLxC0zZAB0/edit",
+      "schoolYear": "2026-27",
+      "pages": 13,
+      "textSha256": "b68aeb502598331c75249c8d63168abe1a5441b26712439a2bb2ee5bf2fb5b67"
+    },
+    {
+      "docId": "54a7dc7351e2d130",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "NL Student / Parent Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/19a3c24f-5fa1-4b99-96dd-aa2581794eaf/NL%20Student%20Parent%20Handbook%2026-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 14,
+      "textSha256": "631bf7d938fdf2c11330f9a5a5971d15d43da239c1ee8bbeae3018867e1ef53b"
+    },
+    {
+      "docId": "bf99e30f7a37ef7b",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Sumac Elementary Student/Family Handbook",
+      "url": "https://docs.google.com/document/d/1mtK7iVDiMOsvS_1N5ijshwlrdZS30KUC7HH_AIfv4OY/edit",
+      "schoolYear": "2026-27",
+      "pages": 31,
+      "textSha256": "78bc5905e61f1af94bc47cbc25ad61409aed4a3045f79c0cefee99afe8ec0f4e"
+    },
+    {
+      "docId": "e59ce90a4b03ff15",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent Handbook 2024-25.docx",
+      "url": "https://www.encanto.sandiegounified.org/UserFiles/Servers/Server_27844180/File/Parent%20Handbook%202024-25.docx.pdf",
+      "schoolYear": "2024-25",
+      "pages": 15,
+      "textSha256": "9b238997c656efcbc39b37faa969d87f70f733f40e867912d950336dcab93593"
+    },
+    {
+      "docId": "ca50f2bca1b274a5",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent Handbook",
+      "url": "https://www.rossbears.org/parent-handbook/district-residency",
+      "schoolYear": "2026-27",
+      "pages": 7,
+      "textSha256": "d029f9f25f377b7ed224207180a524a8dc5f1b631bc6258e5fa85acffa9f7fe1"
+    },
+    {
+      "docId": "b7772afb68f141fb",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Walker Student Handbook 2026-2027",
+      "url": "https://docs.google.com/document/d/14VApY-Ke5CYV92X1jsHCTezv_GQ_SI991Ox4HZOpZfA/edit",
+      "schoolYear": "2026-27",
+      "pages": 13,
+      "textSha256": "4635aa9a7083da16672ed267c3af225d96f29c14b695d15e09ae895e5c74f148"
+    },
+    {
+      "docId": "bead4f90a0eeb7b8",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "2026-27 CYES Elementary Parent Common Handbook",
+      "url": "https://resources.finalsite.net/images/v1785194797/psusdus/gjkwe9rozxe0gh8l1g7g/2025-26CYParentCommonHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 26,
+      "textSha256": "301368160337780a32f1722ed8625cd9ae57b18bf97fb3d08516575700e92c36"
+    },
+    {
+      "docId": "0849bbd06dd2a7c0",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "2026 - 2027 WC Parent/Student Handbook revised 09.11.26",
+      "url": "https://docs.google.com/document/d/11rW9cDHHk43xS16zsdvD98FBT3kaRiSQhl3_hVyxYOM/edit",
+      "schoolYear": "2026-27",
+      "pages": 12,
+      "textSha256": "c51cf3027a25ab4b37e5e886106e7fb310e98f24448b642986402094462b2491"
+    },
+    {
+      "docId": "89a845897acd0373",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Student Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/bd8b295e-e707-454a-a1da-07d0e5541e94/STUDENT%20HANDBOOK%202026%20-%202027.pdf",
+      "schoolYear": "2026-27",
+      "pages": 29,
+      "textSha256": "e437ecea071675856b930ff267443b59e42c0a25fa8e6084dfa11546bce8eb92"
+    },
+    {
+      "docId": "be26fbc6b7d26dca",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "2026-2027 Elementary Parent and Student Handbook Spanish",
+      "url": "https://resources.finalsite.net/images/v1784848237/corcoranunifiedcom/x5ihkgayx2ytjws3bqnj/2026-2027ElementaryParentandStudentHandbookSpanish.pdf",
+      "schoolYear": "2026-27",
+      "pages": 136,
+      "textSha256": "2f774959ab656806f2ac032b669ad752e5af7f84b7526b4d9e372e3f4b997390"
+    },
+    {
+      "docId": "f7cdfa86854b23d9",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Eng 26-27 Morris Parent Handbook",
+      "url": "https://resources.finalsite.net/images/v1786377556/rialtok12caus/xzefimeq7irhti49lbkc/-Eng26-27MorrisParentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 46,
+      "textSha256": "342d0dcc2c71759fd0f8892188a22ce642bbcae8b7dc5c363620aee208478bfe"
+    },
+    {
+      "docId": "1341bc900cc5245e",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "CMA Copy of 2025-2026 Family Handbook  .docx",
+      "url": "https://resources.finalsite.net/images/v1755536220/caliberschoolsorg/kquax3j3d2lwjtk6oaz7/CMA2025-2026ASPFamilyHandbookEnglish.pdf",
+      "schoolYear": "2025-26",
+      "pages": 17,
+      "textSha256": "45e65ed50b06b8bc33560ae21a04af04558a1b7c8f4940c7e7f7bef402ac4575"
+    },
+    {
+      "docId": "3c99ab65ca836165",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "KIPP SF Bay Team & Family Handbook 2025-2026",
+      "url": "https://e1.nmcdn.io/assets/kipp/wp-content/uploads/2026/10/KIPP-SF-Bay-Team-Family-Handbook-2025-2026.pdf",
+      "schoolYear": "2025-26",
+      "pages": 17,
+      "textSha256": "bac808fdfe0d9ea3a83ad3e670e013cb92187d9d8da96bb170bad5bb6f6a4685"
+    },
+    {
+      "docId": "939527644add26d5",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Stone Creek Handbook | Stone Creek Elementary",
+      "url": "https://stonecreek.iusd.org/resources/stone-creek-handbook",
+      "schoolYear": "2026-27",
+      "pages": 14,
+      "textSha256": "57df2a6139c279455783a7e711487399324c31efc1a2d3885e4f481a2764f31d"
+    },
+    {
+      "docId": "750a37840b535d77",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Microsoft Word - 2739768f4fd22223f70e2341ffcfbbc14b993882505cbd86513f9b91edc",
+      "url": "https://paralosninos.org/wp-content/uploads/2025/10/Parent-and-Student-Handbook-25-26.pdf",
+      "schoolYear": "2025-26",
+      "pages": 116,
+      "textSha256": "a9c75cab09ee883944db0b8c7ffe0754c67a692b8db5d3a4a3f4c90c1ad5fbef"
+    },
+    {
+      "docId": "b82b96c95b0bd0fa",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Paine Parent-Student-School Handbook 2026-27",
+      "url": "https://paine.ggusd.us/media/1238/paine-parent-student-handbook_26-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 10,
+      "textSha256": "a64dd2349f6887fb1da065633b2c77f1f17c136359768f90733c0a8bd5df1625"
+    },
+    {
+      "docId": "13e7aa82e86d20fe",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "26-27 Cook Parent Handbook",
+      "url": "https://cook.ggusd.us/media/1482/26-27_pdf-cookhandbook-eng.pdf",
+      "schoolYear": "2026-27",
+      "pages": 19,
+      "textSha256": "a8460819a58e27125f0b1fba8a34b0fbe58c05f17415f534f1345cf6051e535f"
+    },
+    {
+      "docId": "cd77dd1e80cbfa79",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "HGCS Family Handbook_Safety Plan (6_25).docx",
+      "url": "https://cdn.prod.website-files.com/6707c5ec70fd6717a6ed2924/686cfebd347b7562819f5711_HGCS%20Family%20Handbook_Safety%20Plan%20(6_25).docx.pdf",
+      "schoolYear": null,
+      "pages": 82,
+      "textSha256": "82c8789fd747e717345d5e73dcd464ff193953a57dab2bbec3605c438154353a"
+    },
+    {
+      "docId": "f8381869997ab0d1",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/2b39aa29-f104-4f19-a441-e138f0fc418d/Richmond%20School%2025-26%20handbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 13,
+      "textSha256": "950bb6ae49c7505fd044631c3ac871ad4c00fbec61c1b08bdf881ada1f70ead7"
+    },
+    {
+      "docId": "39ee051627590ddd",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent and Student Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/f6e3fef6-8f12-4fb7-90f4-ce8db869845c/Parent_and_Student_Handbook_25-26.pdf",
+      "schoolYear": "2025-26",
+      "pages": 23,
+      "textSha256": "a1cdf405b0810b9649701c3a2ca0c0a22bce36c25a4e379e9cdd639af9a69762"
+    },
+    {
+      "docId": "03892814e49a9711",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "26-27 AOMS Student Handbook",
+      "url": "https://docs.google.com/document/d/1tbmQASts2brOWFDovloqgpf6flC5Xf2WpmWGiQLIdsk/edit",
+      "schoolYear": "2026-27",
+      "pages": 25,
+      "textSha256": "4d2ef30a2b4596fa9d22765c59fe0166c61f659040179ecbd5bc2046d2236580"
+    },
+    {
+      "docId": "c6669ee2f048f99c",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "GES Student/Parent Handbook 25-26",
+      "url": "https://gusd.com/images/GES%20Student_Parent%20Handbook%2025-26.pdf",
+      "schoolYear": "2025-26",
+      "pages": 16,
+      "textSha256": "186527cf723ef369d288e80d90e1854f407ce54e1b6de49192b32d3f78759bf1"
+    },
+    {
+      "docId": "2cdc5fc7c19a24f5",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "SCE Parent Handbook",
+      "url": "https://jurupausd.org/schools/SkyCountryElementary/Documents/SCE%20Parent%20Handbook%20(2).pdf",
+      "schoolYear": "2026-27",
+      "pages": 14,
+      "textSha256": "34b67d611503bff197591a3d0e6392f6f2fa916ebeb7e45564574c79696d6498"
+    },
+    {
+      "docId": "f54f7343b8110355",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "TRE 26-27 NUSD Site Handbook",
+      "url": "https://resources.finalsite.net/images/v1785864355/natomasunifiedorg/lcexexaynmaubalq8vgf/TRE26-27NUSDSiteHandbook1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 16,
+      "textSha256": "933343992ff4dfc4d1be455595fa1aff3558ac15689f7528b5507e3edb3a50c8"
+    },
+    {
+      "docId": "f58baaf2fd4c6874",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Student and Family Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/cd8da35e-4129-420c-9c1d-9d2dec1475c9/26-27%20Twin%20Rivers%20Unified%20School%20District%20Student%20and%20Family%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 71,
+      "textSha256": "427bea89bc4ab685ceab2dcff5f31adc66cef32678c33b8ef4e638fb7a39b204"
+    },
+    {
+      "docId": "a78918bee412b075",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "GHC-Policy-High-School-Parent-Student-Handbook-English.pdf",
+      "url": "https://resources.finalsite.net/images/v1785858924/ghchscom/ihv6adhbqmm73zqvobu4/GHC-Policy-High-School-Parent-Student-Handbook-English.pdf",
+      "schoolYear": null,
+      "pages": 128,
+      "textSha256": "a53fbbd4c325eb9866ce0b72b118b9d9f7893d1da616bc3d9d3f73bc0323b6f1"
+    },
+    {
+      "docId": "3049d8e36b94f9c8",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Handbook - Murdock-Portal Elementary School",
+      "url": "https://murdockportal.cusdk8.org/about-us/handbook",
+      "schoolYear": null,
+      "pages": 10,
+      "textSha256": "a05633f5e3c24a0cf14bfea7da0848e89657f9d8ad89bc387f4f633e64313f95"
+    },
+    {
+      "docId": "44081762da545edd",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parents Student Handbook",
+      "url": "https://yubacitycharter.org/wp-content/uploads/2025/02/Student-Handbook-1.pdf",
+      "schoolYear": null,
+      "pages": 33,
+      "textSha256": "cc7e9def173c9340f1d3ec346f3ed4b2d19f364c92c10cd5d4f5278ec2521bad"
+    },
+    {
+      "docId": "350bd277ff71bf31",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "FUSD Family & Student Handbook 26/27 .docx",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ddf8d89c-f729-4833-9cbe-a22aa5ad223e/FUSD%20Family%20-%20Student%20Handbook%2026_27%20.docx%20-1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 36,
+      "textSha256": "e2ad62b38d9a88112eca4099f37790f8feeb1077c40948900ff5e17a371e044c"
+    },
+    {
+      "docId": "5a94b82054a1dd80",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Kelly Family Handbook 26-27",
+      "url": "https://docs.google.com/document/d/1UVBEWsffxTUs55Ax58CZcFOoHf11HI6U3yh1iYCfRZ4/edit",
+      "schoolYear": "2026-27",
+      "pages": 25,
+      "textSha256": "6506a29bbbd59d3b75d6b4664d02395165f34d55644b91a4088f526005dca071"
+    },
+    {
+      "docId": "4815340ac81b3da4",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "2024-2025 Parent Guardian Handbook - FINAL DRAFT.docx",
+      "url": "https://forestvilleusd.org/wp-content/uploads/2024/10/FUSD-2024-2025-ParentGuardianHndbk.pdf",
+      "schoolYear": "2024-25",
+      "pages": 72,
+      "textSha256": "ee45388ddae1722fa16a215f5b31425753b39a7c7014bef7d93b2979e24fcea0"
+    },
+    {
+      "docId": "b70e4c8605d788b9",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent Handbook Payne 2026-2027",
+      "url": "https://docs.google.com/document/d/1Vbolbdol7ZldaKKwpGBcXeYF5jsHxlbjFNT1O33Ufqs/edit",
+      "schoolYear": "2026-27",
+      "pages": 13,
+      "textSha256": "c3e6a01562c36d94cff843e7822999d81b38341442b9bb79fb4783063b0096c5"
+    },
+    {
+      "docId": "bac413d38bb96f91",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Loma Ridge Handbook | Loma Ridge Elementary",
+      "url": "https://lomaridge.iusd.org/resources/loma-ridge-handbook",
+      "schoolYear": null,
+      "pages": 11,
+      "textSha256": "ce256f1c941b90624b0d96b1d499ff28c49658e2366cc9bbde48c0a7eee509d4"
+    },
+    {
+      "docId": "bc6aba4ab2e9b447",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent Handbook",
+      "url": "https://unionstreetcharter.org/wp-content/uploads/USC-ParentHandbook-final-2026-27-1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 33,
+      "textSha256": "ab0c2d56d1146c96ecc6c363e7b728c8452a3fa53d8d34c6882b48a58a5006c6"
+    },
+    {
+      "docId": "d2e5c4c0f3953cc5",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Dual Language Handbook",
+      "url": "https://resources.finalsite.net/images/v1776106246/eusdnet/n7ejdisxllier624thal/DualLanguageHandbook.pdf",
+      "schoolYear": null,
+      "pages": 25,
+      "textSha256": "fba8284ad02acd8b8a2e46e463ebba8e7a3f744c7773ce0620bd1417067e6f35"
+    },
+    {
+      "docId": "71e235d82f92c271",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "NPE 26-27 NUSD Site Handbook",
+      "url": "https://resources.finalsite.net/images/v1785864233/natomasunifiedorg/f83rx2u01nbjknmnvlab/NPE26-27NUSDSiteHandbook1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 12,
+      "textSha256": "db08f6a0f1b795ac862bbd786269c203b38043904dc08ff122e46299603eaf32"
+    },
+    {
+      "docId": "6564cb313f0d2072",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Riverdale_Parent_Handbook_2025_.docx",
+      "url": "https://docs.google.com/document/d/11xUlpugtPw1kj_2KlAbjwA3U_jNEZ6Kq/edit",
+      "schoolYear": "2025-26",
+      "pages": 27,
+      "textSha256": "48b1a347c177e6f4297dddf29621bc921aef98388c5edc77fce4dbcab74886b1"
+    },
+    {
+      "docId": "21ff29e49b2e8c2c",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Welcome Students",
+      "url": "https://bryant.ggusd.us/media/1387/2025-2026-bryant-parent-student-handbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 17,
+      "textSha256": "d217ab86019609b90f910396e64eebd0a4f32d4a8bf740ba206c11c70605939a"
+    },
+    {
+      "docId": "0cf035c6fedcd1e0",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "University Park Handbook | University Park Elementary",
+      "url": "https://universitypark.iusd.org/resources/university-park-handbook",
+      "schoolYear": null,
+      "pages": 12,
+      "textSha256": "27c37f91c19f21ce42f7525eca5e15ac71f7f477ed12fa8b6511dd78c20909a8"
+    },
+    {
+      "docId": "c0c47c4636e89029",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "00 - Family Handbook 2026-27",
+      "url": "https://resources.finalsite.net/images/v1792511401/sanpasqualschoolwirescom/rh16pbagukozd92ukggt/_00-FamilyHandbook2026-27_1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 60,
+      "textSha256": "e3cd6f7ad30d9946fc158d3068ba781cc90f08118f5ac9c1c1d0d1d3ae437671"
+    },
+    {
+      "docId": "64ef9183a5f7ca23",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "FINAL 2026 - 2027  Parent-Student Handbook.docx",
+      "url": "https://www.clayschool.k12.ca.us//files/user/4/file/_FINAL-2026-2027--Parent-Student-Handbook.docx-(1).pdf",
+      "schoolYear": "2026-27",
+      "pages": 23,
+      "textSha256": "05f68fd8b1339f1d45ef09e069d9e966e5ab340840bb8b153553a7e5193f1e9d"
+    },
+    {
+      "docId": "86f54023e6a04869",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Parent-Student Handbook 26-27- Eng/ Span.docx",
+      "url": "https://russell.ggusd.us/media/1070/parent-student-handbook-26-27-eng_-spandocx.pdf",
+      "schoolYear": null,
+      "pages": 8,
+      "textSha256": "e9568903eed4c6c81c900356a4ff814cd3b810e2d70c2c4b73e54dc11ed0f513"
+    },
+    {
+      "docId": "1981f46557d41b11",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "title": "Magnolia Student/Family Handbook - Magnolia Elementary School, Upland, CA",
+      "url": "https://mag.upland.k12.ca.us/resources/family-resources/magnolia-handbook",
+      "schoolYear": null,
+      "pages": 4,
+      "textSha256": "af1caa316216361dbcea20e3e9ae3993779bbe63dcb3634c4136304ba677a781"
+    },
+    {
+      "docId": "3b1e6acef3dd0530",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "FY26 Student Handbook final",
+      "url": "https://www.northwestern.k12.il.us/vimages/shared/vnews/stories/578409f72a8a1/FY26_Student_Handbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 74,
+      "textSha256": "622fd9f8ffa78f05af566fe5d086c9293a0121299ab98dbe0c266890f10c535c"
+    },
+    {
+      "docId": "e9468a23edb8edff",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "FINAL D64 Student-Parent Handbook 2026-2027",
+      "url": "https://www.d64.org/health-services/files/Health%20Services/D64%20Handbook%20Health%20Services%2026-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 15,
+      "textSha256": "0e73598e17e408453ad6d85c47b8e839d07b7f71f1dc97f1212211214f8177c6"
+    },
+    {
+      "docId": "68170d5e53d84b68",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "FINAL FY26 Student Handbook",
+      "url": "https://resources.finalsite.net/images/v1754588666/d181/gvtfvpycaowlx7befk7y/FINALFY26StudentHandbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 64,
+      "textSha256": "cb26e6b3cb4ef408a10293867b2c0ba8eb9003a5de1df4eb2e42793eaf0bf544"
+    },
+    {
+      "docId": "1010c9b55a1025ab",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Family & student handbook - Woodridge School District 68",
+      "url": "https://www.woodridge68.org/parents/family-student-handbook",
+      "schoolYear": "2026-27",
+      "pages": 78,
+      "textSha256": "85358949a65eeb1352dc89eff6f02bfbd1e99e45be3b34117ae35dc3ede31877"
+    },
+    {
+      "docId": "f1745db87904bd71",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "StudenthandbookAttendance_Truancyupdate2024-2025.pdf",
+      "url": "https://resources.finalsite.net/images/v1747647356/bsd100org/rue3aw8c8mzrwpr4skgv/StudenthandbookAttendance_Truancyupdate2024-2025.pdf",
+      "schoolYear": "2024-25",
+      "pages": 4,
+      "textSha256": "d3e10a6d4548495192ff40e68c38a1972548b4b2a7cadfff04860bd1162294dd"
+    },
+    {
+      "docId": "4e13f10804c91eff",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2026-2027 Student Family Handbook",
+      "url": "https://docs.google.com/document/d/1kHlyz8azHZCI4HJgjL7ocmxgphV-fnrSIMad8AcRWfk/edit",
+      "schoolYear": "2026-27",
+      "pages": 79,
+      "textSha256": "9a09cc126a0f47a2413a4c21b16dc6d8c69bbd0bfe1453dd099aeaf8bd3560a2"
+    },
+    {
+      "docId": "79d34226aec7d12b",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Student Handbook - Walker Elementary",
+      "url": "https://walker.district65.net/families-students/student-handbook",
+      "schoolYear": "2026-27",
+      "pages": 42,
+      "textSha256": "fa37e960d505f0fdf9b435e32d5dcedf29f9914de7b7ff582150fc43b1ce5524"
+    },
+    {
+      "docId": "9f0a4c2b0c5254ae",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "SOUTHEASTERN JUNIOR/SENIOR HIGH SCHOOL 2026-2027 STUDENT HANDBOOK",
+      "url": "https://www.southeastern337.com/UserFiles/Servers/Server_1009717/File/District/2026-2027/Misc/SOUTHEASTERN%20JUNIOR_SENIOR%20HIGH%20SCHOOL%202026-2027%20STUDENT%20HANDBOOK.pdf",
+      "schoolYear": "2026-27",
+      "pages": 77,
+      "textSha256": "5515a390fa56e4a695fa0826892cde673b75574e974f0aa1faf432c4dd19030d"
+    },
+    {
+      "docId": "0270306abdfd3a51",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2026-2027 CUSD Unified Handbook",
+      "url": "https://cusd1.com/files/galleries/2026-2027_CUSD_Unified_Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 88,
+      "textSha256": "2af255891ba9d77b39367e90958348adc7355434e3118484c46c0b98ce6430dd"
+    },
+    {
+      "docId": "5064ba4fe6888fb5",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Student Handbook - Northbrook School District 27",
+      "url": "https://www.nb27.org/parents/student-handbook",
+      "schoolYear": null,
+      "pages": 25,
+      "textSha256": "08c6afbd5b7ca7358756c7fb1cad3dd2bd4d50522b994e604284649876da6fe4"
+    },
+    {
+      "docId": "1799e9dfb6731521",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Student/Parent Handbook - Troy Community Consolidated School District 30-C",
+      "url": "https://www.troy30c.org/student-parent-handbook",
+      "schoolYear": "2026-27",
+      "pages": 4,
+      "textSha256": "c83d8bc7cfa03450cc28f7f25fa426ac953954764c343f0aeb775b5b29135e37"
+    },
+    {
+      "docId": "9daf195512169e59",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "D91 District Handbook 26-27.docx - Google Docs",
+      "url": "https://www.d91.net/uploads/1/1/7/0/11700295/d91_district_handbook_26-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 33,
+      "textSha256": "8e78c420f20277c7b1acdac33ea90082aaafed4ee9d30556688197c6084167d2"
+    },
+    {
+      "docId": "529658f221f66be5",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Kinn#131 Parent and Student Handbook 2026-27",
+      "url": "https://docs.google.com/document/d/1pZSiGK3-nreelTFXek-rIsILt3UicjxZcV9ed0sP62w/edit",
+      "schoolYear": "2026-27",
+      "pages": 84,
+      "textSha256": "17fba316102c693e169d41a4e487055e14fbe192acaa9bf0ce6ca19f04311c4e"
+    },
+    {
+      "docId": "36f0a86ef7ae53f2",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2025-26 Student Handbook",
+      "url": "https://resources.finalsite.net/images/v1783282203/golf67net/bzetnvfhxk3qi8spykxa/StudentFamilyHandbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 95,
+      "textSha256": "7abcdbee10633ed9384e88cb379722877c07fdd836e2c871800594b2f269ea0f"
+    },
+    {
+      "docId": "2bb74a00319534b3",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2026 - 2027 Student Handbook",
+      "url": "https://www.wc235.k12.il.us/vimages/shared/vnews/stories/46436ff7b1024/2026%20-%202027%20Student%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 112,
+      "textSha256": "e1954fd8eb4f80d10c5a7a1a8609530fab34e7dee96e8fceb0da366444230014"
+    },
+    {
+      "docId": "5ea7510da4209ab5",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2024-25StudentHandbookdocx-GoogleDocs.pdf",
+      "url": "https://resources.finalsite.net/images/v1727183349/rookscreekk12ilus/jsllmefo9hihw6qmqqqx/2024-25StudentHandbookdocx-GoogleDocs.pdf",
+      "schoolYear": "2024-25",
+      "pages": 81,
+      "textSha256": "4f00b68f29389dfc0e7e45a0aa39c8a577b80105d54fe8067b51fba4d70e143f"
+    },
+    {
+      "docId": "d64a6b7320110cf8",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "District 29 Handbook 2023-2024",
+      "url": "https://s3.amazonaws.com/scschoolfiles/4816/district_29_handbook_2023-2024.pdf",
+      "schoolYear": "2023-24",
+      "pages": 37,
+      "textSha256": "78ea6403ea1a5fd61987741b319c9caf60bf5860181ef3858ec903aa15f3267e"
+    },
+    {
+      "docId": "56d050ccfa6af197",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "The Joseph Sears School Parent/Student Handbook 2026-2027",
+      "url": "https://docs.google.com/document/d/157ojfzro9P8DYKeTmkhUMZWV_kw-QcNCfmY6BVOOLGU/edit",
+      "schoolYear": "2026-27",
+      "pages": 81,
+      "textSha256": "7ae60594b0c7b22cf94d0edbbe7ce56e877b4a2079c70c4512f1bcb29ba55d7a"
+    },
+    {
+      "docId": "2a2dbf81271b2777",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2025-2026 HandbookUpdate 7.9.25.docx",
+      "url": "https://resources.finalsite.net/images/v1757365707/sd1525org/tk9tnu1bwdlsajmzedob/2025-2026HandbookUpdate7925.pdf",
+      "schoolYear": "2025-26",
+      "pages": 54,
+      "textSha256": "8e53608664254bc0b62fa6c2c8be5d2c0c3d1799c26ba782d7330330b9eff507"
+    },
+    {
+      "docId": "fd6f290d8fcacf7f",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2024-25Parent-StudentHandbook-final.pdf",
+      "url": "https://www.ksd140.org/files/documents/2024-25%20School%20Year/2024-25Parent-StudentHandbook-final.pdf",
+      "schoolYear": "2024-25",
+      "pages": 51,
+      "textSha256": "bdd5dc61b9c4c4b02e43e116fcc17a7d2dcc041af90d3b1eee303b3f5fb44f07"
+    },
+    {
+      "docId": "4eac33e7a725ce3a",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Student Handbook",
+      "url": "https://www.d103.org/families/student-handbook/handbook-overview",
+      "schoolYear": null,
+      "pages": 87,
+      "textSha256": "ea3778ccf5fe51c3ec63cbbe4609510264369c8e61b8c29dd82f6405d23d75c7"
+    },
+    {
+      "docId": "54252b8c805ad66b",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Y27 Student Code of Conduct (revised 6.27.25)",
+      "url": "https://www.pcachicago.org/wp-content/uploads/2026/10/Y27-Student-Code-of-Conduct-revised-6.27.25-.pdf",
+      "schoolYear": "2026-27",
+      "pages": 36,
+      "textSha256": "e8d93e412ef12758e8a8fddea60354065893ba89af552142cde57b70665178c1"
+    },
+    {
+      "docId": "87fcbf3f5b25fc2b",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Student and Parent Handbook 2026-2027 - Google Docs",
+      "url": "https://www.willowspringsschool.org/wp-content/uploads/2026/10/Student-and-Parent-Handbook-2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "pages": 71,
+      "textSha256": "9d9409052b591896806af934cf6f1eafc014e8959b9f520fc9f21600e43506bf"
+    },
+    {
+      "docId": "33e3efd206b3c67e",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "EASD 131 Student and Parent Handbook 2026-2027",
+      "url": "https://resources.finalsite.net/images/v1789045261/d131org/b1alql2pmquicfefjci6/EastAuroraSchoolDistrict131StudentandParentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "pages": 154,
+      "textSha256": "165cbfc7499c35a82dbb3658e7696d1a1d4a5dfa8944ec68171c96b6ed03f684"
+    },
+    {
+      "docId": "6f90326d8e558766",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "2026-2027 Parent_Student Handbook.docx",
+      "url": "https://www.d428.org/UserFiles/Servers/Server_2861384/File/ParentStudentHandbooks/2026-2027%20Parent_Student%20Handbook.docx%20-%20Jackie%20Pringle.pdf",
+      "schoolYear": "2026-27",
+      "pages": 158,
+      "textSha256": "4f08b34807f54e200c72ee8f0f5c82c8340c87c84553637a5f811295b1014610"
+    },
+    {
+      "docId": "7c62c1ccf9c42093",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "D34 | Family Handbook | 26/27",
+      "url": "https://resources.finalsite.net/images/v1784731209/antioch34com/wxzc1wdsqryzz1gwibuk/D34FamilyHandbook26_27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 62,
+      "textSha256": "7aaed90b2d611255afc354f37a653ec32e92cbcec6b56dcc4f40984cfba12ebc"
+    },
+    {
+      "docId": "f31a481bb524c8be",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "5:120 - Professional Code of Conduct",
+      "url": "https://www.pcwolves.net/UserFiles/Servers/Server_110375/File/Policies%20&%20Forms/School%20Policies/Section%205%20-%20Personnel%20August%202026.pdf",
+      "schoolYear": null,
+      "pages": 83,
+      "textSha256": "04355e543e7958b71f9f16ad5b9634dc2f1d451a4405aa982f60f946b6747b37"
+    },
+    {
+      "docId": "852bbd1c6fd7c38e",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "title": "Parent Student Handbook 2025-2026 .docx",
+      "url": "https://www.union81.com/wp-content/uploads/2026/08/Parent-Student-Handbook-2025-2026-.docx.pdf",
+      "schoolYear": "2025-26",
+      "pages": 76,
+      "textSha256": "9384e0ff0efcd96dfd9ed0f486f22a83d1c75762bc9ddb73f1235735b5177988"
+    }
+  ]
+}

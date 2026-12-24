@@ -1,35 +1,7 @@
 {
   "cds": "15634046009344",
-  "state": "findings",
-  "findings": [
-    {
-      "id": "15634046009344:4dd18062a1cda8df:defiance-suspension:p15",
-      "cds": "15634046009344",
-      "docId": "4dd18062a1cda8df",
-      "ruleId": "defiance-suspension",
-      "level": "possible",
-      "quote": "Defiance/Disruption (suspension imposed by teachers only; staff may refer to administration for intervention and supports) 48900(k) Willful defiance against school personnel engaged in the performance of their duties",
-      "page": 15,
-      "sourceUrl": "https://resources.finalsite.net/images/v1784931212/duesdorg/dt7ftic2znh6y3sxa77e/DUESD26-27ConductPolicyFINALEG5-27-26.pdf",
-      "schoolYear": "2026-27",
-      "checks": {
-        "quoteInText": true,
-        "scopeOk": true,
-        "yearOk": true,
-        "noOverride": true,
-        "noPersonalData": true
-      },
-      "humanChecked": false,
-      "firstSeen": "2026-11-29T09:00:14.747Z",
-      "lastSeen": "2026-11-29T09:00:14.760Z",
-      "status": "open",
-      "handbookYear": "2026-27",
-      "newerVersionUnread": false,
-      "formerIds": [
-        "4dd18062a1cda8df:defiance-suspension:15:Defiance/Disruption (suspension "
-      ]
-    }
-  ],
+  "state": "none_found",
+  "findings": [],
   "docs": [
     {
       "id": "afc7e41eeec720f8",

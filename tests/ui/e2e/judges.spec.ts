@@ -35,7 +35,9 @@ test("/judges numbers match the files they link to, and every file link responds
   const links = numbers.locator("a[href^='/data/']");
   const hrefs = [...new Set(await links.evaluateAll((as) => as.map((a) => a.getAttribute("href")!)))];
   expect(hrefs.sort()).toEqual([
+    "/data/baseline.json",
     "/data/bench.json",
+    "/data/calls.json",
     "/data/il-index.json",
     "/data/index.json",
     "/data/mn-index.json",

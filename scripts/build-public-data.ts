@@ -3,7 +3,7 @@ import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import {
   CoverageSchema, DocSchema, FindingSchema, PassageSchema, PublicIndexSchema, SchoolResultSchema,
-  type Doc, type Finding, type School,
+  type Doc, type Finding, type RuleCard, type School,
 } from "@/lib/schema";
 import { handbookFamilyKey, handbookYearRank, hasNewerUnreadHandbook, isLikelyHandbook } from "@/engine/handbook";
 import { readCurrentDocLinks, readReplacements } from "@/engine/current-picks";
@@ -12,6 +12,7 @@ import { RecheckStateSchema } from "@/lib/schema";
 import { dedupeFindings, findingId, legacyFindingId } from "@/engine/decide";
 import { booksOfOtherSchools, districtFileOwnSchool, districtFileSchools, gradesFit, linkedSchools, sameWebsite, schoolsForSchoolDoc } from "@/engine/doc-schools";
 import { RuleCardSchema } from "@/lib/schema";
+import { onlyGradesNote } from "@/engine/validate";
 import { readSchoolList, schoolJurisdiction } from "@/engine/schools";
 import { applyCensus, hasCensusRow, readCensusVerdicts, type CensusVerdicts } from "@/engine/census-join";
 
@@ -201,7 +202,7 @@ export async function buildPublicData(options: BuildPublicOptions = {}) {
       if (!("copied" in finding)) return finding;
       const { copied: _copied, ...rest } = finding;
       void _copied;
-      return rest;
+      return copyForSchoolGrades(rest, school, cardScopes.get(rest.ruleId));
     })).filter((finding) => !isHidden(finding));
     for (const finding of schoolFindings) for (const id of finding.formerIds ?? []) idMap[id] = finding.id;
     if (verdicts) for (const finding of schoolFindings) if (finding.level === "clear" && finding.status !== "fixed" && !hasCensusRow(verdicts, finding)) publishedNoRow.add(finding.id);
@@ -350,11 +351,29 @@ function gradeValue(value: string) {
   return Number.isFinite(number) ? number : null;
 }
 
-async function readCardScopes(): Promise<Map<string, { status: "on" | "draft"; scope: { gradeLow: string; gradeHigh: string }; gradeNote?: string }>> {
+type CardScope = { status: "on" | "draft"; scope: { gradeLow: string; gradeHigh: string }; gradeNote?: string; maybeWhenOnlyGrades?: RuleCard["maybeWhenOnlyGrades"] };
+
+async function readCardScopes(): Promise<Map<string, CardScope>> {
   const dir = join(process.cwd(), "engine/cards");
   const files = (await readdir(dir)).filter((name) => name.endsWith(".json"));
   const cards = await Promise.all(files.map(async (name) => RuleCardSchema.parse(JSON.parse(await readFile(join(dir, name), "utf8")))));
-  return new Map(cards.map((card) => [card.id, { status: card.status, scope: card.scope, gradeNote: card.maybeWhenOnlyGrades?.note }] as const));
+  return new Map(cards.map((card) => [card.id, { status: card.status, scope: card.scope, gradeNote: card.maybeWhenOnlyGrades?.note, maybeWhenOnlyGrades: card.maybeWhenOnlyGrades }] as const));
+}
+
+/**
+ * A district file's clear finding copied to another school of the district was decided with the deciding school's
+ * grades. Where the law covers only the card's "maybe" grades at THIS school (grade 6 alone at a grades 6-8 middle
+ * school, Education Code 49056(c)(2)(C)), the copy gets the same downgrade the engine gives a school's own finding
+ * (engine/decide: onlyGradesNote): "possible", with the card's note. Review ws5 170 B1 (Pioneer Middle, Dec 23).
+ */
+export function copyForSchoolGrades(finding: Finding, school: Pick<School, "gradeLow" | "gradeHigh">, card: Pick<CardScope, "scope" | "maybeWhenOnlyGrades"> | undefined): Finding {
+  if (finding.level !== "clear" || !card?.maybeWhenOnlyGrades) return finding;
+  const [schoolLow, schoolHigh, cardLow, cardHigh] = [school.gradeLow, school.gradeHigh, card.scope.gradeLow, card.scope.gradeHigh].map(gradeValue);
+  if (schoolLow === null || schoolHigh === null || cardLow === null || cardHigh === null) return finding;
+  const covered: [number, number] = [Math.max(schoolLow, cardLow), Math.min(schoolHigh, cardHigh)];
+  if (covered[0] > covered[1]) return finding;
+  const note = onlyGradesNote(covered, card);
+  return note ? { ...finding, level: "possible", note: finding.note ?? note } : finding;
 }
 
 function gradeOverlapsTk6(school: School) {

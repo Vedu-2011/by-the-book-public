@@ -1,0 +1,1697 @@
+{
+  "seed": "whole-v2-2026-12-23",
+  "generatedAt": "2026-12-23T09:11:55.907Z",
+  "target": {
+    "total": 100,
+    "known": 40
+  },
+  "excludedIds": 2050,
+  "pools": {
+    "CA": {
+      "inScope": 785,
+      "known": 17,
+      "clean": 302,
+      "skipped": 85,
+      "noText": 0
+    },
+    "IL": {
+      "inScope": 299,
+      "known": 6,
+      "clean": 115,
+      "skipped": 6,
+      "noText": 0
+    }
+  },
+  "allocation": {
+    "known": {
+      "CA": 17,
+      "IL": 6
+    },
+    "clean": {
+      "CA": 56,
+      "IL": 21
+    }
+  },
+  "docs": [
+    {
+      "docId": "1435c18b9b2cb33b",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "26/27 VV Parent student handbook",
+      "url": "https://docs.google.com/document/d/19NndgQMiI3xgaw6KW4OhjTXzasYOQ_YDRIKC4JT2lCo/edit",
+      "schoolYear": "2026-27",
+      "pages": 39,
+      "schools": 1,
+      "grades": [
+        "TK-5"
+      ],
+      "known": [
+        {
+          "page": 18,
+          "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school."
+        }
+      ]
+    },
+    {
+      "docId": "01ec9b716f4b2ff1",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "SmileyParentStudentHandbook2024-2025_v3updatedJanuary2025.pdf",
+      "url": "https://resources.finalsite.net/images/v1737503993/redlandsusdnet/rs4p5hochewi6fgiuahw/SmileyParentStudentHandbook2024-2025_v3updatedJanuary2025.pdf",
+      "schoolYear": "2024-25",
+      "pages": 19,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": [
+        {
+          "page": 14,
+          "quote": "Loss of recess by the teacher"
+        }
+      ]
+    },
+    {
+      "docId": "ab1e2b5d5fd7df53",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "Revised 26-27 NUSD Site Handbook-Revised",
+      "url": "https://resources.finalsite.net/images/v1785537670/natomasunifiedorg/tq2mpqsyy7keqdnjhria/26-27NUSDSiteHandbook_1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 28,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": [
+        {
+          "page": 18,
+          "quote": "Tier 1 Procedure and Related Consequences ● Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess"
+        }
+      ]
+    },
+    {
+      "docId": "4904efe73245132a",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "SOS Parent Handbook 2026-2027 - Google Docs",
+      "url": "https://sos.fuesd.org/wp-content/uploads/2026/08/SOS-Parent-Handbook-26-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 29,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": [
+        {
+          "page": 16,
+          "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess ● 2nd offense: Loss of recess; parent/student/administrator conference"
+        }
+      ]
+    },
+    {
+      "docId": "9ad1a0412c02b9ce",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "Hazel Strauch Elementary - Student and Family Handbook",
+      "url": "https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+      "schoolYear": "2026-27",
+      "pages": 36,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": [
+        {
+          "page": 13,
+          "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges."
+        },
+        {
+          "page": 14,
+          "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension"
+        },
+        {
+          "page": 31,
+          "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges."
+        },
+        {
+          "page": 32,
+          "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension"
+        }
+      ]
+    },
+    {
+      "docId": "18edcd2d44b75e40",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "12.B - Handbooks.pdf",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/646570e3-abf6-4996-a4ac-8b8200e9962b/McKinley%20Parent%20Handbook%202026-2027.pdf",
+      "schoolYear": "2026-27",
+      "pages": 25,
+      "schools": 1,
+      "grades": [
+        "K-1"
+      ],
+      "known": [
+        {
+          "page": 16,
+          "quote": "2. Major Offenses: Examples include: Physical abuse, Language abuse, Potentially harmful behavior, Defiance of authority. a) Loss of recess/walking recess b) Discuss behavior with Principal/Counselor c) Phone call/note home"
+        }
+      ]
+    },
+    {
+      "docId": "690e7c311351d9d4",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "HES Parent/Student Handbook 2026-27 English",
+      "url": "https://docs.google.com/document/d/1rGjRN8XesJfGPcteEJwcJEKslk6V2yWcO25ktgRyu0k/edit",
+      "schoolYear": "2026-27",
+      "pages": 27,
+      "schools": 1,
+      "grades": [
+        "TK-5"
+      ],
+      "known": [
+        {
+          "page": 11,
+          "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school."
+        }
+      ]
+    },
+    {
+      "docId": "70ad00c4c37bd9ea",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "TMESStudentParentHandbook2026-20271.pdf",
+      "url": "https://resources.finalsite.net/images/v1784133819/cvesdorg/nunjpzujucmoe1qgclvj/TMESStudentParentHandbook2026-20271.pdf",
+      "schoolYear": "2026-27",
+      "pages": 31,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": [
+        {
+          "page": 27,
+          "quote": "Behavior Reflection Sheets • Break from recess and lunch recess • Community service at the school site or off school site"
+        }
+      ]
+    },
+    {
+      "docId": "144fcfafb61b349d",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "26-27LibertyStudent-ParentHandbook.pdf",
+      "url": "https://resources.finalsite.net/images/v1784152168/cvesdorg/gson9whqzlcctt53di9z/26-27LibertyStudent-ParentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 20,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": [
+        {
+          "page": 11,
+          "quote": "Consequences may include but are not limited to: ● Loss of recess ● Loss of privilege ● Apology note written"
+        }
+      ]
+    },
+    {
+      "docId": "743d50d517a42b8a",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "2023.24 parent handbook .docx",
+      "url": "https://resources.finalsite.net/images/v1753719914/hlpschoolsorg/ho29wjfu8ptszaugzdyb/2025-2026ParentHandbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 17,
+      "schools": 1,
+      "grades": [
+        "TK-5"
+      ],
+      "known": [
+        {
+          "page": 13,
+          "quote": "Students breaking the above rules will be subject to the following actions by the teacher in charge; recess detention or parent teacher conference by phone or in person."
+        }
+      ]
+    },
+    {
+      "docId": "bb9d63128afb4822",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "2026-2027 Charleston Elementary Handbook.doc",
+      "url": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+      "schoolYear": "2026-27",
+      "pages": 29,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": [
+        {
+          "page": 8,
+          "quote": "Students marked tardy will sit on the bench for a portion of their morning recess."
+        },
+        {
+          "page": 21,
+          "quote": "The following consequences will be enforced for students who choose not to follow classroom or playground rules: Counseling services provided by school counselor Loss of morning recess/detention, lunch recess and campus beautification for 1 day"
+        },
+        {
+          "page": 26,
+          "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification."
+        }
+      ]
+    },
+    {
+      "docId": "e26e1909cc121862",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "Parent  Student Handbook 2026-27",
+      "url": "https://resources.finalsite.net/images/v1781284940/mcsdk12caus/h7fpseojuwc4jkayrnlu/ParentStudentHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 11,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": [
+        {
+          "page": 2,
+          "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess"
+        }
+      ]
+    },
+    {
+      "docId": "946009b738881f46",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "Burbank Handbook 26-27",
+      "url": "https://docs.google.com/document/d/11QPYf6rQYXltsFDJY3HbuIfSkdoaLggK7Ua_XNnJXYQ/edit",
+      "schoolYear": "2026-27",
+      "pages": 34,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": [
+        {
+          "page": 27,
+          "quote": "consequences may occur: ● Parent Contact ● Time-Out ● Limited/Modified Recess ● After-School Detention/Campus Clean-Up ● On-campus Suspension ● Loss of Activity/Privilege"
+        }
+      ]
+    },
+    {
+      "docId": "809d3f37f9cd9d41",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "2026 - 2027 Student Handbook",
+      "url": "https://blochmanusd.org/wp-content/uploads/Enrollment/Handbook%2026-27%20and%20Cover.pdf",
+      "schoolYear": "2026-27",
+      "pages": 21,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": [
+        {
+          "page": 19,
+          "quote": "students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”. 2. Classroom Detention – assigned as part of a classroom teacher’s discipline plan. Detentions may be assigned at recess, during lunch, or after school."
+        }
+      ]
+    },
+    {
+      "docId": "1fb11af2a15870cf",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "PVS 26-27 NUSD Site Handbook",
+      "url": "https://resources.finalsite.net/images/v1784660162/natomasunifiedorg/g8jwshdpljgnzpetpjuj/PVS26-27NUSDSiteHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 26,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": [
+        {
+          "page": 9,
+          "quote": "Students may be assigned detention, loss of recess, or other consequences after three"
+        }
+      ]
+    },
+    {
+      "docId": "dcd51636b8710727",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "26-27 Arroyo Verde Parent/Student Handbook",
+      "url": "https://resources.finalsite.net/images/v1785797235/redlandsusdnet/qmkkocg9fptth3dymm6h/26-27ArroyoVerdeParent_StudentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 62,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": [
+        {
+          "page": 33,
+          "quote": "examples of potential consequences: ● Verbal Warning/Counseling by the teacher ● Reflection Time – within the classroom ● Loss of recess by the teacher ● Parent Contact"
+        }
+      ]
+    },
+    {
+      "docId": "ed31fdc38f8a01f3",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "known",
+      "title": "Parent Student Handbook",
+      "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2737/cbala/3305509/Charles_Brown_Handbook_25-26.pdf",
+      "schoolYear": "2025-26",
+      "pages": 21,
+      "schools": 1,
+      "grades": [
+        "1-6"
+      ],
+      "known": [
+        {
+          "page": 19,
+          "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed."
+        }
+      ]
+    },
+    {
+      "docId": "2ebe09076e8f19c2",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "25/26 HLES Student and Family Handbook",
+      "url": "https://docs.google.com/document/d/1ve4MtkqyUHpIF3IPyhQWSfMximp80F8YzNEiNccAFWI/edit",
+      "schoolYear": "2025-26",
+      "pages": 7,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "f9bd82288330152a",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2026-2027 Brywood Parent-Student Handbook.docx",
+      "url": "https://brywood.iusd.org/sites/brywood/files/documents/2026-2027-Brywood-Parent-Student-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 9,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "fa09babddb2ed48a",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2026-27FamilyHandbookVessels.pdf",
+      "url": "https://resources.finalsite.net/images/v1784063826/cypsdk12caus/arczxaey31ohwcyvhsgw/2026-27FamilyHandbookVessels.pdf",
+      "schoolYear": "2026-27",
+      "pages": 10,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "a03de629554acacb",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Family Handbook.docx",
+      "url": "https://docs.google.com/document/d/1dJ12nC6yGw2SXAqN1mQ1ytWbX8nFjhxw/edit",
+      "schoolYear": "2026-27",
+      "pages": 31,
+      "schools": 1,
+      "grades": [
+        "TK-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "e8af98ba992eec23",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "26-27 Canyon Rim Parent Student Handbook",
+      "url": "https://resources.finalsite.net/images/v1785817553/orangeusdorg/zheb49geuzqekwga18m4/26-27CanyonRimParentStudentHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 22,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "b521b23a29900098",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Vista Academy VUSD-School Handbook    Eng and Span",
+      "url": "https://docs.google.com/document/d/10PjQYdfJ18MrS6nG-69cqN89SVH3offu7_geZw0FOOI/edit",
+      "schoolYear": null,
+      "pages": 135,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "13733465a8b8d227",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Proc.Hand_parent.updated.1.3.20",
+      "url": "https://docs.google.com/document/d/1P8Cw5RBfzUNEHcMybIi76X0SbJeS0_I-s3nChKC_Ajk/edit",
+      "schoolYear": null,
+      "pages": 51,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "5cfcc1cec297b9f9",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Wilson Elementary Parent & Student Handbook [Aug 2026] (1).pdf",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/5ec229b1-46cf-483a-b224-cff2786583c6/Wilson%20Elementary%20Parent%20-%20Student%20Handbook%20-Aug%202026-%20-1-.pdf%20-1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 29,
+      "schools": 1,
+      "grades": [
+        "2-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "1ad1623bfa26949f",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2026-2027 Student/Parent Handbook FINAL",
+      "url": "https://docs.google.com/document/d/1Nro_fuvmNzQsO6D00r2pk79_RkB1E9XzSu0g7LU_clU/edit",
+      "schoolYear": "2026-27",
+      "pages": 20,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "0b170c4fbe1c2a5c",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "HER 26-27 NUSD Site Handbook",
+      "url": "https://resources.finalsite.net/images/v1784657993/natomasunifiedorg/xum2ngwcgq0soet5k5lh/HER26-27NUSDSiteHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 16,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "5e1bd37d7f2f648d",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2025 - 2026 GNTA Student Handbook.pdf",
+      "url": "https://gusd.com/PDFs/2025%20-%202026%20GNTA%20Student%20Handbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 46,
+      "schools": 2,
+      "grades": [
+        "6-12",
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "47956aa6183edfad",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Hughbanks Parent and Scholar Handbook 2025-2026 8 2025",
+      "url": "https://resources.finalsite.net/images/v1781733524/lv82puzpfg0ihrqt2cvh/Hughbanks_Parent_and_Scholar_Handbook_2025-2026_8_2025.pdf",
+      "schoolYear": "2025-26",
+      "pages": 95,
+      "schools": 1,
+      "grades": [
+        "TK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "4a2c3159b8e29769",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "HAS 26-27 NUSD Site Handbook",
+      "url": "https://resources.finalsite.net/images/v1784657799/natomasunifiedorg/dr4g7hxcqnhw2jwwxav2/HAS26-27NUSDSiteHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 23,
+      "schools": 1,
+      "grades": [
+        "K-3"
+      ],
+      "known": []
+    },
+    {
+      "docId": "5979dfa947645e64",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2026-27 Elementary Parent and Student Handbook English",
+      "url": "https://resources.finalsite.net/images/v1784847567/corcoranunifiedcom/honudfclo1dykv7s6qgk/2026-27ElementaryParentandStudentHandbookEnglish.pdf",
+      "schoolYear": "2026-27",
+      "pages": 59,
+      "schools": 1,
+      "grades": [
+        "K-1"
+      ],
+      "known": []
+    },
+    {
+      "docId": "fdd4e50b2160ff61",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Oakdale Parent Student Handbook 2025-2026",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/b188490e-776e-4538-834c-69dde51cd7ef/Oakdale%20Parent%20Student%20Handbook%202025-2026.pdf",
+      "schoolYear": "2025-26",
+      "pages": 11,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "a2008d17b66a9112",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "BCS 26-27 NUSD Site Handbook",
+      "url": "https://resources.finalsite.net/images/v1784657312/natomasunifiedorg/mkmrrxvcefsptzis2s2w/BCS26-27NUSDSiteHandbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 19,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "9b067bc126ea30f1",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "26-27 Ridgepoint Handbook - Google Docs",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/aced8713-c449-4b1f-97fb-33120b3428fd/26-27%20Ridgepoint%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 22,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "6c93c7ef6d64e578",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "26-27 KENNEDY Family-School Handbook",
+      "url": "https://www.kennedyes.us/pdfs/26-27%20KENNEDY%20Family-School%20Handbook%20final%20_1_.pdf",
+      "schoolYear": "2026-27",
+      "pages": 24,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "d397292a232abdcc",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Student Parent Handbook",
+      "url": "https://9afe1423-8ddf-47af-92a5-babab133a9fa.filesusr.com/ugd/c7690d_4060728cd5b2408990c857ef8ccd4ac1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 15,
+      "schools": 1,
+      "grades": [
+        "K-1"
+      ],
+      "known": []
+    },
+    {
+      "docId": "6376311825232db8",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "26-27 Elementary Discipline Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/ebe850f9-058a-4916-8728-e51487914700/26-27%20Elementary%20Discipline%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 18,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "965101f6e4deb279",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "FINAL - COLTS Student Handbook Booklet",
+      "url": "https://www.carson.sandiegounified.org/UserFiles/Servers/Server_27829920/File/FINAL%20-%20COLTS%20Student%20Handbook%20Booklet%20(1).pdf",
+      "schoolYear": null,
+      "pages": 8,
+      "schools": 1,
+      "grades": [
+        "TK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "8f34c3d4da0b653d",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2025-2026 FSS Family Handbook English.docx",
+      "url": "https://resources.finalsite.net/images/v1753834415/wpusdk12caus/gqtpcu17sthsasrlbyhm/2025-2026FSSFamilyHandbookEnglishdocx.pdf",
+      "schoolYear": "2025-26",
+      "pages": 21,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "ef6b8eb2f88bd6e3",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Student Handbook",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/99559e07-790d-47be-8c13-7905e53c246a/2026-2027%20LANCSD%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 100,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "372573e47dbf630c",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "FINAL 2024-2025 Parent/Guardian & Student Handbook HS",
+      "url": "https://palcharteracademy.org/wp-content/uploads/2025/03/FINAL-2024-2025-Parent_Guardian-Student-Handbook-HS-.pdf",
+      "schoolYear": "2024-25",
+      "pages": 33,
+      "schools": 1,
+      "grades": [
+        "6-12"
+      ],
+      "known": []
+    },
+    {
+      "docId": "594c75cf3dbdddb7",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Student/Parent Handbook HV 26-27",
+      "url": "https://resources.finalsite.net/images/v1785353079/romolandnet/b6qnvr8xiemmrudfmtvw/Student_ParentHandbookHV26-27rev.pdf",
+      "schoolYear": "2026-27",
+      "pages": 29,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "92ff7830f51a6336",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2026-2027 Parent handbook ENG.docx",
+      "url": "https://img1.wsimg.com/blobby/go/83f84bf2-db30-4e93-85c7-376e6fb3db9d/downloads/777f5e5f-a943-4a64-8ffc-3bacccf3bd8d/2026-2027%20Parent%20handbook%20(English)%20v2.pdf?ver=1794867472776",
+      "schoolYear": "2026-27",
+      "pages": 38,
+      "schools": 2,
+      "grades": [
+        "K-6",
+        "K-K"
+      ],
+      "known": []
+    },
+    {
+      "docId": "e40bd7270295073f",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "GV",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/6157efa8-c9fb-49dc-b972-76a932c80e6e/GV%202025%20-%202026%20Handbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 26,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "c18f7a1a57864c56",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Portola Springs Handbook (PDF)",
+      "url": "https://portolasprings.iusd.org/sites/portolasprings/files/documents/Parent%20Handbook%2025-26.pdf",
+      "schoolYear": "2025-26",
+      "pages": 20,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "00747155325be5a5",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Website FINAL 2025-26 Baker_Handbook_ENG_.doc",
+      "url": "https://docs.google.com/document/d/1dqRNIBAUi1JtOUolVjMoEJP10lO_caPvMHZ7R_NL4fs/edit",
+      "schoolYear": "2025-26",
+      "pages": 15,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "62674f480f6175a1",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "25-26 Los Altos Parent Handbook",
+      "url": "https://docs.google.com/document/d/1B2tFvLrYH1uoPOO_k1j0fJ9dUOQGFwTVnjKnSni8328/edit",
+      "schoolYear": "2025-26",
+      "pages": 9,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "91e6b6ba192f19c4",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "WOLF CANYON ELEMENTARY SCHOOL",
+      "url": "https://resources.finalsite.net/images/v1747660578/cvesdorg/afkfukkxn1uhptrolqyi/ParentHandbookdox.pdf",
+      "schoolYear": null,
+      "pages": 19,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "c34802789b3008f5",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "25-26 CV parent/student handbook ENGLISH.docx",
+      "url": "https://docs.google.com/document/d/1K1__lQ7BFmUualM2f82cvFuXtC3aJPZN/edit",
+      "schoolYear": "2025-26",
+      "pages": 13,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "3c394818c40d1008",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2024-2025 Winchester ENGLISH Parent Student Handbook",
+      "url": "https://docs.google.com/document/d/1Cg9FMARdAHwgs-4QlokK8SczQVclqpmdZ16yUPwD6Xc/edit",
+      "schoolYear": "2024-25",
+      "pages": 79,
+      "schools": 1,
+      "grades": [
+        "TK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "67275a0b62b64da0",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "26.27.Student.Handbook.docx - Google Docs",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/23bc6d33-b3f0-4a7a-ba91-4ab1c92dcdcc/26.27.Student.Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 30,
+      "schools": 1,
+      "grades": [
+        "K-4"
+      ],
+      "known": []
+    },
+    {
+      "docId": "f29605fa5a3e0c3b",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "26-27 Parent-Student Handbook.docx",
+      "url": "https://docs.google.com/document/d/1J6Jyu3a-jfZEt5ciSQHDYvYRQRzmFD1R/edit",
+      "schoolYear": "2026-27",
+      "pages": 30,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "9cbc9e307bef461b",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "FVSD Student and Family Handbook 2026",
+      "url": "https://docs.google.com/document/d/11VVcb0anJwDARx1XgNgiVvRBYQQwyY3BHePs_hYZkjc/edit",
+      "schoolYear": "2026-27",
+      "pages": 17,
+      "schools": 10,
+      "grades": [
+        "6-8",
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "5450dc4ac0cadd33",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Springbrook Handbook | Springbrook Elementary",
+      "url": "https://springbrook.iusd.org/resources/springbrook-handbook",
+      "schoolYear": null,
+      "pages": 12,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "48ab847732675671",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Travis Elementary Student Handbook 2026-27",
+      "url": "https://resources.finalsite.net/images/v1791908582/travisusdorg/zqorpzmhjfyvbxwfevlb/TravisElementaryStudentHandbook2026-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 31,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "e210aeec1f2accb6",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Family Handbook",
+      "url": "https://cdn.prod.website-files.com/5c2e4a3de319b4e946b4d29f/60073373ed361c1ff88833c9_FamilyHandbook.pdf",
+      "schoolYear": null,
+      "pages": 20,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "4c04cd124d3ebe22",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "SBS Parent Handbook (May 2026 Version) - Google Docs",
+      "url": "https://cdn.prod.website-files.com/62338160dea71e985fce5c33/6a050a6b96bc4bf05829a129_SBS%20Parent%20Handbook%20(May%202026%20Version).pdf",
+      "schoolYear": null,
+      "pages": 24,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "5af65ecddc46f638",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Mission_Parent_Student_Handbook_2026-2027.pdf",
+      "url": "https://resources.finalsite.net/images/v1784913541/redlandsusdnet/sw4esvd8fumzt5piaey2/Mission_Parent_Student_Handbook_2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "pages": 57,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "61411075208fe485",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Beacon Park MS Student Planner / Parent Handbook 2026-27",
+      "url": "https://docs.google.com/document/d/1viLxeuzIeOvJxe2UoWwNPaC3SvqMRXiN-tX6LKczue4/edit",
+      "schoolYear": "2026-27",
+      "pages": 11,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "a6bc780f18964047",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Handbook for Family and Community Engagement",
+      "url": "http://www.schoolcommunitynetwork.org/downloads/FACEHandbook.pdf",
+      "schoolYear": null,
+      "pages": 202,
+      "schools": 3,
+      "grades": [
+        "6-12",
+        "K-12"
+      ],
+      "known": []
+    },
+    {
+      "docId": "01d65db56156afaf",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Annual Notification To Parents 2026-2027",
+      "url": "https://iusd.org/sites/default/files/documents/26.27%20ANTP%20FINAL_08.07.2026.pdf",
+      "schoolYear": "2026-27",
+      "pages": 80,
+      "schools": 27,
+      "grades": [
+        "K-12",
+        "K-6",
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "ccce3afd05e5d51a",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "SMMSParentStudentHandbook.pdf",
+      "url": "https://resources.finalsite.net/images/v1754084205/pusdus/tmmw4lobnr7vo3skpdmm/SMMSParentStudentHandbook.pdf",
+      "schoolYear": null,
+      "pages": 10,
+      "schools": 1,
+      "grades": [
+        "6-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "f6d7969d0b5bcff1",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "RiceParentHandbook2026-2027.pdf",
+      "url": "https://resources.finalsite.net/images/v1784157521/cvesdorg/sepebllolsz686doebs5/RiceParentHandbook2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "pages": 34,
+      "schools": 1,
+      "grades": [
+        "TK-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "ab467254bad28a82",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "25-26 Latest Parent/Student Handbook",
+      "url": "https://resources.finalsite.net/images/v1775777336/millbraeschooldistrictorg/cyjojlj3ph47amq1mqso/25-26TaylorLatestParent_StudentHandbook.pdf",
+      "schoolYear": "2025-26",
+      "pages": 16,
+      "schools": 1,
+      "grades": [
+        "6-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "a0bce578c0a7c4da",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Allison Elementary - Parent/Student Handbook",
+      "url": "https://allison.trusd.net/School-Info/ParentStudent-Handbook/",
+      "schoolYear": null,
+      "pages": 18,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "62b6e271f3477ec8",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Stonegate Handbook | Stonegate Elementary",
+      "url": "https://stonegate.iusd.org/resources/stonegate-handbook",
+      "schoolYear": null,
+      "pages": 9,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "75ca91973199110f",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2025-2026 Family Handbook",
+      "url": "https://docs.google.com/document/d/1MDr5eM_FmxBcGWWbCSTH4b8tiFWlCCR7qu6tSiwfe08/edit",
+      "schoolYear": "2025-26",
+      "pages": 21,
+      "schools": 1,
+      "grades": [
+        "K-6"
+      ],
+      "known": []
+    },
+    {
+      "docId": "0e731460f5a53fd3",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "2025-2026 Student/Parent Handbook",
+      "url": "https://docs.google.com/document/d/170Ty7YBiwlwgdfixtsdCsVrp0v6FzbndygrbkaNEmac/edit",
+      "schoolYear": "2025-26",
+      "pages": 29,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "2d5da9273c9816c6",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Parent Student Handbook 26-27.docx",
+      "url": "https://d16k74nzx9emoe.cloudfront.net/3b68acf3-6103-433f-9067-d0a71ab461f1/Parent%20Student%20Handbook%2026-27.docx.pdf",
+      "schoolYear": "2026-27",
+      "pages": 15,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "05bbb8877653e5f1",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Peralta Parent-Student Handbook 26-27",
+      "url": "https://docs.google.com/document/d/1_3ORV9Gsf5U5OA0mHlaxpXANqVaaMiO2jmcCvWn6V-w/edit",
+      "schoolYear": "2026-27",
+      "pages": 37,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "e1aaf0d0043d446f",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "26-27VallemarStudentHandbook_1.pdf",
+      "url": "https://resources.finalsite.net/images/v1787760311/pacificasdorg/a7audhyg6zog7xfzmcax/26-27VallemarStudentHandbook_1.pdf",
+      "schoolYear": "2026-27",
+      "pages": 25,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "5da898091dec06a0",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "VMS Student Handbook 26/27",
+      "url": "https://docs.google.com/document/d/18_l-1kcOJWv9uTj7QPf5skaBegUcyiuO0s5bk38Jyek/edit",
+      "schoolYear": null,
+      "pages": 19,
+      "schools": 1,
+      "grades": [
+        "6-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "321929a4257162da",
+      "state": "CA",
+      "ruleId": "recess-punishment",
+      "stratum": "clean",
+      "title": "Student_Family Handbook 2026-27 DRAFT",
+      "url": "https://www.riacademies.net/Downloads/Student_Family%20Handbook%202026-2712.pdf",
+      "schoolYear": "2026-27",
+      "pages": 97,
+      "schools": 4,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "52b92677c4df8950",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "known",
+      "title": "2026-2027 Cerro Gordo Elementary School Parent/Student Handbook",
+      "url": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 74,
+      "schools": 1,
+      "grades": [
+        "PK-5"
+      ],
+      "known": [
+        {
+          "page": 40,
+          "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess."
+        }
+      ]
+    },
+    {
+      "docId": "75bbea67c4cf74db",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "known",
+      "title": "26-27 CA Henning Elementary Student Handbook _Final PDF",
+      "url": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+      "schoolYear": "2026-27",
+      "pages": 45,
+      "schools": 1,
+      "grades": [
+        "PK-5"
+      ],
+      "known": [
+        {
+          "page": 22,
+          "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence"
+        },
+        {
+          "page": 23,
+          "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege"
+        }
+      ]
+    },
+    {
+      "docId": "1ced40ebbe8aa1fb",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "known",
+      "title": "26.27 Beardstown District Handbook",
+      "url": "https://www.beardstown.com/vimages/shared/vnews/stories/58bec9ffdaf48/26.27%20Beardstown%20District%20Handbook%20.pdf",
+      "schoolYear": "2026-27",
+      "pages": 79,
+      "schools": 2,
+      "grades": [
+        "5-12",
+        "PK-4"
+      ],
+      "known": [
+        {
+          "page": 55,
+          "quote": "Teacher issued detention before/after school/during recess"
+        }
+      ]
+    },
+    {
+      "docId": "91bb89e625ef3523",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "known",
+      "title": "2026-2027 | Student & Family Handbook",
+      "url": "https://www.sd735.org/handbook/files/documents/PRINT_2627.pdf",
+      "schoolYear": "2026-27",
+      "pages": 103,
+      "schools": 2,
+      "grades": [
+        "1-5",
+        "PK-K"
+      ],
+      "known": [
+        {
+          "page": 18,
+          "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events)."
+        }
+      ]
+    },
+    {
+      "docId": "218e425a36c9c73b",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "known",
+      "title": "26-27 Silver Creek Elementary Student Handbook",
+      "url": "https://docs.google.com/document/d/1SCli5ZxzfeftsZDCtnALFs9KwUffyJG-4ttCU5iO2L0/edit",
+      "schoolYear": "2026-27",
+      "pages": 48,
+      "schools": 1,
+      "grades": [
+        "PK-5"
+      ],
+      "known": [
+        {
+          "page": 23,
+          "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege"
+        }
+      ]
+    },
+    {
+      "docId": "4ebf76cf35608845",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "known",
+      "title": "Bartelso Student-Parent Handbook",
+      "url": "https://www.bartelsobraves.com/uploads/2/9/4/6/29464495/bartelso_student-parent_handbook_2026-2027.pdf",
+      "schoolYear": "2026-27",
+      "pages": 53,
+      "schools": 1,
+      "grades": [
+        "PK-8"
+      ],
+      "known": [
+        {
+          "page": 28,
+          "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules"
+        }
+      ]
+    },
+    {
+      "docId": "d9e48669beebad5b",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "2024-2025 Student - Parent Handbook",
+      "url": "https://www.sv196.org/UserFiles/Servers/Server_5786889/File/Handbooks/Elem-Jr%20High%20Handbook%20(2024-2025).pdf",
+      "schoolYear": "2024-25",
+      "pages": 85,
+      "schools": 1,
+      "grades": [
+        "PK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "1ec720e57d25a589",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "26-27 Parent-Student Handbook (English)",
+      "url": "https://resources.finalsite.net/images/v1782791984/lz95org/cn3u1hdqzpthpmgenpns/26-27Parent-StudentHandbookFINAL.pdf",
+      "schoolYear": "2026-27",
+      "pages": 100,
+      "schools": 5,
+      "grades": [
+        "K-5",
+        "PK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "3b7773e58bb11644",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "26-27 Elementary Handbook",
+      "url": "https://www.southeastern337.com/UserFiles/Servers/Server_1009717/File/District/2026-2027/Misc/26-27%20Elementary%20Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 77,
+      "schools": 2,
+      "grades": [
+        "5-12",
+        "PK-4"
+      ],
+      "known": []
+    },
+    {
+      "docId": "bf4cf3d0549e9e64",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "District 97 Student-Family Handbook 2026-27",
+      "url": "https://www.op97.org/communications/files/documents/District%2097%20Student-Family%20Handbook%202026-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 71,
+      "schools": 8,
+      "grades": [
+        "K-5",
+        "PK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "3ea4cd3f2642a494",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "Student Handbook - Round Lake Cusd 116",
+      "url": "https://www.rlas-116.org/district-information/student-handbook",
+      "schoolYear": null,
+      "pages": 88,
+      "schools": 5,
+      "grades": [
+        "3-5",
+        "K-2",
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "8eb171d00090f7b8",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "Elementary_Student_Handbook.pdf",
+      "url": "https://resources.finalsite.net/images/v1758914423/naperville203org/oo2zbghmtca4wf58zvuk/Elementary_Student_Handbook.pdf",
+      "schoolYear": "2021-22",
+      "pages": 60,
+      "schools": 1,
+      "grades": [
+        "K-4"
+      ],
+      "known": []
+    },
+    {
+      "docId": "cd719c797a24181a",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "26/27 BES Student Handbook",
+      "url": "https://content.schoolinsites.com/api/documents/1cfea53794264872a0c96d3b4f9ca2a8.pdf",
+      "schoolYear": "2026-27",
+      "pages": 47,
+      "schools": 1,
+      "grades": [
+        "PK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "01db3e56a7411f6b",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "Student Handbook 2024-2025",
+      "url": "https://docs.google.com/document/d/1tgGaoEp8127TFZvDkVSgIamnrjvTvApnIEJiN23DPr8/edit",
+      "schoolYear": "2024-25",
+      "pages": 40,
+      "schools": 2,
+      "grades": [
+        "5-8",
+        "PK-4"
+      ],
+      "known": []
+    },
+    {
+      "docId": "9af9d6be690c47b3",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "Middle School Student Handbook",
+      "url": "https://www.geneva304.org/Downloads/Geneva%20Middle%20School%20Handbook%2026-272.pdf",
+      "schoolYear": "2026-27",
+      "pages": 51,
+      "schools": 2,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "09aa62278fc0a23c",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "GMS Handbook 2025/2026.docx",
+      "url": "https://resources.finalsite.net/images/v1758548935/queenbee16org/bbvf9vk4hutesczxdvac/GMSHandbook2025_2026docx.pdf",
+      "schoolYear": "2025-26",
+      "pages": 17,
+      "schools": 1,
+      "grades": [
+        "5-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "81855a42f2ef5dfa",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "2026-2027 Student Handbook",
+      "url": "https://www.geneva304.org/Downloads/Geneva%20Elementary%20Handbook%2026-272.pdf?v=0",
+      "schoolYear": "2026-27",
+      "pages": 36,
+      "schools": 2,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "27003d235e48d8a9",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "Harlem School District 122 - District Student Handbook",
+      "url": "https://www.harlem122.org/district/parentsguardians/district-student-handbook",
+      "schoolYear": null,
+      "pages": 58,
+      "schools": 7,
+      "grades": [
+        "1-5",
+        "PK-K"
+      ],
+      "known": []
+    },
+    {
+      "docId": "4b13a9b02f5adb69",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "ESP Handbook 26-27",
+      "url": "https://docs.google.com/document/d/1LcTWwT1miXbTnfziZvawnOqpvbJLCmOMuMJ2I7E5AS4/edit",
+      "schoolYear": "2026-27",
+      "pages": 60,
+      "schools": 7,
+      "grades": [
+        "K-5",
+        "PK-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "2ceb4e7eddf62f08",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "WB Parent/Student Handbook 2026-2027sy",
+      "url": "https://docs.google.com/document/d/1WfFk61CcBTpyPtJkNoAuebahOZJlQvm9tUwDoZYo0Dc/edit",
+      "schoolYear": "2026-27",
+      "pages": 70,
+      "schools": 2,
+      "grades": [
+        "5-8",
+        "PK-4"
+      ],
+      "known": []
+    },
+    {
+      "docId": "ef2ca2dbd6f50b82",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "EPS Student-Parent Handbook 26-27",
+      "url": "https://docs.google.com/document/d/1EBV-C7VHi3NtuC0Mx_9rnPNL0yXSaSl3TJxg8qAhOBw/edit",
+      "schoolYear": "2026-27",
+      "pages": 51,
+      "schools": 4,
+      "grades": [
+        "K-5",
+        "PK-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "42b2744afe94d257",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "Y27 Polaris Family Handbook",
+      "url": "https://www.pcachicago.org/wp-content/uploads/2026/10/Y27-Polaris-Family-Handbook.pdf",
+      "schoolYear": "2026-27",
+      "pages": 53,
+      "schools": 1,
+      "grades": [
+        "K-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "d82888568227cb84",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "2026-2027 Student Handbook Odin 722 .docx",
+      "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1364/Opsd/a92a101b-74c6-4d9c-9434-20457ac7f520/2026-2027-Student-Handbook-Odin-722-.docx.pdf?disposition=inline",
+      "schoolYear": "2026-27",
+      "pages": 62,
+      "schools": 1,
+      "grades": [
+        "PK-8"
+      ],
+      "known": []
+    },
+    {
+      "docId": "a5de973b8d2e21da",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "Darien 61- Parent-Student Handbook",
+      "url": "https://docs.google.com/document/d/1qwekPGXwWzTzqHA26ZFCt_DOkUAMhZuEZSHITQATZkQ/edit",
+      "schoolYear": null,
+      "pages": 51,
+      "schools": 2,
+      "grades": [
+        "3-5",
+        "PK-2"
+      ],
+      "known": []
+    },
+    {
+      "docId": "8ff6c258e21a3738",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "*District 102 Student Handbook 26-27",
+      "url": "https://docs.google.com/document/d/1gbajX1yU0tfTVudMpfB6b9nmbIwV93yVkJ2aTk56Fow/edit",
+      "schoolYear": "2026-27",
+      "pages": 69,
+      "schools": 5,
+      "grades": [
+        "1-6",
+        "K-6",
+        "PK-K"
+      ],
+      "known": []
+    },
+    {
+      "docId": "b865379e15537e7e",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "ParentStudentHandbook9-8-26_English.pdf",
+      "url": "https://resources.finalsite.net/images/v1788897342/esd20org/ktrnz0emofsvah12599y/ParentStudentHandbook9-8-26_English.pdf",
+      "schoolYear": null,
+      "pages": 66,
+      "schools": 2,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    },
+    {
+      "docId": "1ad979d5e91c7393",
+      "state": "IL",
+      "ruleId": "il-recess",
+      "stratum": "clean",
+      "title": "ParentHandbookKingsley26-27.pdf",
+      "url": "https://resources.finalsite.net/images/v1785512181/naperville203org/ltpd7o4m08ctrxce4xqr/ParentHandbookKingsley26-27.pdf",
+      "schoolYear": "2026-27",
+      "pages": 11,
+      "schools": 1,
+      "grades": [
+        "K-5"
+      ],
+      "known": []
+    }
+  ]
+}

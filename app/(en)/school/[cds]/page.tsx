@@ -3,6 +3,7 @@ import { howChecked } from "@/lib/ui/logic";
 import { sameWordsFor } from "@/lib/ui/reuse";
 import { timeRow } from "@/lib/ui/history";
 import Link from "next/link";
+import { PageHead } from "@/components/page-head";
 import { districtHref } from "@/lib/ui/district";
 import { notFound } from "next/navigation";
 import { lawExcerptFor } from "@/app/_lib/law";
@@ -17,7 +18,7 @@ import { DEFIANCE_LAW } from "@/app/_lib/proof";
 import { practiceForSchool } from "@/lib/ui/practice";
 import { SavedCopies } from "@/components/saved-copies";
 import { FixCheck } from "@/components/fix-check";
-import { fixForFinding, loadFixState } from "@/lib/ui/history-fix";
+import { countsAnotherLink, fixForFinding, loadFixState } from "@/lib/ui/history-fix";
 import type { SchoolResult } from "@/lib/schema";
 import { LawHeading, LawsWeCheck } from "@/components/laws";
 import { firstSentence, openElsewhere, partialGrades } from "@/lib/ui/laws";
@@ -41,6 +42,10 @@ import { groupByLaw, mergeRepeats, schoolLaws } from "@/lib/ui/laws";
 import { cardText, formatDate, getLang, href, t, keepShortEnding } from "@/lib/ui/i18n";
 import { DocFile } from "@/components/doc-file";
 import { displayTitle, whoseHandbook } from "@/lib/ui/doc-title";
+
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
 
 // Prerender schools that have results (up to a cap); every other school page renders on first visit.
 const PRERENDER_CAP = 2000;
@@ -160,7 +165,8 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
 
   return (
     <div className="flex flex-col gap-14">
-      <header className="flex flex-col gap-3">
+      <PageHead className="-mb-4">
+        <div className="flex flex-col gap-3">
         <p>
           <Link href={href("/")} className="text-ink-soft underline">
             {t("school.back")}
@@ -179,13 +185,14 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
           {school.charter && <>, {t("school.charter").toLowerCase()}</>}
         </p>
         {summary && <p className="mt-2 max-w-[40ch] text-[1.35rem] leading-snug font-semibold">{summary}</p>}
-      </header>
+        </div>
+      </PageHead>
 
       {deadlaw && <RepealedNote rows={repealedRows} totals={deadlaw.totals} scope="school" />}
 
       {panel && (
         <section
-          className={`rounded-md p-6 sm:p-8 ${panel.tone === "fixed" ? "bg-fixed-soft" : "bg-chalk-deep"}`}
+          className={`rounded-md p-6 sm:p-8 ${panel.tone === "fixed" ? "bg-fixed-soft" : "bg-desk"}`}
         >
           <h2 className={`display text-[1.75rem] leading-tight ${panel.tone === "fixed" ? "text-fixed" : ""}`}>
             {panel.title}
@@ -209,6 +216,9 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
                 const n = findingNumber.get(finding.id) ?? 0;
                 const history = loadSavedHistory([finding]);
                 const fix = fixForFinding(fixFile, finding);
+                const copiesId = n === 0 ? "saved-copies" : `saved-copies-${n + 1}`;
+                // The box and the list can count two different links to the handbook; then each says which one.
+                const otherLink = Boolean(history && fix && countsAnotherLink(fix, history));
                 const card = (
                   <FindingCard
                     key={finding.id}
@@ -223,8 +233,15 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
                     showPlain={hasMoreThanFirstSentence(cardText(rule.plain, getLang()).text)}
                     pictures={evidenceFor(loadEvidence(), finding.id)}
                     timeRow={history ? null : timeRow(loadHistoryRow(finding))}
-                    fixCheck={fix && <FixCheck view={fix} />}
-                    howChecked={howChecked(loadLogicChecks(), finding)}
+                    fixCheck={
+                      fix && (
+                        <FixCheck
+                          view={fix}
+                          otherList={otherLink && history ? { copies: history.copies, id: copiesId } : null}
+                        />
+                      )
+                    }
+                    howChecked={howChecked(loadLogicChecks(), finding, school)}
                     sameWords={sameWordsFor(loadReuse(), finding)}
                     alsoIn={(repeats.get(finding.id) ?? []).map((r) => ({
                       doc: docs.find((d) => d.id === r.docId),
@@ -232,7 +249,7 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
                     }))}
                     history={
                       history && (
-                        <SavedCopies history={history} id={n === 0 ? "saved-copies" : `saved-copies-${n + 1}`} />
+                        <SavedCopies history={history} id={copiesId} otherLink={otherLink} />
                       )
                     }
                   />

@@ -45,7 +45,7 @@ export function TwoWays({ rows, worse, consensus }: TwoWaysProps) {
           </thead>
           <tbody>
             {rows.map((r) => (
-              <tr key={`${r.set}-${r.key}`} className="odd:bg-paper even:bg-chalk align-top">
+              <tr key={`${r.set}-${r.key}`} className="odd:bg-paper even:bg-page align-top">
                 <th scope="row" className="px-4 py-2.5 font-semibold">{name("set", r.set)}</th>
                 <td className="px-4 py-2.5">{name("key", r.key)}</td>
                 <td className="px-4 py-2.5 tnum">{r.today}</td>
@@ -71,7 +71,7 @@ export function TwoWays({ rows, worse, consensus }: TwoWaysProps) {
       )}
 
       {consensus && consensus.totals.length > 0 && (
-        <div className="mt-6 max-w-[70ch] rounded-md bg-chalk-deep p-5 sm:p-7 " data-testid="both-agree">
+        <div className="mt-6 max-w-[70ch] rounded-md bg-desk p-5 sm:p-7 " data-testid="both-agree">
           <p className="font-semibold">{t("twoWays.bothTitle")}</p>
           <ul className="mt-2 flex flex-col gap-1">
             {consensus.totals.map((row) => (

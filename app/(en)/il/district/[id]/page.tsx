@@ -4,6 +4,10 @@ import type { Metadata } from "next";
 import { StateDistrict, stateDistrictMeta } from "@/components/state-pages";
 import { loadStateDistrictIds } from "@/lib/ui/state-data";
 
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
+
 const PRERENDER_CAP = 100;
 // Cache Components needs at least one prerendered path; this id has the right shape and matches no district.
 const PLACEHOLDER_ID = "00000000000";

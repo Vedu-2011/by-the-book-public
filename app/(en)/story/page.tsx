@@ -165,7 +165,7 @@ function illinoisSlide(): Slide {
 }
 
 /**
- * The second California law, right after the numbers: one real sentence (hand-checked, see FEATURED_DEFIANCE_CDS) next
+ * The second California law, right after the numbers: one real sentence (reread by an AI assistant, see FEATURED_DEFIANCE_CDS) next
  * to § 48900(k), with how many handbooks have a clear match. Only while that card is on and has a clear result.
  */
 function defianceSlide(results: readonly SchoolResult[], counts: readonly LawCount[]): Slide | null {
@@ -325,7 +325,7 @@ export default function StoryPage() {
           </h2>
           <div className="sheet !bg-paper px-7 py-9 sm:px-14 sm:py-14">
             <p className="mb-6 text-right text-[clamp(0.9rem,1vw,1.15rem)] font-semibold text-ink tnum">{pageLabel}</p>
-            <blockquote className="font-book text-[clamp(1.7rem,3.2vw,3.5rem)] leading-[1.5] text-ink">
+            <blockquote className="font-law text-[clamp(1.7rem,3.2vw,3.5rem)] leading-[1.5] text-ink">
               <span className="marker marker-draw">{proof.finding.quote}</span>
             </blockquote>
           </div>
@@ -390,7 +390,7 @@ export default function StoryPage() {
   }
 
   // How the sentence was checked (the logic check), only where both paths say clear: its own step.
-  const checked = proof ? howChecked(loadLogicChecks(), proof.finding) : null;
+  const checked = proof ? howChecked(loadLogicChecks(), proof.finding, school ?? undefined) : null;
   if (checked && rule) {
     slides.push({
       key: "checked",
@@ -514,13 +514,13 @@ export default function StoryPage() {
               <li
                 key={step.key}
                 className={`flex flex-col gap-2 rounded-md p-5 ${
-                  step.by === "ai" ? "bg-marker-soft" : "bg-paper"
+                  step.by === "ai" ? "bg-pen-wash" : "bg-paper"
                 }`}
               >
                 <span className="flex items-center justify-between text-[0.9rem] font-bold text-ink-soft">
                   <span className="tnum">{i + 1}</span>
                   <span
-                    className={`tag ${step.by === "ai" ? "bg-ink text-marker" : "bg-chalk-deep text-ink"}`}
+                    className={`tag ${step.by === "ai" ? "bg-ink text-pen-tint" : "bg-desk text-ink"}`}
                   >
                     {t(`story.by.${step.by}`)}
                   </span>
@@ -644,7 +644,7 @@ export default function StoryPage() {
                 <ul className="mt-2 flex flex-col gap-1.5">
                   {group.laws.map((law) => (
                     <li key={law.id} className="flex flex-wrap items-baseline gap-x-4 gap-y-1">
-                      <span className="tag bg-ink text-marker">
+                      <span className="tag bg-ink text-pen-tint">
                         {t(`story.stage.${law.stage}`)}
                       </span>
                       <span className="text-[clamp(1.05rem,1.3vw,1.45rem)] font-semibold" lang={lawName(law).lang}>
@@ -658,7 +658,7 @@ export default function StoryPage() {
             ))}
           </div>
           <CheckNext laws={upcoming} headingId="story-next" size="story" className="mt-4" />
-          <p className="mt-4 max-w-[30ch] text-[clamp(1.5rem,2.6vw,2.8rem)] leading-tight font-bold">
+          <p className="mt-4 max-w-[30ch] text-[clamp(1.5rem,2.6vw,2.8rem)] lg:max-w-none lg:text-[2rem] leading-tight font-bold">
             {t("story.ending")}
           </p>
           <p className="mt-4 flex items-center gap-3">

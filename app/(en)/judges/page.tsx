@@ -13,13 +13,18 @@ import { labelledBenchRows } from "@/components/accuracy-test";
 import type { BenchFile } from "@/lib/ui/bench";
 import { caRepealTotal } from "@/lib/ui/deadlaw";
 import { pickExamples } from "@/lib/ui/check-view";
-import { loadAllResults, loadBaseline, loadBench, loadCalls, loadDeadlaw, loadDefianceBenchAnyGate, loadIndex, loadSavedTimeline, loadSchool } from "@/lib/ui/data";
+import { loadAllResults, loadBaseline, loadBench, loadCalls, loadDeadlaw, loadDefianceBenchAnyGate, loadIndex, loadSavedTimeline, loadSchool, loadWholeV2 } from "@/lib/ui/data";
 import { AiSteps } from "@/components/ai-steps";
 import { ExtensionGet } from "@/components/extension-get";
+import { WholeV2Headline } from "@/components/whole-v2-headline";
+import { WholeV2Table } from "@/components/whole-v2-table";
 import { BaselineCiTable, CoverageTable, RightWithRange, type PrecisionRow } from "@/components/rigor-tables";
 import { ExpertShowcase } from "@/components/expert-showcase";
 import { formatDate, formatNumber as n, href, t, tCount } from "@/lib/ui/i18n";
-import { isIlLive, loadIlBench, loadIlIndex, stateSummaries, totalHeadline } from "@/lib/ui/state-data";
+import { isIlLive, isStateLive, loadIlBench, loadIlIndex, loadStateBench, stateSummaries, totalHeadline } from "@/lib/ui/state-data";
+
+// docs/EVAL.md: `npm run eval` re-checks 15 real hidden-test cases with no API key.
+const EVAL_DOC = "https://github.com/Vedu-2011/by-the-book-public/blob/main/docs/EVAL.md";
 
 export function generateMetadata(): Metadata {
   return { title: t("judges.title"), description: t("judges.metaDescription") };
@@ -122,6 +127,11 @@ export default function JudgesPage() {
       ...r,
       state: t("states.IL"),
     })),
+    // Minnesota and Oklahoma: their own hidden census test (states/<x>/bench.json). Listed only when that test passed its gate.
+    ...(["MN", "OK"] as const).flatMap((code) => {
+      const bench = isStateLive(code) ? loadStateBench(code) : null;
+      return hiddenRows(bench, bench?.gate?.passed).map((r) => ({ ...r, state: t(`states.${code}`) }));
+    }),
   ];
   // Precision per live law for the coverage table: every answer key's hidden-set row (defiance included, gate or not).
   const frozenRows = (bench: BenchFile | null, ruleId: string): PrecisionRow[] =>
@@ -130,9 +140,12 @@ export default function JudgesPage() {
     ...frozenRows(loadBench(), "recess-punishment"),
     ...frozenRows(loadDefianceBenchAnyGate(), "defiance-suspension"),
     ...(isIlLive() ? frozenRows(loadIlBench(), "il-recess") : []),
+    ...(isStateLive("MN") ? frozenRows(loadStateBench("MN"), "mn-recess") : []),
+    ...(isStateLive("OK") ? frozenRows(loadStateBench("OK"), "ok-recess") : []),
   ];
   const calls = loadCalls();
   const baseline = loadBaseline();
+  const wholeV2 = loadWholeV2();
   // The headline is the lowest of the checks (never a sum: two keys score the same calls); every check is listed under it.
   const lowest = [...benchRows].sort((a, b) => (a.precision ?? 0) - (b.precision ?? 0))[0];
 
@@ -148,6 +161,7 @@ export default function JudgesPage() {
       <header className="flex flex-col gap-3">
         <h1 className="display text-[2.6rem] leading-[1] sm:text-[4rem]">{t("judges.title")}</h1>
         <p className="max-w-[48ch] text-[1.35rem] leading-snug font-semibold">{t("judges.intro")}</p>
+        {wholeV2 && <WholeV2Headline file={wholeV2} />}
       </header>
 
       <section aria-labelledby="numbers">
@@ -263,6 +277,8 @@ export default function JudgesPage() {
 
       {calls && <CoverageTable calls={calls} precision={precision} />}
 
+      {wholeV2 && <WholeV2Table file={wholeV2} />}
+
       {baseline && <BaselineCiTable file={baseline} />}
 
       <ExpertShowcase />
@@ -286,6 +302,11 @@ export default function JudgesPage() {
             <Link href={href("/data")} className="font-semibold text-ink underline">
               {t("judges.moreData")}
             </Link>
+          </li>
+          <li>
+            <a href={EVAL_DOC} className="font-semibold text-ink underline">
+              {t("judges.moreEval")}
+            </a>
           </li>
         </ul>
       </nav>

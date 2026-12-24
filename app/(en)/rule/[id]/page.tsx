@@ -1,3 +1,4 @@
+import { PageHead } from "@/components/page-head";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { lawExcerptFor, lawParts } from "@/app/_lib/law";
@@ -7,6 +8,10 @@ import { cardState } from "@/lib/ui/states";
 import { isOfficialLawUrl } from "@/lib/ui/law-text";
 import { cardText, formatDate, getLang, t, tCount } from "@/lib/ui/i18n";
 import { lawTitle } from "@/components/laws";
+
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
 
 export function generateStaticParams() {
   return loadRuleIds().map((id) => ({ id }));
@@ -54,17 +59,19 @@ async function RuleContent({ params }: { params: PageProps<"/rule/[id]">["params
 
   return (
     <article className="flex flex-col gap-14">
-      <header className="max-w-4xl">
+      <PageHead>
+        <div className="max-w-4xl">
         <p className="font-semibold text-ink-soft">{rule.law.cite}</p>
         {/* The same plain name the home page links from ("Recess can't be taken away as punishment"); the card's own
             title (Spanish on /es when it has one) only for a law that has no plain name yet. */}
-        <h1 className="display mt-3 text-[2.4rem] leading-[1.02] sm:text-[3.6rem]" lang={lawTitle(rule).lang}>
+        <h1 className="display mt-3 text-[1.9rem] leading-[1.05] sm:text-[3.6rem]" lang={lawTitle(rule).lang}>
           {lawTitle(rule).text}
         </h1>
         {rule.status === "draft" && (
-          <p className="mt-5 max-w-2xl rounded-xl bg-marker-soft px-4 py-3 font-bold">{t("rule.draft")}</p>
+          <p className="mt-5 max-w-2xl rounded-xl bg-pen-wash px-4 py-3 font-bold">{t("rule.draft")}</p>
         )}
-      </header>
+      </div>
+      </PageHead>
 
       <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] lg:items-start">
         <div className="flex flex-col gap-10">
@@ -92,10 +99,10 @@ async function RuleContent({ params }: { params: PageProps<"/rule/[id]">["params
               <p className="mt-3 text-[1.2rem] font-semibold">{tCount("rule.handbooksClear", handbooksClear)}</p>
               <p className="mt-2 text-ink-soft">{t("rule.perSchoolNote")}</p>
               <ul className="mt-4 flex flex-wrap gap-2.5">
-                <li className="tag bg-ink text-marker">
+                <li className="tag bg-ink text-pen-tint">
                   {tCount("rule.countClear", clear)}
                 </li>
-                <li className="tag bg-marker-soft">
+                <li className="tag bg-pen-wash">
                   {tCount("rule.countPossible", possible)}
                 </li>
                 {fixed > 0 && (
@@ -134,14 +141,14 @@ async function RuleContent({ params }: { params: PageProps<"/rule/[id]">["params
                   <figcaption className="text-[0.95rem] font-semibold text-ink-soft">{t("rule.keyPart")}</figcaption>
                   <blockquote
                     lang="en"
-                    className="mt-2 rounded-xl bg-marker-soft px-5 py-4 font-book text-[1.05rem] leading-[1.75] whitespace-pre-line text-ink"
+                    className="mt-2 rounded-xl bg-pen-wash px-5 py-4 font-law text-[1.05rem] leading-[1.75] whitespace-pre-line text-ink"
                   >
                     {keyPart}
                   </blockquote>
                 </figure>
               )}
               <div
-                className="mt-5 flex max-h-[36rem] flex-col gap-3 overflow-y-auto rounded-md bg-paper/70 p-5 font-book text-[1.02rem] leading-[1.75]"
+                className="mt-5 flex max-h-[36rem] flex-col gap-3 overflow-y-auto rounded-md bg-paper/70 p-5 font-law text-[1.02rem] leading-[1.75]"
                 tabIndex={0}
                 aria-label={t("rule.lawTextLabel")}
                 lang="en"

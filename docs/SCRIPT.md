@@ -1,11 +1,11 @@
-# By the Book — demo video script (one video for Arbiter, FRONTIER//26, GenHacks and ForgeHacks)
+# By the Book — demo video script (one video for Arbiter, FRONTIER//26 and GenHacks)
 
 Target: **2:30–2:45 spoken**, read at a normal pace (about 140 words a minute). Arbiter needs 2–3 minutes; GenHacks allows
 up to 3:00. Keep the cut between **2:05 and 2:55**. Vedhanth reads it in his own voice (ask before using an AI voice).
 Clips: `GenHacks/_video/clips/` (shot list: `docs/SHOTLIST.md`). Every number here is from the live
 `/api/v1/stats`, `public-data/live/` or `docs/CLAIMS.md`; every quote is in `docs/SOURCES.md` → People quoted.
 
-Word count of the spoken lines below: 386 → about 2:35 at 150 words a minute, 2:45 at 140. If a read-through runs over 2:45, cut the Spanish line first, then the Thompson quote.
+Word count of the spoken lines below: 386 before the v2b cut (job 097c removed one 8-word sentence about testing every law first, so 378) → about 2:35 at 150 words a minute, 2:45 at 140. If a read-through runs over 2:45, cut the Spanish line first, then the Thompson quote.
 
 ---
 
@@ -37,7 +37,7 @@ Claude reads a few short passages and fills in a form: what happens, to which gr
 
 **[1:30 — clip c08, method page accuracy section]**
 
-I test each law before it goes live. California recess: 20 of 21 clear calls right on one answer key, 18 of 20 on a blind one. Illinois: 22 of 22 and 21 of 22. The defiance check isn't there yet, and the site says so.
+California recess: 20 of 21 clear calls right on one answer key, 18 of 20 on a blind one. Illinois: 22 of 22 and 21 of 22. The defiance check isn't there yet, and the site says so.
 
 **[1:50 — clip c05 search, then c09 Spanish]**
 

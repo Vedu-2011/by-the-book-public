@@ -14,7 +14,25 @@ export interface SearchSchool {
 
 export const SEARCH_INDEX_URL = "/search-index.json";
 
+// Parents type "OHara" or "O Hara" for O'Hara, and "Canada" for Cañada: index the joined and the split spelling,
+// and fold accents on both sides (the search box and the index use the same options).
+const APOSTROPHES = /['\u2019\u2018`]/g;
+const MARK = "\u0001";
+const SPACE_OR_PUNCTUATION = /[\n\r\p{Z}\p{P}]+/u;
+const foldAccents = (term: string) => term.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const tokenizeWithApostrophes = (text: string): string[] =>
+  text
+    .replace(APOSTROPHES, MARK)
+    .split(SPACE_OR_PUNCTUATION)
+    .filter(Boolean)
+    .flatMap((word) => {
+      const parts = word.split(MARK).filter(Boolean);
+      return parts.length > 1 ? [parts.join(""), ...parts] : parts;
+    });
+
 export const SEARCH_OPTIONS: Options<SearchSchool> = {
+  tokenize: tokenizeWithApostrophes,
+  processTerm: foldAccents,
   idField: "cds",
   fields: ["name", "district", "city"],
   storeFields: ["cds", "name", "district", "city", "state"],

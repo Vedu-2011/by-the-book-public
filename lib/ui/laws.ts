@@ -59,10 +59,11 @@ export interface SchoolLaw {
 }
 
 // Grade order: preschool before TK/K (0), then 1–12 (same order as engine/doc-schools gradesFit).
-function gradeRank(grade: string): number {
+export function gradeRank(grade: string): number {
   const g = grade.trim().toUpperCase();
   if (g === "PK" || g === "EC") return -1;
   if (g === "TK" || g === "K" || g === "P") return 0;
+  if (g === "ADULT") return 13; // adult-education and special-ed programs run past grade 12
   return Number(g);
 }
 

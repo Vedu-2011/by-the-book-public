@@ -11,6 +11,7 @@ import {
   loadAllResults,
   loadIndex,
   loadLogicChecks,
+  loadSchools,
   loadSelfCheckFiles,
 } from "@/lib/ui/data";
 import { formatNumber as n, href, t, tCount, translator } from "@/lib/ui/i18n";
@@ -25,7 +26,8 @@ import {
   headlineDoubleConfirmed,
   trapSummary,
 } from "@/lib/ui/self-checks";
-import { loadOtherStateResults, loadStateIndex } from "@/lib/ui/state-data";
+import { isStateLive, loadOtherStateResults, loadStateIndex, loadStateSchools } from "@/lib/ui/state-data";
+import { OTHER_STATES } from "@/lib/ui/states";
 
 export function generateMetadata(): Metadata {
   return { title: t("selfChecks.title"), description: t("selfChecks.metaDescription") };
@@ -109,6 +111,10 @@ export default function HowWeCheckPage() {
   const indexes = { CA: loadIndex()?.generatedAt, IL: loadStateIndex("IL")?.generatedAt };
   // Every published finding, all four states: the headline and the "two readers" line count the same set.
   const findings = [...loadAllResults(), ...loadOtherStateResults()].flatMap((r) => r.findings);
+  // Each finding's school, so the replay count matches what the school pages show (lib/ui/logic howChecked).
+  const schoolsByCds = new Map<string, { gradeLow: string; gradeHigh: string }>(
+    [...loadSchools(), ...OTHER_STATES.filter(isStateLive).flatMap((code) => loadStateSchools(code))].map((s) => [s.cds, s]),
+  );
   const siteClear = findings.filter((f) => f.level === "clear").length;
 
   const checkers = checkersAgree(files.logicRows);
@@ -186,7 +192,7 @@ export default function HowWeCheckPage() {
           state={checks.length > 0 ? "shown" : "rebuilding"}
           number={t("selfChecks.replayNumber", {
             files: n(checks.length),
-            findings: n(findingsWithPanel(checks, findings)),
+            findings: n(findingsWithPanel(checks, findings, (cds) => schoolsByCds.get(cds))),
           })}
           notPassed={
             <p>{staleChecks > 0 ? t("selfChecks.replayStale", { n: n(staleChecks) }) : t("selfChecks.noneFail")}</p>

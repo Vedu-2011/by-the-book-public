@@ -29,8 +29,8 @@ export function CheckProgress({ progress }: { progress: ProgressSoFar }) {
                 step.state === "done"
                   ? "bg-fixed text-paper"
                   : step.state === "now"
-                    ? "bg-marker text-ink motion-safe:animate-pulse"
-                    : "bg-chalk-deep"
+                    ? "bg-pen-tint text-ink motion-safe:animate-pulse"
+                    : "bg-desk"
               }`}
             >
               {step.state === "done" ? "✓" : i + 1}

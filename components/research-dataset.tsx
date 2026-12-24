@@ -2,12 +2,13 @@
 import Link from "next/link";
 import { DataTable } from "@/components/data-table";
 import { formatDate, formatNumber, href, t } from "@/lib/ui/i18n";
+import { STARTER_NOTEBOOK_HREF, STARTER_R_HREF } from "@/lib/ui/starter";
 import { combinedFiles, type Manifest, type ManifestFile } from "@/lib/ui/research";
 
 export const SITE_DATA_URL = "https://getbythebook.vercel.app/data";
 export const REPORT_URL = "https://github.com/Vedu-2011/by-the-book-public/issues/new?title=Data%20error%3A%20";
 const FILE_BASE = "/data/files/";
-const ROW_KEY: Record<string, string> = { handbooks: "data.rowHandbooks", findings: "data.rowFindings", laws: "data.rowLaws" };
+const ROW_KEY: Record<string, string> = { handbooks: "data.rowHandbooks", findings: "data.rowFindings", laws: "data.rowLaws", "state-laws": "data.rowStateLaws" };
 
 export function formatBytes(bytes: number): string {
   if (bytes < 1024 * 1024) return `${formatNumber(Math.max(1, Math.round(bytes / 1024)))} KB`;
@@ -17,12 +18,13 @@ export function formatBytes(bytes: number): string {
 /** The suggested citation, built from the manifest (APA-style data set entry). */
 export function suggestedCitation(m: Manifest): string {
   const year = (m.released ?? "").slice(0, 4);
-  return `By the Book contributors (${year}). ${m.name}, version ${m.version} [Data set]. ${SITE_DATA_URL}`;
+  const released = m.released ? ` (released ${m.released})` : "";
+  return `By the Book contributors (${year}). ${m.name}, version ${m.version}${released} [Data set]. ${SITE_DATA_URL}`;
 }
 
 function FileLink({ file, label }: { file: ManifestFile; label: string }) {
   return (
-    <a href={`${FILE_BASE}${file.file}`} download className="font-semibold text-ink underline">
+    <a href={`${FILE_BASE}${file.file}`} download className="inline-block py-1 font-semibold text-ink underline">
       {label} <span className="text-ink-soft">({formatBytes(file.bytes)})</span>
       <span className="sr-only"> {file.file}</span>
     </a>
@@ -90,10 +92,20 @@ export function ResearchDataset({ manifest }: { manifest: Manifest }) {
             {t("data.manifestLink")}
           </a>
         </li>
+        <li data-testid="starter-links">
+          {t("data.starterIntro")}{" "}
+          <a href={STARTER_NOTEBOOK_HREF} download className="font-semibold text-ink underline">
+            {t("data.starterPython")}
+          </a>{" "}
+          ·{" "}
+          <a href={STARTER_R_HREF} download className="font-semibold text-ink underline">
+            {t("data.starterR")}
+          </a>
+        </li>
       </ul>
 
-      <h3 className="mt-4 text-[1.25rem] font-bold">{t("data.citeTitle")}</h3>
-      <p className="max-w-[68ch] rounded-md bg-chalk-deep px-4 py-3" data-testid="data-citation">
+      <h3 id="cite" className="mt-4 scroll-mt-8 text-[1.25rem] font-bold">{t("data.citeTitle")}</h3>
+      <p className="max-w-[68ch] rounded-md bg-desk px-4 py-3" data-testid="data-citation" lang="en">
         {suggestedCitation(manifest)}
       </p>
       <p className="max-w-[68ch] text-[0.95rem]">

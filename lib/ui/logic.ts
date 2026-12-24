@@ -2,6 +2,7 @@
 // Only the fields the panel shows are read. A panel only where today's decision AND the logic check both say clear and
 // the second checker agreed: no panel where the two paths differ. Never "proof", "proved" or "guaranteed".
 import { z } from "zod";
+import { gradeRank } from "@/lib/ui/laws";
 
 export const LogicCheckSchema = z.object({
   findingId: z.string(),
@@ -46,16 +47,35 @@ export interface HowChecked {
   wordsFound: { words: string; page: number }[];
 }
 
-/** The panel for a published finding, or null (not clear today, no check file, the paths differ, or no test case). */
+/**
+ * Does the school teach the made-up student's grade ("TK", "kindergarten", "grade 3" from engine/logic/vocab gradeName)?
+ * True when either side can't be read, so an odd grade never hides a panel by itself.
+ */
+export function schoolHasCaseGrade(caseGrade: string, school: { gradeLow: string; gradeHigh: string }): boolean {
+  const named = /^grade (\d{1,2})$/.exec(caseGrade);
+  const grade = caseGrade === "TK" || caseGrade === "kindergarten" ? 0 : named ? Number(named[1]) : NaN;
+  const [low, high] = [gradeRank(school.gradeLow), gradeRank(school.gradeHigh)];
+  if (![grade, low, high].every(Number.isFinite)) return true;
+  return grade >= low && grade <= high;
+}
+
+/**
+ * The panel for a published finding, or null (not clear today, no check file, the paths differ, or no test case).
+ * With a school: also null when the test case's student is in a grade the school doesn't have. One check is shared by
+ * every school that uses the same handbook passage, so its case can take a grade from another school (review B8:
+ * "takes grade 3" on a grade 5–12 page). The finding's level still shows; only the walk-through is left out.
+ */
 export function howChecked(
   checks: readonly LogicCheck[],
   finding: { id: string; formerIds?: readonly string[]; level: string; status: string; quote?: string },
+  school?: { gradeLow: string; gradeHigh: string },
 ): HowChecked | null {
   if (finding.level !== "clear" || finding.status !== "open") return null;
   const ids = new Set([finding.id, ...(finding.formerIds ?? [])]);
   const check = checks.find((c) => c.findingIds.some((id) => ids.has(id)) || ids.has(c.findingId));
   if (!check || check.verdict !== "clear" || check.todaysDecision !== "clear" || !check.solverAgrees) return null;
   if (!check.testCase) return null;
+  if (school && !schoolHasCaseGrade(check.testCase.grade, school)) return null;
   return {
     replayId: check.findingId,
     page: check.page,
@@ -95,12 +115,16 @@ export function pageRanges(pages: readonly number[]): string {
   return parts.join(", ");
 }
 
-/** The published findings that get the panel (for the handoff and the tests). */
+/**
+ * The published findings that get the panel (for /how-we-check, the handoff and the tests). With `schoolOf`, each
+ * finding is counted the way its school page shows it (no panel when the case's grade isn't one the school has).
+ */
 export function findingsWithPanel(
   checks: readonly LogicCheck[],
-  findings: readonly { id: string; formerIds?: readonly string[]; level: string; status: string }[],
+  findings: readonly { id: string; cds?: string; formerIds?: readonly string[]; level: string; status: string }[],
+  schoolOf?: (cds: string) => { gradeLow: string; gradeHigh: string } | undefined,
 ): number {
-  return findings.filter((f) => howChecked(checks, f) !== null).length;
+  return findings.filter((f) => howChecked(checks, f, f.cds && schoolOf ? schoolOf(f.cds) : undefined) !== null).length;
 }
 
 export interface TwoWaysRow {

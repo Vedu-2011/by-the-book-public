@@ -1,0 +1,382 @@
+{
+  "rows": 1928,
+  "sources": [
+    {
+      "name": "CCD LEA directory",
+      "file": "ccd_lea_029_2425_w_1a_073025.zip",
+      "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_029_2425_w_1a_073025.zip",
+      "page": "https://nces.ed.gov/ccd/files.asp",
+      "year": "2024-25 (v1a)",
+      "bytes": 2830266,
+      "sha256": "2745169e4bc7cd53adff179830c3d4b9bb035ac79580ecea01ef389a161936a9",
+      "retrievedAt": "2026-12-23T09:19:58.370Z"
+    },
+    {
+      "name": "CCD LEA membership",
+      "file": "ccd_lea_052_2425_l_1a_073025.zip",
+      "url": "https://nces.ed.gov/ccd/Data/zip/ccd_lea_052_2425_l_1a_073025.zip",
+      "page": "https://nces.ed.gov/ccd/files.asp",
+      "year": "2024-25 (v1a)",
+      "bytes": 68497561,
+      "sha256": "501d72720a01c26e0e041cd3b1aa6653d0a94725ba0a1e85c42c4f183bc627ba",
+      "retrievedAt": "2026-12-23T09:27:45.262Z"
+    },
+    {
+      "name": "EDGE public LEA geocodes (locale)",
+      "file": "EDGE_GEOCODE_PUBLICLEA_2425.zip",
+      "url": "https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICLEA_2425.zip",
+      "page": "https://nces.ed.gov/programs/edge/Geographic/SchoolLocations",
+      "year": "2024-25",
+      "bytes": 8220921,
+      "sha256": "d7f89ec77c4819c62e0b37212cd4bf5d15b6e7873629f14d7fd1b01266ef287f",
+      "retrievedAt": "2026-12-23T09:20:42.930Z"
+    }
+  ],
+  "rates": [
+    {
+      "state": "CA",
+      "source": "handbook_dataset",
+      "wanted": 381,
+      "matched": 381
+    },
+    {
+      "state": "IL",
+      "source": "handbook_dataset",
+      "wanted": 209,
+      "matched": 209
+    },
+    {
+      "state": "MN",
+      "source": "handbook_dataset",
+      "wanted": 159,
+      "matched": 159
+    },
+    {
+      "state": "OK",
+      "source": "handbook_dataset",
+      "wanted": 67,
+      "matched": 66
+    },
+    {
+      "state": "AL",
+      "source": "national_sample",
+      "wanted": 16,
+      "matched": 16
+    },
+    {
+      "state": "AR",
+      "source": "national_sample",
+      "wanted": 16,
+      "matched": 16
+    },
+    {
+      "state": "AZ",
+      "source": "national_sample",
+      "wanted": 22,
+      "matched": 22
+    },
+    {
+      "state": "CA",
+      "source": "national_sample",
+      "wanted": 84,
+      "matched": 84
+    },
+    {
+      "state": "CO",
+      "source": "national_sample",
+      "wanted": 14,
+      "matched": 14
+    },
+    {
+      "state": "CT",
+      "source": "national_sample",
+      "wanted": 14,
+      "matched": 14
+    },
+    {
+      "state": "DC",
+      "source": "national_sample",
+      "wanted": 1,
+      "matched": 1
+    },
+    {
+      "state": "FL",
+      "source": "national_sample",
+      "wanted": 4,
+      "matched": 4
+    },
+    {
+      "state": "GA",
+      "source": "national_sample",
+      "wanted": 14,
+      "matched": 14
+    },
+    {
+      "state": "IA",
+      "source": "national_sample",
+      "wanted": 19,
+      "matched": 19
+    },
+    {
+      "state": "ID",
+      "source": "national_sample",
+      "wanted": 10,
+      "matched": 10
+    },
+    {
+      "state": "IL",
+      "source": "national_sample",
+      "wanted": 55,
+      "matched": 55
+    },
+    {
+      "state": "IN",
+      "source": "national_sample",
+      "wanted": 27,
+      "matched": 27
+    },
+    {
+      "state": "KS",
+      "source": "national_sample",
+      "wanted": 18,
+      "matched": 18
+    },
+    {
+      "state": "KY",
+      "source": "national_sample",
+      "wanted": 11,
+      "matched": 11
+    },
+    {
+      "state": "LA",
+      "source": "national_sample",
+      "wanted": 8,
+      "matched": 8
+    },
+    {
+      "state": "MA",
+      "source": "national_sample",
+      "wanted": 26,
+      "matched": 26
+    },
+    {
+      "state": "ME",
+      "source": "national_sample",
+      "wanted": 15,
+      "matched": 15
+    },
+    {
+      "state": "MI",
+      "source": "national_sample",
+      "wanted": 39,
+      "matched": 39
+    },
+    {
+      "state": "MN",
+      "source": "national_sample",
+      "wanted": 20,
+      "matched": 20
+    },
+    {
+      "state": "MO",
+      "source": "national_sample",
+      "wanted": 31,
+      "matched": 31
+    },
+    {
+      "state": "MS",
+      "source": "national_sample",
+      "wanted": 11,
+      "matched": 11
+    },
+    {
+      "state": "MT",
+      "source": "national_sample",
+      "wanted": 18,
+      "matched": 18
+    },
+    {
+      "state": "NC",
+      "source": "national_sample",
+      "wanted": 12,
+      "matched": 12
+    },
+    {
+      "state": "ND",
+      "source": "national_sample",
+      "wanted": 9,
+      "matched": 9
+    },
+    {
+      "state": "NE",
+      "source": "national_sample",
+      "wanted": 12,
+      "matched": 12
+    },
+    {
+      "state": "NH",
+      "source": "national_sample",
+      "wanted": 7,
+      "matched": 7
+    },
+    {
+      "state": "NJ",
+      "source": "national_sample",
+      "wanted": 42,
+      "matched": 42
+    },
+    {
+      "state": "NM",
+      "source": "national_sample",
+      "wanted": 7,
+      "matched": 7
+    },
+    {
+      "state": "NV",
+      "source": "national_sample",
+      "wanted": 1,
+      "matched": 1
+    },
+    {
+      "state": "NY",
+      "source": "national_sample",
+      "wanted": 72,
+      "matched": 72
+    },
+    {
+      "state": "OH",
+      "source": "national_sample",
+      "wanted": 49,
+      "matched": 49
+    },
+    {
+      "state": "OK",
+      "source": "national_sample",
+      "wanted": 38,
+      "matched": 38
+    },
+    {
+      "state": "OR",
+      "source": "national_sample",
+      "wanted": 11,
+      "matched": 11
+    },
+    {
+      "state": "PA",
+      "source": "national_sample",
+      "wanted": 36,
+      "matched": 36
+    },
+    {
+      "state": "RI",
+      "source": "national_sample",
+      "wanted": 1,
+      "matched": 1
+    },
+    {
+      "state": "SC",
+      "source": "national_sample",
+      "wanted": 8,
+      "matched": 8
+    },
+    {
+      "state": "SD",
+      "source": "national_sample",
+      "wanted": 14,
+      "matched": 14
+    },
+    {
+      "state": "TN",
+      "source": "national_sample",
+      "wanted": 16,
+      "matched": 16
+    },
+    {
+      "state": "TX",
+      "source": "national_sample",
+      "wanted": 81,
+      "matched": 81
+    },
+    {
+      "state": "UT",
+      "source": "national_sample",
+      "wanted": 4,
+      "matched": 4
+    },
+    {
+      "state": "VA",
+      "source": "national_sample",
+      "wanted": 7,
+      "matched": 7
+    },
+    {
+      "state": "VT",
+      "source": "national_sample",
+      "wanted": 10,
+      "matched": 10
+    },
+    {
+      "state": "WA",
+      "source": "national_sample",
+      "wanted": 31,
+      "matched": 31
+    },
+    {
+      "state": "WI",
+      "source": "national_sample",
+      "wanted": 31,
+      "matched": 31
+    },
+    {
+      "state": "WV",
+      "source": "national_sample",
+      "wanted": 1,
+      "matched": 1
+    },
+    {
+      "state": "WY",
+      "source": "national_sample",
+      "wanted": 7,
+      "matched": 7
+    },
+    {
+      "state": "CT",
+      "source": "state_crawl",
+      "wanted": 80,
+      "matched": 80
+    },
+    {
+      "state": "ME",
+      "source": "state_crawl",
+      "wanted": 62,
+      "matched": 62
+    },
+    {
+      "state": "SC",
+      "source": "state_crawl",
+      "wanted": 12,
+      "matched": 12
+    },
+    {
+      "state": "TN",
+      "source": "state_crawl",
+      "wanted": 30,
+      "matched": 30
+    },
+    {
+      "state": "WV",
+      "source": "state_crawl",
+      "wanted": 7,
+      "matched": 7
+    }
+  ],
+  "unmatched": [
+    {
+      "state": "OK",
+      "id": "72-E022",
+      "name": "UNDER THE CANOPY SCHOOL",
+      "source": "handbook_dataset",
+      "reason": "state code OK-72-E022 not in CCD and no exact name match"
+    }
+  ]
+}

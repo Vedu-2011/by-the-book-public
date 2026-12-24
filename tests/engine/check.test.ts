@@ -1,3 +1,4 @@
+import Anthropic from "@anthropic-ai/sdk";
 import { createHash } from "node:crypto";
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
@@ -139,6 +140,30 @@ describe("checkDocument", () => {
       expect(result.findings).toEqual([]);
       expect(result.notes[1]).toMatch(/cost limits/);
       await expect(readFile(join(dataDir, "ai-ledger.jsonl"), "utf8")).rejects.toMatchObject({ code: "ENOENT" });
+    } finally {
+      await rm(dataDir, { recursive: true, force: true });
+    }
+  });
+
+  it.each([
+    ["credit too low", Object.assign(new Error("400 Your credit balance is too low to access the Anthropic API."), { status: 400 })],
+    ["rate limit", Object.assign(new Error("429 rate_limit_error"), { status: 429 })],
+    ["overloaded", Object.assign(new Error("529 overloaded_error"), { status: 529 })],
+    ["can't connect", new Anthropic.APIConnectionError({ message: "Connection error." })],
+    ["timed out", new Anthropic.APIConnectionTimeoutError()],
+  ])("says the check is unavailable (not 'nothing found') when the AI refuses the first call: %s", async (_name, apiError) => {
+    const dataDir = await mkdtemp(join(tmpdir(), "bythebook-check-down-"));
+    const checkDocument = createCheckDocument({
+      extractPdf: async (_input, maxPages) => ({ pages: [{ page: 1, text: handbookText }].slice(0, maxPages), totalPages: 1 }),
+    });
+    try {
+      await expect(checkDocument({ pdfBytes: bytes }, {
+        mode: "live", dataDir, maxCostUsd: 0.05, model: "claude-haiku-5-5",
+        client: { messages: {
+          countTokens: async () => ({ input_tokens: 600 }),
+          create: async () => { throw apiError; },
+        } },
+      })).rejects.toThrow("not available right now");
     } finally {
       await rm(dataDir, { recursive: true, force: true });
     }

@@ -213,7 +213,7 @@ export function passesBadge(scores: { person: KeyScore; aiFrozen: (KeyScore | nu
   return { passed: parts.every((part) => part.passed), reason: parts.map((part) => part.reason).join("; ") };
 }
 
-export const PUBLIC_WORDING = "Tested on 100 hidden passages against two independent answer keys; a person labelled the 41 practice passages.";
+export const PUBLIC_WORDING = "Tested on 100 hidden passages against two AI answer keys; a person labelled the 41 practice passages.";
 
 async function readSchools(dataDir: string): Promise<School[]> {
   return (await readSchoolList(dataDir)) ?? [];

@@ -113,7 +113,7 @@ export function CountyMap({ schoolBase = "", width, height, counties, text }: Co
                   <li key={s.cds}>
                     <Link
                       href={href(`${schoolBase}/school/${s.cds}`)}
-                      className="block rounded-lg bg-paper px-4 py-2.5 no-underline hover:bg-marker-soft focus-visible:bg-marker-soft"
+                      className="block rounded-lg bg-paper px-4 py-2.5 no-underline hover:bg-pen-wash focus-visible:bg-pen-wash"
                     >
                       <span className="block font-bold">{s.name}</span>
                       <span className="block text-[0.9rem] text-ink-soft">{s.status}</span>

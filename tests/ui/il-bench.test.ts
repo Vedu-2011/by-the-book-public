@@ -25,7 +25,7 @@ describe("Illinois accuracy test (public-data/live/states/il/bench.json)", () =>
     const bench = loadIlBench();
     expect(bench).not.toBeNull();
     const html = renderToStaticMarkup(createElement(AccuracyTest, { bench, benchmarked: true }));
-    expect(html).toContain("Tested on 80 hidden passages against 2 independent AI answer keys; the keys decided 75 and 76 of them.");
+    expect(html).toContain("Tested on 80 hidden passages against 2 AI answer keys; the keys decided 75 and 76 of them.");
     expect(html).toContain("AI answer key 1");
     expect(html).toContain("AI answer key 2");
   });

@@ -19,7 +19,7 @@ export function RepealedNote({ rows, totals, scope }: RepealedNoteProps) {
     <aside
       aria-labelledby="repealed-note"
       data-testid="repealed-note"
-      className="rounded-md bg-chalk-deep p-5 sm:p-7"
+      className="rounded-md bg-desk p-5 sm:p-7"
     >
       <h2 id="repealed-note" className="display text-[1.5rem] leading-tight">
         {t("repealed.noteTitle")}

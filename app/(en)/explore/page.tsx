@@ -56,7 +56,7 @@ export default function ExplorePage() {
                   </span>
                 </p>
                 <div
-                  className="mt-1 flex h-4 overflow-hidden rounded-[3px] bg-chalk-deep"
+                  className="mt-1 flex h-4 overflow-hidden rounded-[3px] bg-desk"
                   style={{ width: `${(total / widest) * 100}%`, minWidth: "0.5rem" }}
                   aria-hidden="true"
                 >

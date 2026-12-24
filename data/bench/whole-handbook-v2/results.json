@@ -1,0 +1,4570 @@
+{
+  "round": 3,
+  "job": "081b",
+  "generatedAt": "2026-12-23T09:54:13.228Z",
+  "seed": "whole-v2-2026-12-23",
+  "handbooks": {
+    "total": 100,
+    "known": 23,
+    "clean": 77,
+    "CA": 73,
+    "IL": 27
+  },
+  "models": {
+    "plain": "claude-haiku-5-5",
+    "keyA": "claude-sonnet-5-5",
+    "keyB": "claude-opus-5-5"
+  },
+  "spentUsd": 5.8720695,
+  "capUsd": 30,
+  "alpha": 0.05,
+  "howToRead": "precision = flags the key calls a conflict / (those + flags the key calls not a conflict); flags on sentences the key marks unsure, or (scope recess) a conflict with another part of the law, count as neither. recall = key conflicts a system flagged. cleanFlagged = handbooks with no key conflict that got at least one wrong flag. handbooksCorrect = a handbook with a key conflict where at least one was flagged, or one without where nothing wrong was flagged. McNemar = exact two-sided test on the same handbooks / the same key conflicts.",
+  "quotesOnCitedPage": {
+    "by-the-book": {
+      "k": 29,
+      "n": 29,
+      "rate": 1,
+      "low": 0.8830302015002593,
+      "high": 1
+    },
+    "by-the-book-with-worth-a-look": {
+      "k": 29,
+      "n": 29,
+      "rate": 1,
+      "low": 0.8830302015002593,
+      "high": 1
+    },
+    "plain-ai": {
+      "k": 141,
+      "n": 147,
+      "rate": 0.9591836734693877,
+      "low": 0.9138179726364308,
+      "high": 0.9811614385642726
+    }
+  },
+  "coverage": {
+    "byTheBook": {
+      "handbooksWithWorthALook": 0,
+      "worthALookItems": 0,
+      "clearItems": 29
+    },
+    "plainAi": {
+      "handbooksCutAtSizeLimit": 0,
+      "hitOutputLimit": 0,
+      "unreadableAnswers": 0,
+      "usdPerHandbook": 0.006570015,
+      "secondsPerHandbook": 7.391789999999998
+    }
+  },
+  "agreement": {
+    "keyAItems": 121,
+    "keyBItems": 197,
+    "disagreements": 116,
+    "handbooksBothKeysConflict": 30,
+    "keyAHandbooksWithConflict": 31,
+    "keyBHandbooksWithConflict": 32,
+    "keyOutputLimit": 0
+  },
+  "tables": [
+    {
+      "key": "keyA",
+      "scope": "recess",
+      "group": "all",
+      "n": 100,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 49,
+            "rate": 0.6122448979591837,
+            "low": 0.4724599944352045,
+            "high": 0.7357098828826433
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 69,
+            "rate": 0,
+            "low": 3.469446951953614e-18,
+            "high": 0.05273725818905173
+          },
+          "handbooksCorrect": {
+            "k": 92,
+            "n": 100,
+            "rate": 0.92,
+            "low": 0.8500189229905127,
+            "high": 0.9589065385156194
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 19,
+          "positives": 31,
+          "negatives": 69
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 49,
+            "rate": 0.6122448979591837,
+            "low": 0.4724599944352045,
+            "high": 0.7357098828826433
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 69,
+            "rate": 0,
+            "low": 3.469446951953614e-18,
+            "high": 0.05273725818905173
+          },
+          "handbooksCorrect": {
+            "k": 92,
+            "n": 100,
+            "rate": 0.92,
+            "low": 0.8500189229905127,
+            "high": 0.9589065385156194
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 19,
+          "positives": 31,
+          "negatives": 69
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 50,
+            "n": 99,
+            "rate": 0.5050505050505051,
+            "low": 0.4082317028425853,
+            "high": 0.6014920020860226
+          },
+          "recall": {
+            "k": 45,
+            "n": 49,
+            "rate": 0.9183673469387755,
+            "low": 0.808108724034287,
+            "high": 0.9677971823322362
+          },
+          "cleanFlagged": {
+            "k": 23,
+            "n": 69,
+            "rate": 0.3333333333333333,
+            "low": 0.2335105070168671,
+            "high": 0.4507352457128168
+          },
+          "handbooksCorrect": {
+            "k": 77,
+            "n": 100,
+            "rate": 0.77,
+            "low": 0.6784561697712622,
+            "high": 0.8415673411969654
+          },
+          "flags": 147,
+          "right": 50,
+          "other": 21,
+          "unsure": 27,
+          "wrong": 49,
+          "misses": 4,
+          "positives": 31,
+          "negatives": 69
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 23,
+          "c": 8,
+          "p": 0.010673840530216694
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 15,
+          "p": 0.00006103515625000003
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 23,
+          "c": 8,
+          "p": 0.010673840530216694
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 15,
+          "p": 0.00006103515625000003
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "recess",
+      "group": "known",
+      "n": 23,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 37,
+            "rate": 0.8108108108108109,
+            "low": 0.6579530307016159,
+            "high": 0.9052002126968799
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 23,
+            "n": 23,
+            "rate": 1,
+            "low": 0.8568833815495731,
+            "high": 1
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 7,
+          "positives": 23,
+          "negatives": 0
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 37,
+            "rate": 0.8108108108108109,
+            "low": 0.6579530307016159,
+            "high": 0.9052002126968799
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 23,
+            "n": 23,
+            "rate": 1,
+            "low": 0.8568833815495731,
+            "high": 1
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 7,
+          "positives": 23,
+          "negatives": 0
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 37,
+            "n": 41,
+            "rate": 0.9024390243902439,
+            "low": 0.7745231869447662,
+            "high": 0.9614029151019106
+          },
+          "recall": {
+            "k": 34,
+            "n": 37,
+            "rate": 0.918918918918919,
+            "low": 0.7869932065071162,
+            "high": 0.9720394258995521
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 23,
+            "n": 23,
+            "rate": 1,
+            "low": 0.8568833815495731,
+            "high": 1
+          },
+          "flags": 50,
+          "right": 37,
+          "other": 2,
+          "unsure": 7,
+          "wrong": 4,
+          "misses": 3,
+          "positives": 23,
+          "negatives": 0
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 4,
+          "p": 0.125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 4,
+          "p": 0.125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "recess",
+      "group": "clean",
+      "n": 77,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 12,
+            "rate": 0,
+            "low": 2.7755575615628914e-17,
+            "high": 0.24249400665524085
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 69,
+            "rate": 0,
+            "low": 3.469446951953614e-18,
+            "high": 0.05273725818905173
+          },
+          "handbooksCorrect": {
+            "k": 69,
+            "n": 77,
+            "rate": 0.8961038961038961,
+            "low": 0.8081562490731851,
+            "high": 0.946407076352419
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 12,
+          "positives": 8,
+          "negatives": 69
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 12,
+            "rate": 0,
+            "low": 2.7755575615628914e-17,
+            "high": 0.24249400665524085
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 69,
+            "rate": 0,
+            "low": 3.469446951953614e-18,
+            "high": 0.05273725818905173
+          },
+          "handbooksCorrect": {
+            "k": 69,
+            "n": 77,
+            "rate": 0.8961038961038961,
+            "low": 0.8081562490731851,
+            "high": 0.946407076352419
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 12,
+          "positives": 8,
+          "negatives": 69
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 13,
+            "n": 58,
+            "rate": 0.22413793103448276,
+            "low": 0.1359366061140974,
+            "high": 0.3466111763891869
+          },
+          "recall": {
+            "k": 11,
+            "n": 12,
+            "rate": 0.9166666666666666,
+            "low": 0.646120088858883,
+            "high": 0.9851349055950829
+          },
+          "cleanFlagged": {
+            "k": 23,
+            "n": 69,
+            "rate": 0.3333333333333333,
+            "low": 0.2335105070168671,
+            "high": 0.4507352457128168
+          },
+          "handbooksCorrect": {
+            "k": 54,
+            "n": 77,
+            "rate": 0.7012987012987013,
+            "low": 0.5915055578793433,
+            "high": 0.7919610501238326
+          },
+          "flags": 97,
+          "right": 13,
+          "other": 19,
+          "unsure": 20,
+          "wrong": 45,
+          "misses": 1,
+          "positives": 8,
+          "negatives": 69
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 23,
+          "c": 8,
+          "p": 0.010673840530216694
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 11,
+          "p": 0.0009765624999999999
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 23,
+          "c": 8,
+          "p": 0.010673840530216694
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 11,
+          "p": 0.0009765624999999999
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "recess",
+      "group": "CA",
+      "n": 73,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 22,
+            "n": 22,
+            "rate": 1,
+            "low": 0.8513451253913791,
+            "high": 1
+          },
+          "recall": {
+            "k": 23,
+            "n": 32,
+            "rate": 0.71875,
+            "low": 0.5462549057408342,
+            "high": 0.8443541950225723
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 53,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06758198857654187
+          },
+          "handbooksCorrect": {
+            "k": 70,
+            "n": 73,
+            "rate": 0.958904109589041,
+            "low": 0.8859990837370165,
+            "high": 0.9859260596460794
+          },
+          "flags": 22,
+          "right": 22,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 9,
+          "positives": 20,
+          "negatives": 53
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 22,
+            "n": 22,
+            "rate": 1,
+            "low": 0.8513451253913791,
+            "high": 1
+          },
+          "recall": {
+            "k": 23,
+            "n": 32,
+            "rate": 0.71875,
+            "low": 0.5462549057408342,
+            "high": 0.8443541950225723
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 53,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06758198857654187
+          },
+          "handbooksCorrect": {
+            "k": 70,
+            "n": 73,
+            "rate": 0.958904109589041,
+            "low": 0.8859990837370165,
+            "high": 0.9859260596460794
+          },
+          "flags": 22,
+          "right": 22,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 9,
+          "positives": 20,
+          "negatives": 53
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 31,
+            "n": 70,
+            "rate": 0.44285714285714284,
+            "low": 0.3324952890930533,
+            "high": 0.55916448946812
+          },
+          "recall": {
+            "k": 28,
+            "n": 32,
+            "rate": 0.875,
+            "low": 0.7193169451834978,
+            "high": 0.9502986561251991
+          },
+          "cleanFlagged": {
+            "k": 17,
+            "n": 53,
+            "rate": 0.32075471698113206,
+            "low": 0.2109221407913507,
+            "high": 0.4548147985096737
+          },
+          "handbooksCorrect": {
+            "k": 56,
+            "n": 73,
+            "rate": 0.7671232876712328,
+            "low": 0.6583273395609572,
+            "high": 0.8492111767366657
+          },
+          "flags": 107,
+          "right": 31,
+          "other": 18,
+          "unsure": 19,
+          "wrong": 39,
+          "misses": 4,
+          "positives": 20,
+          "negatives": 53
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 3,
+          "p": 0.002576828002929684
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 5,
+          "p": 0.0625
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": false
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 3,
+          "p": 0.002576828002929684
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 5,
+          "p": 0.0625
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": false
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "recess",
+      "group": "IL",
+      "n": 27,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 17,
+            "rate": 0.4117647058823529,
+            "low": 0.2161105679021481,
+            "high": 0.6399455735700021
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 16,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1936076805344365
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 10,
+          "positives": 11,
+          "negatives": 16
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 17,
+            "rate": 0.4117647058823529,
+            "low": 0.2161105679021481,
+            "high": 0.6399455735700021
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 16,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1936076805344365
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 10,
+          "positives": 11,
+          "negatives": 16
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 19,
+            "n": 29,
+            "rate": 0.6551724137931034,
+            "low": 0.47345104090476137,
+            "high": 0.80059281473325
+          },
+          "recall": {
+            "k": 17,
+            "n": 17,
+            "rate": 1,
+            "low": 0.8156818649911483,
+            "high": 1
+          },
+          "cleanFlagged": {
+            "k": 6,
+            "n": 16,
+            "rate": 0.375,
+            "low": 0.18481232558863633,
+            "high": 0.6135895945449727
+          },
+          "handbooksCorrect": {
+            "k": 21,
+            "n": 27,
+            "rate": 0.7777777777777778,
+            "low": 0.5924307113336742,
+            "high": 0.8939276054763996
+          },
+          "flags": 40,
+          "right": 19,
+          "other": 3,
+          "unsure": 8,
+          "wrong": 10,
+          "misses": 0,
+          "positives": 11,
+          "negatives": 16
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 5,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 10,
+          "p": 0.001953125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 5,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 10,
+          "p": 0.001953125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "any",
+      "group": "all",
+      "n": 100,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 71,
+            "rate": 0.4225352112676056,
+            "low": 0.31453012070149655,
+            "high": 0.5384925197797118
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 57,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06313883485297894
+          },
+          "handbooksCorrect": {
+            "k": 80,
+            "n": 100,
+            "rate": 0.8,
+            "low": 0.7111708344068411,
+            "high": 0.8666330666689676
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 41,
+          "positives": 43,
+          "negatives": 57
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 71,
+            "rate": 0.4225352112676056,
+            "low": 0.31453012070149655,
+            "high": 0.5384925197797118
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 57,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06313883485297894
+          },
+          "handbooksCorrect": {
+            "k": 80,
+            "n": 100,
+            "rate": 0.8,
+            "low": 0.7111708344068411,
+            "high": 0.8666330666689676
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 41,
+          "positives": 43,
+          "negatives": 57
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 71,
+            "n": 120,
+            "rate": 0.5916666666666667,
+            "low": 0.5022078316314156,
+            "high": 0.6754386545251554
+          },
+          "recall": {
+            "k": 64,
+            "n": 71,
+            "rate": 0.9014084507042254,
+            "low": 0.8101927775940715,
+            "high": 0.9514171762760307
+          },
+          "cleanFlagged": {
+            "k": 19,
+            "n": 57,
+            "rate": 0.3333333333333333,
+            "low": 0.2249380607515073,
+            "high": 0.4627748841994856
+          },
+          "handbooksCorrect": {
+            "k": 80,
+            "n": 100,
+            "rate": 0.8,
+            "low": 0.7111708344068411,
+            "high": 0.8666330666689676
+          },
+          "flags": 147,
+          "right": 71,
+          "other": 0,
+          "unsure": 27,
+          "wrong": 49,
+          "misses": 7,
+          "positives": 43,
+          "negatives": 57
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 19,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 34,
+          "p": 1.164153218269349e-10
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 19,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 34,
+          "p": 1.164153218269349e-10
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "any",
+      "group": "known",
+      "n": 23,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 39,
+            "rate": 0.7692307692307693,
+            "low": 0.6166374277165825,
+            "high": 0.8735419587485715
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 23,
+            "n": 23,
+            "rate": 1,
+            "low": 0.8568833815495731,
+            "high": 1
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 9,
+          "positives": 23,
+          "negatives": 0
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 29,
+            "n": 29,
+            "rate": 1,
+            "low": 0.8830302015002593,
+            "high": 1
+          },
+          "recall": {
+            "k": 30,
+            "n": 39,
+            "rate": 0.7692307692307693,
+            "low": 0.6166374277165825,
+            "high": 0.8735419587485715
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 23,
+            "n": 23,
+            "rate": 1,
+            "low": 0.8568833815495731,
+            "high": 1
+          },
+          "flags": 29,
+          "right": 29,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 9,
+          "positives": 23,
+          "negatives": 0
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 39,
+            "n": 43,
+            "rate": 0.9069767441860465,
+            "low": 0.783972963587464,
+            "high": 0.9632283593682872
+          },
+          "recall": {
+            "k": 36,
+            "n": 39,
+            "rate": 0.9230769230769231,
+            "low": 0.7967892883204503,
+            "high": 0.9734926046962203
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 23,
+            "n": 23,
+            "rate": 1,
+            "low": 0.8568833815495731,
+            "high": 1
+          },
+          "flags": 50,
+          "right": 39,
+          "other": 0,
+          "unsure": 7,
+          "wrong": 4,
+          "misses": 3,
+          "positives": 23,
+          "negatives": 0
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 6,
+          "p": 0.031250000000000014
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 6,
+          "p": 0.031250000000000014
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "any",
+      "group": "clean",
+      "n": 77,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 32,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1071791982550706
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 57,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06313883485297894
+          },
+          "handbooksCorrect": {
+            "k": 57,
+            "n": 77,
+            "rate": 0.7402597402597403,
+            "low": 0.6325779252040777,
+            "high": 0.8251080262835839
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 32,
+          "positives": 20,
+          "negatives": 57
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 32,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1071791982550706
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 57,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06313883485297894
+          },
+          "handbooksCorrect": {
+            "k": 57,
+            "n": 77,
+            "rate": 0.7402597402597403,
+            "low": 0.6325779252040777,
+            "high": 0.8251080262835839
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 32,
+          "positives": 20,
+          "negatives": 57
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 32,
+            "n": 77,
+            "rate": 0.4155844155844156,
+            "low": 0.31209184642228643,
+            "high": 0.5270995760279946
+          },
+          "recall": {
+            "k": 28,
+            "n": 32,
+            "rate": 0.875,
+            "low": 0.7193169451834978,
+            "high": 0.9502986561251991
+          },
+          "cleanFlagged": {
+            "k": 19,
+            "n": 57,
+            "rate": 0.3333333333333333,
+            "low": 0.2249380607515073,
+            "high": 0.4627748841994856
+          },
+          "handbooksCorrect": {
+            "k": 57,
+            "n": 77,
+            "rate": 0.7402597402597403,
+            "low": 0.6325779252040777,
+            "high": 0.8251080262835839
+          },
+          "flags": 97,
+          "right": 32,
+          "other": 0,
+          "unsure": 20,
+          "wrong": 45,
+          "misses": 4,
+          "positives": 20,
+          "negatives": 57
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 19,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 28,
+          "p": 7.450580596923836e-9
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 19,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 28,
+          "p": 7.450580596923836e-9
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "any",
+      "group": "CA",
+      "n": 73,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 22,
+            "n": 22,
+            "rate": 1,
+            "low": 0.8513451253913791,
+            "high": 1
+          },
+          "recall": {
+            "k": 23,
+            "n": 51,
+            "rate": 0.45098039215686275,
+            "low": 0.3226751854937402,
+            "high": 0.5861529144963119
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 43,
+            "rate": 0,
+            "low": 0,
+            "high": 0.08200980322579117
+          },
+          "handbooksCorrect": {
+            "k": 60,
+            "n": 73,
+            "rate": 0.821917808219178,
+            "low": 0.7187827114087395,
+            "high": 0.8928662697704473
+          },
+          "flags": 22,
+          "right": 22,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 28,
+          "positives": 30,
+          "negatives": 43
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 22,
+            "n": 22,
+            "rate": 1,
+            "low": 0.8513451253913791,
+            "high": 1
+          },
+          "recall": {
+            "k": 23,
+            "n": 51,
+            "rate": 0.45098039215686275,
+            "low": 0.3226751854937402,
+            "high": 0.5861529144963119
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 43,
+            "rate": 0,
+            "low": 0,
+            "high": 0.08200980322579117
+          },
+          "handbooksCorrect": {
+            "k": 60,
+            "n": 73,
+            "rate": 0.821917808219178,
+            "low": 0.7187827114087395,
+            "high": 0.8928662697704473
+          },
+          "flags": 22,
+          "right": 22,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 28,
+          "positives": 30,
+          "negatives": 43
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 49,
+            "n": 88,
+            "rate": 0.5568181818181818,
+            "low": 0.4528179063718238,
+            "high": 0.6560653815071655
+          },
+          "recall": {
+            "k": 44,
+            "n": 51,
+            "rate": 0.8627450980392157,
+            "low": 0.7427830774241833,
+            "high": 0.9318889826494312
+          },
+          "cleanFlagged": {
+            "k": 13,
+            "n": 43,
+            "rate": 0.3023255813953488,
+            "low": 0.1860200013584818,
+            "high": 0.45105364177729607
+          },
+          "handbooksCorrect": {
+            "k": 59,
+            "n": 73,
+            "rate": 0.8082191780821918,
+            "low": 0.7034449738686679,
+            "high": 0.8821763910901279
+          },
+          "flags": 107,
+          "right": 49,
+          "other": 0,
+          "unsure": 19,
+          "wrong": 39,
+          "misses": 7,
+          "positives": 30,
+          "negatives": 43
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 13,
+          "c": 12,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 21,
+          "p": 9.536743164062499e-7
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 13,
+          "c": 12,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 21,
+          "p": 9.536743164062499e-7
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyA",
+      "scope": "any",
+      "group": "IL",
+      "n": 27,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 20,
+            "rate": 0.35,
+            "low": 0.18119182410108206,
+            "high": 0.5671457233147638
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 14,
+            "rate": 0,
+            "low": 1.3877787807814457e-17,
+            "high": 0.2153108027376358
+          },
+          "handbooksCorrect": {
+            "k": 20,
+            "n": 27,
+            "rate": 0.7407407407407407,
+            "low": 0.5532142868544692,
+            "high": 0.8682962543809281
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 13,
+          "positives": 13,
+          "negatives": 14
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 20,
+            "rate": 0.35,
+            "low": 0.18119182410108206,
+            "high": 0.5671457233147638
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 14,
+            "rate": 0,
+            "low": 1.3877787807814457e-17,
+            "high": 0.2153108027376358
+          },
+          "handbooksCorrect": {
+            "k": 20,
+            "n": 27,
+            "rate": 0.7407407407407407,
+            "low": 0.5532142868544692,
+            "high": 0.8682962543809281
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 13,
+          "positives": 13,
+          "negatives": 14
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 22,
+            "n": 32,
+            "rate": 0.6875,
+            "low": 0.5143332169904459,
+            "high": 0.8204745836639026
+          },
+          "recall": {
+            "k": 20,
+            "n": 20,
+            "rate": 1,
+            "low": 0.8388748419471806,
+            "high": 1
+          },
+          "cleanFlagged": {
+            "k": 6,
+            "n": 14,
+            "rate": 0.42857142857142855,
+            "low": 0.21380798904474121,
+            "high": 0.6740935542034926
+          },
+          "handbooksCorrect": {
+            "k": 21,
+            "n": 27,
+            "rate": 0.7777777777777778,
+            "low": 0.5924307113336742,
+            "high": 0.8939276054763996
+          },
+          "flags": 40,
+          "right": 22,
+          "other": 0,
+          "unsure": 8,
+          "wrong": 10,
+          "misses": 0,
+          "positives": 13,
+          "negatives": 14
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 7,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 13,
+          "p": 0.00024414062500000016
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 7,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 13,
+          "p": 0.00024414062500000016
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "recess",
+      "group": "all",
+      "n": 100,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 49,
+            "rate": 0.5714285714285714,
+            "low": 0.4327049309001736,
+            "high": 0.699766809211184
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 68,
+            "rate": 0,
+            "low": 0,
+            "high": 0.053471336520070537
+          },
+          "handbooksCorrect": {
+            "k": 90,
+            "n": 100,
+            "rate": 0.9,
+            "low": 0.8256343384950865,
+            "high": 0.9447708629393249
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 21,
+          "positives": 32,
+          "negatives": 68
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 49,
+            "rate": 0.5714285714285714,
+            "low": 0.4327049309001736,
+            "high": 0.699766809211184
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 68,
+            "rate": 0,
+            "low": 0,
+            "high": 0.053471336520070537
+          },
+          "handbooksCorrect": {
+            "k": 90,
+            "n": 100,
+            "rate": 0.9,
+            "low": 0.8256343384950865,
+            "high": 0.9447708629393249
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 21,
+          "positives": 32,
+          "negatives": 68
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 48,
+            "n": 81,
+            "rate": 0.5925925925925926,
+            "low": 0.4837631326834876,
+            "high": 0.6930372218660651
+          },
+          "recall": {
+            "k": 43,
+            "n": 49,
+            "rate": 0.8775510204081632,
+            "low": 0.7575560270624347,
+            "high": 0.9426517420975983
+          },
+          "cleanFlagged": {
+            "k": 19,
+            "n": 68,
+            "rate": 0.27941176470588236,
+            "low": 0.18677947923800126,
+            "high": 0.3956343456973241
+          },
+          "handbooksCorrect": {
+            "k": 80,
+            "n": 100,
+            "rate": 0.8,
+            "low": 0.7111708344068411,
+            "high": 0.8666330666689676
+          },
+          "flags": 147,
+          "right": 48,
+          "other": 11,
+          "unsure": 55,
+          "wrong": 33,
+          "misses": 6,
+          "positives": 32,
+          "negatives": 68
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 9,
+          "p": 0.08715855330228839
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 15,
+          "p": 0.00006103515625000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 9,
+          "p": 0.08715855330228839
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 15,
+          "p": 0.00006103515625000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "recess",
+      "group": "known",
+      "n": 23,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 38,
+            "rate": 0.7368421052631579,
+            "low": 0.5799115381253364,
+            "high": 0.8502837874520186
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 10,
+          "positives": 23,
+          "negatives": 0
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 38,
+            "rate": 0.7368421052631579,
+            "low": 0.5799115381253364,
+            "high": 0.8502837874520186
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 10,
+          "positives": 23,
+          "negatives": 0
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 36,
+            "n": 38,
+            "rate": 0.9473684210526315,
+            "low": 0.8271453786822962,
+            "high": 0.9854457918527075
+          },
+          "recall": {
+            "k": 33,
+            "n": 38,
+            "rate": 0.868421052631579,
+            "low": 0.7267314055770869,
+            "high": 0.9424613230987987
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 50,
+          "right": 36,
+          "other": 2,
+          "unsure": 10,
+          "wrong": 2,
+          "misses": 5,
+          "positives": 23,
+          "negatives": 0
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 5,
+          "p": 0.0625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 5,
+          "p": 0.0625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "recess",
+      "group": "clean",
+      "n": 77,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 11,
+            "rate": 0,
+            "low": 0,
+            "high": 0.2588329669680317
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 68,
+            "rate": 0,
+            "low": 0,
+            "high": 0.053471336520070537
+          },
+          "handbooksCorrect": {
+            "k": 68,
+            "n": 77,
+            "rate": 0.8831168831168831,
+            "low": 0.7925491643206027,
+            "high": 0.937274379943506
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 11,
+          "positives": 9,
+          "negatives": 68
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 11,
+            "rate": 0,
+            "low": 0,
+            "high": 0.2588329669680317
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 68,
+            "rate": 0,
+            "low": 0,
+            "high": 0.053471336520070537
+          },
+          "handbooksCorrect": {
+            "k": 68,
+            "n": 77,
+            "rate": 0.8831168831168831,
+            "low": 0.7925491643206027,
+            "high": 0.937274379943506
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 11,
+          "positives": 9,
+          "negatives": 68
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 12,
+            "n": 43,
+            "rate": 0.27906976744186046,
+            "low": 0.16746613786237488,
+            "high": 0.42691028681878873
+          },
+          "recall": {
+            "k": 10,
+            "n": 11,
+            "rate": 0.9090909090909091,
+            "low": 0.6226415635484043,
+            "high": 0.9837678271141151
+          },
+          "cleanFlagged": {
+            "k": 19,
+            "n": 68,
+            "rate": 0.27941176470588236,
+            "low": 0.18677947923800126,
+            "high": 0.3956343456973241
+          },
+          "handbooksCorrect": {
+            "k": 58,
+            "n": 77,
+            "rate": 0.7532467532467533,
+            "low": 0.6464664787254468,
+            "high": 0.83595925392371
+          },
+          "flags": 97,
+          "right": 12,
+          "other": 9,
+          "unsure": 45,
+          "wrong": 31,
+          "misses": 1,
+          "positives": 9,
+          "negatives": 68
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 9,
+          "p": 0.08715855330228839
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 10,
+          "p": 0.001953125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 9,
+          "p": 0.08715855330228839
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 10,
+          "p": 0.001953125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "recess",
+      "group": "CA",
+      "n": 73,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 34,
+            "rate": 0.6176470588235294,
+            "low": 0.450410173444307,
+            "high": 0.7609981667549109
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 52,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06879223612386234
+          },
+          "handbooksCorrect": {
+            "k": 68,
+            "n": 73,
+            "rate": 0.9315068493150684,
+            "low": 0.8494789495941522,
+            "high": 0.9703909613481618
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 13,
+          "positives": 21,
+          "negatives": 52
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 34,
+            "rate": 0.6176470588235294,
+            "low": 0.450410173444307,
+            "high": 0.7609981667549109
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 52,
+            "rate": 0,
+            "low": 0,
+            "high": 0.06879223612386234
+          },
+          "handbooksCorrect": {
+            "k": 68,
+            "n": 73,
+            "rate": 0.9315068493150684,
+            "low": 0.8494789495941522,
+            "high": 0.9703909613481618
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 13,
+          "positives": 21,
+          "negatives": 52
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 31,
+            "n": 56,
+            "rate": 0.5535714285714286,
+            "low": 0.4241321478993947,
+            "high": 0.6761327874521665
+          },
+          "recall": {
+            "k": 28,
+            "n": 34,
+            "rate": 0.8235294117647058,
+            "low": 0.6648626260015724,
+            "high": 0.9165103095462768
+          },
+          "cleanFlagged": {
+            "k": 13,
+            "n": 52,
+            "rate": 0.25,
+            "low": 0.15233153863595772,
+            "high": 0.3820645794259735
+          },
+          "handbooksCorrect": {
+            "k": 59,
+            "n": 73,
+            "rate": 0.8082191780821918,
+            "low": 0.7034449738686679,
+            "high": 0.8821763910901279
+          },
+          "flags": 107,
+          "right": 31,
+          "other": 6,
+          "unsure": 45,
+          "wrong": 25,
+          "misses": 6,
+          "positives": 21,
+          "negatives": 52
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 13,
+          "c": 4,
+          "p": 0.049041748046875
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 7,
+          "p": 0.015625000000000003
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 13,
+          "c": 4,
+          "p": 0.049041748046875
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 7,
+          "p": 0.015625000000000003
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "recess",
+      "group": "IL",
+      "n": 27,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 15,
+            "rate": 0.4666666666666667,
+            "low": 0.24809535365737387,
+            "high": 0.698830199745016
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 16,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1936076805344365
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 11,
+          "negatives": 16
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 15,
+            "rate": 0.4666666666666667,
+            "low": 0.24809535365737387,
+            "high": 0.698830199745016
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 16,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1936076805344365
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 11,
+          "negatives": 16
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 17,
+            "n": 25,
+            "rate": 0.68,
+            "low": 0.48410269273102247,
+            "high": 0.8279480969309202
+          },
+          "recall": {
+            "k": 15,
+            "n": 15,
+            "rate": 1,
+            "low": 0.7961166989641515,
+            "high": 1
+          },
+          "cleanFlagged": {
+            "k": 6,
+            "n": 16,
+            "rate": 0.375,
+            "low": 0.18481232558863633,
+            "high": 0.6135895945449727
+          },
+          "handbooksCorrect": {
+            "k": 21,
+            "n": 27,
+            "rate": 0.7777777777777778,
+            "low": 0.5924307113336742,
+            "high": 0.8939276054763996
+          },
+          "flags": 40,
+          "right": 17,
+          "other": 5,
+          "unsure": 10,
+          "wrong": 8,
+          "misses": 0,
+          "positives": 11,
+          "negatives": 16
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 5,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 8,
+          "p": 0.007812500000000002
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 5,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 8,
+          "p": 0.007812500000000002
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "any",
+      "group": "all",
+      "n": 100,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 64,
+            "rate": 0.4375,
+            "low": 0.3229400970440308,
+            "high": 0.5591379104300699
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 61,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05924386789811283
+          },
+          "handbooksCorrect": {
+            "k": 83,
+            "n": 100,
+            "rate": 0.83,
+            "low": 0.7445199523239887,
+            "high": 0.8910643388594006
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 36,
+          "positives": 39,
+          "negatives": 61
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 64,
+            "rate": 0.4375,
+            "low": 0.3229400970440308,
+            "high": 0.5591379104300699
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 61,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05924386789811283
+          },
+          "handbooksCorrect": {
+            "k": 83,
+            "n": 100,
+            "rate": 0.83,
+            "low": 0.7445199523239887,
+            "high": 0.8910643388594006
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 36,
+          "positives": 39,
+          "negatives": 61
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 59,
+            "n": 92,
+            "rate": 0.6413043478260869,
+            "low": 0.5394527182418936,
+            "high": 0.7318286282643436
+          },
+          "recall": {
+            "k": 54,
+            "n": 64,
+            "rate": 0.84375,
+            "low": 0.7357193822745122,
+            "high": 0.912851576617934
+          },
+          "cleanFlagged": {
+            "k": 19,
+            "n": 61,
+            "rate": 0.3114754098360656,
+            "low": 0.2093743278061527,
+            "high": 0.43591434369641446
+          },
+          "handbooksCorrect": {
+            "k": 79,
+            "n": 100,
+            "rate": 0.79,
+            "low": 0.7002003116591013,
+            "high": 0.858343459380847
+          },
+          "flags": 147,
+          "right": 59,
+          "other": 0,
+          "unsure": 55,
+          "wrong": 33,
+          "misses": 10,
+          "positives": 39,
+          "negatives": 61
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 15,
+          "p": 0.6075913612730809
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 26,
+          "p": 2.980232238769535e-8
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 15,
+          "p": 0.6075913612730809
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 26,
+          "p": 2.980232238769535e-8
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "any",
+      "group": "known",
+      "n": 23,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 41,
+            "rate": 0.6829268292682927,
+            "low": 0.5301580035565572,
+            "high": 0.8043538610101142
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 13,
+          "positives": 23,
+          "negatives": 0
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 41,
+            "rate": 0.6829268292682927,
+            "low": 0.5301580035565572,
+            "high": 0.8043538610101142
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 13,
+          "positives": 23,
+          "negatives": 0
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 38,
+            "n": 40,
+            "rate": 0.95,
+            "low": 0.8349612263085903,
+            "high": 0.9861793326138516
+          },
+          "recall": {
+            "k": 35,
+            "n": 41,
+            "rate": 0.8536585365853658,
+            "low": 0.7155654195751904,
+            "high": 0.9311575185870407
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 50,
+          "right": 38,
+          "other": 0,
+          "unsure": 10,
+          "wrong": 2,
+          "misses": 6,
+          "positives": 23,
+          "negatives": 0
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 7,
+          "p": 0.015625000000000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 7,
+          "p": 0.015625000000000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "any",
+      "group": "clean",
+      "n": 77,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 23,
+            "rate": 0,
+            "low": 0,
+            "high": 0.14311661845042686
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 61,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05924386789811283
+          },
+          "handbooksCorrect": {
+            "k": 61,
+            "n": 77,
+            "rate": 0.7922077922077922,
+            "low": 0.6887958540760097,
+            "high": 0.8678492220576328
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 23,
+          "positives": 16,
+          "negatives": 61
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 23,
+            "rate": 0,
+            "low": 0,
+            "high": 0.14311661845042686
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 61,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05924386789811283
+          },
+          "handbooksCorrect": {
+            "k": 61,
+            "n": 77,
+            "rate": 0.7922077922077922,
+            "low": 0.6887958540760097,
+            "high": 0.8678492220576328
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 23,
+          "positives": 16,
+          "negatives": 61
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 21,
+            "n": 52,
+            "rate": 0.40384615384615385,
+            "low": 0.2815973387185887,
+            "high": 0.5393242451513848
+          },
+          "recall": {
+            "k": 19,
+            "n": 23,
+            "rate": 0.8260869565217391,
+            "low": 0.6286235235977385,
+            "high": 0.9302134643693744
+          },
+          "cleanFlagged": {
+            "k": 19,
+            "n": 61,
+            "rate": 0.3114754098360656,
+            "low": 0.2093743278061527,
+            "high": 0.43591434369641446
+          },
+          "handbooksCorrect": {
+            "k": 57,
+            "n": 77,
+            "rate": 0.7402597402597403,
+            "low": 0.6325779252040777,
+            "high": 0.8251080262835839
+          },
+          "flags": 97,
+          "right": 21,
+          "other": 0,
+          "unsure": 45,
+          "wrong": 31,
+          "misses": 4,
+          "positives": 16,
+          "negatives": 61
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 15,
+          "p": 0.6075913612730809
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 19,
+          "p": 0.000003814697265625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 19,
+          "c": 15,
+          "p": 0.6075913612730809
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 19,
+          "p": 0.000003814697265625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "any",
+      "group": "CA",
+      "n": 73,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 43,
+            "rate": 0.4883720930232558,
+            "low": 0.3461744754671859,
+            "high": 0.632476915305507
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 48,
+            "rate": 0,
+            "low": 6.938893903907228e-18,
+            "high": 0.07410012966611748
+          },
+          "handbooksCorrect": {
+            "k": 64,
+            "n": 73,
+            "rate": 0.8767123287671232,
+            "low": 0.7819969564497797,
+            "high": 0.9337624896109706
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 22,
+          "positives": 25,
+          "negatives": 48
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 43,
+            "rate": 0.4883720930232558,
+            "low": 0.3461744754671859,
+            "high": 0.632476915305507
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 48,
+            "rate": 0,
+            "low": 6.938893903907228e-18,
+            "high": 0.07410012966611748
+          },
+          "handbooksCorrect": {
+            "k": 64,
+            "n": 73,
+            "rate": 0.8767123287671232,
+            "low": 0.7819969564497797,
+            "high": 0.9337624896109706
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 22,
+          "positives": 25,
+          "negatives": 48
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 37,
+            "n": 62,
+            "rate": 0.5967741935483871,
+            "low": 0.4725046770040024,
+            "high": 0.7097513090408933
+          },
+          "recall": {
+            "k": 34,
+            "n": 43,
+            "rate": 0.7906976744186046,
+            "low": 0.6479435728926356,
+            "high": 0.885771657790044
+          },
+          "cleanFlagged": {
+            "k": 13,
+            "n": 48,
+            "rate": 0.2708333333333333,
+            "low": 0.1656595762745644,
+            "high": 0.40996964982240613
+          },
+          "handbooksCorrect": {
+            "k": 58,
+            "n": 73,
+            "rate": 0.7945205479452054,
+            "low": 0.6882634698485864,
+            "high": 0.8713302788898184
+          },
+          "flags": 107,
+          "right": 37,
+          "other": 0,
+          "unsure": 45,
+          "wrong": 25,
+          "misses": 9,
+          "positives": 25,
+          "negatives": 48
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 13,
+          "c": 7,
+          "p": 0.26317596435546864
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 13,
+          "p": 0.00024414062500000016
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 13,
+          "c": 7,
+          "p": 0.26317596435546864
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 13,
+          "p": 0.00024414062500000016
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "keyB",
+      "scope": "any",
+      "group": "IL",
+      "n": 27,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 21,
+            "rate": 0.3333333333333333,
+            "low": 0.17194752605083477,
+            "high": 0.5462654802574476
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 13,
+            "rate": 0,
+            "low": 0,
+            "high": 0.22809537235419838
+          },
+          "handbooksCorrect": {
+            "k": 19,
+            "n": 27,
+            "rate": 0.7037037037037037,
+            "low": 0.5151931703585185,
+            "high": 0.8414695953022023
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 14,
+          "positives": 14,
+          "negatives": 13
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 21,
+            "rate": 0.3333333333333333,
+            "low": 0.17194752605083477,
+            "high": 0.5462654802574476
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 13,
+            "rate": 0,
+            "low": 0,
+            "high": 0.22809537235419838
+          },
+          "handbooksCorrect": {
+            "k": 19,
+            "n": 27,
+            "rate": 0.7037037037037037,
+            "low": 0.5151931703585185,
+            "high": 0.8414695953022023
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 14,
+          "positives": 14,
+          "negatives": 13
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 22,
+            "n": 30,
+            "rate": 0.7333333333333333,
+            "low": 0.555520383048111,
+            "high": 0.8581733668040368
+          },
+          "recall": {
+            "k": 20,
+            "n": 21,
+            "rate": 0.9523809523809523,
+            "low": 0.7733063992587743,
+            "high": 0.9915440121901737
+          },
+          "cleanFlagged": {
+            "k": 6,
+            "n": 13,
+            "rate": 0.46153846153846156,
+            "low": 0.23206067809538303,
+            "high": 0.7085620428549398
+          },
+          "handbooksCorrect": {
+            "k": 21,
+            "n": 27,
+            "rate": 0.7777777777777778,
+            "low": 0.5924307113336742,
+            "high": 0.8939276054763996
+          },
+          "flags": 40,
+          "right": 22,
+          "other": 0,
+          "unsure": 10,
+          "wrong": 8,
+          "misses": 1,
+          "positives": 14,
+          "negatives": 13
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 8,
+          "p": 0.7905273437500007
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 13,
+          "p": 0.00024414062500000016
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 6,
+          "c": 8,
+          "p": 0.7905273437500007
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 13,
+          "p": 0.00024414062500000016
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "recess",
+      "group": "all",
+      "n": 100,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 44,
+            "rate": 0.6363636363636364,
+            "low": 0.4886637687904344,
+            "high": 0.762164702911798
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 70,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05202306241026692
+          },
+          "handbooksCorrect": {
+            "k": 92,
+            "n": 100,
+            "rate": 0.92,
+            "low": 0.8500189229905127,
+            "high": 0.9589065385156194
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 16,
+          "positives": 30,
+          "negatives": 70
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 44,
+            "rate": 0.6363636363636364,
+            "low": 0.4886637687904344,
+            "high": 0.762164702911798
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 70,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05202306241026692
+          },
+          "handbooksCorrect": {
+            "k": 92,
+            "n": 100,
+            "rate": 0.92,
+            "low": 0.8500189229905127,
+            "high": 0.9589065385156194
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 16,
+          "positives": 30,
+          "negatives": 70
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 45,
+            "n": 74,
+            "rate": 0.6081081081081081,
+            "low": 0.49419519304128784,
+            "high": 0.7113508006027368
+          },
+          "recall": {
+            "k": 40,
+            "n": 44,
+            "rate": 0.9090909090909091,
+            "low": 0.7884076083340138,
+            "high": 0.9640778067726837
+          },
+          "cleanFlagged": {
+            "k": 17,
+            "n": 70,
+            "rate": 0.24285714285714285,
+            "low": 0.15751861122890576,
+            "high": 0.3549503922963744
+          },
+          "handbooksCorrect": {
+            "k": 82,
+            "n": 100,
+            "rate": 0.82,
+            "low": 0.7333264161369926,
+            "high": 0.8829977450105364
+          },
+          "flags": 147,
+          "right": 45,
+          "other": 8,
+          "unsure": 65,
+          "wrong": 29,
+          "misses": 4,
+          "positives": 30,
+          "negatives": 70
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 7,
+          "p": 0.06391465663909926
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 12,
+          "p": 0.0004882812500000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 7,
+          "p": 0.06391465663909926
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 12,
+          "p": 0.0004882812500000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "recess",
+      "group": "known",
+      "n": 23,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 35,
+            "rate": 0.8,
+            "low": 0.6410838693433439,
+            "high": 0.8995755352620137
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 7,
+          "positives": 23,
+          "negatives": 0
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 35,
+            "rate": 0.8,
+            "low": 0.6410838693433439,
+            "high": 0.8995755352620137
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 7,
+          "positives": 23,
+          "negatives": 0
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 35,
+            "n": 36,
+            "rate": 0.9722222222222222,
+            "low": 0.8583028134672614,
+            "high": 0.9950795928601897
+          },
+          "recall": {
+            "k": 32,
+            "n": 35,
+            "rate": 0.9142857142857143,
+            "low": 0.7762072603410349,
+            "high": 0.9704176317330301
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 50,
+          "right": 35,
+          "other": 1,
+          "unsure": 13,
+          "wrong": 1,
+          "misses": 3,
+          "positives": 23,
+          "negatives": 0
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 4,
+          "p": 0.125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 4,
+          "p": 0.125
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "recess",
+      "group": "clean",
+      "n": 77,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 9,
+            "rate": 0,
+            "low": 0,
+            "high": 0.2991450484195441
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 70,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05202306241026692
+          },
+          "handbooksCorrect": {
+            "k": 70,
+            "n": 77,
+            "rate": 0.9090909090909091,
+            "low": 0.8240388171888766,
+            "high": 0.9552642893982226
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 9,
+          "positives": 7,
+          "negatives": 70
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 9,
+            "rate": 0,
+            "low": 0,
+            "high": 0.2991450484195441
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 70,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05202306241026692
+          },
+          "handbooksCorrect": {
+            "k": 70,
+            "n": 77,
+            "rate": 0.9090909090909091,
+            "low": 0.8240388171888766,
+            "high": 0.9552642893982226
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 9,
+          "positives": 7,
+          "negatives": 70
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 10,
+            "n": 38,
+            "rate": 0.2631578947368421,
+            "low": 0.14971621254798143,
+            "high": 0.42008846187466364
+          },
+          "recall": {
+            "k": 8,
+            "n": 9,
+            "rate": 0.8888888888888888,
+            "low": 0.5650002944233439,
+            "high": 0.9801091123614551
+          },
+          "cleanFlagged": {
+            "k": 17,
+            "n": 70,
+            "rate": 0.24285714285714285,
+            "low": 0.15751861122890576,
+            "high": 0.3549503922963744
+          },
+          "handbooksCorrect": {
+            "k": 60,
+            "n": 77,
+            "rate": 0.7792207792207793,
+            "low": 0.6745693253831342,
+            "high": 0.857335969589013
+          },
+          "flags": 97,
+          "right": 10,
+          "other": 7,
+          "unsure": 52,
+          "wrong": 28,
+          "misses": 1,
+          "positives": 7,
+          "negatives": 70
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 7,
+          "p": 0.06391465663909926
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 8,
+          "p": 0.007812500000000002
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 7,
+          "p": 0.06391465663909926
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 8,
+          "p": 0.007812500000000002
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "recess",
+      "group": "CA",
+      "n": 73,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 29,
+            "rate": 0.7241379310344828,
+            "low": 0.5428286758313405,
+            "high": 0.8530124489791204
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 54,
+            "rate": 0,
+            "low": 0,
+            "high": 0.0664135880908964
+          },
+          "handbooksCorrect": {
+            "k": 70,
+            "n": 73,
+            "rate": 0.958904109589041,
+            "low": 0.8859990837370165,
+            "high": 0.9859260596460794
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 19,
+          "negatives": 54
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 29,
+            "rate": 0.7241379310344828,
+            "low": 0.5428286758313405,
+            "high": 0.8530124489791204
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 54,
+            "rate": 0,
+            "low": 0,
+            "high": 0.0664135880908964
+          },
+          "handbooksCorrect": {
+            "k": 70,
+            "n": 73,
+            "rate": 0.958904109589041,
+            "low": 0.8859990837370165,
+            "high": 0.9859260596460794
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 19,
+          "negatives": 54
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 28,
+            "n": 51,
+            "rate": 0.5490196078431373,
+            "low": 0.41384708550368815,
+            "high": 0.6773248145062598
+          },
+          "recall": {
+            "k": 25,
+            "n": 29,
+            "rate": 0.8620689655172413,
+            "low": 0.6944100627964798,
+            "high": 0.9450256003588804
+          },
+          "cleanFlagged": {
+            "k": 12,
+            "n": 54,
+            "rate": 0.2222222222222222,
+            "low": 0.13195416567633134,
+            "high": 0.3493867165963889
+          },
+          "handbooksCorrect": {
+            "k": 60,
+            "n": 73,
+            "rate": 0.821917808219178,
+            "low": 0.7187827114087395,
+            "high": 0.8928662697704473
+          },
+          "flags": 107,
+          "right": 28,
+          "other": 5,
+          "unsure": 51,
+          "wrong": 23,
+          "misses": 4,
+          "positives": 19,
+          "negatives": 54
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 12,
+          "c": 2,
+          "p": 0.012939453125000005
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 4,
+          "p": 0.125
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": false
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 12,
+          "c": 2,
+          "p": 0.012939453125000005
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 4,
+          "p": 0.125
+        },
+        "handbooksSignificant": true,
+        "conflictsSignificant": false
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "recess",
+      "group": "IL",
+      "n": 27,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 15,
+            "rate": 0.4666666666666667,
+            "low": 0.24809535365737387,
+            "high": 0.698830199745016
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 16,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1936076805344365
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 11,
+          "negatives": 16
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 15,
+            "rate": 0.4666666666666667,
+            "low": 0.24809535365737387,
+            "high": 0.698830199745016
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 16,
+            "rate": 0,
+            "low": 0,
+            "high": 0.1936076805344365
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 11,
+          "negatives": 16
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 17,
+            "n": 23,
+            "rate": 0.7391304347826086,
+            "low": 0.5352999516257462,
+            "high": 0.8745138395501366
+          },
+          "recall": {
+            "k": 15,
+            "n": 15,
+            "rate": 1,
+            "low": 0.7961166989641515,
+            "high": 1
+          },
+          "cleanFlagged": {
+            "k": 5,
+            "n": 16,
+            "rate": 0.3125,
+            "low": 0.14164643854782039,
+            "high": 0.5559564416525933
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 40,
+          "right": 17,
+          "other": 3,
+          "unsure": 14,
+          "wrong": 6,
+          "misses": 0,
+          "positives": 11,
+          "negatives": 16
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 5,
+          "c": 5,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 8,
+          "p": 0.007812500000000002
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 5,
+          "c": 5,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 8,
+          "p": 0.007812500000000002
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "any",
+      "group": "all",
+      "n": 100,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 54,
+            "rate": 0.5185185185185185,
+            "low": 0.3885170019812708,
+            "high": 0.6460602725338812
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 64,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05662405979280534
+          },
+          "handbooksCorrect": {
+            "k": 86,
+            "n": 100,
+            "rate": 0.86,
+            "low": 0.7786281178903616,
+            "high": 0.9147365634006086
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 26,
+          "positives": 36,
+          "negatives": 64
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 54,
+            "rate": 0.5185185185185185,
+            "low": 0.3885170019812708,
+            "high": 0.6460602725338812
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 64,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05662405979280534
+          },
+          "handbooksCorrect": {
+            "k": 86,
+            "n": 100,
+            "rate": 0.86,
+            "low": 0.7786281178903616,
+            "high": 0.9147365634006086
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 26,
+          "positives": 36,
+          "negatives": 64
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 54,
+            "n": 83,
+            "rate": 0.6506024096385542,
+            "low": 0.5434421865324092,
+            "high": 0.7444387442983217
+          },
+          "recall": {
+            "k": 49,
+            "n": 54,
+            "rate": 0.9074074074074074,
+            "low": 0.8009011740903732,
+            "high": 0.9597988652429706
+          },
+          "cleanFlagged": {
+            "k": 17,
+            "n": 64,
+            "rate": 0.265625,
+            "low": 0.17296379074222612,
+            "high": 0.38482873728565137
+          },
+          "handbooksCorrect": {
+            "k": 81,
+            "n": 100,
+            "rate": 0.81,
+            "low": 0.7222115462093562,
+            "high": 0.8748524849023126
+          },
+          "flags": 147,
+          "right": 54,
+          "other": 0,
+          "unsure": 64,
+          "wrong": 29,
+          "misses": 5,
+          "positives": 36,
+          "negatives": 64
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 12,
+          "p": 0.4582583196461175
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 21,
+          "p": 9.536743164062499e-7
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 12,
+          "p": 0.4582583196461175
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 21,
+          "p": 9.536743164062499e-7
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "any",
+      "group": "known",
+      "n": 23,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 36,
+            "rate": 0.7777777777777778,
+            "low": 0.6191529705388181,
+            "high": 0.8828366802420353
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 23,
+          "negatives": 0
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 28,
+            "n": 28,
+            "rate": 1,
+            "low": 0.8793566952341543,
+            "high": 0.9999999999999998
+          },
+          "recall": {
+            "k": 28,
+            "n": 36,
+            "rate": 0.7777777777777778,
+            "low": 0.6191529705388181,
+            "high": 0.8828366802420353
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 29,
+          "right": 28,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 8,
+          "positives": 23,
+          "negatives": 0
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 36,
+            "n": 37,
+            "rate": 0.972972972972973,
+            "low": 0.861759301362695,
+            "high": 0.9952130255480596
+          },
+          "recall": {
+            "k": 33,
+            "n": 36,
+            "rate": 0.9166666666666666,
+            "low": 0.7817330875072737,
+            "high": 0.9712513886640066
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 23,
+            "rate": 0.9565217391304348,
+            "low": 0.7900884492974114,
+            "high": 0.9922833338565469
+          },
+          "flags": 50,
+          "right": 36,
+          "other": 0,
+          "unsure": 13,
+          "wrong": 1,
+          "misses": 3,
+          "positives": 23,
+          "negatives": 0
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 5,
+          "p": 0.0625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 0,
+          "c": 0,
+          "p": 1
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 5,
+          "p": 0.0625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": false
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "any",
+      "group": "clean",
+      "n": 77,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 18,
+            "rate": 0,
+            "low": 0,
+            "high": 0.17587922364665765
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 64,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05662405979280534
+          },
+          "handbooksCorrect": {
+            "k": 64,
+            "n": 77,
+            "rate": 0.8311688311688312,
+            "low": 0.7322711067008882,
+            "high": 0.8985933129172399
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 18,
+          "positives": 13,
+          "negatives": 64
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 0,
+            "n": 0,
+            "rate": null,
+            "low": null,
+            "high": null
+          },
+          "recall": {
+            "k": 0,
+            "n": 18,
+            "rate": 0,
+            "low": 0,
+            "high": 0.17587922364665765
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 64,
+            "rate": 0,
+            "low": 0,
+            "high": 0.05662405979280534
+          },
+          "handbooksCorrect": {
+            "k": 64,
+            "n": 77,
+            "rate": 0.8311688311688312,
+            "low": 0.7322711067008882,
+            "high": 0.8985933129172399
+          },
+          "flags": 0,
+          "right": 0,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 18,
+          "positives": 13,
+          "negatives": 64
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 18,
+            "n": 46,
+            "rate": 0.391304347826087,
+            "low": 0.26393225037829016,
+            "high": 0.5354315676837925
+          },
+          "recall": {
+            "k": 16,
+            "n": 18,
+            "rate": 0.8888888888888888,
+            "low": 0.672002348698212,
+            "high": 0.9689804773543876
+          },
+          "cleanFlagged": {
+            "k": 17,
+            "n": 64,
+            "rate": 0.265625,
+            "low": 0.17296379074222612,
+            "high": 0.38482873728565137
+          },
+          "handbooksCorrect": {
+            "k": 59,
+            "n": 77,
+            "rate": 0.7662337662337663,
+            "low": 0.660461714721147,
+            "high": 0.8467037990895051
+          },
+          "flags": 97,
+          "right": 18,
+          "other": 0,
+          "unsure": 51,
+          "wrong": 28,
+          "misses": 2,
+          "positives": 13,
+          "negatives": 64
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 12,
+          "p": 0.4582583196461175
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 16,
+          "p": 0.000030517578125000014
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 17,
+          "c": 12,
+          "p": 0.4582583196461175
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 16,
+          "p": 0.000030517578125000014
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "any",
+      "group": "CA",
+      "n": 73,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 35,
+            "rate": 0.6,
+            "low": 0.435727090128925,
+            "high": 0.7444927114061941
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 50,
+            "rate": 0,
+            "low": 6.938893903907228e-18,
+            "high": 0.07134759913335872
+          },
+          "handbooksCorrect": {
+            "k": 66,
+            "n": 73,
+            "rate": 0.9041095890410958,
+            "low": 0.815043633098338,
+            "high": 0.9527710454031942
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 14,
+          "positives": 23,
+          "negatives": 50
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 21,
+            "n": 21,
+            "rate": 1,
+            "low": 0.8453609810751531,
+            "high": 1
+          },
+          "recall": {
+            "k": 21,
+            "n": 35,
+            "rate": 0.6,
+            "low": 0.435727090128925,
+            "high": 0.7444927114061941
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 50,
+            "rate": 0,
+            "low": 6.938893903907228e-18,
+            "high": 0.07134759913335872
+          },
+          "handbooksCorrect": {
+            "k": 66,
+            "n": 73,
+            "rate": 0.9041095890410958,
+            "low": 0.815043633098338,
+            "high": 0.9527710454031942
+          },
+          "flags": 22,
+          "right": 21,
+          "other": 0,
+          "unsure": 1,
+          "wrong": 0,
+          "misses": 14,
+          "positives": 23,
+          "negatives": 50
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 33,
+            "n": 56,
+            "rate": 0.5892857142857143,
+            "low": 0.4587759684643971,
+            "high": 0.708332257121538
+          },
+          "recall": {
+            "k": 30,
+            "n": 35,
+            "rate": 0.8571428571428571,
+            "low": 0.7062444591340484,
+            "high": 0.9373976892056628
+          },
+          "cleanFlagged": {
+            "k": 12,
+            "n": 50,
+            "rate": 0.24,
+            "low": 0.1429739139699173,
+            "high": 0.3741268375794292
+          },
+          "handbooksCorrect": {
+            "k": 59,
+            "n": 73,
+            "rate": 0.8082191780821918,
+            "low": 0.7034449738686679,
+            "high": 0.8821763910901279
+          },
+          "flags": 107,
+          "right": 33,
+          "other": 0,
+          "unsure": 51,
+          "wrong": 23,
+          "misses": 5,
+          "positives": 23,
+          "negatives": 50
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 12,
+          "c": 5,
+          "p": 0.14346313476562494
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 9,
+          "p": 0.00390625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 12,
+          "c": 5,
+          "p": 0.14346313476562494
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 9,
+          "p": 0.00390625
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    },
+    {
+      "key": "agreed",
+      "scope": "any",
+      "group": "IL",
+      "n": 27,
+      "systems": {
+        "by-the-book": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 19,
+            "rate": 0.3684210526315789,
+            "low": 0.19149512745135072,
+            "high": 0.5896046683519693
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 14,
+            "rate": 0,
+            "low": 1.3877787807814457e-17,
+            "high": 0.2153108027376358
+          },
+          "handbooksCorrect": {
+            "k": 20,
+            "n": 27,
+            "rate": 0.7407407407407407,
+            "low": 0.5532142868544692,
+            "high": 0.8682962543809281
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 12,
+          "positives": 13,
+          "negatives": 14
+        },
+        "by-the-book-with-worth-a-look": {
+          "precision": {
+            "k": 7,
+            "n": 7,
+            "rate": 1,
+            "low": 0.6456695649333126,
+            "high": 1
+          },
+          "recall": {
+            "k": 7,
+            "n": 19,
+            "rate": 0.3684210526315789,
+            "low": 0.19149512745135072,
+            "high": 0.5896046683519693
+          },
+          "cleanFlagged": {
+            "k": 0,
+            "n": 14,
+            "rate": 0,
+            "low": 1.3877787807814457e-17,
+            "high": 0.2153108027376358
+          },
+          "handbooksCorrect": {
+            "k": 20,
+            "n": 27,
+            "rate": 0.7407407407407407,
+            "low": 0.5532142868544692,
+            "high": 0.8682962543809281
+          },
+          "flags": 7,
+          "right": 7,
+          "other": 0,
+          "unsure": 0,
+          "wrong": 0,
+          "misses": 12,
+          "positives": 13,
+          "negatives": 14
+        },
+        "plain-ai": {
+          "precision": {
+            "k": 21,
+            "n": 27,
+            "rate": 0.7777777777777778,
+            "low": 0.5924307113336742,
+            "high": 0.8939276054763996
+          },
+          "recall": {
+            "k": 19,
+            "n": 19,
+            "rate": 1,
+            "low": 0.8318207759473837,
+            "high": 1
+          },
+          "cleanFlagged": {
+            "k": 5,
+            "n": 14,
+            "rate": 0.35714285714285715,
+            "low": 0.1634473175355414,
+            "high": 0.612355768960926
+          },
+          "handbooksCorrect": {
+            "k": 22,
+            "n": 27,
+            "rate": 0.8148148148148148,
+            "low": 0.6330131638145156,
+            "high": 0.9181929285702346
+          },
+          "flags": 40,
+          "right": 21,
+          "other": 0,
+          "unsure": 13,
+          "wrong": 6,
+          "misses": 0,
+          "positives": 13,
+          "negatives": 14
+        }
+      },
+      "byTheBookVsPlain": {
+        "handbooks": {
+          "b": 5,
+          "c": 7,
+          "p": 0.7744140625000006
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 12,
+          "p": 0.0004882812500000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      },
+      "worthALookVsPlain": {
+        "handbooks": {
+          "b": 5,
+          "c": 7,
+          "p": 0.7744140625000006
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 12,
+          "p": 0.0004882812500000003
+        },
+        "handbooksSignificant": false,
+        "conflictsSignificant": true
+      }
+    }
+  ]
+}

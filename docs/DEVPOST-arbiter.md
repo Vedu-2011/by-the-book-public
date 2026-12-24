@@ -13,7 +13,7 @@ in public-data/live/ (also served at https://getbythebook.vercel.app/api/v1/stat
 
 **Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
 
-**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
+**Why I built this:** A sociologist who studies recess said in [a Slate article](https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html) this September that recess laws have no tracking systems. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -100,11 +100,11 @@ These measure precision on chosen sets, not every miss. Both answer keys were ma
 - **See older copies.** Where the Internet Archive saved a handbook, a timeline shows which dated copies still contain the sentence. It doesn't say why wording changed.
 - **Chrome extension.** Open a handbook, click the icon, and it checks that handbook and drafts a note. It sends only the page's link (`docs/EXTENSION.md`).
 - **Map and data.** A California county map, Illinois results by legislative district, and a free read-only JSON API (start at `/api/v1/stats`).
-- **Spanish.** The site works in Spanish at `/es`, with the same evidence. Two pages still have some English text left on them.
+- **Spanish.** The site works in Spanish at `/es`, with the same evidence.
 
 ## Completeness and polish
 
-**Checked on phone and laptop, in English and Spanish.** A Nov 28 crawl of 1,248 pages (624 on the live site and the same 624 on a local build of the next release), each at 375px and 1440px, found no broken links, no serious or critical axe issues, and no sideways scroll on phones. It did find two Spanish pages with some English text left on them. Local mobile Lighthouse performance scored 100 on the home and check pages. Details: `docs/SITE-QA.md` and `docs/AUDIT-1.md` in the repo.
+**Checked on phone and laptop, in English and Spanish.** A Nov 28 crawl of 1,248 pages (624 on the live site and the same 624 on a local build of the next release), each at 375px and 1440px, found no broken links, no serious or critical axe issues, and no sideways scroll on phones. It did find two Spanish pages with some English text left on them; those were translated on Dec 22. Local mobile Lighthouse performance scored 100 on the home and check pages. Details: `docs/SITE-QA.md` and `docs/AUDIT-1.md` in the repo.
 
 ## What experts told me, and what I changed
 

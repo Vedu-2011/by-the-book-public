@@ -3,11 +3,12 @@
     "name": "By the Book",
     "tagline": "Public school handbooks, checked against state law.",
     "skip": "Skip to main content",
-    "navMethod": "How we check",
+    "navMethod": "How I check",
     "navMethodShort": "Method",
     "navHome": "Find a school",
     "navHomeShort": "Schools",
     "footer": "By the Book reads public handbooks and shows where a rule appears to conflict with state law. This is not legal advice.",
+    "translationNote": "The Spanish text was translated with AI help and has not yet been checked by a native speaker.",
     "loading": "Loading…",
     "navData": "Data",
     "navDataShort": "Data",
@@ -25,8 +26,8 @@
   },
   "banner": {
     "sample": "Sample data. These schools and quotes are made up so you can see how the site works. Real results are coming.",
-    "unchecked": "These results are still being checked. Our accuracy test hasn't been run on them yet, so treat every result as a maybe.",
-    "uncheckedLink": "How we test"
+    "unchecked": "These results are still being checked. My accuracy test hasn't been run on them yet, so treat every result as a maybe.",
+    "uncheckedLink": "How I test"
   },
   "home": {
     "title": "Does your school's handbook follow state law?",
@@ -43,6 +44,7 @@
       "other": "{n} handbooks have removed their rule since."
     },
     "dataDate": "Counted from data checked on {date}.",
+    "datasetVersion": "Dataset version {version}.",
     "searchLabel": "Find a school",
     "searchHint": "Type a school, district or city.",
     "searchPlaceholder": "School, district or city",
@@ -51,14 +53,10 @@
       "one": "{n} school",
       "other": "{n} schools"
     },
-    "howTitle": "How it works",
-    "how1Title": "We find the handbook",
-    "how1Body": "We collect the handbook each school or district posts on its own website.",
-    "how2Title": "AI reads, code decides",
-    "how2Body": "An AI reads only the few passages that could matter. Plain code then checks the quote is really there and the law really applies.",
-    "how3Title": "You can check it yourself",
-    "how3Body": "Every result shows the exact sentence, the page, a link to the school's file and the law next to it.",
-    "methodLink": "Read exactly how we check",
+    "howTitle": "How I check a handbook",
+    "howPlain": "I find the handbook each school or district posts on its own website. An AI reads only the few passages that could matter, then plain code checks that the quote is really on the page and the law really applies. Every result shows the exact sentence, the page, a link to the school's file and the law next to it.",
+    "howGotThis": "How I got this",
+    "methodLink": "Read exactly how I check",
     "searchLoading": "Loading the school list…",
     "searchFailed": "The school list didn't load. Check your connection and reload the page.",
     "proofTitle": "One of them, word for word",
@@ -66,7 +64,7 @@
     "proofOpenFile": "Open the handbook",
     "searchLinkHint": "That looks like a link to a handbook, not a school name.",
     "searchLinkButton": "Check this handbook instead",
-    "pendingTest": "Our accuracy test hasn't passed yet, so treat these as maybes.",
+    "pendingTest": "My accuracy test hasn't passed yet, so treat these as maybes.",
     "historyLine": "Saved copies show this sentence on the page from {from} to {to}.",
     "historyLink": "See the {n} saved copies",
     "headline": {
@@ -74,7 +72,9 @@
       "other": "{n} school handbooks print a rule that appears to conflict with state law."
     },
     "forWhom": "For families reading a school handbook without a lawyer.",
-    "subline": "We read {read} handbooks from {states}. Every finding shows the sentence, the page and the law.",
+    "heroExplain": "For families: search your school and see the exact handbook sentence, the page and the state law next to it.",
+    "heroSample": "Try a sample school",
+    "subline": "I read {read} handbooks from {states}. Every finding shows the sentence, the page and the law.",
     "phoneLine": "{read} handbooks read · {conflict} appear to conflict.",
     "tileRead": "Handbooks read",
     "tileConflict": "Appear to conflict",
@@ -106,10 +106,10 @@
     "stripFlags": "Clean handbooks flagged by mistake",
     "stripQuotes": "Quotes found word for word",
     "stripCost": "AI cost per handbook",
-    "stripNote": "Same {n} handbooks for both: {known} with a known recess sentence and {clean} without one. Recess law only.",
-    "stripLine": "A chatbot can find the sentence too. It also flags clean schools. We only show what anyone can check on the school's own page.",
+    "stripNote": "The first three rows use the same {n} handbooks for both: {known} with a known recess sentence and {clean} without one. Recess law only. The costs come from different tests: the chatbot's is its average on those {n} handbooks for one law; By the Book's is its whole AI bill, when this was measured, divided by every California and Illinois handbook it read, every law.",
+    "stripLine": "A chatbot can find the sentence too. It also flags clean schools. I only show what anyone can check on the school's own page.",
     "stripMore": "See the full test",
-    "rulesTitle": "The rules we check",
+    "rulesTitle": "The rules I check",
     "rulesRule": "Rule",
     "rulesCite": "Law",
     "rulesState": "State",
@@ -139,7 +139,24 @@
       "5": "five",
       "6": "six"
     },
-    "researchLink": "Researchers: download the data, see the measured error rates and the limits"
+    "researchLink": "Researchers: download the data, see the measured error rates and the limits",
+    "heroBig": {
+      "one": "{n} school handbook",
+      "other": "{n} school handbooks"
+    },
+    "heroRest": {
+      "one": "prints a rule that appears to conflict with state law.",
+      "other": "print a rule that appears to conflict with state law."
+    },
+    "heroRestPhone": {
+      "one": "appears to conflict with state law.",
+      "other": "appear to conflict with state law."
+    },
+    "howStep1": "I find the handbook the school posts on its own website.",
+    "howStep2": "I mark the one sentence, on the school’s real page.",
+    "howStep3": "I put the law’s own words next to it.",
+    "howStep4": "You open the school’s PDF at that page and check it yourself.",
+    "reelTitle": "A few more, each on the school’s own page"
   },
   "school": {
     "grades": "Grades {low} to {high}",
@@ -232,7 +249,7 @@
       "other": "{n} fixed"
     },
     "whatToDoLabel": "What you can do",
-    "draft": "Still being checked. Results for this rule have not passed our accuracy test yet.",
+    "draft": "Still being checked. Results for this rule have not passed my accuracy test yet.",
     "official": "Read {cite} on the state's website",
     "lawFetched": "Saved on {date} from the source linked below.",
     "handbooksClear": {
@@ -244,8 +261,8 @@
     "keyPart": "The part I check"
   },
   "method": {
-    "title": "How we check",
-    "intro": "AI reads and proposes. Code decides. When we can't tell, we say so.",
+    "title": "How I check",
+    "intro": "AI reads and proposes. Code decides. When I can't tell, I say so.",
     "stepsTitle": "From website to result",
     "steps": [
       "Start from the state's public list of schools that teach any of grades TK to 6.",
@@ -450,10 +467,10 @@
     "ilSchoolsBody": "Illinois's public school list, as we used it.",
     "ilIndexTitle": "Illinois summary (JSON)",
     "benchTitle": "Accuracy tests (JSON)",
-    "benchBody": "The score sheets for California's and Illinois's accuracy tests.",
+    "benchBody": "The score sheets for the California, Illinois, Minnesota and Oklahoma accuracy tests.",
     "stateIndexTitle": "{state} summary (JSON)",
     "datasetTitle": "Research dataset",
-    "datasetIntro": "Three tables covering every state we read, ready for R, Stata, Python or a spreadsheet. One script rebuilds them from the same files the site uses, so they always match it.",
+    "datasetIntro": "Three tables covering every state we read, plus the recess law list for all 50 states and DC, ready for R, Stata, Python or a spreadsheet. One script rebuilds them from the same files the site uses, so they always match it.",
     "release": "Release {version}, published {date}.",
     "colFile": "Table",
     "colRow": "One row is",
@@ -462,10 +479,13 @@
     "rowHandbooks": "a school and one handbook we read, with or without findings",
     "rowFindings": "a sentence that appears to conflict with a law",
     "rowLaws": "a law we check, with its accuracy test",
-    "zip": "Everything in one zip ({size}): the three tables as CSV and Parquet, the codebook, the licence and the citation file.",
+    "zip": "Everything in one zip ({size}): the three tables as CSV and Parquet, the 50-state recess law list, the codebook, the licence and the citation file.",
     "zipLink": "Download the zip",
     "codebookLink": "Codebook: every column, its type, its allowed values and what an empty cell means",
     "manifestLink": "Manifest: the size and SHA-256 of every file",
+    "starterIntro": "Load these files, count findings by state and run one example:",
+    "starterPython": "Starter notebook (Python)",
+    "starterR": "Starter script (R)",
     "denominator": "handbooks.csv has {rows} rows: {files} different handbook files, each listed once for every school it covers. The site's headline counts {read} handbooks (the newest edition of each title), so the two numbers differ a little. The codebook explains why.",
     "citeTitle": "How to cite",
     "citeNote": "Please give the version and the read dates you used. CITATION.cff has the same citation for reference managers.",
@@ -476,7 +496,34 @@
     "reportBody": "Open an issue on the public GitHub repository. Say which file, the row's finding_id or handbook_id, and what is wrong. Fixes go into the next release, and the version number goes up.",
     "reportLink": "Report an error on GitHub",
     "siteFilesTitle": "Files the website uses",
-    "siteFilesIntro": "The same results in the shapes the website reads them."
+    "siteFilesIntro": "The same results in the shapes the website reads them.",
+    "versionLine": "Dataset version {version} · released {date}",
+    "citeJump": "How to cite",
+    "rowStateLaws": "a state (or DC) and its rule on taking recess away",
+    "changelogTitle": "What changed in each version",
+    "changelogFile": "The same list as a file (CHANGELOG.md)",
+    "districtsTitle": "District size and locale (CSV)",
+    "districtsBody": "{n} school districts in our data, with enrollment, number of schools and city, suburb, town or rural, from federal NCES 2024–25 files. Not in the zip yet.",
+    "unreleasedTitle": "Next version (not released yet)",
+    "unreleasedDistricts": "District demographics: district-demographics.csv adds enrollment, number of schools and locale for {n} districts from NCES 2024–25 files, matched by NCES district id. Download it from “Files the website uses” below; it joins the zip in the next release.",
+    "statesTitle": "States",
+    "statesIntro": "Where each state stands. Only states marked Live have their handbooks checked on this site; every other row is work in progress, not coverage.",
+    "colState": "State",
+    "colLawType": "Law type",
+    "colStatus": "Status",
+    "colNote": "Note",
+    "statesOthers": "Every other state: not tested. The law type for all 50 states and DC is in the law list below.",
+    "stateLawTitle": "Recess laws in all 50 states and DC",
+    "stateLawBody": "One row per state: the rule type, citation, official link, exact text where there is one, and the day we checked it ({rows} rows).",
+    "stateLawCsv": "Download the law list (CSV)",
+    "stateLawCodebook": "What each column means",
+    "statusLive": "Live",
+    "statusFailed_accuracy": "Did not pass the accuracy test",
+    "statusToo_few": "Too few findings to test",
+    "statusCollecting": "Collecting handbooks",
+    "statusLaw_checked": "Law checked",
+    "statusBlocked": "Blocked",
+    "statusNot_tested": "Not tested"
   },
   "map": {
     "title": "California, county by county",
@@ -565,7 +612,7 @@
       "too_big": "That file is too big to upload here. Paste the link to the handbook instead.",
       "limit": "That’s as many checks as we can do today. Please try again tomorrow. You can still look up any California school from the home page.",
       "failed": "We couldn't read that handbook. The site may block automatic visits, or the file may be a scanned image. Try another link or a PDF.",
-      "unavailable": "Checking isn't available right now. Please try again later.",
+      "unavailable": "The AI that reads new handbooks can't be reached right now, so a new link or file can't be read. Try again later. The real handbooks above were already read, and they still work: tap one to see a full result.",
       "word_file": "That's a Word file. Please save the handbook as a PDF (File → Save As → PDF) and upload that instead.",
       "private": "The site asked for a login, blocked our visit, or the link is broken. Open the link yourself: if it works, download the PDF and upload it here.",
       "not_handbook": "We opened the link but found no handbook text. Look for a link that ends in .pdf, or the handbook’s own web page, and paste that.",
@@ -622,7 +669,7 @@
       "too_big": "That file is too big",
       "limit": "That’s all the checks for today",
       "failed": "We couldn’t check that handbook",
-      "unavailable": "Checking is paused right now",
+      "unavailable": "Reading new handbooks is paused",
       "private": "That handbook isn’t public",
       "not_handbook": "That link isn’t a handbook we can read",
       "slow": "That took too long"
@@ -663,6 +710,7 @@
     "everyCopy": "The Internet Archive saved this page {n} times. The sentence was in every copy — before the law took effect on {date} and in every copy since.",
     "someCopies": "The Internet Archive saved this page {n} times, and {r} of those copies could be read. The sentence was in {b} of {br} readable copies from before the law took effect on {date}, and in {a} of {ar} since.",
     "removed": "The Internet Archive saved this page {n} times. The sentence was in copies from {first} to {last}, and it is not in the newest copy that could be read.",
+    "whichLink": "These copies are of another link to the handbook, not the file counted in the box above:",
     "lawMark": "Law took effect {date}",
     "present": "Has the sentence",
     "absent": "Sentence not found",
@@ -1033,6 +1081,7 @@
     "moreStory": "The story, step by step",
     "moreTest": "How I tested it",
     "moreData": "All the data: research tables (CSV, Parquet) with a codebook",
+    "moreEval": "Re-check 15 real test cases yourself (npm run eval, no API key)",
     "dataDate": "Data from {date}.",
     "dataDatePart": "{date} ({states})",
     "rightFigure": "{right} of {of}",
@@ -1043,14 +1092,14 @@
     "advocateCredit": "Cassie Creswell, executive director, Illinois Families for Public Schools (quoted with her permission, Nov 30, 2026).",
     "experts": {
       "title": "What experts told me, and what I changed",
-      "lead": "Six researchers and advocates read my findings. Three of them asked to work with me.",
+      "lead": "Six researchers and advocates looked at examples of my findings. Three of them invited me to meet or talk.",
       "blackHead": "A law professor said the tool could help his own research.",
       "blackIntro": "Derek Black, a law professor at the University of South Carolina who wrote *Ending Zero Tolerance*, read three examples:",
       "blackQuote": "I am both flattered and very impressed by what you have done here. In fact, I could imagine your tool being very useful in my own research and would be interested to chat with you about other types of potential application. Second, yes, these three examples, as I read them, are inconsistent with California regs.",
       "blackWarnBefore": "He also warned that a handbook only *allows* a penalty, so",
       "blackWarnQuote": "it is possible that no violations occur in practice.",
       "changedLabel": "What I changed:",
-      "blackChanged": "we talked by phone, and I built his next idea. Each California school page with a finding now puts the school's own state-reported suspension numbers next to its handbook rule (“Written vs. real”), and a second line shows the numbers for students with disabilities, which he also suggested. Every finding says “appears to conflict” and that a handbook sentence is not proof of what a school does.",
+      "blackChanged": "we talked by phone, and I built his next idea. Each California school page with a clear defiance finding now puts the school's own state-reported suspension numbers, when the state has them, next to its handbook rule (“Written vs. real”), and a second line shows the numbers for students with disabilities, which he also suggested. Every finding says “appears to conflict” and that a handbook sentence is not proof of what a school does.",
       "nextLabel": "What's next with him:",
       "blackNext": "his research assistant is reviewing the California discipline code to pick the rules most worth checking next, and I'll run them across every handbook and send him the results.",
       "ucHead": "Two University of California research teams invited me to meet them.",
@@ -1061,8 +1110,12 @@
       "londonQuote2": "You uncovered a source of data that Hannah Thompson and I had not thought of... We are thinking seriously about this and will be back in touch.",
       "londonCredit": "Rebecca London, Professor and Chair of Sociology, UC Santa Cruz",
       "ucBody": "Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule.",
-      "ucChanged": "each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. I met with both teams on December 21. They asked me to expand the recess check to every state with a law against taking away recess, and to publish a separate page of clean data their teams can analyze. The longer-term goal we talked about is peer-reviewed papers built on this data.",
-      "ilHead": "An Illinois advocate checked the Illinois findings.",
+      "ucChanged": "each law is now its own rule card (Minnesota passed a hidden accuracy test on Dec 23; Oklahoma still needs a bigger one), and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. I met with both teams on December 21. They asked me to expand the recess check to every state with a law against taking away recess, and to publish a separate page of clean data their teams can analyze. The longer-term goal we talked about is peer-reviewed papers built on this data.",
+      "riandaIntro": "Dr. Davrina Rianda, one of the UC researchers in that meeting, wrote to me afterward about the size of the project. She was not checking my results:",
+      "riandaQuote": "It is very impressive that you initiated and developed such an extensive project.",
+      "riandaTranslation": "",
+      "riandaCredit": "Dr. Davrina Rianda, MD, PhD, Assistant Project Scientist, Nutrition Policy Institute (UC ANR)",
+      "ilHead": "An Illinois advocate looked at some of the Illinois findings.",
       "creswellCredit": "Cassie Creswell, executive director, Illinois Families for Public Schools",
       "ilChanged": "she suggested sorting Illinois results by state legislative district, so advocates can bring them to their own lawmakers. The site now does that. She also suggested a next law to check: Illinois' student data privacy law, which requires districts to post their ed-tech contracts.",
       "moreHead": "Two more researchers.",
@@ -1216,6 +1269,7 @@
     },
     "summary": "The logic check ran on {checked} of {passages} passages.",
     "summaryOne": "Only one checker (TypeScript) ran in this check.",
+    "summaryMissing": "{missing} of {wanted} passages have no saved logic check yet.",
     "cost": "AI cost of the logic check: ${usd}."
   },
   "sameWords": {
@@ -1442,7 +1496,7 @@
   },
   "threeCounts": {
     "line": "How the numbers fit: {handbooks} handbooks have at least one clear finding (the number on the home page). One handbook can cover several schools, and a school can have more than one finding, so counted school by school that is {rows} clear findings. {caIl} of them are in California and Illinois, which both census AI readers confirmed; the other {other} are in Minnesota and Oklahoma, confirmed by those states' own two-reader check.",
-    "homeLine": "{handbooks} counts handbooks. Counted school by school, the same findings come to {rows}.",
+    "homeLine": "{handbooks} counts handbooks. Counted school by school instead, there are {rows} clear findings.",
     "link": "How the numbers fit"
   },
   "fixCheck": {
@@ -1466,6 +1520,11 @@
     "hasNot": "the sentence is not there.",
     "open": "Open the {date} copy",
     "single": "Only one saved copy could be read, so there is no older copy to compare it with. It shows the sentence was there that day, not that it never changed.",
+    "otherLink": "This box counts only the file quoted above. The handbook is also posted at another link.",
+    "otherLinkCopies": {
+      "one": "See the {n} saved copy of that link",
+      "other": "See the {n} saved copies of that link"
+    },
     "lawStart": "The law took effect on {date}.",
     "sentenceLabel": "The sentence I looked for, word for word:",
     "credit": "Copies from the Internet Archive, checked word for word by code, no AI. A saved copy shows what the file said that day. It doesn't show why a sentence changed or who changed it. The school may have a newer file today.",
@@ -1537,14 +1596,14 @@
       "AI reads. Code finds the few passages in a handbook that could matter for a law, and a small AI model fills in a short form about each one.",
       "Code decides. Code checks the form: the quote must really be in the saved file, the grades and school year must fit the law, and nothing nearby may say the opposite. Only then is a result \"clear\"; otherwise it is \"possible\".",
       "A second reader. A clear result is published as clear only if two separate AI readers, who did not see the engine's answer, also say it conflicts. When they do not both agree it is shown as possible and flagged readers_disagreed.",
-      "People check. A person read samples of the quotes (below). Nobody reads every row."
+      "An AI assistant spot-checks. Claude Code, an AI assistant, reread samples of the quotes (below). Nobody reads every row."
     ],
     "howLink": "The full steps are on",
-    "methodLinkLabel": "How we check",
+    "methodLinkLabel": "How I check",
     "valTitle": "How accurate it is, measured",
     "valIntro": "Every number below is recomputed from files in the repository by research/validation/validate.ts, and a test fails if the table and the files disagree. Intervals are 95% Wilson intervals. \"Can't tell\" means the answer key could not decide a passage; those are left out of precision.",
     "valEngineTitle": "Clear results against answer keys",
-    "valEngineNote": "Precision = of the passages we called clear, how many the key also says conflict. Recall = of the passages the key says conflict, how many we called clear. Recall is only measured where a labelled set exists. The sets are passages kept fixed for this table (the human recess key is a 35-passage hand-checked set that may overlap the passages used while tuning); the AI keys are other AI readers, not people, except where marked.",
+    "valEngineNote": "Precision = of the passages we called clear, how many the key also says conflict. Recall = of the passages the key says conflict, how many we called clear. Recall is only measured where a labelled set exists. The sets are passages kept fixed for this table (the human recess key is 35 practice passages I labelled myself, and they may overlap the passages used while tuning); the AI keys are other AI readers, not people, except where marked.",
     "valCols": {
       "rule": "Rule",
       "key": "Answer key",
@@ -1567,8 +1626,8 @@
       "kappa": "Cohen's kappa",
       "cannot": "Can't tell (reader 1 / 2)"
     },
-    "valHandTitle": "People checking samples",
-    "valHandNote": "Verdicts from the hand-check documents in docs/. These samples were picked by the checker (mostly the strongest quotes), not drawn at random, so read them as spot checks and not as an error rate for the whole dataset. Two of them are for draft rules that are not published.",
+    "valHandTitle": "Samples an AI assistant reread",
+    "valHandNote": "Verdicts from the hand-check documents in docs/. The checker was Claude Code, an AI assistant, not a person. The samples were mostly the strongest quotes, not drawn at random, so read them as spot checks and not as an error rate for the whole dataset. The pupil fees rule is a draft and is not published.",
     "handCols": {
       "check": "Sample",
       "rows": "Rows",
@@ -1579,16 +1638,16 @@
     },
     "valTrapsTitle": "Built-in traps",
     "valTrapsBody": "{passed} of {total} written trap passages come out right. The two that do not are listed so you can see what the code gets wrong: {failed}.",
-    "valMissing": "Minnesota and Oklahoma have not passed the accuracy test yet. Their findings are in the data, marked possible unless the readers agreed, and should be treated as less certain.",
+    "valMissing": "Minnesota passed the accuracy test on Dec 23. Both blind AI answer keys agreed with all of Oklahoma's clear calls (7 of 7 and 6 of 6), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet. Both states' findings are in the data, marked possible unless the readers agreed, and Oklahoma's should be treated as less certain.",
     "limitsTitle": "Known limits",
     "limits": [
       "Coverage. We only read handbooks we could find on a school or district website and turn into text. Schools with no handbook found, or only scanned pages, are not in the panel, and they may differ from the ones that are.",
       "A snapshot. Each row has the date we read the file. Handbooks change; use the saved copy and the read date, not the school's live page.",
       "Not legal findings. A row means a sentence appears to conflict with the law as we read it. It does not say what the school does in practice, or that anyone is at fault. This is not legal advice.",
       "Recall is lower than precision. The checks are built to avoid false alarms, so some real conflicts are missed. Counts are floors, not totals.",
-      "AI answer keys. Most keys are other AI readers. Only the recess key and the hand checks involve people, and the samples are small.",
+      "AI answer keys. Almost every key is another AI reader, and the sample checks were done by an AI assistant too. The only labels from a person are my own on the 41 California recess practice passages. The samples are small.",
       "Context the code can miss. A handbook can state an exception on another page. Two trap tests for that fail, listed above.",
-      "Few rows in Minnesota and Oklahoma, and those rules have not passed the accuracy test. Do not compare states without the panel.",
+      "Few rows in Minnesota and Oklahoma, and the Oklahoma rule has not passed the accuracy test. Do not compare states without the panel.",
       "Rule status is always \"open\" in this release: we have not asked schools to confirm or correct anything."
     ],
     "dlTitle": "Download",
@@ -1624,7 +1683,7 @@
       "Differences between states. Do the four states differ in how often handbooks appear to conflict with their law? Use the panel by state and law as the denominator, and read the limits above first.",
       "Future, not in the data yet: Title I status, enrolment size and student demographics. None of these is a column today; they would have to be joined from the state's own school files by school_id."
     ],
-    "questionsMethodLink": "How we check",
+    "questionsMethodLink": "How I check",
     "questionsFixedLink": "Are the flagged sentences still in later saved copies?",
     "seeAlso": "Related pages"
   },
@@ -1719,7 +1778,7 @@
     "step4Title": "Only then is it published",
     "step4Body": "Every check passes: a clear finding. One check fails: “worth a look”, or dropped. If the AI says it can't tell, it is never a clear finding.",
     "mayNotTitle": "What the AI may not decide:",
-    "mayNotBody": "whether anything is published, which label it gets, which law it is compared with, or any number on this site. The note to the school is fixed text, not written by AI."
+    "mayNotBody": "whether its own answer is published, which law it is compared with, or any number on this site. Code decides those. In the statewide read, two more AI readers can lower a clear finding to “worth a look”. They can never raise one. The note to the school is fixed text, not written by AI."
   },
   "rigor": {
     "range": "95% range: {low} to {high}",
@@ -1748,14 +1807,46 @@
     "colVerdict": "Do the ranges overlap?",
     "coverageTitle": "What the AI called on every passage it read",
     "coverageIntro": "A score alone hides how often the AI says it can't tell. This counts every passage in the engine's current decision file for each live law. Only “Clear” becomes a finding. Older saved AI answers that are not in the current decision file are not counted.",
-    "coverageNote": "“Worth a look” means the AI saw a conflict but a code check failed. A passage where the AI said it can't tell is shown as “worth a look” only if every check passes, never as a finding. “AI said can't tell” also counts answers that came back in the wrong shape. “No finding” counts passages the AI called no conflict, conflicts a code check dropped (for example, a quote not found on the page), and the few passages with no saved answer. The last column is the hidden answer-key test, one line per key (AI answer keys, not lawyers). Minnesota and Oklahoma have no hidden test yet. The defiance test has only 8 clear calls, below its own minimum of 10, so treat that law with more care.",
+    "coverageNote": "“Worth a look” means the AI saw a conflict but a code check failed. A passage where the AI said it can't tell is shown as “worth a look” only if every check passes, never as a finding. “AI said can't tell” also counts answers that came back in the wrong shape. “No finding” counts passages the AI called no conflict, conflicts a code check dropped (for example, a quote not found on the page), and the few passages with no saved answer. The last column is the hidden answer-key test, one line per key (AI answer keys, not lawyers). Minnesota and Oklahoma were tested on Dec 23 with two blind keys from two Claude models (no Codex key), so they are less independent than a Claude plus Codex pair; Minnesota passed just at the minimum of 10 clear calls. The defiance test has only 8 clear calls and the Oklahoma test only 6 that both keys decided, below the minimum of 10, so treat those two laws with more care.",
     "baselineTitle": "Plain AI vs. By the Book, with 95% ranges",
     "baselineIntro": "Same hidden passages, same answer keys, same model. Plain AI was given the exact law text. Each cell: clear calls that were right, and the range the true rate is likely in.",
     "overlap": "Yes",
     "apart": "No",
-    "allOverlap": "On every law the ranges overlap. These tests are too small to say By the Book is more accurate than plain AI given the law. What it does add: every quote is checked against its page, and it costs far less to read every handbook.",
+    "allOverlap": "On every law the ranges overlap. These tests are too small to say By the Book is more accurate than plain AI given the law. What it does add: every quote is checked against its page, and it costs less to read every handbook.",
     "someApart": "Where the ranges overlap, these tests are too small to say which one is more accurate.",
-    "wholeLine": "Real use: {n} real, whole handbooks, end to end. By the Book's quotes were on the page it named {btbQuotes} of {btbGiven} times; plain AI with the law text, {plainQuotes} of {plainGiven}, and it flagged {plainFlags} of {ofClean} handbooks By the Book left clear. Plain AI was asked about all of the recess law, including minutes; By the Book checks only recess taken away as punishment, and most of those extra flags are about minutes. That is a difference in scope, not a count of mistakes. It is a small test, and By the Book's 10 known handbooks came from its own findings.",
+    "wholeLine": "Round 1 (an earlier, smaller test): {n} real, whole handbooks, end to end. By the Book's quotes were on the page it named {btbQuotes} of {btbGiven} times; plain AI with the law text, {plainQuotes} of {plainGiven}, and it flagged {plainFlags} of {ofClean} handbooks By the Book left clear. Plain AI was asked about all of the recess law, including minutes; By the Book checks only recess taken away as punishment, and most of those extra flags are about minutes. That is a difference in scope, not a count of mistakes. It is a small test, and By the Book's 10 known handbooks came from its own findings.",
+    "v2": {
+      "headline": "On {n} whole handbooks that were not in my accuracy answer keys, plain AI, given the exact law text, found more of the recess conflicts: {plainCaught} of {of} to By the Book's {btbCaught}. By the Book's flags were right {btbRight} of {btbOf} times and plain AI's {plainRight} of {plainOf}, but By the Book's flags had already passed two AI readers, so that score is partly built in and does not show By the Book is more precise.",
+      "headlineNote": "The flags counted are the ones both answer keys could judge, out of {btbFlags} By the Book made and {plainFlags} plain AI made. The keys are two AIs, not a lawyer. I picked {known} handbooks where By the Book had a finding and {clean} where it had none, which helps its score. Handbooks gotten right: {btbBooks} vs. {plainBooks} of {n}, {verdict} (McNemar {p}).",
+      "headlineLink": "See the full test",
+      "headlineApart": "a significant difference",
+      "headlineNotApart": "not a significant difference",
+      "sideBySide": "Conflicts caught: By the Book {btbCaught} of {of}, plain AI {plainCaught} of {of} ({cp}, {cVerdict}). Flags that were right: By the Book {btbRight} of {btbOf}, plain AI {plainRight} of {plainOf}; By the Book's had already passed two AI readers, so its score is partly built in.",
+      "plainShort": "plain AI",
+      "title": "Round 3: {n} whole handbooks, By the Book vs. plain AI",
+      "intro": "{n} whole handbooks that were not in my accuracy answer keys ({ca} California, {il} Illinois), picked by a script with a fixed seed: {known} where By the Book had a clear finding and {clean} it left clear. Plain AI, given the exact law text, read every page of each handbook. By the Book's published answers were used as they are, not run again. Two AI answer keys, made blind by two different models, marked every recess sentence; the table counts a sentence as a conflict only when both keys say so. Only recess taken away as punishment is counted, so plain AI flags about other parts of the law count as neither right nor wrong.",
+      "colMeasure": "What I counted",
+      "measure": {
+        "precision": "Flags that were right",
+        "recall": "Key conflicts caught",
+        "cleanFlagged": "Handbooks with no conflict that got a wrong flag (lower is better)",
+        "handbooksCorrect": "Handbooks it got right",
+        "quotes": "Quotes on the page it named"
+      },
+      "handbooksNotApart": "Handbooks gotten right: the difference is not significant (paired McNemar test, {p}). This test can't say one is better per handbook.",
+      "handbooksApart": "Handbooks gotten right: {leader} got more right, and the difference is significant (paired McNemar test, {p}).",
+      "tradeoff": "Plain AI caught {plainCaught} of {of} conflicts to By the Book's {btbCaught} ({cp}, {cVerdict}). By the Book's flags were right {btbRight} of {btbOf} times and plain AI's {plainRight} of {plainOf}, but By the Book's had already passed two AI readers, so that score is partly built in. By the Book is careful, not complete.",
+      "keyLine": "{key}: handbooks right {hp} ({hVerdict}); conflicts caught {cp} ({cVerdict}).",
+      "significant": "significant",
+      "notSignificant": "not significant",
+      "key": {
+        "keyA": "Key A alone",
+        "keyB": "Key B alone",
+        "agreed": "Both keys agree"
+      },
+      "limits": "Limits: the answer keys are AI ({keyA} and {keyB}), not a lawyer. They disagreed on {disagreements} sentences, which I listed for a person to check. The two groups were picked from By the Book's own findings, and every flag it made here had already passed two blind AI readers. So its scores for right flags and wrongly flagged handbooks are partly built in, and this test does not show it is more precise. Conflicts from the same handbook are not fully independent, so the conflicts-caught test is a bit too sure of itself. Plain AI used {plain}. I did not change the engine after seeing this set. The whole run cost ${usd}.",
+      "misses": "Why it misses some: most missed conflicts were sentences my code filter never sent to the AI reader, mostly because they did not use the trigger words it looks for. The rest were dropped later: the AI reader said no or could not tell, a strict code rule or grade check cut them, or my scorer did not count extra quotes on the same page. Each miss and its cause is listed in docs/eval/MISSES-081b.md in the code."
+    },
     "noHidden": "No hidden test yet",
     "shownAsLook": "{n} of these shown as worth a look"
   },

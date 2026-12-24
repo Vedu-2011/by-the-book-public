@@ -56,4 +56,15 @@ describe("Spanish messages", () => {
     );
     expect(violations).toEqual([]);
   });
+
+  // Job btbx1 640: "coincidencia clara" reads as "agrees with the law", and "revisados según la ley" as "revised to follow it".
+  it("never says a finding matches the law or that handbooks were revised to follow it", () => {
+    const misleading = [/coincidencias? claras?/i, /posibles? coincidencias?/i, /manual(?:es)?[^.]*,? revisad[oa]s? (?:según|con) la ley/i];
+    const found = entries(es).flatMap(([key, text]) => (misleading.some((p) => p.test(text)) ? [`${key}: ${text}`] : []));
+    expect(found).toEqual([]);
+  });
+
+  it("says plainly that no native speaker has checked the Spanish yet", () => {
+    expect(new Map(entries(es)).get("site.translationNote")).toContain("todavía no lo ha revisado un hablante nativo");
+  });
 });

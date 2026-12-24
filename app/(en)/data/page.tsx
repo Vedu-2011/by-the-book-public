@@ -7,6 +7,11 @@ import { isStateLive, loadIlResults } from "@/lib/ui/state-data";
 import { formatNumber, t, tCount } from "@/lib/ui/i18n";
 import { ResearchDataset } from "@/components/research-dataset";
 import { loadManifest } from "@/lib/ui/research";
+import { DataChangelog, DataVersionLine, StateStatusTable } from "@/components/data-release";
+import { loadStateStatus } from "@/lib/ui/state-status";
+import { DATA_CHANGELOG } from "@/research/dataset/changelog";
+import { DISTRICT_DEMOGRAPHICS_HREF, districtDemographicsRows } from "@/lib/ui/district-demographics";
+import { STATE_LAW_FILE } from "@/research/dataset/state-laws";
 
 export function generateMetadata(): Metadata {
   return { title: t("data.title"), description: t("meta.data") };
@@ -26,7 +31,10 @@ export default function DataPage() {
   const headline = loadHeadline();
   const byLaw = lawCounts(results, loadRules());
   const findings = results.flatMap((r) => r.findings).filter((f) => f.status !== "hidden").length;
+  const manifest = loadManifest();
+  const stateLawRows = manifest.files.find((f) => f.file === STATE_LAW_FILE)?.rows ?? 0;
 
+  const districtRows = districtDemographicsRows();
   const downloads: Download[] = [
     { href: "/data/findings.csv", title: t("data.csvTitle"), body: tCount("data.csvBody", findings), format: "CSV" },
     {
@@ -42,6 +50,12 @@ export default function DataPage() {
       format: "JSON",
     },
     { href: "/data/index.json", title: t("data.indexTitle"), body: t("data.indexBody"), format: "JSON" },
+    {
+      href: DISTRICT_DEMOGRAPHICS_HREF,
+      title: t("data.districtsTitle"),
+      body: t("data.districtsBody", { n: formatNumber(districtRows) }),
+      format: "CSV",
+    },
   ];
   // Illinois's own files (mock judges couldn't find them), listed only when Illinois has published results.
   const ilResults = loadIlResults();
@@ -74,13 +88,18 @@ export default function DataPage() {
       <header>
         <h1 className="display text-[2.6rem] leading-[1] sm:text-[4rem]">{t("data.title")}</h1>
         <p className="mt-4 max-w-[48ch] text-[1.35rem] leading-snug font-semibold">{t("data.intro")}</p>
+        <DataVersionLine manifest={manifest} />
         {isSample && (
-          <p className="mt-4 max-w-2xl rounded-xl bg-marker-soft px-4 py-3 font-bold">{t("data.sampleNote")}</p>
+          <p className="mt-4 max-w-2xl rounded-xl bg-pen-wash px-4 py-3 font-bold">{t("data.sampleNote")}</p>
         )}
         {dataDates && <p className="mt-3 text-ink-soft">{dataDates}</p>}
       </header>
 
-      <ResearchDataset manifest={loadManifest()} />
+      <ResearchDataset manifest={manifest} />
+
+      <StateStatusTable rows={loadStateStatus()} lawRows={stateLawRows} />
+
+      <DataChangelog entries={DATA_CHANGELOG} unreleased={[t("data.unreleasedDistricts", { n: formatNumber(districtRows) })]} />
 
       <section aria-labelledby="counts" className="max-w-3xl">
         <h2 id="counts" className="display text-[1.75rem] leading-tight">
@@ -92,7 +111,7 @@ export default function DataPage() {
         <LawCountList counts={byLaw} className="mt-4" headingLevel={3} />
       </section>
 
-      <section aria-labelledby="terms" className="max-w-3xl rounded-md bg-chalk-deep p-5 sm:p-7 ">
+      <section aria-labelledby="terms" className="max-w-3xl rounded-md bg-desk p-5 sm:p-7 ">
         <h2 id="terms" className="display text-[1.75rem] leading-tight">
           {t("data.termsTitle")}
         </h2>

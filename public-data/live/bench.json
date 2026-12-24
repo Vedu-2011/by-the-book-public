@@ -579,6 +579,6 @@
     "passed": true,
     "reason": "AI key 1 (hidden set): precision of clear is 95.2% on 80 decided passages; AI key 2 (hidden set): precision of clear is 90.0% on 75 decided passages; 19 clear calls on the hidden set that both AI keys decided; person's labels: precision of clear is 100.0% on 28 decided passages"
   },
-  "publicWording": "Tested on 100 hidden passages against two independent answer keys; a person labelled the 41 practice passages.",
+  "publicWording": "Tested on 100 hidden passages against two AI answer keys; a person labelled the 41 practice passages.",
   "benchmarked": true
 }

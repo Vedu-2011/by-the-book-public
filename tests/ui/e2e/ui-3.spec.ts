@@ -25,14 +25,15 @@ test("what a parent can do comes right under the finding, above the panel and th
   if (await saved.count()) expect((await saved.boundingBox())!.y).toBeGreaterThan(todoTop);
 });
 
-test("the phone's first screen names the law", async ({ page }, info) => {
+// Round 2 (house style): the phone's first screen is the headline (which says "state law") and the search; the law
+// line moved one scroll down into the "how it works" scene, still on the phone without any extra tap.
+test("the phone's first screen names state law, and the law line is in the how-it-works scene", async ({ page }, info) => {
   test.skip(info.project.name !== "phone", "phone only");
   await page.goto("/");
-  const line = page.getByTestId("first-proof-law-line");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("state law");
+  const line = page.getByTestId("how-scene").getByTestId("first-proof-law-line");
   await expect(line).toBeVisible();
   await expect(line).toContainText("49056");
-  const box = (await line.boundingBox())!;
-  expect(box.y + box.height).toBeLessThanOrEqual(page.viewportSize()!.height);
 });
 
 test("a K-8 school says the recess law covers only kindergarten to grade 6 there", async ({ page }) => {

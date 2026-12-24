@@ -21,11 +21,11 @@ export function NavLinks({ items, label }: NavLinksProps) {
       : pathname.startsWith(path);
 
   return (
-    // One row everywhere (site QA: on a phone it wrapped to two lines and pushed the headline down; at 1440 "Data"
-    // dropped to a line of its own). A phone gets the short names, so all five fit at 360 and up (ui-4 step 3: at 390
+    // One row everywhere, inside the floating capsule (site QA: on a phone it wrapped to two lines and pushed the headline down; at 1440 "Data"
+    // dropped to a line of its own). A phone gets the short names, so all four fit at 360 and up (ui-4 step 3: at 390
     // the long names ran off the edge). Narrower than that, the row scrolls sideways inside itself, never the page.
     <nav aria-label={label} className="-mx-2.5 max-w-[calc(100%+1.25rem)]">
-      <ul className="no-scrollbar flex flex-nowrap gap-x-0.5 overflow-x-auto sm:gap-x-1 text-[0.98rem] whitespace-nowrap">
+      <ul className="no-scrollbar flex flex-nowrap gap-x-0.5 overflow-x-auto sm:gap-x-1 text-[1rem] font-semibold whitespace-nowrap">
         {items.map((item) => {
           const current = isCurrent(item.path);
           return (
@@ -36,8 +36,8 @@ export function NavLinks({ items, label }: NavLinksProps) {
                 aria-current={current ? "page" : undefined}
                 className={`block px-2 py-1.5 sm:px-2.5 transition-colors ${
                   current
-                    ? "font-semibold text-ink underline decoration-[3px] underline-offset-[0.45em]"
-                    : "text-ink-soft no-underline hover:text-ink hover:underline hover:decoration-2 hover:underline-offset-[0.45em]"
+                    ? "nav-current font-bold text-ink no-underline"
+                    : "nav-link text-ink-soft no-underline hover:text-ink active:text-pen"
                 }`}
               >
                 <span className="sm:hidden">{item.short}</span>

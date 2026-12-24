@@ -118,8 +118,9 @@ export interface StripSide {
 }
 
 /**
- * By the Book next to the plain chatbot that was given the law's text (the stronger chatbot), both from the same
- * 20-handbook test in baseline.json. Null unless both rows and both costs are there.
+ * By the Book next to the plain chatbot that was given the law's text (the stronger chatbot): the found, flag and quote rows from the same
+ * 20-handbook test in baseline.json; the cost row is not (By the Book's is its whole bill ÷ every handbook read, the
+ * chatbot's is its average on the 20), and the home note says so. Null unless both rows and both costs are there.
  */
 export function chatbotStrip(file: BaselineFile | null): { btb: StripSide; chatbot: StripSide; handbooks: number } | null {
   if (!file) return null;

@@ -13,7 +13,9 @@ import DataPage from "@/app/(en)/data/page";
 import CodebookPage from "@/app/(en)/data/codebook/page";
 import { setLang } from "@/lib/ui/i18n";
 import { combinedFiles, loadManifest } from "@/lib/ui/research";
-import { COLUMNS, TABLES } from "@/research/dataset/codebook";
+import { TABLES, columnDoc } from "@/research/dataset/codebook";
+import { STATE_LAW_COLUMNS, STATE_LAW_FILE, STATE_LAW_TYPES } from "@/research/dataset/state-laws";
+import { STATE_LAW_SOURCE } from "@/research/dataset/build-tables";
 import { ALL_FINDING_COLUMNS, HANDBOOK_COLUMNS, LAW_COLUMNS } from "@/research/dataset/tables";
 import { buildTables, load } from "@/research/dataset/load";
 import { suggestedCitation } from "@/components/research-dataset";
@@ -172,9 +174,9 @@ describe("research tables for /data", () => {
   it("the manifest lists each table, its Parquet copy and the zip with true rows, bytes and SHA-256", () => {
     const files = combinedFiles(manifest);
     expect(files.map((f) => f.file).sort()).toEqual(
-      ["by-the-book-data-" + manifest.version + ".zip", "findings.csv", "findings.parquet", "handbooks.csv", "handbooks.parquet", "laws.csv", "laws.parquet"].sort(),
+      ["by-the-book-data-" + manifest.version + ".zip", "findings.csv", "findings.parquet", "handbooks.csv", "handbooks.parquet", "laws.csv", "laws.parquet", STATE_LAW_FILE].sort(),
     );
-    const rows: Record<string, number> = { handbooks: handbooks.rows.length, findings: findings.rows.length, laws: laws.rows.length };
+    const rows: Record<string, number> = { handbooks: handbooks.rows.length, findings: findings.rows.length, laws: laws.rows.length, "state-laws": 51 };
     for (const f of files) {
       const bytes = readFileSync(path.join(dir, f.file));
       expect(createHash("sha256").update(bytes).digest("hex"), f.file).toBe(f.sha256);
@@ -184,6 +186,18 @@ describe("research tables for /data", () => {
     expect(read("CITATION.cff")).toContain(`version: ${manifest.version}`);
     expect(read("CITATION.cff")).toContain(`date-released: ${manifest.released}`);
     expect(read("CITATION.cff")).toContain("license: CC-BY-4.0");
+  });
+
+  it("the 50-state law list is the source file byte for byte, 51 rows (50 states + DC), with the documented columns", () => {
+    const copy = readFileSync(path.join(dir, STATE_LAW_FILE));
+    expect(copy.equals(readFileSync(STATE_LAW_SOURCE)), "rerun research/dataset/build.ts").toBe(true);
+    const [head, ...body] = parseCsv(copy.toString("utf8").replace(/\r\n/g, "\n")).filter((r) => r[0]);
+    expect(head).toEqual([...STATE_LAW_COLUMNS]);
+    expect(body).toHaveLength(51);
+    expect(new Set(body.map((r) => r[0])).size).toBe(51);
+    expect(body.map((r) => r[0])).toContain("DC");
+    const typeAt = head.indexOf("type");
+    for (const r of body) expect(STATE_LAW_TYPES as readonly string[], r[0]).toContain(r[typeAt]);
   });
 
   it.runIf(Boolean(DUCKDB))("the Parquet copies have the same rows as the CSVs", () => {
@@ -200,8 +214,8 @@ describe("research tables for /data", () => {
     const md = read("CODEBOOK.md");
     for (const t of TABLES) {
       for (const col of t.columns) {
-        expect(COLUMNS[col], col).toBeDefined();
-        expect(COLUMNS[col]!.missing.length, col).toBeGreaterThan(0);
+        expect(columnDoc(t, col), col).toBeDefined();
+        expect(columnDoc(t, col)!.missing.length, col).toBeGreaterThan(0);
         expect(md, col).toContain(`\`${col}\``);
       }
     }

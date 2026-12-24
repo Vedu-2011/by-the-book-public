@@ -20,6 +20,7 @@ Planner opened or searched each of these on Nov 24–25, 2026. "Snippet only" = 
   - Enrolled bill on the Oklahoma Legislature site: https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1481%20ENR.PDF — the link the live /ok page uses (checked Dec 17, 2026)
 - Recess, Education Code § 49056
   - Section text (unofficial copy): https://codes.findlaw.com/ca/education-code/edc-sect-49056/ (snippet only)
+  - Official section page: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49056 (used as the law link in the FRONTIER write-up, Dec 22, 2026; returns 403 to scripts, open it in a normal browser)
   - Bill that added it, SB 291, chaptered text: https://legiscan.com/CA/text/SB291/2023 (snippet only)
   - State education department letter (revised Aug 1, 2025): https://www.cde.ca.gov/fg/it/sb291letter.asp (snippet only)
   - Law-firm explainer (notes the law does not make recess mandatory; covers charters; 2024 changes):
@@ -52,6 +53,13 @@ Planner opened or searched each of these on Nov 24–25, 2026. "Snippet only" = 
 - Illinois school locations (to place each school in a district): NCES EDGE public school locations 2024–25,
   [EDGE_GEOCODE_PUBLICSCH_2425 map layer](https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0).
   Opened Dec 5, 2026 (the layer's JSON description loads). Schools are joined by their NCES ID from the ISBE directory below.
+- District size and locale (district demographics add-on, job 087): NCES Common Core of Data 2024–25 LEA directory
+  [ccd_lea_029_2425_w_1a_073025.zip](https://nces.ed.gov/ccd/Data/zip/ccd_lea_029_2425_w_1a_073025.zip) and LEA membership
+  [ccd_lea_052_2425_l_1a_073025.zip](https://nces.ed.gov/ccd/Data/zip/ccd_lea_052_2425_l_1a_073025.zip) (both listed on
+  [nces.ed.gov/ccd/files.asp](https://nces.ed.gov/ccd/files.asp)), and NCES EDGE district locale codes
+  [EDGE_GEOCODE_PUBLICLEA_2425.zip](https://nces.ed.gov/programs/edge/data/EDGE_GEOCODE_PUBLICLEA_2425.zip). Downloaded
+  Dec 23, 2026; sizes and SHA-256 in [docs/data/district-demographics-codebook.md](data/district-demographics-codebook.md).
+  Free or reduced-price lunch is not in these district-level files and is not included.
 - Minnesota and Oklahoma two-reader census (the "Both readers confirmed …" line on /mn and /ok): the blind sets and
   both readers' labels are in the repo, `bench/census/mn` ([folder](../bench/census/mn/)) and `bench/census/ok`
   ([folder](../bench/census/ok/)). Each has `to-label.csv` (the blind set: MN 52 rows, OK 28 rows, no engine answers),
@@ -94,6 +102,11 @@ Planner opened or searched each of these on Nov 24–25, 2026. "Snippet only" = 
   Read Nov 25, 2026 (fetched Nov 26 UTC); the school's own file. The page 19 sentence "Loss of recess may be issued by
   any staff member…" is the published finding in `public-data/live/results/09619296005599.json`, checked against
   California Education Code § 49056. Capri Elementary is the separate example for saved copies (see /judges).
+- Round 3 whole-handbook test (job 081b, Dec 23, 2026): 100 CA + IL handbooks that were not in the accuracy answer keys, picked with seed
+  `whole-v2-2026-12-23` (list, prompts, method and limits in `data/bench/whole-handbook-v2/`). Every number on /judges
+  and in the Devpost drafts comes from `public-data/live/whole-v2.json` (written by `npx tsx scripts/whole-v2.ts score`).
+  The answer keys are AI (claude-sonnet-5-5, claude-opus-5-5), not a lawyer; 116 sentences where they disagree are in
+  `disagreements.csv` for a person to check.
 
 ## Real handbooks already seen (use these as the first real tests)
 1. Mesa Union School, 2025–26 student/parent handbook (TK–8, Ventura County):
@@ -121,7 +134,8 @@ These are test inputs, not accusations. Each "appears to conflict" until a perso
   https://ppse.az.gov/news/how-arizona-state-board-private-postsecondary-education-using-ai-revolutionize-government
 
 ## People quoted (permission given by email)
-Each person looked at example findings, not the whole project. Each quote is their exact words; each gave written
+Each person looked at example findings, not the whole project (Dr. Rianda's line is about the project's size; see her
+entry). Each quote is their exact words; each gave written
 permission by email to quote them. The emails are private correspondence with no public link, so nobody's email
 address is listed here.
 - **Cassie Creswell**, executive director, Illinois Families for Public Schools. Permission given by email, Nov 30, 2026.
@@ -145,8 +159,16 @@ address is listed here.
   as I read them, are inconsistent with California regs. Because the handbooks only “authorize” school officials (in
   their discretion) to impose these penalties, it is possible that no violations occur in practice. But on their
   face, the handbooks would permit the violations."
-- Two more experts read example findings but have not given written permission to be named or quoted (asked Dec 5,
-  Dec 17 and Dec 19, 2026): a recess researcher who co-wrote a pediatrics policy statement on recess, and a kinesiology
+- **Dr. Catherine Ramstetter**, school health consultant, Successful Healthy Children; founding member of the Global
+  Recess Alliance; co-author of the AAP recess policy. Permission given by email, Dec 21, 2026, for two lines from her
+  Dec 3, 2026 emails. She looked at example findings. Exact words: "At a glance, it seems accurate. I especially
+  appreciate the information about how it works and how it checks accuracy." and "It could be a helpful tool for other
+  school leaders and recess advocates."
+- **Davrina Rianda**, MD, PhD (use "Dr. Rianda"), Assistant Project Scientist, Nutrition Policy Institute (UC ANR).
+  Permission given by email, Dec 23, 2026, for one line from her Dec 21, 2026 email. She was one of the UC team who met
+  with me that day. The line praises the project's size; it does not check or validate any result, so never present it
+  that way. Exact words: "It is very impressive that you initiated and developed such an extensive project."
+- One more expert read example findings but has not given written permission to be named or quoted: a kinesiology
   professor who studies children's play at school. They are described by role only, never named or quoted word for
   word. Log: `docs/FEEDBACK.md`.
 
@@ -158,6 +180,20 @@ address is listed here.
 ## Numbers we might quote (open the original and confirm the wording before any goes public)
 - An Assembly committee analysis of SB 291 cites a Gallup poll in which 77% of principals reported taking recess
   away as punishment: https://aedn.assembly.ca.gov/sites/aedn.assembly.ca.gov/files/SB%20291%20(Newman).pdf (snippet only)
+- “Why I built this” (all write-ups): recess laws have no tracking systems. Slate, Sept 5, 2026, “The Case for Letting High
+  Schoolers Goof Off”: https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html (read Dec 23, 2026).
+  One sociology professor, in a passage about recess laws across the country, not only California. We paraphrase and don't name her here.
+- Close work named in both write-ups and the research note (pages opened Dec 23, 2026):
+  - ACLU of Texas, July 24, 2024: letters to 51 districts whose 2023-24 dress codes "appear to still be in violation of the Texas
+    CROWN Act" (for some, the most recent earlier code). We write "appeared to conflict":
+    https://www.aclutx.org/press-releases/aclu-texas-finds-51-school-districts-likely-remain-violation-crown-act/
+  - ACLU of Texas, Jan 31, 2024: 2022-23 codes of 1,178 of 1,207 districts:
+    https://www.aclutx.org/press-releases/aclu-texas-study-reveals-majority-texas-public-schools-still-have-discriminatory/
+  - Brightmine, AI checks of employee handbooks: https://www.brightmine.com/us/products/automated-handbook-management/
+  - NaLette Brodnax, talk, text of about 15,000 school handbooks:
+    https://annenberg.brown.edu/events/top-down-discipline-role-carceral-ideology-formation-public-schools-disciplinary-regimes
+  - Brown and Malloy, 2025, handbooks of 802 charter schools:
+    https://www.cambridge.org/core/journals/journal-of-race-ethnicity-and-politics/article/engaged-or-obedient-racially-differentiated-models-of-democratic-education/B323386997442FE825027EBCAD177B01
 
 ## The event
 - GenHacks rules, dates, tracks, judging: https://genhacks-open.devpost.com (live page, Nov 24, logged-in browser)

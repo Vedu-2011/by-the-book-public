@@ -90,7 +90,7 @@ describe("the page picture (made-up fixture in Codex's index shape)", () => {
     );
     expect(html).toContain('alt="Page 31, marked: A teacher may restrict"');
     // One accent outline box per marked sentence (design polish: the highlight is the accent, not yellow).
-    expect(html.match(/border-2 border-brick/g)).toHaveLength(row.boxes.length);
+    expect(html.match(/border-2 border-pen/g)).toHaveLength(row.boxes.length);
     expect(html).toContain("left:4%");
     expect(html).toContain(`href="${row.image}"`);
   });

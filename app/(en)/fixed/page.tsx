@@ -30,7 +30,8 @@ const sum = (counts: Record<string, number>) => Object.values(counts).reduce((a,
 
 function CountsTable({ rows }: { rows: { label: string; counts: HistoryFixCounts; total?: boolean }[] }) {
   return (
-    <div className="overflow-x-auto rounded-md bg-chalk-deep">
+    // Focusable so keyboard users can scroll the wide table sideways on a phone (axe: scrollable-region-focusable).
+    <div className="relative max-w-full min-w-0 overflow-x-auto rounded-md bg-desk focus-visible:outline-2" tabIndex={0} role="region" aria-label={t("fixed.title")}>
       <table className="w-full min-w-[34rem] text-left tnum" data-testid="fixed-table">
         <thead>
           <tr className="text-[0.95rem] text-ink-soft">
@@ -49,7 +50,7 @@ function CountsTable({ rows }: { rows: { label: string; counts: HistoryFixCounts
         </thead>
         <tbody>
           {rows.map(({ label, counts, total }) => (
-            <tr key={label} className={total ? "bg-chalk font-semibold" : ""} data-testid={`fixed-row-${label}`}>
+            <tr key={label} className={total ? "bg-page font-semibold" : ""} data-testid={`fixed-row-${label}`}>
               <th scope="row" className="px-4 py-3 font-semibold">
                 {label}
               </th>
@@ -90,7 +91,7 @@ function RemovedList({ entries }: { entries: RemovedEntry[] }) {
         const school = schoolLink(e);
         const rule = loadRule(e.ruleId);
         return (
-          <li key={e.findingId} className="rounded-md bg-chalk-deep p-5">
+          <li key={e.findingId} className="rounded-md bg-desk p-5">
             <Link href={href(school.path)} className="font-semibold text-ink underline">
               {school.name}
             </Link>
@@ -99,7 +100,7 @@ function RemovedList({ entries }: { entries: RemovedEntry[] }) {
               {t(`states.${e.state}`)}
               {rule && <> · {cardText({ en: rule.title, es: rule.titleEs }, getLang()).text}</>}
             </span>
-            <blockquote className="mt-2 max-w-[62ch] rounded-xl bg-chalk px-4 py-3 font-book" lang="en">
+            <blockquote className="mt-2 max-w-[62ch] rounded-xl bg-page px-4 py-3 font-law" lang="en">
               “{e.quote}”
             </blockquote>
             <p className="mt-2 flex flex-wrap gap-x-5 gap-y-1">
@@ -180,7 +181,7 @@ export default function FixedPage() {
         <RemovedList entries={removed} />
       </section>
 
-      <section aria-labelledby="fixed-limits" className="rounded-md bg-chalk-deep p-6 sm:p-8">
+      <section aria-labelledby="fixed-limits" className="rounded-md bg-desk p-6 sm:p-8">
         <h2 id="fixed-limits" className="display text-[1.75rem] leading-tight">
           {t("fixed.limitsTitle")}
         </h2>

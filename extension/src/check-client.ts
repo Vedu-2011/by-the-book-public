@@ -177,7 +177,7 @@ export interface FindingView {
 export type ResultView =
   | { kind: "found"; title: string; extra: string | null; findings: FindingView[]; pagesRead: string; pageLimit: string | null }
   | { kind: "none"; title: string; body: string; pagesRead: string; pageLimit: string | null }
-  | { kind: "cant_tell"; title: string; body: string };
+  | { kind: "cant_tell"; title: string; body: string; link?: { href: string; text: string } };
 
 /** Popup-only words that the site has no line for. Kept plain and honest. */
 export const POPUP_TEXT = {
@@ -190,6 +190,9 @@ export const POPUP_TEXT = {
   notWebBody: "Open the handbook (a PDF or the school's handbook page) in this tab, then click the extension again.",
   localFileTitle: "This handbook is a file on your computer",
   localFileBody: "The check needs a public link. Upload the PDF on the By the Book site instead.",
+  // The site's "unavailable" line points at examples above the box; the popup has none, so it links to them.
+  unavailableBody: "The AI that reads new handbooks can't be reached right now, so this handbook can't be read. Try again later. The handbooks already read on the site still work.",
+  seeExamples: "See real handbooks already read",
   tooLongTitle: checkText.errorTitles.bad_url,
   tooLongBody: checkText.errors.bad_url,
   page: (n: number) => `Page ${n}`,
@@ -247,11 +250,11 @@ const CANT_TELL_TITLE: Partial<Record<CheckError, string>> = checkText.errorTitl
 /** Turns the check's answer into the popup's words. `title` is the tab's name, used in the note. */
 export function toView(outcome: CheckOutcome, title: string, now: Date = new Date()): ResultView {
   if (outcome.kind === "error") {
-    return {
-      kind: "cant_tell",
-      title: CANT_TELL_TITLE[outcome.error] ?? checkText.errorTitles.failed,
-      body: checkText.errors[outcome.error] ?? checkText.errors.failed,
-    };
+    const title = CANT_TELL_TITLE[outcome.error] ?? checkText.errorTitles.failed;
+    if (outcome.error === "unavailable") {
+      return { kind: "cant_tell", title, body: POPUP_TEXT.unavailableBody, link: { href: `${SITE}/check`, text: POPUP_TEXT.seeExamples } };
+    }
+    return { kind: "cant_tell", title, body: checkText.errors[outcome.error] ?? checkText.errors.failed };
   }
   const { result } = outcome;
   if (result.scanned) return { kind: "cant_tell", title: checkText.scannedTitle, body: checkText.scannedBody };

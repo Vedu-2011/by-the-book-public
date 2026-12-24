@@ -9,7 +9,7 @@ The Google Doc (#7) was exported as PDF. I pulled the text out with the pipeline
 The page numbers therefore match ours. For the Word file (#1, #2) a "page" is the pipeline's ~3,000-character part, because a .docx has no fixed pages.
 I searched every page for the exact quote and read the text around it.
 I looked for words that would limit it to the law's exceptions: immediate threat, safety, unsafe, IEP, 504, disability.
-The school year comes from the file itself. No AI was used and nothing was spent. Engine and data files weren't changed.
+The school year comes from the file itself. Claude Code, an AI assistant, did the reading; no paid AI calls were made and nothing was spent. Engine and data files weren't changed.
 
 **Law used:** 105 ILCS 5/27-715(e), text in `docs/states/il.md`.
 - Public schools must not withhold K–5 play time "as a disciplinary or punitive action".
@@ -62,7 +62,7 @@ Checked by Claude Code (lane claude-f) on Nov 27, 2026, about 4:10 PM PT. Prompt
 - I downloaded all 42 files fresh on Nov 27, 2026. All gave HTTP 200, with Google Docs exported as PDF.
 - I extracted the text with `pipeline/text/extract.ts` (`extractPdf`, `extractDocx`, `extractHtml`), searched every page for each sentence, and read the paragraph or table row around it.
 - I looked for grade-limiting headings and for safety/IEP words.
-- No AI, $0. Engine and data files weren't changed.
+- Read by Claude Code, an AI assistant; no paid AI calls, $0. Engine and data files weren't changed.
 
 **Law:** 105 ILCS 5/27-715(e), the same as Part 1. "Real" = **this text appears to conflict with 105 ILCS 5/27-715(e)**. A person still decides.
 

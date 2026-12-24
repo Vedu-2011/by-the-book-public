@@ -1,16 +1,20 @@
 // Turns tools/site-qa/out/*.jsonl into docs/SITE-QA.md: counts on top, then one table, worst first.
 // Hand-written judge notes live in tools/site-qa/judge-notes.md and are copied in on every run.
 import { readFile, readdir, writeFile } from "node:fs/promises";
-import { join } from "node:path";
+import { existsSync } from "node:fs";
+import { dirname, join, relative } from "node:path";
 import { LANES, NOT_FOUND_ROUTE, SLOW_MS, TARGETS, type ViewportName } from "./config";
 import type { LinkResult } from "./links";
 import type { Visit } from "./crawl";
 
 const ROOT = process.cwd();
-const OUT = join(ROOT, "tools/site-qa/out");
-const REPORT = join(ROOT, "docs/SITE-QA.md");
+const OUT = join(ROOT, process.env.SITE_QA_OUT ?? "tools/site-qa/out");
+const REPORT = join(ROOT, process.env.SITE_QA_REPORT ?? "docs/SITE-QA.md");
 const JUDGE_NOTES = join(ROOT, "tools/site-qa/judge-notes.md");
-const BROKEN_LINKS = join(ROOT, "docs/site-qa/broken-links.md");
+const BROKEN_LINKS = join(ROOT, process.env.SITE_QA_BROKEN ?? "docs/site-qa/broken-links.md");
+/** This run's crawl screenshots (SITE_QA_SHOTS); hand-found rows keep theirs in docs/site-qa. */
+const SHOT_DIRS = [join(ROOT, process.env.SITE_QA_SHOTS ?? "docs/site-qa"), join(ROOT, "docs/site-qa")];
+const shotLink = (file: string) => relative(dirname(REPORT), join(SHOT_DIRS.find((d) => existsSync(join(d, file))) ?? SHOT_DIRS[1], file));
 
 /** 0 = worst. */
 const SEVERITY = ["MUST FIX (banned words)", "broken page", "broken link / error", "high", "medium", "low", "minor"];
@@ -95,7 +99,7 @@ function table(rows: Row[]): string {
   rows.forEach((row, i) => {
     const pages = [...row.pages.keys()];
     const examples = pages.slice(0, 3).map((p) => `\`${cell(p)}\``).join("<br>");
-    lines.push(`| ${i + 1} | ${SEVERITY[row.severity]} | ${pages.length} · ${examples} | ${cell(row.problem)} | ${row.screenshot ? `[jpg](site-qa/${row.screenshot})` : "—"} | ${cell(row.fix)} | ${row.lane} |`);
+    lines.push(`| ${i + 1} | ${SEVERITY[row.severity]} | ${pages.length} · ${examples} | ${cell(row.problem)} | ${row.screenshot ? `[jpg](${shotLink(row.screenshot)})` : "—"} | ${cell(row.fix)} | ${row.lane} |`);
   });
   return lines.join("\n");
 }

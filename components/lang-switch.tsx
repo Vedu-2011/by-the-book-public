@@ -36,7 +36,7 @@ export function LangSwitch({ lang, label, names }: LangSwitchProps) {
             onClick={(e) => keepPlace(e, code)}
             className={`min-w-11 px-2 py-1.5 text-center tracking-wide transition-colors ${
               current
-                ? "text-ink underline decoration-2 underline-offset-[0.35em]"
+                ? "text-ink underline decoration-pen decoration-2 underline-offset-[0.35em]"
                 : "text-ink-soft no-underline hover:text-ink hover:underline"
             }`}
           >

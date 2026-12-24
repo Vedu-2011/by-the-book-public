@@ -188,6 +188,6 @@
     "reason": "claude (hidden set): precision of clear is 100.0% on 75 decided passages; codex (hidden set): precision of clear is 95.5% on 76 decided passages; 21 clear calls on the hidden set that both AI keys decided"
   },
   "state": "IL",
-  "publicWording": "Tested on 80 hidden passages against 2 independent AI answer keys; the keys decided 75 and 76 of them.",
+  "publicWording": "Tested on 80 hidden passages against 2 AI answer keys; the keys decided 75 and 76 of them.",
   "benchmarked": true
 }

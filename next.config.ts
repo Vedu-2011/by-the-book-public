@@ -6,7 +6,7 @@ const nextConfig: NextConfig = {
   // Pages read public-data/ with fs at request time for paths not prerendered (e.g. an unknown school).
   // Also the engine lane's rule cards + law text, and the credits file shown on /method.
   outputFileTracingIncludes: {
-    "/**": ["./public-data/**/*", "./engine/cards/**/*", "./engine/laws/**/*", "./docs/CREDITS.md"],
+    "/**": ["./public-data/**/*", "./engine/cards/**/*", "./engine/laws/**/*", "./docs/CREDITS.md", "./notebooks/starter.ipynb", "./scripts/starter.R"],
     // /api/check runs the logic check: its rules, the law texts they quote, the official files their dates come from,
     // and Z3's WebAssembly build (loaded at run time, so tracing can't see it).
     "/api/check": ["./engine/logic/rules/**/*", "./engine/logic/laws/**/*", "./docs/states/*.md", "./docs/law-audit/official/**/*", "./node_modules/z3-solver/build/**/*"],

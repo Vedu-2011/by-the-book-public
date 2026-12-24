@@ -66,8 +66,8 @@ test("laptop: the school search is on the first screen; the chatbot table is bel
   await page.goto("/");
   const box = await page.getByTestId("home-search").getByRole("searchbox").boundingBox();
   expect(box!.y + box!.height).toBeLessThanOrEqual(900);
-  const pdf = await page.getByTestId("first-proof-pdf").boundingBox();
-  expect(pdf!.y + pdf!.height).toBeLessThanOrEqual(900);
+  // Round 2: the PDF button moved into the pinned "how it works" scene, right after the first screen.
+  await expect(page.getByTestId("how-scene").getByTestId("first-proof-pdf")).toHaveCount(1);
   const strip = page.getByTestId("chatbot-strip");
   if (await strip.count()) {
     const stripY = (await strip.boundingBox())!.y;
@@ -122,7 +122,7 @@ test("home: no tinted box behind the headline number; status words are 13 px cap
   const n = page.locator("#headline .tnum").first();
   expect(await n.evaluate((e) => getComputedStyle(e).backgroundColor)).toBe("rgba(0, 0, 0, 0)");
   expect(await n.evaluate((e) => getComputedStyle(e).backgroundImage)).toBe("none");
-  expect(await n.evaluate((e) => getComputedStyle(e).color)).toBe("rgb(163, 58, 26)");
+  expect(await n.evaluate((e) => getComputedStyle(e).color)).toBe("rgb(200, 33, 27)"); // red pen on the warm page (house style round 2)
   const tag = page.locator(".tag").first();
   expect(await tag.evaluate((e) => getComputedStyle(e).fontSize)).toBe("13px");
   expect(await tag.evaluate((e) => getComputedStyle(e).textTransform)).toBe("uppercase");
@@ -135,7 +135,7 @@ for (const width of [360, 390]) {
       await page.goto(path);
       const nav = page.getByRole("navigation").first();
       const links = nav.getByRole("link");
-      await expect(links).toHaveCount(5);
+      await expect(links).toHaveCount(4); // 4 nav links max (DESIGN-GUIDE); Data moved to the footer
       for (const link of await links.all()) {
         const b = (await link.boundingBox())!;
         expect(b.x).toBeGreaterThanOrEqual(0);

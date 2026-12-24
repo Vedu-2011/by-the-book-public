@@ -6,7 +6,7 @@ import "../globals.css";
 // <html lang> is right in the very first HTML.
 export const metadata: Metadata = shellMetadata("en");
 
-export const viewport: Viewport = { themeColor: "#eef2f6" };
+export const viewport: Viewport = { themeColor: "#1c2836" };
 
 export default function EnglishLayout({ children }: { children: React.ReactNode }) {
   return <SiteShell lang="en">{children}</SiteShell>;

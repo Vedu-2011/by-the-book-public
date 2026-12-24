@@ -1,0 +1,65 @@
+// The research dataset's change log: one entry per release, newest first. /data shows it and
+// docs/DATA-CHANGELOG.md repeats it (a test keeps the two in step and checks the newest entry is DATASET_VERSION).
+// Only what changed in the files: no claims beyond the data. Dates come from git (MANIFEST.json history).
+
+export interface ChangeLogEntry {
+  version: string;
+  /** Release day, YYYY-MM-DD. */
+  date: string;
+  en: readonly string[];
+  es: readonly string[];
+}
+
+export const DATA_CHANGELOG: readonly ChangeLogEntry[] = [
+  {
+    version: "1.2.0",
+    date: "2026-12-24",
+    en: [
+      "Added recess-withholding-states.csv: one row for each of the 50 states and DC, with the rule type (BAN, LIMIT, UNCLEAR, POLICY_ONLY or NONE), citation, official link, exact text where there is one, and the day it was checked. The codebook explains every column. It is also in the zip.",
+      "Findings: 139 rows were removed because a hand read found the quoted sentence does not say what the finding claims (for example a table-of-contents line, or text that says the opposite), and 1 row at a middle school changed from clear to possible because the handbook it came from is for younger grades. Findings went from 1,011 to 872. Handbook rows list the same handbooks as in 1.1.0, but their finding-count columns changed to match. In laws.csv, the Minnesota and Oklahoma rows now fill the accuracy-test columns from their Dec 23 hidden test (Minnesota passed, Oklahoma did not). No columns were added or removed.",
+      "Still four states checked against handbooks: California, Illinois, Minnesota and Oklahoma.",
+    ],
+    es: [
+      "Se agregó recess-withholding-states.csv: una fila por cada uno de los 50 estados y DC, con el tipo de regla (BAN, LIMIT, UNCLEAR, POLICY_ONLY o NONE), la cita, el enlace oficial, el texto exacto cuando existe y el día en que se revisó. El libro de códigos explica cada columna. También está en el zip.",
+      "Hallazgos: se quitaron 139 filas porque una lectura a mano mostró que la frase citada no dice lo que afirma el hallazgo (por ejemplo, una línea del índice o un texto que dice lo contrario), y 1 fila de una escuela secundaria pasó de clara a posible porque el manual del que vino es para grados menores. Los hallazgos pasaron de 1,011 a 872. Las filas de manuales son los mismos manuales que en 1.1.0, pero sus columnas de conteo de hallazgos cambiaron para coincidir. En laws.csv, las filas de Minnesota y Oklahoma ahora llenan las columnas de la prueba de precisión con su prueba oculta del 23 de diciembre (Minnesota pasó, Oklahoma no). No se agregaron ni quitaron columnas.",
+      "Siguen siendo cuatro estados revisados contra manuales: California, Illinois, Minnesota y Oklahoma.",
+    ],
+  },
+  {
+    version: "1.1.0",
+    date: "2026-12-21",
+    en: [
+      "Added three tables covering every state: handbooks.csv (the denominator), findings.csv and laws.csv, each with a Parquet copy, plus one zip.",
+      "Added NCES school and district ids and Internet Archive links where we had them.",
+      "The data is now licensed CC BY 4.0 (the build code stays MIT).",
+    ],
+    es: [
+      "Se agregaron tres tablas con todos los estados: handbooks.csv (el denominador), findings.csv y laws.csv, cada una con una copia en Parquet, y un zip.",
+      "Se agregaron los identificadores escolares y de distrito del NCES y enlaces al Internet Archive cuando los teníamos.",
+      "Los datos ahora tienen licencia CC BY 4.0 (el código de construcción sigue con MIT).",
+    ],
+  },
+  {
+    version: "1.0.0",
+    date: "2026-12-17",
+    en: [
+      "First release: per-state findings and school × law panel files for California, Illinois, Minnesota and Oklahoma (CSV and JSON), with a codebook, a citation file, the validation numbers and the methods PDF.",
+    ],
+    es: [
+      "Primera publicación: archivos por estado de hallazgos y del panel escuela × ley para California, Illinois, Minnesota y Oklahoma (CSV y JSON), con un libro de códigos, un archivo de cita, las cifras de validación y el PDF de métodos.",
+    ],
+  },
+];
+
+export const CHANGELOG_FILE = "CHANGELOG.md";
+
+/** CHANGELOG.md in the release and docs/DATA-CHANGELOG.md: the English entries above, as Markdown. */
+export function changelogMarkdown(entries: readonly ChangeLogEntry[] = DATA_CHANGELOG): string {
+  const out = [
+    "# By the Book research dataset — change log",
+    "",
+    "Newest first. Generated from `research/dataset/changelog.ts` by `research/dataset/build.ts`; the /data page shows the same list.",
+  ];
+  for (const e of entries) out.push("", `## ${e.version} — ${e.date}`, "", ...e.en.map((line) => `- ${line}`));
+  return `${out.join("\n")}\n`;
+}

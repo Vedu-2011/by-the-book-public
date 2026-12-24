@@ -1,0 +1,73 @@
+{
+  "pool": {
+    "total": 440,
+    "byState": {
+      "CA": {
+        "known": 17,
+        "clean": 302
+      },
+      "IL": {
+        "known": 6,
+        "clean": 115
+      }
+    }
+  },
+  "draws": 20000,
+  "bootstrapSeed": 20261223,
+  "groups": [
+    {
+      "name": "CA known",
+      "pool": 17,
+      "picked": 17,
+      "conflictHandbooks": 17,
+      "caught": {
+        "by-the-book": 16,
+        "plain-ai": 16
+      }
+    },
+    {
+      "name": "CA clean",
+      "pool": 302,
+      "picked": 56,
+      "conflictHandbooks": 2,
+      "caught": {
+        "by-the-book": 0,
+        "plain-ai": 2
+      }
+    },
+    {
+      "name": "IL known",
+      "pool": 6,
+      "picked": 6,
+      "conflictHandbooks": 6,
+      "caught": {
+        "by-the-book": 6,
+        "plain-ai": 6
+      }
+    },
+    {
+      "name": "IL clean",
+      "pool": 115,
+      "picked": 21,
+      "conflictHandbooks": 5,
+      "caught": {
+        "by-the-book": 0,
+        "plain-ai": 5
+      }
+    }
+  ],
+  "byTheBook": {
+    "conflictHandbooks": 61.2,
+    "caught": 22,
+    "missed": 39.2,
+    "rate": 0.3597,
+    "low": 0.2489,
+    "high": 0.5603
+  },
+  "plainAi": {
+    "conflictHandbooks": 61.2,
+    "caught": 60.2,
+    "missed": 1,
+    "rate": 0.9837
+  }
+}

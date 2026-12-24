@@ -72,7 +72,7 @@ function LevelBadge({ finding, tr }: { finding: Finding; tr: Translator }) {
       </span>
     );
   }
-  const style = finding.level === "clear" ? "bg-ink text-marker" : "bg-marker-soft text-ink";
+  const style = finding.level === "clear" ? "bg-ink text-pen-tint" : "bg-pen-wash text-ink";
   return (
     <span className={`inline-flex tag ${style}`}>
       {t(`school.level.${finding.level}`)}
@@ -180,6 +180,7 @@ export function FindingCard({
             quote={finding.quote}
             quoteLabel={t("school.quoteLabel")}
             fixed={isFixed}
+            note={!isFixed && rule ? <span lang="en">{rule.law.cite}</span> : undefined}
             picture={
               // A fixed finding keeps its struck-through quote: the picture shows the old page.
               !isFixed && pictures.length > 0 ? (
@@ -255,6 +256,7 @@ export function FindingCard({
             excerpt={lawExcerpt}
             plain={rule && showPlain ? cardText(rule.plain, tr.lang) : undefined}
             lang={tr.lang}
+            runningHead={rule?.law.cite}
           >
             {rule && (
               <p className="mt-4 flex flex-col gap-1.5 text-[0.98rem]">

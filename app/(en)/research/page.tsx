@@ -9,7 +9,7 @@ import {
   loadManifest,
   loadValidation,
 } from "@/lib/ui/research";
-import { formatNumber as n, href, t, tList } from "@/lib/ui/i18n";
+import { formatNumber as n, getLang, href, t, tList } from "@/lib/ui/i18n";
 
 export function generateMetadata(): Metadata {
   return { title: t("research.title"), description: t("research.metaDescription") };
@@ -39,8 +39,17 @@ function DownloadLink({ name, label }: { name: string; label: string }) {
   );
 }
 
+/** Spanish names for the hand-check rows (public-data/research/validation.json writes them in English). */
+const HAND_LABELS_ES: Record<string, string> = {
+  "Illinois play time: 10 strongest clear quotes + 1 extra": "Tiempo de juego en Illinois: las 10 citas claras más fuertes + 1 extra",
+  "California willful defiance: 12 hidden-set + 7 practice-set quotes": "Desafío intencional en California: 12 citas del grupo oculto + 7 del grupo de práctica",
+  "California pupil fees (draft card, not published)": "Cuotas escolares en California (regla en borrador, no publicada)",
+  "Minnesota recess: one row per handbook (draft, not benchmarked)": "Recreo en Minnesota: una fila por manual (borrador, sin prueba de referencia)",
+  "Repealed-law finder: every hit": "Buscador de leyes derogadas: cada resultado",
+};
+
 function handLabel(h: HandCheckRow): string {
-  return h.what;
+  return getLang() === "es" ? (HAND_LABELS_ES[h.what] ?? h.what) : h.what;
 }
 
 export default function ResearchPage() {
@@ -168,7 +177,7 @@ export default function ResearchPage() {
             failed: v.traps.failed.map((f) => f.id).join(", ") || "—",
           })}
         </p>
-        <p className="max-w-[68ch] rounded-md bg-marker-soft px-4 py-3 font-semibold">{t("research.valMissing")}</p>
+        <p className="max-w-[68ch] rounded-md bg-pen-wash px-4 py-3 font-semibold">{t("research.valMissing")}</p>
       </Section>
 
       <Section id="limits" title={t("research.limitsTitle")}>
@@ -218,7 +227,7 @@ export default function ResearchPage() {
       </Section>
 
       <Section id="cite" title={t("research.citeTitle")}>
-        <p className="max-w-[68ch] rounded-md bg-chalk-deep px-4 py-3">
+        <p className="max-w-[68ch] rounded-md bg-desk px-4 py-3">
           {t("research.citeBody", { version: manifest.version, url: SITE_URL })}
         </p>
         <p className="max-w-[68ch]">{t("research.licenceBody")}</p>

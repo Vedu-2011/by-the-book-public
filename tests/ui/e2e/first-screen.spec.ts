@@ -19,7 +19,10 @@ async function noAxeErrors(page: Page) {
   expect(violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)).toEqual([]);
 }
 
-test("laptop 1440×900: result, numbers, the school's page, the law and both buttons show without scrolling", async ({
+// Round 5 (job ui1 040, "the headline as the only thing they see"): the first screen is the huge headline and the
+// search, nothing else; the counts moved one scroll down on purpose, and the school's page, the law and both buttons
+// sit in the pinned "how it works" scene below that.
+test("laptop 1440×900: the headline and search show without scrolling; the numbers and proof come one scroll down", async ({
   page,
 }, info) => {
   test.skip(info.project.name !== "desktop", "laptop layout");
@@ -28,17 +31,17 @@ test("laptop 1440×900: result, numbers, the school's page, the law and both but
   const h1 = page.getByRole("heading", { level: 1 });
   await expect(h1).toContainText("school handbooks print a rule that appears to conflict with state law.");
   await expect(h1).not.toContainText("?");
-  for (const target of [
-    h1,
-    page.getByTestId("home-tiles"),
-    page.getByTestId("first-proof-meta"),
-    page.getByTestId("first-proof-pdf"),
-    page.getByRole("link", { name: "See all findings" }),
-  ]) {
+  for (const target of [h1, page.getByRole("searchbox")]) {
     const box = await target.boundingBox();
     expect(box, await target.innerText()).not.toBeNull();
     expect(box!.y + box!.height).toBeLessThanOrEqual(900);
   }
+  const tiles = await page.getByTestId("home-tiles").boundingBox();
+  expect(tiles).not.toBeNull();
+  expect(tiles!.y).toBeGreaterThanOrEqual(900);
+  const scene = page.getByTestId("how-scene");
+  for (const id of ["first-proof-meta", "first-proof-pdf"]) await expect(scene.getByTestId(id)).toHaveCount(1);
+  await expect(scene.getByRole("link", { name: "See all findings" })).toHaveCount(1);
   // Polish 2: the example is the school in lib/ui/home-example.ts (page 19), checked by school code, not by name.
   await expect(page.getByTestId("first-proof-meta").locator(`a[href="/school/${HOME_EXAMPLE_CDS}"]`)).toHaveCount(1);
   await expect(page.getByTestId("first-proof-meta").locator('a[href^="/district/"]')).toHaveCount(1);
@@ -56,7 +59,7 @@ test("phone: two-line headline, both numbers, the page, one line of law and a ch
   const h1 = page.getByRole("heading", { level: 1 });
   const lines = await h1.evaluate((el) => {
     const shown = [...el.children].find((c) => getComputedStyle(c).display !== "none")!;
-    return Math.round(shown.getBoundingClientRect().height / parseFloat(getComputedStyle(el).lineHeight));
+    return Math.round(shown.getBoundingClientRect().height / parseFloat(getComputedStyle(shown).lineHeight));
   });
   expect(lines).toBeLessThanOrEqual(2);
   await expect(page.getByTestId("home-phone-line")).toBeVisible();
@@ -66,9 +69,12 @@ test("phone: two-line headline, both numbers, the page, one line of law and a ch
   await expect(page.getByTestId("home-tiles")).toBeHidden();
 });
 
-test("nothing on the first screen moves by itself", async ({ page }) => {
+// Round 2 (house style): the hero intro ends by 2.5 s and the 3D page fades in once, so check after both are over.
+// The 3D page's slow drift is drawn on a canvas on purpose (job 020) and is not a CSS animation.
+test("nothing on the first screen moves by itself once the intro is over", async ({ page }) => {
   await page.goto("/");
   await page.waitForLoadState("networkidle");
+  await page.waitForTimeout(3000);
   const running = await page.evaluate(() => document.getAnimations().filter((a) => a.playState === "running").length);
   expect(running).toBe(0);
 });
@@ -91,7 +97,7 @@ test("the chatbot strip says both numbers from baseline.json", async ({ page }) 
   await expect(strip).toContainText(`${bot.foundKnown} of ${bot.ofKnown}`);
   await expect(strip).toContainText(`${bot.flagsOnClean} of ${bot.ofClean}`);
   await expect(strip).toContainText(`${btb.flagsOnClean} of ${btb.ofClean}`);
-  await expect(strip).toContainText("We only show what anyone can check on the school's own page.");
+  await expect(strip).toContainText("I only show what anyone can check on the school's own page.");
 });
 
 for (const route of ["/", "/judges", "/es", "/es/judges"]) {
@@ -156,3 +162,36 @@ test("the home page says who it is for, under the headline", async ({ page }) =>
   await page.goto("/");
   await expect(page.getByTestId("home-for")).toHaveText("For families reading a school handbook without a lawyer.");
 });
+
+// Job 660: the date line names every state's own data date and the dataset version (read from the files, never typed),
+// and "Try a sample school" is a real button in both languages, with no axe errors.
+const stateDates = () => {
+  const dates = [live("index.json").dataDate as string];
+  for (const code of ["il", "mn", "ok"]) dates.push(live(`states/${code}/index.json`).dataDate as string);
+  return [...new Set(dates.map((d) => d.slice(0, 10)))];
+};
+const datasetVersion = () =>
+  JSON.parse(readFileSync(path.join(process.cwd(), "public-data", "research", "MANIFEST.json"), "utf8")).version as string;
+
+for (const lang of ["en", "es"] as const) {
+  test(`${lang}: home date line names each state's data date and the dataset version; the sample school is a button`, async ({
+    page,
+  }) => {
+    await page.goto(lang === "es" ? "/es" : "/");
+    const line = page.getByTestId("home-how-got").locator("xpath=..");
+    for (const d of stateDates()) {
+      const day = new Date(`${d}T12:00:00Z`).getUTCDate();
+      await expect(line).toContainText(new RegExp(`\\b${day}\\b`));
+    }
+    await expect(line).toContainText(datasetVersion());
+    const sample = page.getByTestId("home-hero-sample");
+    await expect(sample).toBeVisible();
+    await expect(sample).toHaveAttribute("href", new RegExp(`/school/${HOME_EXAMPLE_CDS}$`));
+    await expect(sample).toHaveCSS("text-decoration-line", "none");
+    // Ink words on a tinted paper button, not the solid ink of the search button (job 660 review).
+    await expect(sample).toHaveCSS("color", "rgb(18, 24, 33)");
+    const box = await sample.boundingBox();
+    expect(box!.height).toBeGreaterThanOrEqual(44);
+    await noAxeErrors(page);
+  });
+}

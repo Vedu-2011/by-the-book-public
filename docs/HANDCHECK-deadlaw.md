@@ -28,7 +28,7 @@ words nearby say it was repealed or replaced.
 | 13 | Valley Atwater Community 2026-27 (d10a0acd1e113210) | 1 | 54 | legal reference | real | Same BP 5144 list as #6. |
 | 14 | Woodville Elementary 2019-20, Spanish (d722686395de4259) | 1 | 21 | states the rule | real | Spanish copy of #5. |
 
-Correctly left out (checked by hand, not hits): 6 handbooks print the old rule's words only to say SB 291 deleted it
+Correctly left out (read by Claude Code, not hits): 6 handbooks print the old rule's words only to say SB 291 deleted it
 ("Pupil Rights - Recess SB 291 - This bill deletes the authority…", "SB 291 adds Education Code section 49056 and repeals
 Education Code section 44807.5"): 4c172172ad081069, cd80e8e30861f8a5, f9484c800127f0da, b521b23a29900098, 5162114325a13bd5, bb36f40d5b3e3d4f.
 

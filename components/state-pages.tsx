@@ -271,7 +271,7 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
               pictures={evidenceFor(loadEvidence(), finding.id)}
               timeRow={timeRow(loadHistoryRow(finding))}
               fixCheck={fix && <FixCheck view={fix} />}
-              howChecked={howChecked(loadLogicChecks(), finding)}
+              howChecked={howChecked(loadLogicChecks(), finding, school)}
               sameWords={sameWordsFor(loadReuse(), finding)}
               alsoIn={(repeats.get(finding.id) ?? []).map((r) => ({
                 doc: docs.find((d) => d.id === r.docId),
@@ -353,7 +353,7 @@ export function StateDistrict({ code, id }: { code: OtherState; id: string }) {
             <li key={school.cds}>
               <Link
                 href={href(schoolPath(code, school.cds))}
-                className="paper flex flex-col gap-1 px-5 py-4 no-underline hover:bg-marker-soft"
+                className="paper flex flex-col gap-1 px-5 py-4 no-underline hover:bg-pen-wash"
               >
                 <span className="font-semibold text-ink underline">{school.name}</span>
                 <span className="text-[0.95rem] text-ink-soft">

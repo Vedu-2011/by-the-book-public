@@ -73,7 +73,7 @@ function ChamberList({ file, chamber }: { file: IlLegislative; chamber: Chamber 
           <li key={row.district}>
             <Link
               href={href(legislativePath(chamber, row.district))}
-              className="paper flex flex-col gap-0.5 px-4 py-3 no-underline hover:bg-marker-soft"
+              className="paper flex flex-col gap-0.5 px-4 py-3 no-underline hover:bg-pen-wash"
             >
               <span className="font-semibold text-ink underline">{districtName(chamber, row.district)}</span>
               <span className="sr-only">: </span>
@@ -141,7 +141,7 @@ export function IlLegislativeDistrict({ chamber, district }: { chamber: Chamber;
             <li key={school.cds}>
               <Link
                 href={href(schoolPath("IL", school.cds))}
-                className="paper flex flex-col gap-1 px-5 py-4 no-underline hover:bg-marker-soft"
+                className="paper flex flex-col gap-1 px-5 py-4 no-underline hover:bg-pen-wash"
               >
                 <span className="font-semibold text-ink underline">{school.name}</span>
                 <span className="text-[0.95rem] text-ink-soft">

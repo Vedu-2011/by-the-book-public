@@ -8,13 +8,15 @@ import path from "node:path";
 import type { RuleCard } from "@/lib/schema";
 import { publicRoot } from "@/lib/ui/data";
 import { COLUMNS } from "./codebook";
-import { toCsv } from "./rows";
+import { parseCsv, toCsv } from "./rows";
 import {
   ALL_FINDING_COLUMNS, HANDBOOK_COLUMNS, LAW_COLUMNS, allFindingRows, handbookRows, lawRows,
   type LawBench, type NcesIds, type TableInput,
 } from "./tables";
 
 const ROOT = process.cwd();
+/** The 51-row recess law list (50 states + DC). build.ts copies it into the release byte for byte. */
+export const STATE_LAW_SOURCE = path.join(ROOT, "data", "laws", "recess-withholding-states.csv");
 
 export function loadNces(): Map<string, NcesIds> {
   const file = path.join(ROOT, "research", "dataset", "ca-nces.json");
@@ -80,28 +82,9 @@ export function loadBenches(): Map<string, LawBench> {
   return out;
 }
 
-/** A small CSV reader for the 50-state list (quoted cells with commas). */
-function parseCsv(text: string): string[][] {
-  const rows: string[][] = [];
-  let row: string[] = [];
-  let cell = "";
-  let quoted = false;
-  for (let i = 0; i < text.length; i++) {
-    const c = text[i];
-    if (quoted) {
-      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') quoted = false; else cell += c;
-    } else if (c === '"') quoted = true;
-    else if (c === ",") { row.push(cell); cell = ""; }
-    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
-    else cell += c;
-  }
-  if (cell || row.length) { row.push(cell); rows.push(row); }
-  return rows;
-}
-
 /** State → BAN / LIMIT / POLICY_ONLY / NONE from data/laws/recess-withholding-states.csv. */
 export function loadRecessTypes(): Map<string, string> {
-  const file = path.join(ROOT, "data", "laws", "recess-withholding-states.csv");
+  const file = STATE_LAW_SOURCE;
   if (!existsSync(file)) return new Map();
   const [head, ...rows] = parseCsv(readFileSync(file, "utf8"));
   const stateAt = head.indexOf("state");

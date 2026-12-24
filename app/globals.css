@@ -9,19 +9,24 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-ui);
   --font-heading: var(--font-ui);
-  --font-book: var(--font-quote);
-  --color-slip: var(--slip);
-  --color-slip-deep: var(--slip-deep);
+  --font-law: var(--font-quote);
+  --color-binding: var(--binding);
+  --color-binding-deep: var(--binding-deep);
+  --color-on-binding: var(--on-binding);
   --color-ink: var(--ink);
   --color-ink-soft: var(--ink-soft);
-  --color-chalk: var(--chalk);
-  --color-chalk-deep: var(--chalk-deep);
+  --color-page: var(--page);
   --color-paper: var(--paper);
-  --color-marker: var(--marker);
-  --color-brick: var(--brick);
-  --color-marker-soft: var(--marker-soft);
+  --color-desk: var(--desk);
+  --color-desk-deep: var(--desk-deep);
+  --color-pen: var(--pen);
+  --color-pen-bright: var(--pen-bright);
+  --color-pen-tint: var(--pen-tint);
+  --color-pen-wash: var(--pen-wash);
   --color-fixed: var(--fixed);
   --color-fixed-soft: var(--fixed-soft);
+  --color-glow: var(--glow);
+  --color-tone: var(--tone);
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -60,25 +65,31 @@
   --radius-4xl: calc(var(--radius) * 2.6);
 }
 
-/* By the Book — "Public record" (docs/design-polish/PLAN.md). Literata = headlines and quoted document text;
-   Archivo = everything else. One accent (red-brown) = "look here": the verdict line, the found sentence, focus.
-   Page = paper · band = the one tint for grouping · no shadows, no pills, one 4 px radius on inputs and buttons. */
+/* By the Book: "a handbook page under a red pen, on top of the law book" (docs/DESIGN-DIRECTION.md).
+   Libre Caslon Text = words from a real document (quotes, statutes, the wordmark). Public Sans = everything I write.
+   Each color has one job: binding = the dark band (header, hero, footer) · pen = the red pen ("look here")
+   · page/paper = white paper · desk = the one cool tint for grouping. No hairlines, no cards, no pills. */
 :root {
-  --ink: #1c1b19;
-  --ink-soft: #57534e;
-  --chalk: #faf8f3;
-  --chalk-deep: #f1eee6;
+  --binding: #1c2836;
+  --binding-deep: #131c27;
+  --on-binding: #cfd6df;
+  --pen: #c8211b;
+  --pen-bright: #ff8f80;
+  --pen-tint: #fde7e4;
+  --pen-wash: #fef3f1;
+  --ink: #121821;
+  --ink-soft: #4a5361;
+  --page: #f8f3ed;
   --paper: #ffffff;
-  --brick: #a33a1a;
-  --brick-tint: #fbe3d6;
-  --marker: #fbe3d6;
-  --marker-soft: #fdf0e8;
-  --slip: #f1eee6;
-  --slip-deep: #e3ded2;
+  --desk: #efe8e0;
+  --desk-deep: #e3d9ce;
+  /* House style (round 2): the warm glow at the viewport edges and the soft gray of the second headline tone. */
+  --glow: #ff9c82;
+  --tone: #6e635c;
   --fixed: #1a6b4f;
   --fixed-soft: #ddf2e8;
 
-  --background: var(--chalk);
+  --background: var(--page);
   --foreground: var(--ink);
   --card: var(--paper);
   --card-foreground: var(--ink);
@@ -86,30 +97,35 @@
   --popover-foreground: var(--ink);
   --primary: var(--ink);
   --primary-foreground: var(--paper);
-  --secondary: var(--chalk-deep);
+  --secondary: var(--desk);
   --secondary-foreground: var(--ink);
-  --muted: var(--chalk-deep);
+  --muted: var(--desk);
   --muted-foreground: var(--ink-soft);
-  --accent: var(--marker-soft);
+  --accent: var(--pen-wash);
   --accent-foreground: var(--ink);
-  --destructive: #a3341f;
+  --destructive: var(--pen);
   --border: transparent;
-  --input: var(--chalk-deep);
-  --ring: #a33a1a;
+  --input: var(--desk);
+  --ring: var(--pen);
   --chart-1: #2f5d9b;
   --chart-2: #1f7a5a;
-  --chart-3: #a33a1a;
+  --chart-3: #c8211b;
   --chart-4: #475569;
-  --chart-5: #172338;
-  --radius: 0.25rem;
+  --chart-5: #1c2836;
+  --radius: 0.125rem;
   --sidebar: var(--paper);
   --sidebar-foreground: var(--ink);
   --sidebar-primary: var(--ink);
   --sidebar-primary-foreground: var(--paper);
-  --sidebar-accent: var(--chalk-deep);
+  --sidebar-accent: var(--desk);
   --sidebar-accent-foreground: var(--ink);
   --sidebar-border: transparent;
-  --sidebar-ring: #a33a1a;
+  --sidebar-ring: var(--pen);
+
+  /* Type scale: big jumps (3x+) between the headline and the text. */
+  --text-hero: clamp(2.05rem, 1.2rem + 3.6vw, 3.75rem);
+  --text-title: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  --text-section: clamp(1.45rem, 1.1rem + 1.2vw, 2rem);
 }
 
 @layer base {
@@ -118,9 +134,18 @@
   }
   html {
     @apply font-sans;
+    /* The menu stays on top while you scroll, so a jump to a heading stops below it (two rows on phones). */
+    scroll-padding-top: 8rem;
+  }
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-top: 6.5rem;
+    }
   }
   body {
     @apply bg-background text-foreground;
+    /* The home hero band runs edge to edge (100vw); never let it make the page scroll sideways. */
+    overflow-x: clip;
     font-size: 1.0625rem;
     line-height: 1.55;
     font-variant-numeric: lining-nums;
@@ -141,76 +166,96 @@
   }
 }
 
-/* The highlighter stroke: used only on the flagged handbook sentence and the headline counts. */
+/* The red pen on typed handbook text: a faint wash and a 2 px red underline (never colour alone). */
 .marker {
-  background-image: linear-gradient(transparent 10%, var(--marker) 10%, var(--marker) 90%, transparent 90%);
+  background-image:
+    linear-gradient(var(--pen), var(--pen)),
+    linear-gradient(var(--pen-wash), var(--pen-wash));
   background-repeat: no-repeat;
-  background-size: 100% 100%;
+  background-size: 100% 2px, 100% 100%;
+  background-position: 0 100%, 0 0;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
-  padding: 0 0.18em;
+  padding: 0 0.12em 0.04em;
   margin: 0 -0.04em;
-  border-radius: 0.2em 0.35em 0.25em 0.4em;
 }
 
-/* The one orchestrated moment: the hero sentence gets highlighted once, left to right. */
+/* The pen draws its underline once, left to right (home hero only). */
 @media (prefers-reduced-motion: no-preference) {
   .marker-draw {
-    animation: marker-draw 1.1s cubic-bezier(0.65, 0, 0.35, 1) 0.35s both;
+    animation: pen-draw 0.9s cubic-bezier(0.65, 0, 0.35, 1) 0.5s both;
   }
 }
-@keyframes marker-draw {
-  from { background-size: 0% 100%; }
-  to { background-size: 100% 100%; }
+@keyframes pen-draw {
+  from { background-size: 0% 2px, 100% 100%; }
+  to { background-size: 100% 2px, 100% 100%; }
 }
 
-/* A real document (handbook page): white, small radius, a soft lift, a second sheet peeking out behind. */
+/* Round 3: the real document sits on a soft white glass panel with a warm glow under it (no paper cosplay, no tilt). */
 .paper {
-  background: var(--chalk-deep);
+  background: var(--desk);
   border-radius: 0;
 }
-/* A clipping from a real document: flat, no box, a 4 px accent bar down its left side. */
 .sheet {
   position: relative;
-  background: transparent;
-  box-shadow: inset 4px 0 0 var(--brick);
+  background: var(--paper);
+  border-radius: 18px;
+  box-shadow:
+    0 0 0 1px rgb(18 24 33 / 0.05),
+    0 2px 6px -2px rgb(18 24 33 / 0.08),
+    0 40px 90px -40px rgb(200 33 27 / 0.42);
 }
-/* Law text: set off by an ink bar on the left, like a quoted statute in a newspaper. */
+/* Law text: the law's own words in the serif, on a quieter glass panel than the handbook page. */
 .slip {
-  box-shadow: inset 4px 0 0 var(--ink);
+  position: relative;
+  background: rgb(255 255 255 / 0.55);
+  border-radius: 18px;
+  box-shadow: 0 0 0 1px rgb(18 24 33 / 0.05), 0 24px 60px -36px rgb(18 24 33 / 0.3);
+}
+.running-head {
+  font-family: var(--font-quote), Georgia, serif;
+  font-size: 0.875rem;
+  font-weight: 400;
+  font-family: var(--font-ui), system-ui, sans-serif;
+  font-weight: 600;
+  color: var(--ink-soft);
 }
 
-/* Sections are separated by space and a heading under a short ink rule, not by boxes. */
+/* The margin note: what a reader writes in red next to the marked sentence. */
+.pen-note {
+  color: var(--pen);
+  font-weight: 700;
+}
+
+/* Sections are separated by space and a short red-pen stroke above the heading, not by boxes. */
 .rule-top {
   position: relative;
   padding-top: 1.25rem;
 }
-.rule-top::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 3rem;
-  height: 3px;
-  background: var(--ink);
-}
+/* Round 3: no red rule above every heading any more; space alone separates sections (the pen stroke under the
+   home headline is the one motif). */
 
-/* One primary button and one quiet one. */
+/* One primary button and one quiet one. Round 3: 10 px corners, a soft lift instead of the old red "stamp" edge. */
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  border-radius: 0.25rem;
+  border-radius: 10px;
   background: var(--ink);
   color: var(--paper);
-  padding: 0.7rem 1.2rem;
-  font-weight: 600;
+  padding: 0.8rem 1.35rem;
+  font-weight: 700;
   line-height: 1.25;
   text-decoration: none;
+  transition: background-color 160ms cubic-bezier(0.23, 1, 0.32, 1), transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  box-shadow: 0 1px 2px rgb(18 24 33 / 0.2), 0 14px 30px -14px rgb(200 33 27 / 0.7);
 }
 .btn:hover {
-  background: color-mix(in srgb, var(--ink) 88%, white);
+  background: var(--binding);
+}
+.btn:active {
+  transform: scale(0.97);
 }
 .btn:disabled {
   opacity: 0.6;
@@ -219,24 +264,28 @@
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--ink);
   text-decoration: underline;
   text-decoration-thickness: 2px;
+  text-decoration-color: var(--ink);
   text-underline-offset: 0.25em;
+  transition: text-decoration-color 120ms ease, color 120ms ease;
 }
 .btn-quiet:hover {
-  text-decoration-color: var(--marker);
+  text-decoration-color: var(--pen);
+}
+.btn-quiet:active {
+  color: var(--pen);
 }
 
-/* A status label: plain small caps text, never a badge (the words carry the meaning). */
+/* A status label: plain capitals, never a badge (the words carry the meaning). */
 .tag {
   display: inline-flex;
   align-items: center;
   background: transparent !important;
   color: var(--ink) !important;
   padding: 0;
-  /* Polish 2: status words are real capitals at the 13 px label size, so they read (small caps were too small). */
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -246,19 +295,80 @@
 .tag.text-fixed {
   color: var(--fixed) !important;
 }
-/* The verdict line: the one accent colour. */
+/* The verdict line: the red pen. */
 .verdict {
-  color: var(--brick);
+  color: var(--pen);
 }
 
-/* Headlines and page titles: Literata, the "document" voice. */
+/* Headlines and page titles: Public Sans at full weight. Serif is kept for words from real documents. */
 .display {
+  font-family: var(--font-ui), system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+/* The wordmark and quoted documents: Libre Caslon Text. */
+.law {
   font-family: var(--font-quote), Georgia, serif;
-  font-weight: 700;
-  letter-spacing: -0.01em;
 }
 .tnum {
   font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* The binding band: the dark header + hero on the home page. */
+.band {
+  background: var(--binding);
+  color: var(--paper);
+}
+
+/* Things that sit straight on the binding band (not on a sheet of paper) switch to light ink. */
+.band .verdict {
+  color: var(--pen-bright);
+}
+.band .btn {
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 0 14px 30px -14px rgb(255 143 128 / 0.6);
+}
+.band .btn:hover {
+  background: var(--desk);
+}
+.band .btn:active {
+  transform: scale(0.97);
+}
+.band .btn-quiet {
+  color: var(--paper);
+  text-decoration-color: var(--on-binding);
+}
+.band .btn-quiet:hover {
+  text-decoration-color: var(--pen-bright);
+}
+.band .sheet .btn-quiet,
+.band .slip .btn-quiet {
+  color: var(--ink);
+}
+.band .search-hint {
+  color: var(--on-binding);
+}
+.page-head .text-ink-soft {
+  color: var(--on-binding);
+}
+.page-head .text-ink,
+.page-head a {
+  color: var(--paper);
+}
+.page-head a:hover {
+  text-decoration-color: var(--pen-bright);
+}
+.page-head .bg-pen-wash {
+  background: var(--binding-deep);
+  color: var(--paper);
+}
+.band :focus-visible {
+  outline-color: var(--pen-bright);
+}
+.band .sheet :focus-visible,
+.band .slip :focus-visible {
+  outline-color: var(--pen);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -274,4 +384,322 @@
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;
+}
+
+/* ---------- House style, round 2 (docs/DESIGN-DIRECTION.md "Round 2") ---------- */
+
+/* A soft warm glow around the edges of the screen, like light on a desk. It never takes a click. */
+.edge-glow {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  pointer-events: none;
+  /* Barely there: a thin warm rim, not a vignette (the round 3 scorer read a thick one as a photo filter). */
+  box-shadow: inset 0 0 36px rgb(232 72 52 / 0.07);
+}
+/* A very fine grain over everything, so the flat colors read as a surface and not a screen fill. */
+.edge-glow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.07;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.08 0 0 0 0 0.07 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@media (max-width: 767px) {
+  .edge-glow {
+    box-shadow: inset 0 0 24px rgb(232 72 52 / 0.07);
+  }
+}
+
+/* The floating capsule nav: frosted glass over the page, one soft translucent ring, no hairline. */
+.capsule {
+  background: rgb(255 255 255 / 0.86);
+  -webkit-backdrop-filter: blur(20px) saturate(1.5);
+  backdrop-filter: blur(20px) saturate(1.5);
+  box-shadow:
+    0 1px 2px rgb(28 40 54 / 0.06),
+    0 10px 30px -14px rgb(28 40 54 / 0.28);
+}
+.logo-chip {
+  background: var(--binding);
+  box-shadow: 0 6px 16px -6px rgb(200 33 27 / 0.55);
+}
+
+/* The hero: huge, tight Public Sans in two tones (ink + warm gray), the count in red pen. */
+.hero-big {
+  font-family: var(--font-ui), system-ui, sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.055em;
+  line-height: 0.9;
+  font-size: clamp(3.4rem, 15vw, 4.6rem);
+}
+@media (min-width: 640px) {
+  .hero-big {
+    font-size: clamp(4.6rem, 11vw, 7rem);
+  }
+}
+@media (min-width: 1024px) {
+  .hero-big {
+    font-size: clamp(6.5rem, 9.6vw, 12rem);
+  }
+}
+.hero-rest {
+  font-family: var(--font-ui), system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+  color: var(--tone);
+}
+.hero-glow {
+  background:
+    radial-gradient(42% 50% at 76% 42%, rgb(255 156 130 / 0.3), transparent 72%);
+}
+/* The red-pen stroke under the headline (drawn once by the hero timeline; shown whole without JavaScript). */
+.pen-stroke path {
+  stroke: var(--pen);
+  stroke-width: 7;
+  stroke-linecap: round;
+  fill: none;
+}
+
+/* "How I check": the pinned scroll scene. Without JavaScript (or with reduced motion) every step shows at once.
+   With the scene running, the parts of the real finding appear one by one (opacity 0 or 1 only, so text is always
+   full contrast when shown). */
+.how-scene[data-ready] .how-step {
+  transition: color 300ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.how-scene[data-step] .how-step {
+  color: var(--tone);
+}
+.how-scene[data-step="0"] .how-step:nth-child(1),
+.how-scene[data-step="1"] .how-step:nth-child(2),
+.how-scene[data-step="2"] .how-step:nth-child(3),
+.how-scene[data-step="3"] .how-step:nth-child(4) {
+  color: var(--ink);
+}
+.how-scene .how-dot {
+  background: var(--desk-deep);
+}
+.how-scene[data-ready] .how-dot {
+  transition: background-color 300ms ease, transform 300ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.how-scene:not([data-step]) .how-dot,
+.how-scene[data-step="0"] .how-step:nth-child(1) .how-dot,
+.how-scene[data-step="1"] .how-step:nth-child(2) .how-dot,
+.how-scene[data-step="2"] .how-step:nth-child(3) .how-dot,
+.how-scene[data-step="3"] .how-step:nth-child(4) .how-dot {
+  background: var(--pen);
+  transform: scale(1.2);
+}
+/* Round 5 (job 040): text parts never fade. The law and the buttons are uncovered by a clip as they slide in; only the
+   red mark (a drawn highlight, not text) fades. */
+.how-scene[data-ready] [data-part] {
+  transition: opacity 420ms cubic-bezier(0.23, 1, 0.32, 1), transform 420ms cubic-bezier(0.23, 1, 0.32, 1),
+    clip-path 520ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.how-scene[data-step="0"] [data-part="mark"] {
+  opacity: 0;
+}
+.how-scene[data-step="0"] [data-part="law"],
+.how-scene[data-step="1"] [data-part="law"],
+.how-scene[data-step="0"] [data-part="act"],
+.how-scene[data-step="1"] [data-part="act"],
+.how-scene[data-step="2"] [data-part="act"] {
+  clip-path: inset(0% 0% 100% 0%);
+  transform: translateY(28px);
+  pointer-events: none;
+}
+/* Round 3: the law card comes in from the right, and the school's page zooms toward the marked sentence while the
+   mark is the step (and eases back out when the law arrives). */
+.how-scene[data-step="0"] [data-part="law"],
+.how-scene[data-step="1"] [data-part="law"] {
+  transform: translateX(48px);
+}
+.how-scene[data-ready] .evidence-inner {
+  transition: transform 700ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.how-scene[data-step="1"] .evidence-inner {
+  transform: scale(1.2);
+}
+/* The red progress line beside the steps, filled by the scroll. */
+.how-scene[data-step] .how-steps {
+  position: relative;
+}
+.how-scene[data-step] .how-steps::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.6rem;
+  width: 3px;
+  height: calc((100% - 1.2rem) * var(--how-p, 0));
+  border-radius: 3px;
+  background: var(--pen);
+  opacity: 0.35;
+}
+/* A keyboard user who tabs into a part that has not appeared yet sees it at once. */
+.how-scene [data-part]:focus-within {
+  opacity: 1 !important;
+  clip-path: none !important;
+  transform: none !important;
+  pointer-events: auto !important;
+}
+
+/* The home hero waits hidden for its timeline on wide screens (set by the head script, cleared by HeroMotion). If the
+   script runs but the timeline never does, the hero shows itself after 3 s anyway. The search is never hidden. */
+.hero-wait [data-hero-hide],
+.hero-wait [data-hero-rise]:not(.hero-search) {
+  visibility: hidden;
+  animation: hero-failsafe 0s linear 3s forwards;
+}
+@keyframes hero-failsafe {
+  to {
+    visibility: visible;
+  }
+}
+
+/* ---------- Round 3 (docs/DESIGN-CRITIQUE.md) ---------- */
+
+/* The page you're on in the capsule nav: a soft red-tinted chip, not an underline. */
+.nav-current {
+  background: rgb(200 33 27 / 0.1);
+  border-radius: 999px;
+}
+.nav-link {
+  transition: color 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Table rows on the home page: space between rows, no zebra stripes, no lines. */
+.home-row > * {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important;
+}
+
+/* Home section titles: big, tight display type (round 3: the old 2.25rem titles read as default docs headings). */
+.section-title {
+  font-size: clamp(2.3rem, 1.2rem + 4.2vw, 4.75rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+}
+
+/* The preloader (first home visit in a tab, wide screens, motion allowed): a warm panel with the name and a short red
+   line, wiped up by the hero timeline. Without the "intro" class it never shows; if the timeline never runs, it hides
+   itself after 2.5 s. */
+.preloader {
+  display: none;
+}
+.intro .preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  background: radial-gradient(70% 60% at 50% 45%, #fff6ef, var(--desk) 75%);
+  animation: preloader-failsafe 0s linear 2.5s forwards;
+}
+.preloader-name {
+  font-family: var(--font-quote);
+  font-weight: 400;
+  font-size: 2rem;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.preloader-line {
+  display: block;
+  width: 7rem;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--pen);
+  transform-origin: left center;
+}
+@keyframes preloader-failsafe {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* The drawn page waits for the 3D sheet on tablets and up (sig-wait, set by the head script, cleared by the slot).
+   If the sheet never comes, the drawing shows itself after 4.5 s (the sheet only starts loading after the intro). */
+.sig-wait .sig-drawing {
+  visibility: hidden;
+  animation: hero-failsafe 0s linear 4.5s forwards;
+}
+
+/* The statement band: one sentence, dark, full width, huge. */
+.statement {
+  background:
+    radial-gradient(50% 80% at 85% 0%, rgb(200 33 27 / 0.28), transparent 70%),
+    var(--binding);
+  color: #fff;
+}
+.statement-num {
+  font-family: var(--font-ui);
+  font-weight: 800;
+  font-size: clamp(6rem, 1rem + 19vw, 19rem);
+  line-height: 0.82;
+  letter-spacing: -0.065em;
+  color: #fff;
+  transform-origin: left bottom;
+}
+.statement-text {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 0.9rem + 1.5vw, 2.3rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: rgb(255 255 255 / 0.86);
+  text-wrap: balance;
+}
+/* The sheet travels over the page below it on the way down. */
+.sig-slot {
+  will-change: transform;
+}
+
+/* Soft red light behind the 3D sheet, so it sits in the scene instead of on top of it. */
+.sig-sheet::before {
+  content: "";
+  position: absolute;
+  inset: 8% -6% 4% -6%;
+  z-index: -1;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, rgb(232 72 52 / 0.32), rgb(255 156 130 / 0.18) 55%, transparent);
+  filter: blur(30px);
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .sig-slot {
+    will-change: auto;
+  }
+}
+
+/* Editorial rows (round 3): bigger type, space between rows, a tinted row on hover, no rules. */
+.home-row {
+  font-size: 1.08rem;
+  transition: background-color 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+.home-row > *:first-child {
+  border-radius: 12px 0 0 12px;
+}
+.home-row > *:last-child {
+  border-radius: 0 12px 12px 0;
+}
+@media (hover: hover) and (pointer: fine) {
+  .home-row:hover {
+    background: rgb(200 33 27 / 0.05);
+  }
+}
+/* The count of handbooks per rule: big and in the pen's red. */
+.rules-table .home-row > td:last-child {
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--pen);
+}
+.rules-table .home-row.text-ink-soft > td:last-child {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink-soft);
 }

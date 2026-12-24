@@ -52,6 +52,7 @@ export const gradeNumber = (grade: string): number | null => {
   const normalized = grade.trim().toUpperCase();
   if (normalized === "PK" || normalized === "EC") return -1; // pre-K (Illinois PK, Minnesota EC): below kindergarten
   if (normalized === "TK" || normalized === "K" || normalized === "TK/K") return 0;
+  if (normalized === "ADULT") return 13; // adult-ed / special-ed programs past grade 12 (same as lib/ui/laws gradeRank)
   const value = Number(normalized.replace(/^GRADE\s*/, ""));
   return Number.isInteger(value) && value >= 0 && value <= 12 ? value : null;
 };

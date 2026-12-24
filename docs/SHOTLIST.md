@@ -32,8 +32,8 @@ Playwright install in `_worktrees/genhacks--claude-e`). No clip makes an AI call
   PAID-API LOCK and note the cost.
 - **`c16-written-vs-real`** — after tab4 merges to production: the school page's suspension note for a school with a
   defiance finding. Then the “Next” line becomes a “Now” line: “Each school page now shows its real suspension numbers.”
-- If either lands after Arbiter's Dec 20 upload, keep the Arbiter video as is and cut a v2 for FRONTIER//26, GenHacks and
-  ForgeHacks.
+- If either lands after Arbiter's Dec 20 upload, keep the Arbiter video as is and cut a v2 for FRONTIER//26 and
+  GenHacks.
 
 ## Edit notes
 

@@ -1,0 +1,187 @@
+{
+  "round": 3,
+  "generatedAt": "2026-12-23T09:54:13.228Z",
+  "seed": "whole-v2-2026-12-23",
+  "handbooks": {
+    "total": 100,
+    "known": 23,
+    "clean": 77,
+    "CA": 73,
+    "IL": 27
+  },
+  "models": {
+    "plain": "claude-haiku-5-5",
+    "keyA": "claude-sonnet-5-5",
+    "keyB": "claude-opus-5-5"
+  },
+  "spentUsd": 5.87,
+  "alpha": 0.05,
+  "keys": [
+    {
+      "key": "keyA",
+      "byTheBook": {
+        "precision": {
+          "right": 29,
+          "of": 29
+        },
+        "recall": {
+          "right": 30,
+          "of": 49
+        },
+        "cleanFlagged": {
+          "right": 0,
+          "of": 69
+        },
+        "handbooksCorrect": {
+          "right": 92,
+          "of": 100
+        }
+      },
+      "plainAi": {
+        "precision": {
+          "right": 50,
+          "of": 99
+        },
+        "recall": {
+          "right": 45,
+          "of": 49
+        },
+        "cleanFlagged": {
+          "right": 23,
+          "of": 69
+        },
+        "handbooksCorrect": {
+          "right": 77,
+          "of": 100
+        }
+      },
+      "mcnemar": {
+        "handbooks": {
+          "b": 23,
+          "c": 8,
+          "p": 0.010673840530216694
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 15,
+          "p": 0.00006103515625000003
+        }
+      }
+    },
+    {
+      "key": "keyB",
+      "byTheBook": {
+        "precision": {
+          "right": 28,
+          "of": 28
+        },
+        "recall": {
+          "right": 28,
+          "of": 49
+        },
+        "cleanFlagged": {
+          "right": 0,
+          "of": 68
+        },
+        "handbooksCorrect": {
+          "right": 90,
+          "of": 100
+        }
+      },
+      "plainAi": {
+        "precision": {
+          "right": 48,
+          "of": 81
+        },
+        "recall": {
+          "right": 43,
+          "of": 49
+        },
+        "cleanFlagged": {
+          "right": 19,
+          "of": 68
+        },
+        "handbooksCorrect": {
+          "right": 80,
+          "of": 100
+        }
+      },
+      "mcnemar": {
+        "handbooks": {
+          "b": 19,
+          "c": 9,
+          "p": 0.08715855330228839
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 15,
+          "p": 0.00006103515625000003
+        }
+      }
+    },
+    {
+      "key": "agreed",
+      "byTheBook": {
+        "precision": {
+          "right": 28,
+          "of": 28
+        },
+        "recall": {
+          "right": 28,
+          "of": 44
+        },
+        "cleanFlagged": {
+          "right": 0,
+          "of": 70
+        },
+        "handbooksCorrect": {
+          "right": 92,
+          "of": 100
+        }
+      },
+      "plainAi": {
+        "precision": {
+          "right": 45,
+          "of": 74
+        },
+        "recall": {
+          "right": 40,
+          "of": 44
+        },
+        "cleanFlagged": {
+          "right": 17,
+          "of": 70
+        },
+        "handbooksCorrect": {
+          "right": 82,
+          "of": 100
+        }
+      },
+      "mcnemar": {
+        "handbooks": {
+          "b": 17,
+          "c": 7,
+          "p": 0.06391465663909926
+        },
+        "conflicts": {
+          "b": 0,
+          "c": 12,
+          "p": 0.0004882812500000003
+        }
+      }
+    }
+  ],
+  "quotesOnPage": {
+    "byTheBook": {
+      "right": 29,
+      "of": 29
+    },
+    "plainAi": {
+      "right": 141,
+      "of": 147
+    }
+  },
+  "worthALookItems": 0,
+  "disagreements": 116,
+  "plainUsdPerHandbook": 0.006570015
+}

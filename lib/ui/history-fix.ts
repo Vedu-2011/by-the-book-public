@@ -64,6 +64,8 @@ export interface FixView {
   quote: string;
   lawStart: string;
   copiesRead: number;
+  /** The handbook link whose saved copies this answer counts. */
+  linkUsed: string;
   /** still-there: an older readable copy did not have the sentence. */
   olderCopyLackedIt: boolean;
 }
@@ -88,6 +90,7 @@ export function fixView(row: HistoryFixRow): FixView {
     quote: row.quote,
     lawStart: row.lawStart,
     copiesRead: row.copiesRead,
+    linkUsed: row.linkUsed,
     olderCopyLackedIt: row.olderCopyLackedIt,
   };
   switch (row.outcome) {
@@ -130,6 +133,17 @@ export function fixForFinding(
   if (!hit) return null;
   const row = file.rows.find((r) => r.id === hit.rowId);
   return row ? fixView(row) : null;
+}
+
+/** The same address, ignoring a trailing slash, a "?..." and a "#...". */
+const bareLink = (url: string): string => url.replace(/[?#].*$/, "").replace(/\/+$/, "");
+
+/**
+ * True when the saved-copies list under a finding is of another handbook link than this box counts (a district can post
+ * one handbook as a PDF and as a web page). Then both say which link they count, so "one copy" and "24 copies" don't clash.
+ */
+export function countsAnotherLink(view: FixView, history: { sourceUrl: string }): boolean {
+  return bareLink(view.linkUsed) !== bareLink(history.sourceUrl);
 }
 
 const zero = (): Record<HistoryFixOutcome, number> => ({

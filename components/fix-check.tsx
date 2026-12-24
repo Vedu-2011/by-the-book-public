@@ -4,7 +4,7 @@
 // changed or who changed it.
 import Link from "next/link";
 import type { FixCopy, FixView } from "@/lib/ui/history-fix";
-import { formatDate, href, t } from "@/lib/ui/i18n";
+import { formatDate, href, t, tCount } from "@/lib/ui/i18n";
 
 function CopyLine({ copy, label }: { copy: FixCopy; label: string }) {
   return (
@@ -26,12 +26,18 @@ function CopyLine({ copy, label }: { copy: FixCopy; label: string }) {
   );
 }
 
-export function FixCheck({ view }: { view: FixView }) {
+interface FixCheckProps {
+  view: FixView;
+  /** The saved-copies list further down, when it is of another handbook link: how many copies, and its anchor. */
+  otherList?: { copies: number; id: string } | null;
+}
+
+export function FixCheck({ view, otherList = null }: FixCheckProps) {
   const single = view.outcome === "still-there" && view.copiesRead === 1;
   return (
     <aside
       aria-label={t("fixCheck.title")}
-      className="rounded-md bg-chalk-deep p-5 sm:p-6"
+      className="rounded-md bg-desk p-5 sm:p-6"
       data-fix-check={view.outcome}
     >
       <p className="text-[0.95rem] font-bold tracking-wide text-ink-soft uppercase">
@@ -70,6 +76,14 @@ export function FixCheck({ view }: { view: FixView }) {
           {t("fixCheck.single")}
         </p>
       )}
+      {otherList && (
+        <p className="mt-2 max-w-[62ch] text-[0.95rem] text-ink-soft" data-testid="other-link-copies">
+          {t("fixCheck.otherLink")}{" "}
+          <a href={`#${otherList.id}`} className="font-semibold text-ink underline">
+            {tCount("fixCheck.otherLinkCopies", otherList.copies)}
+          </a>
+        </p>
+      )}
       {view.outcome === "still-there" && view.olderCopyLackedIt && (
         <p className="mt-2 max-w-[62ch] text-[0.95rem] text-ink-soft">{t("fixCheck.olderLacked")}</p>
       )}
@@ -83,7 +97,7 @@ export function FixCheck({ view }: { view: FixView }) {
         {t("fixCheck.sentenceLabel")}
       </p>
       <blockquote
-        className="mt-1 max-w-[62ch] rounded-xl bg-chalk px-4 py-3 font-book leading-relaxed"
+        className="mt-1 max-w-[62ch] rounded-xl bg-page px-4 py-3 font-law leading-relaxed"
         lang="en"
       >
         “{view.quote}”

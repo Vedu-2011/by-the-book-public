@@ -1,0 +1,19 @@
+# By the Book research dataset — change log
+
+Newest first. Generated from `research/dataset/changelog.ts` by `research/dataset/build.ts`; the /data page shows the same list.
+
+## 1.2.0 — 2026-12-24
+
+- Added recess-withholding-states.csv: one row for each of the 50 states and DC, with the rule type (BAN, LIMIT, UNCLEAR, POLICY_ONLY or NONE), citation, official link, exact text where there is one, and the day it was checked. The codebook explains every column. It is also in the zip.
+- Findings: 139 rows were removed because a hand read found the quoted sentence does not say what the finding claims (for example a table-of-contents line, or text that says the opposite), and 1 row at a middle school changed from clear to possible because the handbook it came from is for younger grades. Findings went from 1,011 to 872. Handbook rows list the same handbooks as in 1.1.0, but their finding-count columns changed to match. In laws.csv, the Minnesota and Oklahoma rows now fill the accuracy-test columns from their Dec 23 hidden test (Minnesota passed, Oklahoma did not). No columns were added or removed.
+- Still four states checked against handbooks: California, Illinois, Minnesota and Oklahoma.
+
+## 1.1.0 — 2026-12-21
+
+- Added three tables covering every state: handbooks.csv (the denominator), findings.csv and laws.csv, each with a Parquet copy, plus one zip.
+- Added NCES school and district ids and Internet Archive links where we had them.
+- The data is now licensed CC BY 4.0 (the build code stays MIT).
+
+## 1.0.0 — 2026-12-17
+
+- First release: per-state findings and school × law panel files for California, Illinois, Minnesota and Oklahoma (CSV and JSON), with a codebook, a citation file, the validation numbers and the methods PDF.

@@ -43,7 +43,18 @@ next-env.d.ts
 # By the Book
 .claude/worktrees/
 # Leading "/" = only the root data/ folder (a bare "data/" also hid app/data/, so it was never committed).
-/data/
+/data/*
+# Except the frozen bench lists (job 081b): picked handbooks, seed, prompts and results, no handbook text.
+!/data/bench/
+# And the small inputs the site's tables and tests need (job 650). Ignored files are dropped by `git add -A` when the
+# public repo is refreshed, so anything committed under data/ must be listed here.
+!/data/laws/
+/data/laws/*
+!/data/laws/recess-withholding-states.csv
+!/data/derived/
+/data/derived/*
+!/data/derived/district-demographics.csv
+!/data/derived/district-demographics-meta.json
 
 # Playwright output
 test-results/
@@ -51,3 +62,6 @@ playwright-report/
 
 # Design screenshots (large; kept locally, listed in the handoff)
 /docs/design-shots/
+
+# site-qa run output (job 079)
+tools/site-qa/out*/

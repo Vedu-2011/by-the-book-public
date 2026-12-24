@@ -55,7 +55,7 @@ function Changed({ label, body }: { label: string; body: string }) {
 
 function Group({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <div className="rounded-md bg-chalk-deep px-5 py-5 sm:px-8 sm:py-6">
+    <div className="rounded-md bg-desk px-5 py-5 sm:px-8 sm:py-6">
       <h3 className="text-[1.2rem] leading-snug font-bold">{title}</h3>
       {children}
     </div>
@@ -68,11 +68,12 @@ export function ExpertShowcase() {
   const thompson = quoteListed(doc, "Hannah R. Thompson", t(`${K}.thompsonQuote`));
   const london = quoteListed(doc, "Rebecca London", t(`${K}.londonQuote`));
   const london2 = quoteListed(doc, "Rebecca London", t(`${K}.londonQuote2`));
+  const rianda = quoteListed(doc, "Davrina Rianda", t(`${K}.riandaQuote`));
   const creswell = quoteListed(doc, "Cassie Creswell", t("judges.advocateQuote"));
   const changed = t(`${K}.changedLabel`);
 
   return (
-    <section id={EXPERTS_ANCHOR} aria-labelledby="experts-title" data-testid="experts" className="scroll-mt-24">
+    <section id={EXPERTS_ANCHOR} aria-labelledby="experts-title" data-testid="experts">
       <h2 id="experts-title" className="display text-[1.75rem] leading-tight sm:text-[2rem]">
         {t(`${K}.title`)}
       </h2>
@@ -104,6 +105,13 @@ export function ExpertShowcase() {
             )}
             <p className="mt-4 max-w-[70ch]">{t(`${K}.ucBody`)}</p>
             <Changed label={changed} body={t(`${K}.ucChanged`)} />
+            {rianda && (
+              <>
+                <p className="mt-4 max-w-[70ch]">{t(`${K}.riandaIntro`)}</p>
+                <Quote quote={t(`${K}.riandaQuote`)} credit={t(`${K}.riandaCredit`)} />
+                {t(`${K}.riandaTranslation`) && <p className="mt-3 max-w-[70ch] text-ink-soft">{t(`${K}.riandaTranslation`)}</p>}
+              </>
+            )}
           </Group>
         )}
 

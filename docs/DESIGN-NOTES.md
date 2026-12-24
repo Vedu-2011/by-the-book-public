@@ -105,7 +105,7 @@ Axe on the old look: 0 serious or critical on every page. The old look was corre
 
 ## 4. What pass 1 changed
 - Fonts: Archivo (ours) + Literata (quoted documents). Numbers with commas everywhere (`tCount` now formats {n}).
-- Home: big narrow headline counts from index.json, and a real proof card (the hand-checked Capri / Campbell
+- Home: big narrow headline counts from index.json, and a real proof card (the Capri / Campbell
   sentence, chosen by school code in app/_lib/proof.ts, with page "31 of 85", date read, link, law sentence, "not
   legal advice"). The sentence gets highlighted once on load (off with reduced motion).
 - Search: a pasted link or .pdf/.docx name shows "Check this handbook instead" → /check?url=… (filled in).

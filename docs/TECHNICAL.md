@@ -33,8 +33,8 @@ flowchart LR
 
 ## What fails, plainly
 - **Trap tests: 30 of 32 pass.** The 2 that fail are exceptions printed on a different page from the rule: the engine still says clear where "possible" is right (`docs/TRAPS.md`, `public-data/live/trap.json`).
-- **Law compiler: 1 of 11.** When AI turns a law's text into rules, two drafts gave the same answer in every case for only 1 of 11 laws. A five-draft vote did not get closer to the hand-written rules (`docs/COMPILER.md`, `bench/compiler/round2/REPORT.md`). So the published rules are written and checked by hand. The compiler only lists the cases a person must look at.
-- **Illinois: false "possible".** On the hand-labeled Illinois practice set, the logic check calls 10 of 47 no-conflict passages clear or possible. Today's decision calls 0 of 47 (`bench/logic/REPORT.md`). That is one reason the logic check is shown as work under each finding and is not used to publish one.
-- **The readers are AI too.** They disagree on 98 of 550 passages, mostly where one says "cannot tell". One reader is the same model family as the engine, so they may share blind spots. A person has not read every finding.
+- **Law compiler: 1 of 11.** When AI turns a law's text into rules, two drafts gave the same answer in every case for only 1 of 11 laws. A five-draft vote did not get closer to the rules written without the compiler (`docs/COMPILER.md`, `bench/compiler/round2/REPORT.md`). So the published rules do not come from the compiler. Claude Code and Codex, two AI coding assistants, wrote them from the law text, and tests check them. The compiler only lists the cases a person must look at.
+- **Illinois: false "possible".** On the hidden Illinois passages (labeled by Claude, an AI), the logic check calls 10 of 47 no-conflict passages clear or possible. Today's decision calls 0 of 47 (`bench/logic/REPORT.md`). That is one reason the logic check is shown as work under each finding and is not used to publish one.
+- **The readers are AI too.** They disagree on 98 of 550 passages, mostly where one says "cannot tell". One reader is the same model family as the engine, so they may share blind spots. No person has checked the published findings one by one.
 
 Wording on the site follows one rule: handbook text "appears to conflict with" a law, always with the quote and the law text side by side.

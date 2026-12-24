@@ -1,9 +1,11 @@
 import Link from "next/link";
+import { PageHead } from "@/components/page-head";
 import type { Metadata } from "next";
 import { ThreeCounts } from "@/components/three-counts";
 import { loadThreeCounts } from "@/lib/ui/three-counts";
 import type { Coverage, CountyCoverage } from "@/lib/schema";
 import { parseCredits } from "@/lib/ui/credits";
+import { CREDITS_ES } from "@/lib/ui/credits-es";
 import { AccuracyTest } from "@/components/accuracy-test";
 import { BaselineCompare } from "@/components/baseline-compare";
 import { TwoWays } from "@/components/two-ways";
@@ -77,7 +79,7 @@ type CoverageCounts = Record<(typeof COVERAGE_COLUMNS)[number], number>;
 
 function CoverageCard({ title, counts, strong }: { title: string; counts: CoverageCounts; strong?: boolean }) {
   return (
-    <div className={`rounded-lg p-4 ${strong ? "bg-chalk-deep" : "paper"}`}>
+    <div className={`rounded-lg p-4 ${strong ? "bg-desk" : "paper"}`}>
       <h3 className="font-bold">{title}</h3>
       <dl className="tnum mt-2 grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 text-[0.95rem]">
         {COVERAGE_COLUMNS.map((col) => (
@@ -125,7 +127,7 @@ function CoverageTable({ coverage, dataDate }: { coverage: Coverage; dataDate: s
         aria-label={t("method.coverageTitle")}
       >
         <table className="tnum w-full min-w-[44rem] text-left text-[0.95rem]">
-          <thead className="bg-chalk-deep">
+          <thead className="bg-desk">
             <tr>
               <th scope="col" className="px-3 py-2.5 align-bottom">
                 {t("method.coverageCols.county")}
@@ -139,7 +141,7 @@ function CoverageTable({ coverage, dataDate }: { coverage: Coverage; dataDate: s
           </thead>
           <tbody>
             {coverage.counties.map((row, i) => (
-              <tr key={row.county} className={i % 2 ? "bg-chalk/60" : undefined}>
+              <tr key={row.county} className={i % 2 ? "bg-page/60" : undefined}>
                 <th scope="row" className="px-3 py-2 font-bold">
                   {row.county}
                 </th>
@@ -150,7 +152,7 @@ function CoverageTable({ coverage, dataDate }: { coverage: Coverage; dataDate: s
                 ))}
               </tr>
             ))}
-            <tr className="bg-chalk-deep font-bold">
+            <tr className="bg-desk font-bold">
               <th scope="row" className="px-3 py-2">
                 {t("method.coverageCols.total")}
               </th>
@@ -167,11 +169,22 @@ function CoverageTable({ coverage, dataDate }: { coverage: Coverage; dataDate: s
   );
 }
 
+/** Credits come from docs/CREDITS.md (English). On /es each line uses its Spanish from CREDITS_ES; one with none stays English. */
+function creditText(text: string): string {
+  return getLang() === "es" ? (CREDITS_ES[text] ?? text) : text;
+}
+/** Credit names (products, datasets, laws) are English names: marked lang="en" on /es. */
+const creditNameLang = (): "en" | undefined => (getLang() === "es" ? "en" : undefined);
+function creditLang(text: string): "en" | undefined {
+  return getLang() === "es" && !CREDITS_ES[text] ? "en" : undefined;
+}
+
 export default function MethodPage() {
   const index = loadIndex();
   const coverage = loadCoverage();
   const isSample = dataSource() === "sample";
   const credits = parseCredits(loadCredits() ?? "");
+  const nameLang = creditNameLang();
   const headline = loadHeadline();
   const bench = loadBench();
   // Illinois has its own accuracy test (its own sample and answer keys); shown under California's.
@@ -205,7 +218,7 @@ export default function MethodPage() {
 
   return (
     <article className="grid gap-12 lg:grid-cols-[13rem_minmax(0,1fr)] lg:gap-16">
-      <header className="lg:col-span-2">
+      <PageHead className="lg:col-span-2">
         <h1 className="display text-[2.6rem] leading-[1] sm:text-[4rem]">{t("method.title")}</h1>
         <p className="mt-4 max-w-[48ch] text-[1.35rem] leading-snug font-semibold">{t("method.intro")}</p>
         <p className="mt-3 max-w-[48ch]">
@@ -213,7 +226,7 @@ export default function MethodPage() {
             {t("explore.linkFromMethod")}
           </Link>
         </p>
-      </header>
+      </PageHead>
 
       <nav aria-label={t("method.tocLabel")} className="hidden lg:block">
         <ul className="sticky top-8 flex flex-col gap-1 text-[0.98rem]">
@@ -221,7 +234,7 @@ export default function MethodPage() {
             <li key={id}>
               <a
                 href={`#${id}`}
-                className="block rounded-lg px-3 py-1.5 text-ink-soft no-underline hover:bg-chalk-deep hover:text-ink"
+                className="block rounded-lg px-3 py-1.5 text-ink-soft no-underline hover:bg-desk hover:text-ink"
               >
                 {t(SECTION_TITLE[id])}
               </a>
@@ -264,7 +277,7 @@ export default function MethodPage() {
             ))}
           </ul>
           {writtenVsReal && (
-            <div className="mt-6 max-w-[62ch] rounded-md bg-chalk-deep p-5 sm:p-6" data-testid="method-written-vs-real">
+            <div className="mt-6 max-w-[62ch] rounded-md bg-desk p-5 sm:p-6" data-testid="method-written-vs-real">
               <h3 className="text-[1.2rem] font-semibold">{t("method.writtenVsRealTitle")}</h3>
               <p className="mt-2">{t("method.writtenVsRealWhy")}</p>
               <p className="mt-2 font-semibold tnum">
@@ -330,7 +343,7 @@ export default function MethodPage() {
 
         <CheckNext laws={upcomingLaws(loadRules(), loadDraftCards())} headingId="next" />
 
-        <section id="accuracy" aria-labelledby="test" className="scroll-mt-8 rounded-md bg-chalk-deep p-5 sm:p-7 ">
+        <section id="accuracy" aria-labelledby="test" className="scroll-mt-8 rounded-md bg-desk p-5 sm:p-7 ">
           <h2 id="test" className="display text-[1.75rem] leading-tight sm:text-[2rem]">
             {t("method.testTitle")}
           </h2>
@@ -405,22 +418,29 @@ export default function MethodPage() {
               {t("judges.experts.title")}
             </Link>
           </p>
-          {getLang() === "es" && <p className="mt-2 max-w-[62ch] text-ink-soft">{t("method.creditsEnglish")}</p>}
-          <div className="mt-6 flex flex-col gap-8" lang="en">
+          <div className="mt-6 flex flex-col gap-8">
             {credits.map((section) => (
               <div key={section.title}>
-                <h3 className="text-[1.1rem] font-bold">{section.title}</h3>
+                <h3 className="text-[1.1rem] font-bold" lang={creditLang(section.title)}>
+                  {creditText(section.title)}
+                </h3>
                 <ul className="mt-3 grid gap-x-8 gap-y-3 sm:grid-cols-2 xl:grid-cols-3">
                   {section.items.map((item) => (
                     <li key={item.name} className="text-[0.95rem]">
                       {item.url ? (
-                        <a href={item.url} className="font-semibold text-ink underline" rel="noopener noreferrer">
+                        <a href={item.url} className="font-semibold text-ink underline" rel="noopener noreferrer" lang={nameLang}>
                           {item.name}
                         </a>
                       ) : (
-                        <span className="font-semibold">{item.name}</span>
+                        <span className="font-semibold" lang={nameLang}>
+                          {item.name}
+                        </span>
                       )}
-                      {item.usedFor && <span className="block text-ink-soft">{item.usedFor}</span>}
+                      {item.usedFor && (
+                        <span className="block text-ink-soft" lang={creditLang(item.usedFor)}>
+                          {creditText(item.usedFor)}
+                        </span>
+                      )}
                     </li>
                   ))}
                 </ul>

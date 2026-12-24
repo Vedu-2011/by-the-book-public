@@ -33,6 +33,12 @@ Every lane adds to this list in the same commit that adds the tool. Versions are
 | [us-atlas](https://github.com/topojson/us-atlas) (Mike Bostock) | 3.0.1 | The Census county and state shapes as TopoJSON (used once to make lib/ui/geo/ca-counties.json, il-counties.json, us-covered.json and public/us-states.svg) | ISC |
 | [topojson-client](https://github.com/topojson/topojson-client) | 3.1.0 | Turns that TopoJSON into county outlines (one-time script) | ISC |
 | [d3-geo](https://github.com/d3/d3-geo) | 3.1.2 | Map projection (conic equal-area) for the county outlines (one-time script) | ISC |
+| [GSAP](https://gsap.com) with ScrollTrigger, SplitText and CustomEase | 3.15.1 | Home page motion: word reveals, the opening statement and the pinned "How I check a handbook" scene | GSAP Standard "no charge" license (gsap.com/standard-license) |
+| [Lenis](https://lenis.darkroom.engineering) | 1.3.32 | Smooth scrolling on the home page only | MIT |
+| [three.js](https://threejs.org) | 0.187.0 | An earlier 3D handbook page; the code is kept, but the site does not show it | MIT |
+| [@react-three/fiber](https://r3f.docs.pmnd.rs) | 9.8.2 | Renders that 3D page from React (not shown on the site) | MIT |
+| [@react-three/drei](https://drei.docs.pmnd.rs) | 10.7.9 | The soft shadow under that 3D page (not shown on the site) | MIT |
+| [@types/three](https://www.npmjs.com/package/@types/three) | 0.187.0 | TypeScript types for three.js | MIT |
 
 ## Pipeline
 | What | Version | Used for | License |
@@ -66,6 +72,9 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 | [Playwright Test](https://playwright.dev) | 1.65.1 | Browser checks: search speed with 10,000 made-up schools, keyboard path, screenshots | Apache-2.0 |
 | [axe-core](https://github.com/dequelabs/axe-core) + [@axe-core/playwright](https://github.com/dequelabs/axe-core-npm) (Deque) | 4.14.1 | Accessibility check on the main pages | MPL-2.0 |
 | [DuckDB CLI](https://duckdb.org) (not an npm package; run at build time only) | v2.0.1 | Writes the Parquet copies of the research tables (`research/dataset/build-tables.ts`), Dec 21 | MIT |
+| [Python](https://www.python.org) + [pandas](https://pandas.pydata.org) (not in the app) | 3.14.4 / 3.1.2 | Runs the starter notebook for researchers (`notebooks/starter.ipynb`) and its test, Dec 23 | PSF-2.0 / BSD-3-Clause |
+| [Jupyter nbconvert](https://nbconvert.readthedocs.io) (not in the repo) | 7.18.0 | Saved the outputs inside the starter notebook, Dec 23 | BSD-3-Clause |
+| [R](https://www.r-project.org) (base R only, not in the app) | 4.6.2 | Runs the starter script for researchers (`scripts/starter.R`), Dec 23 | GPL-2.0 or GPL-3.0 |
 | Info-ZIP `zip` (macOS built-in) | 3.0 | Packs the research release zip (`by-the-book-data-*.zip`), Dec 21 | Info-ZIP license |
 
 ## Hosting and services
@@ -90,6 +99,7 @@ Pipeline notes (claude-b lane, Nov 25, 2026):
 | [Illinois School Code § 27-715](https://www.ilga.gov/Documents/legislation/ilcs/documents/010500050K27-715.htm) (official text; read Nov 26, 2026) | Illinois play-time rule. Formerly § 27-6.3; renumbered by P.A. 104-391. |
 | [Illinois State Board of Education Directory of Educational Entities](https://www.isbe.net/Pages/Data-Analysis-Directories.aspx) ([download](https://www.isbe.net/_layouts/Download.aspx?SourceUrl=/Documents/dir_ed_entities.xls)) | Illinois public school and district records. File downloaded Nov 26, 2026; its `LastUpdated` field was Nov 25, 2026. The NCES ID is retained for a possible join to NCES Common Core of Data geography; NCES was not used as the Illinois school list. |
 | [NCES EDGE Public School Locations 2024–25](https://nces.ed.gov/opengis/rest/services/K12_School_Locations/EDGE_GEOCODE_PUBLICSCH_2425/MapServer/0) | Coordinates joined by NCES ID to place Illinois schools in legislative districts; retrieved Dec 1, 2026. |
+| [NCES Common Core of Data LEA directory + LEA membership 2024–25](https://nces.ed.gov/ccd/files.asp) and [NCES EDGE public LEA geocodes 2024–25](https://nces.ed.gov/programs/edge/Geographic/SchoolLocations) | District enrollment, number of schools, agency type and locale (city/suburb/town/rural) in `data/derived/district-demographics.csv` (served at /data/district-demographics.csv), joined on the NCES LEA id by `pipeline/demographics/build.ts`; downloaded Dec 23, 2026. Codebook: `docs/data/district-demographics-codebook.md`. |
 | [U.S. Census Bureau TIGER/Line 2026 State Legislative District files](https://www.census.gov/geographies/mapping-files/2026/geo/tiger-line-file.html) ([Illinois House](https://www2.census.gov/geo/tiger/TIGER2026/SLDL/tl_2026_17_sldl.zip); [Illinois Senate](https://www2.census.gov/geo/tiger/TIGER2026/SLDU/tl_2026_17_sldu.zip)) | Illinois House and Senate district boundary polygons for the school-location assignment; 2026 vintage, retrieved Dec 1, 2026. |
 | [U.S. Census Geocoder API](https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html) | Official coordinate geography lookup used to independently check ten Illinois school points against the TIGER/Line district assignments; retrieved Dec 1, 2026. |
 | Made-up sample data | `public-data/sample/` supplies fictional examples for development; it is separate from the real published school records in `public-data/live/`. |
@@ -113,5 +123,12 @@ Research dataset licence (Dec 21, 2026): the tables in `public-data/research/` (
 |---|---|---|
 | [Anthropic Claude Haiku](https://www.anthropic.com/claude/haiku) | `claude-haiku-5-5` · $0.10 / $0.50 per million input / output tokens | Drafts a law's rule in the logic format from the saved official text, twice, with two differently worded instructions (engine/compiler); code checks every line |
 | [Anthropic Claude Sonnet](https://www.anthropic.com/claude/sonnet) | `claude-sonnet-5-5` · $2 / $10 per million input / output tokens (checked Nov 29, 2026 on platform.claude.com/docs/en/about-claude/pricing) | One second-model compilation of Education Code 49056, compared with the Haiku drafts by Z3; reader two for the DRAFT special-ed label set (bench/special-ed, one call, $0.0472) |
+
+### Round 3 whole-handbook test (job 081b, Dec 23, 2026; data/bench/whole-handbook-v2, $5.87 in all)
+| What | Model / price | Used for |
+|---|---|---|
+| [Anthropic Claude Haiku](https://www.anthropic.com/claude/haiku) | `claude-haiku-5-5` · $0.10 / $0.50 per million input / output tokens | "Plain AI": read each of 100 whole handbooks with the exact law text (round 2 prompt) |
+| [Anthropic Claude Sonnet](https://www.anthropic.com/claude/sonnet) | `claude-sonnet-5-5` · $2 / $10 per million input / output tokens | Answer key A: marked every recess sentence on the candidate pages, blind to which system flagged what |
+| [Anthropic Claude Opus](https://www.anthropic.com/claude/opus) | `claude-opus-5-5` · $4 / $20 per million input / output tokens | Answer key B: the same job with a differently worded prompt, blind |
 
 The current published data is in `public-data/live/`; unlike `public-data/sample/`, it contains real school records and handbook links. See [`docs/SOURCES.md`](SOURCES.md) for additional laws, source notes and example handbooks.

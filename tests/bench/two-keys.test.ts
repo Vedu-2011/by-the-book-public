@@ -134,8 +134,8 @@ describe("the tested badge (docs/BIG-PLAN.md)", () => {
   });
 
   it("public wording never calls an AI key human", () => {
-    expect(PUBLIC_WORDING).toMatch(/two independent answer keys/);
-    expect(PUBLIC_WORDING).not.toMatch(/human/i);
+    expect(PUBLIC_WORDING).toMatch(/two AI answer keys/);
+    expect(PUBLIC_WORDING).not.toMatch(/human|independent/i);
   });
 });
 

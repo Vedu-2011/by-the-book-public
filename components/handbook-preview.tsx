@@ -1,5 +1,5 @@
 // A small, real example of a result for /check: the featured handbook sentence and the law it appears to conflict
-// with, stacked. Real data only (the same hand-checked finding as the home page); hidden on phones.
+// with, stacked. Real data only (the same finding as the home page); hidden on phones.
 interface HandbookPreviewProps {
   caption: string;
   pageLabel: string;
@@ -14,7 +14,7 @@ export function HandbookPreview({ caption, pageLabel, quote, lawLine, compareLab
     <figure className="hidden flex-col gap-3 lg:flex">
       <div className="sheet px-5 pt-3 pb-5">
         <p className="text-right text-[0.8rem] font-semibold text-ink tnum">{pageLabel}</p>
-        <blockquote className="mt-2 font-book text-[1rem] leading-[1.7] text-ink">
+        <blockquote className="mt-2 font-law text-[1rem] leading-[1.7] text-ink">
           <span className="marker">{quote}</span>
         </blockquote>
       </div>

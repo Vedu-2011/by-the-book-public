@@ -19,15 +19,15 @@ export interface CountyStats {
 export type Bucket = 0 | 1 | 2 | 3 | 4;
 export const BUCKET_LIMITS = [0, 0.1, 0.25, 0.5] as const;
 
-/** Fill for each bucket: mid blue = read, nothing found; then the accent tint → the brick accent for the shares
+/** Fill for each bucket: mid blue = read, nothing found; then the red-pen tint → the red pen for the shares
  *  (design polish: one accent, no yellow).
  *  Blue (not green) so "nothing found" never looks like the pale "up to 10%" tint on a projector or to someone
  *  with red-green color blindness: lightness 67 vs 93, and still far apart in deuteranopia/protanopia/tritanopia
  *  simulations (Machado 2009; ΔE 75 / 72 / 45). "Not read yet" uses a hatch pattern instead of any of these. */
-export const BUCKET_FILL = ["#7ea6d6", "#fbe3d6", "#efb397", "#d0714f", "#a33a1a"] as const;
+export const BUCKET_FILL = ["#7ea6d6", "#fde7e4", "#f4a99f", "#e0574b", "#c8211b"] as const;
 
 export function countyKey(name: string): string {
-  return name.toLowerCase().replace(/\s+county$/, "").replace(/\s+/g, " ").trim();
+  return name.trim().toLowerCase().replace(/\s+county$/, "").replace(/\s+/g, " ").trim();
 }
 
 export function bucketFor(share: number | null): Bucket | null {

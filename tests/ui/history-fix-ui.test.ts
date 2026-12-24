@@ -13,6 +13,7 @@ import {
 } from "@/lib/schema/history-fix";
 import {
   addCounts,
+  countsAnotherLink,
   countsFromRows,
   fixForFinding,
   fixView,
@@ -20,6 +21,8 @@ import {
   singleCopyStillThere,
 } from "@/lib/ui/history-fix";
 import { FixCheck } from "@/components/fix-check";
+import { SavedCopies } from "@/components/saved-copies";
+import { loadSavedHistory } from "@/lib/ui/data";
 import en from "@/messages/en.json";
 import es from "@/messages/es.json";
 
@@ -158,6 +161,34 @@ describe("FixCheck block", () => {
     expect(renderToStaticMarkup(createElement(FixCheck, { view: fixView(addedRow) }))).toContain(
       en.fixCheck.answer["added-after-law"],
     );
+  });
+});
+
+describe("the box and the saved-copies list count different links", () => {
+  const CAPRI = "43693936046536";
+  const finding = { id: `${CAPRI}:3a281f5099871b09:recess-punishment:p31`, cds: CAPRI };
+  const fix = fixForFinding(ca, finding)!;
+  const history = loadSavedHistory([finding])!;
+
+  it("one PDF copy and 24 web-page copies are both true, and each says what it counts", () => {
+    expect(fix.copiesRead).toBe(1);
+    expect(history.copies).toBe(24);
+    expect(countsAnotherLink(fix, history)).toBe(true);
+    const box = renderToStaticMarkup(
+      createElement(FixCheck, { view: fix, otherList: { copies: history.copies, id: "saved-copies" } }),
+    );
+    expect(box).toContain(en.fixCheck.otherLink);
+    expect(box).toContain('href="#saved-copies"');
+    expect(box).toContain("See the 24 saved copies of that link");
+    const list = renderToStaticMarkup(createElement(SavedCopies, { history, otherLink: true }));
+    expect(list).toContain(en.history.whichLink);
+    expect(list).toContain("campbellusd.org/docs/parent-handbook</a>");
+  });
+
+  it("the same link (slash or ? aside) needs no extra words", () => {
+    expect(countsAnotherLink({ ...fix, linkUsed: `${history.sourceUrl}/?x=1` }, history)).toBe(false);
+    expect(renderToStaticMarkup(createElement(FixCheck, { view: fix }))).not.toContain(en.fixCheck.otherLink);
+    expect(renderToStaticMarkup(createElement(SavedCopies, { history }))).not.toContain(en.history.whichLink);
   });
 });
 

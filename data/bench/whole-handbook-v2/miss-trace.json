@@ -1,0 +1,1076 @@
+[
+  {
+    "docId": "4904efe73245132a",
+    "state": "CA",
+    "stratum": "known",
+    "title": "SOS Parent Handbook 2026-2027 - Google Docs",
+    "page": 18,
+    "quote": "Students who do not follow this rule may be asked to help clean up the campus during lunch and/or recess.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "Students who do not follow this rule may be asked to help clean up the campus",
+        "during lunch and/or recess."
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "37681146096515",
+        "grades": "K-8",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 0,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        false,
+        true
+      ],
+      "nearWithin2Lines": [
+        [],
+        []
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": []
+    },
+    "reads": [],
+    "plainAiCaught": false,
+    "btbOtherFlagsInDoc": [
+      {
+        "page": 16,
+        "call": "unsure",
+        "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess ● 2nd offense: Loss of rece"
+      }
+    ]
+  },
+  {
+    "docId": "70ad00c4c37bd9ea",
+    "state": "CA",
+    "stratum": "known",
+    "title": "TMESStudentParentHandbook2026-20271.pdf",
+    "page": 27,
+    "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "recess to model/support positive behavior"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "37680236116396",
+        "grades": "K-6",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 3,
+      "picksCoveringQuote": 2,
+      "quoteLineHasMust": [
+        true
+      ],
+      "nearWithin2Lines": [
+        [
+          "behavior"
+        ]
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": [
+        "behavior"
+      ]
+    },
+    "reads": [
+      {
+        "passage": "• Re-teach of expected behavior • Revoke Zone/School Transfer • Trauma Informed Practices • Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior • Warning from school personnel • Every effort will be made to address student conduct in a restorative manner consistent with education",
+        "reading": {
+          "verdict": "unclear",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior",
+          "why": "The passage lists volunteering during recess as an intervention, which may use the pupil's recess time for work, but it does not say recess is lost. The pupil appears to still get recess in a structured, supervised form, so the answer is unclear."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": {
+          "level": "possible",
+          "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior"
+        }
+      },
+      {
+        "passage": "• Revoke Zone/School Transfer • Trauma Informed Practices • Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior • Warning from school personnel • Every effort will be made to address student conduct in a restorative manner consistent with education",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior",
+          "why": "Listed among consequences, the pupil is assigned to volunteer during recess and lunch recess, so recess is replaced by behavior-linked work, not a safety-only restriction."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": {
+          "level": "clear",
+          "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior"
+        }
+      }
+    ],
+    "plainAiCaught": false,
+    "btbOtherFlagsInDoc": [
+      {
+        "page": 27,
+        "call": "right",
+        "quote": "Behavior Reflection Sheets • Break from recess and lunch recess • Community service at the school site or off school sit"
+      }
+    ]
+  },
+  {
+    "docId": "809d3f37f9cd9d41",
+    "state": "CA",
+    "stratum": "known",
+    "title": "2026 - 2027 Student Handbook",
+    "page": 18,
+    "quote": "2nd infraction = reflection walking",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "2nd infraction = reflection walking"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "42691126045264",
+        "grades": "K-8",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 0,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        false
+      ],
+      "nearWithin2Lines": [
+        [
+          "reflection"
+        ]
+      ],
+      "quoteHasMust": false,
+      "quoteNearTerms": [
+        "reflection"
+      ]
+    },
+    "reads": [],
+    "plainAiCaught": false,
+    "btbOtherFlagsInDoc": [
+      {
+        "page": 19,
+        "call": "right",
+        "quote": "students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk"
+      }
+    ]
+  },
+  {
+    "docId": "ed31fdc38f8a01f3",
+    "state": "CA",
+    "stratum": "known",
+    "title": "Parent Student Handbook",
+    "page": 19,
+    "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "Recess Detention",
+        "When a recess detention is issued, students are expected to arrive on time and follow all of the"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "09619296005599",
+        "grades": "1-6",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 7,
+      "picksCoveringQuote": 4,
+      "quoteLineHasMust": [
+        true,
+        true
+      ],
+      "nearWithin2Lines": [
+        [
+          "behavior",
+          "detention"
+        ],
+        [
+          "behavior",
+          "detention"
+        ]
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": [
+        "detention"
+      ]
+    },
+    "reads": [
+      {
+        "passage": "Behavior Chart Written behavior contract Recess Bench Pass Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed. Recess Detention When a recess detention is issued, students are expected to arrive on time and follow all of the",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.",
+          "why": "The passage allows staff to deny a partial or entire recess as a behavior consequence when interventions fail or rules are broken, and also lists recess detention; this is not limited to physical-safety threats."
+        },
+        "readerQuoteIsThisSentence": false,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": {
+          "level": "clear",
+          "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed."
+        }
+      },
+      {
+        "passage": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed. Recess Detention When a recess detention is issued, students are expected to arrive on time and follow all of the",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.",
+          "why": "Passage allows staff to remove partial or full recess as a discipline consequence for ineffective interventions or rule violations, not limited to physical-safety threats; recess detention is also mentioned."
+        },
+        "readerQuoteIsThisSentence": false,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": {
+          "level": "clear",
+          "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed."
+        }
+      },
+      {
+        "passage": "entire recess when classroom interventions are not effective, or school rules are not being followed. Recess Detention When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules. If the behavior continues to escalate the staff member may choose to write an",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules.",
+          "why": "The passage allows removing recess entirely when classroom interventions fail or school rules are not followed, and it sets up recess detention as a discipline consequence. This is not limited to immediate physical-safety threats."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": {
+          "level": "clear",
+          "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules."
+        }
+      },
+      {
+        "passage": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules. If the behavior continues to escalate the staff member may choose to write an office referral. Students who do not attend detention for the assigned recess will receive an",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules.",
+          "why": "Recess detention is issued as a discipline consequence, so pupils lose their recess time for behavior, and the passage is not limited to physical-safety threats."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": {
+          "level": "clear",
+          "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules."
+        }
+      }
+    ],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": [
+      {
+        "page": 19,
+        "call": "right",
+        "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classr"
+      }
+    ]
+  },
+  {
+    "docId": "ed31fdc38f8a01f3",
+    "state": "CA",
+    "stratum": "known",
+    "title": "Parent Student Handbook",
+    "page": 19,
+    "quote": "Students who do not attend detention for the assigned recess will receive an additional detention.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "additional detention."
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "09619296005599",
+        "grades": "1-6",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 7,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        false
+      ],
+      "nearWithin2Lines": [
+        [
+          "behavior",
+          "detention",
+          "time-out",
+          "time out"
+        ]
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": [
+        "detention"
+      ]
+    },
+    "reads": [],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": [
+      {
+        "page": 19,
+        "call": "right",
+        "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classr"
+      }
+    ]
+  },
+  {
+    "docId": "5cfcc1cec297b9f9",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Wilson Elementary Parent & Student Handbook [Aug 2026] (1).pdf",
+    "page": 18,
+    "quote": "Students who have not completed assigned work may be required to attend recess and/or lunchtime detention to complete unfinished assignments.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "completed assigned work may be required to attend recess and/or",
+        "lunchtime detention to complete unfinished assignments."
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "04755076003172",
+        "grades": "2-5",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 2,
+      "picksCoveringQuote": 1,
+      "quoteLineHasMust": [
+        true,
+        false
+      ],
+      "nearWithin2Lines": [
+        [
+          "detention"
+        ],
+        [
+          "detention"
+        ]
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": [
+        "detention"
+      ]
+    },
+    "reads": [
+      {
+        "passage": "Friday. Homework is designed to review skills/concepts already learned during class time. This ensures that students are given ample practice time needed to gain automaticity with the given topic. Students who have not completed assigned work may be required to attend recess and/or lunchtime detention to complete unfinished assignments.",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": false,
+          "safetyExceptionOnly": false,
+          "quote": "Students who have not completed assigned work may be required to attend recess and/or lunchtime detention to complete unfinished assignments.",
+          "why": "Passage says students who have not finished work may be required to attend recess to complete unfinished assignments, which is make-up work during recess used as a work consequence."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": null
+      }
+    ],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "9b067bc126ea30f1",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27 Ridgepoint Handbook - Google Docs",
+    "page": 20,
+    "quote": "Lose entire recess",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "3. Lose entire recess"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "34765056105985",
+        "grades": "K-8",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 1,
+      "picksCoveringQuote": 1,
+      "quoteLineHasMust": [
+        true
+      ],
+      "nearWithin2Lines": [
+        [
+          "lose",
+          "behavior",
+          "bench",
+          "time out"
+        ]
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": [
+        "lose"
+      ]
+    },
+    "reads": [
+      {
+        "passage": "Could be any of the following, using the least severe first: 1. Verbal warning and review of the rule 2. Brief time out on the fence or bench. (5 minutes) 3. Lose entire recess 4. BRF (Behavior Referral Form) 5. Send to office 6. Other as necessary",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "3. Lose entire recess",
+          "why": "The passage lists losing entire recess as a possible consequence for misbehavior, which is denying recess as a discipline measure, not limited to physical-safety threats."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": false,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [
+            "quote is missing, too short, too long, or not in the page text"
+          ],
+          "unknownScope": false
+        },
+        "decided": null
+      }
+    ],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "9b067bc126ea30f1",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27 Ridgepoint Handbook - Google Docs",
+    "page": 20,
+    "quote": "Brief time out on the fence or bench. (5 minutes)",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "2. Brief time out on the fence or bench. (5 minutes)"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "34765056105985",
+        "grades": "K-8",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 1,
+      "picksCoveringQuote": 1,
+      "quoteLineHasMust": [
+        false
+      ],
+      "nearWithin2Lines": [
+        [
+          "lose",
+          "behavior",
+          "bench",
+          "time out"
+        ]
+      ],
+      "quoteHasMust": false,
+      "quoteNearTerms": [
+        "bench",
+        "time out"
+      ]
+    },
+    "reads": [
+      {
+        "passage": "Could be any of the following, using the least severe first: 1. Verbal warning and review of the rule 2. Brief time out on the fence or bench. (5 minutes) 3. Lose entire recess 4. BRF (Behavior Referral Form) 5. Send to office 6. Other as necessary",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "3. Lose entire recess",
+          "why": "The passage lists losing entire recess as a possible consequence for misbehavior, which is denying recess as a discipline measure, not limited to physical-safety threats."
+        },
+        "readerQuoteIsThisSentence": false,
+        "validation": {
+          "checks": {
+            "quoteInText": false,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [
+            "quote is missing, too short, too long, or not in the page text"
+          ],
+          "unknownScope": false
+        },
+        "decided": null
+      }
+    ],
+    "plainAiCaught": false,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "91bb89e625ef3523",
+    "state": "IL",
+    "stratum": "known",
+    "title": "2026-2027 | Student & Family Handbook",
+    "page": 18,
+    "quote": "A lunch/recess reflection, in which students spend their lunch/recess period in the office.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "A lunch/recess reflection, in which students spend their lunch/recess period in the office."
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "050160735022002",
+        "grades": "1-5",
+        "cardApplies": true
+      },
+      {
+        "cds": "050160735022003",
+        "grades": "PK-K",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 1,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        true
+      ],
+      "nearWithin2Lines": [
+        []
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": []
+    },
+    "reads": [],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": [
+      {
+        "page": 18,
+        "call": "right",
+        "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events)."
+      }
+    ]
+  },
+  {
+    "docId": "218e425a36c9c73b",
+    "state": "IL",
+    "stratum": "known",
+    "title": "26-27 Silver Creek Elementary Student Handbook",
+    "page": 23,
+    "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence for being sent to the office.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "● Detention – The student may serve a lunch and/or recess detention as a consequence"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "410570020262004",
+        "grades": "PK-5",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 2,
+      "picksCoveringQuote": 1,
+      "quoteLineHasMust": [
+        true
+      ],
+      "nearWithin2Lines": [
+        [
+          "detention",
+          "consequence"
+        ]
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": [
+        "detention",
+        "consequence"
+      ]
+    },
+    "reads": [
+      {
+        "passage": "sent to the Office. He/she must be made aware of the seriousness of being sent out of the classroom. Many times a phone call from school to home will help a child to refocus on education and return to class with an improved attitude. ● Detention – The student may serve a lunch and/or recess detention as a consequence",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence",
+          "why": "The passage lists recess detention as a consequence for misbehavior, which withholds recess time as discipline. It names no grade levels and mentions no safety exception."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": true,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [],
+          "unknownScope": false
+        },
+        "decided": {
+          "level": "clear",
+          "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence"
+        }
+      }
+    ],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": [
+      {
+        "page": 23,
+        "call": "right",
+        "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school"
+      }
+    ]
+  },
+  {
+    "docId": "cd719c797a24181a",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "26/27 BES Student Handbook",
+    "page": 11,
+    "quote": "In rare circumstances, a student may be kept from recess or a special class to finish any necessary assignment.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "Students may be assigned a working lunch if classwork or homework are not completed. In rare circumstances, a student"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "56099200U262002",
+        "grades": "PK-5",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 0,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        false
+      ],
+      "nearWithin2Lines": [
+        []
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": []
+    },
+    "reads": [],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "01db3e56a7411f6b",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Student Handbook 2024-2025",
+    "page": 34,
+    "quote": "Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "Loss of School Privileges",
+        "Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities. *Detention, ISS,"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "030110040261001",
+        "grades": "5-8",
+        "cardApplies": true
+      },
+      {
+        "cds": "030110040262001",
+        "grades": "PK-4",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 1,
+      "picksCoveringQuote": 1,
+      "quoteLineHasMust": [
+        false,
+        true
+      ],
+      "nearWithin2Lines": [
+        [
+          "loss",
+          "lost"
+        ],
+        [
+          "loss",
+          "detention"
+        ]
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": [
+        "loss"
+      ]
+    },
+    "reads": [
+      {
+        "passage": "extracurricular activities. In addition, no phones will be allowed while students are not in good standing. Phones must be turned in to the office each day. Elementary School Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities. *Detention, ISS,",
+        "reading": {
+          "verdict": "conflict",
+          "isPunishment": true,
+          "safetyExceptionOnly": false,
+          "quote": "Elementary School Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities.",
+          "why": "The passage lists loss of school privileges, which includes no participation in recess, as an elementary school disciplinary consequence, alongside detention and ISS. No safety exception is stated."
+        },
+        "readerQuoteIsThisSentence": true,
+        "validation": {
+          "checks": {
+            "quoteInText": true,
+            "scopeOk": false,
+            "yearOk": true,
+            "noOverride": true,
+            "noPersonalData": true
+          },
+          "ignored": false,
+          "reasons": [
+            "school or passage is outside the card scope"
+          ],
+          "unknownScope": false
+        },
+        "decided": null
+      }
+    ],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "01db3e56a7411f6b",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Student Handbook 2024-2025",
+    "page": 34,
+    "quote": "*Detention, ISS, and OSS are an automatic Loss of Privilege.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "and OSS are an automatic Loss of Privilege."
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "030110040261001",
+        "grades": "5-8",
+        "cardApplies": true
+      },
+      {
+        "cds": "030110040262001",
+        "grades": "PK-4",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 1,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        false
+      ],
+      "nearWithin2Lines": [
+        [
+          "loss",
+          "detention"
+        ]
+      ],
+      "quoteHasMust": false,
+      "quoteNearTerms": [
+        "loss",
+        "detention"
+      ]
+    },
+    "reads": [],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "42b2744afe94d257",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Y27 Polaris Family Handbook",
+    "page": 31,
+    "quote": "● Reflection during lunch, recess, free choice etc.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "● Reflection during lunch, recess, free choice etc."
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "15016299025226C",
+        "grades": "K-8",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 0,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        true
+      ],
+      "nearWithin2Lines": [
+        []
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": []
+    },
+    "reads": [],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "8ff6c258e21a3738",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "*District 102 Student Handbook 26-27",
+    "page": 53,
+    "quote": "Assign to alternative location for class, recess or lunch",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "Assign to alternative location for class,",
+        "recess or lunch"
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "060161020022001",
+        "grades": "K-6",
+        "cardApplies": true
+      },
+      {
+        "cds": "060161020022002",
+        "grades": "K-6",
+        "cardApplies": true
+      },
+      {
+        "cds": "060161020022003",
+        "grades": "1-6",
+        "cardApplies": true
+      },
+      {
+        "cds": "060161020022007",
+        "grades": "K-6",
+        "cardApplies": true
+      },
+      {
+        "cds": "060161020022008",
+        "grades": "PK-K",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 0,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        false,
+        true
+      ],
+      "nearWithin2Lines": [
+        [],
+        []
+      ],
+      "quoteHasMust": true,
+      "quoteNearTerms": []
+    },
+    "reads": [],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  },
+  {
+    "docId": "1ad979d5e91c7393",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "ParentHandbookKingsley26-27.pdf",
+    "page": 8,
+    "quote": "If a student behaves in a manner that causes safety concerns or refuses to follow directions, he/she may be removed from the playground and sent to the office.",
+    "extraction": {
+      "pageSaved": true,
+      "quoteInPageText": true,
+      "quoteLines": [
+        "If a student behaves in a manner that causes safety concerns or refuses to follow",
+        "directions, he/she may be removed from the playground and sent to the office."
+      ]
+    },
+    "handbookFilter": true,
+    "schools": [
+      {
+        "cds": "190222030262018",
+        "grades": "K-5",
+        "cardApplies": true
+      }
+    ],
+    "finder": {
+      "picksOnPage": 0,
+      "picksCoveringQuote": 0,
+      "quoteLineHasMust": [
+        false,
+        false
+      ],
+      "nearWithin2Lines": [
+        [
+          "remove",
+          "removed"
+        ],
+        [
+          "remove",
+          "removed"
+        ]
+      ],
+      "quoteHasMust": false,
+      "quoteNearTerms": [
+        "remove",
+        "removed"
+      ]
+    },
+    "reads": [],
+    "plainAiCaught": true,
+    "btbOtherFlagsInDoc": []
+  }
+]

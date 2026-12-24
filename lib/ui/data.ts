@@ -7,6 +7,7 @@ import "server-only";
 import { ArchiveIndexSchema, TimelineSchema, type ArchiveIndex, type Timeline } from "@/engine/archive/timeline";
 import { savedHistory, type SavedHistory } from "@/lib/ui/archive";
 import { type BaselineFile, BaselineFileSchema } from "@/lib/ui/baseline";
+import { type WholeV2File, WholeV2FileSchema } from "@/lib/ui/whole-v2";
 import { LogicCheckSchema, withCurrentLaw, type LogicCheck } from "@/lib/ui/logic";
 import { createHash } from "node:crypto";
 import { ReuseSchema, type ReuseData } from "@/lib/schema/reuse";
@@ -198,6 +199,8 @@ export function loadBench(): BenchFile | null {
 const RAW_LIVE_FILES = {
   "ca-bench": "bench.json",
   "il-bench": "states/il/bench.json",
+  "mn-bench": "states/mn/bench.json",
+  "ok-bench": "states/ok/bench.json",
   "il-index": "states/il/index.json",
   "il-schools": "states/il/schools.json",
   "mn-index": "states/mn/index.json",
@@ -223,6 +226,11 @@ export function loadCalls(): CallsFile | null {
 /** "Compared with the simple ways" (public-data/live/baseline.json), or null until the lead publishes it. */
 export function loadBaseline(): BaselineFile | null {
   return readOptional(path.join(publicRoot(), "live", "baseline.json"), BaselineFileSchema);
+}
+
+/** Round 3: 100 held-out whole handbooks (public-data/live/whole-v2.json, scripts/whole-v2.ts score), or null. */
+export function loadWholeV2(): WholeV2File | null {
+  return readOptional(path.join(publicRoot(), "live", "whole-v2.json"), WholeV2FileSchema);
 }
 
 /** Pictures of the school's own page (public/evidence/index.json, Codex's evidence job), or null until it lands. */

@@ -45,6 +45,8 @@ Judges score inside the track first, then compare the top projects for the overa
   than a ninth as much per handbook ($0.0017 vs $0.0156), checks every quote against its page, and its whole California and Illinois run (1,682 handbooks, every law, test
   runs included) cost $2.86 in AI calls (BASELINE 4c; plain AI's $0.0156 covers one law only).
 
+> Update, Dec 23: the cost lines in this review are out of date. On 100 whole handbooks plain AI cost $0.0066 each, so By the Book costs about a quarter as much ($0.0017), not under a ninth.
+
 ## Scores (3-minute skeptical judge)
 
 | Criterion | Score | Why |

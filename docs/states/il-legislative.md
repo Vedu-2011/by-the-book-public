@@ -18,9 +18,9 @@ Of 2,537 schools in the state snapshot, 2,509 were placed in both chambers. Twen
 
 The 30 handbook families that appear to conflict in the output match `states/il/index.json` (30). The index has 388 readable handbook families; 368 are associated with school results and 20 have no school-result association in the pipeline's current published data. Those 20 have no campus to assign to a legislative district. Per-district read counts include the 368 associated families; a handbook serving schools across legislative districts is counted once in each district, so district rows are not additive.
 
-## Ten seeded hand checks
+## Ten seeded checks
 
-Seed: `190731`. I sorted the placed schools by CDS, shuffled them with Mulberry32 using that seed, and checked the first ten. For each, the TIGER point-in-polygon assignment matched the Census Geocoder's returned 2026 SLDL and SLDU codes. The geocoder URLs and coordinates are also preserved in `legislative.json`.
+Codex, an AI assistant and not a person, ran this check. Seed: `190731`. It sorted the placed schools by CDS, shuffled them with Mulberry32 using that seed, and checked the first ten. For each, the TIGER point-in-polygon assignment matched the Census Geocoder's returned 2026 SLDL and SLDU codes. The geocoder URLs and coordinates are also preserved in `legislative.json`.
 
 | Illinois school CDS | School | NCES latitude, longitude | TIGER House | Geocoder House | TIGER Senate | Geocoder Senate | Result |
 |---|---|---|---:|---:|---:|---:|---|

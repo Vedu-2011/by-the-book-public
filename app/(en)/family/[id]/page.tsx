@@ -9,6 +9,10 @@ import { inBuild, loadOtherStateResults } from "@/lib/ui/state-data";
 import { formatNumber, href, t } from "@/lib/ui/i18n";
 import { familiesWithPages, maskContacts, markedWords, type FamilyMember, type SentenceFamily } from "@/lib/ui/reuse";
 
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
+
 /** Families with a page. Read once during `next build` (~1,000 family pages, one data snapshot); a server reads fresh. */
 let familiesMemo: Map<string, SentenceFamily> | null = null;
 
@@ -63,10 +67,10 @@ function Member({ member }: { member: FamilyMember }) {
           .filter(Boolean)
           .join(" · ")}
       </p>
-      <p className="mt-3 font-book text-[1.05rem] leading-[1.6]">
+      <p className="mt-3 font-law text-[1.05rem] leading-[1.6]">
         {markedWords(member).map((seg, i) =>
           seg.changed ? (
-            <mark key={i} className="rounded bg-marker/50 px-0.5 text-ink underline decoration-dotted underline-offset-4">
+            <mark key={i} className="rounded bg-pen-tint/50 px-0.5 text-ink underline decoration-dotted underline-offset-4">
               {seg.text}
               <span className="sr-only"> {t("family.differs")}</span>
             </mark>
@@ -106,7 +110,7 @@ async function FamilyContent({ params }: { params: PageProps<"/family/[id]">["pa
         <h2 id="family-wording" className="font-semibold text-ink-soft">
           {t("family.wordingTitle")}
         </h2>
-        <blockquote className="mt-3 font-book text-[1.35rem] leading-[1.55] sm:text-[1.6rem]" lang="en">
+        <blockquote className="mt-3 font-law text-[1.35rem] leading-[1.55] sm:text-[1.6rem]" lang="en">
           {maskContacts(family.wording)}
         </blockquote>
         {family.earliestInOurData && (

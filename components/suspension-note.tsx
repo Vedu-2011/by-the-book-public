@@ -27,7 +27,7 @@ export function SuspensionNote({ data, moreId }: SuspensionNoteProps) {
           year: data.year ? schoolYearLabel(data.year) : "",
         });
   return (
-    <aside aria-label={t("suspensionNote.label")} className="rounded-md bg-chalk-deep p-5 sm:p-6" data-suspension-note>
+    <aside aria-label={t("suspensionNote.label")} className="rounded-md bg-desk p-5 sm:p-6" data-suspension-note>
       <p className="text-[0.95rem] font-bold tracking-wide text-ink-soft uppercase">{t("suspensionNote.label")}</p>
       <p className="mt-2 max-w-[62ch] text-[1.1rem] leading-snug">
         {t("suspensionNote.lead")} <strong className="tnum">{sentence}</strong>

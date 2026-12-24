@@ -30,7 +30,7 @@ export default function MapPage() {
         {unlinked > 0 && <p className="mt-1 text-ink-soft">{tCount("map.unlinked", unlinked)}</p>}
         <p className="mt-1 text-ink-soft">{tCount("map.countiesRead", readCounties)}</p>
         {dataSource() === "sample" && offMap.length > 0 && (
-          <p className="mt-4 rounded-xl bg-marker-soft px-4 py-3 font-bold">{t("map.sampleNote")}</p>
+          <p className="mt-4 rounded-xl bg-pen-wash px-4 py-3 font-bold">{t("map.sampleNote")}</p>
         )}
       </header>
 

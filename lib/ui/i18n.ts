@@ -16,7 +16,7 @@ type Vars = Record<string, string | number>;
 
 const CATALOGS: Record<Lang, unknown> = { en, es };
 // es-US: Spanish as written in the US ("20 nov 2026", "1,387"), which is what California families read.
-const LOCALE: Record<Lang, string> = { en: "en-US", es: "es-US" };
+export const LOCALE: Record<Lang, string> = { en: "en-US", es: "es-US" };
 
 export function isLang(value: unknown): value is Lang {
   return value === "en" || value === "es";

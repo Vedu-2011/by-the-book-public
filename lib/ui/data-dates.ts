@@ -17,8 +17,8 @@ export function groupByDate(rows: readonly StateDate[]): { date: string; states:
   return [...groups].map(([date, states]) => ({ date, states }));
 }
 
-/** "Data from Nov 26, 2026." when every state shares one date; otherwise each date with its states. */
-export function dataDateLine(): string | null {
+/** Every published state's data date (California first), from each state's own index.json. */
+function stateDates(): StateDate[] | null {
   const ca = loadIndex();
   if (!ca) return null;
   const rows: StateDate[] = [{ state: "CA", date: ca.dataDate.slice(0, 10) }];
@@ -26,10 +26,22 @@ export function dataDateLine(): string | null {
     const index = loadStateIndex(code);
     if (index) rows.push({ state: code, date: index.dataDate.slice(0, 10) });
   }
+  return rows;
+}
+
+/** "Nov 26, 2026" when every state shares one date; otherwise "Nov 26, 2026 (California, Illinois) · Nov 28, …". */
+export function datesText(): string | null {
+  const rows = stateDates();
+  if (!rows) return null;
   const groups = groupByDate(rows);
-  if (groups.length === 1) return t("judges.dataDate", { date: formatDate(ca.dataDate) });
-  const parts = groups.map((g) =>
-    t("judges.dataDatePart", { date: formatDate(g.date), states: g.states.map((s) => t(`states.${s}`)).join(", ") }),
-  );
-  return t("judges.dataDate", { date: parts.join(" · ") });
+  if (groups.length === 1) return formatDate(groups[0].date);
+  return groups
+    .map((g) => t("judges.dataDatePart", { date: formatDate(g.date), states: g.states.map((s) => t(`states.${s}`)).join(", ") }))
+    .join(" · ");
+}
+
+/** "Data from Nov 26, 2026." when every state shares one date; otherwise each date with its states. */
+export function dataDateLine(): string | null {
+  const dates = datesText();
+  return dates ? t("judges.dataDate", { date: dates }) : null;
 }

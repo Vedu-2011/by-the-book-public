@@ -7,8 +7,10 @@ export function buildMailto(subject: string, body: string): string {
   let bodyText = body;
   let link = `mailto:?subject=${subjectPart}&body=${encode(bodyText)}`;
   // Some mail apps drop very long links. Keep the start (the quote and law) and say it was shortened.
-  while (link.length > MAX_MAILTO_LENGTH && bodyText.length > 200) {
-    bodyText = bodyText.slice(0, Math.floor(bodyText.length * 0.9)).trimEnd();
+  while (link.length > MAX_MAILTO_LENGTH && Array.from(bodyText).length > 200) {
+    // Cut by whole characters (code points), so an emoji is never split in half and made un-encodable.
+    const chars = Array.from(bodyText);
+    bodyText = chars.slice(0, Math.floor(chars.length * 0.9)).join("").trimEnd();
     link = `mailto:?subject=${subjectPart}&body=${encode(bodyText + "…")}`;
   }
   return link;

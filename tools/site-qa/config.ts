@@ -16,7 +16,10 @@ export const VIEWPORTS = [
 export type ViewportName = (typeof VIEWPORTS)[number]["name"];
 
 /** Top-level routes, written without the language prefix. Rule pages are added from engine/cards (cards that are on). */
-export const TOP_ROUTES = ["/", "/check", "/data", "/map", "/method", "/story", "/il", "/no-such-page-site-qa"];
+export const TOP_ROUTES = [
+  "/", "/check", "/judges", "/data", "/data/codebook", "/map", "/method", "/story", "/research", "/how-we-check", "/explore",
+  "/ask", "/fixed", "/repealed", "/ca", "/il", "/mn", "/ok", "/no-such-page-site-qa",
+];
 /** The made-up route above must answer 404 with the friendly page. */
 export const NOT_FOUND_ROUTE = "/no-such-page-site-qa";
 
@@ -35,9 +38,10 @@ export const PER_HOST_GAP_MS = 1000;
 export const MAX_SCREENSHOTS = 60;
 
 /** Paths that are not pages (API, files, Next internals). */
-export const SKIP_PATH = /^\/(?:api|_next|_vercel)\b|\.(?:json|xml|txt|csv|ico|png|jpe?g|svg|webp|pdf|zip)$/i;
+// Downloads (/data/files, /research/files, raw .md/.parquet/.cff) are checked as links, not opened as pages.
+export const SKIP_PATH = /^\/(?:api|_next|_vercel)\b|^\/(?:es\/)?(?:data|research)\/files\/|\.(?:json|xml|txt|csv|ico|png|jpe?g|svg|webp|pdf|zip|md|parquet|cff)$/i;
 /** School pages come from the seeded sample, not from link following. */
-export const SCHOOL_PATH = /^\/(?:es\/)?(?:il\/)?school\//;
+export const SCHOOL_PATH = /^\/(?:es\/)?(?:(?:il|mn|ok)\/)?school\//;
 
 /** Our own words must never say these (docs/SETUP.md special rule 1). Handbook quotes are reported separately. */
 export const BANNED = /\b(?:illegal(?:ly)?|violat(?:e|es|ed|ing|ion|ions)|broke the law|breaks the law|ilegal(?:es|mente)?|violaci[oó]n(?:es)?|viol[oó] la ley|viola la ley)\b/i;

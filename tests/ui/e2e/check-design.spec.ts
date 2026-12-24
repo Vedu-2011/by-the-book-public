@@ -41,11 +41,25 @@ async function check(page: Page) {
 }
 
 test("progress shows real counts as a step list", async ({ page }) => {
-  // No result event: the page stays on the last step it heard about.
-  await stub(page, [
-    { type: "progress", stage: "fetching" },
-    { type: "progress", stage: "reading", done: 31, total: 85 },
-  ]);
+  // The check is still running: the stream stays open, so the page stays on the last step it heard about.
+  // (page.route can only send a finished answer, and a stream that ends with no result shows the friendly error.)
+  await page.addInitScript(() => {
+    const events = [
+      { type: "progress", stage: "fetching" },
+      { type: "progress", stage: "reading", done: 31, total: 85 },
+    ];
+    const realFetch = window.fetch;
+    window.fetch = (input, init) => {
+      const url = input instanceof Request ? input.url : String(input);
+      if (!url.includes("/api/check")) return realFetch(input, init);
+      const body = new ReadableStream({
+        start(c) {
+          c.enqueue(new TextEncoder().encode(events.map((e) => JSON.stringify(e)).join("\n") + "\n"));
+        },
+      });
+      return Promise.resolve(new Response(body, { headers: { "content-type": "application/x-ndjson" } }));
+    };
+  });
   await check(page);
   await expect(page.getByText("Reading page 31 of 85")).toBeVisible();
   await expect(page.getByRole("heading", { name: "Checking your handbook" })).toBeVisible();

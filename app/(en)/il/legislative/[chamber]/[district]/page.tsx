@@ -6,6 +6,10 @@ import { districtName, IlLegislativeDistrict } from "@/components/il-legislative
 import { t } from "@/lib/ui/i18n";
 import { CHAMBERS, chamberDistricts, findDistrict, isChamber, loadIlLegislative } from "@/lib/ui/il-legislative";
 
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
+
 // Cache Components needs at least one prerendered path; with no file yet this one matches no district.
 const PLACEHOLDER = { chamber: "house", district: "0" };
 

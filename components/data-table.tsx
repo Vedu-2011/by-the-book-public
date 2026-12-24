@@ -11,7 +11,7 @@ interface DataTableProps {
 export function DataTable({ head, rows, label, minWidth = "min-w-[34rem]" }: DataTableProps) {
   return (
     // Focusable so keyboard users can scroll a wide table sideways on a phone (axe: scrollable-region-focusable).
-    <div className="overflow-x-auto rounded-md bg-chalk-deep p-2 focus-visible:outline-2 sm:p-3" tabIndex={0} role="region" aria-label={label}>
+    <div className="relative max-w-full min-w-0 overflow-x-auto rounded-md bg-desk p-2 focus-visible:outline-2 sm:p-3" tabIndex={0} role="region" aria-label={label}>
       <table className={`tnum w-full ${minWidth} border-collapse text-left text-[0.95rem]`} aria-label={label}>
         <thead>
           <tr>
@@ -42,7 +42,8 @@ export function DataTable({ head, rows, label, minWidth = "min-w-[34rem]" }: Dat
 export function withCode(text: string): ReactNode[] {
   return text.split(/(`[^`]+`)/).map((part, i) =>
     part.startsWith("`") && part.endsWith("`") && part.length > 1 ? (
-      <code key={i} className="rounded bg-paper px-1 font-mono text-[0.9em]">
+      // Column names and values are English identifiers from the files: lang="en" so /es screen readers say them right.
+      <code key={i} className="rounded bg-paper px-1 font-mono text-[0.9em]" lang="en">
         {part.slice(1, -1)}
       </code>
     ) : (

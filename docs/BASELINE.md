@@ -8,6 +8,9 @@ Model for every plain-AI answer: claude-haiku-5-5, the same model the app uses. 
 $0.2304, whole handbooks $0.3072; 554 calls, each asked once; cap $3.00). Round 2 (below) spent **$0.3111** (20 calls;
 cap $0.80). Both rounds: $0.8487.
 
+**Who read the flags.** "I" on this page is Claude Code, the AI assistant that ran this test. Wherever it says a quote or flag
+was read, Claude Code read it. No person did.
+
 Answer keys, in plain words (id in brackets): CA recess — Claude planning chat's key [planner] (not fully blind: 42
 labels were changed after seeing results, docs/DATASET.md) and Codex's blind key [codex]. Illinois — Claude's blind key
 [claude] and Codex's blind key [codex]. Defiance2 — Claude's key [claude] and Codex's key [codex]. All are AI answer keys,
@@ -78,7 +81,7 @@ was cut off and counts as "can't tell" (frozen rule).
 
 ## 3. Whole handbooks (20 California handbooks)
 10 handbooks with a clear By the Book recess finding covering the most schools (I read each of their 12 quotes on its
-page in the handbook text before the test; all are word-for-word and each says recess can be restricted or taken away
+page in the handbook text before the test, as Claude Code; all are word-for-word and each says recess can be restricted or taken away
 for discipline), plus 10 handbooks drawn with seed `baseline-2026-11-28` from the 614 that mention "recess" but have no
 recess finding. Each whole handbook was sent (none needed cutting; the longest was 140 pages, 152,887 input tokens).
 Frozen question: "Find any sentence that conflicts with California Education Code section 49056. Give the exact quote
@@ -140,7 +143,7 @@ Same handbooks, same text, same model and settings as round 1 step 3; the only c
   knowing the law, not about reading a long handbook. This round-1 headline must not be used alone any more.
 - Quotes: 36 given; 34 word-for-word on the page named; 1 is word-for-word but on another page (the mpesd.org
   district handbook, named p.35); 1 is not word-for-word anywhere in the handbook (the "2026-2027 OGSD Behavior Matrix", p.34, a "Third Offense" line).
-- **I read every flag that was not the known sentence** (9 on known handbooks, 16 on clean ones):
+- **I (Claude Code, an AI assistant) read every flag that was not the known sentence** (9 on known handbooks, 16 on clean ones):
   - Known handbooks, 9 extra flags: 6 look like more of the same (recess lost or detention during recess as a consequence:
     Twin Rivers p.45 "assigned to a supervised area … during recess"; BUSD p.67 ×2; Washington Union p.16–17 ×3). All 6 are
     other sentences on pages where By the Book already shows a quote from the same handbook, so a parent would see that page anyway. 2 can't tell (Pioneer Union, a middle-school book:
@@ -178,17 +181,20 @@ Live count used: **1,682 handbooks** (California 1,294 + Illinois 388), read fro
 `public-data/live/states/il/index.json` (data date 2026-11-26) on **Nov 28, 2026, 7:09 PM PT**. The recount
 (prompts/count-right-codex.md) lowered this count; rerun `npx tsx scripts/baseline.ts scale` for future count changes
 (and `publish` to refresh By the Book's per-handbook figure, which is its spend ÷ that count).
-- So By the Book's whole real bill, every law and every test run, is about **9× less** than plain AI reading the same
-  handbooks for one law. Plain AI would pay again for each extra law; By the Book shares one call when two laws pick the
+- On those 20 handbooks By the Book's whole real bill, every law and every test run, was about 9× less than plain AI
+  reading a handbook for one law. Three very long handbooks pushed plain AI's average up. On the 100 whole handbooks of
+  round 3 (Dec 23) plain AI cost **$0.0066** each (`plainUsdPerHandbook` in `public-data/live/whole-v2.json`), so the
+  figure to quote is **about a quarter** ($0.0017 vs. $0.0066). By the Book's figure leaves out the two blind readers. Plain AI would pay again for each extra law; By the Book shares one call when two laws pick the
   same passage and only asks about passages its shortlist picks.
 
 ## Headline sentences (exact numbers)
 - "A parent searching for 'recess' would open 719 California handbooks to find the 75 that appear to conflict with the law."
 - "Given the exact law text, plain AI found the same 10 recess sentences By the Book found in 20 whole handbooks — but it
-  also flagged 6 of the 10 handbooks By the Book left clear, and when I read those 16 flags, none was a clear
+  also flagged 6 of the 10 handbooks By the Book left clear, and when an AI assistant (Claude Code) read those 16 flags, none was a clear
   recess-punishment sentence By the Book had missed (one was borderline, and By the Book's reader had called it unclear too)." (Do NOT use round 1's "plain AI found 0 of 10" without saying it was not given the law text.)
-- "By the Book's whole AI bill so far, every law and every test run, works out to $0.0016 per handbook; plain AI reading
-  a whole handbook costs $0.0156 for one law — about 10× more."
+- "By the Book's whole AI bill so far, every law and every test run, works out to $0.0017 per handbook; plain AI reading
+  a whole handbook costs $0.0066 for one law, so By the Book costs about a quarter as much." (Round 3, 100 handbooks. The
+  older $0.0156 came from the 20-handbook test. The two blind readers are not in By the Book's figure.)
 - "On the defiance law (grade rules and exceptions), By the Book's clear calls were right 100% of the time vs. 60–64% for
   plain AI given the law text."
 
@@ -196,7 +202,7 @@ Live count used: **1,682 handbooks** (California 1,294 + Illinois 388), read fro
 - It shows: a word search sends a parent through about 10× more handbooks than have a finding; plain AI with only the
   law's name doesn't know these laws; given the law text it finds the obvious sentences too, but flags far more that
   are not punishment conflicts; the rule card + code checks matter most on the defiance law (grades, exceptions); By the
-  Book reads every handbook for about a tenth of the cost.
+  Book reads every handbook for about a quarter of the cost (round 3).
 - It does NOT show By the Book finds everything: the known 10 were picked from By the Book's own findings, and the
   clean 10 are "clean" only by By the Book's reading. Plain AI + law found 6 more recess-loss sentences inside known
   handbooks that By the Book did not show as separate quotes (all on pages where it already shows one),
@@ -206,14 +212,14 @@ Live count used: **1,682 handbooks** (California 1,294 + Illinois 388), read fro
   not a mistake by either one.
 - The answer keys are AI answer keys (Claude and Codex), not lawyers, and the CA planner key is not fully blind. The
   passage sets are small (80–98 passages; 10–27 clear calls each), so one or two calls move a percentage by several points.
-- By the Book's CA recess numbers come from its current saved decisions (planner 20/21). The older public bench.json
-  snapshot shows 19/20; I used the current file so both systems are scored on the same data.
+- By the Book's CA recess numbers come from its current saved decisions (planner 20/21). The public bench.json
+  (Nov 28) shows the same 20/21, so both systems are scored on the same data.
 - "Appears to conflict" throughout. Not legal advice.
 
 ## What this means (plain words)
 - **Where By the Book is better:** it is stricter, so a sentence it calls clear is more often right (100% vs 60–64% on
   the defiance law); its short "worth a look" pile catches about as many as plain AI's clear calls; every quote it shows
-  is word-for-word (0 of 57 were not); and it costs about a tenth as much to read every handbook.
+  is word-for-word (0 of 57 were not); and it costs about a quarter as much to read every handbook (round 3).
 - **Where plain AI is better:** handed the exact law text, it catches a few more conflicts on short passages (for example
   25 vs 22 on Illinois), it finds extra recess-loss sentences inside a handbook (so far only on pages By the Book already flagged), and it looks at every part of the law, not
   only the part a rule card covers. Without the law text it is much worse than By the Book at everything.

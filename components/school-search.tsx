@@ -7,6 +7,7 @@ import { useCallback, useEffect, useId, useMemo, useRef, useState, type FormEven
 import { SEARCH_INDEX_URL, loadSearchIndex, searchSchools, type SearchSchool } from "@/lib/ui/search";
 import { schoolPath, type StateCode } from "@/lib/ui/states";
 import { useT } from "@/lib/ui/use-lang";
+import { useTypedEarly } from "@/lib/ui/use-typed-early";
 
 interface SchoolSearchProps {
   text: {
@@ -77,6 +78,13 @@ export function SchoolSearch({ text }: SchoolSearchProps) {
       });
   }, []);
 
+  // A keyboard visitor can tab into the box before the page hydrates; that focus event is missed, so check once (text already in the box counts too).
+  const inputRef = useRef<HTMLInputElement>(null);
+  useTypedEarly(inputRef, setQuery);
+  useEffect(() => {
+    if (inputRef.current && (inputRef.current === document.activeElement || inputRef.current.value)) loadIndex();
+  }, [loadIndex]);
+
   const trimmed = query.trim();
   const results = useMemo(
     () => (state.status === "ready" ? searchSchools(state.index, trimmed, MAX_RESULTS) : []),
@@ -104,17 +112,18 @@ export function SchoolSearch({ text }: SchoolSearchProps) {
   return (
     <form role="search" onSubmit={onSubmit} className="relative w-full">
       {/* The visible label matches the box's name (voice control). Small on a phone so the example still fits. */}
-      <label htmlFor={inputId} className="block text-[0.95rem] leading-none font-semibold max-sm:mb-1.5 sm:leading-tight sm:font-book sm:text-[1.9rem] sm:font-bold sm:tracking-[-0.01em]">
+      <label htmlFor={inputId} className="block text-[0.95rem] leading-none font-bold max-sm:mb-1.5 sm:text-[1.35rem] sm:leading-tight sm:tracking-[-0.01em]">
         {text.label}
       </label>
-      {/* On a phone the hint is read aloud only: the box's own placeholder says the same thing on screen. */}
-      <p id={hintId} className="mt-1 text-ink-soft max-sm:sr-only">
+      {/* The hint is read aloud only: the box's own placeholder says the same thing on screen (round 2 subtraction). */}
+      <p id={hintId} className="search-hint sr-only">
         {text.hint}
       </p>
       <input
         id={inputId}
         type="search"
         value={query}
+        ref={inputRef}
         onFocus={loadIndex}
         onChange={(e) => {
           loadIndex();
@@ -125,16 +134,16 @@ export function SchoolSearch({ text }: SchoolSearchProps) {
         autoComplete="off"
         spellCheck={false}
         data-ready={state.status === "ready" ? "true" : "false"}
-        className="w-full rounded-[4px] bg-paper px-4 py-3 text-lg sm:mt-3 sm:py-3.5 text-ink shadow-[inset_0_0_0_2px_var(--ink)] placeholder:text-ink-soft focus-visible:outline-offset-2"
+        className="w-full rounded-[14px] bg-paper px-5 py-3.5 text-lg text-ink shadow-[0_0_0_1px_rgb(18_24_33/0.07),0_2px_6px_-2px_rgb(18_24_33/0.08),0_28px_60px_-26px_rgb(200_33_27/0.55)] transition-shadow duration-200 hover:shadow-[0_0_0_1px_rgb(18_24_33/0.12),0_2px_6px_-2px_rgb(18_24_33/0.08),0_32px_70px_-26px_rgb(200_33_27/0.65)] placeholder:text-ink-soft focus-visible:outline-offset-2 sm:mt-3 sm:py-5 sm:text-[1.3rem]"
       />
       <p className="sr-only" aria-live="polite">
         {message}
       </p>
       {/* On wide screens the answers open over the page like a dropdown, so the headline beside the box never jumps.
           On a phone they push the page down as usual. Empty (nothing typed): no box at all. */}
-      <div className="empty:hidden lg:absolute lg:inset-x-0 lg:top-full lg:z-30 lg:mt-1.5 lg:-mx-2 lg:max-h-[min(36rem,70vh)] lg:overflow-y-auto lg:rounded-2xl lg:bg-background lg:px-2 lg:pb-3 lg:">
+      <div className="empty:hidden lg:absolute lg:inset-x-0 lg:top-full lg:z-30 lg:mt-1.5 lg:-mx-2 lg:max-h-[min(36rem,70vh)] lg:overflow-y-auto text-ink lg:rounded-[14px] lg:bg-paper lg:px-2 lg:pb-3 lg:shadow-[0_18px_40px_-16px_rgb(18_24_33/0.45)]">
         {isLink && (
-          <div className="mt-3 flex flex-col items-start gap-3 rounded-md bg-chalk-deep px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-3 flex flex-col items-start gap-3 rounded-md bg-desk px-5 py-4 sm:flex-row sm:items-center sm:justify-between">
             <p>{text.linkHint}</p>
             <Link
               href={checkHref}
@@ -145,7 +154,7 @@ export function SchoolSearch({ text }: SchoolSearchProps) {
           </div>
         )}
         {!isLink && trimmed && results.length === 0 && (
-          <p className="mt-3 rounded-md bg-chalk-deep px-5 py-4">{message}</p>
+          <p className="mt-3 rounded-md bg-desk px-5 py-4">{message}</p>
         )}
         {!isLink && results.length > 0 && (
           <ul className="mt-3 flex flex-col gap-2" data-testid="search-results">
@@ -153,7 +162,7 @@ export function SchoolSearch({ text }: SchoolSearchProps) {
               <li key={school.cds}>
                 <Link
                   href={href(schoolPath(school.state ?? "CA", school.cds))}
-                  className="block rounded-md bg-paper px-5 py-3 no-underline transition-colors hover:bg-marker-soft focus-visible:bg-marker-soft"
+                  className="block rounded-md bg-paper px-5 py-3 no-underline transition-colors hover:bg-pen-wash focus-visible:bg-pen-wash"
                 >
                   <span className="block font-bold">{school.name}</span>
                   {/* The district first: two schools can share a name (Capri in Campbell and in Encinitas). */}

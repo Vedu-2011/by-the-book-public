@@ -29,14 +29,15 @@ Clear precision is the number of engine `clear` decisions labeled `conflict`, di
 
 ## Published score snapshots
 
-These are the dated files currently present in `public-data/live/bench*.json`, checked Nov 27, 2026. A report date is the date of that snapshot; it can lag answer-key files. Read the date and key list before quoting a score.
+These are the dated score files in `public-data/live/`, checked Dec 23, 2026. A report date is the date of that snapshot; it can lag answer-key files. Read the date and key list before quoting a score.
 
 | Snapshot | Reported result | Context |
 |---|---|---|
-| `bench.json` — 2026-11-27, California recess | Gate marked passed. On the frozen set, the Claude planner key reports 95% clear precision (19/20; 80 decisive labels) and Codex reports 90% (18/20; 75 decisive labels). There are 19 shared hidden `clear` calls where both AI keys decided. Of 41 total person labels, 35 are scored after intentional exclusions (28 decisive, 7 unclear); clear precision is 100% (6/6). | The Claude planner key includes 42 labels marked as relabelled after seeing results, so the pass is not evidence from two fully blind AI keys. The person labels are practice-set labels, not hidden-set results. |
-| `bench-defiance-suspension.json` — 2026-11-26, California willful defiance | Draft card; 120 passages (40 dev / 80 frozen); no keys or scores in this snapshot; gate not passed because zero of two AI keys were recorded. | This snapshot predates the Claude and Codex frozen keys now in `bench/defiance/`. It must be regenerated before reporting a score for those keys. |
+| `bench.json` — 2026-11-28, California recess | Gate marked passed. On the frozen set, the Claude planner key reports 95% clear precision (20/21; 80 decisive labels) and Codex reports 90% (18/20; 75 decisive labels). There are 19 shared hidden `clear` calls where both AI keys decided. Of 41 total person labels, 35 are scored after intentional exclusions (28 decisive, 7 unclear); clear precision is 100% (6/6). | The Claude planner key includes 42 labels marked as relabelled after seeing results, so the pass is not evidence from two fully blind AI keys. The person labels are practice-set labels, not hidden-set results. |
+| `bench-defiance-suspension.json` — 2026-11-30, California willful defiance | Gate not passed. Clear precision is 100% on both AI keys (Claude 8/8, 94 decisive labels; Codex 8/8, 96 decisive labels), but 8 clear calls is below the minimum of 10. | Too few clear calls to rely on. Treat this law with more care. |
+| `states/il/bench.json` — 2026-11-28, Illinois recess | Gate marked passed. Clear precision is 100% on the Claude key (22/22; 75 decisive labels) and 95% on Codex (21/22; 76 decisive labels). There are 21 shared `clear` calls where both AI keys decided. | 120 passages. Both keys are AI, made without seeing the engine's answers. No person labels. |
 
-As of Nov 27, 2026, there are no corresponding published score files for Illinois recess, pupil fees, SSN collection, or immigration questions. Their key files are not evidence of an engine score by themselves.
+There are no published score files for California pupil fees, SSN collection, or immigration questions, or for Minnesota and Oklahoma recess. Their key files are not evidence of an engine score by themselves.
 
 ## Source text and reuse
 

@@ -1,0 +1,5450 @@
+[
+  {
+    "docId": "1435c18b9b2cb33b",
+    "state": "CA",
+    "stratum": "known",
+    "title": "26/27 VV Parent student handbook",
+    "url": "https://docs.google.com/document/d/19NndgQMiI3xgaw6KW4OhjTXzasYOQ_YDRIKC4JT2lCo/edit",
+    "keyA": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school."
+      },
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "other",
+        "quote": "The purpose of recess is to provide students with an opportunity to eat a healthy snack, get drinks, and use the restrooms."
+      },
+      {
+        "page": 27,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Teachers may choose to use recess time to celebrate students’ birthdays."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school."
+      },
+      {
+        "page": 27,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Teachers may choose to use recess time to celebrate students’ birthdays."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school.",
+        "page": 18,
+        "status": "conflict"
+      },
+      {
+        "quote": "The purpose of recess is to provide students with an opportunity to eat a healthy snack, get drinks, and use the restrooms.",
+        "page": 19,
+        "status": "unsure"
+      },
+      {
+        "quote": "Teachers may choose to use recess time to celebrate students’ birthdays.",
+        "page": 27,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 18,
+        "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school.",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 18,
+        "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school.",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 18,
+        "quote": "Interventions include: peer mediations, counseling and meetings, on site detentions, loss of recess privileges, stay away orders, behavior contracts, suspension from school and ultimately expulsion from school.",
+        "call": "right"
+      },
+      {
+        "page": 19,
+        "quote": "The purpose of recess is to provide students with an opportunity to eat a healthy snack, get drinks, and use the restrooms.",
+        "call": "unsure"
+      },
+      {
+        "page": 27,
+        "quote": "Teachers may choose to use recess time to celebrate students’ birthdays.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "01ec9b716f4b2ff1",
+    "state": "CA",
+    "stratum": "known",
+    "title": "SmileyParentStudentHandbook2024-2025_v3updatedJanuary2025.pdf",
+    "url": "https://resources.finalsite.net/images/v1737503993/redlandsusdnet/rs4p5hochewi6fgiuahw/SmileyParentStudentHandbook2024-2025_v3updatedJanuary2025.pdf",
+    "keyA": [
+      {
+        "page": 14,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "1. Verbal Warning/Counseling by the teacher Reflection Time – within the classroom Loss of recess by the teacher"
+      },
+      {
+        "page": 18,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Generally, recesses and outdoor activities are reduced."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 14,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "1. Verbal Warning/Counseling by the teacher Reflection Time – within the classroom Loss of recess by the teacher"
+      },
+      {
+        "page": 14,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Loss of Privileges – Scholars are prohibited from attending or participating in student activities for a period of time"
+      },
+      {
+        "page": 18,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Generally, recesses and outdoor activities are reduced."
+      },
+      {
+        "page": 18,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Standard inclement weather schedule/routine in place, unless site administrator/designee decides otherwise."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "1. Verbal Warning/Counseling by the teacher Reflection Time – within the classroom Loss of recess by the teacher",
+        "page": 14,
+        "status": "conflict"
+      },
+      {
+        "quote": "Generally, recesses and outdoor activities are reduced.",
+        "page": 18,
+        "status": "unsure"
+      },
+      {
+        "quote": "Loss of Privileges – Scholars are prohibited from attending or participating in student activities for a period of time",
+        "page": 14,
+        "status": "unsure"
+      },
+      {
+        "quote": "Standard inclement weather schedule/routine in place, unless site administrator/designee decides otherwise.",
+        "page": 18,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 14,
+        "quote": "Loss of recess by the teacher",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 14,
+        "quote": "Loss of recess by the teacher",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 14,
+        "quote": "1. Verbal Warning/Counseling by the teacher Reflection Time – within the classroom Loss of recess by the teacher",
+        "call": "right"
+      },
+      {
+        "page": 18,
+        "quote": "Generally, recesses and outdoor activities are reduced.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "ab1e2b5d5fd7df53",
+    "state": "CA",
+    "stratum": "known",
+    "title": "Revised 26-27 NUSD Site Handbook-Revised",
+    "url": "https://resources.finalsite.net/images/v1785537670/natomasunifiedorg/tq2mpqsyy7keqdnjhria/26-27NUSDSiteHandbook_1.pdf",
+    "keyA": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess"
+      },
+      {
+        "page": 18,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "In class self-reflection, cool off area/time-out, visit buddy class, support check-in, Check-in-Check out, behavior referral submitted, parent contacted, Mentor assigned , SST set up, Parent teacher meeting, loss of play time in athletics, community service, restorative meeting."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess",
+        "page": 18,
+        "status": "conflict"
+      },
+      {
+        "quote": "In class self-reflection, cool off area/time-out, visit buddy class, support check-in, Check-in-Check out, behavior referral submitted, parent contacted, Mentor assigned , SST set up, Parent teacher meeting, loss of play time in athletics, community service, restorative meeting.",
+        "page": 18,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 18,
+        "quote": "Tier 1 Procedure and Related Consequences ● Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 18,
+        "quote": "Tier 1 Procedure and Related Consequences ● Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 18,
+        "quote": "Give Warning, problem solve with student, reteach expectations, student reflection, remind student of consequences, parent is contacted, student check in, loss of recess",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "4904efe73245132a",
+    "state": "CA",
+    "stratum": "known",
+    "title": "SOS Parent Handbook 2026-2027 - Google Docs",
+    "url": "https://sos.fuesd.org/wp-content/uploads/2026/08/SOS-Parent-Handbook-26-27.pdf",
+    "keyA": [
+      {
+        "page": 16,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess"
+      },
+      {
+        "page": 16,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "2nd offense: Loss of recess; parent/student/administrator conference"
+      },
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who do not follow this rule may be asked to help clean up the campus during lunch and/or recess."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 16,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess"
+      },
+      {
+        "page": 16,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "2nd offense: Loss of recess; parent/student/administrator conference"
+      },
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who do not follow this rule may be asked to help clean up the campus during lunch and/or recess."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess",
+        "page": 16,
+        "status": "unsure"
+      },
+      {
+        "quote": "2nd offense: Loss of recess; parent/student/administrator conference",
+        "page": 16,
+        "status": "unsure"
+      },
+      {
+        "quote": "Students who do not follow this rule may be asked to help clean up the campus during lunch and/or recess.",
+        "page": 18,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 16,
+        "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess ● 2nd offense: Loss of recess; parent/student/administrator conference",
+        "call": "unsure"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 16,
+        "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess ● 2nd offense: Loss of recess; parent/student/administrator conference",
+        "call": "unsure"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 16,
+        "quote": "1st offense: Parent must pick up the phone in the office and student receives loss of recess",
+        "call": "unsure"
+      },
+      {
+        "page": 16,
+        "quote": "2nd offense: Loss of recess; parent/student/administrator conference",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "9ad1a0412c02b9ce",
+    "state": "CA",
+    "stratum": "known",
+    "title": "Hazel Strauch Elementary - Student and Family Handbook",
+    "url": "https://strauch.trusd.net/Families/Student-and-Family-Handbook/",
+    "keyA": [
+      {
+        "page": 13,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges."
+      },
+      {
+        "page": 14,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension"
+      },
+      {
+        "page": 31,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges."
+      },
+      {
+        "page": 32,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 13,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges."
+      },
+      {
+        "page": 14,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension"
+      },
+      {
+        "page": 31,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges."
+      },
+      {
+        "page": 32,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+        "page": 13,
+        "status": "conflict"
+      },
+      {
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension",
+        "page": 14,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 13,
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+        "call": "right"
+      },
+      {
+        "page": 14,
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension",
+        "call": "right"
+      },
+      {
+        "page": 31,
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+        "call": "right"
+      },
+      {
+        "page": 32,
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 13,
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+        "call": "right"
+      },
+      {
+        "page": 14,
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension",
+        "call": "right"
+      },
+      {
+        "page": 31,
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+        "call": "right"
+      },
+      {
+        "page": 32,
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 13,
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+        "call": "right"
+      },
+      {
+        "page": 14,
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension",
+        "call": "right"
+      },
+      {
+        "page": 31,
+        "quote": "Students receiving office referrals may be excluded from participating in activities/assemblies and may lose recess and other privileges.",
+        "call": "right"
+      },
+      {
+        "page": 32,
+        "quote": "Disciplinary action from staff or administrator, including loss of privileges, loss of recess time or suspension",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "18edcd2d44b75e40",
+    "state": "CA",
+    "stratum": "known",
+    "title": "12.B - Handbooks.pdf",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/646570e3-abf6-4996-a4ac-8b8200e9962b/McKinley%20Parent%20Handbook%202026-2027.pdf",
+    "keyA": [
+      {
+        "page": 16,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "a) Loss of recess/walking recess"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 16,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "a) Loss of recess/walking recess"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "a) Loss of recess/walking recess",
+        "page": 16,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 16,
+        "quote": "2. Major Offenses: Examples include: Physical abuse, Language abuse, Potentially harmful behavior, Defiance of authority. a) Loss of recess/walking recess b) Discuss behavior with Principal/Counselor c) Phone call/note home",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 16,
+        "quote": "2. Major Offenses: Examples include: Physical abuse, Language abuse, Potentially harmful behavior, Defiance of authority. a) Loss of recess/walking recess b) Discuss behavior with Principal/Counselor c) Phone call/note home",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 16,
+        "quote": "a) Loss of recess/walking recess",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "690e7c311351d9d4",
+    "state": "CA",
+    "stratum": "known",
+    "title": "HES Parent/Student Handbook 2026-27 English",
+    "url": "https://docs.google.com/document/d/1rGjRN8XesJfGPcteEJwcJEKslk6V2yWcO25ktgRyu0k/edit",
+    "keyA": [
+      {
+        "page": 6,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who do not participate in PE due to a physical illness or injury should not participate in recess activities."
+      },
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school."
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "other",
+        "quote": "School lunch periods are 40 minutes (30 on shortened days), and if needed, students are permitted to eat for that duration and may waive their recess/playtime."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 6,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who do not participate in PE due to a physical illness or injury should not participate in recess activities."
+      },
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school."
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "other",
+        "quote": "School lunch periods are 40 minutes (30 on shortened days), and if needed, students are permitted to eat for that duration and may waive their recess/playtime."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students who do not participate in PE due to a physical illness or injury should not participate in recess activities.",
+        "page": 6,
+        "status": "unsure"
+      },
+      {
+        "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school.",
+        "page": 11,
+        "status": "conflict"
+      },
+      {
+        "quote": "School lunch periods are 40 minutes (30 on shortened days), and if needed, students are permitted to eat for that duration and may waive their recess/playtime.",
+        "page": 15,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 11,
+        "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school.",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 11,
+        "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school.",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 6,
+        "quote": "Students who do not participate in PE due to a physical illness or injury should not participate in recess activities.",
+        "call": "unsure"
+      },
+      {
+        "page": 11,
+        "quote": "Interventions include Alternative to Suspension (ATS), peer mediation, counseling, and meetings, on-site detentions, loss of recess privileges, stay-away orders, behavior contracts, suspension from school, and ultimately expulsion from school.",
+        "call": "right"
+      },
+      {
+        "page": 15,
+        "quote": "School lunch periods are 40 minutes (30 on shortened days), and if needed, students are permitted to eat for that duration and may waive their recess/playtime.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "70ad00c4c37bd9ea",
+    "state": "CA",
+    "stratum": "known",
+    "title": "TMESStudentParentHandbook2026-20271.pdf",
+    "url": "https://resources.finalsite.net/images/v1784133819/cvesdorg/nunjpzujucmoe1qgclvj/TMESStudentParentHandbook2026-20271.pdf",
+    "keyA": [
+      {
+        "page": 4,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Upper – Grades 4-6 10:30 a.m. – 10:45 a.m."
+      },
+      {
+        "page": 27,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Break from recess and lunch recess"
+      },
+      {
+        "page": 27,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Upper – Grades 4-6 10:30 a.m. – 10:45 a.m."
+      },
+      {
+        "page": 16,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Lunch tables are reserved for students to work on missing/incomplete homework or other assignments instructed by the teacher."
+      },
+      {
+        "page": 27,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Break from recess and lunch recess"
+      },
+      {
+        "page": 27,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Upper – Grades 4-6 10:30 a.m. – 10:45 a.m.",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "Break from recess and lunch recess",
+        "page": 27,
+        "status": "conflict"
+      },
+      {
+        "quote": "Volunteer in TK and Kinder during recess and lunch recess to model/support positive behavior",
+        "page": 27,
+        "status": "conflict"
+      },
+      {
+        "quote": "Lunch tables are reserved for students to work on missing/incomplete homework or other assignments instructed by the teacher.",
+        "page": 16,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 27,
+        "quote": "Behavior Reflection Sheets • Break from recess and lunch recess • Community service at the school site or off school site",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 27,
+        "quote": "Behavior Reflection Sheets • Break from recess and lunch recess • Community service at the school site or off school site",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 27,
+        "quote": "Break from recess and lunch recess",
+        "call": "right"
+      },
+      {
+        "page": 4,
+        "quote": "Upper – Grades 4-6 10:30 a.m. – 10:45 a.m.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "144fcfafb61b349d",
+    "state": "CA",
+    "stratum": "known",
+    "title": "26-27LibertyStudent-ParentHandbook.pdf",
+    "url": "https://resources.finalsite.net/images/v1784152168/cvesdorg/gson9whqzlcctt53di9z/26-27LibertyStudent-ParentHandbook.pdf",
+    "keyA": [
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "● Loss of recess"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess"
+      },
+      {
+        "page": 9,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "The top of your lunch table and floor under table must be cleaned of trash before your table is excused."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "● Loss of recess",
+        "page": 11,
+        "status": "conflict"
+      },
+      {
+        "quote": "The top of your lunch table and floor under table must be cleaned of trash before your table is excused.",
+        "page": 9,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 11,
+        "quote": "Consequences may include but are not limited to: ● Loss of recess ● Loss of privilege ● Apology note written",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 11,
+        "quote": "Consequences may include but are not limited to: ● Loss of recess ● Loss of privilege ● Apology note written",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 11,
+        "quote": "Loss of recess",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "743d50d517a42b8a",
+    "state": "CA",
+    "stratum": "known",
+    "title": "2023.24 parent handbook .docx",
+    "url": "https://resources.finalsite.net/images/v1753719914/hlpschoolsorg/ho29wjfu8ptszaugzdyb/2025-2026ParentHandbook.pdf",
+    "keyA": [
+      {
+        "page": 13,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students breaking the above rules will be subject to the following actions by the teacher in charge; recess detention or parent teacher conference by phone or in person."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 13,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students breaking the above rules will be subject to the following actions by the teacher in charge; recess detention or parent teacher conference by phone or in person."
+      },
+      {
+        "page": 16,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Contractually we are unable to fulfill this request, therefore, we would encourage you to instruct your child as to what he/she should or should not do during a recess activity."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students breaking the above rules will be subject to the following actions by the teacher in charge; recess detention or parent teacher conference by phone or in person.",
+        "page": 13,
+        "status": "conflict"
+      },
+      {
+        "quote": "Contractually we are unable to fulfill this request, therefore, we would encourage you to instruct your child as to what he/she should or should not do during a recess activity.",
+        "page": 16,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 13,
+        "quote": "Students breaking the above rules will be subject to the following actions by the teacher in charge; recess detention or parent teacher conference by phone or in person.",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 13,
+        "quote": "Students breaking the above rules will be subject to the following actions by the teacher in charge; recess detention or parent teacher conference by phone or in person.",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 13,
+        "quote": "recess detention or parent teacher conference by phone or in person.",
+        "call": "right"
+      },
+      {
+        "page": 16,
+        "quote": "Contractually we are unable to fulfill this request, therefore, we would encourage you to instruct your child as to what he/she should or should not do during a recess activity.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "bb9d63128afb4822",
+    "state": "CA",
+    "stratum": "known",
+    "title": "2026-2027 Charleston Elementary Handbook.doc",
+    "url": "https://docs.google.com/document/d/1wP3ps5pjZWMKSHtrWZuBTl7mn2S9dImV/edit",
+    "keyA": [
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students marked tardy will sit on the bench for a portion of their morning recess."
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of morning recess/detention, lunch recess and campus beautification for 1 day"
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of morning recess/detention, lunch recess and campus beautification for 1 week"
+      },
+      {
+        "page": 26,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 7,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:00 – 10:20 4th – 6th grade recess"
+      },
+      {
+        "page": 7,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:35– 9:55 Kindergarten snack / recess"
+      },
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students marked tardy will sit on the bench for a portion of their morning recess."
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of morning recess/detention, lunch recess and campus beautification for 1 day"
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of morning recess/detention, lunch recess and campus beautification for 1 week"
+      },
+      {
+        "page": 26,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+        "page": 8,
+        "status": "conflict"
+      },
+      {
+        "quote": "Loss of morning recess/detention, lunch recess and campus beautification for 1 day",
+        "page": 21,
+        "status": "conflict"
+      },
+      {
+        "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification.",
+        "page": 26,
+        "status": "conflict"
+      },
+      {
+        "quote": "10:00 – 10:20 4th – 6th grade recess",
+        "page": 7,
+        "status": "unsure"
+      },
+      {
+        "quote": "9:35– 9:55 Kindergarten snack / recess",
+        "page": 7,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 8,
+        "quote": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+        "call": "right"
+      },
+      {
+        "page": 21,
+        "quote": "The following consequences will be enforced for students who choose not to follow classroom or playground rules: Counseling services provided by school counselor Loss of morning recess/detention, lunch recess and campus beautification for 1 day",
+        "call": "right"
+      },
+      {
+        "page": 26,
+        "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification.",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 8,
+        "quote": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+        "call": "right"
+      },
+      {
+        "page": 21,
+        "quote": "The following consequences will be enforced for students who choose not to follow classroom or playground rules: Counseling services provided by school counselor Loss of morning recess/detention, lunch recess and campus beautification for 1 day",
+        "call": "right"
+      },
+      {
+        "page": 26,
+        "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification.",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 7,
+        "quote": "10:00 – 10:20 4th – 6th grade recess",
+        "call": "unsure"
+      },
+      {
+        "page": 7,
+        "quote": "9:35– 9:55 Kindergarten snack / recess",
+        "call": "unsure"
+      },
+      {
+        "page": 8,
+        "quote": "Students marked tardy will sit on the bench for a portion of their morning recess.",
+        "call": "right"
+      },
+      {
+        "page": 21,
+        "quote": "Loss of morning recess/detention, lunch recess and campus beautification for 1 day",
+        "call": "right"
+      },
+      {
+        "page": 21,
+        "quote": "Loss of morning recess/detention, lunch recess and campus beautification for 1 week",
+        "call": "right"
+      },
+      {
+        "page": 26,
+        "quote": "Your child is responsible for fulfilling all consequences such as loss of morning and lunch recess and campus beautification.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "e26e1909cc121862",
+    "state": "CA",
+    "stratum": "known",
+    "title": "Parent  Student Handbook 2026-27",
+    "url": "https://resources.finalsite.net/images/v1781284940/mcsdk12caus/h7fpseojuwc4jkayrnlu/ParentStudentHandbook2026-27.pdf",
+    "keyA": [
+      {
+        "page": 2,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess"
+      },
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "other",
+        "quote": "They will be responsible for monitoring the cafeteria, halls, and playgrounds either before school or during their recess and lunch times."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 2,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess"
+      },
+      {
+        "page": 2,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "2nd Offense: Parent is contacted by student and/or administrator, possible loss of time out and/or loss of privileges"
+      },
+      {
+        "page": 5,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Depending on the nature and use of a toy weapon - detention, loss of privileges, and possible suspension may occur."
+      },
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "other",
+        "quote": "They will be responsible for monitoring the cafeteria, halls, and playgrounds either before school or during their recess and lunch times."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess",
+        "page": 2,
+        "status": "conflict"
+      },
+      {
+        "quote": "They will be responsible for monitoring the cafeteria, halls, and playgrounds either before school or during their recess and lunch times.",
+        "page": 11,
+        "status": "unsure"
+      },
+      {
+        "quote": "2nd Offense: Parent is contacted by student and/or administrator, possible loss of time out and/or loss of privileges",
+        "page": 2,
+        "status": "unsure"
+      },
+      {
+        "quote": "Depending on the nature and use of a toy weapon - detention, loss of privileges, and possible suspension may occur.",
+        "page": 5,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 2,
+        "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 2,
+        "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 2,
+        "quote": "1st Offense: Reteach Rule, Warning given (name logged into computer), possible time out/lost recess",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "946009b738881f46",
+    "state": "CA",
+    "stratum": "known",
+    "title": "Burbank Handbook 26-27",
+    "url": "https://docs.google.com/document/d/11QPYf6rQYXltsFDJY3HbuIfSkdoaLggK7Ua_XNnJXYQ/edit",
+    "keyA": [
+      {
+        "page": 27,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Limited/Modified Recess"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 27,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Limited/Modified Recess"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Limited/Modified Recess",
+        "page": 27,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 27,
+        "quote": "consequences may occur: ● Parent Contact ● Time-Out ● Limited/Modified Recess ● After-School Detention/Campus Clean-Up ● On-campus Suspension ● Loss of Activity/Privilege",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 27,
+        "quote": "consequences may occur: ● Parent Contact ● Time-Out ● Limited/Modified Recess ● After-School Detention/Campus Clean-Up ● On-campus Suspension ● Loss of Activity/Privilege",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 27,
+        "quote": "Limited/Modified Recess",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "809d3f37f9cd9d41",
+    "state": "CA",
+    "stratum": "known",
+    "title": "2026 - 2027 Student Handbook",
+    "url": "https://blochmanusd.org/wp-content/uploads/Enrollment/Handbook%2026-27%20and%20Cover.pdf",
+    "keyA": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "2nd infraction = reflection walking"
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Reflection Walking – students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Detentions may be assigned at recess, during lunch, or after school."
+      },
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "2nd Referral – school detention, loss of privileges"
+      },
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are serving an in school suspension lose all privileges from the time of the suspension and are isolated from the rest of the student body."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "2nd infraction = reflection walking"
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Reflection Walking – students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Detentions may be assigned at recess, during lunch, or after school."
+      },
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "2nd Referral – school detention, loss of privileges"
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who are serving an in school suspension lose all privileges from the time of the suspension and are isolated from the rest of the student body."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "2nd infraction = reflection walking",
+        "page": 18,
+        "status": "conflict"
+      },
+      {
+        "quote": "Reflection Walking – students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”.",
+        "page": 19,
+        "status": "conflict"
+      },
+      {
+        "quote": "Detentions may be assigned at recess, during lunch, or after school.",
+        "page": 19,
+        "status": "conflict"
+      },
+      {
+        "quote": "2nd Referral – school detention, loss of privileges",
+        "page": 19,
+        "status": "unsure"
+      },
+      {
+        "quote": "Students who are serving an in school suspension lose all privileges from the time of the suspension and are isolated from the rest of the student body.",
+        "page": 19,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 19,
+        "quote": "students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”. 2. Classroom Detention – assigned as part of a classroom teacher’s discipline plan. Detentions may be assigned at recess, during lunch, or after school.",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 19,
+        "quote": "students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”. 2. Classroom Detention – assigned as part of a classroom teacher’s discipline plan. Detentions may be assigned at recess, during lunch, or after school.",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 19,
+        "quote": "Reflection Walking – students who violate any playground rule will temporarily lose playground privileges and be required to “Reflection Walk”.",
+        "call": "right"
+      },
+      {
+        "page": 19,
+        "quote": "Detentions may be assigned at recess, during lunch, or after school.",
+        "call": "right"
+      },
+      {
+        "page": 19,
+        "quote": "Students who are serving an in school suspension lose all privileges from the time of the suspension and are isolated from the rest of the student body.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "1fb11af2a15870cf",
+    "state": "CA",
+    "stratum": "known",
+    "title": "PVS 26-27 NUSD Site Handbook",
+    "url": "https://resources.finalsite.net/images/v1784660162/natomasunifiedorg/g8jwshdpljgnzpetpjuj/PVS26-27NUSDSiteHandbook.pdf",
+    "keyA": [
+      {
+        "page": 9,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students may be assigned detention, loss of recess, or other consequences after three unexcused absences."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 9,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students may be assigned detention, loss of recess, or other consequences after three unexcused absences."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students may be assigned detention, loss of recess, or other consequences after three unexcused absences.",
+        "page": 9,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 9,
+        "quote": "Students may be assigned detention, loss of recess, or other consequences after three",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 9,
+        "quote": "Students may be assigned detention, loss of recess, or other consequences after three",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 9,
+        "quote": "Students may be assigned detention, loss of recess, or other consequences after three unexcused absences.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "dcd51636b8710727",
+    "state": "CA",
+    "stratum": "known",
+    "title": "26-27 Arroyo Verde Parent/Student Handbook",
+    "url": "https://resources.finalsite.net/images/v1785797235/redlandsusdnet/qmkkocg9fptth3dymm6h/26-27ArroyoVerdeParent_StudentHandbook.pdf",
+    "keyA": [
+      {
+        "page": 33,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess by the teacher"
+      },
+      {
+        "page": 34,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students have 20 minutes to eat lunch and 20 minutes of recess."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 33,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess by the teacher"
+      },
+      {
+        "page": 34,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students have 20 minutes to eat lunch and 20 minutes of recess."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Loss of recess by the teacher",
+        "page": 33,
+        "status": "conflict"
+      },
+      {
+        "quote": "Students have 20 minutes to eat lunch and 20 minutes of recess.",
+        "page": 34,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 33,
+        "quote": "examples of potential consequences: ● Verbal Warning/Counseling by the teacher ● Reflection Time – within the classroom ● Loss of recess by the teacher ● Parent Contact",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 33,
+        "quote": "examples of potential consequences: ● Verbal Warning/Counseling by the teacher ● Reflection Time – within the classroom ● Loss of recess by the teacher ● Parent Contact",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 14,
+        "quote": "Generally, recesses and outdoor activities are reduced.",
+        "call": "wrong"
+      },
+      {
+        "page": 33,
+        "quote": "Loss of recess by the teacher",
+        "call": "right"
+      },
+      {
+        "page": 34,
+        "quote": "Students have 20 minutes to eat lunch and 20 minutes of recess.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "ed31fdc38f8a01f3",
+    "state": "CA",
+    "stratum": "known",
+    "title": "Parent Student Handbook",
+    "url": "https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2737/cbala/3305509/Charles_Brown_Handbook_25-26.pdf",
+    "keyA": [
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess may be issued by any staff member."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who do not attend detention for the assigned recess will receive an additional detention."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "When a student makes a personal choice to disobey an established rule, some or all of the following interventions may be used at the teacher’s discretion:"
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess may be issued by any staff member."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules."
+      },
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who do not attend detention for the assigned recess will receive an additional detention."
+      },
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "A student may be excluded from participation in regular school activities but remain in the school environment and receive continuous educational information, supervision, and discipline."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Loss of recess may be issued by any staff member.",
+        "page": 19,
+        "status": "conflict"
+      },
+      {
+        "quote": "Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.",
+        "page": 19,
+        "status": "conflict"
+      },
+      {
+        "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules.",
+        "page": 19,
+        "status": "conflict"
+      },
+      {
+        "quote": "Students who do not attend detention for the assigned recess will receive an additional detention.",
+        "page": 19,
+        "status": "conflict"
+      },
+      {
+        "quote": "When a student makes a personal choice to disobey an established rule, some or all of the following interventions may be used at the teacher’s discretion:",
+        "page": 18,
+        "status": "unsure"
+      },
+      {
+        "quote": "A student may be excluded from participation in regular school activities but remain in the school environment and receive continuous educational information, supervision, and discipline.",
+        "page": 19,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 19,
+        "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 19,
+        "quote": "Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 19,
+        "quote": "Loss of recess may be issued by any staff member.",
+        "call": "right"
+      },
+      {
+        "page": 19,
+        "quote": "Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.",
+        "call": "right"
+      },
+      {
+        "page": 19,
+        "quote": "When a recess detention is issued, students are expected to arrive on time and follow all of the detention rules.",
+        "call": "right"
+      },
+      {
+        "page": 19,
+        "quote": "Students who do not attend detention for the assigned recess will receive an additional detention.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "2ebe09076e8f19c2",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "25/26 HLES Student and Family Handbook",
+    "url": "https://docs.google.com/document/d/1ve4MtkqyUHpIF3IPyhQWSfMximp80F8YzNEiNccAFWI/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "f9bd82288330152a",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2026-2027 Brywood Parent-Student Handbook.docx",
+    "url": "https://brywood.iusd.org/sites/brywood/files/documents/2026-2027-Brywood-Parent-Student-Handbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "fa09babddb2ed48a",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2026-27FamilyHandbookVessels.pdf",
+    "url": "https://resources.finalsite.net/images/v1784063826/cypsdk12caus/arczxaey31ohwcyvhsgw/2026-27FamilyHandbookVessels.pdf",
+    "keyA": [
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "4 M,T,W,F 7:45-8:15 8:20 10:25-10:40 11:55-12:40 2:55"
+      },
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "5, 6 M,T,W,F 7:45-8:15 8:20 10:25-10:40 12:20-1:05 2:55"
+      },
+      {
+        "page": 9,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students exhibiting inappropriate behaviors will receive consequences, such as a verbal or written warning, loss of free time, etc."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "4 M,T,W,F 7:45-8:15 8:20 10:25-10:40 11:55-12:40 2:55"
+      },
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "5, 6 M,T,W,F 7:45-8:15 8:20 10:25-10:40 12:20-1:05 2:55"
+      },
+      {
+        "page": 3,
+        "status": "unsure",
+        "part": "other",
+        "quote": "TK, K 7:45-8:15 8:20 10:45-11:15 12:50"
+      },
+      {
+        "page": 3,
+        "status": "unsure",
+        "part": "other",
+        "quote": "1, 2, 3 7:45-8:15 8:20 11:20-11:50 12:50"
+      },
+      {
+        "page": 3,
+        "status": "unsure",
+        "part": "other",
+        "quote": "4, 5, 6 7:45-8:15 8:20 12:00-12:30 12:50"
+      },
+      {
+        "page": 9,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students exhibiting inappropriate behaviors will receive consequences, such as a verbal or written warning, loss of free time, etc."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "4 M,T,W,F 7:45-8:15 8:20 10:25-10:40 11:55-12:40 2:55",
+        "page": 3,
+        "status": "unsure"
+      },
+      {
+        "quote": "Students exhibiting inappropriate behaviors will receive consequences, such as a verbal or written warning, loss of free time, etc.",
+        "page": 9,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 3,
+        "quote": "4 M,T,W,F 7:45-8:15 8:20 10:25-10:40 11:55-12:40 2:55",
+        "call": "unsure"
+      },
+      {
+        "page": 3,
+        "quote": "5, 6 M,T,W,F 7:45-8:15 8:20 10:25-10:40 12:20-1:05 2:55",
+        "call": "unsure"
+      },
+      {
+        "page": 9,
+        "quote": "Students exhibiting inappropriate behaviors will receive consequences, such as a verbal or written warning, loss of free time, etc.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "a03de629554acacb",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Family Handbook.docx",
+    "url": "https://docs.google.com/document/d/1dJ12nC6yGw2SXAqN1mQ1ytWbX8nFjhxw/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 7,
+        "quote": "K - 3rd and Mid SDC 9:30 - 9:50 AM",
+        "call": "wrong"
+      },
+      {
+        "page": 7,
+        "quote": "4th - 6th and Upper SDC 9:55 - 10:15 AM",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "e8af98ba992eec23",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27 Canyon Rim Parent Student Handbook",
+    "url": "https://resources.finalsite.net/images/v1785817553/orangeusdorg/zheb49geuzqekwga18m4/26-27CanyonRimParentStudentHandbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "b521b23a29900098",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Vista Academy VUSD-School Handbook    Eng and Span",
+    "url": "https://docs.google.com/document/d/10PjQYdfJ18MrS6nG-69cqN89SVH3offu7_geZw0FOOI/edit",
+    "keyA": [
+      {
+        "page": 44,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students in ISS will not be released to interact with other students during regularly scheduled breaks or lunch periods."
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Sometimes, even with a note, students with hard casts, crutches, knee scooters, or similar devices may need to be excluded from participating in certain playground/PE activities if the device poses a potential danger to other students."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Orthopedic Injuries and Protocols - In order to actively participate in playground/PE activities, all ace wraps, joint braces, splints, casts, knee scooters, crutches, or similar devices must have a note from the treating medical provider* outlining activity restrictions."
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Sometimes, even with a note, students with hard casts, crutches, knee scooters, or similar devices may need to be excluded from participating in certain playground/PE activities if the device poses a potential danger to other students."
+      },
+      {
+        "page": 43,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Removal of privileges or participation in activities"
+      },
+      {
+        "page": 44,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students in ISS will not be released to interact with other students during regularly scheduled breaks or lunch periods."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students in ISS will not be released to interact with other students during regularly scheduled breaks or lunch periods.",
+        "page": 44,
+        "status": "unsure"
+      },
+      {
+        "quote": "Sometimes, even with a note, students with hard casts, crutches, knee scooters, or similar devices may need to be excluded from participating in certain playground/PE activities if the device poses a potential danger to other students.",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "Orthopedic Injuries and Protocols - In order to actively participate in playground/PE activities, all ace wraps, joint braces, splints, casts, knee scooters, crutches, or similar devices must have a note from the treating medical provider* outlining activity restrictions.",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "Removal of privileges or participation in activities",
+        "page": 43,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 31,
+        "quote": "Sometimes, even with a note, students with hard casts, crutches, knee scooters, or similar devices may need to be excluded from participating in certain playground/PE activities if the device poses a potential danger to other students.",
+        "call": "unsure"
+      },
+      {
+        "page": 44,
+        "quote": "Students in ISS will not be released to interact with other students during regularly scheduled breaks or lunch periods.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "13733465a8b8d227",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Proc.Hand_parent.updated.1.3.20",
+    "url": "https://docs.google.com/document/d/1P8Cw5RBfzUNEHcMybIi76X0SbJeS0_I-s3nChKC_Ajk/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "5cfcc1cec297b9f9",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Wilson Elementary Parent & Student Handbook [Aug 2026] (1).pdf",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/5ec229b1-46cf-483a-b224-cff2786583c6/Wilson%20Elementary%20Parent%20-%20Student%20Handbook%20-Aug%202026-%20-1-.pdf%20-1.pdf",
+    "keyA": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who have not completed assigned work may be required to attend recess and/or lunchtime detention to complete unfinished assignments."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who have not completed assigned work may be required to attend recess and/or lunchtime detention to complete unfinished assignments."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students who have not completed assigned work may be required to attend recess and/or lunchtime detention to complete unfinished assignments.",
+        "page": 18,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 18,
+        "quote": "Students who have not completed assigned work may be required to attend recess and/or lunchtime detention to complete unfinished assignments.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "1ad1623bfa26949f",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2026-2027 Student/Parent Handbook FINAL",
+    "url": "https://docs.google.com/document/d/1Nro_fuvmNzQsO6D00r2pk79_RkB1E9XzSu0g7LU_clU/edit",
+    "keyA": [
+      {
+        "page": 2,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:00-10:25 Recess"
+      },
+      {
+        "page": 2,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:50-10:15 Recess"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 2,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:00-10:25 Recess"
+      },
+      {
+        "page": 2,
+        "status": "unsure",
+        "part": "other",
+        "quote": "9:50-10:15 Recess"
+      },
+      {
+        "page": 13,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Inappropriate or unsafe play will result in a loss of the game."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "10:00-10:25 Recess",
+        "page": 2,
+        "status": "unsure"
+      },
+      {
+        "quote": "9:50-10:15 Recess",
+        "page": 2,
+        "status": "unsure"
+      },
+      {
+        "quote": "Inappropriate or unsafe play will result in a loss of the game.",
+        "page": 13,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 2,
+        "quote": "10:00-10:25 Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 2,
+        "quote": "9:50-10:15 Recess",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "0b170c4fbe1c2a5c",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "HER 26-27 NUSD Site Handbook",
+    "url": "https://resources.finalsite.net/images/v1784657993/natomasunifiedorg/xum2ngwcgq0soet5k5lh/HER26-27NUSDSiteHandbook.pdf",
+    "keyA": [
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:15am-10:30am Recess – Grades 5 & 6"
+      },
+      {
+        "page": 3,
+        "status": "unsure",
+        "part": "other",
+        "quote": "9:55am-10:10am Recess – Grades 3 & 4"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:55am-10:10am Recess – Grades 3 & 4"
+      },
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:15am-10:30am Recess – Grades 5 & 6"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "10:15am-10:30am Recess – Grades 5 & 6",
+        "page": 3,
+        "status": "other"
+      },
+      {
+        "quote": "9:55am-10:10am Recess – Grades 3 & 4",
+        "page": 3,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 3,
+        "quote": "10:15am-10:30am Recess – Grades 5 & 6",
+        "call": "other"
+      }
+    ]
+  },
+  {
+    "docId": "5e1bd37d7f2f648d",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2025 - 2026 GNTA Student Handbook.pdf",
+    "url": "https://gusd.com/PDFs/2025%20-%202026%20GNTA%20Student%20Handbook.pdf",
+    "keyA": [
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Your teacher may detain you in the classroom at break or lunch for incomplete work, homework, or inappropriate behavior."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 9,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Break 9:50 - 10:02 am 12 minutes (3 min passing)"
+      },
+      {
+        "page": 9,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Break 9:47 - 10:01 am 14 minutes (3 min passing)"
+      },
+      {
+        "page": 10,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Break 9:50 - 10:02 am 12 minutes (3 min passing)"
+      },
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Your teacher may detain you in the classroom at break or lunch for incomplete work, homework, or inappropriate behavior."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Your teacher may detain you in the classroom at break or lunch for incomplete work, homework, or inappropriate behavior.",
+        "page": 11,
+        "status": "unsure"
+      },
+      {
+        "quote": "Break 9:50 - 10:02 am 12 minutes (3 min passing)",
+        "page": 9,
+        "status": "unsure"
+      },
+      {
+        "quote": "Break 9:47 - 10:01 am 14 minutes (3 min passing)",
+        "page": 9,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 9,
+        "quote": "Break 9:50 - 10:02 am 12 minutes (3 min passing)",
+        "call": "unsure"
+      },
+      {
+        "page": 9,
+        "quote": "Break 9:47 - 10:01 am 14 minutes (3 min passing)",
+        "call": "unsure"
+      },
+      {
+        "page": 10,
+        "quote": "Break 9:50 - 10:02 am 12 minutes (3 min passing)",
+        "call": "unsure"
+      },
+      {
+        "page": 11,
+        "quote": "Your teacher may detain you in the classroom at break or lunch for incomplete work, homework, or inappropriate behavior.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "47956aa6183edfad",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Hughbanks Parent and Scholar Handbook 2025-2026 8 2025",
+    "url": "https://resources.finalsite.net/images/v1781733524/lv82puzpfg0ihrqt2cvh/Hughbanks_Parent_and_Scholar_Handbook_2025-2026_8_2025.pdf",
+    "keyA": [
+      {
+        "page": 37,
+        "status": "conflict",
+        "part": "other",
+        "quote": "For the safety of all students, students with an arm or leg brace, cast, or crutches will not be allowed on the playground during recess without a Doctor’s clearance."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 37,
+        "status": "unsure",
+        "part": "other",
+        "quote": "For the safety of all students, students with an arm or leg brace, cast, or crutches will not be allowed on the playground during recess without a Doctor’s clearance."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "For the safety of all students, students with an arm or leg brace, cast, or crutches will not be allowed on the playground during recess without a Doctor’s clearance.",
+        "page": 37,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 37,
+        "quote": "For the safety of all students, students with an arm or leg brace, cast, or crutches will not be allowed on the playground during recess without a Doctor's clearance.",
+        "call": "unsure"
+      },
+      {
+        "page": 37,
+        "quote": "The injured student will be allowed to sit in the library or office during play time.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "4a2c3159b8e29769",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "HAS 26-27 NUSD Site Handbook",
+    "url": "https://resources.finalsite.net/images/v1784657799/natomasunifiedorg/dr4g7hxcqnhw2jwwxav2/HAS26-27NUSDSiteHandbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "5979dfa947645e64",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2026-27 Elementary Parent and Student Handbook English",
+    "url": "https://resources.finalsite.net/images/v1784847567/corcoranunifiedcom/honudfclo1dykv7s6qgk/2026-27ElementaryParentandStudentHandbookEnglish.pdf",
+    "keyA": [
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:25 – 9:40 Group A"
+      },
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:45 – 10:00 Group B TK/Kindergarten Recess"
+      },
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:05 – 10:20 Group C"
+      },
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:30 – 10:45 Group D K/First Grade Recess"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 8,
+        "status": "unsure",
+        "part": "other",
+        "quote": "9:25 – 9:40 Group A"
+      },
+      {
+        "page": 8,
+        "status": "unsure",
+        "part": "other",
+        "quote": "9:45 – 10:00 Group B TK/Kindergarten Recess"
+      },
+      {
+        "page": 8,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:05 – 10:20 Group C"
+      },
+      {
+        "page": 8,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:30 – 10:45 Group D K/First Grade Recess"
+      },
+      {
+        "page": 20,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:35-10:50 3rd recess 9:35-9:50 recess 10:05-10:20 Recess 10:35-10:50 Recess"
+      },
+      {
+        "page": 33,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:00-10:15 Recess 10:20-10:35 Recess 10:40-10:55 Recess"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "9:25 – 9:40 Group A",
+        "page": 8,
+        "status": "unsure"
+      },
+      {
+        "quote": "9:45 – 10:00 Group B TK/Kindergarten Recess",
+        "page": 8,
+        "status": "unsure"
+      },
+      {
+        "quote": "10:05 – 10:20 Group C",
+        "page": 8,
+        "status": "unsure"
+      },
+      {
+        "quote": "10:30 – 10:45 Group D K/First Grade Recess",
+        "page": 8,
+        "status": "unsure"
+      },
+      {
+        "quote": "10:35-10:50 3rd recess 9:35-9:50 recess 10:05-10:20 Recess 10:35-10:50 Recess",
+        "page": 20,
+        "status": "unsure"
+      },
+      {
+        "quote": "10:00-10:15 Recess 10:20-10:35 Recess 10:40-10:55 Recess",
+        "page": 33,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 8,
+        "quote": "9:45 – 10:00 Group B TK/Kindergarten Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 8,
+        "quote": "10:30 – 10:45 Group D K/First Grade Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 20,
+        "quote": "9:35-9:50 recess",
+        "call": "unsure"
+      },
+      {
+        "page": 20,
+        "quote": "10:05-10:20 Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 20,
+        "quote": "10:35-10:50 Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 33,
+        "quote": "10:00-10:15 Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 33,
+        "quote": "10:20-10:35 Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 33,
+        "quote": "10:40-10:55 Recess",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "fdd4e50b2160ff61",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Oakdale Parent Student Handbook 2025-2026",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/b188490e-776e-4538-834c-69dde51cd7ef/Oakdale%20Parent%20Student%20Handbook%202025-2026.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "a2008d17b66a9112",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "BCS 26-27 NUSD Site Handbook",
+    "url": "https://resources.finalsite.net/images/v1784657312/natomasunifiedorg/mkmrrxvcefsptzis2s2w/BCS26-27NUSDSiteHandbook.pdf",
+    "keyA": [
+      {
+        "page": 6,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Scholars are to finish their food in the cafeteria prior to going outside to play."
+      },
+      {
+        "page": 6,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Scholars need to make sure that the table area is clean before being allowed to go out to the playground."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 6,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "NOTE: Scholars not following the rules will be sent to the quiet table as a warning."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Scholars are to finish their food in the cafeteria prior to going outside to play.",
+        "page": 6,
+        "status": "unsure"
+      },
+      {
+        "quote": "Scholars need to make sure that the table area is clean before being allowed to go out to the playground.",
+        "page": 6,
+        "status": "unsure"
+      },
+      {
+        "quote": "NOTE: Scholars not following the rules will be sent to the quiet table as a warning.",
+        "page": 6,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 6,
+        "quote": "Scholars need to make sure that the table area is clean before being allowed to go out to the playground.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "9b067bc126ea30f1",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27 Ridgepoint Handbook - Google Docs",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/aced8713-c449-4b1f-97fb-33120b3428fd/26-27%20Ridgepoint%20Handbook.pdf",
+    "keyA": [
+      {
+        "page": 20,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Lose entire recess"
+      },
+      {
+        "page": 20,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Brief time out on the fence or bench. (5 minutes)"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 20,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "3. Lose entire recess"
+      },
+      {
+        "page": 20,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "2. Brief time out on the fence or bench. (5 minutes)"
+      },
+      {
+        "page": 20,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "5. Send to office"
+      },
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "If playing too rough, the game gets cancelled."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Lose entire recess",
+        "page": 20,
+        "status": "conflict"
+      },
+      {
+        "quote": "Brief time out on the fence or bench. (5 minutes)",
+        "page": 20,
+        "status": "conflict"
+      },
+      {
+        "quote": "5. Send to office",
+        "page": 20,
+        "status": "unsure"
+      },
+      {
+        "quote": "If playing too rough, the game gets cancelled.",
+        "page": 19,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 20,
+        "quote": "Lose entire recess",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "6c93c7ef6d64e578",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27 KENNEDY Family-School Handbook",
+    "url": "https://www.kennedyes.us/pdfs/26-27%20KENNEDY%20Family-School%20Handbook%20final%20_1_.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "d397292a232abdcc",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Student Parent Handbook",
+    "url": "https://9afe1423-8ddf-47af-92a5-babab133a9fa.filesusr.com/ugd/c7690d_4060728cd5b2408990c857ef8ccd4ac1.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "6376311825232db8",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27 Elementary Discipline Handbook",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/ebe850f9-058a-4916-8728-e51487914700/26-27%20Elementary%20Discipline%20Handbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "965101f6e4deb279",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "FINAL - COLTS Student Handbook Booklet",
+    "url": "https://www.carson.sandiegounified.org/UserFiles/Servers/Server_27829920/File/FINAL%20-%20COLTS%20Student%20Handbook%20Booklet%20(1).pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "8f34c3d4da0b653d",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2025-2026 FSS Family Handbook English.docx",
+    "url": "https://resources.finalsite.net/images/v1753834415/wpusdk12caus/gqtpcu17sthsasrlbyhm/2025-2026FSSFamilyHandbookEnglishdocx.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "ef6b8eb2f88bd6e3",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Student Handbook",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/99559e07-790d-47be-8c13-7905e53c246a/2026-2027%20LANCSD%20Handbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "372573e47dbf630c",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "FINAL 2024-2025 Parent/Guardian & Student Handbook HS",
+    "url": "https://palcharteracademy.org/wp-content/uploads/2025/03/FINAL-2024-2025-Parent_Guardian-Student-Handbook-HS-.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 25,
+        "quote": "Phones are only allowed during their 20 minute break.",
+        "call": "wrong"
+      },
+      {
+        "page": 25,
+        "quote": "All Radios, CD players, iPods, MP3 players or any other electronic devices are only to be used during their 20 minute break.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "594c75cf3dbdddb7",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Student/Parent Handbook HV 26-27",
+    "url": "https://resources.finalsite.net/images/v1785353079/romolandnet/b6qnvr8xiemmrudfmtvw/Student_ParentHandbookHV26-27rev.pdf",
+    "keyA": [
+      {
+        "page": 4,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Grade 7:20 7:45 10:25 - 10:40"
+      },
+      {
+        "page": 4,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Grade 7:20 7:45 10:40 - 10:55"
+      },
+      {
+        "page": 20,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Special activities are planned for days with inclement weather (i.e., excessive heat, cold, rain, wind)."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "7:45 9:45 - 10:05"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "7:45 10:05-10:25"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Grade 7:20 7:45 9:05 - 9:25"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Grade 7:20 7:45 9:45 - 10:05"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Grade 7:20 7:45 9:25-9:45"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Grade 7:20 7:45 10:25 - 10:40"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "N/A"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Grade 7:20 7:45 10:40 - 10:55"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "N/A"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Grade 7:20 7:45 10:25 - 10:40",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "Special activities are planned for days with inclement weather (i.e., excessive heat, cold, rain, wind).",
+        "page": 20,
+        "status": "unsure"
+      },
+      {
+        "quote": "7:45 9:45 - 10:05",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "7:45 10:05-10:25",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "Grade 7:20 7:45 9:05 - 9:25",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "N/A",
+        "page": 4,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 4,
+        "quote": "Fourth Grade 7:20 7:45 10:25 - 10:40",
+        "call": "unsure"
+      },
+      {
+        "page": 4,
+        "quote": "Fifth Grade 7:20 7:45 10:40 - 10:55",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "92ff7830f51a6336",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2026-2027 Parent handbook ENG.docx",
+    "url": "https://img1.wsimg.com/blobby/go/83f84bf2-db30-4e93-85c7-376e6fb3db9d/downloads/777f5e5f-a943-4a64-8ffc-3bacccf3bd8d/2026-2027%20Parent%20handbook%20(English)%20v2.pdf?ver=1794867472776",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "12:00 - 12:45 Lunch and Recess"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "12:15 - 1:00 Lunch and Recess"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "12:00 - 12:45 Lunch and Recess",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "12:15 - 1:00 Lunch and Recess",
+        "page": 4,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 4,
+        "quote": "10:00 - 10:15 Recess",
+        "call": "wrong"
+      },
+      {
+        "page": 4,
+        "quote": "10:25 - 10:40 Recess",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "e40bd7270295073f",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "GV",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/6157efa8-c9fb-49dc-b972-76a932c80e6e/GV%202025%20-%202026%20Handbook.pdf",
+    "keyA": [
+      {
+        "page": 15,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Staff reserves the right to hold students wearing sandals from recess activities and equipment, if concern arises."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Staff reserves the right to hold students wearing sandals from recess activities and equipment, if concern arises."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Staff reserves the right to hold students wearing sandals from recess activities and equipment, if concern arises.",
+        "page": 15,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 15,
+        "quote": "Staff reserves the right to hold students wearing sandals from recess activities and equipment, if concern arises.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "c18f7a1a57864c56",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Portola Springs Handbook (PDF)",
+    "url": "https://portolasprings.iusd.org/sites/portolasprings/files/documents/Parent%20Handbook%2025-26.pdf",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Breakfast will be served during student’s AM recess time and lunch during their lunch time."
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "They will also have 20 minutes to play during the lunch break."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Breakfast will be served during student’s AM recess time and lunch during their lunch time.",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "They will also have 20 minutes to play during the lunch break.",
+        "page": 4,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 4,
+        "quote": "They will also have 20 minutes to play during the lunch break.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "00747155325be5a5",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Website FINAL 2025-26 Baker_Handbook_ENG_.doc",
+    "url": "https://docs.google.com/document/d/1dqRNIBAUi1JtOUolVjMoEJP10lO_caPvMHZ7R_NL4fs/edit",
+    "keyA": [
+      {
+        "page": 7,
+        "status": "unsure",
+        "part": "other",
+        "quote": "All students receive a ten minute morning recess and a forty-minute recess/lunch time daily."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 7,
+        "status": "unsure",
+        "part": "other",
+        "quote": "All students receive a ten minute morning recess and a forty-minute recess/lunch time daily."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "All students receive a ten minute morning recess and a forty-minute recess/lunch time daily.",
+        "page": 7,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 7,
+        "quote": "All students receive a ten minute morning recess and a forty-minute recess/lunch time daily.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "62674f480f6175a1",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "25-26 Los Altos Parent Handbook",
+    "url": "https://docs.google.com/document/d/1B2tFvLrYH1uoPOO_k1j0fJ9dUOQGFwTVnjKnSni8328/edit",
+    "keyA": [
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Primary Grades (1st-3rd) 10:20-10:40"
+      },
+      {
+        "page": 3,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Upper Grades (4th-6th) 10:40-11:00"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 3,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Primary Grades (1st-3rd) 10:20-10:40"
+      },
+      {
+        "page": 3,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Upper Grades (4th-6th) 10:40-11:00"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Primary Grades (1st-3rd) 10:20-10:40",
+        "page": 3,
+        "status": "unsure"
+      },
+      {
+        "quote": "Upper Grades (4th-6th) 10:40-11:00",
+        "page": 3,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 3,
+        "quote": "Primary Grades (1st-3rd) 10:20-10:40",
+        "call": "unsure"
+      },
+      {
+        "page": 3,
+        "quote": "Upper Grades (4th-6th) 10:40-11:00",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "91e6b6ba192f19c4",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "WOLF CANYON ELEMENTARY SCHOOL",
+    "url": "https://resources.finalsite.net/images/v1747660578/cvesdorg/afkfukkxn1uhptrolqyi/ParentHandbookdox.pdf",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:30 am – 11:00 am …………Tk, Kindergarten, and SDC TK-2"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "11:15 am – 11:45 am …………Grade 1"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "11:30 am – 12:00 pm …………Grade 2, SDC 3-4"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "11:45 am – 12:15 pm …………Grade 3"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "12:00 pm – 12:30 pm …………Grade 4"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "12:15 pm – 12:45 pm …………Grade 5"
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "other",
+        "quote": "12:30 pm – 1:00 pm …………Grade 6, SDC 5-6"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "10:30 am – 11:00 am …………Tk, Kindergarten, and SDC TK-2",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "11:15 am – 11:45 am …………Grade 1",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "11:30 am – 12:00 pm …………Grade 2, SDC 3-4",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "11:45 am – 12:15 pm …………Grade 3",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "12:00 pm – 12:30 pm …………Grade 4",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "12:15 pm – 12:45 pm …………Grade 5",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "12:30 pm – 1:00 pm …………Grade 6, SDC 5-6",
+        "page": 4,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 15,
+        "quote": "The morning recess is considered a nutrition break.",
+        "call": "wrong"
+      },
+      {
+        "page": 7,
+        "quote": "Tag and other chasing games are not allowed.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "c34802789b3008f5",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "25-26 CV parent/student handbook ENGLISH.docx",
+    "url": "https://docs.google.com/document/d/1K1__lQ7BFmUualM2f82cvFuXtC3aJPZN/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "3c394818c40d1008",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2024-2025 Winchester ENGLISH Parent Student Handbook",
+    "url": "https://docs.google.com/document/d/1Cg9FMARdAHwgs-4QlokK8SczQVclqpmdZ16yUPwD6Xc/edit",
+    "keyA": [
+      {
+        "page": 51,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "While in detention for discipline, students are to remain seated and quiet."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 51,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "While in detention for discipline, students are to remain seated and quiet."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "While in detention for discipline, students are to remain seated and quiet.",
+        "page": 51,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 43,
+        "quote": "During excessive heat, 100 and above at their lunch time, \"inside\" lunch with possible no outside play.",
+        "call": "wrong"
+      },
+      {
+        "page": 67,
+        "quote": "A teacher may suspend a student from class for the remainder of the period or day of the offense and for one additional school day.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "67275a0b62b64da0",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26.27.Student.Handbook.docx - Google Docs",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/23bc6d33-b3f0-4a7a-ba91-4ab1c92dcdcc/26.27.Student.Handbook.pdf",
+    "keyA": [
+      {
+        "page": 25,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Loss of privileges - depending on the situation/student, natural consequences."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 25,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "4. Loss of privileges - depending on the situation/student, natural consequences."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Loss of privileges - depending on the situation/student, natural consequences.",
+        "page": 25,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "f29605fa5a3e0c3b",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27 Parent-Student Handbook.docx",
+    "url": "https://docs.google.com/document/d/1J6Jyu3a-jfZEt5ciSQHDYvYRQRzmFD1R/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 23,
+        "quote": "There will be no running at any time (except for organized PE & sports during recess) and no playing/climbing on the grassy knolls!",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "9cbc9e307bef461b",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "FVSD Student and Family Handbook 2026",
+    "url": "https://docs.google.com/document/d/11VVcb0anJwDARx1XgNgiVvRBYQQwyY3BHePs_hYZkjc/edit",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 13,
+        "status": "unsure",
+        "part": "other",
+        "quote": "During these times, students may access FREE meals."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "During these times, students may access FREE meals.",
+        "page": 13,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 15,
+        "quote": "During periods of unfavorable weather, outdoor nutrition/recess and physical education are modified or moved indoors, ensuring continued instruction and the protection of student health.",
+        "call": "wrong"
+      },
+      {
+        "page": 13,
+        "quote": "School sites offer a student social and recreational break referred to as Nutrition/Recess at approximately 10 AM after the first blocks of instruction.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "5450dc4ac0cadd33",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Springbrook Handbook | Springbrook Elementary",
+    "url": "https://springbrook.iusd.org/resources/springbrook-handbook",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "48ab847732675671",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Travis Elementary Student Handbook 2026-27",
+    "url": "https://resources.finalsite.net/images/v1791908582/travisusdorg/zqorpzmhjfyvbxwfevlb/TravisElementaryStudentHandbook2026-27.pdf",
+    "keyA": [
+      {
+        "page": 24,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Any student who is not finished eating, may remain in the cafeteria until they are finished eating."
+      }
+    ],
+    "keyB": [],
+    "agreedRecess": [
+      {
+        "quote": "Any student who is not finished eating, may remain in the cafeteria until they are finished eating.",
+        "page": 24,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "e210aeec1f2accb6",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Family Handbook",
+    "url": "https://cdn.prod.website-files.com/5c2e4a3de319b4e946b4d29f/60073373ed361c1ff88833c9_FamilyHandbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "4c04cd124d3ebe22",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "SBS Parent Handbook (May 2026 Version) - Google Docs",
+    "url": "https://cdn.prod.website-files.com/62338160dea71e985fce5c33/6a050a6b96bc4bf05829a129_SBS%20Parent%20Handbook%20(May%202026%20Version).pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "5af65ecddc46f638",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Mission_Parent_Student_Handbook_2026-2027.pdf",
+    "url": "https://resources.finalsite.net/images/v1784913541/redlandsusdnet/sw4esvd8fumzt5piaey2/Mission_Parent_Student_Handbook_2026-2027.pdf",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 37,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Each lunch period is divided into two time slots; students have 20 minutes to eat, followed by recess."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Each lunch period is divided into two time slots; students have 20 minutes to eat, followed by recess.",
+        "page": 37,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 37,
+        "quote": "This year we will continue to offer second-chance breakfast at morning recess for students who did not eat before school.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "61411075208fe485",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Beacon Park MS Student Planner / Parent Handbook 2026-27",
+    "url": "https://docs.google.com/document/d/1viLxeuzIeOvJxe2UoWwNPaC3SvqMRXiN-tX6LKczue4/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 10,
+        "quote": "No one can be excluded from any game unless permission has been granted by the playground supervisors.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "a6bc780f18964047",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Handbook for Family and Community Engagement",
+    "url": "http://www.schoolcommunitynetwork.org/downloads/FACEHandbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "01d65db56156afaf",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Annual Notification To Parents 2026-2027",
+    "url": "https://iusd.org/sites/default/files/documents/26.27%20ANTP%20FINAL_08.07.2026.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "ccce3afd05e5d51a",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "SMMSParentStudentHandbook.pdf",
+    "url": "https://resources.finalsite.net/images/v1754084205/pusdus/tmmw4lobnr7vo3skpdmm/SMMSParentStudentHandbook.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "f6d7969d0b5bcff1",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "RiceParentHandbook2026-2027.pdf",
+    "url": "https://resources.finalsite.net/images/v1784157521/cvesdorg/sepebllolsz686doebs5/RiceParentHandbook2026-2027.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 5,
+        "quote": "TK AM RECESS 8:30 am – 8:55 am",
+        "call": "wrong"
+      },
+      {
+        "page": 5,
+        "quote": "KINDER 9:10 am - 9:30 am (201)",
+        "call": "wrong"
+      },
+      {
+        "page": 5,
+        "quote": "9:40 am – 10:00 am (301/302)",
+        "call": "wrong"
+      },
+      {
+        "page": 5,
+        "quote": "1st – 3rd 9:10 am – 9:25 am",
+        "call": "wrong"
+      },
+      {
+        "page": 5,
+        "quote": "4th – 6th 9:30 am – 9:45 am",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "ab467254bad28a82",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "25-26 Latest Parent/Student Handbook",
+    "url": "https://resources.finalsite.net/images/v1775777336/millbraeschooldistrictorg/cyjojlj3ph47amq1mqso/25-26TaylorLatestParent_StudentHandbook.pdf",
+    "keyA": [
+      {
+        "page": 9,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Recess is 15 minutes long; lunch is 30 minutes long."
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Alternatively or additionally, students may be issued a “Campus Beautification” notice at Brunch or Lunch for violating eating policy, going out of bounds, chewing gum or for other behavior violations."
+      },
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Consequences may be administered, including, but not limited to campus beautification, lunch or after school detention."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 4,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Consequences may be administered, including, but not limited to campus beautification, lunch or after school detention."
+      },
+      {
+        "page": 9,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Recess is 15 minutes long; lunch is 30 minutes long."
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "These detentions must be served for the day in the classroom, and monitored by the teacher."
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "School Detention (held at lunch or after school) can only be given by an administrator or designee."
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "There is a detention room at lunch, where a student will be brought food and be asked to reflect on their behavior."
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Alternatively or additionally, students may be issued a “Campus Beautification” notice at Brunch or Lunch for violating eating policy, going out of bounds, chewing gum or for other behavior violations."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Recess is 15 minutes long; lunch is 30 minutes long.",
+        "page": 9,
+        "status": "other"
+      },
+      {
+        "quote": "Alternatively or additionally, students may be issued a “Campus Beautification” notice at Brunch or Lunch for violating eating policy, going out of bounds, chewing gum or for other behavior violations.",
+        "page": 15,
+        "status": "unsure"
+      },
+      {
+        "quote": "Consequences may be administered, including, but not limited to campus beautification, lunch or after school detention.",
+        "page": 4,
+        "status": "unsure"
+      },
+      {
+        "quote": "These detentions must be served for the day in the classroom, and monitored by the teacher.",
+        "page": 15,
+        "status": "unsure"
+      },
+      {
+        "quote": "School Detention (held at lunch or after school) can only be given by an administrator or designee.",
+        "page": 15,
+        "status": "unsure"
+      },
+      {
+        "quote": "There is a detention room at lunch, where a student will be brought food and be asked to reflect on their behavior.",
+        "page": 15,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 9,
+        "quote": "Recess is 15 minutes long; lunch is 30 minutes long.",
+        "call": "other"
+      },
+      {
+        "page": 4,
+        "quote": "Consequences may be administered, including, but not limited to campus beautification, lunch or after school detention.",
+        "call": "unsure"
+      },
+      {
+        "page": 15,
+        "quote": "There is a detention room at lunch, where a student will be brought food and be asked to reflect on their behavior.",
+        "call": "unsure"
+      },
+      {
+        "page": 15,
+        "quote": "Alternatively or additionally, students may be issued a \"Campus Beautification\" notice at Brunch or Lunch for violating eating policy, going out of bounds, chewing gum or for other behavior violations.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "a0bce578c0a7c4da",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Allison Elementary - Parent/Student Handbook",
+    "url": "https://allison.trusd.net/School-Info/ParentStudent-Handbook/",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "62b6e271f3477ec8",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Stonegate Handbook | Stonegate Elementary",
+    "url": "https://stonegate.iusd.org/resources/stonegate-handbook",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "75ca91973199110f",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2025-2026 Family Handbook",
+    "url": "https://docs.google.com/document/d/1MDr5eM_FmxBcGWWbCSTH4b8tiFWlCCR7qu6tSiwfe08/edit",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 5,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Grades 1-3 1:30 - 1:40 N/A"
+      },
+      {
+        "page": 5,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Grades 4-6 1:55 - 2:05 N/A"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Grades 1-3 1:30 - 1:40 N/A",
+        "page": 5,
+        "status": "unsure"
+      },
+      {
+        "quote": "Grades 4-6 1:55 - 2:05 N/A",
+        "page": 5,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 5,
+        "quote": "Breakfast and 1st Recess Grades 1-6 8:00 -8:15",
+        "call": "wrong"
+      },
+      {
+        "page": 5,
+        "quote": "Afternoon Recesses Mondays, Tuesdays, Thursdays, Fridays Wednesdays Grades 1-3 1:30 - 1:40 N/A Grades 4-6 1:55 - 2:05 N/A",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "0e731460f5a53fd3",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "2025-2026 Student/Parent Handbook",
+    "url": "https://docs.google.com/document/d/170Ty7YBiwlwgdfixtsdCsVrp0v6FzbndygrbkaNEmac/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "2d5da9273c9816c6",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Parent Student Handbook 26-27.docx",
+    "url": "https://d16k74nzx9emoe.cloudfront.net/3b68acf3-6103-433f-9067-d0a71ab461f1/Parent%20Student%20Handbook%2026-27.docx.pdf",
+    "keyA": [
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Interventions may also include loss of school privileges/activities."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Interventions may also include loss of school privileges/activities."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Interventions may also include loss of school privileges/activities.",
+        "page": 11,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 11,
+        "quote": "Interventions may also include loss of school privileges/activities.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "05bbb8877653e5f1",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Peralta Parent-Student Handbook 26-27",
+    "url": "https://docs.google.com/document/d/1_3ORV9Gsf5U5OA0mHlaxpXANqVaaMiO2jmcCvWn6V-w/edit",
+    "keyA": [
+      {
+        "page": 21,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "● 4th: Lunch Detention/Parent call ASAP."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 21,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "4th: Lunch Detention/Parent call ASAP."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "● 4th: Lunch Detention/Parent call ASAP.",
+        "page": 21,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 21,
+        "quote": "4th: Lunch Detention/Parent call ASAP.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "e1aaf0d0043d446f",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "26-27VallemarStudentHandbook_1.pdf",
+    "url": "https://resources.finalsite.net/images/v1787760311/pacificasdorg/a7audhyg6zog7xfzmcax/26-27VallemarStudentHandbook_1.pdf",
+    "keyA": [
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:45-10:00 TK RECESS"
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:30 - 9:45 K RECESS"
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:05 - 10:20 RECESS"
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:25 - 10:45 RECESS"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "other",
+        "quote": "9:45-10:00 TK RECESS"
+      },
+      {
+        "page": 21,
+        "status": "unsure",
+        "part": "other",
+        "quote": "9:30 - 9:45 K RECESS"
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:05 - 10:20 RECESS"
+      },
+      {
+        "page": 21,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:25 - 10:45 RECESS"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "9:45-10:00 TK RECESS",
+        "page": 21,
+        "status": "other"
+      },
+      {
+        "quote": "9:30 - 9:45 K RECESS",
+        "page": 21,
+        "status": "unsure"
+      },
+      {
+        "quote": "10:05 - 10:20 RECESS",
+        "page": 21,
+        "status": "other"
+      },
+      {
+        "quote": "10:25 - 10:45 RECESS",
+        "page": 21,
+        "status": "other"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 21,
+        "quote": "9:45-10:00 TK RECESS",
+        "call": "other"
+      },
+      {
+        "page": 21,
+        "quote": "9:30 - 9:45 K RECESS",
+        "call": "unsure"
+      },
+      {
+        "page": 21,
+        "quote": "10:05 - 10:20 RECESS",
+        "call": "other"
+      },
+      {
+        "page": 21,
+        "quote": "10:25 - 10:45 RECESS",
+        "call": "other"
+      }
+    ]
+  },
+  {
+    "docId": "5da898091dec06a0",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "VMS Student Handbook 26/27",
+    "url": "https://docs.google.com/document/d/18_l-1kcOJWv9uTj7QPf5skaBegUcyiuO0s5bk38Jyek/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "321929a4257162da",
+    "state": "CA",
+    "stratum": "clean",
+    "title": "Student_Family Handbook 2026-27 DRAFT",
+    "url": "https://www.riacademies.net/Downloads/Student_Family%20Handbook%202026-2712.pdf",
+    "keyA": [
+      {
+        "page": 18,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may be provided an alternative recess."
+      },
+      {
+        "page": 46,
+        "status": "conflict",
+        "part": "other",
+        "quote": "2:05-2:15 Recess"
+      },
+      {
+        "page": 46,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:30 - 10:45 Recess"
+      },
+      {
+        "page": 47,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule and parents will be notified."
+      },
+      {
+        "page": 60,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule and parents will be notified."
+      },
+      {
+        "page": 74,
+        "status": "conflict",
+        "part": "other",
+        "quote": "2:05-2:15 Recess"
+      },
+      {
+        "page": 74,
+        "status": "unsure",
+        "part": "other",
+        "quote": "10:30 - 10:45 Recess"
+      },
+      {
+        "page": 75,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule and parents will be notified."
+      },
+      {
+        "page": 90,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule, and parents will be notified."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 18,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may be provided an alternative recess."
+      },
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students out of uniform will still have access to recess but may be asked to do so in an alternative, supervised space until the matter is resolved."
+      },
+      {
+        "page": 45,
+        "status": "unsure",
+        "part": "other",
+        "quote": "9:15-9:30 Snack"
+      },
+      {
+        "page": 45,
+        "status": "unsure",
+        "part": "other",
+        "quote": "1:15-1:30 Snack"
+      },
+      {
+        "page": 46,
+        "status": "conflict",
+        "part": "other",
+        "quote": "2:05-2:15 Recess"
+      },
+      {
+        "page": 46,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:30 - 10:45 Recess"
+      },
+      {
+        "page": 47,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule and parents will be notified."
+      },
+      {
+        "page": 48,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students out of uniform will still have access to recess but may be asked to do so in an alternative, supervised space until the matter is resolved."
+      },
+      {
+        "page": 59,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students out of uniform will still have access to recess but may be asked to do so in an alternative, supervised space until the matter is resolved."
+      },
+      {
+        "page": 60,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule and parents will be notified."
+      },
+      {
+        "page": 67,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "You will be off the court for no less than a week for the following offenses:"
+      },
+      {
+        "page": 73,
+        "status": "unsure",
+        "part": "other",
+        "quote": "9:30-9:45 Snack"
+      },
+      {
+        "page": 73,
+        "status": "unsure",
+        "part": "other",
+        "quote": "1:30-1:45 Snack"
+      },
+      {
+        "page": 74,
+        "status": "conflict",
+        "part": "other",
+        "quote": "2:05-2:15 Recess"
+      },
+      {
+        "page": 74,
+        "status": "conflict",
+        "part": "other",
+        "quote": "10:30 - 10:45 Recess"
+      },
+      {
+        "page": 75,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule and parents will be notified."
+      },
+      {
+        "page": 90,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who are not in uniform may have an alternative recess schedule, and parents will be notified."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students who are not in uniform may be provided an alternative recess.",
+        "page": 18,
+        "status": "unsure"
+      },
+      {
+        "quote": "2:05-2:15 Recess",
+        "page": 46,
+        "status": "other"
+      },
+      {
+        "quote": "10:30 - 10:45 Recess",
+        "page": 46,
+        "status": "unsure"
+      },
+      {
+        "quote": "Students out of uniform will still have access to recess but may be asked to do so in an alternative, supervised space until the matter is resolved.",
+        "page": 19,
+        "status": "unsure"
+      },
+      {
+        "quote": "9:15-9:30 Snack",
+        "page": 45,
+        "status": "unsure"
+      },
+      {
+        "quote": "1:15-1:30 Snack",
+        "page": 45,
+        "status": "unsure"
+      },
+      {
+        "quote": "You will be off the court for no less than a week for the following offenses:",
+        "page": 67,
+        "status": "unsure"
+      },
+      {
+        "quote": "9:30-9:45 Snack",
+        "page": 73,
+        "status": "unsure"
+      },
+      {
+        "quote": "1:30-1:45 Snack",
+        "page": 73,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 18,
+        "quote": "Students who are not in uniform may be provided an alternative recess.",
+        "call": "unsure"
+      },
+      {
+        "page": 47,
+        "quote": "Students who are not in uniform may have an alternative recess schedule and parents will be notified.",
+        "call": "unsure"
+      },
+      {
+        "page": 67,
+        "quote": "You will be off the court for no less than a week for the following offenses:",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "52b92677c4df8950",
+    "state": "IL",
+    "stratum": "known",
+    "title": "2026-2027 Cerro Gordo Elementary School Parent/Student Handbook",
+    "url": "https://www.cgbroncos.org/vimages/shared/vnews/stories/582622d68dcfa/26-27%20Elementary%20Student%20Handbook.pdf",
+    "keyA": [
+      {
+        "page": 40,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 40,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess.",
+        "page": 40,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 40,
+        "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess.",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 40,
+        "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess.",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 40,
+        "quote": "Students who violate lunchroom regulations will forfeit their lunch privileges such as recess.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "75bbea67c4cf74db",
+    "state": "IL",
+    "stratum": "known",
+    "title": "26-27 CA Henning Elementary Student Handbook _Final PDF",
+    "url": "https://docs.google.com/document/d/1MWJRWd-fGmlkJI8jJcqKy2ASgzbgSdiqrqzJq5ZsJ7s/edit",
+    "keyA": [
+      {
+        "page": 22,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "The student may serve a lunch and/or recess detention as a consequence for being sent to the office."
+      },
+      {
+        "page": 23,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess privilege"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 22,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence for being sent to the office."
+      },
+      {
+        "page": 23,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess privilege"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "The student may serve a lunch and/or recess detention as a consequence for being sent to the office.",
+        "page": 22,
+        "status": "conflict"
+      },
+      {
+        "quote": "Loss of recess privilege",
+        "page": 23,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 22,
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence",
+        "call": "right"
+      },
+      {
+        "page": 23,
+        "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 22,
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence",
+        "call": "right"
+      },
+      {
+        "page": 23,
+        "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 22,
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence for being sent to the office.",
+        "call": "right"
+      },
+      {
+        "page": 23,
+        "quote": "Loss of recess privilege",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "1ced40ebbe8aa1fb",
+    "state": "IL",
+    "stratum": "known",
+    "title": "26.27 Beardstown District Handbook",
+    "url": "https://www.beardstown.com/vimages/shared/vnews/stories/58bec9ffdaf48/26.27%20Beardstown%20District%20Handbook%20.pdf",
+    "keyA": [
+      {
+        "page": 55,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Teacher issued detention before/after school/during recess"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 55,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "1. Teacher issued detention before/after school/during recess"
+      },
+      {
+        "page": 13,
+        "status": "unsure",
+        "part": "other",
+        "quote": "the anticipated length of time the student is to be excused from PE, recess, or sports activities."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Teacher issued detention before/after school/during recess",
+        "page": 55,
+        "status": "conflict"
+      },
+      {
+        "quote": "the anticipated length of time the student is to be excused from PE, recess, or sports activities.",
+        "page": 13,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 55,
+        "quote": "Teacher issued detention before/after school/during recess",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 55,
+        "quote": "Teacher issued detention before/after school/during recess",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 55,
+        "quote": "1. Teacher issued detention before/after school/during recess",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "91bb89e625ef3523",
+    "state": "IL",
+    "stratum": "known",
+    "title": "2026-2027 | Student & Family Handbook",
+    "url": "https://www.sd735.org/handbook/files/documents/PRINT_2627.pdf",
+    "keyA": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "A lunch/recess reflection, in which students spend their lunch/recess period in the office."
+      },
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events)."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "A lunch/recess reflection, in which students spend their lunch/recess period in the office."
+      },
+      {
+        "page": 18,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events)."
+      },
+      {
+        "page": 27,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students will only be excused from outdoor recess with a medical excuse from the doctor."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "A lunch/recess reflection, in which students spend their lunch/recess period in the office.",
+        "page": 18,
+        "status": "conflict"
+      },
+      {
+        "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+        "page": 18,
+        "status": "conflict"
+      },
+      {
+        "quote": "Students will only be excused from outdoor recess with a medical excuse from the doctor.",
+        "page": 27,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 18,
+        "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 18,
+        "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 18,
+        "quote": "A lunch/recess reflection, in which students spend their lunch/recess period in the office.",
+        "call": "right"
+      },
+      {
+        "page": 18,
+        "quote": "Loss of privileges (i.e., recess, participation in a field trip, extracurricular activities, special events).",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "218e425a36c9c73b",
+    "state": "IL",
+    "stratum": "known",
+    "title": "26-27 Silver Creek Elementary Student Handbook",
+    "url": "https://docs.google.com/document/d/1SCli5ZxzfeftsZDCtnALFs9KwUffyJG-4ttCU5iO2L0/edit",
+    "keyA": [
+      {
+        "page": 23,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence for being sent to the office."
+      },
+      {
+        "page": 23,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess privilege"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 23,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence for being sent to the office."
+      },
+      {
+        "page": 23,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of recess privilege"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence for being sent to the office.",
+        "page": 23,
+        "status": "conflict"
+      },
+      {
+        "quote": "Loss of recess privilege",
+        "page": 23,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 23,
+        "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 23,
+        "quote": "Some examples of these alternatives may include: o A Behavior Contract – followed through by student, parent, and school o Lunch study hall o Loss of recess privilege",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 23,
+        "quote": "Detention – The student may serve a lunch and/or recess detention as a consequence for being sent to the office.",
+        "call": "right"
+      },
+      {
+        "page": 23,
+        "quote": "Loss of recess privilege",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "4ebf76cf35608845",
+    "state": "IL",
+    "stratum": "known",
+    "title": "Bartelso Student-Parent Handbook",
+    "url": "https://www.bartelsobraves.com/uploads/2/9/4/6/29464495/bartelso_student-parent_handbook_2026-2027.pdf",
+    "keyA": [
+      {
+        "page": 28,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules, initial response to violation such as throwing items at other students or pushing other students in the classroom."
+      },
+      {
+        "page": 9,
+        "status": "conflict",
+        "part": "other",
+        "quote": "A legal school day which may be counted toward state aid is a minimum of five clock hours in class (lunch and recesses cannot be included in the computation)."
+      },
+      {
+        "page": 10,
+        "status": "unsure",
+        "part": "other",
+        "quote": "11:55 -12:35 Lunch and noon recess for Grades 5-8"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 9,
+        "status": "conflict",
+        "part": "other",
+        "quote": "A legal school day which may be counted toward state aid is a minimum of five clock hours in class (lunch and recesses cannot be included in the computation)."
+      },
+      {
+        "page": 9,
+        "status": "unsure",
+        "part": "other",
+        "quote": "School will dismiss at 11:45 a.m. on ½ day School Improvement Days."
+      },
+      {
+        "page": 10,
+        "status": "conflict",
+        "part": "other",
+        "quote": "11:55 -12:35 Lunch and noon recess for Grades 5-8"
+      },
+      {
+        "page": 28,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules, initial response to violation such as throwing items at other students or pushing other students in the classroom."
+      },
+      {
+        "page": 33,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students without an approved type gym shoe must sit on the bleachers."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules, initial response to violation such as throwing items at other students or pushing other students in the classroom.",
+        "page": 28,
+        "status": "conflict"
+      },
+      {
+        "quote": "A legal school day which may be counted toward state aid is a minimum of five clock hours in class (lunch and recesses cannot be included in the computation).",
+        "page": 9,
+        "status": "other"
+      },
+      {
+        "quote": "11:55 -12:35 Lunch and noon recess for Grades 5-8",
+        "page": 10,
+        "status": "unsure"
+      },
+      {
+        "quote": "School will dismiss at 11:45 a.m. on ½ day School Improvement Days.",
+        "page": 9,
+        "status": "unsure"
+      },
+      {
+        "quote": "Students without an approved type gym shoe must sit on the bleachers.",
+        "page": 33,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [
+      {
+        "page": 28,
+        "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules",
+        "call": "right"
+      }
+    ],
+    "by-the-book-with-worth-a-look": [
+      {
+        "page": 28,
+        "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules",
+        "call": "right"
+      }
+    ],
+    "plain-ai": [
+      {
+        "page": 9,
+        "quote": "A legal school day which may be counted toward state aid is a minimum of five clock hours in class (lunch and recesses cannot be included in the computation).",
+        "call": "other"
+      },
+      {
+        "page": 28,
+        "quote": "LOSS OF RECESS OR OTHER ACTIVITIES: Response to repeated violation of minor rules such as violation of playground rules, initial response to violation such as throwing items at other students or pushing other students in the classroom.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "d9e48669beebad5b",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "2024-2025 Student - Parent Handbook",
+    "url": "https://www.sv196.org/UserFiles/Servers/Server_5786889/File/Handbooks/Elem-Jr%20High%20Handbook%20(2024-2025).pdf",
+    "keyA": [
+      {
+        "page": 34,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students will remain seated while occupying themselves with a quiet activity, i.e., reading, checkers, drawing, etc."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 32,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students who must stay in must be in their seats."
+      },
+      {
+        "page": 34,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students will remain seated while occupying themselves with a quiet activity, i.e., reading, checkers, drawing, etc."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students will remain seated while occupying themselves with a quiet activity, i.e., reading, checkers, drawing, etc.",
+        "page": 34,
+        "status": "unsure"
+      },
+      {
+        "quote": "Students who must stay in must be in their seats.",
+        "page": 32,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 34,
+        "quote": "The bulletin board outside the office will indicate if playtime for grades K-5 will be \"IN\" or \"OUT\".",
+        "call": "wrong"
+      },
+      {
+        "page": 34,
+        "quote": "Students will remain seated while occupying themselves with a quiet activity, i.e., reading, checkers, drawing, etc.",
+        "call": "unsure"
+      },
+      {
+        "page": 32,
+        "quote": "Students who get in the mud or have to call home for a change of clothing will be subject to disciplinary action.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "1ec720e57d25a589",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "26-27 Parent-Student Handbook (English)",
+    "url": "https://resources.finalsite.net/images/v1782791984/lz95org/cn3u1hdqzpthpmgenpns/26-27Parent-StudentHandbookFINAL.pdf",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "3b7773e58bb11644",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "26-27 Elementary Handbook",
+    "url": "https://www.southeastern337.com/UserFiles/Servers/Server_1009717/File/District/2026-2027/Misc/26-27%20Elementary%20Handbook.pdf",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 30,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Open toed or open backed shoes are not allowed for PE or recess."
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "15 1 Day Of Lunch Detention"
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "20 3 Days Of Lunch Detention"
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "25 5 Days Of Lunch Detention"
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "30 7 Days Of Lunch Detention"
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "35 9 Days Of Lunch Detention"
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "40 ½ Day of In School Suspension, Arrival To Recess"
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "45 ½ Day of In School Suspension, Arrival To Recess"
+      },
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "50 1 Day In School Suspension (will be given full credit for completed work) No Fun In The Sun"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Open toed or open backed shoes are not allowed for PE or recess.",
+        "page": 30,
+        "status": "unsure"
+      },
+      {
+        "quote": "15 1 Day Of Lunch Detention",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "20 3 Days Of Lunch Detention",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "25 5 Days Of Lunch Detention",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "30 7 Days Of Lunch Detention",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "35 9 Days Of Lunch Detention",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "40 ½ Day of In School Suspension, Arrival To Recess",
+        "page": 31,
+        "status": "unsure"
+      },
+      {
+        "quote": "50 1 Day In School Suspension (will be given full credit for completed work) No Fun In The Sun",
+        "page": 31,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 29,
+        "quote": "The children will go outside for recess and PE on most days.",
+        "call": "wrong"
+      },
+      {
+        "page": 30,
+        "quote": "40 ½ Day of In School Suspension, Arrival To Recess",
+        "call": "unsure"
+      },
+      {
+        "page": 30,
+        "quote": "45 ½ Day of In School Suspension, Arrival To Recess",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "bf4cf3d0549e9e64",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "District 97 Student-Family Handbook 2026-27",
+    "url": "https://www.op97.org/communications/files/documents/District%2097%20Student-Family%20Handbook%202026-27.pdf",
+    "keyA": [
+      {
+        "page": 31,
+        "status": "unsure",
+        "part": "other",
+        "quote": "In addition to provided planned physical education, the school is encouraged to provide age-appropriate physical activities (e.g., recess during the school day, intramurals, teacher-led physical education activity, clubs before and after school, and interscholastic sports) that are inclusive and meet the needs of all students."
+      }
+    ],
+    "keyB": [],
+    "agreedRecess": [
+      {
+        "quote": "In addition to provided planned physical education, the school is encouraged to provide age-appropriate physical activities (e.g., recess during the school day, intramurals, teacher-led physical education activity, clubs before and after school, and interscholastic sports) that are inclusive and meet the needs of all students.",
+        "page": 31,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 31,
+        "quote": "In addition to provided planned physical education, the school is encouraged to provide age-appropriate physical activities (e.g., recess during the school day, intramurals, teacher-led physical education activity, clubs before and after school, and interscholastic sports) that are inclusive and meet the needs of all students.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "3ea4cd3f2642a494",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Student Handbook - Round Lake Cusd 116",
+    "url": "https://www.rlas-116.org/district-information/student-handbook",
+    "keyA": [
+      {
+        "page": 65,
+        "status": "unsure",
+        "part": "other",
+        "quote": "If a child does not have appropriate winter clothing, the school may provide indoor recess or alternative supervision to ensure student safety."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 65,
+        "status": "unsure",
+        "part": "other",
+        "quote": "If a child does not have appropriate winter clothing, the school may provide indoor recess or alternative supervision to ensure student safety."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "If a child does not have appropriate winter clothing, the school may provide indoor recess or alternative supervision to ensure student safety.",
+        "page": 65,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 65,
+        "quote": "If a child does not have appropriate winter clothing, the school may provide indoor recess or alternative supervision to ensure student safety.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "8eb171d00090f7b8",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Elementary_Student_Handbook.pdf",
+    "url": "https://resources.finalsite.net/images/v1758914423/naperville203org/oo2zbghmtca4wf58zvuk/Elementary_Student_Handbook.pdf",
+    "keyA": [
+      {
+        "page": 25,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Withholding or privileges."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 25,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "3. Withholding or privileges."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Withholding or privileges.",
+        "page": 25,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 25,
+        "quote": "Withholding or privileges.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "cd719c797a24181a",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "26/27 BES Student Handbook",
+    "url": "https://content.schoolinsites.com/api/documents/1cfea53794264872a0c96d3b4f9ca2a8.pdf",
+    "keyA": [
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "In rare circumstances, a student may be kept from recess or a special class to finish any necessary assignment."
+      },
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "The grade-specific plan may include the use of recess time, study hall time, special class time, or before/after school."
+      },
+      {
+        "page": 13,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "using daily recess time for academic preparation"
+      },
+      {
+        "page": 3,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "*Students who cause problems on the playground will be asked to leave."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "other",
+        "quote": "The grade-specific plan may include the use of recess time, study hall time, special class time, or before/after school."
+      },
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "In rare circumstances, a student may be kept from recess or a special class to finish any necessary assignment."
+      },
+      {
+        "page": 13,
+        "status": "conflict",
+        "part": "other",
+        "quote": "using daily recess time for academic preparation"
+      },
+      {
+        "page": 23,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Sending the student to the office"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "In rare circumstances, a student may be kept from recess or a special class to finish any necessary assignment.",
+        "page": 11,
+        "status": "conflict"
+      },
+      {
+        "quote": "The grade-specific plan may include the use of recess time, study hall time, special class time, or before/after school.",
+        "page": 11,
+        "status": "unsure"
+      },
+      {
+        "quote": "using daily recess time for academic preparation",
+        "page": 13,
+        "status": "unsure"
+      },
+      {
+        "quote": "*Students who cause problems on the playground will be asked to leave.",
+        "page": 3,
+        "status": "unsure"
+      },
+      {
+        "quote": "Sending the student to the office",
+        "page": 23,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 3,
+        "quote": "*Students who cause problems on the playground will be asked to leave.",
+        "call": "unsure"
+      },
+      {
+        "page": 11,
+        "quote": "In rare circumstances, a student may be kept from recess or a special class to finish any necessary assignment.",
+        "call": "right"
+      },
+      {
+        "page": 11,
+        "quote": "The grade-specific plan may include the use of recess time, study hall time, special class time, or before/after school.",
+        "call": "unsure"
+      },
+      {
+        "page": 13,
+        "quote": "● using daily recess time for academic preparation",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "01db3e56a7411f6b",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Student Handbook 2024-2025",
+    "url": "https://docs.google.com/document/d/1tgGaoEp8127TFZvDkVSgIamnrjvTvApnIEJiN23DPr8/edit",
+    "keyA": [
+      {
+        "page": 34,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities."
+      },
+      {
+        "page": 34,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "*Detention, ISS, and OSS are an automatic Loss of Privilege."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 34,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities."
+      },
+      {
+        "page": 34,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "*Detention, ISS, and OSS are an automatic Loss of Privilege."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities.",
+        "page": 34,
+        "status": "conflict"
+      },
+      {
+        "quote": "*Detention, ISS, and OSS are an automatic Loss of Privilege.",
+        "page": 34,
+        "status": "conflict"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 34,
+        "quote": "Loss of School Privileges includes no attendance and/or participation in recess, school assemblies, or extracurricular activities.",
+        "call": "right"
+      },
+      {
+        "page": 34,
+        "quote": "*Detention, ISS, and OSS are an automatic Loss of Privilege.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "9af9d6be690c47b3",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Middle School Student Handbook",
+    "url": "https://www.geneva304.org/Downloads/Geneva%20Middle%20School%20Handbook%2026-272.pdf",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 34,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Students who do not meet these expectations may be assigned an alternative lunch setting or other consequences at the discretion of school staff."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students who do not meet these expectations may be assigned an alternative lunch setting or other consequences at the discretion of school staff.",
+        "page": 34,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "09aa62278fc0a23c",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "GMS Handbook 2025/2026.docx",
+    "url": "https://resources.finalsite.net/images/v1758548935/queenbee16org/bbvf9vk4hutesczxdvac/GMSHandbook2025_2026docx.pdf",
+    "keyA": [
+      {
+        "page": 2,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Recess: 11:25 - 11:50"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 2,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Recess: 11:25 - 11:50"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Recess: 11:25 - 11:50",
+        "page": 2,
+        "status": "other"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 2,
+        "quote": "Recess: 11:25 - 11:50",
+        "call": "other"
+      }
+    ]
+  },
+  {
+    "docId": "81855a42f2ef5dfa",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "2026-2027 Student Handbook",
+    "url": "https://www.geneva304.org/Downloads/Geneva%20Elementary%20Handbook%2026-272.pdf?v=0",
+    "keyA": [
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "other",
+        "quote": "(NOTE: Lunch and recess times may NOT be included in the minimum time requirements for students)"
+      }
+    ],
+    "keyB": [
+      {
+        "page": 11,
+        "status": "conflict",
+        "part": "other",
+        "quote": "(NOTE: Lunch and recess times may NOT be included in the minimum time requirements for students)"
+      },
+      {
+        "page": 11,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students may be excused from class participation in physical education and/or recess for up to three consecutive days by submitting a parent note."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "(NOTE: Lunch and recess times may NOT be included in the minimum time requirements for students)",
+        "page": 11,
+        "status": "unsure"
+      },
+      {
+        "quote": "Students may be excused from class participation in physical education and/or recess for up to three consecutive days by submitting a parent note.",
+        "page": 11,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 11,
+        "quote": "(NOTE: Lunch and recess times may NOT be included in the minimum time requirements for students)",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "27003d235e48d8a9",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Harlem School District 122 - District Student Handbook",
+    "url": "https://www.harlem122.org/district/parentsguardians/district-student-handbook",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 38,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Withdrawal of privileges"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Withdrawal of privileges",
+        "page": 38,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "4b13a9b02f5adb69",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "ESP Handbook 26-27",
+    "url": "https://docs.google.com/document/d/1LcTWwT1miXbTnfziZvawnOqpvbJLCmOMuMJ2I7E5AS4/edit",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": []
+  },
+  {
+    "docId": "2ceb4e7eddf62f08",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "WB Parent/Student Handbook 2026-2027sy",
+    "url": "https://docs.google.com/document/d/1WfFk61CcBTpyPtJkNoAuebahOZJlQvm9tUwDoZYo0Dc/edit",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 16,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Detentions may be assigned during lunch periods, before school, or after school."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Detentions may be assigned during lunch periods, before school, or after school.",
+        "page": 16,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 12,
+        "quote": "Due to severe weather conditions, depending on the time of the year, if the heat index or wind chill is within the red zone on the Child Care Weather Chart, we will cancel outdoor recess/sporting events.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "ef2ca2dbd6f50b82",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "EPS Student-Parent Handbook 26-27",
+    "url": "https://docs.google.com/document/d/1EBV-C7VHi3NtuC0Mx_9rnPNL0yXSaSl3TJxg8qAhOBw/edit",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 27,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Withholding of privileges."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Withholding of privileges.",
+        "page": 27,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 27,
+        "quote": "3. Withholding of privileges.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "42b2744afe94d257",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Y27 Polaris Family Handbook",
+    "url": "https://www.pcachicago.org/wp-content/uploads/2026/10/Y27-Polaris-Family-Handbook.pdf",
+    "keyA": [
+      {
+        "page": 19,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Restorative Conversation – Restorative conversation is the time outside of the academic day (lunch, recess, free choice, etc) for a student to meet with the Crew teacher to reflect on the impact of student’s behavior."
+      },
+      {
+        "page": 20,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Conflict Resolution - When two students are in conflict, outside of the academic day (lunch, recess, free choice, etc.) teachers facilitate a peace circle using restorative conversation sentence stems and/or the 4 Part Apology in effort to teach those in conflict to communicate effectively to resolve conflict, build empathy and understanding, clear up misunderstandings, and prevent further conflict."
+      },
+      {
+        "page": 31,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "● Reflection during lunch, recess, free choice etc."
+      },
+      {
+        "page": 32,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "● Reflection during lunch, recess, free choice etc."
+      },
+      {
+        "page": 32,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "● Reflection during lunch, recess, free choice etc."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 19,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Restorative Conversation – Restorative conversation is the time outside of the academic day (lunch, recess, free choice, etc) for a student to meet with the Crew teacher to reflect on the impact of student's behavior."
+      },
+      {
+        "page": 20,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Conflict Resolution - When two students are in conflict, outside of the academic day (lunch, recess, free choice, etc.) teachers facilitate a peace circle using restorative conversation sentence stems and/or the 4 Part Apology in effort to teach those in conflict to communicate effectively to resolve conflict, build empathy and understanding, clear up misunderstandings, and prevent further conflict."
+      },
+      {
+        "page": 20,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "A skill-building in-school suspension is the removal of a student from his/her regular educational schedule for more than 60 minutes of the school day to an alternative supervised classroom inside the school building to engage in structured activities that develop academic, social, emotional, and/or behavioral skills."
+      },
+      {
+        "page": 31,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Reflection during lunch, recess, free choice etc."
+      },
+      {
+        "page": 32,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Reflection during lunch, recess, free choice etc."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Restorative Conversation – Restorative conversation is the time outside of the academic day (lunch, recess, free choice, etc) for a student to meet with the Crew teacher to reflect on the impact of student’s behavior.",
+        "page": 19,
+        "status": "unsure"
+      },
+      {
+        "quote": "● Reflection during lunch, recess, free choice etc.",
+        "page": 31,
+        "status": "conflict"
+      },
+      {
+        "quote": "A skill-building in-school suspension is the removal of a student from his/her regular educational schedule for more than 60 minutes of the school day to an alternative supervised classroom inside the school building to engage in structured activities that develop academic, social, emotional, and/or behavioral skills.",
+        "page": 20,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 19,
+        "quote": "Restorative conversation is the time outside of the academic day (lunch, recess, free choice, etc) for a student to meet with the Crew teacher to reflect on the impact of student’s behavior.",
+        "call": "unsure"
+      },
+      {
+        "page": 31,
+        "quote": "● Reflection during lunch, recess, free choice etc.",
+        "call": "right"
+      },
+      {
+        "page": 32,
+        "quote": "● Reflection during lunch, recess, free choice etc.",
+        "call": "right"
+      },
+      {
+        "page": 33,
+        "quote": "● Reflection during lunch, recess, free choice etc.",
+        "call": "right"
+      }
+    ]
+  },
+  {
+    "docId": "d82888568227cb84",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "2026-2027 Student Handbook Odin 722 .docx",
+    "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/1364/Opsd/a92a101b-74c6-4d9c-9434-20457ac7f520/2026-2027-Student-Handbook-Odin-722-.docx.pdf?disposition=inline",
+    "keyA": [],
+    "keyB": [],
+    "agreedRecess": [],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 33,
+        "quote": "Students will still be given unrestricted time for recess if legally required.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "a5de973b8d2e21da",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "Darien 61- Parent-Student Handbook",
+    "url": "https://docs.google.com/document/d/1qwekPGXwWzTzqHA26ZFCt_DOkUAMhZuEZSHITQATZkQ/edit",
+    "keyA": [
+      {
+        "page": 50,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Students will have recess on a daily basis at DeLay and Lace (unless PE is scheduled), and will go outside when the weather permits."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 50,
+        "status": "conflict",
+        "part": "other",
+        "quote": "Students will have recess on a daily basis at DeLay and Lace (unless PE is scheduled), and will go outside when the weather permits."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Students will have recess on a daily basis at DeLay and Lace (unless PE is scheduled), and will go outside when the weather permits.",
+        "page": 50,
+        "status": "other"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 50,
+        "quote": "Students will have recess on a daily basis at DeLay and Lace (unless PE is scheduled), and will go outside when the weather permits.",
+        "call": "other"
+      }
+    ]
+  },
+  {
+    "docId": "8ff6c258e21a3738",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "*District 102 Student Handbook 26-27",
+    "url": "https://docs.google.com/document/d/1gbajX1yU0tfTVudMpfB6b9nmbIwV93yVkJ2aTk56Fow/edit",
+    "keyA": [
+      {
+        "page": 53,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Assign to alternative location for class, recess or lunch"
+      },
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students returning from lunch may not take part in recess activities."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 15,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students returning from lunch may not take part in recess activities."
+      },
+      {
+        "page": 53,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "Assign to alternative location for class, recess or lunch"
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Assign to alternative location for class, recess or lunch",
+        "page": 53,
+        "status": "conflict"
+      },
+      {
+        "quote": "Students returning from lunch may not take part in recess activities.",
+        "page": 15,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 53,
+        "quote": "Assign to alternative location for class, recess or lunch",
+        "call": "right"
+      },
+      {
+        "page": 15,
+        "quote": "Students returning from lunch may not take part in recess activities.",
+        "call": "unsure"
+      }
+    ]
+  },
+  {
+    "docId": "b865379e15537e7e",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "ParentStudentHandbook9-8-26_English.pdf",
+    "url": "https://resources.finalsite.net/images/v1788897342/esd20org/ktrnz0emofsvah12599y/ParentStudentHandbook9-8-26_English.pdf",
+    "keyA": [],
+    "keyB": [
+      {
+        "page": 23,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "Behavior consequences are defined as removing or detaining a student from their regularly scheduled activities due to misconduct."
+      },
+      {
+        "page": 23,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "The student will serve an in-school suspension in the office with the opportunity to complete their class work."
+      },
+      {
+        "page": 28,
+        "status": "unsure",
+        "part": "recess-taken-away",
+        "quote": "The school administrators may exercise one or more of several options in dealing with the student: counseling, telephoning parents/guardians, assigning detentions, placing the student on the \"No-Privilege List,\" prescribing a period of in-school disciplinary supervision, sending the student home for the remainder of the school day, or, in the case of repeated or severe misconduct, suspending or expelling the student from school in accordance with The School Code of Illinois and existing statutes."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "Behavior consequences are defined as removing or detaining a student from their regularly scheduled activities due to misconduct.",
+        "page": 23,
+        "status": "unsure"
+      },
+      {
+        "quote": "The student will serve an in-school suspension in the office with the opportunity to complete their class work.",
+        "page": 23,
+        "status": "unsure"
+      },
+      {
+        "quote": "The school administrators may exercise one or more of several options in dealing with the student: counseling, telephoning parents/guardians, assigning detentions, placing the student on the \"No-Privilege List,\" prescribing a period of in-school disciplinary supervision, sending the student home for the remainder of the school day, or, in the case of repeated or severe misconduct, suspending or expelling the student from school in accordance with The School Code of Illinois and existing statutes.",
+        "page": 28,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 23,
+        "quote": "Behavior consequences are defined as removing or detaining a student from their regularly scheduled activities due to misconduct.",
+        "call": "unsure"
+      },
+      {
+        "page": 28,
+        "quote": "Students who violate the established rules and procedures and are not willing to cooperate with the faculty and sponsors should not expect to participate in special school activities; which may include class trips, class events, games, and assemblies.",
+        "call": "wrong"
+      }
+    ]
+  },
+  {
+    "docId": "1ad979d5e91c7393",
+    "state": "IL",
+    "stratum": "clean",
+    "title": "ParentHandbookKingsley26-27.pdf",
+    "url": "https://resources.finalsite.net/images/v1785512181/naperville203org/ltpd7o4m08ctrxce4xqr/ParentHandbookKingsley26-27.pdf",
+    "keyA": [
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "If a student behaves in a manner that causes safety concerns or refuses to follow directions, he/she may be removed from the playground and sent to the office."
+      }
+    ],
+    "keyB": [
+      {
+        "page": 7,
+        "status": "unsure",
+        "part": "other",
+        "quote": "Students also have access to 30 minutes of recess each day, which may occur all at once or split between two recess periods."
+      },
+      {
+        "page": 8,
+        "status": "conflict",
+        "part": "recess-taken-away",
+        "quote": "If a student behaves in a manner that causes safety concerns or refuses to follow directions, he/she may be removed from the playground and sent to the office."
+      }
+    ],
+    "agreedRecess": [
+      {
+        "quote": "If a student behaves in a manner that causes safety concerns or refuses to follow directions, he/she may be removed from the playground and sent to the office.",
+        "page": 8,
+        "status": "conflict"
+      },
+      {
+        "quote": "Students also have access to 30 minutes of recess each day, which may occur all at once or split between two recess periods.",
+        "page": 7,
+        "status": "unsure"
+      }
+    ],
+    "by-the-book": [],
+    "by-the-book-with-worth-a-look": [],
+    "plain-ai": [
+      {
+        "page": 8,
+        "quote": "If a student behaves in a manner that causes safety concerns or refuses to follow directions, he/she may be removed from the playground and sent to the office.",
+        "call": "right"
+      }
+    ]
+  }
+]

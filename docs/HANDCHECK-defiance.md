@@ -9,7 +9,7 @@ Checked by Claude Code (lane claude-f) on Nov 27, 2026, about 4:40 PM PT. Prompt
 - I pulled the text out with the pipeline's own code (`pipeline/text/extract.ts`: `extractPdf`, `extractDocx`), so page numbers match ours. For the one Word file (#10), a "page" is the pipeline's ~3,000-character part.
 - I searched every page for the passage, then read the whole table row or paragraph around it.
 - I also searched the whole file for: 48910, "teacher may suspend", "suspended from class", "in lieu of suspension", "legally authorized", "except as provided by law", SB 274, 48900(k).
-- No AI was used and nothing was spent. Engine, bench and data files weren't changed.
+- Claude Code, an AI assistant, did the reading; no paid AI calls were made and nothing was spent. Engine, bench and data files weren't changed.
 
 **Law used:**
 - California **EC § 48900(k)** (`engine/laws/edc-48900.md`): "Except as provided in Section 48910", no suspension for disrupting school activities or willful defiance. This covers K–5, grades 6–8 (until July 1, 2029) and grades 9–12 (from July 1, 2024, until July 1, 2029).
@@ -80,7 +80,7 @@ Checked by Claude Code (lane claude-f) on Nov 27, 2026, about 4:50 PM PT. Prompt
 **Source list:** the 15-row table in the lead's handoff `_coord/handoffs/2026-11-27-1638--genhacks--claude--defiance-reask.md`.
 - 8 of the 15 use the same file and passage as Part 1, so I reuse those verdicts.
 - I checked the **7 new ones** the same way as Part 1: fresh download (all HTTP 200), `extractPdf`, find the quote, read the row or paragraph, and search the file for 48910, "willful defiance", "48900 (k)", "prohibited by law" and similar.
-- No AI, $0.
+- Read by Claude Code, an AI assistant; no paid AI calls, $0.
 
 | Lead # | School (lead's row) · grades | Year · page | Part 1 # | What the text says | Verdict | Why |
 |---|---|---|---|---|---|---|

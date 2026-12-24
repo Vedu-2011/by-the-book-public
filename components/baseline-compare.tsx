@@ -43,7 +43,7 @@ function Table({ label, head, children }: { label: string; head: string[]; child
     <div className="paper mt-4 overflow-x-auto" tabIndex={0} aria-label={label}>
       <table className="tnum w-full min-w-[40rem] text-left text-[0.95rem]">
         <caption className="sr-only">{label}</caption>
-        <thead className="bg-chalk-deep">
+        <thead className="bg-desk">
           <tr>
             {head.map((h, i) => (
               <th key={h} scope="col" className={`px-4 py-2.5 align-bottom leading-tight ${i > 0 ? "text-right" : ""}`}>
@@ -80,7 +80,7 @@ function SearchRows({ rows, rules }: { rows: readonly BaselineSearchRow[]; rules
         head={[c("law"), c("handbooks"), c("handbooksClear"), c("pages"), c("pagesClear")]}
       >
         {rows.map((row) => (
-          <tr key={`${row.ruleId}-${row.state}-${row.word}`} className="odd:bg-paper even:bg-chalk">
+          <tr key={`${row.ruleId}-${row.state}-${row.word}`} className="odd:bg-paper even:bg-page">
             <RowHead
               title={
                 <>
@@ -138,7 +138,7 @@ function PassageRows({ file, rules }: { file: BaselineFile; rules: readonly Rule
             <h4 className="font-semibold">{caption}</h4>
             <Table label={caption} head={[c("system"), c("right"), c("decided"), c("quotes")]}>
               {group.rows.map((row) => (
-                <tr key={`${row.system}-${row.keyName}`} className="odd:bg-paper even:bg-chalk">
+                <tr key={`${row.system}-${row.keyName}`} className="odd:bg-paper even:bg-page">
                   <RowHead
                     title={
                       <>
@@ -211,7 +211,7 @@ function HandbookRows({ file }: { file: BaselineFile }) {
         head={[c("system"), c("found"), c("onPage"), c("flags"), c("usd"), c("seconds")]}
       >
         {file.handbooks.rows.map((row) => (
-          <tr key={row.system} className="odd:bg-paper even:bg-chalk">
+          <tr key={row.system} className="odd:bg-paper even:bg-page">
             <RowHead title={systemName(row.system)} sentence={handbookSentence(row)} />
             <td className={CELL}>{t("baseline.of", { a: n(row.foundKnown), b: n(row.ofKnown) })}</td>
             <td className={CELL}>

@@ -1,0 +1,5 @@
+{"at":"2026-12-24T01:41:39.967Z","state":"mn","key":"opus","model":"claude-opus-5-5","attempt":1,"inputTokens":4955,"outputTokens":5851,"stop":"end_turn","usd":0.13684}
+{"at":"2026-12-24T01:42:18.600Z","state":"mn","key":"sonnet","model":"claude-sonnet-5-5","attempt":1,"inputTokens":3642,"outputTokens":5637,"stop":"end_turn","usd":0.063654}
+{"at":"2026-12-24T01:42:43.606Z","state":"ok","key":"opus","model":"claude-opus-5-5","attempt":1,"inputTokens":3815,"outputTokens":2921,"stop":"end_turn","usd":0.07368}
+{"at":"2026-12-24T01:42:49.916Z","state":"ok","key":"sonnet","model":"claude-sonnet-5-5","attempt":1,"inputTokens":2104,"outputTokens":647,"stop":"refusal","usd":0.010678}
+{"at":"2026-12-24T01:43:08.055Z","state":"ok","key":"sonnet","model":"claude-sonnet-5-5","attempt":2,"inputTokens":2104,"outputTokens":2468,"stop":"end_turn","usd":0.028888}

@@ -116,7 +116,8 @@ function resultBlock(view: ResultView, url: string | null): HTMLElement {
     }
     box.append(el("p", { className: "small", text: [view.pagesRead, view.pageLimit].filter(Boolean).join(" ") }));
   }
-  if (url) box.append(el("p", { className: "small" }, [outLink(fullCheckLink(url), POPUP_TEXT.fullCheck)]));
+  if (view.kind === "cant_tell" && view.link) box.append(el("p", { className: "small" }, [outLink(view.link.href, view.link.text)]));
+  else if (url) box.append(el("p", { className: "small" }, [outLink(fullCheckLink(url), POPUP_TEXT.fullCheck)]));
   return box;
 }
 

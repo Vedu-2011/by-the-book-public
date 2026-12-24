@@ -39,10 +39,12 @@ export function FirstProof({ finding, doc, school, rule, excerpt, picture, showW
   return (
     <section aria-labelledby="first-proof" className="flex flex-col gap-2" data-testid="first-proof">
       {/* On a phone the heading is read aloud only, so the example and its law fit on the first screen. */}
-      <h2 id="first-proof" className="text-[0.95rem] font-semibold text-ink-soft max-sm:sr-only">
+      <h2 id="first-proof" className="sr-only">
         {t("home.proofEyebrow")}
       </h2>
+            <div className="proof-panel relative z-10" data-tilt>
       <HandbookPage
+        note={rule ? <span lang="en">{rule.law.cite}</span> : undefined}
         title={displayTitle(doc)}
         pageLabel={pageLabel}
         quote={finding.quote}
@@ -73,7 +75,7 @@ export function FirstProof({ finding, doc, school, rule, excerpt, picture, showW
             the law slip below. Codex review, polish 2. */}
         {rule && excerpt && !/\brestrict/i.test(finding.quote) && (
           <div className="mb-2 sm:hidden" data-testid="first-proof-law-words">
-            <blockquote lang="en" className="font-book text-[0.95rem] leading-[1.45] whitespace-pre-line text-ink">
+            <blockquote lang="en" className="font-law text-[0.95rem] leading-[1.45] whitespace-pre-line text-ink">
               {excerpt}
             </blockquote>
             <a href={rule.law.url} className="mt-1 inline-block font-semibold text-ink underline" rel="noopener noreferrer">
@@ -112,12 +114,14 @@ export function FirstProof({ finding, doc, school, rule, excerpt, picture, showW
         )}
         <p className="mt-1 text-ink-soft">{t("home.proofPosted")}</p>
       </HandbookPage>
+      </div>
 
       {rule && (
         <>
           {/* Laptop: the law's own words. (Phone: the short law line sits under the quote, above the fold.) */}
+          <div data-part="law">
           <LawSlip
-            className="hidden !py-0.5 !pr-0 !pl-5 sm:block [&>p:first-child]:text-[0.95rem] [&_blockquote]:mt-1.5 [&_blockquote]:text-[0.95rem] [&_blockquote]:leading-[1.45]"
+            className="mt-3 hidden !px-6 !pt-5 !pb-4 sm:block [&_blockquote]:mt-1.5 [&_blockquote]:text-[0.95rem] [&_blockquote]:leading-[1.45] [&>p:nth-child(2)]:text-[0.95rem]"
             heading={t("home.proofLawSays", { cite: rule.law.cite, date: formatDate(rule.law.fetchedAt) })}
             excerpt={excerpt}
           >
@@ -127,14 +131,15 @@ export function FirstProof({ finding, doc, school, rule, excerpt, picture, showW
               </a>
             </p>
           </LawSlip>
+          </div>
           {/* The verdict last on the example, in the accent (PLAN.md: sentence, then law, then verdict). */}
-          <p className="verdict font-semibold" data-testid="first-proof-verdict">
+          <p className="verdict mt-1 font-bold" data-part="act" data-testid="first-proof-verdict">
             {t("school.conflictLine", { cite: rule.law.cite })}
           </p>
         </>
       )}
 
-      <p className="flex flex-wrap gap-3">
+      <p className="flex flex-wrap gap-3" data-part="act">
         <a href={pdf} className={BUTTON_DARK} rel="noopener noreferrer" data-testid="first-proof-pdf">
           <span className="sm:hidden">{t("home.proofCheckYourself")}</span>
           <span className="hidden sm:inline">{t("home.proofOpenPdf", { page: finding.page })}</span>
@@ -169,7 +174,7 @@ export function LiveCheckBox() {
           inputMode="url"
           required
           placeholder={t("home.checkPlaceholder")}
-          className="min-w-0 flex-1 rounded-[4px] bg-paper px-4 py-3 text-ink shadow-[inset_0_0_0_2px_var(--ink)] placeholder:text-ink-soft"
+          className="min-w-0 flex-1 rounded-[12px] bg-paper px-4 py-3 text-ink shadow-[0_0_0_1px_rgb(18_24_33/0.1),0_18px_40px_-24px_rgb(200_33_27/0.5)] placeholder:text-ink-soft"
         />
         <button type="submit" className={BUTTON_DARK}>
           {t("home.checkButton")}
@@ -204,13 +209,13 @@ export function ChatbotStrip({ strip }: { strip: Strip }) {
   ];
   return (
     <section aria-labelledby="chatbot-strip" data-testid="chatbot-strip">
-      <h2 id="chatbot-strip" className="rule-top display text-[1.6rem] leading-tight sm:text-[2rem]">
+      <h2 id="chatbot-strip" className="rule-top display section-title">
         {t("home.stripTitle")}
       </h2>
       <div className="mt-5">
         <table className="w-full text-left text-[0.95rem] sm:text-base">
           <thead>
-            <tr className="text-[0.95rem] text-ink-soft shadow-[inset_0_-2px_0_var(--ink)]">
+            <tr className="text-[0.95rem] text-ink-soft">
               <th scope="col" className="pr-4 font-semibold">
                 <span className="sr-only">{t("home.stripMeasure")}</span>
               </th>
@@ -222,9 +227,9 @@ export function ChatbotStrip({ strip }: { strip: Strip }) {
               </th>
             </tr>
           </thead>
-          <tbody>
+          <tbody data-rows>
             {rows.map((row) => (
-              <tr key={row.label} className="even:bg-chalk-deep">
+              <tr key={row.label} className="home-row">
                 <th scope="row" className="py-3 pr-2 pl-3 font-semibold sm:pr-4 sm:pl-4">
                   {row.label}
                 </th>
@@ -267,7 +272,7 @@ export function RulesTable({ rows }: { rows: readonly RuleRow[] }) {
   const drafts = rows.filter((row) => !row.on);
   return (
     <section aria-labelledby="rules" data-testid="rules-table">
-      <h2 id="rules" className="rule-top display text-[1.75rem] leading-tight sm:text-[2.25rem]">
+      <h2 id="rules" className="rule-top display section-title">
         {t("home.rulesTitle")}
       </h2>
       {live.length > 0 && (
@@ -291,9 +296,9 @@ export function RulesTable({ rows }: { rows: readonly RuleRow[] }) {
 
 function RulesRows({ rows }: { rows: readonly RuleRow[] }) {
   return (
-    <table className="w-full min-w-[40rem] text-left">
+    <table className="rules-table w-full min-w-[40rem] text-left">
       <thead>
-        <tr className="text-[0.95rem] text-ink-soft shadow-[inset_0_-2px_0_var(--ink)]">
+        <tr className="text-[0.95rem] text-ink-soft">
           {(["rulesRule", "rulesCite", "rulesState", "rulesStatus", "rulesFound"] as const).map((k) => (
             <th key={k} scope="col" className="px-4 font-semibold">
               {t(`home.${k}`)}
@@ -301,11 +306,11 @@ function RulesRows({ rows }: { rows: readonly RuleRow[] }) {
           ))}
         </tr>
       </thead>
-      <tbody>
+      <tbody data-rows>
         {rows.map((row) => {
           const name = lawName(row);
           return (
-            <tr key={row.id} className={row.on ? "even:bg-chalk-deep" : "text-ink-soft even:bg-chalk-deep"}>
+            <tr key={row.id} className={row.on ? "home-row" : "home-row text-ink-soft"}>
               <th scope="row" className="px-4 py-3 font-semibold">
                 {row.on ? (
                   <Link href={href(`/rule/${row.id}`)} className="text-ink underline" lang={name.lang}>

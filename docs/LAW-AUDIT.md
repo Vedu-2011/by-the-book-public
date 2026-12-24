@@ -199,7 +199,7 @@ headline counts handbook families, so the headline column comes from `headline.t
   (July 1, 2024) is met by every clear finding: none comes from a handbook before 2024-25.
 - Illinois handbooks read with a year before 2025-26: 34. The card's year test skipped them. With the 2021 start
   they would be checked; I did not run that, so I don't know how many findings it would add.
-- The hand-read defiance quotes, with the reason for each, are in counts.json → handRead. The 41-finding sentence is
+- The defiance quotes that Claude Code (an AI assistant) read, with the reason for each, are in counts.json → handRead. The 41-finding sentence is
   from the "Administrators' Responsibilities" list of one handbook (docId 01766fd3ff7eb469). I read the text
   around every quote in the "not a conflict" and "unclear" groups.
 

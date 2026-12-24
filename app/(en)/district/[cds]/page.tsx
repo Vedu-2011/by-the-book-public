@@ -26,6 +26,10 @@ import { schoolStatus, type SchoolStatus } from "@/lib/ui/school-status";
 import { DocFile } from "@/components/doc-file";
 import { displayTitle } from "@/lib/ui/doc-title";
 
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
+
 const PRERENDER_CAP = 200;
 
 export function generateStaticParams() {
@@ -69,13 +73,13 @@ function sharedFinding(findings: Finding[], level: Finding["level"]): { finding:
 }
 
 const STATUS_STYLE: Record<SchoolStatus, string> = {
-  clear: "bg-ink text-marker",
-  possible: "bg-marker-soft text-ink",
+  clear: "bg-ink text-pen-tint",
+  possible: "bg-pen-wash text-ink",
   fixed: "bg-fixed-soft text-fixed",
-  none_found: "bg-chalk-deep text-ink",
-  no_handbook: "bg-chalk-deep text-ink-soft",
-  unreadable: "bg-chalk-deep text-ink-soft",
-  not_checked: "bg-chalk-deep text-ink-soft",
+  none_found: "bg-desk text-ink",
+  no_handbook: "bg-desk text-ink-soft",
+  unreadable: "bg-desk text-ink-soft",
+  not_checked: "bg-desk text-ink-soft",
 };
 
 // params are awaited outside Suspense, like the school page: one finished HTML page per prerendered id (audit P2).
@@ -165,7 +169,7 @@ async function DistrictContent({ params }: { params: PageProps<"/district/[cds]"
                 : t("district.sharedMany", { n: shared.schools, total: schools.length })}
             </p>
             {sharedMaybe && (
-              <p className="mt-3 inline-flex tag bg-marker-soft">
+              <p className="mt-3 inline-flex tag bg-pen-wash">
                 {t("school.level.possible")}
               </p>
             )}
@@ -225,7 +229,7 @@ async function DistrictContent({ params }: { params: PageProps<"/district/[cds]"
             <li key={school.cds}>
               <Link
                 href={href(`/school/${school.cds}`)}
-                className="flex h-full flex-col gap-1.5 rounded-lg bg-paper px-5 py-4 no-underline transition-colors hover:bg-marker-soft focus-visible:bg-marker-soft"
+                className="flex h-full flex-col gap-1.5 rounded-lg bg-paper px-5 py-4 no-underline transition-colors hover:bg-pen-wash focus-visible:bg-pen-wash"
               >
                 <span className="font-bold">{school.name}</span>
                 <span className="text-[0.95rem] text-ink-soft">

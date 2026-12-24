@@ -1,0 +1,293 @@
+{
+  "rule": "ok-recess",
+  "cardStatus": "on",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-24T01:44:34.307Z",
+  "passages": 28,
+  "split": {
+    "dev": 0,
+    "frozen": 28
+  },
+  "sampleCoverage": {
+    "frozen": {
+      "sampled": 28,
+      "scored": 28,
+      "skipped": 0,
+      "missingDecision": 0
+    }
+  },
+  "sample": {
+    "source": "bench/census/ok/to-label.csv",
+    "seed": 190730,
+    "card": "f52ba56a7",
+    "note": "Census sample frozen before this test; every row is hidden (none used to tune the reader). The engine's answer per row is its saved finding at that card, matched on handbook link and page."
+  },
+  "engine": {
+    "decided": 28,
+    "missing": 0,
+    "levels": {
+      "clear": 7,
+      "possible": 0,
+      "none": 21
+    }
+  },
+  "keys": [
+    {
+      "id": "opus",
+      "kind": "ai",
+      "labeled": 28,
+      "labelers": {
+        "Claude Opus 5.5 (blind, census guide prompt)": 28
+      },
+      "blind": true,
+      "note": "Claude Opus 5.5, prompt = the census reading guide (law, three answers, worked examples). Saw only passage id, text and page."
+    },
+    {
+      "id": "sonnet",
+      "kind": "ai",
+      "labeled": 28,
+      "labelers": {
+        "Claude Sonnet 5.5 (blind, short statute-only prompt)": 28
+      },
+      "blind": true,
+      "note": "Claude Sonnet 5.5, a different short prompt: the statute text and a scope line only, no examples. Saw only passage id and text. Second key is a second Claude model, not Codex (Codex review limit until Dec 27)."
+    }
+  ],
+  "keyAgreement": {
+    "opusSonnet": {
+      "bothLabeled": 28,
+      "agree": 27,
+      "conflictVsNot": 0
+    }
+  },
+  "skipped": [],
+  "scores": {
+    "opus": {
+      "dev": {
+        "labeled": 0,
+        "decided": 0,
+        "unclear": 0,
+        "conflicts": 0,
+        "clear": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "clearOrPossible": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      },
+      "frozen": {
+        "labeled": 28,
+        "decided": 28,
+        "unclear": 0,
+        "conflicts": 7,
+        "clear": {
+          "predicted": 7,
+          "truePositive": 7,
+          "precision": 1,
+          "recall": 1
+        },
+        "clearOrPossible": {
+          "predicted": 7,
+          "truePositive": 7,
+          "precision": 1,
+          "recall": 1
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 7,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 21,
+            "unclear": 0
+          }
+        }
+      },
+      "publishedClear": {
+        "labeled": 5,
+        "decided": 5,
+        "unclear": 0,
+        "conflicts": 5,
+        "clear": {
+          "predicted": 5,
+          "truePositive": 5,
+          "precision": 1,
+          "recall": 1
+        },
+        "clearOrPossible": {
+          "predicted": 5,
+          "truePositive": 5,
+          "precision": 1,
+          "recall": 1
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 5,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      }
+    },
+    "sonnet": {
+      "dev": {
+        "labeled": 0,
+        "decided": 0,
+        "unclear": 0,
+        "conflicts": 0,
+        "clear": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "clearOrPossible": {
+          "predicted": 0,
+          "truePositive": 0,
+          "precision": null,
+          "recall": null
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      },
+      "frozen": {
+        "labeled": 28,
+        "decided": 27,
+        "unclear": 1,
+        "conflicts": 6,
+        "clear": {
+          "predicted": 6,
+          "truePositive": 6,
+          "precision": 1,
+          "recall": 1
+        },
+        "clearOrPossible": {
+          "predicted": 6,
+          "truePositive": 6,
+          "precision": 1,
+          "recall": 1
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 6,
+            "not": 0,
+            "unclear": 1
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 21,
+            "unclear": 0
+          }
+        }
+      },
+      "publishedClear": {
+        "labeled": 5,
+        "decided": 5,
+        "unclear": 0,
+        "conflicts": 5,
+        "clear": {
+          "predicted": 5,
+          "truePositive": 5,
+          "precision": 1,
+          "recall": 1
+        },
+        "clearOrPossible": {
+          "predicted": 5,
+          "truePositive": 5,
+          "precision": 1,
+          "recall": 1
+        },
+        "matrix": {
+          "clear": {
+            "conflict": 5,
+            "not": 0,
+            "unclear": 0
+          },
+          "possible": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          },
+          "none": {
+            "conflict": 0,
+            "not": 0,
+            "unclear": 0
+          }
+        }
+      }
+    }
+  },
+  "clearCallsBothDecided": 6,
+  "publishedClear": {
+    "passages": 5,
+    "note": "Rows with a clear finding the live site shows (after the census readers' check). Extra context only; the gate uses all clear calls."
+  },
+  "gate": {
+    "rule": "precision of \"clear\" ≥ 0.9 on the hidden set against two AI keys (≥ 20 decided each, ≥ 10 clear calls both keys decided)",
+    "passed": false,
+    "reason": "opus (hidden set): precision of clear is 100.0% on 28 decided passages; sonnet (hidden set): precision of clear is 100.0% on 27 decided passages; only 6 clear calls on the hidden set that both AI keys decided (need 10)"
+  },
+  "state": "OK",
+  "publicWording": null,
+  "benchmarked": false
+}

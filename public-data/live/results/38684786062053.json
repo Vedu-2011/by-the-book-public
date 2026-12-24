@@ -1,35 +1,7 @@
 {
   "cds": "38684786062053",
-  "state": "findings",
-  "findings": [
-    {
-      "id": "38684786062053:e6b1c257e155af52:defiance-suspension:p69",
-      "cds": "38684786062053",
-      "docId": "e6b1c257e155af52",
-      "ruleId": "defiance-suspension",
-      "level": "possible",
-      "quote": "suspension solely for defiance/disruption, for suspensions that are not mandatory or allowed by law for a first offense",
-      "page": 69,
-      "sourceUrl": "https://www.sfusd.edu/services/know-your-rights/student-family-handbook/chapter-3-family-resources-and-rights/36-lep-el-immigrant-undocumented-students-families",
-      "schoolYear": null,
-      "checks": {
-        "quoteInText": true,
-        "scopeOk": true,
-        "yearOk": true,
-        "noOverride": true,
-        "noPersonalData": true
-      },
-      "humanChecked": false,
-      "firstSeen": "2026-11-29T09:00:07.539Z",
-      "lastSeen": "2026-11-29T09:00:07.547Z",
-      "status": "open",
-      "handbookYear": null,
-      "newerVersionUnread": false,
-      "formerIds": [
-        "e6b1c257e155af52:defiance-suspension:69:suspension solely for defiance/d:school:38684786062053"
-      ]
-    }
-  ],
+  "state": "none_found",
+  "findings": [],
   "docs": [
     {
       "id": "540b37970105d07c",

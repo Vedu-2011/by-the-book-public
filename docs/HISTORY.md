@@ -5,7 +5,7 @@ Then we check, word for word, whether the same sentence is in each copy. No AI i
 run on Nov 28, 2026.
 
 Code: `pipeline/history/` (pure picking and verdict code) · `scripts/history.ts` (the run) · `scripts/history-spot.ts`
-(the hand check) · tests in `tests/pipeline/history/`. Output: `public-data/live/history/<row>.json` + `index.json`
+(the second check) · tests in `tests/pipeline/history/`. Output: `public-data/live/history/<row>.json` + `index.json`
 (schema: `HistorySchema` / `HistoryIndexSchema` in `lib/schema`). The older 300-finding version is `docs/ARCHIVE.md`.
 
 ## What is looked up
@@ -63,7 +63,8 @@ fills several of these, it is read once, so most rows have fewer than 5.
 - A saved copy shows what the file said on that day. It does not show what the school does.
 - 0 "removed in a later copy" is a real count, not a missing step: no row lost its sentence in a later readable copy.
 
-## Hand check (first 20 handbooks with copies)
+## Second check (first 20 handbooks with copies)
+A script does this one; no person read the copies.
 `npx tsx scripts/history-spot.ts 20` asks the Archive's own timemap list, which must list every picked copy. It
 then opens each copy through the Archive's display link (`if_`, not the `id_` link the run used) and checks the
 quote's first and last 6 words with a plain search. Result: 29 of 29 copies agree, 0 differ (saved in

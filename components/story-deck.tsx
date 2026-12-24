@@ -97,7 +97,7 @@ export function StoryDeck({ count, children, text }: StoryDeckProps) {
             onClick={() => go(current - 1)}
             disabled={current === 0}
             aria-label={text.prev}
-            className="flex size-10 items-center justify-center rounded-[4px] bg-chalk-deep text-ink disabled:opacity-40"
+            className="flex size-10 items-center justify-center rounded-[4px] bg-desk text-ink disabled:opacity-40"
           >
             <span aria-hidden>↑</span>
           </button>

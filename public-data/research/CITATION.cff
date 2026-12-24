@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below. The rows are sentences that appear to conflict with state law; they are not legal findings."
 title: "By the Book research dataset: public school handbook sentences that appear to conflict with state law (California, Illinois, Minnesota, Oklahoma)"
-version: 1.1.0
-date-released: 2026-12-21
+version: 1.2.0
+date-released: 2026-12-24
 type: dataset
 authors:
   - name: "By the Book contributors"

@@ -88,9 +88,24 @@ function eventStream(run: (emit: (event: CheckStreamEvent) => void) => Promise<v
   const encoder = new TextEncoder();
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
-      const emit = (event: CheckStreamEvent) => controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`));
+      // A visitor who closes the tab cancels the stream; writing after that throws. Drop those writes quietly
+      // instead of reporting them as an engine failure.
+      let open = true;
+      const emit = (event: CheckStreamEvent) => {
+        if (!open) return;
+        try {
+          controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`));
+        } catch {
+          open = false;
+        }
+      };
       await run(emit);
-      controller.close();
+      if (!open) return;
+      try {
+        controller.close();
+      } catch {
+        // Already cancelled by the visitor.
+      }
     },
   });
   return new Response(stream, {

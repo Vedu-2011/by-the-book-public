@@ -9,7 +9,7 @@ The two Google Docs were exported as PDF, so the page numbers are real pages. I 
 (the library the pipeline already uses). Then I searched every page for the exact quote and read the text around it.
 I also looked for words that would make the fee optional: donation, voluntary, regardless, no student, waiver, optional.
 The school year comes from the file itself: its cover or front pages, or dates in the text.
-No AI was used and nothing was spent. Engine and data files weren't changed.
+Claude Code, an AI assistant, did the reading; no paid AI calls were made and nothing was spent. Engine and data files weren't changed.
 
 **Law used:** Education Code §§ 49010–49011 (text in `docs/laws/pupil-fees.md`). An "educational activity" includes extracurricular activities.
 - A fee to take part, a required deposit, or a required purchase is a pupil fee (49010(b)).

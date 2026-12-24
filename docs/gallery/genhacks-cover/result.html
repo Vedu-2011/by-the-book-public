@@ -1,0 +1,46 @@
+<meta charset="utf-8"><style>
+@font-face{font-family:Archivo;font-weight:800;src:url(../../../app/_og/fonts/archivo-latin-800-normal.woff)}
+@font-face{font-family:Archivo;font-weight:600;src:url(../../../app/_og/fonts/archivo-latin-600-normal.woff)}
+@font-face{font-family:Literata;font-weight:400;src:url(../../../app/_og/fonts/literata-latin-400-normal.woff)}
+*{box-sizing:border-box;margin:0;padding:0}
+/* Result card: By the Book next to plain AI, one square per flag. All text sits in the middle 75%.
+   make-result.mjs fills the numbers and squares from public-data/live/whole-v2.json; nothing is typed here. */
+body{background:#faf8f3}
+.card{position:relative;width:1500px;height:1000px;overflow:hidden;background:#faf8f3;color:#1c1a17;font-family:Archivo,sans-serif;font-weight:600}
+.safe{position:absolute;left:190px;top:130px;width:1120px;transform-origin:0 0}
+.wide .card{width:1280px;height:720px}
+.wide .safe{left:160px;top:92px;width:1315px;transform:scale(.73)}
+.top{display:flex;justify-content:space-between;align-items:baseline;font-size:25px;color:#55514a}
+.brand{font-family:Literata,serif;font-weight:400;font-size:29px;color:#1c1a17}
+.brand i{font:600 22px Archivo;color:#55514a;margin-left:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+.num{font-weight:800;font-size:132px;line-height:1;letter-spacing:-5px;margin:26px 0 0 -6px;white-space:nowrap}
+.num small{font-size:66px;letter-spacing:-1.5px;font-weight:800}
+.btb{color:#a33a1a}
+.lab{font-size:29px;line-height:1.25;margin-top:8px}
+.sq{display:grid;gap:8px;margin-top:22px;justify-content:start}
+.a{grid-template-columns:repeat(14,27px)}.a b{height:27px}
+.b{grid-template-columns:repeat(22,17px);gap:6px;margin-top:12px}.b b{height:17px}
+.sq b{border-radius:4px;background:#1c1a17}
+.btbs b{background:#a33a1a}
+.sq b.no{background:#ddd7ca}
+.trade{font-weight:800;font-size:35px;letter-spacing:-.3px;margin-top:34px}
+.trade mark{background:#fbe3d6;color:inherit;padding:2px 8px;margin:0 -4px}
+.small{font-size:27px;margin-top:12px}
+.key{font-size:23px;line-height:1.3;color:#55514a;margin-top:18px}
+.wide .brand i{display:none}
+.note{font-size:23px;line-height:1.3;color:#55514a;margin-top:24px}
+</style>
+<body><div class="card"><div class="safe">
+<div class="top"><span>{{total}} whole handbooks not in my accuracy answer keys · recess rules</span><span class="brand">By the Book<i>{{pos}} / 15</i></span></div>
+<div class="two">
+ <div><div class="num btb">{{bR}} <small>of {{bO}}</small></div><div class="lab">By the Book's flags that were right</div><div class="sq a btbs">{{bFlags}}</div><div class="key">One square is one flag both keys could judge ({{bO}} of its {{bAll}}, {{pO}} of plain AI's {{pAll}}). Solid means right. By the Book's had already passed two AI readers, so its score is partly built in.</div></div>
+ <div><div class="num">{{pR}} <small>of {{pO}}</small></div><div class="lab">Plain AI's flags that were right</div><div class="sq a">{{pFlags}}</div></div>
+</div>
+<div class="trade"><mark>Plain AI found more</mark> of the conflicts</div>
+<div class="two">
+ <div><div class="small btb">By the Book found {{bC}} of {{of}}</div><div class="sq b btbs">{{bFound}}</div></div>
+ <div><div class="small">Plain AI found {{pC}} of {{of}}</div><div class="sq b">{{pFound}}</div></div>
+</div>
+<div class="note">Plain AI had the exact law text. The keys are two AIs, not a lawyer. I picked {{known}} handbooks where By the Book had a finding and {{clean}} where it had none, which helps it. This test does not show By the Book is more precise.</div>
+</div></div></body>

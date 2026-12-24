@@ -8,7 +8,9 @@ Every disagreement is listed for a person to review; this audit changes no answe
 
 The refreshed live comparison has 119 checked groups: 100 where every saved answer agrees and 19 with disagreement. It uses 268 sentence families and 54 families with comparable saved reads. See `public-data/live/consistency.json` for current generated details.
 
-## Earlier hand-checked audit
+## Earlier audit, read by an AI assistant
+
+Codex, an AI assistant and not a person, read the pages in this audit.
 
 The detailed examples and cause analysis below describe the earlier `next` snapshot at commit `be4048ba11a068f125fc4b01e731bbf41a94f7dd8`, which had 34 disagreement groups. They are retained as historical review notes; they do not describe the current generated counts.
 
@@ -26,7 +28,7 @@ The detailed examples and cause analysis below describe the earlier `next` snaps
 | Pair: clear / none | 2 |
 | Pair: possible / none | 11 |
 
-Answer-category totals overlap: a group with three answer levels appears in more than one row. The list below contains the previous hand-checked examples; the earlier generated list had 34 disagreements; the JSON publishes up to the 50 largest.
+Answer-category totals overlap: a group with three answer levels appears in more than one row. The list below contains the previous examples that Codex checked; the earlier generated list had 34 disagreements; the JSON publishes up to the 50 largest.
 
 ## Ten groups checked against handbook pages
 
@@ -179,7 +181,7 @@ This is a saved-output consistency check, not a correctness judgment. The match 
 
 ## What caused each difference
 
-The earlier regenerated comparison had 34 groups (21 clear/possible pairs, 2 clear/none pairs, and 11 possible/none pairs; groups with three levels overlap these pair totals). I read the saved extracted text for all 27 distinct source pages linked by the 34 groups, including the surrounding consequence or exception text. The JSON holds the source URL, page number, school profile, and saved reader output for each member. No answer was changed.
+The earlier regenerated comparison had 34 groups (21 clear/possible pairs, 2 clear/none pairs, and 11 possible/none pairs; groups with three levels overlap these pair totals). Codex read the saved extracted text for all 27 distinct source pages linked by the 34 groups, including the surrounding consequence or exception text. The JSON holds the source URL, page number, school profile, and saved reader output for each member. No answer was changed.
 
 | Cause | Groups | What the page text supports and why the other answer appeared |
 |---|---:|---|

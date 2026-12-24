@@ -58,7 +58,7 @@ export function AskSchoolPicker({ lang }: AskSchoolPickerProps) {
       {results.length > 0 && (
         <ul className="flex flex-col">
           {results.map((s) => (
-            <li key={`${s.state ?? "CA"}:${s.cds}`} className="odd:bg-chalk-deep">
+            <li key={`${s.state ?? "CA"}:${s.cds}`} className="odd:bg-desk">
               <Link
                 className="flex flex-col px-3 py-3 hover:underline"
                 href={href(`/ask?state=${(s.state ?? "CA").toLowerCase()}&school=${encodeURIComponent(s.cds)}`)}

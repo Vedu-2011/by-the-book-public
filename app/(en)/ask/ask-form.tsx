@@ -45,7 +45,7 @@ function Answer({ tr, a }: { tr: Translator; a: AskResponseAnswer }) {
     <li className="flex flex-col gap-4">
       <div className="sheet px-5 pt-3 pb-5">
         <p className="text-right text-[0.8rem] font-semibold text-ink tnum">{t("ask.page", { page: a.page })}</p>
-        <blockquote className="mt-2 font-book text-[1.15rem] leading-[1.7] text-ink">
+        <blockquote className="mt-2 font-law text-[1.15rem] leading-[1.7] text-ink">
           <span className="marker">{a.quote}</span>
         </blockquote>
       </div>
@@ -60,7 +60,7 @@ function Answer({ tr, a }: { tr: Translator; a: AskResponseAnswer }) {
       {a.law && (
         <div className="flex flex-col gap-2">
           <p className="text-[0.95rem] font-semibold text-ink">{t("ask.lawSays", { cite: a.law.cite })}</p>
-          <p className="max-w-[68ch] font-book text-ink">{a.law.excerpt ?? a.law.plain}</p>
+          <p className="max-w-[68ch] font-law text-ink">{a.law.excerpt ?? a.law.plain}</p>
           <p className="text-[0.9rem] text-ink-soft">{t("ask.lawSaved", { date: tr.formatDate(a.law.fetchedAt) })}</p>
           <a className="btn-quiet self-start" href={a.law.url} target="_blank" rel="noreferrer">
             {t("ask.readLaw", { cite: a.law.cite })} <span aria-hidden>→</span>

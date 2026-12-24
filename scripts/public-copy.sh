@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Make the clean public copy of this repo (github.com/Vedu-2011/by-the-book-public: one commit, no history).
+# Make the clean public copy of this repo (github.com/Vedu-2011/by-the-book-public: snapshots, no private history).
 #   bash scripts/public-copy.sh <git ref> <empty output folder>     → copy + clean + scan
 #   bash scripts/public-copy.sh --scan <folder>                     → scan only (e.g. a fresh clone of the public repo)
 # It never pushes and never commits. Exit 1 = a scan found something: do NOT publish.
@@ -49,6 +49,16 @@ scan() {
   assigned=$(text_files | xargs -0 perl -ne 'if (/\b[A-Z0-9_]*(?:TOKEN|SECRET|API_KEY|APIKEY|PASSWORD|PRIVATE_KEY)[A-Z0-9_]*["\x27]?\s*[:=]\s*["\x27`]?([A-Za-z0-9_\-\/+=.:]{16,})/) { my $v = $1; print "$ARGV\n" unless $v =~ /^(process\.env|https?:\/\/[a-z0-9-]+\.example|your|xxx|changeme|placeholder|example)/i }' | sort -u || true)
   if [ -n "$assigned" ]; then echo "SCAN secret variables with a literal value in:"; printf '%s\n' "$assigned"; hits=1; fi
 
+  # Compressed handbook text (lib/ask/slim/*.json.br) is binary, so the checks above skip it: it can hold office phone
+  # numbers and staff names. None may be in the public copy (step 0 below leaves the folder out).
+  local packed
+  packed=$(find . \( -name '*.br' -o -path './lib/ask/slim' \) -not -path './node_modules/*' -not -path './.git/*' | sort || true)
+  if [ -n "$packed" ]; then
+    echo "SCAN compressed handbook text the scan cannot read: $(printf '%s\n' "$packed" | wc -l | tr -d ' ') paths, first 5:"
+    sed -n 1,5p <<<"$packed"
+    hits=1
+  fi
+
   local envs
   envs=$(find . -name '.env*' -not -name '.env.example' -not -path './node_modules/*' || true)
   if [ -n "$envs" ]; then echo "SCAN .env files:"; printf '%s\n' "$envs"; hits=1; fi
@@ -57,7 +67,7 @@ scan() {
   homes=$(text_files | xargs -0 grep -IlE '/Users/[A-Za-z0-9._-]+' 2>/dev/null || true)
   if [ -n "$homes" ]; then echo "SCAN /Users/ paths in:"; printf '%s\n' "$homes"; hits=1; fi
 
-  if [ "$hits" = 0 ]; then echo "SCAN: 0 emails, 0 non-555 phones, 0 keys, 0 secret assignments, 0 .env, 0 /Users/ paths"; fi
+  if [ "$hits" = 0 ]; then echo "SCAN: 0 emails, 0 non-555 phones, 0 keys, 0 secret assignments, 0 .env, 0 /Users/ paths, 0 compressed handbook files"; fi
   return "$hits"
 }
 
@@ -71,6 +81,11 @@ out=$(cd "$out" && pwd)
 [ -z "$(ls -A "$out")" ] || { echo "output folder is not empty: $out" >&2; exit 2; }
 git -C "$repo" archive "$ref" | tar -x -C "$out"
 cd "$out"
+
+# 0. The saved handbook text behind "Ask your handbook" (lib/ask/slim) holds office phone numbers and staff names from
+#    whole handbooks. It stays on the live site only. Without it a public clone still builds and passes its tests; the
+#    Ask page just answers "no text". Rebuild it with lib/ask/build-corpus.ts + build-slim.ts if you have the data.
+rm -rf lib/ask/slim
 
 # 1. The scheduled workflows check out `next`, which only the private repo has.
 rm -f .github/workflows/nightly-recheck.yml .github/workflows/law-watch.yml
@@ -95,11 +110,22 @@ fi
 [ -f tests/ui/report.test.ts ] && perl -pi -e 's/"a\@b\.co"/"a\@example.org"/g' tests/ui/report.test.ts
 [ -f tests/pipeline/soppa/safe-fetch.test.ts ] && perl -pi -e 's/mailto:x\@y\.org/mailto:x\@example.org/g' tests/pipeline/soppa/safe-fetch.test.ts
 
-# 5. Two lines under the README title: the live site, and why this copy has one commit.
+# 5. Two lines under the README title: the live site, and why this copy has few commits.
 if [ -f README.md ]; then
   log=""
   [ -f docs/BUILD-LOG.md ] && log=" Day-by-day build log: [docs/BUILD-LOG.md](docs/BUILD-LOG.md)."
-  LOG="$log" perl -0pi -e 's/\A(# [^\n]*\n)/$1\nLive site: https:\/\/getbythebook.vercel.app\n\nBuilt from Nov 25, 2026; this public copy has one commit.$ENV{LOG}\n/' README.md
+  LOG="$log" perl -0pi -e 's/\A(# [^\n]*\n)/$1\nLive site: https:\/\/getbythebook.vercel.app\n\nBuilt from Nov 25, 2026; this public copy is updated in snapshots, so it has only a few commits.$ENV{LOG}\n/' README.md
+fi
+
+# 6. A file that .gitignore hides would be left out by `git add -A` in the public repo, and a fresh clone would break.
+tmpgit=$(mktemp -d)
+git init -q --bare "$tmpgit/g"
+skipped=$(git --git-dir="$tmpgit/g" --work-tree="$out" ls-files --others --ignored --exclude-standard)
+rm -rf "$tmpgit"
+if [ -n "$skipped" ]; then
+  echo "IGNORED: .gitignore would keep these copied files out of the public repo:" >&2
+  printf '%s\n' "$skipped" >&2
+  exit 1
 fi
 
 scan "$out"

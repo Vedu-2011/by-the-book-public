@@ -656,4 +656,30 @@ describe("a district file's finding at each school keeps that school's own level
       await rm(dataDir, { recursive: true, force: true });
     }
   });
+
+  it("a middle school with no finding of its own gets the elementary school's 'clear' copy as 'possible' with the grade 6 note (review B1)", async () => {
+    const dataDir = await mkdtemp(join(tmpdir(), "bythebook-copy-grades-"));
+    const outputDir = join(dataDir, "out");
+    const districtDoc: Doc = { ...doc, id: "fedcba9876543211", cds: null, scope: "district", title: "Maple District Student Handbook" };
+    const middle: School = { ...school, cds: "99000000000002", name: "Maple Sample Middle School", gradeLow: "6", gradeHigh: "8" };
+    const quote = "Examples of consequences may be: • Time out at recess or in office for reflection";
+    const passage = { docId: districtDoc.id, page: 1, text: `Student handbook\n${quote}` };
+    const elementaryFinding = decide({ reading: reading(quote), passage, doc: districtDoc, school, card })!;
+    expect(elementaryFinding.level).toBe("clear");
+    try {
+      await mkdir(join(dataDir, "text"), { recursive: true });
+      await writeFile(join(dataDir, "schools.json"), JSON.stringify([school, middle]));
+      await writeFile(join(dataDir, "documents.jsonl"), `${JSON.stringify(districtDoc)}\n`);
+      await writeFile(join(dataDir, "text", `${districtDoc.id}.jsonl`), `${JSON.stringify(passage)}\n`);
+      await writeFile(join(dataDir, "findings.jsonl"), `${JSON.stringify(elementaryFinding)}\n`);
+      await buildPublicData({ dataDir, outputDir, now: "2026-11-25T12:00:00.000Z" });
+      const found = async (cds: string) => SchoolResultSchema.parse(JSON.parse(await readFile(join(outputDir, "results", `${cds}.json`), "utf8"))).findings;
+      expect((await found(school.cds)).map((f) => f.level)).toEqual(["clear"]);
+      const [copy] = await found(middle.cds);
+      expect(copy.level).toBe("possible");
+      expect(copy.note).toBe(card.maybeWhenOnlyGrades?.note);
+    } finally {
+      await rm(dataDir, { recursive: true, force: true });
+    }
+  });
 });

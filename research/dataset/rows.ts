@@ -3,9 +3,9 @@
 // is listed in the same result, and its rule card is switched on. That is why the row counts equal /api/v1/stats.
 import type { Finding, RuleCard, School, SchoolResult } from "@/lib/schema";
 
-export const DATASET_VERSION = "1.1.0";
+export const DATASET_VERSION = "1.2.0";
 /** The day this version was released. Bump it together with DATASET_VERSION; CITATION.cff and MANIFEST.json both take it from here. */
-export const RELEASE_DATE = "2026-12-21";
+export const RELEASE_DATE = "2026-12-24";
 export const SITE = "https://getbythebook.vercel.app";
 
 export type StateCode = "CA" | "IL" | "MN" | "OK";
@@ -147,4 +147,23 @@ export function toCsv<K extends string>(columns: readonly K[], rows: readonly Re
   const lines = [columns.join(",")];
   for (const row of rows) lines.push(columns.map((c) => csvCell(row[c])).join(","));
   return `${lines.join("\n")}\n`;
+}
+
+/** A small CSV reader (quoted cells with commas, LF or CRLF line ends). */
+export function parseCsv(text: string): string[][] {
+  const rows: string[][] = [];
+  let row: string[] = [];
+  let cell = "";
+  let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') quoted = false; else cell += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ",") { row.push(cell); cell = ""; }
+    else if (c === "\n" || c === "\r") { if (c === "\r" && text[i + 1] === "\n") i++; row.push(cell); rows.push(row); row = []; cell = ""; }
+    else cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  return rows;
 }

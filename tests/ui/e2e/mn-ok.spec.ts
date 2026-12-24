@@ -59,7 +59,7 @@ for (const [code, name] of [
     await page.goto(`/es/${lower}`);
     await expect(page.getByTestId("state-counts")).toContainText(`Leí ${c.handbooksRead.toLocaleString("es-MX")} manuales de ${name}.`);
     await expect(page.getByRole("heading", { name: `La ley de ${name} que reviso` })).toBeVisible();
-    await expect(page.getByText("Una coincidencia solo sigue siendo clara si ambos lectores la confirmaron.")).toBeVisible();
+    await expect(page.getByText("Un hallazgo solo sigue siendo claro si ambos lectores lo confirmaron.")).toBeVisible();
     await expect(page.locator("main")).not.toContainText("solo como posibilidades");
     await noAxeErrors(page);
   });
@@ -102,7 +102,7 @@ test("the home headline adds the four states and names them", async ({ page }) =
     await expect(page.getByTestId("home-phone-line")).toContainText(`${fmt(read)} handbooks read · ${fmt(conflict)} appear to conflict.`);
   } else {
     await expect(page.getByTestId("home-subline")).toContainText(
-      `We read ${fmt(read)} handbooks from four states: California, Illinois, Minnesota, and Oklahoma.`,
+      `I read ${fmt(read)} handbooks from four states: California, Illinois, Minnesota, and Oklahoma.`,
     );
   }
   await expect(page.locator("#headline")).toContainText(fmt(conflict));

@@ -175,6 +175,17 @@ describe("toView", () => {
     expect(problemView("not_web").kind).toBe("cant_tell");
     expect(problemView("local_file").title).toBe(POPUP_TEXT.localFileTitle);
   });
+
+  it("when the AI can't be reached, the popup links to the handbooks already read (it has no examples of its own)", () => {
+    const view = toView({ kind: "error", error: "unavailable" }, "H");
+    expect(view).toEqual({
+      kind: "cant_tell",
+      title: en.check.errorTitles.unavailable,
+      body: POPUP_TEXT.unavailableBody,
+      link: { href: "https://getbythebook.vercel.app/check", text: POPUP_TEXT.seeExamples },
+    });
+    expect(POPUP_TEXT.unavailableBody).not.toMatch(/above/);
+  });
 });
 
 describe("the note", () => {

@@ -56,7 +56,7 @@ The server offers four read-only tools: `search_schools`, `get_school_findings`,
 ## Limits
 
 - Only the states and law cards in the current published data are available. Draft cards and hidden findings stay out of the responses.
-- Minnesota and Oklahoma have not passed the accuracy test yet (their `index.json` says `"benchmarked": false`), so the site treats their findings as maybes. Their clear findings are only the ones both blind census readers confirmed.
+- Minnesota and Oklahoma have their own hidden test in `states/<mn|ok>/bench.json` (Dec 23): Minnesota passed, Oklahoma did not (too few clear calls). Both `index.json` files still say `"benchmarked": false`, so the site keeps treating their findings as maybes. Their clear findings are only the ones both blind census readers confirmed.
 - The data reflects the latest deployment, not a live search of school websites. Handbook links open the source file.
 - School and district names come from public state data. A finding is a short, cited passage that appears to match an active rule; it is not a legal decision.
 - Suspension counts and handbook text come from different sources. A count does not show that the handbook caused a suspension.

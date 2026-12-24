@@ -34,6 +34,8 @@ test("if the school list fails to load, using the box again retries it", async (
     else await route.continue();
   });
   await page.goto("/");
+  // Start awake: React repeats a focus from before the page woke up, and that counts as using the box again.
+  await page.waitForLoadState("networkidle");
   const search = page.getByRole("searchbox");
   await search.fill("elementary");
   await expect(page.getByText("The school list didn't load", { exact: false }).first()).toBeVisible();

@@ -64,7 +64,7 @@ function OldRule({ total, lawText }: { total: DeadlawTotal; lawText: string | nu
         </h2>
         <p className="mt-3">{t("repealed.oldRuleIntro", { old: total.oldSection })}</p>
         {quotes.oldRule && (
-          <blockquote className="mt-4 rounded-xl bg-chalk px-5 py-4 font-book text-[1.1rem] leading-relaxed" lang="en">
+          <blockquote className="mt-4 rounded-xl bg-page px-5 py-4 font-law text-[1.1rem] leading-relaxed" lang="en">
             {quotes.oldRule}
           </blockquote>
         )}
@@ -79,7 +79,7 @@ function OldRule({ total, lawText }: { total: DeadlawTotal; lawText: string | nu
         {bill && <p className="mt-3">{t("repealed.billBody", { bill, old: total.oldSection, new: newSectionOf(total) })}</p>}
         {(quotes.section || quotes.deletes || quotes.approved) && (
           <blockquote
-            className="mt-4 flex flex-col gap-2 rounded-xl bg-chalk px-5 py-4 font-book leading-relaxed"
+            className="mt-4 flex flex-col gap-2 rounded-xl bg-page px-5 py-4 font-law leading-relaxed"
             lang="en"
           >
             {quotes.section && <span>{quotes.section}</span>}
@@ -146,7 +146,7 @@ function HandbookCard({ item }: { item: RepealedHandbook }) {
         <WhoUsesIt item={item} />
         <span
           className={`self-start tag ${
-            row.printsRule ? "bg-ink text-marker" : "bg-chalk-deep text-ink"
+            row.printsRule ? "bg-ink text-pen-tint" : "bg-desk text-ink"
           }`}
         >
           {row.printsRule ? t("repealed.statesRule") : t("repealed.listsOnly")}

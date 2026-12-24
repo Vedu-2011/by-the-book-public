@@ -10,13 +10,13 @@ import type { Doc, Finding, SchoolResult } from "@/lib/schema";
 export const FEATURED_PROOF_CDS = "43693936046536";
 
 /**
- * The second California law's example on /story: a sentence the lead marked "real" by hand (docs/HANDCHECK-defiance.md,
+ * The second California law's example on /story: a sentence Claude Code, an AI assistant, marked "real" (docs/HANDCHECK-defiance.md,
  * #2 and #15: Dixon Montessori Charter, K–8, a phone rule). Chosen by school code; any other clear one if it's gone.
  */
 export const FEATURED_DEFIANCE_CDS = "48705320122267";
 export const DEFIANCE_LAW = "defiance-suspension";
 
-/** The law the hand-checked proof is about. A school with findings under several laws shows this one first. */
+/** The law the featured proof is about. A school with findings under several laws shows this one first. */
 export const PROOF_LAW = "recess-punishment";
 
 export interface Proof {

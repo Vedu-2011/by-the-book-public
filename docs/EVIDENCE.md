@@ -16,7 +16,7 @@ Check all highlight boxes against the saved PDF text with:
 npx tsx scripts/evidence.ts verify
 ```
 
-For the November 29 rebuild, a fixed-seed visual sample of 20 distinct pictures (`20261129`, with Capri page 31 first) was checked by hand. All 20 showed the right passage with the highlight on its quote lines.
+For the November 29 rebuild, a fixed-seed visual sample of 20 distinct pictures (`20261129`, with Capri page 31 first) was looked at by Codex, an AI coding assistant, not by a person. All 20 showed the right passage with the highlight on its quote lines.
 
 ## For the design lane
 

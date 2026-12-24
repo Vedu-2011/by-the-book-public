@@ -76,7 +76,7 @@ function zipEntry(buffer: Buffer, nameHint: string): { raw: Buffer; method: numb
   throw new Error(`Delimited file ${nameHint} was not found in the NCES ZIP`);
 }
 
-function zipTable(buffer: Buffer, nameHint: string): { text: string; delimiter: string } {
+export function zipTable(buffer: Buffer, nameHint: string): { text: string; delimiter: string } {
   const entry = zipEntry(buffer, nameHint);
   const text = entry.method === 0 ? entry.raw.toString("utf8") : entry.method === 8 ? inflateRawSync(entry.raw, { maxOutputLength: 100_000_000 }).toString("utf8") : null;
   if (text === null) throw new Error(`Unsupported ZIP compression method ${entry.method}`);
@@ -84,7 +84,7 @@ function zipTable(buffer: Buffer, nameHint: string): { text: string; delimiter: 
 }
 
 /** Stream a large NCES table row by row so decompressed membership data never fills RAM or disk. */
-async function* zipRows(buffer: Buffer, nameHint: string): AsyncGenerator<CsvRow> {
+export async function* zipRows(buffer: Buffer, nameHint: string): AsyncGenerator<CsvRow> {
   const entry = zipEntry(buffer, nameHint);
   const input = entry.method === 8 ? Readable.from([entry.raw]).pipe(createInflateRaw()) : Readable.from([entry.raw]);
   if (![0, 8].includes(entry.method)) throw new Error(`Unsupported ZIP compression method ${entry.method}`);
@@ -104,7 +104,7 @@ async function readSource(url: string, zipped: boolean, hint = "", parseRows = p
   return { rows: parseRows(table.text, table.delimiter), bytes: source.bytes, sha256: source.sha256, retrievedAt: source.retrievedAt };
 }
 
-async function downloadSource(url: string): Promise<{ buffer: Buffer; bytes: number; sha256: string; retrievedAt: string }> {
+export async function downloadSource(url: string): Promise<{ buffer: Buffer; bytes: number; sha256: string; retrievedAt: string }> {
   let response: Response;
   try {
     response = await fetch(url, { headers: { "User-Agent": "ByTheBookBot/0.1 (+https://getbythebook.vercel.app/method)", Accept: "*/*" }, signal: AbortSignal.timeout(600_000) });
@@ -116,7 +116,7 @@ async function downloadSource(url: string): Promise<{ buffer: Buffer; bytes: num
   return { buffer, bytes: buffer.length, sha256: createHash("sha256").update(buffer).digest("hex"), retrievedAt: new Date().toISOString() };
 }
 
-async function readMembershipTotals(): Promise<{ enrollment: Map<string, number>; source: Omit<Awaited<ReturnType<typeof downloadSource>>, "buffer"> }> {
+export async function readMembershipTotals(): Promise<{ enrollment: Map<string, number>; source: Omit<Awaited<ReturnType<typeof downloadSource>>, "buffer"> }> {
   const source = await downloadSource(SOURCES.membership);
   const enrollment = new Map<string, number>();
   const fallbackTotals = new Map<string, number>();
@@ -142,7 +142,7 @@ function safeWebsite(raw: string): string | null {
     return ["http:", "https:"].includes(url.protocol) && !url.username && !url.password ? url.toString().replace(/\/$/, "") : null;
   } catch { return null; }
 }
-function localeGroup(raw: string): LocaleGroup | null {
+export function localeGroup(raw: string): LocaleGroup | null {
   const value = raw.trim().toLowerCase();
   if (/^(11|12|13|city)/.test(value)) return "city";
   if (/^(21|22|23|suburb)/.test(value)) return "suburb";

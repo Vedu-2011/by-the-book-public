@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Suspense } from "react";
-import { CheckForm, CheckFormFromSearch } from "@/components/check-form";
+import { CheckForm } from "@/components/check-form";
 import { HandbookPreview } from "@/components/handbook-preview";
 import { ExtensionGet } from "@/components/extension-get";
 import { pickProof } from "@/app/_lib/proof";
@@ -49,10 +48,7 @@ export default function CheckPage() {
         </header>
         <Preview />
       </div>
-      {/* Static HTML shows the empty form; the client swaps in one with ?url= filled in. */}
-      <Suspense fallback={<CheckForm examples={examples} laws={laws} />}>
-        <CheckFormFromSearch examples={examples} laws={laws} />
-      </Suspense>
+      <CheckForm examples={examples} laws={laws} />
       <ExtensionGet />
     </article>
   );

@@ -239,11 +239,7 @@ export function CheckLogicStatus({
             })}
             {summary.z3 === "not_run" && ` ${t("checkLogic.summaryOne")}`}
           </p>
-          {summary.note && (
-            <p className="mt-1 text-ink-soft" lang="en">
-              {summary.note}
-            </p>
-          )}
+          {summary.note && <SummaryNote note={summary.note} />}
           {summary.costUsd > 0 && (
             <p className="mt-1 text-ink-soft">
               {t("checkLogic.cost", { usd: summary.costUsd.toFixed(4) })}
@@ -252,5 +248,21 @@ export function CheckLogicStatus({
         </>
       )}
     </div>
+  );
+}
+
+const MISSING_NOTE = /^(\d+) of (\d+) passages have no saved logic check yet\.$/;
+
+/** The summary note in the page's language when it is the known "N of M passages…" line, else as written (English). */
+function SummaryNote({ note }: { note: string }) {
+  const { t, formatNumber: n } = useT();
+  const missing = MISSING_NOTE.exec(note);
+  if (missing) {
+    return <p className="mt-1 text-ink-soft">{t("checkLogic.summaryMissing", { missing: n(Number(missing[1])), wanted: n(Number(missing[2])) })}</p>;
+  }
+  return (
+    <p className="mt-1 text-ink-soft" lang="en">
+      {note}
+    </p>
   );
 }

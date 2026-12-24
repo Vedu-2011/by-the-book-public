@@ -5,10 +5,10 @@ import { getLang, type Lang } from "@/lib/ui/i18n";
 
 const SPANISH: Readonly<Record<string, string>> = {
   // public-data/live/bench.json and states/il/bench.json → publicWording
-  "Tested on 100 hidden passages against two independent answer keys; a person labelled the 41 practice passages.":
-    "Probado con 100 pasajes ocultos frente a dos claves de respuestas independientes; una persona etiquetó los 41 pasajes de práctica.",
-  "Tested on 80 hidden passages against 2 independent AI answer keys; the keys decided 75 and 76 of them.":
-    "Probado con 80 pasajes ocultos frente a 2 claves de respuestas de IA independientes; las claves decidieron 75 y 76 de ellos.",
+  "Tested on 100 hidden passages against two AI answer keys; a person labelled the 41 practice passages.":
+    "Probado con 100 pasajes ocultos frente a dos claves de respuestas de IA; una persona etiquetó los 41 pasajes de práctica.",
+  "Tested on 80 hidden passages against 2 AI answer keys; the keys decided 75 and 76 of them.":
+    "Probado con 80 pasajes ocultos frente a 2 claves de respuestas de IA; las claves decidieron 75 y 76 de ellos.",
 
   // bench key makers (labelers)
   "planner (Claude Opus 5.5, blind)": "planificador (Claude Opus 5.5, a ciegas)",

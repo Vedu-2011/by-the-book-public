@@ -3,35 +3,6 @@
   "state": "findings",
   "findings": [
     {
-      "id": "480723230262005:add2af50b9f265a6:il-recess:p4",
-      "cds": "480723230262005",
-      "docId": "add2af50b9f265a6",
-      "ruleId": "il-recess",
-      "level": "possible",
-      "quote": "Disciplinary Measures 37 Corporal Punishment 38 Lunch/Recess/After School Detention 38 In-School Suspension 38",
-      "page": 4,
-      "sourceUrl": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2026-2027%20Student%20Handbook%20Elementary%20-%20FINAL%20.pdf",
-      "schoolYear": "2026-27",
-      "checks": {
-        "quoteInText": true,
-        "scopeOk": true,
-        "yearOk": true,
-        "noOverride": true,
-        "noPersonalData": true
-      },
-      "humanChecked": false,
-      "firstSeen": "2026-11-29T09:00:35.456Z",
-      "lastSeen": "2026-11-29T09:00:35.456Z",
-      "status": "open",
-      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
-      "handbookYear": "2026-27",
-      "newerVersionUnread": false,
-      "formerIds": [
-        "add2af50b9f265a6:il-recess:4:Disciplinary Measures 37 Corpora"
-      ],
-      "lastChecked": "2026-11-28T00:49:56.895Z"
-    },
-    {
       "id": "480723230262005:add2af50b9f265a6:il-recess:p38",
       "cds": "480723230262005",
       "docId": "add2af50b9f265a6",
@@ -57,35 +28,6 @@
       "newerVersionUnread": false,
       "formerIds": [
         "add2af50b9f265a6:il-recess:38:Recess detentions are given by t"
-      ],
-      "lastChecked": "2026-11-28T00:49:56.895Z"
-    },
-    {
-      "id": "480723230262005:be7f3071c559a4a2:il-recess:p4",
-      "cds": "480723230262005",
-      "docId": "be7f3071c559a4a2",
-      "ruleId": "il-recess",
-      "level": "possible",
-      "quote": "Disciplinary Measures 36 Corporal Punishment 37 Lunch/Recess/After School Detention 37 In-School Suspension 37",
-      "page": 4,
-      "sourceUrl": "https://res.dunlapcusd.net/UserFiles/Servers/Server_2741713/File/About/Handbook/2025-2026%20Student%20Handbook%20Elementary%20.pdf",
-      "schoolYear": "2025-26",
-      "checks": {
-        "quoteInText": true,
-        "scopeOk": true,
-        "yearOk": true,
-        "noOverride": true,
-        "noPersonalData": true
-      },
-      "humanChecked": false,
-      "firstSeen": "2026-11-29T09:00:35.508Z",
-      "lastSeen": "2026-11-29T09:00:35.508Z",
-      "status": "open",
-      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
-      "handbookYear": "2025-26",
-      "newerVersionUnread": false,
-      "formerIds": [
-        "be7f3071c559a4a2:il-recess:4:Disciplinary Measures 36 Corpora"
       ],
       "lastChecked": "2026-11-28T00:49:56.895Z"
     },

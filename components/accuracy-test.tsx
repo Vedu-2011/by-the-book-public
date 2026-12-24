@@ -97,7 +97,7 @@ export function AccuracyTest({ bench, benchmarked }: { bench: BenchFile | null; 
       <div className="paper mt-5 overflow-x-auto" tabIndex={0} aria-label={t("method.testTableCaption")}>
         <table className="tnum w-full min-w-[30rem] text-left text-[0.98rem]">
           <caption className="sr-only">{t("method.testTableCaption")}</caption>
-          <thead className="bg-chalk-deep">
+          <thead className="bg-desk">
             <tr>
               <th scope="col" className="px-4 py-2.5">
                 {t("method.testColKey")}
@@ -112,7 +112,7 @@ export function AccuracyTest({ bench, benchmarked }: { bench: BenchFile | null; 
           </thead>
           <tbody>
             {rows.map((row) => (
-              <tr key={row.keyId} className="odd:bg-paper even:bg-chalk">
+              <tr key={row.keyId} className="odd:bg-paper even:bg-page">
                 <th scope="row" className="px-4 py-2.5 font-semibold">
                   {row.label}
                   <span className="block text-[0.9rem] font-normal text-ink-soft">

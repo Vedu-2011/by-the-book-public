@@ -133,7 +133,7 @@ export function StateMap({
           aria-label={t("map.tableTitle")}
         >
           <table className="tnum w-full min-w-[30rem] text-left text-[0.95rem]">
-            <thead className="sticky top-0 bg-chalk-deep">
+            <thead className="sticky top-0 bg-desk">
               <tr>
                 <th scope="col" className="px-3 py-2">
                   {t("map.colCounty")}
@@ -154,7 +154,7 @@ export function StateMap({
             </thead>
             <tbody>
               {counties.map((c, i) => (
-                <tr key={c.fips} className={i % 2 ? "bg-chalk/60" : undefined}>
+                <tr key={c.fips} className={i % 2 ? "bg-page/60" : undefined}>
                   <th scope="row" className="px-3 py-1.5 font-bold">
                     {c.name}
                   </th>

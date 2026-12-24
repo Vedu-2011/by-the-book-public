@@ -1,5 +1,7 @@
 # By the Book — ForgeHacks December 2026
 
+**Unused draft. By the Book is not entered in ForgeHacks.**
+
 <!-- Planner notes (do not paste). Live Overview + Rules read Dec 17, 2026 (https://forgehacks-december-2026.devpost.com/
 and /rules). Submissions open Sun Dec 20, 12:00 PM ET (9:00 AM PT) and close Sun Dec 27, 12:00 PM ET (9:00 AM PT).
 Teams of 1–4 students, ages 13+, under-18s need a parent's OK. One submission per team (only the newest one is judged).
@@ -27,7 +29,7 @@ By the Book existed before ForgeHacks. I started it on Nov 25, 2026. Most of wha
 
 **Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
 
-**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
+**Why I built this:** A sociologist who studies recess said in [a Slate article](https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html) this September that recess laws have no tracking systems. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -43,7 +45,7 @@ By the Book shows the exact quote, the page, a link to the school's own file, th
 
 > **Try it in 60 seconds (3 clicks)**
 >
-> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's PDF at page 19” and read the sentence in the school's own file. Then click “Copy the note”.
+> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's file” and read the sentence on page 19 of the school's own handbook. Then click “Copy the note”.
 > 2. **Check a handbook.** Open the [live check](https://getbythebook.vercel.app/check?example=clear) (a sample handbook, no typing), or paste any handbook link into [the check page](https://getbythebook.vercel.app/check).
 > 3. **See every number.** Open [/judges](https://getbythebook.vercel.app/judges): each number links to the data file it comes from.
 
@@ -131,7 +133,7 @@ None are marked fixed yet. It also found 14 of 1,308 scanned California handbook
 
 ### What experts told me, and what I changed
 
-**Six researchers and advocates read my findings. Three of them asked to work with me.**
+**Six researchers and advocates looked at examples of my findings. Three of them invited me to meet or talk.**
 
 **A law professor said the tool could help his own research.** Derek Black, a law professor at the University of South Carolina who wrote *Ending Zero Tolerance*, read three examples:
 
@@ -152,7 +154,7 @@ Prof. London's team is evaluating California's Recess for All law. She wrote:
 > “You uncovered a source of data that Hannah Thompson and I had not thought of... We are thinking seriously about this and will be back in touch.”
 > — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz
 
-Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. I met with both teams on December 21. They asked me to expand the recess check to every state with a law against taking away recess, and to publish a separate page of clean data their teams can analyze. The longer-term goal we talked about is peer-reviewed papers built on this data.
+Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card (Minnesota passed a hidden accuracy test on Dec 23; Oklahoma still needs a bigger one), and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. I met with both teams on December 21. They asked me to expand the recess check to every state with a law against taking away recess, and to publish a separate page of clean data their teams can analyze. The longer-term goal we talked about is peer-reviewed papers built on this data.
 
 **An Illinois advocate checked the Illinois findings.**
 
@@ -167,7 +169,7 @@ It never says a school “broke the law.” It says the text “appears to confl
 
 <!-- IMAGE: 5-judges-page.png — /judges: By the Book in 60 seconds. -->
 
-The site works in Spanish at `/es`. A Nov 28 crawl of 1,248 pages (624 on the live site and the same 624 on a local build), at phone and desktop sizes, found no broken links and no serious or critical accessibility issues. Two Spanish pages still have some English text left on them.
+The site works in Spanish at `/es`. A Nov 28 crawl of 1,248 pages (624 on the live site and the same 624 on a local build), at phone and desktop sizes, found no broken links and no serious or critical accessibility issues. Two Spanish pages it found with some English text left on them were translated on Dec 22.
 
 ## What's next
 

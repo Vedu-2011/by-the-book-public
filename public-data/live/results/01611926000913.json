@@ -1,36 +1,7 @@
 {
   "cds": "01611926000913",
-  "state": "findings",
-  "findings": [
-    {
-      "id": "01611926000913:e63e842cd1e998a9:defiance-suspension:p21",
-      "cds": "01611926000913",
-      "docId": "e63e842cd1e998a9",
-      "ruleId": "defiance-suspension",
-      "level": "possible",
-      "quote": "SST, 1-5 day suspension Willful Defiance, Insubordination Counsel/Educate, Parent/guardian contact, restorative conversation",
-      "page": 21,
-      "sourceUrl": "https://docs.google.com/document/d/1SnDH1gKHX9kgMwoogL_1ZhD310gbdGCl9fHOUH5Oggs/edit",
-      "schoolYear": "2026-27",
-      "checks": {
-        "quoteInText": true,
-        "scopeOk": true,
-        "yearOk": true,
-        "noOverride": true,
-        "noPersonalData": true
-      },
-      "humanChecked": false,
-      "firstSeen": "2026-11-29T09:00:00.220Z",
-      "lastSeen": "2026-11-29T09:00:00.220Z",
-      "status": "open",
-      "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe.",
-      "handbookYear": "2026-27",
-      "newerVersionUnread": false,
-      "formerIds": [
-        "e63e842cd1e998a9:defiance-suspension:21:SST, 1-5 day suspension Willful "
-      ]
-    }
-  ],
+  "state": "none_found",
+  "findings": [],
   "docs": [
     {
       "id": "e63e842cd1e998a9",

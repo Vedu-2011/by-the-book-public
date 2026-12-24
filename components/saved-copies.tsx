@@ -9,7 +9,7 @@ import { formatDate, t, tCount } from "@/lib/ui/i18n";
 const DOT_STYLE: Record<CopyState, string> = {
   present: "bg-ink",
   absent: "bg-paper shadow-[inset_0_0_0_2.5px_var(--ink)]",
-  unreadable: "bg-chalk outline-2 outline-dashed outline-ink-soft -outline-offset-2",
+  unreadable: "bg-page outline-2 outline-dashed outline-ink-soft -outline-offset-2",
 };
 
 export function historySentence(h: SavedHistory): string {
@@ -71,7 +71,7 @@ function Chart({ h }: { h: SavedHistory }) {
             tabIndex={-1}
             rel="noopener noreferrer"
             title={`${formatDate(d.date)}: ${t(`history.${d.state}`)}`}
-            className="absolute bottom-[calc(var(--r)*1.05rem-0.07rem)] flex size-5 -translate-x-1/2 items-center justify-center rounded-full hover:bg-marker lg:bottom-[calc(var(--rw)*1.05rem-0.07rem)]"
+            className="absolute bottom-[calc(var(--r)*1.05rem-0.07rem)] flex size-5 -translate-x-1/2 items-center justify-center rounded-full hover:bg-pen-tint lg:bottom-[calc(var(--rw)*1.05rem-0.07rem)]"
             style={{ left: `${d.x}%`, "--r": d.row, "--rw": d.rowWide } as CSSProperties}
           >
             <Dot state={d.state} />
@@ -95,9 +95,11 @@ interface SavedCopiesProps {
   history: SavedHistory;
   /** Anchor for the home page's link ("#saved-copies"). */
   id?: string;
+  /** True when the "Is the sentence still there?" box above counts another handbook link: then say which link this is. */
+  otherLink?: boolean;
 }
 
-export function SavedCopies({ history: h, id = "saved-copies" }: SavedCopiesProps) {
+export function SavedCopies({ history: h, id = "saved-copies", otherLink = false }: SavedCopiesProps) {
   const states = (["present", "absent", "unreadable"] as const).filter((s) => h.dots.some((d) => d.state === s));
   return (
     <section id={id} aria-labelledby={`${id}-title`} className="scroll-mt-6 rule-top">
@@ -105,6 +107,14 @@ export function SavedCopies({ history: h, id = "saved-copies" }: SavedCopiesProp
         {t("history.title")}
       </h2>
       <p className="mt-2 max-w-[62ch] text-[1.05rem]">{historySentence(h)}</p>
+      {otherLink && (
+        <p className="mt-2 max-w-[62ch] text-[0.95rem] text-ink-soft" data-testid="which-link">
+          {t("history.whichLink")}{" "}
+          <a href={h.sourceUrl} rel="noopener noreferrer" className="font-semibold wrap-anywhere text-ink underline">
+            {h.sourceUrl.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "")}
+          </a>
+        </p>
+      )}
 
       <Chart h={h} />
 

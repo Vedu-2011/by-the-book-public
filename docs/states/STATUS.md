@@ -23,6 +23,23 @@ The saved state ledgers record MN $0.160941 and OK $0.020788, $0.181729 combined
 - OK census set uses the draft card at commit `f52ba56a74849d2b69b85b92e7963d0a7c9882aa`.
 - The files contain no engine labels or class hints. No labels have been assigned. Seeds are fixed (MN `190729`, OK `190730`).
 
+## Hidden accuracy test on the census sets (December 23, 2026, job btbx2 108)
+
+Two new blind AI keys labelled every census row (`scripts/census-test-keys.ts`, files in `bench/census-test/<state>/`):
+Claude Opus 5.5 with the census reading guide as its prompt, and Claude Sonnet 5.5 with a different, statute-only prompt.
+Neither prompt held an engine level, a finding id or the earlier census readers' answers. No Codex key: the Codex
+review limit (until Dec 27) allows one review per project. Scored with the CA/IL gate (`scripts/census-test-score.ts`,
+`public-data/live/states/<state>/bench.json`). Spend $0.31.
+
+| State | Hidden passages | Engine clear | Clear right (Opus · Sonnet) | 95% range | Clear calls both keys decided | Gate |
+|---|---:|---:|---|---|---:|---|
+| MN | 52 | 13 | 12 of 12 · 10 of 10 | 76–100% · 72–100% | 10 | passed (just at the minimum of 10) |
+| OK | 28 | 7 | 7 of 7 · 6 of 6 | 65–100% · 61–100% | 6 | **not passed** (need 10) |
+
+Keys agreed on 49 of 52 MN rows and 27 of 28 OK rows; every disagreement was one key saying "unclear", never conflict vs. not. Independence caveat: the new Opus key used the same guide as the earlier Claude census reader and matched it on 52 of 52 MN rows (27 of 28 OK). Against the earlier blind Codex census reader, MN engine clear calls score 10 of 11 (one "no conflict", two "cannot tell"), still at or above 0.9; OK scores 6 of 6 (one "cannot tell"). MN passed exactly at the minimum of 10 clear calls both keys decided.
+Every engine clear call that a key decided was a conflict for that key; neither key found a conflict the engine called none.
+Oklahoma's census sample cannot reach 10 clear calls (it has only 7); passing needs a bigger Oklahoma sample.
+
 ## Census-confirmed passage recheck (November 29, 2026)
 
 I re-read each clear passage that both blind readers labeled `conflict` against its saved source-page extraction under

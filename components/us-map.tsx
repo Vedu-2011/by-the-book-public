@@ -7,7 +7,7 @@ import geo from "@/lib/ui/geo/us-covered.json";
 import type { StateSummary } from "@/lib/ui/state-data";
 import type { StateCode } from "@/lib/ui/states";
 
-const LIVE_FILL = "#e9a68b"; // between --brick-tint and --brick
+const LIVE_FILL = "#e9a68b"; // between --pen-tint and --pen
 const PATTERN_ID = "us-map-soon";
 
 export function UsMap({ states, className = "" }: { states: readonly StateSummary[]; className?: string }) {
@@ -27,8 +27,8 @@ export function UsMap({ states, className = "" }: { states: readonly StateSummar
       <svg viewBox={`0 0 ${geo.width} ${geo.height}`} className="absolute inset-0 h-full w-full" focusable="false">
         <defs>
           <pattern id={PATTERN_ID} width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
-            <rect width="9" height="9" fill="#fbe3d6" />
-            <line x1="0" y1="0" x2="0" y2="9" stroke="#e9a68b" strokeWidth="4" />
+            <rect width="9" height="9" fill="#fde7e4" />
+            <line x1="0" y1="0" x2="0" y2="9" stroke="#f4a99f" strokeWidth="4" />
           </pattern>
         </defs>
         {geo.states.map((g) => {

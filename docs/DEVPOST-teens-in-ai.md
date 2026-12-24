@@ -4,7 +4,7 @@
 
 **Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
 
-**Why I built this:** Researchers who study California's recess law point out that no one really tracks whether schools follow it. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
+**Why I built this:** A sociologist who studies recess said in [a Slate article](https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html) this September that recess laws have no tracking systems. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
 **I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
@@ -20,7 +20,7 @@ By the Book shows the exact quote, the page, a link to the school's own file, th
 
 > **Try it in 60 seconds (3 clicks)**
 >
-> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's PDF at page 19” and read the sentence in the school's own file. Then click “Copy the note”.
+> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's file” and read the sentence on page 19 of the school's own handbook. Then click “Copy the note”.
 > 2. **Check a handbook.** Open the [live check](https://getbythebook.vercel.app/check?example=clear) (a sample handbook, no typing), or paste any handbook link into [the check page](https://getbythebook.vercel.app/check).
 > 3. **See every number.** Open [/judges](https://getbythebook.vercel.app/judges): each number links to the data file it comes from.
 
@@ -41,7 +41,7 @@ By the Book shows the exact quote, the page, a link to the school's own file, th
 
 **Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)
 
-**AT A GLANCE** — By the Book compares public school handbook sentences with state law and lets families inspect the source and evidence. **Real data:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Neither state index has a separate accuracy benchmark. None marked fixed. Counts: the four state indexes in `public-data/live/`, generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. **Try it in 60 seconds:** [the judge page](https://getbythebook.vercel.app/judges). **Video:** not yet recorded. In a 20-handbook comparison, By the Book had already identified 10 positive handbooks; plain AI given the exact law text found all 10 of those sentences, so this is not an independent recall test. By the Book’s quotes were on-page in 12/12 cases; plain AI with law text was on-page in 34/36 and flagged 6/10 clean handbooks. Without the law, plain AI found 0/10 in round 1. Baseline details and limits.
+**AT A GLANCE** — By the Book compares public school handbook sentences with state law and lets families inspect the source and evidence. **Real data:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Minnesota passed a hidden accuracy test on Dec 23. Both blind AI answer keys agreed with all of Oklahoma's clear calls (7 of 7 and 6 of 6), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet. None marked fixed. Counts: the four state indexes in `public-data/live/`, generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. **Try it in 60 seconds:** [the judge page](https://getbythebook.vercel.app/judges). **Video:** not yet recorded. In a 20-handbook comparison, By the Book had already identified 10 positive handbooks; plain AI given the exact law text found all 10 of those sentences, so this is not an independent recall test. By the Book’s quotes were on-page in 12/12 cases; plain AI with law text was on-page in 34/36 and flagged 6/10 clean handbooks. Without the law, plain AI found 0/10 in round 1. Baseline details and limits.
 
 The American Academy of Pediatrics' 2026 policy says recess supports children's social, emotional, physical, and cognitive development, and recommends that it not be withheld for academic or punitive reasons ([AAP policy statement](https://publications.aap.org/pediatrics/article/157/6/e2026077025/207527/The-Crucial-Role-of-Recess-in-School-Policy)).
 
@@ -72,7 +72,7 @@ The American Academy of Pediatrics' 2026 policy statement describes benefits of 
 
 ### What experts told me, and what I changed
 
-**Six researchers and advocates read my findings. Three of them asked to work with me.**
+**Six researchers and advocates looked at examples of my findings. Three of them invited me to meet or talk.**
 
 **A law professor said the tool could help his own research.** Derek Black, a law professor at the University of South Carolina who wrote *Ending Zero Tolerance*, read three examples:
 
@@ -93,7 +93,7 @@ Prof. London's team is evaluating California's Recess for All law. She wrote:
 > “You uncovered a source of data that Hannah Thompson and I had not thought of... We are thinking seriously about this and will be back in touch.”
 > — Rebecca London, Professor and Chair of Sociology, UC Santa Cruz
 
-Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card with its own accuracy test, and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. I met with both teams on December 21. They asked me to expand the recess check to every state with a law against taking away recess, and to publish a separate page of clean data their teams can analyze. The longer-term goal we talked about is peer-reviewed papers built on this data.
+Dr. Thompson's research helped shape California's recess law, the law By the Book checks. She pointed out that one of my three examples was a suspension rule, not a recess rule. **What I changed:** each law is its own rule card (Minnesota passed a hidden accuracy test on Dec 23; Oklahoma still needs a bigger one), and the write-up counts findings law by law. She and Prof. London then asked to meet with me and their teams to learn how it works; one of her graduate students is using AI to collect school recess schedules, which could connect to this data. I met with both teams on December 21. They asked me to expand the recess check to every state with a law against taking away recess, and to publish a separate page of clean data their teams can analyze. The longer-term goal we talked about is peer-reviewed papers built on this data.
 
 **An Illinois advocate checked the Illinois findings.**
 
@@ -110,7 +110,7 @@ Dr. Thompson's research helped shape California's recess law, the law By the Boo
 
 I built the site, pipeline, and checking engine in TypeScript. The pipeline uses public school directories, finds handbook links, downloads public files, extracts page-by-page text, and saves source details. Search narrows the text. The AI reader returns a preliminary conflict, no-conflict, or unclear label for a selected passage. The validator checks the quote, grade range, handbook year, nearby context, and contact details. A decision step keeps clear, possible, and uncertain outcomes separate. Published JSON files power the site; the original stays at its public source.
 
-The app has school search, state and law pages, a map, method page, and handbook-link check. An Internet Archive timeline shows saved-page dates and wording, not why a change happened. Navigation is in English and Spanish. The Nov 28 QA crawl checked 1,248 production and next pages at 375px and 1440px. It reported zero broken pages or links, zero serious or critical axe issues, and zero pages that scrolled sideways at 375px; two Spanish pages contained English text. The crawl details are in `docs/SITE-QA.md`. Local mobile Lighthouse scores were 100 for Performance, Accessibility, Best Practices, and SEO on home, school, and check routes; the noindex story route scored 60 for SEO. These are limited local checks. See `docs/AUDIT-1.md`.
+The app has school search, state and law pages, a map, method page, and handbook-link check. An Internet Archive timeline shows saved-page dates and wording, not why a change happened. Navigation is in English and Spanish. The Nov 28 QA crawl checked 1,248 production and next pages at 375px and 1440px. It reported zero broken pages or links, zero serious or critical axe issues, and zero pages that scrolled sideways at 375px; two Spanish pages contained English text (translated on Dec 22). The crawl details are in `docs/SITE-QA.md`. Local mobile Lighthouse scores were 100 for Performance, Accessibility, Best Practices, and SEO on home, school, and check routes; the noindex story route scored 60 for SEO. These are limited local checks. See `docs/AUDIT-1.md`.
 
 ## User experience & accessibility
 

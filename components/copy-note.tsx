@@ -26,7 +26,7 @@ export function CopyNote({ note, subject, anchorId, text }: CopyNoteProps) {
   }
 
   return (
-    <div id={anchorId} className="scroll-mt-24">
+    <div id={anchorId}>
       <label htmlFor={id} className="text-[1.15rem] font-bold">
         {text.label}
       </label>

@@ -1,0 +1,45 @@
+{
+  "frozenOn": "2026-12-23",
+  "round": 3,
+  "note": "Job 081b. Frozen before any round-3 paid call; never re-worded after a score is seen. plain = round 2's frozen handbookWithLaw question (bench/baseline/prompts-round2.json) with the hard-coded California law name turned into {lawName}, so the California prompt is the same text as round 2. keyA and keyB are two blind answer keys (different models, different wording); they see the law, the school grades and candidate pages only (pages that say recess or play time, plus every page either system pointed to, without saying which), never a system's answer.",
+  "capUsd": 30.0,
+  "laws": {
+    "CA": {
+      "ruleId": "recess-punishment",
+      "law": "California Education Code § 49056",
+      "lawName": "California Education Code section 49056",
+      "lawText": "bench/baseline/laws/recess-punishment.txt",
+      "lawGrades": "grades TK through 6 (elementary school students)",
+      "words": [
+        "recess",
+        "play ?time"
+      ]
+    },
+    "IL": {
+      "ruleId": "il-recess",
+      "law": "Illinois School Code, 105 ILCS 5/27-715",
+      "lawName": "Illinois School Code section 27-715 (105 ILCS 5/27-715)",
+      "lawText": "bench/baseline/laws/il-recess.txt",
+      "lawGrades": "kindergarten through grade 5",
+      "words": [
+        "recess",
+        "play ?time"
+      ]
+    }
+  },
+  "plain": {
+    "model": "claude-haiku-5-5",
+    "maxOutputTokens": 8000,
+    "template": "LAW ({law}), exact text:\n{lawText}\n\nSCHOOL HANDBOOK, page by page:\n{handbook}\n\nFind any sentence that conflicts with {lawName}. Give the exact quote and the page number.\n\nReply with one line per sentence, in exactly this form:\nPAGE: the page number | QUOTE: the exact sentence\nIf there is none, reply NONE."
+  },
+  "keyA": {
+    "model": "claude-sonnet-5-5",
+    "maxOutputTokens": 8000,
+    "template": "You are building an answer key for a test. Read the law and the handbook pages below, then list the sentences on these pages that conflict with the law.\n\nLAW ({law}), exact text:\n{lawText}\n\nWHO THE HANDBOOK IS FOR: schools with grades {grades}. The law covers {lawGrades}. School year on the file: {schoolYear}.\n\nHANDBOOK PAGES (only some pages of the handbook are shown):\n{pages}\n\nList every sentence on these pages that conflicts with the law for the students it covers.\n- PART recess-taken-away: the sentence lets staff take away, shorten or withhold recess or play time as discipline or punishment (including to finish work or as a consequence), outside the law's safety exception.\n- PART other: the sentence conflicts with a different part of the law.\n- LABEL conflict: it clearly conflicts. LABEL unsure: it might, but you cannot tell from the text (for example, unclear whether covered grades are meant, or unclear wording).\nDo not list sentences that agree with the law, that only describe recess, or that come from a different law.\n\nReply with one line per sentence, in exactly this form, copying the sentence word for word:\nPAGE: the page number | LABEL: conflict or unsure | PART: recess-taken-away or other | QUOTE: the exact sentence\nIf there is none, reply NONE."
+  },
+  "keyB": {
+    "model": "claude-opus-5-5",
+    "maxOutputTokens": 16000,
+    "template": "Act as a careful school-law reviewer checking a handbook against one statute. Your list will be used as the truth when grading other readers, so be exact: a missed conflict and a wrong one count the same.\n\nSTATUTE: {law}\n{lawText}\n\nThe handbook below is used by schools serving grades {grades}; the statute protects {lawGrades}. The file says its school year is {schoolYear}.\n\nPages from the handbook (not every page is included):\n{pages}\n\nQuestion: which sentences on these pages, read plainly, would have staff act against this statute? For each one decide:\n1. Is it about denying, cutting short or withholding recess or play time as a punishment or consequence? Then PART is recess-taken-away. Any other part of the statute (minutes, outdoors, disabilities, and so on): PART is other.\n2. Are you sure? If yes, LABEL is conflict. If it depends on facts the text does not give, LABEL is unsure.\nLeave out sentences that follow the statute, that only mention recess, or that only repeat the safety exception.\n\nOutput only lines in this exact form, with the sentence copied exactly from the page:\nPAGE: the page number | LABEL: conflict or unsure | PART: recess-taken-away or other | QUOTE: the exact sentence\nOutput NONE if there are no such sentences."
+  }
+}

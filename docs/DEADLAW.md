@@ -42,4 +42,4 @@ Not wired into the site.
 - The first draft of this section said 1,348 and 394. Those were counted before the Nov 28 rebuild that
   dropped device, volunteer and pre-K handbooks (docs/COUNTS.md). `deadlaw.json` and a rerun on Dec 17 both give
   1,308 and 376, so those are the numbers.
-- Hand-check: 14 / 14 real (`docs/HANDCHECK-deadlaw.md`).
+- Checked by Claude Code, an AI assistant: 14 / 14 real (`docs/HANDCHECK-deadlaw.md`).

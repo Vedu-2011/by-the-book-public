@@ -64,6 +64,19 @@ describe("expert quotes are exact and allowed", () => {
     }
   });
 
+  it("Dr. Rianda's line is word for word, permitted, and never shown as a check of the results", () => {
+    const quote = "It is very impressive that you initiated and developed such an extensive project.";
+    expect(en.judges.experts.riandaQuote).toBe(quote);
+    expect(es.judges.experts.riandaQuote).toBe(quote);
+    expect(quoteListed(read("docs/SOURCES.md"), "Davrina Rianda", quote)).toBe(true);
+    expect(read("docs/FEEDBACK.md")).toContain(quote);
+    for (const file of ["docs/DEVPOST-frontier.md", "docs/DEVPOST-genhacks.md", "docs/frontier-paste.txt", "docs/genhacks-paste.txt", "docs/FRONTIER-UPLOAD-PACKET.md"]) {
+      expect(read(file), file).toContain(`${en.judges.experts.riandaIntro}\n\n> “${quote}”\n> — ${en.judges.experts.riandaCredit}`);
+    }
+    expect(en.judges.experts.riandaIntro).toContain("She was not checking my results");
+    expect(es.judges.experts.riandaIntro).toContain("No estaba revisando mis resultados");
+  });
+
   it("never names the person who hasn't said yes", () => {
     const scanned = [
       ...files(path.join(ROOT, "app")),
@@ -84,9 +97,9 @@ describe("the /judges section renders", () => {
     const html = renderToStaticMarkup(createElement(ExpertShowcase));
     expect(html).toContain('id="experts"');
     expect(html).toContain("What experts told me, and what I changed");
-    expect(html).toContain("Six researchers and advocates read my findings.");
+    expect(html).toContain("Six researchers and advocates looked at examples of my findings.");
     expect(html.match(/What I changed:/g)).toHaveLength(3);
-    for (const q of ["I am both flattered and very impressed", "What amazing work... this could be incredibly useful.", "This is really great work.", "This seems like a helpful tool for Illinois families."]) {
+    for (const q of ["I am both flattered and very impressed", "What amazing work... this could be incredibly useful.", "This is really great work.", "It is very impressive that you initiated and developed such an extensive project.", "This seems like a helpful tool for Illinois families."]) {
       expect(html).toContain(q);
     }
     expect(html).toContain("<em>Ending Zero Tolerance</em>");
@@ -106,6 +119,8 @@ describe("the /judges section renders", () => {
     expect(html).toContain("Lo que me dijeron los expertos, y lo que cambié");
     expect(html).toContain("Lo que cambié:");
     expect(html).toContain("(cita original en inglés)");
+    expect(html).toContain("It is very impressive that you initiated and developed such an extensive project.");
+    expect(html).toContain("Traducción al español: «");
     expect(html).toContain("What amazing work... this could be incredibly useful.");
   });
 

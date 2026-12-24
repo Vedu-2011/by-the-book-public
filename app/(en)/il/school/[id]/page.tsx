@@ -3,6 +3,10 @@
 import type { Metadata } from "next";
 import { schoolParams, StateSchool, stateSchoolMeta } from "@/components/state-pages";
 
+// Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
+// sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
+export const instant = false;
+
 const PRERENDER_CAP = 300;
 // Cache Components needs at least one prerendered path; this id has the right shape and matches no school.
 const PLACEHOLDER_ID = "000000000000000";

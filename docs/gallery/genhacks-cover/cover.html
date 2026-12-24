@@ -1,0 +1,26 @@
+<meta charset="utf-8"><style>
+@font-face{font-family:Archivo;font-weight:800;src:url(../../../app/_og/fonts/archivo-latin-800-normal.woff)}
+@font-face{font-family:Archivo;font-weight:600;src:url(../../../app/_og/fonts/archivo-latin-600-normal.woff)}
+@font-face{font-family:Literata;font-weight:400;src:url(../../../app/_og/fonts/literata-latin-400-normal.woff)}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--chalk:#faf8f3;--brick:#a33a1a;--marker:#fbe3d6}
+body{background:var(--brick)}
+/* GenHacks cover (P11): one huge real number on the project's brick red. Safe area = middle 75%:
+   x 190-1310, y 130-860. Nothing in the corners or the bottom strip. */
+.card{position:relative;width:1500px;height:1000px;overflow:hidden;
+  background:radial-gradient(900px 620px at 72% 18%,#bb4a24 0%,rgba(187,74,36,0) 70%),
+             radial-gradient(1200px 900px at 50% 50%,#a33a1a 55%,#8c3015 100%);color:var(--chalk);font-family:Archivo,sans-serif}
+.safe{position:absolute;left:190px;top:175px;width:1120px}
+.kick{font-weight:600;font-size:28px;opacity:.82;letter-spacing:.2px}
+.num{font-weight:800;font-size:340px;line-height:.86;letter-spacing:-12px;margin-left:-14px;margin-top:26px}
+.line{font-weight:800;font-size:52px;line-height:1.1;margin-top:30px;letter-spacing:-.4px}
+.line .of{opacity:.86}
+.quote{font-family:Literata,serif;font-size:29px;line-height:1.4;margin-top:40px;padding-left:26px;border-left:8px solid var(--chalk);max-width:1060px}
+.quote span{display:block;font-family:Archivo;font-weight:600;font-size:22px;opacity:.82;margin-top:8px}
+</style>
+<div class="card"><div class="safe">
+<div class="kick">By the Book · school handbooks checked against state law</div>
+<div class="num">120</div>
+<div class="line"><span class="of">of the 2,085 school handbooks I read</span> print a rule that appears to conflict with state law.</div>
+<div class="quote">“Loss of recess may be issued by any staff member.”<span>Charles F. Brown Elementary handbook, page 19 · checked against California Education Code § 49056</span></div>
+</div></div>

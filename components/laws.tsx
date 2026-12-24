@@ -47,7 +47,7 @@ export function LawHeading({
         </p>
       )}
       <p className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <span className="tag bg-marker-soft text-ink">{tCount("laws.groupCount", count)}</span>
+        <span className="tag bg-pen-wash text-ink">{tCount("laws.groupCount", count)}</span>
         {elsewhere > 0 && <span className="text-ink-soft">{tCount("laws.groupElsewhere", elsewhere)}</span>}
         <Link href={href(`/rule/${rule.id}`)} className="font-semibold text-ink underline">
           {t("laws.aboutLink")}
@@ -58,9 +58,9 @@ export function LawHeading({
 }
 
 const STATE_STYLE: Record<LawState, string> = {
-  found: "bg-marker-soft text-ink",
+  found: "bg-pen-wash text-ink",
   nothing: "bg-fixed-soft text-fixed",
-  notForSchool: "bg-chalk-deep text-ink-soft",
+  notForSchool: "bg-desk text-ink-soft",
   soon: "bg-paper text-ink-soft",
 };
 
@@ -81,7 +81,7 @@ export function LawsWeCheck({ laws }: { laws: readonly SchoolLaw[] }) {
         {laws.map((law) => (
           <li
             key={law.id}
-            className="flex flex-col gap-2 px-3 py-3 even:bg-chalk-deep sm:flex-row sm:items-center sm:justify-between"
+            className="flex flex-col gap-2 px-3 py-3 even:bg-desk sm:flex-row sm:items-center sm:justify-between"
           >
             <span className="flex flex-col">
               {law.state === "soon" ? (
@@ -210,7 +210,7 @@ export function CheckNext({
   if (laws.length === 0) return null;
   const big = size === "story";
   return (
-    <section aria-labelledby={headingId} className={`${big ? "rounded-md bg-chalk-deep px-8 py-5" : "rule-top"} ${className}`.trim()}>
+    <section aria-labelledby={headingId} className={`${big ? "rounded-md bg-desk px-8 py-5" : "rule-top"} ${className}`.trim()}>
       <h2
         id={headingId}
         className={big ? "text-[clamp(1.2rem,1.6vw,1.8rem)] font-semibold" : "display text-[1.5rem] leading-tight"}

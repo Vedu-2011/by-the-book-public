@@ -11,6 +11,20 @@ import { passageIdFor } from "@/engine/bench";
 import { fetchPublicDocument, MAX_DOCUMENT_BYTES, MAX_FETCH_MS, MAX_REDIRECTS } from "@/engine/check/network";
 import { liveLogicEvent, type LogicEvent, type LogicSummaryEvent } from "@/engine/check/logic";
 
+/** Matches lib/ui/check.ts ENGINE_ERRORS → "unavailable". */
+export const AI_UNAVAILABLE_MESSAGE = "The handbook check is not available right now.";
+const AI_DOWN_STATUS = new Set([401, 402, 403, 429, 500, 502, 503, 529]);
+const AI_DOWN_TEXT = /credit balance|rate.?limit|overloaded|quota|billing|AI budget guard|authentication|api key/i;
+
+/** True when the AI provider refused the call for a reason the visitor can't fix (credit, limits, outage, key). */
+export function isAiUnavailable(error: unknown): boolean {
+  const status = typeof error === "object" && error !== null ? (error as { status?: unknown }).status : undefined;
+  if (typeof status === "number" && AI_DOWN_STATUS.has(status)) return true;
+  // The SDK's APIConnectionError / APIConnectionTimeoutError: the AI could not be reached at all.
+  if (error instanceof Anthropic.APIConnectionError) return true;
+  return error instanceof Error && AI_DOWN_TEXT.test(error.message);
+}
+
 export const MAX_CHECK_PAGES = 80;
 const MAX_CHECK_MS = 55_000;
 const DEFAULT_CHECK_MAX_USD = 0.05;
@@ -318,11 +332,12 @@ export function createCheckDocument(dependencies: Partial<CheckDependencies> = {
     const projectBudgetUsd = Number(process.env.AI_BUDGET_USD ?? 20);
     const model = options.model ?? process.env.READER_MODEL;
     const apiKey = process.env.ANTHROPIC_API_KEY;
-    if (mode === "live" && !options.client && !apiKey) throw new Error("The handbook check is not available right now.");
+    if (mode === "live" && !options.client && !apiKey) throw new Error(AI_UNAVAILABLE_MESSAGE);
     const client = options.client ?? (mode === "live" ? deps.createClient(apiKey!) : undefined);
     const tempDir = mode === "live" ? await mkdtemp(join(tmpdir(), "bythebook-check-")) : null;
     const recordingsDir = mode === "replay" ? options.recordingsDir ?? join(/*turbopackIgnore: true*/ process.cwd(), "tests/engine/recordings") : tempDir!;
     try {
+      let aiAnswered = false;
       for (const [index, passage] of passages.entries()) {
         if (Date.now() >= deadline) {
           notes.push("The time limit was reached before every passage could be checked.");
@@ -344,9 +359,12 @@ export function createCheckDocument(dependencies: Partial<CheckDependencies> = {
                 throw new Error(`CHECK_MAX_USD would be exceeded: $${(costUsd + estimatedCostUsd).toFixed(6)} is above $${maxCostUsd.toFixed(2)}.`);
               }
             },
-            onUsage: ({ costUsd: callCost }) => { costUsd += callCost; },
+            onUsage: ({ costUsd: callCost }) => { costUsd += callCost; aiAnswered = true; },
           });
-        } catch {
+        } catch (error) {
+          // The AI could not be reached before it answered once (no credit, rate limit, outage): say so instead of
+          // showing "nothing found". Passages skipped without a call (e.g. contact details) don't count as answers.
+          if (findings.length === 0 && !aiAnswered && isAiUnavailable(error)) throw new Error(AI_UNAVAILABLE_MESSAGE);
           notes.push("The check stopped before every passage was reviewed to stay within its time and cost limits.");
           break;
         }

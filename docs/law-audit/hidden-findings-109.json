@@ -1,0 +1,839 @@
+{
+  "source": "review 2026-12-23-bugs-bythebook.md B2-B7 (job btbx4 109). Copy these into DATA_DIR/overrides.json (ca) and DATA_DIR/states/<st>/overrides.json, then rebuild public-data.",
+  "hidden": [
+    {
+      "id": "010011720222004:d5bcc14e090c121d:il-recess:p34",
+      "status": "hidden",
+      "reason": "B6: an early-childhood family handbook; \"Alternate Recess (PK-5)\" is a behavior-support menu, not taking away recess.",
+      "state": "il"
+    },
+    {
+      "id": "010011720222006:d5bcc14e090c121d:il-recess:p34",
+      "status": "hidden",
+      "reason": "B6: an early-childhood family handbook; \"Alternate Recess (PK-5)\" is a behavior-support menu, not taking away recess.",
+      "state": "il"
+    },
+    {
+      "id": "010011720222009:d5bcc14e090c121d:il-recess:p34",
+      "status": "hidden",
+      "reason": "B6: an early-childhood family handbook; \"Alternate Recess (PK-5)\" is a behavior-support menu, not taking away recess.",
+      "state": "il"
+    },
+    {
+      "id": "010011720222016:d5bcc14e090c121d:il-recess:p34",
+      "status": "hidden",
+      "reason": "B6: an early-childhood family handbook; \"Alternate Recess (PK-5)\" is a behavior-support menu, not taking away recess.",
+      "state": "il"
+    },
+    {
+      "id": "010011720222017:d5bcc14e090c121d:il-recess:p34",
+      "status": "hidden",
+      "reason": "B6: an early-childhood family handbook; \"Alternate Recess (PK-5)\" is a behavior-support menu, not taking away recess.",
+      "state": "il"
+    },
+    {
+      "id": "010011720223004:d5bcc14e090c121d:il-recess:p34",
+      "status": "hidden",
+      "reason": "B6: an early-childhood family handbook; \"Alternate Recess (PK-5)\" is a behavior-support menu, not taking away recess.",
+      "state": "il"
+    },
+    {
+      "id": "010011720223005:d5bcc14e090c121d:il-recess:p34",
+      "status": "hidden",
+      "reason": "B6: an early-childhood family handbook; \"Alternate Recess (PK-5)\" is a behavior-support menu, not taking away recess.",
+      "state": "il"
+    },
+    {
+      "id": "01611920111815:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926000905:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926000913:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926000921:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926000947:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926000962:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926000988:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926000996:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001044:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001051:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001093:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001101:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001127:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001135:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001176:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926001192:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926090583:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "01611926104566:e63e842cd1e998a9:defiance-suspension:p21",
+      "status": "hidden",
+      "reason": "B4: a flattened table; \"1-5 day suspension\" belongs to the Weapon Replica row, the Willful Defiance row has no suspension.",
+      "state": "ca"
+    },
+    {
+      "id": "03810103000000:10eebaec04bb5818:mn-recess:p44",
+      "status": "hidden",
+      "reason": "B5: the district copied the law's own 24-hour parent-notice line (Minn. Stat. 121A.611).",
+      "state": "mn"
+    },
+    {
+      "id": "03810104000000:10eebaec04bb5818:mn-recess:p44",
+      "status": "hidden",
+      "reason": "B5: the district copied the law's own 24-hour parent-notice line (Minn. Stat. 121A.611).",
+      "state": "mn"
+    },
+    {
+      "id": "15634040106575:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634040112185:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634040120139:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634040127712:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046009344:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046009351:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046009369:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046009377:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046009393:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046111355:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046115471:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "15634046117915:4dd18062a1cda8df:defiance-suspension:p15",
+      "status": "hidden",
+      "reason": "B2: \"suspension imposed by teachers only\" is a lawful teacher class suspension (Ed Code 48910), not a school suspension for defiance.",
+      "state": "ca"
+    },
+    {
+      "id": "38103893830361:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38103893830395:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38103893830445:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38103896069561:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684780111427:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684780120386:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684780123117:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684780132241:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684780165480:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040695:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040703:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040737:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040752:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040760:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040778:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040828:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040836:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040851:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040877:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040893:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040919:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040943:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040950:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040968:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786040984:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041008:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041016:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041040:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041065:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041073:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041115:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041123:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041131:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041149:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041156:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041206:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041230:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041255:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041271:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041289:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041305:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041321:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041339:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041347:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041362:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041412:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041420:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041438:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041446:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041487:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041503:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041511:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041529:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041545:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041560:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041578:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041586:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041594:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041602:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041610:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041644:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041685:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041701:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786041727:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786059828:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786059844:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786059851:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786059869:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786059885:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786059901:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786059919:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786062020:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786062038:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786062046:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786062053:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786062061:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786062079:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786089569:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786089585:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786089775:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786093488:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786093496:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786097919:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786099154:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786102479:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786104673:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786113245:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786113252:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786113997:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "38684786115901:e6b1c257e155af52:defiance-suspension:p69",
+      "status": "hidden",
+      "reason": "B3: an appeal ground saying a suspension solely for defiance/disruption is \"not appropriate\"; it says the opposite of the finding.",
+      "state": "ca"
+    },
+    {
+      "id": "480723230262002:add2af50b9f265a6:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: a table-of-contents line; the real rule is already published from page 38.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262002:be7f3071c559a4a2:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: the same table-of-contents line in the 2025-26 handbook.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262003:add2af50b9f265a6:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: a table-of-contents line; the real rule is already published from page 38.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262003:be7f3071c559a4a2:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: the same table-of-contents line in the 2025-26 handbook.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262004:add2af50b9f265a6:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: a table-of-contents line; the real rule is already published from page 38.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262004:be7f3071c559a4a2:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: the same table-of-contents line in the 2025-26 handbook.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262005:add2af50b9f265a6:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: a table-of-contents line; the real rule is already published from page 38.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262005:be7f3071c559a4a2:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: the same table-of-contents line in the 2025-26 handbook.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262006:add2af50b9f265a6:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: a table-of-contents line; the real rule is already published from page 38.",
+      "state": "il"
+    },
+    {
+      "id": "480723230262006:be7f3071c559a4a2:il-recess:p4",
+      "status": "hidden",
+      "reason": "B7: the same table-of-contents line in the 2025-26 handbook.",
+      "state": "il"
+    }
+  ]
+}

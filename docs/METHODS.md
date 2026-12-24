@@ -1,18 +1,18 @@
 ---
 title: "By the Book: an open dataset of what school handbooks say about student rules, with measured checks"
-subtitle: "Methods note, dataset release 1.0.0 (December 17, 2026)"
+subtitle: "Methods note, dataset release 1.0.0 (December 17, 2026); wording corrected December 23, 2026"
 author: "By the Book contributors"
 ---
 
 ## Abstract
 
-By the Book reads public school and district handbooks and finds sentences that appear to conflict with a state law about student discipline or play time. This note describes release 1.0.0 of the dataset behind the site. It covers four states and five rules, and holds 1,011 findings (402 clear, 609 possible) and 6,658 school-by-law rows from 3,952 schools whose handbooks we could read. A language model proposes a reading of each short passage; code then decides, and a result is called "clear" only when code checks and two further independent readers agree. We report precision for clear results with 95% Wilson intervals (90% to 100% against the AI answer keys on frozen passages, 6 to 22 clear passages per key; people's hand checks of some rules found lower precision (docs/HANDCHECK-*.md), so the AI keys may overstate it), agreement between the two readers (Cohen's kappa 0.69 on 550 California and Illinois passages), and the share of passages where a reader said "can't tell". We list what the data cannot show. A finding says a sentence appears to conflict with a law as we read it; it does not say what a school does, or that anyone is at fault. All files carry a SHA-256, and every number in this note is recomputed from files in the repository.
+By the Book reads public school and district handbooks and finds sentences that appear to conflict with a state law about student discipline or play time. This note describes release 1.0.0 of the dataset behind the site. It covers four states and five rules, and holds 872 findings (401 clear, 471 possible) and 6,658 school-by-law rows from 3,952 schools whose handbooks we could read. A language model proposes a reading of each short passage; code then decides, and a result is called "clear" only when code checks and two further independent readers agree. We report precision for clear results with 95% Wilson intervals (90% to 100% against the AI answer keys on frozen passages, 6 to 22 clear passages per key; an AI assistant's sample checks of some rules found lower precision (docs/HANDCHECK-*.md), so the AI keys may overstate it), agreement between the two readers (Cohen's kappa 0.69 on 550 California and Illinois passages), and the share of passages where a reader said "can't tell". We list what the data cannot show. A finding says a sentence appears to conflict with a law as we read it; it does not say what a school does, or that anyone is at fault. All files carry a SHA-256, and every number in this note is recomputed from files in the repository.
 
 ## 1. Data
 
 **Source.** Each state's public school directory, then the handbook files linked from each school or district website. Each file is saved once, converted to text page by page, and kept as a saved copy so a reader can check a quote against what we read and not against a page that may have changed.
 
-**Laws.** Four rules are in this release, each tied to a statute whose text is stored with the rule and linked on the site:
+**Laws.** Five rules are in this release, each tied to a statute whose text is stored with the rule and linked on the site:
 
 | State | Rule | Law |
 |---|---|---|
@@ -26,12 +26,12 @@ By the Book reads public school and district handbooks and finds sentences that 
 
 | State | Data date | Findings | Clear | Possible | Panel rows | Schools |
 |---|---|---:|---:|---:|---:|---:|
-| California | 2026-11-26 | 798 | 293 | 505 | 5,412 | 2,706 |
-| Illinois | 2026-11-26 | 153 | 89 | 64 | 720 | 720 |
-| Minnesota | 2026-11-28 | 45 | 14 | 31 | 356 | 356 |
+| California | 2026-11-26 | 678 | 292 | 386 | 5,412 | 2,706 |
+| Illinois | 2026-11-26 | 136 | 89 | 47 | 720 | 720 |
+| Minnesota | 2026-11-28 | 43 | 14 | 29 | 356 | 356 |
 | Oklahoma | 2026-11-28 | 15 | 6 | 9 | 170 | 170 |
 
-The findings counts equal those of the public API (`/api/v1/stats`); a test checks this on every build. Only findings that are visible on the site are released, so a finding that a person hid, or whose rule card is switched off, is not in the files.
+The findings counts equal those of the public API (`/api/v1/stats`); a test checks this on every build. Only findings that are visible on the site are released, so a finding that has been hidden, or whose rule card is switched off, is not in the files.
 
 ## 2. Method
 
@@ -39,7 +39,7 @@ The findings counts equal those of the public API (`/api/v1/stats`); a test chec
 2. **Read (AI).** A small language model fills in a short structured form for each passage: does it allow the practice, for which grades, is there an exception.
 3. **Decide (code).** Code checks the form. The quote must appear in the saved text of the file; the school's grades and the school year must fit the law; nothing nearby may state the opposite or an exception; the quote may not contain an email address or phone number. If every check passes the result is *clear*. If one cannot be confirmed it is *possible*. If a check fails, nothing is shown.
 4. **Second reading (AI, blind).** A *clear* result is published as clear only if two further readers, who were not shown the engine's answer, also say the passage conflicts. When they do not both agree, the finding is kept but demoted to *possible* and marked `readers_disagreed` (51 California findings; 105 across all states). The readers are fresh Claude sub-agents and a second model family; the procedure is in `docs/CENSUS.md`.
-5. **People check samples.** A person reads samples of the quotes (Section 3). Nobody reads every row.
+5. **An AI assistant checks samples.** Claude Code, an AI assistant, reread samples of the quotes (Section 3). Nobody reads every row.
 
 Fields that are derived and not stored per finding are documented in the codebook. In particular, `reader_agreement` is computed from the rule above: `both_confirmed` for every clear row, `readers_disagreed` for a row demoted by step 4, and `not_second_read` for the possible rows the second readers did not see.
 
@@ -47,7 +47,7 @@ Fields that are derived and not stored per finding are documented in the codeboo
 
 Every number in this section is recomputed by `research/validation/validate.ts` from files in the repository, and a test fails if the published table and a fresh recompute differ. Intervals are 95% Wilson intervals. "Can't tell" means a reader or key could not decide the passage; those passages are left out of precision.
 
-**Clear results against answer keys** (frozen passage sets; the recess key labelled "person" is a human key).
+**Clear results against answer keys** (frozen passage sets; the recess key labelled "human" is the only one a person made: Vedhanth's labels on California practice passages).
 
 | Rule | Key | Clear precision | Clear recall | Can't tell |
 |---|---|---|---:|---:|
@@ -69,7 +69,7 @@ Precision is, of the passages we called clear, the share the key also says confl
 | Minnesota, 52 passages | 49 (94%) | 0.85 | 2% / 4% |
 | Oklahoma, 28 passages | 25 (89%) | 0.74 | 4% / 7% |
 
-**People checking samples.** A person gave each quote a verdict of real, not real or unclear.
+**Samples an AI assistant reread.** Claude Code, an AI assistant and not a person, gave each quote a verdict of real, not real or unclear.
 
 | Sample | Rows | Real | Not real | Unclear | Real, of those decided |
 |---|---:|---:|---:|---:|---|
@@ -83,9 +83,9 @@ Precision is, of the passages we called clear, the share the key also says confl
 ## 4. Limits
 
 - **Coverage.** Only handbooks we could find and read are included. Schools with none found, or scanned pages only, are missing and may differ from the rest.
-- **Small keys.** The precision intervals rest on 6 to 22 clear passages per key and are wide. Most keys are other AI readers; only the recess key and the hand checks involve people. The readers are not fully independent of the engine or of each other: reader one is from the same Claude family as the engine's reading step, and the second key and second reader share a model family, so shared blind spots would not show up as disagreement.
+- **Small keys.** The precision intervals rest on 6 to 22 clear passages per key and are wide. Almost every key is another AI reader, and the hand checks were done by an AI assistant too; the only labels from a person are on the 41 California recess practice passages. The readers are not fully independent of the engine or of each other: reader one is from the same Claude family as the engine's reading step, and the second key and second reader share a model family, so shared blind spots would not show up as disagreement.
 - **Hand-check samples are not random.** They were picked by the checker, mostly the strongest quotes, and are spot checks. They do not estimate an error rate for the whole dataset.
-- **Minnesota and Oklahoma** have not passed the accuracy test; their rows are few and should be treated as less certain.
+- **Minnesota** passed its hidden census test on Dec 23 (12 of 12 · 10 of 10 clear calls right, two Claude keys). **Oklahoma** has not passed (only 6 clear calls both keys decided, need 10); its rows are few and should be treated as less certain.
 - **Context.** An exception stated on another page can be missed (two trap failures).
 - **A snapshot.** Handbooks change. Use the saved copy and the read date.
 - **No outcomes.** The data records what handbooks say, not what schools do. A first comparison with state suspension counts is in `docs/SUSPENSION-STUDY.md`; it rests on very few schools and is a draft.

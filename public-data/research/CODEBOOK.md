@@ -1,4 +1,4 @@
-# By the Book research dataset — codebook (version 1.1.0)
+# By the Book research dataset — codebook (version 1.2.0)
 
 Made by `npx tsx --conditions=react-server research/dataset/build.ts` from the published data in `public-data/live/`.
 No AI runs in that step. `MANIFEST.json` lists every file with its row count, size and SHA-256; `SHA256SUMS.txt` is
@@ -15,11 +15,12 @@ the same list for `shasum -a 256 -c SHA256SUMS.txt`. This file is generated from
 | `handbooks.csv` | One school × one handbook file we could read (text found), with or without findings. This is the denominator for rates. For one law, keep only rows whose `laws_checked` lists that `rule_id` (a law is checked only when it covers the school's grades and the handbook's school year); other rows were not checked for that law and are not negatives. Count flagged rows in the same unit: rows of that subset with a finding for that law in findings.csv (join on `state`, `state_school_id`, `handbook_id`). |
 | `findings.csv` | One visible finding: a quote on one page of one handbook that appears to conflict with one law, at one school. |
 | `laws.csv` | One law the engine checks (a switched-on rule card), with its accuracy test. |
+| `recess-withholding-states.csv` | One state (or DC): whether its law or state policy lets schools take recess away as punishment, with the official text and link. Added in version 1.2.0. Only California, Illinois, Minnesota and Oklahoma are checked against handbooks. |
 | `findings-<st>.csv / .json` | One visible finding, one file per state. |
 | `panel-<st>.csv / .json` | One school whose handbook we could read × one law switched on for that state. |
 
-Each CSV also has a Parquet copy with the same name and columns (typed: integers, booleans and decimals are numbers).
-`by-the-book-data-<version>.zip` holds the three main CSVs, their Parquet copies, this codebook, the license and the citation file.
+Each of the three main CSVs also has a Parquet copy with the same name and columns (typed: integers, booleans and decimals are numbers). `recess-withholding-states.csv` is CSV only, with Windows (CRLF) line ends.
+`by-the-book-data-<version>.zip` holds the three main CSVs, their Parquet copies, the 50-state recess law list, the change log (`CHANGELOG.md`), this codebook, the license and the citation file.
 Row counts of the findings tables equal `clearFindings + possibleFindings` from `GET /api/v1/stats` (checked by a test on every build).
 
 ## Handbooks — `handbooks.csv`
@@ -28,7 +29,7 @@ One school × one handbook file we could read (text found), with or without find
 
 | Column | Type | Meaning | Allowed values | Missing |
 |---|---|---|---|---|
-| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.2.0`. | Never empty. |
 | `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
 | `nces_school_id` | string | NCES school id (12 digits): the federal id used by the Common Core of Data. Kept as text so leading zeros survive. | 12 digits. | Empty when the state file gives none. Oklahoma's school file has no NCES ids, so Oklahoma rows are always empty. |
 | `nces_district_id` | string | NCES district (LEA) id: the first 7 digits of the NCES school id (California: the CDE file's NCESDist). | 7 digits. | Empty when not known (always for Oklahoma). |
@@ -54,7 +55,7 @@ One visible finding: a quote on one page of one handbook that appears to conflic
 
 | Column | Type | Meaning | Allowed values | Missing |
 |---|---|---|---|---|
-| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.2.0`. | Never empty. |
 | `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
 | `nces_school_id` | string | NCES school id (12 digits): the federal id used by the Common Core of Data. Kept as text so leading zeros survive. | 12 digits. | Empty when the state file gives none. Oklahoma's school file has no NCES ids, so Oklahoma rows are always empty. |
 | `nces_district_id` | string | NCES district (LEA) id: the first 7 digits of the NCES school id (California: the CDE file's NCESDist). | 7 digits. | Empty when not known (always for Oklahoma). |
@@ -86,7 +87,7 @@ One law the engine checks (a switched-on rule card), with its accuracy test.
 
 | Column | Type | Meaning | Allowed values | Missing |
 |---|---|---|---|---|
-| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.2.0`. | Never empty. |
 | `rule_id` | string | The law card the engine used. Join to laws.csv. | `recess-punishment`, `defiance-suspension` (CA), `il-recess`, `mn-recess`, `ok-recess`. | Never empty. |
 | `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
 | `citation` | string | Same as `law_citation` (laws.csv). | Text. | Never empty. |
@@ -97,7 +98,7 @@ One law the engine checks (a switched-on rule card), with its accuracy test.
 | `charters` | boolean | The law covers charter schools. | `true`, `false`. | Never empty. |
 | `type` | string | What the engine checks: `conflict` = flags handbook text that appears to conflict with the law. | `conflict`. | Never empty. |
 | `recess_law_type` | string | For recess laws, the kind of law in the official 50-state list (data/laws/recess-withholding-states.csv): BAN = may not take recess away as punishment (with listed exceptions); LIMIT = allowed only within limits; POLICY_ONLY = districts must adopt a policy; NONE = no state rule. | `BAN`, `LIMIT`, `POLICY_ONLY`, `NONE`. | Empty for laws that are not about recess (defiance-suspension). |
-| `accuracy_test_set` | string | Which passages the key columns are scored on. `hidden` = a frozen set the engine was never tuned on. | `hidden`. | Empty when the law has no accuracy test yet (Minnesota, Oklahoma). |
+| `accuracy_test_set` | string | Which passages the key columns are scored on. `hidden` = a frozen set the engine was never tuned on. | `hidden`. | Empty when the law has no accuracy test yet. |
 | `accuracy_test_passed` | boolean | The law passed the site's bar: precision of `clear` ≥ 0.9 against both AI keys on the hidden set, with at least 10 clear calls both keys decided. | `true`, `false`. | Empty when the law has no accuracy test yet. |
 | `key1_id` | string | Name of AI answer key 1 used in the law's accuracy test (labelled the same passages the engine read). | For example `planner`, `codex`, `claude`. | Empty when the law has no accuracy test yet. |
 | `key1_decided` | integer | Hidden-set passages where key 1 gave a yes/no answer (not "can't tell"). | 0 or more. | Empty when the law has no accuracy test yet. |
@@ -110,13 +111,31 @@ One law the engine checks (a switched-on rule card), with its accuracy test.
 | `key2_clear_correct` | integer | Of the engine's `clear` calls, how many key 2 also called a conflict. | 0 to key2_clear_calls. | Empty when the law has no accuracy test yet. |
 | `key2_clear_precision` | decimal | key2_clear_correct ÷ key2_clear_calls, rounded to 4 places. | 0 to 1. | Empty when the law has no accuracy test yet, or the engine made no clear call. |
 
+## Recess laws in all 50 states and DC — `recess-withholding-states.csv`
+
+One state (or DC): whether its law or state policy lets schools take recess away as punishment, with the official text and link. Added in version 1.2.0. Only California, Illinois, Minnesota and Oklahoma are checked against handbooks.
+
+| Column | Type | Meaning | Allowed values | Missing |
+|---|---|---|---|---|
+| `state` | string | State, or DC (two-letter code). One row each. | 51 codes: the 50 states and `DC`. | Never empty. |
+| `citation` | string | The statute, rule or state policy the row is based on, as cited by its official source. | Text. | Empty when we found no state rule about recess. |
+| `official_url` | string | The official page we read (legislature, state board or state agency). For states with no rule, the page we checked. | `https://` URL. | Never empty. |
+| `exact_text` | string | The sentence about taking recess or physical activity away, copied from the official page. | Text. | Empty when the source has no such sentence. |
+| `effective_date` | string | When the rule took effect, as the source gives it: a day, a year or a school year, sometimes with the bill. | Free text, e.g. `2024-25 school year`. | Empty when the source does not say or there is no rule. |
+| `grades` | string | Grades the rule covers, in the source's own words. | For example `K-5`, `elementary`. | Empty when the source does not say or there is no rule. |
+| `exceptions` | string | Cases where the rule lets a school keep a student in, separated by `;`. | Text. | Empty when the source lists none. |
+| `type` | string | What kind of rule it is. BAN = recess (or physical activity) may not be taken away as punishment, with any listed exceptions. LIMIT = allowed only within limits. UNCLEAR = we could not settle it from official text. POLICY_ONLY = districts must adopt a recess or activity policy, nothing on withholding. NONE = no state rule found. | `BAN`, `LIMIT`, `UNCLEAR`, `POLICY_ONLY`, `NONE`. | Never empty. |
+| `notes` | string | Plain-words notes: scope, how binding the source is, and anything we could not check. | Text. | Empty when there is nothing to add. |
+| `school_directory` | string | The state's official school list we would use to find handbooks, with its link. | Text with a URL. | Empty when we have not looked for one. |
+| `checked_date` | date | Day we last checked the row against the official source. | `YYYY-MM-DD`. | Never empty. |
+
 ## Per-state findings (v1.0 layout) — `findings-<st>.csv / .json`
 
 One visible finding, one file per state.
 
 | Column | Type | Meaning | Allowed values | Missing |
 |---|---|---|---|---|
-| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.2.0`. | Never empty. |
 | `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
 | `school_id` | string | Same as `state_school_id` (name used in the per-state files). | Text, unique within a state. | Never empty. |
 | `school_name` | string | School name from the state's public school file. | Text. | Empty when the source does not give it. |
@@ -153,7 +172,7 @@ One school whose handbook we could read × one law switched on for that state.
 
 | Column | Type | Meaning | Allowed values | Missing |
 |---|---|---|---|---|
-| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.1.0`. | Never empty. |
+| `dataset_version` | string | Version of this dataset release. | Semantic version, e.g. `1.2.0`. | Never empty. |
 | `state` | string | US state (two-letter code). | `CA`, `IL`, `MN`, `OK`. | Never empty. |
 | `school_id` | string | Same as `state_school_id` (name used in the per-state files). | Text, unique within a state. | Never empty. |
 | `school_name` | string | School name from the state's public school file. | Text. | Empty when the source does not give it. |
@@ -175,7 +194,7 @@ One school whose handbook we could read × one law switched on for that state.
 
 - A sample of handbooks we could find and read online, not a census of every school. Schools that publish no handbook online are missing.
 - `clear` precision was measured on small double-labelled samples (laws.csv, /method). It is not 100%.
-- Minnesota and Oklahoma have not passed the accuracy test yet. Their `clear` rows are only those both second readers confirmed.
+- Oklahoma has not passed the accuracy test (too few clear calls); Minnesota passed a small one on Dec 23. Both states' `clear` rows are only those both second readers confirmed.
 - A sentence can be softened by a later page. The readers see one passage at a time.
 - District handbooks repeat across schools, so rows are not independent. Cluster by `handbook_id` or district.
 - Spanish and English copies of the same handbook are separate files.

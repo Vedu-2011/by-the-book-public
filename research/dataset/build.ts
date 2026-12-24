@@ -7,18 +7,20 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import {
-  DATASET_VERSION, RELEASE_DATE, FINDING_COLUMNS, PANEL_COLUMNS, findingRows, panelRows, toCsv,
+  DATASET_VERSION, RELEASE_DATE, FINDING_COLUMNS, PANEL_COLUMNS, findingRows, panelRows, parseCsv, toCsv,
   type StateCode,
 } from "./rows";
 import { ALL_FINDING_COLUMNS, HANDBOOK_COLUMNS, LAW_COLUMNS } from "./tables";
 import { codebookMarkdown } from "./codebook";
-import { writeParquet, writeZip } from "./build-tables";
+import { STATE_LAW_SOURCE, writeParquet, writeZip } from "./build-tables";
+import { STATE_LAW_FILE } from "./state-laws";
+import { CHANGELOG_FILE, changelogMarkdown } from "./changelog";
 import { buildTables, load } from "./load";
 
 const OUT = path.join(process.cwd(), "public-data", "research");
 const STATE_NAMES: Record<StateCode, string> = { CA: "California", IL: "Illinois", MN: "Minnesota", OK: "Oklahoma" };
 
-interface FileEntry { file: string; kind: "findings" | "panel" | "handbooks" | "laws"; state: StateCode | "ALL"; format: "csv" | "json" | "parquet" | "zip"; rows: number; bytes: number; sha256: string }
+interface FileEntry { file: string; kind: "findings" | "panel" | "handbooks" | "laws" | "state-laws"; state: StateCode | "ALL"; format: "csv" | "json" | "parquet" | "zip"; rows: number; bytes: number; sha256: string }
 
 function sha256(text: string): string {
   return createHash("sha256").update(text).digest("hex");
@@ -72,14 +74,21 @@ function main(): void {
     write(c.file, c.table.text, c.kind, "ALL", "csv", c.table.rows);
     binary(writeParquet(OUT, c.file, c.columns), c.kind, "parquet", c.table.rows);
   }
+  // The 51-row recess law list (50 states + DC), copied byte for byte so its SHA-256 matches the source file.
+  const stateLaws = readFileSync(STATE_LAW_SOURCE);
+  writeFileSync(path.join(OUT, STATE_LAW_FILE), stateLaws);
+  const stateLawRows = parseCsv(stateLaws.toString("utf8")).slice(1).filter((r) => r[0]).length;
+  binary(STATE_LAW_FILE, "state-laws", "csv", stateLawRows);
   writeFileSync(path.join(OUT, "CODEBOOK.md"), codebookMarkdown(DATASET_VERSION));
+  writeFileSync(path.join(OUT, CHANGELOG_FILE), changelogMarkdown());
+  writeFileSync(path.join(process.cwd(), "docs", "DATA-CHANGELOG.md"), changelogMarkdown());
   writeFileSync(path.join(OUT, "CITATION.cff"), citationCff(readFileSync(path.join(OUT, "CITATION.cff"), "utf8")));
   const zipName = `by-the-book-data-${DATASET_VERSION}.zip`;
-  writeZip(OUT, zipName, [...combined.flatMap((c) => [c.file, c.file.replace(/\.csv$/, ".parquet")]), "CODEBOOK.md", "LICENSE.md", "CITATION.cff"]);
+  writeZip(OUT, zipName, [...combined.flatMap((c) => [c.file, c.file.replace(/\.csv$/, ".parquet")]), STATE_LAW_FILE, "CODEBOOK.md", CHANGELOG_FILE, "LICENSE.md", "CITATION.cff"]);
   binary(zipName, "handbooks", "zip", 0);
   // Files written by hand or by other scripts (validation, the methods PDF): listed with their hash once they exist.
   const extras: { file: string; bytes: number; sha256: string }[] = [];
-  for (const file of ["CODEBOOK.md", "LICENSE.md", "CITATION.cff", "validation.json", "methods.pdf"]) {
+  for (const file of ["CODEBOOK.md", CHANGELOG_FILE, "LICENSE.md", "CITATION.cff", "validation.json", "methods.pdf"]) {
     if (!existsSync(path.join(OUT, file))) continue;
     const bytes = readFileSync(path.join(OUT, file));
     extras.push({ file, bytes: bytes.length, sha256: createHash("sha256").update(bytes).digest("hex") });
@@ -90,7 +99,7 @@ function main(): void {
   writeFileSync(path.join(OUT, "MANIFEST.json"), `${JSON.stringify(manifest, null, 1)}\n`);
   const sums = [...files, ...extras].map((f) => `${f.sha256}  ${f.file}`);
   writeFileSync(path.join(OUT, "SHA256SUMS.txt"), `${sums.join("\n")}\n`);
-  console.log(`handbooks.csv ${tables.handbooks.rows} rows · findings.csv ${tables.findings.rows} rows · laws.csv ${tables.laws.rows} rows`);
+  console.log(`handbooks.csv ${tables.handbooks.rows} rows · findings.csv ${tables.findings.rows} rows · laws.csv ${tables.laws.rows} rows · ${STATE_LAW_FILE} ${stateLawRows} rows`);
   for (const s of states) console.log(`${s.state}: ${s.findings} findings (${s.clear} clear, ${s.possible} possible), ${s.panelRows} panel rows over ${s.schoolsRead} schools`);
 }
 

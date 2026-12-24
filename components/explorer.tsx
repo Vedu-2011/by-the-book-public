@@ -169,7 +169,7 @@ export function Explorer({ rows, rules, stateNames, text, lang }: ExplorerProps)
       <form
         aria-label={text.filtersLabel}
         onSubmit={(e) => e.preventDefault()}
-        className="grid gap-4 rounded-md bg-chalk-deep p-4 sm:grid-cols-2 sm:p-6 lg:grid-cols-3"
+        className="grid gap-4 rounded-md bg-desk p-4 sm:grid-cols-2 sm:p-6 lg:grid-cols-3"
       >
         <Select
           id={`${uid}-state`}
@@ -257,7 +257,7 @@ export function Explorer({ rows, rules, stateNames, text, lang }: ExplorerProps)
       </p>
 
       {filtered.length === 0 ? (
-        <p className="rounded-md bg-marker-soft px-4 py-3 font-bold">{text.noRows}</p>
+        <p className="rounded-md bg-pen-wash px-4 py-3 font-bold">{text.noRows}</p>
       ) : (
         <div data-testid="explore-table">
           <div
@@ -274,11 +274,11 @@ export function Explorer({ rows, rules, stateNames, text, lang }: ExplorerProps)
             {visible.map((r) => (
               <li
                 key={r.id}
-                className="grid gap-x-4 gap-y-1 rounded-md bg-chalk-deep px-4 py-3 md:grid-cols-[minmax(0,2.2fr)_minmax(0,1.8fr)_minmax(0,2fr)_5.5rem_4rem] md:items-baseline"
+                className="grid gap-x-4 gap-y-1 rounded-md bg-desk px-4 py-3 md:grid-cols-[minmax(0,2.2fr)_minmax(0,1.8fr)_minmax(0,2fr)_5.5rem_4rem] md:items-baseline"
               >
                 <Link
                   href={`${lang === "es" ? "/es" : ""}${schoolHref(r.state, r.schoolId)}`}
-                  className="font-bold underline decoration-ink/40 underline-offset-4 hover:decoration-marker"
+                  className="font-bold underline decoration-ink/40 underline-offset-4 hover:decoration-pen-tint"
                   aria-label={fill(text.openSchool, { school: r.school })}
                 >
                   {r.school}

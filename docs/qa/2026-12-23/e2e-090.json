@@ -1,0 +1,686 @@
+{
+ "rows": [
+  {
+   "url": "/",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/check",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/check",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/judges",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/judges",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/data",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/data",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/data/codebook",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/data/codebook",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/research",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/research",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/no-such-page-qa",
+   "w": 375,
+   "status": 404,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/no-such-page-qa",
+   "w": 1440,
+   "status": 404,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/check",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/check",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/judges",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/judges",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/data",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/data",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/data/codebook",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/data/codebook",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/research",
+   "w": 375,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/research",
+   "w": 1440,
+   "status": 200,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/no-such-page-qa",
+   "w": 375,
+   "status": 404,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  },
+  {
+   "url": "/es/no-such-page-qa",
+   "w": 1440,
+   "status": 404,
+   "errors": [],
+   "sideways": null,
+   "contrast": [],
+   "focus": [
+    "a:ring",
+    "a:ring",
+    "a:ring",
+    "a:ring"
+   ]
+  }
+ ],
+ "downloads": {
+  "http://localhost:3013/by-the-book-extension.zip": {
+   "status": 200,
+   "bytes": 94754,
+   "type": "application/zip",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/handbooks.csv": {
+   "status": 200,
+   "bytes": 2194857,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,nces_school_id,nces_district_id,state_school_id,school_name,district_name,grade_span,charter,handbook_id,handbook_scope,school_year,pages,handbook_url,archive_url,read_date,laws_checked,findings_clear,findings_possible ⏎ 1.2.0,CA,069105110947,0691051,01100170112607,Downtown Oakland Science Academy,Alameda County Office of Education,6-12,true,3d02b409a197a89e,school,2026-27,65,h"
+  },
+  "http://localhost:3013/data/files/handbooks.parquet": {
+   "status": 200,
+   "bytes": 211101,
+   "type": "application/vnd.apache.parquet",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/findings.csv": {
+   "status": 200,
+   "bytes": 764969,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,nces_school_id,nces_district_id,state_school_id,school_name,district_name,grade_span,school_year,handbook_id,handbook_url,archive_url,read_date,finding_id,page,quote,law_citation,law_url,rule_id,decision,status,engine_version,reader_agreement,checked_by_person,proof_page_url ⏎ 1.2.0,CA,069105104288,0691051,01100176002000,Lazear Charter Academy,Alameda County Office of Education"
+  },
+  "http://localhost:3013/data/files/findings.parquet": {
+   "status": 200,
+   "bytes": 67385,
+   "type": "application/vnd.apache.parquet",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/laws.csv": {
+   "status": 200,
+   "bytes": 1385,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,rule_id,state,citation,law_url,effective_date,first_school_year,grades,charters,type,recess_law_type,accuracy_test_set,accuracy_test_passed,key1_id,key1_decided,key1_clear_calls,key1_clear_correct,key1_clear_precision,key2_id,key2_decided,key2_clear_calls,key2_clear_correct,key2_clear_precision ⏎ 1.2.0,defiance-suspension,CA,California Education Code §§ 48900(k) and 48901.1,https:/"
+  },
+  "http://localhost:3013/data/files/laws.parquet": {
+   "status": 200,
+   "bytes": 4863,
+   "type": "application/vnd.apache.parquet",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/recess-withholding-states.csv": {
+   "status": 200,
+   "bytes": 24230,
+   "type": "text/csv; charset=utf-8",
+   "first": "state,citation,official_url,exact_text,effective_date,grades,exceptions,type,notes,school_directory,checked_date\r ⏎ AL,,https://admincode.legislature.state.al.us/api/rule/290-3-1-.02,,,,,NONE,Ala. Admin. Code 290-3-1-.02 only bars restraint as discipline and keeps recess out of the school-day minimum. No recess-withholding text found. A 2016 SHAPE America summary claims otherwise; not traced to any "
+  },
+  "http://localhost:3013/data/files/by-the-book-data-1.2.0.zip": {
+   "status": 200,
+   "bytes": 577879,
+   "type": "application/zip",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/MANIFEST.json": {
+   "status": 200,
+   "bytes": 7233,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/CITATION.cff": {
+   "status": 200,
+   "bytes": 665,
+   "type": "text/plain; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/LICENSE.md": {
+   "status": 200,
+   "bytes": 1485,
+   "type": "text/markdown; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/data/files/CHANGELOG.md": {
+   "status": 200,
+   "bytes": 1267,
+   "type": "text/markdown; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/data/findings.csv": {
+   "status": 200,
+   "bytes": 362998,
+   "type": "text/csv; charset=utf-8",
+   "first": "school_cds,school_name,district,city,county,rule,level,status,quote,page,school_year,from_district_handbook,handbook_url,first_seen,last_seen,checked_by_a_person\r ⏎ 01100176002000,Lazear Charter Academy,Alameda County Office of Education,Oakland,Alameda,defiance-suspension,clear,open,\"Major Disruption of the class, activity, or campus Level 2: 1-2 days in-school-suspension or alternative placement d"
+  },
+  "http://localhost:3013/data/results.json": {
+   "status": 200,
+   "bytes": 3644305,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/schools.json": {
+   "status": 200,
+   "bytes": 2132257,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/index.json": {
+   "status": 200,
+   "bytes": 236,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/district-demographics.csv": {
+   "status": 200,
+   "bytes": 412388,
+   "type": "text/csv; charset=utf-8",
+   "first": "leaid,st_leaid,state,lea_name,our_name,lea_type,charter_lea,operational_schools,enrollment,size_band,locale_code,locale_group,in_handbook_dataset,handbooks_in_dataset,handbooks_with_clear_finding,in_state_crawl,in_national_sample,join_method ⏎ 0100002,AL-210,AL,Alabama Youth Services,,Regular public school district that is not a component of a supervisory union,Not a charter district,0,,,41,rural,fa"
+  },
+  "http://localhost:3013/data/il-results.json": {
+   "status": 200,
+   "bytes": 868522,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/il-schools.json": {
+   "status": 200,
+   "bytes": 766258,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/il-index.json": {
+   "status": 200,
+   "bytes": 220,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/bench.json": {
+   "status": 200,
+   "bytes": 11248,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/mn-index.json": {
+   "status": 200,
+   "bytes": 219,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/data/ok-index.json": {
+   "status": 200,
+   "bytes": 210,
+   "type": "application/json",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/findings-ca.csv": {
+   "status": 200,
+   "bytes": 651355,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,finding_id,rule_id,law_citation,law_url,level,status,reader_agreement,quote,page,handbook_url,handbook_title,handbook_year,handbook_scope,saved_copy_id,read_date,first_seen,last_seen,checked_by_person,proof_page_url,note ⏎ 1.2.0,CA,01100176002000,Lazear Charter Academy,Alameda County Office of Education,Ala"
+  },
+  "http://localhost:3013/research/files/findings-ca.json": {
+   "status": 200,
+   "bytes": 1118868,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/panel-ca.csv": {
+   "status": 200,
+   "bytes": 1035483,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,rule_id,law_citation,handbook_state,level,findings_clear,findings_possible,read_date ⏎ 1.2.0,CA,01100170112607,Downtown Oakland Science Academy,Alameda County Office of Education,Alameda,Oakland,6,12,true,defiance-suspension,California Education Code §§ 48900(k) and 48901.1,none_found,none,0,0,2026-11-25"
+  },
+  "http://localhost:3013/research/files/panel-ca.json": {
+   "status": 200,
+   "bytes": 2843286,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/findings-il.csv": {
+   "status": 200,
+   "bytes": 112746,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,finding_id,rule_id,law_citation,law_url,level,status,reader_agreement,quote,page,handbook_url,handbook_title,handbook_year,handbook_scope,saved_copy_id,read_date,first_seen,last_seen,checked_by_person,proof_page_url,note ⏎ 1.2.0,IL,010010020262002,Liberty Elementary School,Liberty CUSD 2,Adams,Liberty,PK,5,"
+  },
+  "http://localhost:3013/research/files/findings-il.json": {
+   "status": 200,
+   "bytes": 202347,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/panel-il.csv": {
+   "status": 200,
+   "bytes": 130537,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,rule_id,law_citation,handbook_state,level,findings_clear,findings_possible,read_date ⏎ 1.2.0,IL,010010020262002,Liberty Elementary School,Liberty CUSD 2,Adams,Liberty,PK,5,false,il-recess,\"Illinois School Code, 105 ILCS 5/27-715(e)\",findings,clear,6,0,2026-11-26"
+  },
+  "http://localhost:3013/research/files/panel-il.json": {
+   "status": 200,
+   "bytes": 369812,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/findings-mn.csv": {
+   "status": 200,
+   "bytes": 32840,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,finding_id,rule_id,law_citation,law_url,level,status,reader_agreement,quote,page,handbook_url,handbook_title,handbook_year,handbook_scope,saved_copy_id,read_date,first_seen,last_seen,checked_by_person,proof_page_url,note ⏎ 1.2.0,MN,00770101000000,Kennedy Elementary,Mankato,Blue Earth,Mankato,EC,5,false,0077"
+  },
+  "http://localhost:3013/research/files/findings-mn.json": {
+   "status": 200,
+   "bytes": 59515,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/panel-mn.csv": {
+   "status": 200,
+   "bytes": 60545,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,rule_id,law_citation,handbook_state,level,findings_clear,findings_possible,read_date ⏎ 1.2.0,MN,00010100200000,Rippleside Elementary,Aitkin,Aitkin,Aitkin,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28"
+  },
+  "http://localhost:3013/research/files/panel-mn.json": {
+   "status": 200,
+   "bytes": 179682,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/findings-ok.csv": {
+   "status": 200,
+   "bytes": 10106,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,finding_id,rule_id,law_citation,law_url,level,status,reader_agreement,quote,page,handbook_url,handbook_title,handbook_year,handbook_scope,saved_copy_id,read_date,first_seen,last_seen,checked_by_person,proof_page_url,note ⏎ 1.2.0,OK,08-I064:105,CYRIL ES,CYRIL,CADDO,Cyril,PK,6,false,08-I064:105:0522282876652c"
+  },
+  "http://localhost:3013/research/files/findings-ok.json": {
+   "status": 200,
+   "bytes": 19187,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/panel-ok.csv": {
+   "status": 200,
+   "bytes": 24477,
+   "type": "text/csv; charset=utf-8",
+   "first": "dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,rule_id,law_citation,handbook_state,level,findings_clear,findings_possible,read_date ⏎ 1.2.0,OK,01-C019:105,PEAVINE PUBLIC SCHOOL,PEAVINE,ADAIR,Stilwell,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28"
+  },
+  "http://localhost:3013/research/files/panel-ok.json": {
+   "status": 200,
+   "bytes": 81492,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/CODEBOOK.md": {
+   "status": 200,
+   "bytes": 26304,
+   "type": "text/markdown; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/LICENSE.md": {
+   "status": 200,
+   "bytes": 1485,
+   "type": "text/markdown; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/CITATION.cff": {
+   "status": 200,
+   "bytes": 665,
+   "type": "text/plain; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/MANIFEST.json": {
+   "status": 200,
+   "bytes": 7233,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/SHA256SUMS.txt": {
+   "status": 200,
+   "bytes": 2438,
+   "type": "text/plain; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/validation.json": {
+   "status": 200,
+   "bytes": 6115,
+   "type": "application/json; charset=utf-8",
+   "first": ""
+  },
+  "http://localhost:3013/research/files/methods.pdf": {
+   "status": 200,
+   "bytes": 214641,
+   "type": "application/pdf",
+   "first": ""
+  },
+  "http://localhost:3013/api/v1/openapi.json": {
+   "status": 200,
+   "bytes": 6532,
+   "type": "application/json",
+   "first": ""
+  }
+ }
+}

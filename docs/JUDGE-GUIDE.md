@@ -16,15 +16,15 @@ Open the Illinois example and compare its play-time sentence with 105 ILCS 5/27-
 
 ## 4. Inspect the evidence
 
-Use the source link to open the school's or district's handbook. Then open the linked law. The API is implemented on the `next` branch but is not on production yet. Its documentation is `docs/API.md`; read-only JSON routes include `/api/v1/stats`, `/api/v1/states`, `/api/v1/laws`, and `/api/v1/schools`. The read-only MCP endpoint offers four tools: school search, school findings, law text, and counts.
+Use the source link to open the school's or district's handbook. Then open the linked law. The API is live. Its documentation is `docs/API.md`; read-only JSON routes include `/api/v1/stats`, `/api/v1/states`, `/api/v1/laws`, and `/api/v1/schools`. The read-only MCP endpoint offers four tools: school search, school findings, law text, and counts.
 
 ## 5. Ask what the counts mean
 
-The snapshot covers 1,294 California handbooks and 388 Illinois handbooks. Clear matches occur in 112 California handbooks and 42 Illinois handbooks. A clear match is an evidence flag to inspect, not a legal decision. The state suspension counts come from a separate CDE dataset and do not show that handbook wording caused a suspension.
+The snapshot covers 1,294 California handbooks and 388 Illinois handbooks. Clear matches occur in 76 California handbooks and 30 Illinois handbooks (each one confirmed by two separate AI readers). A clear match is an evidence flag to inspect, not a legal decision. The state suspension counts come from a separate CDE dataset and do not show that handbook wording caused a suspension.
 
 ## If asked about accuracy
 
-- California recess clear calls were right 20/21 on one AI key and 18/20 on the other. The planner labels were revised after results were seen; Codex's 100 hidden labels were blind. Defiance scored 10/10 clear calls on both blind keys (95% Wilson 72.2–100%) across 94 and 96 decided passages.
+- California recess clear calls were right 20/21 on one AI key and 18/20 on the other. The planner labels were revised after results were seen; Codex's 100 hidden labels were blind. Defiance scored 8/8 clear calls on both blind keys (95% Wilson 67.6–100%) across 94 and 96 decided passages, too few to pass my own gate (it needs 10 shared clear calls).
 - Illinois recess clear calls were right 22/22 and 21/22 on its two AI keys.
 - Plain AI without the law found 0/10 known whole-handbook examples in round 1. Given the exact law in round 2, it found 10/10. Plain AI quotes were on the cited page in 34/36 cases and it flagged 6/10 clean books; By the Book quotes were on-page in 12/12 cases.
 - These are finite tests. They do not measure every missed match. The full test definitions and misses are in `docs/BASELINE.md` and `docs/DATASET.md`.

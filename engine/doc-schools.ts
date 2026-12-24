@@ -26,7 +26,8 @@ function docText(doc: Pick<Doc, "title" | "url">): string {
   return squash(`${doc.title} ${path}`);
 }
 
-const gradeNumber = (grade: string) => (/^(PK|EC)$/i.test(grade.trim()) ? -1 : /^(TK|K|P)$/i.test(grade.trim()) ? 0 : Number(grade));
+const gradeNumber = (grade: string) =>
+  /^(PK|EC)$/i.test(grade.trim()) ? -1 : /^(TK|K|P)$/i.test(grade.trim()) ? 0 : /^adult$/i.test(grade.trim()) ? 13 : Number(grade);
 const servesHighSchool = (school: School) => gradeNumber(school.gradeHigh) >= 9;
 
 /**

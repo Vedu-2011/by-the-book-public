@@ -16,8 +16,8 @@ import {
 } from "./config";
 
 const ROOT = process.cwd();
-export const OUT_DIR = join(ROOT, "tools/site-qa/out");
-export const SHOT_DIR = join(ROOT, "docs/site-qa");
+export const OUT_DIR = join(ROOT, process.env.SITE_QA_OUT ?? "tools/site-qa/out");
+export const SHOT_DIR = join(ROOT, process.env.SITE_QA_SHOTS ?? "docs/site-qa");
 
 export type AxeIssue = { id: string; impact: string; help: string; nodes: number; example: string };
 export type Visit = {
@@ -64,7 +64,11 @@ async function schoolPaths(): Promise<string[]> {
   const read = async (file: string) => JSON.parse(await readFile(join(ROOT, file), "utf8")) as { cds: string }[];
   const ca = sample(await read("public-data/live/schools.json"), SCHOOLS_PER_STATE, SEED).map((s) => `/school/${s.cds}`);
   const il = sample(await read("public-data/live/states/il/schools.json"), SCHOOLS_PER_STATE, SEED).map((s) => `/il/school/${s.cds}`);
-  return [...ca, ...il];
+  const more = await Promise.all(["mn", "ok"].map(async (state) => {
+    const rows = await read(`public-data/live/states/${state}/schools.json`).catch(() => [] as { cds: string }[]);
+    return sample(rows, SCHOOLS_PER_STATE, SEED).map((s) => `/${state}/school/${s.cds}`);
+  }));
+  return [...ca, ...il, ...more.flat()];
 }
 
 async function rulePaths(): Promise<string[]> {
@@ -211,7 +215,8 @@ async function main(): Promise<void> {
   const ids = (arg("--targets") ?? "prod,next").split(",") as Target["id"][];
   const targets = ids.map((id) => { const t = TARGETS[id]; if (!t) throw new Error(`Unknown target ${id}`); return t; });
   if (process.argv.includes("--fresh")) {
-    await rm(OUT_DIR, { recursive: true, force: true });
+    // Only the crawl's own result files by name, never the folder or other .jsonl (SITE_QA_OUT could point anywhere).
+    for (const name of ["links.jsonl", ...Object.keys(TARGETS).map((id) => `${id}.visits.jsonl`)]) await rm(join(OUT_DIR, name), { force: true });
     for (const name of (await readdir(SHOT_DIR).catch(() => [] as string[]))) if (/^(prod|next)-.*\.jpg$/.test(name)) await rm(join(SHOT_DIR, name));
   }
   await mkdir(OUT_DIR, { recursive: true });

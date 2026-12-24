@@ -5,7 +5,7 @@ import "../globals.css";
 // Root layout for the Spanish pages (every page under /es). Same frame as English, <html lang="es">.
 export const metadata: Metadata = shellMetadata("es");
 
-export const viewport: Viewport = { themeColor: "#eef2f6" };
+export const viewport: Viewport = { themeColor: "#1c2836" };
 
 export default function SpanishLayout({ children }: { children: React.ReactNode }) {
   return <SiteShell lang="es">{children}</SiteShell>;
