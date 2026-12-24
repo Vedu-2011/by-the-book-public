@@ -32,19 +32,17 @@ story = re.sub(r"^# By the Book — GenHacks\n+", "", story.lstrip("\n"))
 story = re.sub(r"\n{3,}", "\n\n", story).strip() + "\n"
 
 gallery = "\n".join(f"{i}. {f} — {c}" for i, (f, c) in enumerate(GALLERY, 1))
-out = f"""GenHacks — By the Book — exact text to paste (made by job btbx1 083; rebuild with docs/gallery/genhacks-cover/make-paste.py)
-Deadline Sat Dec 26, 2026, 2:00 PM PT. Feature freeze 1:00 PM PT. Submit only after the freeze, and only when Vedhanth says so.
+out = f"""GenHacks — By the Book — project text (built by docs/gallery/genhacks-cover/make-paste.py)
 Source of the story: docs/DEVPOST-genhacks.md (HTML comments and the title removed).
 
 ===== PROJECT NAME =====
 By the Book
 
-===== TAGLINE / ELEVATOR PITCH ({len(TAGLINE)} of 200 characters; GenHacks only: number first, one user, one problem, how the AI is held back) =====
+===== TAGLINE / ELEVATOR PITCH ({len(TAGLINE)} of 200 characters) =====
 {TAGLINE}
 
 ===== TRACK (Additional info -> "Sponsor / Special Prizes" dropdown) =====
 AI, Agentic Systems, Cybersecurity, and Dev Tools   (the one prize the write-up names in line 1)
-Also tick Open if the planner still wants it (planner decision Nov 25; the form allows several).
 
 ===== BUILT WITH (one tag each) =====
 typescript, next.js, react, tailwindcss, shadcn-ui, zod, anthropic, claude, z3, pdf.js, vitest, playwright, vercel, upstash, redis
@@ -55,21 +53,13 @@ https://getbythebook.vercel.app/judges
 https://github.com/Vedu-2011/by-the-book-public
 
 ===== VIDEO (YouTube or Vimeo, 3:00 max, embedding ON) =====
-File: GenHacks/_video/out/by-the-book-FINAL-v2b.mp4 (2:41; the extension acts in the first 10 s). v2 with one line cut (job 097c).
-Captions: GenHacks/_video/out/captions-v2b.srt · Thumbnail: GenHacks/_video/out/by-the-book-FINAL-v2b-thumb-1280x720.png
-Link (unlisted, embedding ON, uploaded Dec 23 11:30 PM PT): https://youtu.be/6a_2_iqjd9c
-The same link is already in the story below.
-The story's Presentation line describes v2. If the older 2:58.6 cut is used instead, change that line first.
+https://youtu.be/6a_2_iqjd9c
 
-===== GALLERY (15 images; upload in this order; caption after the dash) =====
-Files: the cover is https://getbythebook.vercel.app/devpost-gallery/card-00-genhacks-cover.png; the other 14 are the
-GenHacks copies with "n / 15" footers in this order: https://getbythebook.vercel.app/devpost-gallery/genhacks/<file>
-(made by docs/gallery/genhacks-cover/make-renumbered.mjs; the result card, 3 / 15, by make-result.mjs;
-the hidden-test card, 4 / 15, by make-bar.mjs, only in this entry: it takes the place of card-02). Do NOT upload the FRONTIER copies ("n / 14").
+===== GALLERY (15 images; caption after the dash) =====
 {gallery}
 Cover / thumbnail (if asked): card-00-genhacks-cover.png
 
-===== ABOUT THE PROJECT (paste everything below this line) =====
+===== ABOUT THE PROJECT =====
 {story}"""
 open("docs/genhacks-paste.txt", "w", encoding="utf-8").write(out)
 shutil.copy("docs/genhacks-paste.txt", "public/devpost-gallery/genhacks-paste.txt")
