@@ -5,8 +5,8 @@ Source of the story: docs/DEVPOST-genhacks.md (HTML comments and the title remov
 ===== PROJECT NAME =====
 By the Book
 
-===== TAGLINE / ELEVATOR PITCH (192 of 200 characters; new for GenHacks: number first, one user, one problem) =====
-120 of 2,085 school handbooks I read print a rule that appears to conflict with state law. A parent can't read every page, so AI reads them, code checks each quote, and you get a note to send.
+===== TAGLINE / ELEVATOR PITCH (184 of 200 characters; GenHacks only: number first, one user, one problem, how the AI is held back) =====
+120 school handbooks print a rule that appears to conflict with state law. AI finds them for parents but can't publish alone: code checks every quote, then drafts a note to the school.
 
 ===== TRACK (Additional info -> "Sponsor / Special Prizes" dropdown) =====
 AI, Agentic Systems, Cybersecurity, and Dev Tools   (the one prize the write-up names in line 1)
@@ -30,11 +30,12 @@ The story's Presentation line describes v2. If the older 2:58.6 cut is used inst
 ===== GALLERY (15 images; upload in this order; caption after the dash) =====
 Files: the cover is https://getbythebook.vercel.app/devpost-gallery/card-00-genhacks-cover.png; the other 14 are the
 GenHacks copies with "n / 15" footers in this order: https://getbythebook.vercel.app/devpost-gallery/genhacks/<file>
-(made by docs/gallery/genhacks-cover/make-renumbered.mjs; the result card, 3 / 15, by make-result.mjs). Do NOT upload the FRONTIER copies ("n / 14").
+(made by docs/gallery/genhacks-cover/make-renumbered.mjs; the result card, 3 / 15, by make-result.mjs;
+the hidden-test card, 4 / 15, by make-bar.mjs, only in this entry: it takes the place of card-02). Do NOT upload the FRONTIER copies ("n / 14").
 1. card-00-genhacks-cover.png — 120 of the 2,085 school handbooks I read print a rule that appears to conflict with state law.
 2. card-01.png — Charles F. Brown Elementary, page 19, read from the school's own file, beside the exact words of California Education Code § 49056.
 3. card-15-result.png — Plain AI found 40 of 44 conflicts, By the Book 28. Flags right: 45 of 74 vs. 28 of 28, but By the Book's had already passed two AI readers.
-4. card-02.png — Every finding shows the exact sentence, its page and the law, with a link to the school's own file and the day I read it.
+4. card-16-bar.png — Oklahoma: 7 of 7 right, not passed. The hidden test needs 10 calls both AI keys decided. Minnesota passed, just at the minimum.
 5. card-13.png — A Chrome extension checks the handbook open in your tab, shows the passage, page and law, and drafts the note.
 6. card-03.png — By the Book fills in a short note you can send, with the quote, the page, the law and a link. I don't send anything.
 7. card-05.png — Paste any handbook link and it gets checked live in about a minute.
@@ -51,9 +52,29 @@ Cover / thumbnail (if asked): card-00-genhacks-cover.png
 ===== ABOUT THE PROJECT (paste everything below this line) =====
 **Entered for the AI, Agentic Systems, Cybersecurity, and Dev Tools track prize.**
 
-**What it does:** By the Book reads public school handbooks, finds sentences that appear to conflict with state law, and shows the quote, the page, the school's own file and the law side by side.
+**What it does:** By the Book reads public school handbooks, finds sentences that appear to conflict with state law, and shows the quote, the page, the school's own file and the law side by side. Then it drafts a polite note to the school. A Chrome extension does the same for the handbook open in your tab (California laws only).
 
-**I read 2,085 school handbooks. 120 of them print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+**120 of the 2,085 school handbooks I read print a rule that appears to conflict with state law. An AI found those sentences, but it was never allowed to publish one by itself.**
+
+## How the AI is kept in check
+
+A finding puts a real school's name next to a law, so the AI's answer is never the last word.
+
+1. **Code picks what the AI sees.** It searches each handbook for the words a law is about (recess, suspension, defiance). Most of a handbook never goes to the AI.
+2. **The AI fills in a fixed form.** For each passage, Claude Haiku 5.5 (`claude-haiku-5-5`) says whether it appears to conflict, doesn't conflict, or it can't tell. It gives the exact sentence, whether it is a punishment, and which grades it names.
+3. **Code checks every answer.** TypeScript checks that the sentence is word for word on that page, the grades and school year fit the law, nearby words don't change the meaning, and there are no email addresses or phone numbers. If every check passes, the engine calls it clear. If one fails, the passage is marked “worth a look” or dropped. If the AI says it can't tell, it is never a clear finding. “Worth a look” passages can still show on the site, labeled as maybes, but they are not in the 120.
+4. **Two more AI readers can only say no.** In the published statewide read, a clear call stays clear only if two separate blind readers also both say it conflicts. They can lower a clear call to “worth a look”, but they can never raise one.
+5. **Hidden tests grade the engine (steps 1 to 3).** I score its clear calls, before the two extra readers, on passages I did not use to tune it, against two AI answer keys. To pass, at least 90% of its clear calls must be right on each key, and both keys must have decided at least 10 of those calls.
+
+**What the AI may not decide:** whether its own answer is published, which law it is compared with, or any number on the site. Code decides those.
+
+**The test can say no.** Minnesota passed on Dec 23, just at the minimum: 12 of 12 clear calls right on one key and 10 of 10 on the other. Oklahoma had no clear call marked wrong either, 7 of 7 and 6 of 6, but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed. Calls a key couldn't decide are left out: 1 of Oklahoma's 7, and 1 and 3 of Minnesota's 13. California's defiance-suspension law is also under the bar. Findings for Oklahoma and for California defiance are still on the site, so treat them with more care. The keys are AI, not lawyers, and they are not all fully blind or independent; *Results* says exactly how.
+
+**Being careful has a cost.** By the Book misses conflicts that plain AI finds:
+
+**The result, next to plain AI:** On 100 whole handbooks that were not in my accuracy answer keys, plain AI, given the exact law text, found more of the recess conflicts: 40 of 44 (95% range 79–96%) to By the Book's 28 (49–76%). By the Book's flags were right 28 of 28 times (88–100%) and plain AI's 45 of 74 (49–71%), but By the Book's flags had already passed two AI readers, so that score is partly built in and does not show By the Book is more precise. The flags counted are the ones both answer keys could judge, out of 29 By the Book made and 147 plain AI made. The keys are two AIs, not a lawyer. I picked 23 handbooks where By the Book had a finding and 77 where it had none, which helps its score. Handbooks gotten right: 92 vs. 82 of 100, not a significant difference (McNemar p = 0.064).
+
+## One finding
 
 Charles F. Brown Elementary's 2025–26 handbook ([the school's own PDF](https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2737/cbala/3305509/Charles_Brown_Handbook_25-26.pdf), read on Nov 25, 2026) says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
 
@@ -61,32 +82,21 @@ California Education Code § 49056 ([law text](https://leginfo.legislature.ca.go
 
 That handbook text appears to conflict with the law.
 
-**The result, next to plain AI:** On 100 whole handbooks that were not in my accuracy answer keys, plain AI, given the exact law text, found more of the recess conflicts: 40 of 44 to By the Book's 28. By the Book's flags were right 28 of 28 times and plain AI's 45 of 74, but By the Book's flags had already passed two AI readers, so that score is partly built in and does not show By the Book is more precise. The flags counted are the ones both answer keys could judge, out of 29 By the Book made and 147 plain AI made. The keys are two AIs, not a lawyer. I picked 23 handbooks where By the Book had a finding and 77 where it had none, which helps its score. Handbooks gotten right: 92 vs. 82 of 100, not a significant difference (McNemar p = 0.064).
+> **Try it in 60 seconds (3 steps)**
+>
+> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Draft a note to the school”, then “Copy the note”. To check the quote yourself, click “Open the school's file” above the note and go to page 19.
+> 2. **Check a handbook.** Open the [sample check](https://getbythebook.vercel.app/check?example=clear) (the same handbook as step 1, with its answer already saved, no typing), or paste any handbook link into [/check](https://getbythebook.vercel.app/check) for a live one. The live check and the extension test California laws only; the four-state results come from the full read.
+> 3. **See the numbers.** Open [/judges](https://getbythebook.vercel.app/judges): each headline number links to the data file it comes from.
+
+**Where it acts for you:** the [Chrome extension](https://getbythebook.vercel.app/by-the-book-extension.zip) checks the handbook open in your tab against California law and drafts the note ([install steps](https://github.com/Vedu-2011/by-the-book-public/blob/main/docs/EXTENSION.md)). A read-only API and four MCP tools serve the same findings to other AI agents.
 
 **Team:** Vedhanth Mellamputi (solo): research, data pipeline, code, video
 
-**Judge's map (GenHacks, 25% each):** Impact → *Impact* and the experts · Technical execution → *How the AI works*, *Results*, *Technical execution* and *New for this event* · Creativity → *Creativity* · Presentation → the video, 15 gallery images and [/judges](https://getbythebook.vercel.app/judges)
+**Judge's map (GenHacks, 25% each):** Impact → *Impact* and the experts · Technical execution → *How the AI is kept in check*, *Results*, *Technical execution* and *New for this event* · Creativity → *Creativity* · Presentation → the video, 15 gallery images and [/judges](https://getbythebook.vercel.app/judges)
 
 **Earlier projects by me:** Owed — Best Education & Social Impact, BUILD 4 ALL · Second Look — Best AI Hack, IceHacks 2026 · Wattch — Honorable Mention, STEM2Connect AI Hackathon 2026
 
 **Why I built this:** A sociologist who studies recess said in [a Slate article](https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html) this September that recess laws have no tracking systems. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
-
-> **Try it in 60 seconds (3 steps)**
->
-> 1. **See a finding.** Open [Charles F. Brown Elementary](https://getbythebook.vercel.app/school/09619296005599), click “Open the school's file” (the sentence is on page 19), then “Copy the note”.
-> 2. **Check a handbook.** Open the [live check](https://getbythebook.vercel.app/check?example=clear) (a sample handbook, no typing), or paste any handbook link into [/check](https://getbythebook.vercel.app/check). The live check and the extension test California laws only; the four-state results come from the full read.
-> 3. **See the numbers.** Open [/judges](https://getbythebook.vercel.app/judges): each headline number links to the data file it comes from.
-
-> **How the AI works (4 steps)**
->
-> 1. **Search picks the passages.** Code searches each handbook for the words a law is about (recess, suspension, defiance). Most of a handbook never goes to the AI.
-> 2. **Claude Haiku 5.5 (`claude-haiku-5-5`) fills in a fixed form** for each passage: does it appear to conflict, not conflict, or can't it tell; the exact sentence; is it a punishment; which grades it names.
-> 3. **TypeScript checks every answer:** the sentence is word for word on that page, the grades and school year fit the law, nearby words don't change the meaning, and there are no email addresses or phone numbers. The AI is also told to leave out names.
-> 4. **Only then is it published.** If every check passes, the engine calls it clear. If one fails, the passage is marked “worth a look” or dropped. If the AI says it can't tell, it is never a clear finding. For the published statewide read, a clear call stays clear only if two separate blind readers also both say it conflicts; otherwise it is shown as “worth a look”.
->
-> **What the AI may not decide:** whether its own answer is published, which law it is compared with, or any number on the site. Code decides those. In the statewide read, two more AI readers can lower a clear call to “worth a look” (step 4), but they can never raise one.
->
-> **Where it acts for you:** a [Chrome extension](https://getbythebook.vercel.app/by-the-book-extension.zip) checks the handbook open in your tab against California law and drafts the note ([install steps](https://github.com/Vedu-2011/by-the-book-public/blob/main/docs/EXTENSION.md)); a read-only API and four MCP tools serve the same findings to other AI agents.
 
 ## Results
 
@@ -98,7 +108,9 @@ That handbook text appears to conflict with the law.
 | 95% range | 77–99% · 70–97% | 85–100% · 78–99% | 76–100% · 72–100% | 65–100% · 61–100% | |
 | Marked fixed | 0 | 0 | 0 | 0 | 0 |
 
-Data from Nov 26 (CA, IL) and Nov 28 (MN, OK); one district handbook can serve several schools. The answer keys are AI keys (Claude, Codex), not lawyers. The Claude key for California recess is not fully blind: 42 of its 100 hidden labels were redone after results were seen (my notes give an alignment error as the reason). The Codex key is blind. California defiance got 8 of 8 on both keys, below its own minimum of 10 clear calls, so treat that law with more care. Minnesota and Oklahoma were tested on Dec 23 on their frozen census samples (52 and 28 hidden passages) with two new blind keys from two Claude models with different prompts (no Codex key this time). Minnesota passes, just at the minimum (exactly 10 clear calls both keys decided). These keys are not independent of the engine or of each other (all Claude); the Opus key matched the earlier Claude census reader on 52 of 52 Minnesota rows, and scored against the earlier blind Codex census reader Minnesota is 10 of 11. Both blind AI answer keys agreed with all of Oklahoma's clear calls (7 of 7 and 6 of 6), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet. Treat Oklahoma with more care too. Files: [index.json](https://github.com/Vedu-2011/by-the-book-public/blob/main/public-data/live/index.json) · [bench.json](https://github.com/Vedu-2011/by-the-book-public/blob/main/public-data/live/bench.json) · [Illinois bench](https://github.com/Vedu-2011/by-the-book-public/blob/main/public-data/live/states/il/bench.json)
+Data from Nov 26 (CA, IL) and Nov 28 (MN, OK); one district handbook can serve several schools. The answer keys are AI keys (Claude, Codex), not lawyers. The Claude key for California recess is not fully blind: 42 of its 100 hidden labels were redone after results were seen (my notes give an alignment error as the reason). The Codex key is blind. California defiance got 8 of 8 on both keys, below its own minimum of 10 clear calls, so treat that law with more care. Minnesota and Oklahoma were tested on Dec 23 on their frozen census samples (52 and 28 hidden passages) with two new blind keys from two Claude models with different prompts (no Codex key this time). Minnesota passes, just at the minimum (exactly 10 clear calls both keys decided). These keys are not independent of the engine or of each other (all Claude); the Opus key matched the earlier Claude census reader on 52 of 52 Minnesota rows, and scored against the earlier blind Codex census reader Minnesota is 10 of 11. Neither key marked any Oklahoma clear call wrong (7 of 7 and 6 of 6; one key couldn't tell on one), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet. Treat Oklahoma with more care too. Files: [index.json](https://github.com/Vedu-2011/by-the-book-public/blob/main/public-data/live/index.json) · [bench.json](https://github.com/Vedu-2011/by-the-book-public/blob/main/public-data/live/bench.json) · [Illinois bench](https://github.com/Vedu-2011/by-the-book-public/blob/main/public-data/live/states/il/bench.json)
+
+**How often it answers.** A score on clear calls says nothing about the passages it did not call clear, so the two belong side by side. Across the five live laws the engine decided 2,407 passages: it called 324 clear (13%), and the AI said it can't tell on 242 (10%). These are full counts, not a sample, so they have no range.
 
 **What the AI called on every passage in the engine's current decision file** (not just the test set) ([calls.json](https://getbythebook.vercel.app/data/calls.json)):
 
@@ -112,15 +124,17 @@ Data from Nov 26 (CA, IL) and Nov 28 (MN, OK); one district handbook can serve s
 
 “No finding” also holds conflicts a code check dropped (like a quote not on the page) and a few passages with no saved answer; “can't tell” also holds answers in the wrong shape.
 
-**Plain AI vs. By the Book** (same hidden passages, same model, plain AI given the exact law text): California recess 20 of 21 vs. 24 of 25 (Claude key, not fully blind; on the blind Codex key, 18 of 20 vs. 20 of 24); Illinois recess 22 of 22 vs. 25 of 26. **On every law the 95% ranges overlap** ([table](https://getbythebook.vercel.app/judges)), so the test is too small to say By the Book is more accurate. What it adds: every quote is checked against its page, at about a quarter of the cost per handbook ($0.0017 vs. $0.0066; the two numbers come from different runs: plain AI's is from the round 3 test, 100 whole handbooks, recess law only; mine is my real reading bill, $2.86 for all 1,682 CA and IL handbooks, every law and re-ask, not counting the benchmark tests or the two blind readers). Round 1: I also ran both on 20 real, whole handbooks end to end. That was real use, but small. Plain AI judged all of § 49056 (including minutes), while By the Book checks only recess taken away, so its extra flags are a difference in scope. By the Book's 10 known handbooks came from its own findings ([BASELINE.md](https://github.com/Vedu-2011/by-the-book-public/blob/main/docs/BASELINE.md)).
+**Plain AI vs. By the Book** (same hidden passages, same model, plain AI given the exact law text; in each pair By the Book comes first): California recess 20 of 21 vs. 24 of 25 (Claude key, not fully blind; 95% ranges 77–99% vs. 80–99%; on the blind Codex key, 18 of 20 vs. 20 of 24, ranges 70–97% vs. 64–93%); Illinois recess 22 of 22 vs. 25 of 26 (85–100% vs. 81–99%). **On every law the 95% ranges overlap** ([table](https://getbythebook.vercel.app/judges)), so the test is too small to say By the Book is more accurate. What it adds: every quote is checked against its page, at about a quarter of the cost per handbook ($0.0017 vs. $0.0066; the two numbers come from different runs: plain AI's is from the round 3 test, 100 whole handbooks, recess law only; mine is my real reading bill, $2.86 for all 1,682 CA and IL handbooks, every law and re-ask, not counting the benchmark tests or the two blind readers). Round 1: I also ran both on 20 real, whole handbooks end to end. That was real use, but small. Plain AI judged all of § 49056 (including minutes), while By the Book checks only recess taken away, so its extra flags are a difference in scope. By the Book's 10 known handbooks came from its own findings ([BASELINE.md](https://github.com/Vedu-2011/by-the-book-public/blob/main/docs/BASELINE.md)).
 
 **Round 3: a bigger whole-handbook test.** 100 whole handbooks that were not in my accuracy answer keys (73 California, 27 Illinois; 23 where By the Book had a clear finding, 77 it left clear; picked by a script with a fixed seed). Plain AI (claude-haiku-5-5), given the exact law text, read every page of each handbook. By the Book's published answers were used as they are, not re-run. Two blind AI answer keys (claude-sonnet-5-5 and claude-opus-5-5) marked every recess sentence; a sentence counts as a conflict only where both agree, and only recess taken away as punishment counts. Flags that were right (flags on other parts of the law, or on sentences the keys disagreed on, count as neither): By the Book 28 of 28 (95% range 88–100%), plain AI 45 of 74 (95% range 49–71%). Key conflicts caught: By the Book 28 of 44 (95% range 49–76%), plain AI 40 of 44 (95% range 79–96%). Handbooks with no conflict that got a wrong flag: By the Book 0 of 70 (95% range 0–5%), plain AI 17 of 70 (95% range 16–35%). Quotes on the page named: By the Book 29 of 29 (95% range 88–100%), plain AI 141 of 147 (95% range 91–98%). Handbooks gotten right: By the Book 92 of 100 (95% range 85–96%), plain AI 82 of 100 (95% range 73–88%); **the difference is not significant** (paired McNemar p = 0.064), so this test can't say one is better per handbook (key A alone p = 0.011, key B alone p = 0.087). On single conflicts, plain AI caught significantly more of the key's conflicts (p < 0.001). By the Book is careful, not complete. The script drew the 100 from a pool of 440: every handbook there that By the Book had flagged, but only 77 of the 417 where it had found nothing. Weighted back to the whole pool, By the Book caught about 22 of an estimated 61 handbooks with a conflict (36%, 95% range 25–56%) and plain AI about 60. That is a rough estimate, because it rests on 7 handbooks with a conflict in the group where it had found nothing. Limits: the keys are AI, not a lawyer; they disagreed on 116 sentences, which I listed for a person to check; the two groups came from By the Book's own findings, and every flag it made here had already passed two blind AI readers, so its 28 of 28 and 0 of 70 are partly built in and this test does not show it is more precise; conflicts from one handbook are not fully independent, so the conflicts-caught test is a bit too sure of itself; I did not change the engine after seeing this set. The run cost $5.87 ([table](https://getbythebook.vercel.app/judges); method and saved answers in data/bench/whole-handbook-v2 in the repo).
 
 ## Impact
 
-A family who reads “loss of recess may be issued by any staff member” has no easy way to know a state law says otherwise. By the Book puts the sentence and the law side by side, with the page, so anyone can check it in a minute. It checks California recess (Ed. Code § 49056) and willful-defiance suspension (§§ 48900(k), 48901.1), and Illinois recess (105 ILCS 5/27-715(e)). Minnesota passed a hidden accuracy test on Dec 23, just at the minimum. Both blind AI answer keys agreed with all of Oklahoma's clear calls (7 of 7 and 6 of 6), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet.
+A family who reads “loss of recess may be issued by any staff member” has no easy way to know a state law says otherwise. By the Book puts the sentence and the law side by side, with the page, so anyone can check it in a minute. It checks California recess (Ed. Code § 49056) and willful-defiance suspension (§§ 48900(k), 48901.1), and Illinois recess (105 ILCS 5/27-715(e)). It also reads Minnesota and Oklahoma recess rules; Oklahoma has not passed the accuracy test yet.
 
-A family opens a finding, reads the sentence on its page, opens the law, and copies a polite note to the school. The app doesn't send anything for them. Researchers get the same data as tables with a codebook at [/data](https://getbythebook.vercel.app/data). **This is not legal advice**, and a handbook sentence is not proof of what a school does.
+The need is current: Illinois Families for Public Schools told me it still hears from families about the recess law there, more than five years after it took effect.
+
+A family opens a finding, reads the sentence on its page, opens the law, and copies a polite note to the school. The app doesn't send anything for them. Reading all 1,682 California and Illinois handbooks cost $2.86 in AI fees (not counting the benchmark tests or the two blind readers), so I can afford to read them again each year. Researchers get the same data as tables with a codebook at [/data](https://getbythebook.vercel.app/data). **This is not legal advice**, and a handbook sentence is not proof of what a school does.
 
 ### What experts told me, and what I changed
 
@@ -175,18 +189,19 @@ Checking school rules against state law is not a new idea. In 2024 the [ACLU of 
 - **It shows the history of one sentence.** It has 24 saved copies of one handbook page from the Internet Archive, back to 2021. [Capri Elementary](https://getbythebook.vercel.app/school/43693936046536#saved-copies)
 - **Written vs. real.** It puts the school's own state-reported suspension numbers next to a handbook's defiance rule. [Magnolia Elementary](https://getbythebook.vercel.app/school/36750696037246#state-data)
 
-The AI reads, but code checks its answer and does the publishing.
+I also built it so the AI can be told no. It says what it sees, code decides what is published, the two extra AI readers can only lower a clear finding to “worth a look”, and a state can have no wrong calls and still not pass the test.
 
 ## Presentation
 
-In the first 10 seconds of the demo video (2:41), the Chrome extension checks a real handbook, shows the page-19 sentence beside the law and drafts the note. Then it shows a school page, the live check, the method and the test, all recorded from the live site. Video: https://youtu.be/6a_2_iqjd9c. The gallery has 15 images, and the first is the number. [/judges](https://getbythebook.vercel.app/judges) shows the whole thing in 60 seconds.
+In the first 10 seconds of the demo video (2:41), the Chrome extension checks a real handbook, shows the page-19 sentence beside the law and drafts the note. Then it shows a school page, the sample check (a saved answer), the method and the test. I recorded it before the Dec 24 redesign, so the pages look different now. Video: https://youtu.be/6a_2_iqjd9c. The gallery has 15 images, and the first is the number. [/judges](https://getbythebook.vercel.app/judges) shows the whole thing in 60 seconds.
 
 ## What's next
 
 - **Prof. Black's list:** run the discipline rules his research assistant picks across every handbook and send him the results.
 - **Every state with a recess law,** as the UC teams asked.
-- **Did schools fix it?** Re-read every handbook each year so “0 marked fixed” becomes a real measure.
-- **More laws, carefully:** Minnesota passed the hidden accuracy test on Dec 23, just at the minimum. Both blind AI answer keys agreed with all of Oklahoma's clear calls (7 of 7 and 6 of 6), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet; a bigger Oklahoma sample is next. Draft cards for Connecticut, New Jersey, Tennessee and West Virginia recess stay off for now.
+- **Did schools fix it?** No handbook is marked fixed so far, but that isn't a real measure yet. Reading every handbook again each year would show whether schools change these rules.
+- **A bigger Oklahoma test,** so it can pass or fail on enough calls.
+- **More laws, carefully:** Draft cards for Connecticut, New Jersey, Tennessee and West Virginia recess stay off for now.
 
 ## Tools used
 

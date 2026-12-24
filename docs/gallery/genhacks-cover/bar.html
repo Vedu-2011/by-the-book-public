@@ -1,0 +1,38 @@
+<meta charset="utf-8"><style>
+@font-face{font-family:Archivo;font-weight:800;src:url(../../../app/_og/fonts/archivo-latin-800-normal.woff)}
+@font-face{font-family:Archivo;font-weight:600;src:url(../../../app/_og/fonts/archivo-latin-600-normal.woff)}
+@font-face{font-family:Literata;font-weight:400;src:url(../../../app/_og/fonts/literata-latin-400-normal.woff)}
+*{box-sizing:border-box;margin:0;padding:0}
+/* GenHacks-only card (job btbx1 671): the hidden-test bar. All text sits in the middle 75%.
+   make-bar.mjs fills every number and square from public-data/live/states/{ok,mn}/bench.json; nothing is typed here. */
+body{background:#faf8f3}
+.card{position:relative;width:1500px;height:1000px;overflow:hidden;background:#faf8f3;color:#1c1a17;font-family:Archivo,sans-serif;font-weight:600}
+.safe{position:absolute;left:196px;top:130px;width:1114px}
+.top{display:flex;justify-content:space-between;align-items:baseline;font-size:25px;color:#55514a}
+.brand{font-family:Literata,serif;font-weight:400;font-size:29px;color:#1c1a17}
+.brand i{font:600 22px Archivo;color:#55514a;margin-left:12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px}
+.num{font-weight:800;font-size:168px;line-height:1;letter-spacing:-7px;margin:22px 0 0 -8px;white-space:nowrap}
+.num small{font-size:78px;letter-spacing:-2px;font-weight:800}
+.ok{color:#a33a1a}
+.lab{font-size:29px;line-height:1.25;margin-top:6px}
+.sq{display:grid;grid-template-columns:repeat(10,42px);gap:10px;margin-top:26px}
+.sq b{height:42px;border-radius:5px;background:#1c1a17}
+.oks b{background:#a33a1a}
+.sq b.no{background:#ddd7ca}
+.verdict{font-weight:800;font-size:35px;letter-spacing:-.3px;margin-top:18px}
+.why{font-size:24px;white-space:nowrap;line-height:1.3;color:#55514a;margin-top:4px}
+.rule{font-weight:800;font-size:35px;letter-spacing:-.3px;margin-top:46px}
+.small{font-size:27px;line-height:1.3;margin-top:10px}
+.note{font-size:23px;line-height:1.3;color:#55514a;margin-top:16px}
+</style>
+<body><div class="card"><div class="safe">
+<div class="top"><span>Hidden accuracy test · recess rules</span><span class="brand">By the Book<i>{{pos}} / 15</i></span></div>
+<div class="two">
+ <div><div class="num ok">{{okR}} <small>of {{okP}}</small></div><div class="lab">Oklahoma clear calls right ({{okR2}} of {{okP2}} on the second key)</div><div class="sq oks">{{okSq}}</div><div class="verdict ok">Not passed</div><div class="why">Both keys decided {{okBoth}} of the {{min}} calls it needs.</div></div>
+ <div><div class="num">{{mnR}} <small>of {{mnP}}</small></div><div class="lab">Minnesota clear calls right ({{mnR2}} of {{mnP2}} on the second key)</div><div class="sq">{{mnSq}}</div><div class="verdict">Passed</div><div class="why">Both keys decided {{mnBoth}}, just at the minimum.</div></div>
+</div>
+<div class="rule">The AI fills in a form. Code decides what gets published.</div>
+<div class="small">Code checks that the quote is on the page and that the grades and school year fit the law. Two more AI readers can lower a clear finding, never raise one.</div>
+<div class="note">The answer keys are two Claude models, not lawyers, and not independent of the reader. They labeled {{okN}} Oklahoma and {{mnN}} Minnesota passages without seeing its answers. Calls a key couldn't decide are left out.</div>
+</div></div></body>

@@ -31,8 +31,10 @@ export type LogicEvent = {
   quote: string;
   todaysDecision: Verdict;
   facts: LogicFactOut[];
-  /** Slots the handbook does not state. */
+  /** Slots no rule in the passage states. */
   notStated: string[];
+  /** Slots one rule in the passage states (so its words are quoted) and another rule leaves out. */
+  notStatedInPart?: string[];
   /** Made-up cases tried (every way to fill the open facts), and how many of them the law does not allow. */
   cases: number;
   conflictCases: number;
@@ -81,6 +83,22 @@ function excuseOf(record: DefenderRecord): LogicEvent["excuse"] {
   };
 }
 
+/**
+ * The slots the box may list under "The handbook does not say".
+ * A passage can hold more than one rule: a slot one rule leaves out can be quoted by another. A slot that has a quoted
+ * fact is on screen with its words, so it is never also listed as not said.
+ */
+export function slotsNeverStated(byRule: Array<{ slots: string[] }>, facts: Array<{ slot: string }>): string[] {
+  const quoted = new Set(facts.map((f) => f.slot));
+  return [...new Set(byRule.flatMap((n) => n.slots))].filter((slot) => !quoted.has(slot));
+}
+
+/** The other half: slots a rule leaves out although the box quotes words for them. Shown as "one rule here does not say", so the gap is not hidden. */
+export function slotsStatedInPart(byRule: Array<{ slots: string[] }>, facts: Array<{ slot: string }>): string[] {
+  const quoted = new Set(facts.map((f) => f.slot));
+  return [...new Set(byRule.flatMap((n) => n.slots))].filter((slot) => quoted.has(slot));
+}
+
 /** A published handbook: the logic event straight from its saved check file. Both checkers ran when it was made. */
 export function logicEventFromCheck(check: Check, quote: string): LogicEvent {
   let rule: LogicRule | null = null;
@@ -88,7 +106,7 @@ export function logicEventFromCheck(check: Check, quote: string): LogicEvent {
   return {
     type: "logic", source: "saved", ruleId: check.ruleId, cardId: check.cardId, page: check.page, quote,
     todaysDecision: check.todaysDecision, facts: check.facts.map(({ slot, value, words, page, from }) => ({ slot, value, words, page, from })),
-    notStated: [...new Set(check.notStated.flatMap((n) => n.slots))],
+    notStated: slotsNeverStated(check.notStated, check.facts), notStatedInPart: slotsStatedInPart(check.notStated, check.facts),
     cases: check.checkerOutput.cases, conflictCases: check.checkerOutput.conflictCases, answer: check.verdict,
     decidingFacts: check.decidingFacts.map((d) => ({ id: d.id, question: d.question || question(rule, d.id) })),
     testCase: check.testCase, excuse: excuseOf(check.defender),
@@ -162,7 +180,7 @@ export async function liveLogicEvent(input: LiveLogicInput, options: LiveLogicOp
   const event: LogicEvent = {
     type: "logic", source: "live", ruleId, cardId: input.cardId, page: input.page, quote: input.quote, todaysDecision: input.todaysDecision,
     facts: final.kept.map((f) => { const d = fromDefender(f.words); return { slot: f.slot, value: f.value, words: f.words, page: d?.page ?? input.page, from: d ? "defender" as const : "reader" as const }; }),
-    notStated: [...new Set(notStatedByRule(final).flatMap((n) => n.slots))],
+    notStated: slotsNeverStated(notStatedByRule(final), final.kept), notStatedInPart: slotsStatedInPart(notStatedByRule(final), final.kept),
     cases: best?.cases ?? 0, conflictCases: best?.conflictCases ?? 0, answer: ts,
     decidingFacts: (best?.decidingSet ?? []).map((id) => ({ id, question: question(rule, id) })),
     testCase: final.testCase, excuse: excuseOf(defense.record),

@@ -1,6 +1,7 @@
 // Round 3 on /judges: 100 held-out whole handbooks, By the Book vs plain AI, read from public-data/live/whole-v2.json
 // (written by `npx tsx scripts/whole-v2.ts score`, job 081b). Counts only; the page works out the 95% ranges.
 import { z } from "zod";
+import { shortRange } from "@/lib/ui/bench";
 
 const count = z.number().int().nonnegative();
 const part = z.object({ right: count, of: count });
@@ -50,6 +51,9 @@ export function headlineCounts(file: WholeV2File) {
       n: file.handbooks.total,
       btbRight: b.precision.right, btbOf: b.precision.of, plainRight: p.precision.right, plainOf: p.precision.of,
       btbCaught: b.recall.right, plainCaught: p.recall.right, of: p.recall.of,
+      // 95% ranges for the four rates in the sentence, worked out here so /judges and the write-ups print the same ones
+      btbRightRange: shortRange(b.precision.right, b.precision.of), plainRightRange: shortRange(p.precision.right, p.precision.of),
+      btbCaughtRange: shortRange(b.recall.right, b.recall.of), plainCaughtRange: shortRange(p.recall.right, p.recall.of),
     },
     note: {
       // every flag has one quote, so the quote totals are the flag totals (checked against results.json in the tests)

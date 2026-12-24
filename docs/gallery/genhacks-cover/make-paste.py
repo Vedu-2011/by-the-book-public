@@ -2,15 +2,15 @@
 Run from the repo root after any write-up change: python3 docs/gallery/genhacks-cover/make-paste.py"""
 import re, shutil
 
-TAGLINE = ("120 of 2,085 school handbooks I read print a rule that appears to conflict with state law. "
-           "A parent can't read every page, so AI reads them, code checks each quote, and you get a note to send.")
+TAGLINE = ("120 school handbooks print a rule that appears to conflict with state law. AI finds them for parents but "
+           "can't publish alone: code checks every quote, then drafts a note to the school.")
 assert len(TAGLINE) <= 200, len(TAGLINE)
 
 GALLERY = [
     ("card-00-genhacks-cover.png", "120 of the 2,085 school handbooks I read print a rule that appears to conflict with state law."),
     ("card-01.png", "Charles F. Brown Elementary, page 19, read from the school's own file, beside the exact words of California Education Code § 49056."),
     ("card-15-result.png", "Plain AI found 40 of 44 conflicts, By the Book 28. Flags right: 45 of 74 vs. 28 of 28, but By the Book's had already passed two AI readers."),
-    ("card-02.png", "Every finding shows the exact sentence, its page and the law, with a link to the school's own file and the day I read it."),
+    ("card-16-bar.png", "Oklahoma: 7 of 7 right, not passed. The hidden test needs 10 calls both AI keys decided. Minnesota passed, just at the minimum."),
     ("card-13.png", "A Chrome extension checks the handbook open in your tab, shows the passage, page and law, and drafts the note."),
     ("card-03.png", "By the Book fills in a short note you can send, with the quote, the page, the law and a link. I don't send anything."),
     ("card-05.png", "Paste any handbook link and it gets checked live in about a minute."),
@@ -39,7 +39,7 @@ Source of the story: docs/DEVPOST-genhacks.md (HTML comments and the title remov
 ===== PROJECT NAME =====
 By the Book
 
-===== TAGLINE / ELEVATOR PITCH ({len(TAGLINE)} of 200 characters; new for GenHacks: number first, one user, one problem) =====
+===== TAGLINE / ELEVATOR PITCH ({len(TAGLINE)} of 200 characters; GenHacks only: number first, one user, one problem, how the AI is held back) =====
 {TAGLINE}
 
 ===== TRACK (Additional info -> "Sponsor / Special Prizes" dropdown) =====
@@ -64,7 +64,8 @@ The story's Presentation line describes v2. If the older 2:58.6 cut is used inst
 ===== GALLERY (15 images; upload in this order; caption after the dash) =====
 Files: the cover is https://getbythebook.vercel.app/devpost-gallery/card-00-genhacks-cover.png; the other 14 are the
 GenHacks copies with "n / 15" footers in this order: https://getbythebook.vercel.app/devpost-gallery/genhacks/<file>
-(made by docs/gallery/genhacks-cover/make-renumbered.mjs; the result card, 3 / 15, by make-result.mjs). Do NOT upload the FRONTIER copies ("n / 14").
+(made by docs/gallery/genhacks-cover/make-renumbered.mjs; the result card, 3 / 15, by make-result.mjs;
+the hidden-test card, 4 / 15, by make-bar.mjs, only in this entry: it takes the place of card-02). Do NOT upload the FRONTIER copies ("n / 14").
 {gallery}
 Cover / thumbnail (if asked): card-00-genhacks-cover.png
 

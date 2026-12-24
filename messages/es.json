@@ -1232,6 +1232,7 @@
     "facts": "Lo que dice el manual, palabra por palabra",
     "fromDefender": "encontrado al buscar una excepción",
     "notStated": "El manual no dice: {list}.",
+    "notStatedInPart": "Este pasaje tiene más de una regla. Al menos una de ellas no dice: {list}.",
     "slot": {
       "consequence": "Qué pasa",
       "force": "Debe o puede",
@@ -1814,9 +1815,9 @@
     "apart": "No",
     "allOverlap": "En cada ley los rangos se superponen. Estas pruebas son demasiado pequeñas para decir que By the Book es más preciso que la IA sola con la ley. Lo que sí agrega: cada cita se revisa contra su página, y leer todos los manuales cuesta menos.",
     "someApart": "Donde los rangos se superponen, estas pruebas son demasiado pequeñas para decir cuál es más preciso.",
-    "wholeLine": "Ronda 1 (una prueba anterior y más pequeña): {n} manuales reales y completos, de principio a fin. Las citas de By the Book estaban en la página que nombró {btbQuotes} de {btbGiven} veces; la IA sola con la ley, {plainQuotes} de {plainGiven}, y marcó {plainFlags} de {ofClean} manuales que By the Book dejó sin hallazgos. A la IA sola se le preguntó por toda la ley del recreo, incluidos los minutos; By the Book solo revisa el recreo quitado como castigo, y la mayoría de esas marcas extra son sobre minutos. Es una diferencia de alcance, no un conteo de errores. Es una prueba pequeña, y los 10 manuales conocidos de By the Book salieron de sus propios hallazgos.",
+    "wholeLine": "Ronda 1 (una prueba anterior y más pequeña): {n} manuales reales y completos, de principio a fin. Las citas de By the Book estaban en la página que nombró {btbQuotes} de {btbGiven} veces (rango del 95%: {btbRange}); la IA sola con la ley, {plainQuotes} de {plainGiven} ({plainRange}), y marcó {plainFlags} de {ofClean} ({flagRange}) manuales que By the Book dejó sin hallazgos. A la IA sola se le preguntó por toda la ley del recreo, incluidos los minutos; By the Book solo revisa el recreo quitado como castigo, y la mayoría de esas marcas extra son sobre minutos. Es una diferencia de alcance, no un conteo de errores. Es una prueba pequeña, y los 10 manuales conocidos de By the Book salieron de sus propios hallazgos.",
     "v2": {
-      "headline": "En {n} manuales completos que no estaban en mis claves de respuestas de precisión, la IA sola, con el texto exacto de la ley, encontró más conflictos sobre el recreo: {plainCaught} de {of}, y By the Book {btbCaught}. Las marcas de By the Book fueron correctas {btbRight} de {btbOf} veces y las de la IA sola {plainRight} de {plainOf}, pero las de By the Book ya habían pasado por dos lectores de IA. Así que ese resultado viene en parte dado de antemano y no demuestra que By the Book sea más preciso.",
+      "headline": "En {n} manuales completos que no estaban en mis claves de respuestas de precisión, la IA sola, con el texto exacto de la ley, encontró más conflictos sobre el recreo: {plainCaught} de {of} (rango del 95%: {plainCaughtRange}), y By the Book {btbCaught} ({btbCaughtRange}). Las marcas de By the Book fueron correctas {btbRight} de {btbOf} veces ({btbRightRange}) y las de la IA sola {plainRight} de {plainOf} ({plainRightRange}), pero las de By the Book ya habían pasado por dos lectores de IA. Así que ese resultado viene en parte dado de antemano y no demuestra que By the Book sea más preciso.",
       "headlineNote": "Las marcas contadas son las que ambas claves de respuestas pudieron juzgar, de {btbFlags} que hizo By the Book y {plainFlags} que hizo la IA sola. Las claves las hicieron dos IA, no un abogado. Elegí {known} manuales donde By the Book tenía un hallazgo y {clean} donde no tenía ninguno, lo que favorece su resultado. Manuales acertados: {btbBooks} y {plainBooks} de {n}, {verdict} (McNemar {p}).",
       "headlineLink": "Ver la prueba completa",
       "headlineApart": "una diferencia significativa",
@@ -1848,6 +1849,8 @@
       "misses": "Por qué se le escapan algunos: la mayoría de los conflictos que no encontró eran oraciones que mi filtro de código nunca mandó al lector de IA, sobre todo porque no usaban las palabras clave que busca. Los demás se descartaron después: el lector de IA dijo que no o que no estaba claro, una regla de código estricta o la revisión de grados los quitó, o mi conteo no sumó las citas extra de la misma página. Cada fallo y su causa están en docs/eval/MISSES-081b.md, en el código."
     },
     "noHidden": "Todavía sin prueba oculta",
+    "cardCoverage": "Con qué frecuencia responde: de {read} pasajes decididos, marcó {clear} como claros ({clearPct}) y en {cantTell} la IA dijo que no se puede saber ({cantTellPct}).",
+    "cardCoverageLink": "Cada ley, con su resultado",
     "shownAsLook": "{n} de estos se muestran como “vale la pena revisarlo”"
   },
   "extension": {

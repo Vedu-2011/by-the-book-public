@@ -1232,6 +1232,7 @@
     "facts": "What the handbook says, word for word",
     "fromDefender": "found while looking for an excuse",
     "notStated": "The handbook does not say: {list}.",
+    "notStatedInPart": "This passage holds more than one rule. At least one of them does not say: {list}.",
     "slot": {
       "consequence": "What happens",
       "force": "Must or may",
@@ -1814,9 +1815,9 @@
     "apart": "No",
     "allOverlap": "On every law the ranges overlap. These tests are too small to say By the Book is more accurate than plain AI given the law. What it does add: every quote is checked against its page, and it costs less to read every handbook.",
     "someApart": "Where the ranges overlap, these tests are too small to say which one is more accurate.",
-    "wholeLine": "Round 1 (an earlier, smaller test): {n} real, whole handbooks, end to end. By the Book's quotes were on the page it named {btbQuotes} of {btbGiven} times; plain AI with the law text, {plainQuotes} of {plainGiven}, and it flagged {plainFlags} of {ofClean} handbooks By the Book left clear. Plain AI was asked about all of the recess law, including minutes; By the Book checks only recess taken away as punishment, and most of those extra flags are about minutes. That is a difference in scope, not a count of mistakes. It is a small test, and By the Book's 10 known handbooks came from its own findings.",
+    "wholeLine": "Round 1 (an earlier, smaller test): {n} real, whole handbooks, end to end. By the Book's quotes were on the page it named {btbQuotes} of {btbGiven} times (95% range {btbRange}); plain AI with the law text, {plainQuotes} of {plainGiven} ({plainRange}), and it flagged {plainFlags} of {ofClean} ({flagRange}) handbooks By the Book left clear. Plain AI was asked about all of the recess law, including minutes; By the Book checks only recess taken away as punishment, and most of those extra flags are about minutes. That is a difference in scope, not a count of mistakes. It is a small test, and By the Book's 10 known handbooks came from its own findings.",
     "v2": {
-      "headline": "On {n} whole handbooks that were not in my accuracy answer keys, plain AI, given the exact law text, found more of the recess conflicts: {plainCaught} of {of} to By the Book's {btbCaught}. By the Book's flags were right {btbRight} of {btbOf} times and plain AI's {plainRight} of {plainOf}, but By the Book's flags had already passed two AI readers, so that score is partly built in and does not show By the Book is more precise.",
+      "headline": "On {n} whole handbooks that were not in my accuracy answer keys, plain AI, given the exact law text, found more of the recess conflicts: {plainCaught} of {of} (95% range {plainCaughtRange}) to By the Book's {btbCaught} ({btbCaughtRange}). By the Book's flags were right {btbRight} of {btbOf} times ({btbRightRange}) and plain AI's {plainRight} of {plainOf} ({plainRightRange}), but By the Book's flags had already passed two AI readers, so that score is partly built in and does not show By the Book is more precise.",
       "headlineNote": "The flags counted are the ones both answer keys could judge, out of {btbFlags} By the Book made and {plainFlags} plain AI made. The keys are two AIs, not a lawyer. I picked {known} handbooks where By the Book had a finding and {clean} where it had none, which helps its score. Handbooks gotten right: {btbBooks} vs. {plainBooks} of {n}, {verdict} (McNemar {p}).",
       "headlineLink": "See the full test",
       "headlineApart": "a significant difference",
@@ -1848,6 +1849,8 @@
       "misses": "Why it misses some: most missed conflicts were sentences my code filter never sent to the AI reader, mostly because they did not use the trigger words it looks for. The rest were dropped later: the AI reader said no or could not tell, a strict code rule or grade check cut them, or my scorer did not count extra quotes on the same page. Each miss and its cause is listed in docs/eval/MISSES-081b.md in the code."
     },
     "noHidden": "No hidden test yet",
+    "cardCoverage": "How often it answers: of {read} passages decided, it called {clear} clear ({clearPct}) and the AI said it can't tell on {cantTell} ({cantTellPct}).",
+    "cardCoverageLink": "Every law, with its score",
     "shownAsLook": "{n} of these shown as worth a look"
   },
   "extension": {

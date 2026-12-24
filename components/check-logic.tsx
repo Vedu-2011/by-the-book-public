@@ -88,6 +88,13 @@ export function CheckLogic({
               })}
             </p>
           )}
+          {(event.notStatedInPart?.length ?? 0) > 0 && (
+            <p className="mt-2 text-[0.95rem] text-ink-soft" data-testid="check-logic-in-part">
+              {t("checkLogic.notStatedInPart", {
+                list: (event.notStatedInPart ?? []).map(slot).join(", "),
+              })}
+            </p>
+          )}
         </Row>
         <Row label={t("checkLogic.cases")}>
           <span data-testid="check-logic-cases">

@@ -91,6 +91,12 @@ export function wilsonRange(k: number, n: number): { low: number; high: number }
   return { low: Math.max(0, (centre - spread) / denom), high: Math.min(1, (centre + spread) / denom) };
 }
 
+/** "79–96%": the 95% Wilson range in one short piece, for a sentence that already says "95% range". Empty when there is no range. */
+export function shortRange(k: number, n: number): string {
+  const r = wilsonRange(k, n);
+  return r ? `${Math.round(r.low * 100)}–${Math.round(r.high * 100)}%` : "";
+}
+
 /** A whole percent for a range end ("85%"): these are rough by nature, so no decimals. */
 export function roundPercent(value: number): string {
   return `${Math.round(value * 100)}%`;

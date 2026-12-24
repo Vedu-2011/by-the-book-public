@@ -18,7 +18,7 @@ import { AiSteps } from "@/components/ai-steps";
 import { ExtensionGet } from "@/components/extension-get";
 import { WholeV2Headline } from "@/components/whole-v2-headline";
 import { WholeV2Table } from "@/components/whole-v2-table";
-import { BaselineCiTable, CoverageTable, RightWithRange, type PrecisionRow } from "@/components/rigor-tables";
+import { BaselineCiTable, CoverageLine, CoverageTable, RightWithRange, type PrecisionRow } from "@/components/rigor-tables";
 import { ExpertShowcase } from "@/components/expert-showcase";
 import { formatDate, formatNumber as n, href, t, tCount } from "@/lib/ui/i18n";
 import { isIlLive, isStateLive, loadIlBench, loadIlIndex, loadStateBench, stateSummaries, totalHeadline } from "@/lib/ui/state-data";
@@ -186,6 +186,7 @@ export default function JudgesPage() {
               figure={t("judges.rightFigure", { right: n(lowest.clearRight), of: n(lowest.clearPredicted) })}
               label={tCount("judges.rightLabel", benchRows.length)}
               sub={
+                <>
                 <ul>
                   {benchRows.map((r) => (
                     <li key={`${r.state}-${r.keyId}`}>
@@ -196,6 +197,8 @@ export default function JudgesPage() {
                     </li>
                   ))}
                 </ul>
+                {calls && <CoverageLine calls={calls} />}
+                </>
               }
               files={[
                 { label: "bench.json", href: "/data/bench.json" },

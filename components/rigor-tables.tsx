@@ -4,7 +4,7 @@
 // 2. Plain AI vs By the Book on the same hidden passages, with 95% Wilson ranges, and a plain sentence when they overlap.
 // Every number is read from the published files; nothing is typed here.
 import type { ReactNode } from "react";
-import { roundPercent, wilsonRange } from "@/lib/ui/bench";
+import { roundPercent, shortRange, wilsonRange } from "@/lib/ui/bench";
 import type { BaselineFile } from "@/lib/ui/baseline";
 import { share, type CallsFile } from "@/lib/ui/calls";
 import { formatNumber as n, t } from "@/lib/ui/i18n";
@@ -105,6 +105,22 @@ export function CoverageTable({ calls, precision }: { calls: CallsFile; precisio
   );
 }
 
+/** Under the accuracy card: how often the engine answers at all, over every live law, so the score is never read alone. */
+export function CoverageLine({ calls }: { calls: CallsFile }) {
+  const sum = (pick: (law: CallsFile["laws"][number]) => number) => calls.laws.reduce((total, law) => total + pick(law), 0);
+  const read = sum((l) => l.read), clear = sum((l) => l.clear), cantTell = sum((l) => l.cantTell);
+  if (read === 0) return null;
+  return (
+    <p className="mt-2" data-testid="card-coverage">
+      {t("rigor.cardCoverage", {
+        read: n(read), clear: n(clear), clearPct: roundPercent(share(clear, read)),
+        cantTell: n(cantTell), cantTellPct: roundPercent(share(cantTell, read)),
+      })}{" "}
+      <a href="#coverage" className="font-semibold text-ink underline">{t("rigor.cardCoverageLink")}</a>
+    </p>
+  );
+}
+
 /** True when two 95% ranges share any value: the test can't tell the two apart. */
 export function rangesOverlap(a: { right: number; of: number }, b: { right: number; of: number }): boolean {
   const ra = wilsonRange(a.right, a.of);
@@ -181,6 +197,9 @@ export function BaselineCiTable({ file }: { file: BaselineFile }) {
             plainGiven: n(plainWhole.quotesGiven),
             plainFlags: n(plainWhole.flagsOnClean),
             ofClean: n(plainWhole.ofClean),
+            btbRange: shortRange(btbWhole.quoteOnPage, btbWhole.quotesGiven),
+            plainRange: shortRange(plainWhole.quoteOnPage, plainWhole.quotesGiven),
+            flagRange: shortRange(plainWhole.flagsOnClean, plainWhole.ofClean),
           })}
         </p>
       )}

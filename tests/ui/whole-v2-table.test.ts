@@ -6,6 +6,7 @@ import { describe, expect, it, vi } from "vitest";
 import { WholeV2Headline } from "@/components/whole-v2-headline";
 import { WholeV2Table } from "@/components/whole-v2-table";
 import { setLang } from "@/lib/ui/i18n";
+import { shortRange } from "@/lib/ui/bench";
 import { formatP, plainCatchesMoreButFlagsWorse, WholeV2FileSchema } from "@/lib/ui/whole-v2";
 
 vi.mock("server-only", () => ({}));
@@ -73,6 +74,10 @@ describe("round 3 whole-handbook table", () => {
     for (const s of [b.precision, p.precision, p.recall]) expect(html).toContain(`${s.right} ${of} ${s.of}`);
     expect(html).toContain(`By the Book ${lang === "en" ? "s " : ""}${b.recall.right}`);
     expect(html).toContain(formatP(agreed.mcnemar.handbooks.p));
+    // every rate in the sentence carries its 95% range, and no placeholder is left unfilled
+    for (const s of [b.precision, p.precision, b.recall, p.recall]) expect(html).toContain(shortRange(s.right, s.of));
+    expect(html).toMatch(lang === "en" ? /95% range/ : /rango del 95%/);
+    expect(html).not.toMatch(/[{}]/);
     for (const s of [file.quotesOnPage.byTheBook.of, file.quotesOnPage.plainAi.of, file.handbooks.known, file.handbooks.clean]) expect(html).toContain(` ${s} `);
     for (const x of BANNED) expect(html).not.toMatch(x);
     const flipped = { ...agreed, byTheBook: p, plainAi: b };
