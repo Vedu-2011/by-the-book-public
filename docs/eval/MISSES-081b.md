@@ -42,7 +42,7 @@ now used up for scoring (the next score uses `bench/heldout-v3/`).
 | Conflicts McNemar vs plain AI | b=0, c=12, p < 0.001 | b=0, c=10, p = 0.002 (plain AI still finds more) |
 
 The published numbers were **not** changed by this job. The scorer fix is on branch `feat/093-recall` and is not merged.
-Whether to republish is a planner decision (it is in NEEDS-VEDHANTH.md). The honest one-line version: "By the Book found 28 to 30 of
+I have not republished them. The honest one-line version: "By the Book found 28 to 30 of
 44, depending on whether the extra quotes it lists on the same page count. Plain AI found 40."
 
 ## All 16, one row each
