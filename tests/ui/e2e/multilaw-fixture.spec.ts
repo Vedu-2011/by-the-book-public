@@ -61,7 +61,7 @@ test("home lists both laws with their counts", async ({ page }) => {
     `${shortName("pupil-fees", fees.title)} — California`,
   ]);
   await expect(byLaw).toContainText("— California");
-  await expect(byLaw).toContainText("1 handbook with a clear match");
+  await expect(byLaw).toContainText("1 document with a clear match");
   await expect(byLaw).toContainText("can add up to more than the total");
 });
 
@@ -70,7 +70,7 @@ test("the fees rule page works and explains the law in the card's plain words", 
   expect(response?.status()).toBe(200);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(shortName("pupil-fees", fees.title));
   await expect(page.locator("main")).toContainText(fees.plain.en);
-  await expect(page.locator("main")).toContainText("1 handbook has a clear match for this rule.");
+  await expect(page.locator("main")).toContainText("1 document has a clear match for this rule.");
   await noSeriousAxe(page);
 });
 

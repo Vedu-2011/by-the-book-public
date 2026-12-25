@@ -340,3 +340,18 @@ Checks on the rebuild:
   8c69e02bafec65d5 p67 and 34fe2a02ef00f770 p12, IL 2e08acd381a823ee p67 and 129eba31fe215909 p50. The build makes
   the whole page possible, since the rule asks for both readers' "conflict". `census.ts headline` now runs the build's
   own step, so the two agree.
+
+## Three spam pages taken out, Dec 25, 2026
+
+Three web pages counted as one California school's handbooks were spam ads. The pages call themselves a "complete handbook", so the handbook check let them in. `isGamblingSpam` in
+`engine/handbook.ts` now drops pages like that. Run over all 2,155 counted texts it drops those three and nothing else.
+
+| | Before | After |
+|---|---:|---:|
+| Handbooks read, California | 1,294 | 1,291 |
+| Handbooks read, four states | 2,085 | **2,082** |
+| Handbooks with a clear finding, four states | 120 | 120 (unchanged) |
+| Files in the research release | 2,065 | 2,062 (version 1.2.1) |
+| California files scanned for repealed laws | 1,308 | 1,305 |
+
+No finding changed. The school's page now says no handbook was found. Older sections above keep the numbers of their day.

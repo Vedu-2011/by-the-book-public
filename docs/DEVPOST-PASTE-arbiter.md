@@ -55,7 +55,7 @@ https://github.com/Vedu-2011/by-the-book-public
 
 ## Last checks right before submitting
 
-- [ ] Open https://getbythebook.vercel.app/api/v1/stats. The four `handbooksRead` values should still add up to 2,085 and `handbooksWithFindings` to 120. If not, stop and ask the builder to rerun `scripts/check-doc-numbers.ts`.
+- [ ] Open https://getbythebook.vercel.app/api/v1/stats. The four `handbooksRead` values should still add up to 2,082 and `handbooksWithFindings` to 120. If not, stop and ask the builder to rerun `scripts/check-doc-numbers.ts`.
 - [ ] Open the video link in a private window: it plays and is 2:00–3:00 long.
 - [ ] Open the repo link in a private window: it loads without logging in.
 - [ ] Re-read the Arbiter Overview and Rules pages once more for last-minute changes.

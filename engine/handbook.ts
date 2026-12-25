@@ -10,6 +10,22 @@ const FAMILY_TITLE = /\b(?:students?|parents?|famil(?:y|ies)|estudiantes?|padres
 const OFF_TOPIC_TITLE = /\b(?:volunteer|chromebooks?|ipads?|transportation|athlet\w*|preschool|pre-?k|yearbook|advisory committee|violence prevention|staff handbook|employee handbook|administrative handbook|administrative procedure|field trips?|computer take.?home|injury and illness prevention|covid(?:-19)?|distance learning|digital learning|e-?learning|one.?to.?one learning|student services|safety partnership|sacc|after.?school care|development academy program|orientation packet|parent orientation handbook)\b/i;
 const DEVICE_TITLE = /\b(?:technology resource|student technology|technology handbook|technology lending)\b/i;
 
+// Casino advertising that spammers plant on hacked school websites. It calls itself a "complete handbook", so the terms
+// above let it in. A real handbook can ban gambling or announce a casino night: over all 2,155 counted texts (Dec 25,
+// 2026) no school document passed 1.4 of these words per 1,000 or 5 different ones; the spam pages had 35+ and 17+.
+const GAMBLING_WORDS = /\b(?:casinos?|pokies?|slots?|slot machines?|roulette|blackjack|baccarat|poker|jackpots?|sportsbooks?|bookmakers?|betting|bets?|wager(?:s|ing)?|gambl(?:e|ing|ers?)|free spins?|spins?|live dealers?|paylines?|punters?|welcome bonus(?:es)?|deposit bonus(?:es)?|igaming)\b/gi;
+const GAMBLING_SPAM_PER_1000_WORDS = 10;
+const GAMBLING_SPAM_DIFFERENT_WORDS = 8;
+
+/** True when a page is mostly gambling talk: many of the words above for its length, and many different ones. */
+export function isGamblingSpam(title: string, passages: readonly Pick<Passage, "text">[]): boolean {
+  const text = [title, ...passages.map((passage) => passage.text)].join("\n");
+  const hits = (text.match(GAMBLING_WORDS) ?? []).map((word) => word.toLowerCase());
+  if (new Set(hits).size < GAMBLING_SPAM_DIFFERENT_WORDS) return false;
+  const words = text.split(/\s+/).filter(Boolean).length;
+  return (hits.length / words) * 1000 >= GAMBLING_SPAM_PER_1000_WORDS;
+}
+
 export function isStaffHandbook(title: string): boolean {
   return STAFF_TITLE.test(title) && !FAMILY_TITLE.test(title);
 }
@@ -19,6 +35,7 @@ export function isLikelyHandbook(doc: Pick<Doc, "pages" | "title">, passages: Pa
   if (OFF_TOPIC_TITLE.test(doc.title) && !/code of conduct/i.test(doc.title)) return false;
   if (DEVICE_TITLE.test(doc.title)) return false;
   if (isStaffHandbook(doc.title)) return false;
+  if (isGamblingSpam(doc.title, passages)) return false;
   return HANDBOOK_TERMS.test(doc.title) || passages
     .filter((passage) => passage.page <= 5)
     .some((passage) => HANDBOOK_TERMS.test(passage.text));

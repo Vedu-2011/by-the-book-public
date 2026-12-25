@@ -41,8 +41,8 @@ describe("headline counts", () => {
 
 describe("messages", () => {
   it("fills values and picks plural forms", () => {
-    expect(tCount("home.read", 1)).toBe("1 handbook read.");
-    expect(tCount("home.read", 6)).toBe("6 handbooks read.");
+    expect(tCount("home.read", 1)).toBe("I pulled the text from 1 school document.");
+    expect(tCount("home.read", 6)).toBe("I pulled the text from 6 school documents.");
     expect(t("school.page", { page: 9 })).toBe("Page 9");
   });
 

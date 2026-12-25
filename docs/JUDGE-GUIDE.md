@@ -20,7 +20,7 @@ Use the source link to open the school's or district's handbook. Then open the l
 
 ## 5. Ask what the counts mean
 
-The snapshot covers 1,294 California handbooks and 388 Illinois handbooks. Clear matches occur in 76 California handbooks and 30 Illinois handbooks (each one confirmed by two separate AI readers). A clear match is an evidence flag to inspect, not a legal decision. The state suspension counts come from a separate CDE dataset and do not show that handbook wording caused a suspension.
+The snapshot covers the text of 1,291 California documents and 388 Illinois documents, most of them student or family handbooks. Clear matches occur in 76 California documents and 30 Illinois documents (each one confirmed by two separate AI readers). A clear match is an evidence flag to inspect, not a legal decision. The state suspension counts come from a separate CDE dataset and do not show that handbook wording caused a suspension.
 
 ## If asked about accuracy
 

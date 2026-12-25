@@ -80,7 +80,7 @@ describe("baseline.json → Compared with the simple ways", () => {
     );
     expect(html).toContain("Compared with the simple ways");
     expect(html).toContain(
-      "A parent searching for “recess” would open 900 handbooks to find the 76 that appear to conflict.",
+      "A parent searching for “recess” would open 900 documents to find the 76 that appear to conflict.",
     );
     // Plain AI got more clear calls right in the fixture; it is shown as it is.
     expect(html).toContain(

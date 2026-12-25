@@ -3,6 +3,7 @@ import { PageHead } from "@/components/page-head";
 import type { Metadata } from "next";
 import { ThreeCounts } from "@/components/three-counts";
 import { loadThreeCounts } from "@/lib/ui/three-counts";
+import { loadDifferentHandbooks } from "@/lib/ui/different-handbooks";
 import type { Coverage, CountyCoverage } from "@/lib/schema";
 import { parseCredits } from "@/lib/ui/credits";
 import { CREDITS_ES } from "@/lib/ui/credits-es";
@@ -186,6 +187,7 @@ export default function MethodPage() {
   const credits = parseCredits(loadCredits() ?? "");
   const nameLang = creditNameLang();
   const headline = loadHeadline();
+  const different = loadDifferentHandbooks();
   const bench = loadBench();
   // Illinois has its own accuracy test (its own sample and answer keys); shown under California's.
   const ilBench = loadIlBench();
@@ -268,6 +270,17 @@ export default function MethodPage() {
             </p>
           )}
           <ThreeCounts counts={loadThreeCounts()} className="mt-3" />
+          {different && (
+            <p className="mt-3 max-w-[62ch]" data-testid="different-handbooks">
+              {t("method.differentHandbooks", {
+                documents: formatNumber(different.documents),
+                handbooks: formatNumber(different.handbooks),
+                repeats: formatNumber(different.repeats),
+                same: formatNumber(different.sameEdition),
+                older: formatNumber(different.olderYear),
+              })}
+            </p>
+          )}
         </Section>
 
         <Section id="limits" title={t("method.limitsTitle")}>

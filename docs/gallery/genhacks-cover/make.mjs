@@ -1,5 +1,5 @@
 // Renders the GenHacks cover card (1500x1000). Run from the repo root: node docs/gallery/genhacks-cover/make.mjs
-// Numbers: /api/v1/stats (CA 76 + IL 30 + MN 9 + OK 5 = 120 handbooks with a clear finding; 1,294 + 388 + 296 + 107 = 2,085 read).
+// Numbers: /api/v1/stats (CA 76 + IL 30 + MN 9 + OK 5 = 120 documents with a clear finding; 1,291 + 388 + 296 + 107 = 2,082 documents).
 import { chromium } from "playwright";
 import path from "node:path";
 const dir = path.dirname(new URL(import.meta.url).pathname);

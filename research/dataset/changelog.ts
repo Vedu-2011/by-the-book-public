@@ -12,6 +12,26 @@ export interface ChangeLogEntry {
 
 export const DATA_CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    version: "1.2.2",
+    date: "2026-12-25",
+    en: [
+      "Words only: the codebook and methods now call the counts documents, not handbooks, because some of the files are not a general student or family handbook. No row, column or number changed.",
+    ],
+    es: [
+      "Solo palabras: el diccionario de datos y los métodos ahora llaman documentos a los conteos, no manuales, porque algunos archivos no son un manual general para estudiantes o familias. Ninguna fila, columna ni número cambió.",
+    ],
+  },
+  {
+    version: "1.2.1",
+    date: "2026-12-25",
+    en: [
+      "Removed 3 rows from handbooks.csv, all for one school: they were spam ads, not handbooks. Handbook files went from 2,065 to 2,062, and the school's 2 rows left the California panel because no handbook was found for it. No finding changed.",
+    ],
+    es: [
+      "Se quitaron 3 filas de handbooks.csv, todas de una escuela: eran publicidad basura, no manuales. Los archivos de manuales pasaron de 2,065 a 2,062, y las 2 filas de la escuela salieron del panel de California porque no se encontró un manual suyo. Ningún hallazgo cambió.",
+    ],
+  },
+  {
     version: "1.2.0",
     date: "2026-12-24",
     en: [

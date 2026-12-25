@@ -18,7 +18,7 @@ const SCROLL_STEP = 900 * 0.55; // SCROLL_PER_STEP in components/home/how-scene.
 const topOf = (page, sel) => page.evaluate((s) => document.querySelector(s).getBoundingClientRect().top + scrollY, sel);
 
 const CLIPS = {
-  // The headline and the real page, then down to "I read 2,085 handbooks" and the two numbers.
+  // The headline and the real page, then down to "I pulled the text from 2,082 documents" and the two numbers.
   "c01-home-open": {
     seconds: 11,
     replayIntro: true,

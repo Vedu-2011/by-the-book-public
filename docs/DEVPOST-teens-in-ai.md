@@ -6,7 +6,7 @@
 
 **Why I built this:** A sociologist who studies recess said in [a Slate article](https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html) this September that recess laws have no tracking systems. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
-**I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+**I pulled the text from 2,082 documents linked from school and district websites, most of them student or family handbooks. 120 of those documents print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
 Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
 
@@ -14,7 +14,7 @@ California Education Code § 49056 says: “A public elementary school pupil sha
 
 That handbook text appears to conflict with the law. Nobody had to sue anyone to find it. It was sitting in a public PDF.
 
-<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school handbooks print a rule that appears to conflict with state law", 2,085 read, and the page-19 sentence beside the law. -->
+<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school documents print a rule that appears to conflict with state law", text pulled from 2,082 documents, and the page-19 sentence beside the law. -->
 
 By the Book shows the exact quote, the page, a link to the school's own file, the date I read it, and the law text with its link. A parent can check it in a minute without a lawyer. It never sends anything: the note is yours to copy and send.
 
@@ -41,7 +41,7 @@ By the Book shows the exact quote, the page, a link to the school's own file, th
 
 **Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)
 
-**AT A GLANCE** — By the Book compares public school handbook sentences with state law and lets families inspect the source and evidence. **Real data:** 2,085 handbooks read across four states; 120 current handbooks have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Minnesota passed a hidden accuracy test on Dec 23. Both blind AI answer keys agreed with all of Oklahoma's clear calls (7 of 7 and 6 of 6), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet. None marked fixed. Counts: the four state indexes in `public-data/live/`, generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. **Try it in 60 seconds:** [the judge page](https://getbythebook.vercel.app/judges). **Video:** not yet recorded. In a 20-handbook comparison, By the Book had already identified 10 positive handbooks; plain AI given the exact law text found all 10 of those sentences, so this is not an independent recall test. By the Book’s quotes were on-page in 12/12 cases; plain AI with law text was on-page in 34/36 and flagged 6/10 clean handbooks. Without the law, plain AI found 0/10 in round 1. Baseline details and limits.
+**AT A GLANCE** — By the Book compares public school handbook sentences with state law and lets families inspect the source and evidence. **Real data:** I pulled the text from 2,082 documents linked from school and district websites in four states, most of them student or family handbooks; 120 of them have a clear finding that appears to conflict with a law. 106 census-confirmed CA/IL handbooks (confirmed by two separate AI readers who did not see the engine's answer); 89 (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed. In Minnesota and Oklahoma, two separate AI readers blind to the engine's answer confirmed clear results in 9 and 5 handbooks. Minnesota passed a hidden accuracy test on Dec 23. Both blind AI answer keys agreed with all of Oklahoma's clear calls (7 of 7 and 6 of 6), but that is fewer than the 10 calls my bar needs, so Oklahoma has not passed the test yet. None marked fixed. Counts: the four state indexes in `public-data/live/`, generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. **Try it in 60 seconds:** [the judge page](https://getbythebook.vercel.app/judges). **Video:** not yet recorded. In a 20-handbook comparison, By the Book had already identified 10 positive handbooks; plain AI given the exact law text found all 10 of those sentences, so this is not an independent recall test. By the Book’s quotes were on-page in 12/12 cases; plain AI with law text was on-page in 34/36 and flagged 6/10 clean handbooks. Without the law, plain AI found 0/10 in round 1. Baseline details and limits.
 
 The American Academy of Pediatrics' 2026 policy says recess supports children's social, emotional, physical, and cognitive development, and recommends that it not be withheld for academic or punitive reasons ([AAP policy statement](https://publications.aap.org/pediatrics/article/157/6/e2026077025/207527/The-Crucial-Role-of-Recess-in-School-Policy)).
 
@@ -60,13 +60,13 @@ Rule-specific clear handbooks (editions and translations counted once): 59 Calif
 
 
 
-**More current evidence.** The California repealed-law scan found 14 files citing Education Code § 44807.5 among 1,308 distinct readable files. Eight files print the former rule, covering 30 schools; six are for school years after repeal and two are older copies. Six other files cite only the section number. The 1,308 scanned files are a separate measure from the index’s 1,294 handbook groups, grouped by link owner. Illinois had 0 of 376 scanned files citing old section 27-6.3. The production read-only API serves all four states. Its API and four read-only MCP tools use published data and make no AI calls or writes. See `docs/DEADLAW.md` and `docs/API.md`.
+**More current evidence.** The California repealed-law scan found 14 files citing Education Code § 44807.5 among 1,305 distinct readable files. Eight files print the former rule, covering 30 schools; six are for school years after repeal and two are older copies. Six other files cite only the section number. The 1,305 scanned files are a separate measure from the index’s 1,291 document groups, grouped by link owner. Illinois had 0 of 376 scanned files citing old section 27-6.3. The production read-only API serves all four states. Its API and four read-only MCP tools use published data and make no AI calls or writes. See `docs/DEADLAW.md` and `docs/API.md`.
 
 ## Social impact
 
 School rules can affect a student's day, but a long handbook can be hard to compare with a law. By the Book helps a student or family find a sentence, see the page and law beside it, and decide what to ask next. Source links keep the original document in view. A result is evidence to inspect, not a judgment about a school or a substitute for legal advice.
 
-The current data covers California, Illinois, Minnesota, and Oklahoma. California lists 7,680 schools and 1,294 handbooks read; 76 unique handbooks (editions and translations counted once) meet the census rule confirmed by two separate AI readers who did not see the engine's answer. Illinois lists 2,537 schools and 388 handbooks read; 30 handbooks meet that rule. Minnesota lists 595 schools and 296 handbooks read; two separate AI readers blind to the engine's answer confirmed clear results in 9 handbooks. Oklahoma lists 1,020 schools and 107 handbooks read; two such readers confirmed clear results in 5 handbooks. Neither index has a separate accuracy benchmark. Together, that is 2,085 handbooks read and 120 current handbooks with a clear finding that appears to conflict with a law. Of the CA/IL handbooks, 89 (59 California recess and 30 Illinois recess) are under rules with passed accuracy benchmarks. The California defiance gate missed its 10-call minimum: both keys decided only 8 clear calls. Two California handbooks appear under both laws. None are marked fixed. District handbooks can cover multiple schools, so school and handbook totals differ. Sources: the four indexes in `public-data/live/`, generated Nov 30, 2026.
+The current data covers California, Illinois, Minnesota, and Oklahoma. California lists 7,680 schools, and I pulled the text from 1,291 California documents; 76 documents with a clear finding meet the census rule confirmed by two separate AI readers who did not see the engine's answer. Illinois lists 2,537 schools and I pulled the text from 388 Illinois documents; 30 documents meet that rule. Minnesota lists 595 schools and I pulled the text from 296 Minnesota documents; two separate AI readers blind to the engine's answer confirmed clear results in 9 documents. Oklahoma lists 1,020 schools and I pulled the text from 107 Oklahoma documents; two such readers confirmed clear results in 5 documents. Neither index has a separate accuracy benchmark. Together, that is text from 2,082 documents, and 120 documents with a clear finding that appears to conflict with a law. Of the CA/IL handbooks, 89 (59 California recess and 30 Illinois recess) are under rules with passed accuracy benchmarks. The California defiance gate missed its 10-call minimum: both keys decided only 8 clear calls. Two California handbooks appear under both laws. None are marked fixed. District handbooks can cover multiple schools, so school and handbook totals differ. Sources: the four indexes in `public-data/live/`, generated Nov 30, 2026.
 
 The American Academy of Pediatrics' 2026 policy statement describes benefits of recess and recommends protecting it from academic or punitive withholding. By the Book does not turn that health guidance into a legal rule. It checks only the laws saved in its law cards. The AAP statement is a reason the question matters; the linked statutes are what the checker compares against.
 
@@ -133,14 +133,14 @@ This write-up is for the Teens in AI Global Challenge 2027. The entrant must mee
 | Measure | Current snapshot | Where to verify |
 |---|---:|---|
 | California schools listed | 7,680 | `public-data/live/index.json` |
-| California handbooks read | 1,294 | `public-data/live/index.json` |
-| California clear matches | 76 unique handbooks (editions and translations counted once) across two rules | `public-data/live/index.json` |
+| California documents I pulled text from | 1,291 | `public-data/live/index.json` |
+| California clear matches | 76 documents with a clear finding across two rules | `public-data/live/index.json` |
 | Illinois schools listed | 2,537 | `public-data/live/states/il/index.json` |
-| Illinois handbooks read | 388 | `public-data/live/states/il/index.json` |
-| Illinois clear matches | 30 handbooks (editions and translations counted once) | `public-data/live/states/il/index.json` |
-| Combined totals | 2,085 read; 120 current clear handbooks (106 census-confirmed CA/IL; 89 under passed rule benchmarks); 0 marked fixed | four state indexes |
+| Illinois documents I pulled text from | 388 | `public-data/live/states/il/index.json` |
+| Illinois clear matches | 30 documents with a clear finding | `public-data/live/states/il/index.json` |
+| Combined totals | text from 2,082 documents; 120 with a clear finding (106 census-confirmed CA/IL; 89 under passed rule benchmarks); 0 marked fixed | four state indexes |
 
-The source snapshots are generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. The counts refer to handbook files and published results, not individual students. Some district handbooks are attached to several schools; California's 76 current handbooks combine 59 recess and 19 defiance handbooks, with two counted under both laws. A “clear” match means the code checks passed for that result. It does not establish what happened to a student or how a school applied a policy.
+The source snapshots are generated Nov 30, 2026 from California and Illinois snapshots dated Nov 26, and Minnesota and Oklahoma snapshots dated Nov 28. The counts refer to handbook files and published results, not individual students. Some district handbooks are attached to several schools; California's 76 current documents combine 59 recess and 19 defiance documents, with two counted under both laws. A “clear” match means the code checks passed for that result. It does not establish what happened to a student or how a school applied a policy.
 
 *Image: The current snapshot at a glance*
 
@@ -173,7 +173,7 @@ The seven production screenshots show the home page; a real Capri finding beside
 
 ## What this does not show
 
-The data covers four states, not every US school. Files can be unreadable, missing, old, or district-posted. The 106 CA/IL handbooks are current handbook groups, not students; MN and OK have separate AI-reader confirmations and no accuracy benchmark. “Clear” is not a legal finding. Benchmarks test limited samples, not every possible error. Zero fixed means no file is marked fixed in these snapshots, not that no school changed a policy.
+The data covers four states, not every US school. Files can be unreadable, missing, old, or district-posted. The 106 is a count of CA/IL documents, not students; MN and OK have separate AI-reader confirmations and no accuracy benchmark. “Clear” is not a legal finding. Benchmarks test limited samples, not every possible error. Zero fixed means no file is marked fixed in these snapshots, not that no school changed a policy.
 
 ## What's next
 

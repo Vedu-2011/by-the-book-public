@@ -1,5 +1,5 @@
 {
- "dataset_version": "1.2.0",
+ "dataset_version": "1.2.2",
  "state": "OK",
  "data_date": "2026-11-28",
  "built_from": "2026-11-30T23:57:43.235Z",
@@ -37,7 +37,7 @@
  ],
  "rows": [
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "08-I064:105",
    "school_name": "CYRIL ES",
@@ -69,7 +69,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "44-I001:105",
    "school_name": "RINGWOOD ES",
@@ -101,7 +101,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "47-I001:105",
    "school_name": "NEWCASTLE ES",
@@ -133,7 +133,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "47-I001:110",
    "school_name": "NEWCASTLE EARLY CHILDHOOD CTR",
@@ -165,7 +165,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "51-I029:105",
    "school_name": "HILLDALE LOWER ES",
@@ -197,7 +197,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "57-C052:105",
    "school_name": "ANDERSON PUBLIC SCHOOL",
@@ -229,7 +229,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:120",
    "school_name": "ROOSEVELT ES",
@@ -261,7 +261,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:120",
    "school_name": "ROOSEVELT ES",
@@ -293,7 +293,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:130",
    "school_name": "WASHINGTON ES",
@@ -325,7 +325,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:130",
    "school_name": "WASHINGTON ES",
@@ -357,7 +357,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:135",
    "school_name": "WILSON ES",
@@ -389,7 +389,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:135",
    "school_name": "WILSON ES",
@@ -421,7 +421,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:140",
    "school_name": "NICHOLS UPPER ES",
@@ -453,7 +453,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "58-I023:140",
    "school_name": "NICHOLS UPPER ES",
@@ -485,7 +485,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.0",
+   "dataset_version": "1.2.2",
    "state": "OK",
    "school_id": "66-C009:105",
    "school_name": "JUSTUS-TIAWAH PUBLIC SCHOOL",

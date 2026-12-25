@@ -6,7 +6,7 @@ Updated by Codex on November 27, 2026 for `prompts/docs-156-codex.md`. Counts be
 
 The app read **1,795 handbooks**. Across California and Illinois, **156 unique handbooks** have at least one clear finding that appears to conflict with a live state law. A clear finding is an evidence-backed flag for a person to review, not a legal conclusion.
 
-| State | Schools listed | Handbooks read | California recess law | California defiance law | Illinois recess law | Unique handbooks with any clear match in this state |
+| State | Schools listed | Documents read as text | California recess law | California defiance law | Illinois recess law | Unique handbooks with any clear match in this state |
 |---|---:|---:|---:|---:|---:|---:|
 | California | 7,680 | 1,381 | 76 · Education Code § 49056 | 45 · §§ 48900(k), 48901.1 | — | **114** |
 | Illinois | 2,537 | 414 | — | — | 42 · 105 ILCS 5/27-715(e) | **42** |
@@ -40,7 +40,7 @@ A handbook can cover several schools, so these file counts are not school counts
 
 ## Other checked evidence on `next`
 
-- The repealed-law finder matched California Education Code §44807.5 in 14 of 1,308 handbooks; 8 state the former rule and the citations are associated with 34 schools. There were 0 of 376 Illinois handbooks citing former section 105 ILCS 5/27-6.3. See `public-data/live/deadlaw.json` and `docs/DEADLAW.md`.
+- The repealed-law finder matched California Education Code §44807.5 in 14 of 1,305 handbooks; 8 state the former rule and the citations are associated with 34 schools. There were 0 of 376 Illinois handbooks citing former section 105 ILCS 5/27-6.3. See `public-data/live/deadlaw.json` and `docs/DEADLAW.md`.
 - California's statewide defiance-only suspension totals are 8,574 for 2025–26 and 21,465 for 2021–22. They are separate-year statewide totals and do not establish a link to any handbook passage. See `public-data/live/practice/defiance.json` and `docs/PRACTICE.md`.
 - Illinois recess precision is 22/22 and 21/22 on its two AI keys. The California defiance card remains draft; its answer-key list is empty and its precision gate is false. See `public-data/live/states/il/bench.json` and `public-data/live/bench-defiance-suspension.json`.
 - `next` contains a read-only JSON API and four read-only MCP tools. They expose the published school, finding, law, and count data without AI calls or write operations; they are not deployed on the current production site. See `docs/API.md`.

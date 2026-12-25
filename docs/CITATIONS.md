@@ -1,6 +1,6 @@
 # Handbook statute citations
 
-Checked 2026-11-29 from saved handbook text for 1,682 counted handbook families across 1,722 documents. The scan found 103,456 statute mentions across 4,518 distinct references.
+Checked 2026-11-29 from saved handbook text for 1,679 counted document groups (most of them handbooks) across 1,719 files. The scan found 103,456 statute mentions across 4,518 distinct references.
 
 The compact public index is `public-data/live/citations.json` (about 1.5 MB). It contains one summary row per reference, with its status, available history line and date, and official link. Handbook details are stored by cited section under `public-data/live/citations/` only when needed by the change alarm or the repealed/renumbered list; the remaining handbook text stays in `$DATA_DIR`.
 

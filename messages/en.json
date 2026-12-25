@@ -34,16 +34,16 @@
   "home": {
     "title": "Does your school's handbook follow state law?",
     "read": {
-      "one": "{n} handbook read.",
-      "other": "{n} handbooks read."
+      "one": "I pulled the text from {n} school document.",
+      "other": "I pulled the text from {n} school documents."
     },
     "conflict": {
       "one": "{n} has a rule that appears to conflict with state law.",
       "other": "{n} have a rule that appears to conflict with state law."
     },
     "fixed": {
-      "one": "{n} handbook has removed its rule since.",
-      "other": "{n} handbooks have removed their rule since."
+      "one": "{n} document has removed its rule since.",
+      "other": "{n} documents have removed their rule since."
     },
     "dataDate": "Counted from data checked on {date}.",
     "datasetVersion": "Dataset version {version}.",
@@ -70,15 +70,15 @@
     "historyLine": "Saved copies show this sentence on the page from {from} to {to}.",
     "historyLink": "See the {n} saved copies",
     "headline": {
-      "one": "{n} school handbook prints a rule that appears to conflict with state law.",
-      "other": "{n} school handbooks print a rule that appears to conflict with state law."
+      "one": "{n} school document prints a rule that appears to conflict with state law.",
+      "other": "{n} school documents print a rule that appears to conflict with state law."
     },
     "forWhom": "For families reading a school handbook without a lawyer.",
     "heroExplain": "For families: search your school and see the exact handbook sentence, the page and the state law next to it.",
     "heroSample": "Try a sample school",
-    "subline": "I read {read} handbooks from {states}. Every finding shows the sentence, the page and the law.",
-    "phoneLine": "{read} handbooks read · {conflict} appear to conflict.",
-    "tileRead": "Handbooks read",
+    "subline": "I pulled the text from {read} school documents in {states}. Most are student or family handbooks. Every finding shows the sentence, the page and the law.",
+    "phoneLine": "Text pulled from {read} documents · {conflict} appear to conflict.",
+    "tileRead": "Documents I pulled text from",
     "tileConflict": "Appear to conflict",
     "tileQuotes": "Quotes found word for word in our test",
     "ofN": "{a} of {b}",
@@ -109,7 +109,7 @@
     "stripFlags": "Clean handbooks flagged by mistake",
     "stripQuotes": "Quotes found word for word",
     "stripCost": "AI cost per handbook",
-    "stripNote": "The first three rows use the same {n} handbooks for both: {known} with a known recess sentence and {clean} without one. Recess law only. The costs come from different tests: the chatbot's is its average on those {n} handbooks for one law; By the Book's is its whole AI bill, when this was measured, divided by every California and Illinois handbook it read, every law.",
+    "stripNote": "The first three rows use the same {n} handbooks for both: {known} with a known recess sentence and {clean} without one. Recess law only. The costs come from different tests: the chatbot's is its average on those {n} handbooks for one law; By the Book's is its whole AI bill, when this was measured, divided by every California and Illinois document it pulled text from, every law.",
     "stripLine": "A chatbot can find the sentence too. It also flags clean schools. I only show what anyone can check on the school's own page.",
     "stripMore": "See the full test",
     "rulesTitle": "The rules I check",
@@ -117,7 +117,7 @@
     "rulesCite": "Law",
     "rulesState": "State",
     "rulesStatus": "Status",
-    "rulesFound": "Handbooks found",
+    "rulesFound": "Documents found",
     "rulesOn": "On",
     "rulesDraft": "Draft",
     "rulesDraftCount": "not counted yet",
@@ -125,8 +125,8 @@
     "searchTitle": "Find a school",
     "statesJoin": " and ",
     "headlinePhone": {
-      "one": "{n} school handbook appears to conflict with state law.",
-      "other": "{n} school handbooks appear to conflict with state law."
+      "one": "{n} school document appears to conflict with state law.",
+      "other": "{n} school documents appear to conflict with state law."
     },
     "stripMeasure": "What we measured",
     "shareLine": "About 1 in {oneIn} of these sentences appears in the same or nearly the same words in more than one district.",
@@ -144,8 +144,8 @@
     },
     "researchLink": "Researchers: download the data, see the measured error rates and the limits",
     "heroBig": {
-      "one": "{n} school handbook",
-      "other": "{n} school handbooks"
+      "one": "{n} school document",
+      "other": "{n} school documents"
     },
     "heroRest": {
       "one": "prints a rule that appears to conflict with state law.",
@@ -256,8 +256,8 @@
     "official": "Read {cite} on the state's website",
     "lawFetched": "Saved on {date} from the source linked below.",
     "handbooksClear": {
-      "one": "{n} handbook has a clear match for this rule.",
-      "other": "{n} handbooks have a clear match for this rule."
+      "one": "{n} document has a clear match for this rule.",
+      "other": "{n} documents have a clear match for this rule."
     },
     "perSchoolNote": "Counted by school below: one district handbook can cover many schools.",
     "sourceNoteLabel": "Where this copy of the law comes from",
@@ -300,15 +300,15 @@
       "This is not legal advice."
     ],
     "coverageTitle": "How many schools we could check",
-    "coverageBody": "What the crawl found on {date}: files it could open, before files that were not handbooks were dropped. The map counts only handbooks we read, so a county can show fewer there. Each school is counted once.",
+    "coverageBody": "What the crawl found on {date}: every file it could open. After that, a word filter took out files that didn't look like handbooks, such as staff, bus and preschool papers. It misses some, so not every document counted here is a general handbook. The map counts only the documents that were left, so a county can show fewer there. Each school is counted once.",
     "coverageSample": "These numbers appear once real data is published. The sample data has no coverage numbers.",
     "coveragePending": "Coverage numbers will appear here when the first run finishes.",
     "coverageCols": {
       "county": "County",
       "tried": "Schools tried",
       "withCandidate": "Found a handbook link",
-      "readableSchool": "School's own handbook read",
-      "readableDistrict": "Only the district's read",
+      "readableSchool": "School's own file opened",
+      "readableDistrict": "Only the district's opened",
       "scanned": "Scanned",
       "none": "None found",
       "blocked": "Site blocked us",
@@ -317,8 +317,8 @@
     "testDone": "The accuracy test has been run on this data.",
     "costAsOf": "Counted on {date}.",
     "counts": {
-      "one": "So far: {n} handbook read, {conflict} with a rule that appears to conflict with state law.",
-      "other": "So far: {n} handbooks read, {conflict} with a rule that appears to conflict with state law."
+      "one": "So far I pulled the text from {n} document linked from a California school or district website. {conflict} have a rule that appears to conflict with state law.",
+      "other": "So far I pulled the text from {n} documents linked from California school and district websites, most of them student or family handbooks. {conflict} have a rule that appears to conflict with state law."
     },
     "tocLabel": "On this page",
     "countsFixed": {
@@ -362,7 +362,8 @@
     "writtenVsRealSource": "Source: California Department of Education suspension data, downloaded {date}.",
     "researchLink": "Researchers: the dataset, the measured error rates and the limits are on the research page.",
     "expertsIntro": "Researchers and advocates also checked my findings:",
-    "dataLink": "Researchers: the research dataset (CSV and Parquet) and its codebook are on the data page."
+    "dataLink": "Researchers: the research dataset (CSV and Parquet) and its codebook are on the data page.",
+    "differentHandbooks": "Those {documents} documents are {handbooks} different handbooks: the other {repeats} are {same} second copies of an edition already counted and {older} older years of one already counted."
   },
   "notFound": {
     "title": "Page not found",
@@ -410,7 +411,7 @@
       "one": "{n} has handbook text that appears to conflict with state law.",
       "other": "{n} have handbook text that appears to conflict with state law."
     },
-    "handbooksTitle": "Handbooks we read",
+    "handbooksTitle": "Documents we pulled text from",
     "noHandbooks": "We haven't found a handbook for this district or its schools yet.",
     "scopeDistrict": "District handbook, counts for every school here",
     "scopeSchool": "One school's handbook",
@@ -451,8 +452,8 @@
     },
     "resultsTitle": "Results by school (JSON)",
     "resultsBody": {
-      "one": "{n} school's results, with the handbooks we read.",
-      "other": "{n} schools' results, with the handbooks we read."
+      "one": "{n} school's results, with the documents I pulled text from.",
+      "other": "{n} schools' results, with the documents I pulled text from."
     },
     "schoolsTitle": "School list (JSON)",
     "schoolsBody": {
@@ -479,7 +480,7 @@
     "colRow": "One row is",
     "colRows": "Rows",
     "colDownload": "Download",
-    "rowHandbooks": "a school and one handbook we read, with or without findings",
+    "rowHandbooks": "a school and one document I pulled text from, with or without findings",
     "rowFindings": "a sentence that appears to conflict with a law",
     "rowLaws": "a law we check, with its accuracy test",
     "zip": "Everything in one zip ({size}): the three tables as CSV and Parquet, the 50-state recess law list, the codebook, the licence and the citation file.",
@@ -489,7 +490,7 @@
     "starterIntro": "Load these files, count findings by state and run one example:",
     "starterPython": "Starter notebook (Python)",
     "starterR": "Starter script (R)",
-    "denominator": "handbooks.csv has {rows} rows: {files} different handbook files, each listed once for every school it covers. The site's headline counts {read} handbooks (the newest edition of each title), so the two numbers differ a little. The codebook explains why.",
+    "denominator": "handbooks.csv has {rows} rows: {files} different files, each listed once for every school it covers. The site's headline counts {read} documents: files for the same schools with the same title and file name count once, so the two numbers differ a little. An older year or a copy counts on its own only if its name differs by more than the year or the language. The codebook explains why.",
     "citeTitle": "How to cite",
     "citeNote": "Please give the version and the read dates you used. CITATION.cff has the same citation for reference managers.",
     "licenceTitle": "Licence",
@@ -530,10 +531,10 @@
   },
   "map": {
     "title": "California, county by county",
-    "intro": "Each county is shaded by the share of handbooks we read that have a rule appearing to conflict with state law. Tap a county to see its numbers and schools.",
+    "intro": "Each county is shaded by the share of the documents I pulled text from that have a rule appearing to conflict with state law. Tap a county to see its numbers and schools.",
     "countiesRead": {
-      "one": "Handbooks read so far in {n} of 58 counties.",
-      "other": "Handbooks read so far in {n} of 58 counties."
+      "one": "So far I have text from school documents in {n} of 58 counties.",
+      "other": "So far I have text from school documents in {n} of 58 counties."
     },
     "sampleNote": "The sample schools are in a made-up county, so every real county shows \"not read yet\" until real results are published.",
     "legendLabel": "Map key",
@@ -546,32 +547,32 @@
     "mapLabel": "Map of California's 58 counties. Each county is a button.",
     "labelNotRead": "{county}: not read yet",
     "labelRead": {
-      "one": "{county}: {n} handbook read, {clear} with a rule that appears to conflict ({share})",
-      "other": "{county}: {n} handbooks read, {clear} with a rule that appears to conflict ({share})"
+      "one": "{county}: text pulled from {n} document, {clear} with a rule that appears to conflict ({share})",
+      "other": "{county}: text pulled from {n} documents, {clear} with a rule that appears to conflict ({share})"
     },
     "pick": "Tap or select a county on the map to see its numbers and schools.",
     "panelSchools": "Schools that teach any of grades TK to 6: {n}",
-    "panelRead": "Handbooks read: {n}",
+    "panelRead": "Documents I pulled text from: {n}",
     "panelClear": "With a rule that appears to conflict with state law: {n}",
-    "panelShare": "That's {share} of the handbooks we read here.",
-    "panelNotRead": "We haven't read a handbook here yet.",
+    "panelShare": "That's {share} of those documents.",
+    "panelNotRead": "I don't have text from any school document here yet.",
     "panelSchoolsTitle": "Schools",
     "panelMore": "And {n} more. Use the school search to find them.",
     "panelNoSchools": "No schools listed here yet.",
     "tableTitle": "The same numbers as a table",
     "colCounty": "County",
     "colSchools": "Schools",
-    "colRead": "Handbooks read",
+    "colRead": "Documents",
     "colClear": "Appear to conflict",
     "colShare": "Share",
     "notReadShort": "Not read yet",
     "totals": {
-      "one": "{n} handbook read so far. {conflict} have a rule that appears to conflict with state law.",
-      "other": "{n} handbooks read so far. {conflict} have a rule that appears to conflict with state law."
+      "one": "So far I pulled the text from {n} document linked from a California school or district website. {conflict} have a rule that appears to conflict with state law.",
+      "other": "So far I pulled the text from {n} documents linked from California school and district websites, most of them student or family handbooks. {conflict} have a rule that appears to conflict with state law."
     },
     "unlinked": {
-      "one": "{n} of those handbooks isn't linked to a school page yet, so it isn't counted on the map.",
-      "other": "{n} of those handbooks aren't linked to a school page yet, so they aren't counted on the map."
+      "one": "{n} of those documents isn't linked to a school page yet, so it isn't counted on the map.",
+      "other": "{n} of those documents aren't linked to a school page yet, so they aren't counted on the map."
     }
   },
   "check": {
@@ -750,7 +751,7 @@
     "s1Caption": "{school}, {district}. {page}.",
     "s2Title": "Since {date}, state law says:",
     "s4Title": "Every public handbook I could find",
-    "s4Map": "Map of California counties, colored by the share of handbooks read that have a clear match. Striped counties: no handbook read yet.",
+    "s4Map": "Map of California counties, colored by the share of documents I pulled text from that have a clear match. Striped counties: no document yet.",
     "s5Title": "How it works",
     "s5Tagline": "AI reads and suggests. Code decides. A checker proves every quote is really in the school’s own file. If it can’t tell, it says so.",
     "by": {
@@ -765,8 +766,8 @@
       },
       "read": "Read",
       "readBody": {
-        "one": "handbook downloaded and read",
-        "other": "handbooks downloaded and read"
+        "one": "document downloaded and turned into text",
+        "other": "documents downloaded and turned into text"
       },
       "shortlist": "Shortlist",
       "shortlistBody": "Code picks out only the sentences about the law, like ones that mention recess.",
@@ -776,8 +777,8 @@
       "proveBody": "Code checks the exact quote is on that page of the school’s own file. If it isn’t, the finding is dropped.",
       "result": "Result",
       "resultBody": {
-        "one": "handbook with a rule that appears to conflict",
-        "other": "handbooks with a rule that appears to conflict"
+        "one": "document with a rule that appears to conflict",
+        "other": "documents with a rule that appears to conflict"
       }
     },
     "lessThanCent": "less than $0.01",
@@ -797,9 +798,9 @@
   },
   "meta": {
     "check": "Paste a link to any California school handbook. It is checked against state law in about a minute, with the exact quote and page.",
-    "map": "Every California county: how many school handbooks were read and how many have a rule that appears to conflict with state law.",
+    "map": "Every California county: how many school documents I pulled the text from and how many have a rule that appears to conflict with state law.",
     "method": "How By the Book finds handbooks, what the AI does, how every quote is checked against the school’s own file, and how often it is right.",
-    "data": "Download every result as a spreadsheet or JSON: each school, each handbook read, and each sentence that appears to conflict with state law.",
+    "data": "Download every result as a spreadsheet or JSON: each school, each document I pulled text from, and each sentence that appears to conflict with state law.",
     "school": "What the {school} handbook ({district}) says, compared with California law, with the exact quote and a link to the school’s own file.",
     "district": "Every {district} school handbook, compared with California law, with the exact quote and a link to each school’s own file.",
     "explore": "Filter every handbook sentence we flagged by state, law, level, district and school level, then download exactly those rows.",
@@ -838,10 +839,10 @@
     },
     "byLawTitle": "By law",
     "byLawCount": {
-      "one": "{n} handbook with a clear match",
-      "other": "{n} handbooks with a clear match"
+      "one": "{n} document with a clear match",
+      "other": "{n} documents with a clear match"
     },
-    "byLawNote": "One handbook can match more than one law, so these can add up to more than the total.",
+    "byLawNote": "One document can match more than one law, so these can add up to more than the total.",
     "short": {
       "recess-punishment": "Elementary schools (kindergarten to grade 6) can't deny recess unless there is an immediate threat to physical safety",
       "il-recess": "Play time (kindergarten to grade 5) can't be withheld as discipline, except for an immediate safety threat",
@@ -876,8 +877,8 @@
     "label": "State",
     "byStateTitle": "By state",
     "read": {
-      "one": "{n} handbook read",
-      "other": "{n} handbooks read"
+      "one": "Text pulled from {n} document",
+      "other": "Text pulled from {n} documents"
     },
     "mapConflict": {
       "one": "{n} appears to conflict",
@@ -903,8 +904,8 @@
     "lawTitle": "The Illinois law I check",
     "slipHeading": "What {cite} says",
     "read": {
-      "one": "I read {n} Illinois handbook.",
-      "other": "I read {n} Illinois handbooks."
+      "one": "I pulled the text from {n} Illinois school document.",
+      "other": "I pulled the text from {n} Illinois school documents."
     },
     "conflict": {
       "one": "{n} has a rule that appears to conflict with Illinois law.",
@@ -925,8 +926,8 @@
     },
     "schoolsTitle": "Schools in this district",
     "countiesRead": {
-      "one": "Handbooks read so far in {n} of {total} Illinois counties.",
-      "other": "Handbooks read so far in {n} of {total} Illinois counties."
+      "one": "So far I have text from school documents in {n} of {total} Illinois counties.",
+      "other": "So far I have text from school documents in {n} of {total} Illinois counties."
     },
     "lawFetched": "Saved on {date} from the source linked above.",
     "legislative": {
@@ -944,7 +945,7 @@
         "one": "{n} school",
         "other": "{n} schools"
       },
-      "overlap": "A handbook can serve schools in more than one district, so district counts can add up to more than the state's total.",
+      "overlap": "A document can serve schools in more than one district, so district counts can add up to more than the state's total.",
       "sourceDistricts": "District lines:",
       "sourceSchools": "School locations:",
       "placed": "{placed} of the {total} Illinois schools in the directory (public schools with any grade from kindergarten to 5) are placed in a district; {notPlaced} could not be placed.",
@@ -958,14 +959,14 @@
     "searchCols": {
       "law": "Law",
       "word": "Word",
-      "handbooks": "Handbooks with the word",
+      "handbooks": "Documents with the word",
       "handbooksClear": "Of those, with a clear match",
       "pages": "Pages with the word",
       "pagesClear": "Of those, with a clear match"
     },
     "searchSentence": {
-      "one": "A parent searching for “{word}” would open {opened} handbooks to find the {n} that appears to conflict.",
-      "other": "A parent searching for “{word}” would open {opened} handbooks to find the {n} that appear to conflict."
+      "one": "A parent searching for “{word}” would open {opened} documents to find the {n} that appears to conflict.",
+      "other": "A parent searching for “{word}” would open {opened} documents to find the {n} that appear to conflict."
     },
     "passagesTitle": "The same passages, given to plain AI",
     "passagesBody": "These are the hidden passages from the accuracy test. Plain AI is the same model ({model}) with no rule card and no code checks. It answered yes, no or can't tell, and quoted the sentence.",
@@ -1054,12 +1055,12 @@
     "intro": "Four demos, one click each, no typing. Every number links to the file it comes from.",
     "numbersTitle": "The numbers",
     "read": {
-      "one": "handbook read",
-      "other": "handbooks read"
+      "one": "document I pulled the text from, linked from a school or district website",
+      "other": "documents I pulled the text from, linked from school and district websites, most of them student or family handbooks"
     },
     "conflict": {
-      "one": "handbook has text that appears to conflict with a state law",
-      "other": "handbooks have text that appears to conflict with a state law"
+      "one": "document has text that appears to conflict with a state law",
+      "other": "documents have text that appears to conflict with a state law"
     },
     "byState": "California {ca} · Illinois {il}",
     "rightLabel": {
@@ -1150,7 +1151,7 @@
       "one": "{n} is a handbook for a school year that began after the repeal.",
       "other": "{n} are handbooks for a school year that began after the repeal."
     },
-    "scanned": "Out of {n} California handbooks we read.",
+    "scanned": "Out of {n} California files I pulled the text from.",
     "fileLink": "See the data file",
     "oldRuleTitle": "What the old rule said",
     "oldRuleIntro": "{old} let a school board allow teachers to cut a student's recess time as discipline. This is how the bill's official summary describes it:",
@@ -1181,8 +1182,8 @@
     "openFile": "Open the school's file",
     "otherTitle": "Other states",
     "otherLine": {
-      "one": "Illinois: we looked for the old section number {old} in {scanned} handbooks. {n} still prints it.",
-      "other": "Illinois: we looked for the old section number {old} in {scanned} handbooks. {n} still print it."
+      "one": "Illinois: we looked for the old section number {old} in {scanned} files. {n} still prints it.",
+      "other": "Illinois: we looked for the old section number {old} in {scanned} files. {n} still print it."
     },
     "renumbered": "That law got a new number ({new}); it was not repealed.",
     "otherLink": "The law",
@@ -1397,8 +1398,8 @@
     "lawTitle": "The Minnesota law I check",
     "slipHeading": "What {cite} says",
     "read": {
-      "one": "I read {n} Minnesota handbook.",
-      "other": "I read {n} Minnesota handbooks."
+      "one": "I pulled the text from {n} Minnesota school document.",
+      "other": "I pulled the text from {n} Minnesota school documents."
     },
     "conflict": {
       "one": "{n} has a rule that appears to conflict with Minnesota law.",
@@ -1428,8 +1429,8 @@
     "lawTitle": "The Oklahoma law I check",
     "slipHeading": "What {cite} says",
     "read": {
-      "one": "I read {n} Oklahoma handbook.",
-      "other": "I read {n} Oklahoma handbooks."
+      "one": "I pulled the text from {n} Oklahoma school document.",
+      "other": "I pulled the text from {n} Oklahoma school documents."
     },
     "conflict": {
       "one": "{n} has a rule that appears to conflict with Oklahoma law.",
@@ -1500,8 +1501,8 @@
     "schoolLink": "Ask this handbook a question"
   },
   "threeCounts": {
-    "line": "How the numbers fit: {handbooks} handbooks have at least one clear finding (the number on the home page). One handbook can cover several schools, and a school can have more than one finding, so counted school by school that is {rows} clear findings. {caIl} of them are in California and Illinois, which both census AI readers confirmed; the other {other} are in Minnesota and Oklahoma, confirmed by those states' own two-reader check.",
-    "homeLine": "{handbooks} counts handbooks. Counted school by school instead, there are {rows} clear findings.",
+    "line": "How the numbers fit: {handbooks} documents have at least one clear finding (the number on the home page). One document can cover several schools, and a school can have more than one finding, so counted school by school that is {rows} clear findings. {caIl} of them are in California and Illinois, which both census AI readers confirmed; the other {other} are in Minnesota and Oklahoma, confirmed by those states' own two-reader check.",
+    "homeLine": "{handbooks} counts documents. Counted school by school instead, there are {rows} clear findings.",
     "link": "How the numbers fit"
   },
   "fixCheck": {
@@ -1585,7 +1586,7 @@
     "whatTitle": "What the data is",
     "whatBody": "Two kinds of table, one file pair (CSV and JSON) per state.",
     "whatFindings": "Findings: one row per school and rule where a handbook sentence appears to conflict with the law (or might). It holds the exact quote (60 words at most), the page, the law and its link, the level (clear or possible), whether two readers agreed, the saved copy and the read date.",
-    "whatPanel": "School-by-law panel: one row per school and law for every school whose handbook we could read, including the schools where nothing was found. This is the table to use if you need a denominator.",
+    "whatPanel": "School-by-law panel: one row per school and law for every school with at least one document we could read, including the schools where nothing was found. This is the table to use if you need a denominator.",
     "whatCounts": "Rows in this release",
     "countsCols": {
       "state": "State",
@@ -1595,7 +1596,7 @@
       "panel": "Panel rows",
       "schools": "Schools"
     },
-    "countsNote": "The findings counts match /api/v1/stats; a test checks that on every build. Schools whose handbook was not found or could not be read are not in the panel.",
+    "countsNote": "The findings counts match /api/v1/stats; a test checks that on every build. Schools with no document found, or none we could read, are not in the panel.",
     "howTitle": "How it was made",
     "how": [
       "AI reads. Code finds the few passages in a handbook that could matter for a law, and a small AI model fills in a short form about each one.",

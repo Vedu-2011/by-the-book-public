@@ -1,4 +1,4 @@
-# By the Book research dataset — codebook (version 1.2.0)
+# By the Book research dataset — codebook (version 1.2.2)
 
 Made by `npx tsx --conditions=react-server research/dataset/build.ts` from the published data in `public-data/live/`.
 No AI runs in that step. `MANIFEST.json` lists every file with its row count, size and SHA-256; `SHA256SUMS.txt` is
@@ -198,7 +198,7 @@ One school whose handbook we could read × one law switched on for that state.
 - A sentence can be softened by a later page. The readers see one passage at a time.
 - District handbooks repeat across schools, so rows are not independent. Cluster by `handbook_id` or district.
 - Spanish and English copies of the same handbook are separate files.
-- The site's headline "handbooks read" counts each handbook once per title and owner, keeping the newest edition; handbooks.csv lists every readable file attached to a school, so its distinct `handbook_id` count differs from the headline (it can be higher or lower; MANIFEST.json gives both numbers per state).
+- The site's headline counts documents I pulled text from, most of them student or family handbooks: files for the same schools with the same title and file name count once. An older year or a copy counts on its own only if its name differs by more than the year or the language. handbooks.csv lists every readable file attached to a school, so its distinct `handbook_id` count differs from the headline (it can be higher or lower; MANIFEST.json gives both numbers per state).
 
 ## Reuse
 

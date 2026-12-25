@@ -1,5 +1,8 @@
 # By the Book — shot list for the demo video
 
+> This is the record of the published video, so it keeps the number the video says. Since Dec 25, 2026 the right line is: the text of
+> 2,082 school documents, most of them handbooks (3 spam pages were taken out). The 120 did not change.
+
 Goes with `docs/SCRIPT.md`. Clips were recorded from **production** (https://getbythebook.vercel.app) on **Dec 17, 2026**
 with Playwright at **1440×900**, 30 fps, light mode, no mouse pointer. Files (outside git, hidden from `git status`):
 `~/Hackathons/GenHacks/_video/clips/<name>.mp4`, plus `<name>.png` = the clip's last frame.

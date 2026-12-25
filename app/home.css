@@ -5,17 +5,17 @@
    tint and soft shadow only. Container-query units (cqw) make the type fill the width at every screen size. */
 
 :root {
-  /* Headline line 1 ("120 school handbooks"): sized so it fills the width (tuned per language below). */
+  /* Headline line 1 ("120 school documents"): sized so it fills the width (tuned per language below). */
   --bh-l1: 18.4cqw;
-  --bh-l1-wide: 10.12cqw;
+  --bh-l1-wide: 10cqw;
   --bh-l2: 10.4cqw;
   --bh-l2-wide: 5.05cqw;
   /* The sticky capsule's height, so the first screen is exactly one screen. */
   --bh-head: 128px;
 }
 :lang(es) {
-  --bh-l1: 15.2cqw;
-  --bh-l1-wide: 9.38cqw;
+  --bh-l1: 13.4cqw;
+  --bh-l1-wide: 8.46cqw;
   --bh-l2: 8.4cqw;
   --bh-l2-wide: 4.15cqw;
 }

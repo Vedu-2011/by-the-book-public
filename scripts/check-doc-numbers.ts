@@ -15,6 +15,7 @@ type PracticeData = { statewide: Array<{ year: string; defianceOnlySuspensions: 
 type BaselineData = { handbooks: { n: number; rows: Array<{ system: string; foundKnown: number; quoteOnPage: number; flagsOnClean: number; ofClean: number }> } };
 const read = <T,>(file: string): T => JSON.parse(fs.readFileSync(file, "utf8")) as T;
 const number = String.raw`(\d[\d,]*)`;
+const ANY = String.raw`\d[\d,]*`;
 
 export function buildChecks(root = process.cwd()): Check[] {
   const data = (p: string) => read(path.join(root, p));
@@ -84,22 +85,31 @@ export function buildChecks(root = process.cwd()): Check[] {
   const bPlain = b.find((x) => x.system === "plain-ai");
   const bLaw = b.find((x) => x.system === "plain-ai-with-law");
   if (!bBtB || !bPlain || !bLaw) throw new Error("Expected all three whole-handbook baseline systems");
+  const { pairs } = data("lib/ui/same-handbook-pairs.json") as { pairs: Array<{ state: string; repeat: string }> };
+  const different = totalAppear - new Set(pairs.map((p) => `${p.state}:${p.repeat}`)).size;
   const c = (label: string, expected: number, expr: string, fatal = true): Check => ({ label, expected, pattern: new RegExp(expr, "i"), fatal });
   return [
     c("California schools", ca.counts.schools, `${number}\\s+California schools|California lists? ${number}\\s+schools|\\|\\s*California\\s*\\|\\s*${number}`),
-    c("California handbooks read", ca.counts.handbooksRead, `${number}\\s+California handbooks read|California lists?[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*California\\s*\\|[^|]*\\|\\s*${number}`),
-    c("California clear handbooks", ca.counts.handbooksWithConflict, `${number}\\s+(?:unique )?California handbooks with (?:a )?clear|California[^.!?\\n]{0,50}?${number}\\s+(?:unique )?handbooks with (?:a )?clear|\\|\\s*California\\s*\\|(?:[^|]*\\|){4}\\s*${number}`),
+    c("California handbooks read", ca.counts.handbooksRead, `${number}\\s+California handbooks read|California lists?[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*California\\s*\\|[^|]*\\|\\s*${number}|${number}\\s+California (?:school )?documents|\\bCalifornia:? text (?:pulled )?from ${number}\\s+documents|California documents I pulled text from \\|\\s*${number}`),
+    c("California clear handbooks", ca.counts.handbooksWithConflict, `${number}\\s+(?:unique )?California handbooks with (?:a )?clear|California[^.!?\\n]{0,50}?${number}\\s+(?:unique )?handbooks with (?:a )?clear|\\|\\s*California\\s*\\|(?:[^|]*\\|){4}\\s*${number}|\\bCalifornia:? text (?:pulled )?from \\d[\\d,]*\\s+documents, ${number} with a clear`),
     c("Illinois schools", il.counts.schools, `${number}\\s+Illinois schools|Illinois lists? ${number}\\s+schools|\\|\\s*Illinois\\s*\\|\\s*${number}`),
-    c("Illinois handbooks read", il.counts.handbooksRead, `${number}\\s+Illinois handbooks read|Illinois lists?[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*Illinois\\s*\\|[^|]*\\|\\s*${number}`),
-    c("Illinois clear handbooks", il.counts.handbooksWithConflict, `${number}\\s+(?:unique )?Illinois handbooks with (?:a )?clear|Illinois[^.!?\\n]{0,50}?${number}\\s+(?:unique )?handbooks with (?:a )?clear|\\|\\s*Illinois\\s*\\|(?:[^|]*\\|){4}\\s*${number}`),
+    c("Illinois handbooks read", il.counts.handbooksRead, `${number}\\s+Illinois handbooks read|Illinois lists?[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*Illinois\\s*\\|[^|]*\\|\\s*${number}|${number}\\s+Illinois (?:school )?documents|\\bIllinois:? text (?:pulled )?from ${number}\\s+documents|Illinois documents I pulled text from \\|\\s*${number}`),
+    c("Illinois clear handbooks", il.counts.handbooksWithConflict, `${number}\\s+(?:unique )?Illinois handbooks with (?:a )?clear|Illinois[^.!?\\n]{0,50}?${number}\\s+(?:unique )?handbooks with (?:a )?clear|\\|\\s*Illinois\\s*\\|(?:[^|]*\\|){4}\\s*${number}|\\bIllinois:? text (?:pulled )?from \\d[\\d,]*\\s+documents, ${number} with a clear`),
     c("Minnesota schools", mn.counts.schools, `${number}\\s+Minnesota schools|Minnesota lists? ${number}\\s+schools|\\|\\s*Minnesota\\s*\\|\\s*${number}`),
-    c("Minnesota handbooks read", mn.counts.handbooksRead, `${number}\\s+Minnesota handbooks read|Minnesota[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*Minnesota\\s*\\|[^|]*\\|\\s*${number}`),
-    c("Minnesota findings", mn.counts.handbooksWithConflict, `Minnesota has ${number}[^.!?\\n]{0,30}findings|\\|\\s*Minnesota\\s*\\|(?:[^|]*\\|){2}\\s*${number}`),
+    c("Minnesota handbooks read", mn.counts.handbooksRead, `${number}\\s+Minnesota handbooks read|Minnesota[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*Minnesota\\s*\\|[^|]*\\|\\s*${number}|${number}\\s+Minnesota (?:school )?documents|\\bMinnesota:? text (?:pulled )?from ${number}\\s+documents|Minnesota documents I pulled text from \\|\\s*${number}`),
+    c("Minnesota findings", mn.counts.handbooksWithConflict, `Minnesota has ${number}[^.!?\\n]{0,30}findings|\\|\\s*Minnesota\\s*\\|(?:[^|]*\\|){2}\\s*${number}|\\bMinnesota:? text (?:pulled )?from \\d[\\d,]*\\s+documents, ${number} with a clear`),
     c("Oklahoma schools", ok.counts.schools, `${number}\\s+Oklahoma schools|Oklahoma lists? ${number}\\s+schools|\\|\\s*Oklahoma\\s*\\|\\s*${number}`),
-    c("Oklahoma handbooks read", ok.counts.handbooksRead, `${number}\\s+Oklahoma handbooks read|Oklahoma[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*Oklahoma\\s*\\|[^|]*\\|\\s*${number}`),
-    c("Oklahoma findings", ok.counts.handbooksWithConflict, `Oklahoma has ${number}[^.!?\\n]{0,30}findings|\\|\\s*Oklahoma\\s*\\|(?:[^|]*\\|){2}\\s*${number}`),
-    c("combined handbooks read", totalRead, `${number}\\s+handbooks read across four states|${number}\\s+(?:combined|total|both states)(?: handbooks)? read|(?:combined|together|both states|state snapshots).{0,60}?${number}\\s+handbooks read|\\b${number}\\s+handbooks read.{0,35}(?:combined|together)`),
+    c("Oklahoma handbooks read", ok.counts.handbooksRead, `${number}\\s+Oklahoma handbooks read|Oklahoma[^.!?\\n]{0,50}?${number}\\s+handbooks read|\\|\\s*Oklahoma\\s*\\|[^|]*\\|\\s*${number}|${number}\\s+Oklahoma (?:school )?documents|\\bOklahoma:? text (?:pulled )?from ${number}\\s+documents|Oklahoma documents I pulled text from \\|\\s*${number}`),
+    c("Oklahoma findings", ok.counts.handbooksWithConflict, `Oklahoma has ${number}[^.!?\\n]{0,30}findings|\\|\\s*Oklahoma\\s*\\|(?:[^|]*\\|){2}\\s*${number}|\\bOklahoma:? text (?:pulled )?from \\d[\\d,]*\\s+documents, ${number} with a clear`),
+    c("combined handbooks read", totalRead, `${number}\\s+handbooks read across four states|${number}\\s+(?:combined|total|both states)(?: handbooks)? read|(?:combined|together|both states|state snapshots).{0,60}?${number}\\s+handbooks read|\\b${number}\\s+handbooks read.{0,35}(?:combined|together)|(?<!California: |Illinois: |Minnesota: |Oklahoma: )text(?:\\*\\*)? (?:pulled )?from ${number}\\s+(?:school )?documents|Documents I pulled text from \\|(?:[^|]*\\|){4}\\s*${number}`),
     c("combined findings that appear to conflict", totalAppear, `${number}\\s+findings? (?:that )?appear to conflict|(?:combined|together|state snapshots).{0,60}?${number}\\s+findings? (?:that )?appear to conflict`),
+    c("clear-finding row, California", ca.counts.handbooksWithConflict, `Documents with a clear finding \\|(?:[^|]*\\|){0}\\s*${number}`),
+    c("clear-finding row, Illinois", il.counts.handbooksWithConflict, `Documents with a clear finding \\|(?:[^|]*\\|){1}\\s*${number}`),
+    c("clear-finding row, Minnesota", mn.counts.handbooksWithConflict, `Documents with a clear finding \\|(?:[^|]*\\|){2}\\s*${number}`),
+    c("clear-finding row, Oklahoma", ok.counts.handbooksWithConflict, `Documents with a clear finding \\|(?:[^|]*\\|){3}\\s*${number}`),
+    c("clear-finding row, all four states", totalAppear, `Documents with a clear finding \\|(?:[^|]*\\|){4}\\s*${number}`),
+    c("documents with a clear finding, four states", totalAppear, `${number}\\s+of (?:those|the ${ANY}) (?:school )?documents|\\b${number}\\s+school documents print|(?<!California |Illinois |Minnesota |Oklahoma )documents\\. ${number} print`),
+    c("different handbooks behind the clear findings", different, `${number}\\s+different handbooks`),
     c("benchmark-supported clear handbooks", benchmarkClear, `${number}\\s+(?:California and Illinois results|benchmark.supported clear handbook families)|${number}\\s+California and Illinois handbook families have passed`),
     c("combined handbooks with a clear match", benchmarkClear, `${number}\\s+(?:combined|total|both states)(?: handbooks)? with clear|(?:combined|together|both states).{0,50}?${number}\\s+(?:unique )?handbooks with (?:a )?clear|\\b${number}\\s+(?:unique )?handbooks with a clear match`),
     c("combined handbooks marked fixed", totalFixed, `${number}\\s+marked fixed`),
@@ -144,7 +154,7 @@ export function scanText(text: string, file: string, checks: Check[]): Mismatch[
 function run() {
   const root = process.cwd();
   const checks = buildChecks(root);
-  const documents = ["README.md", ...fs.readdirSync(path.join(root, "docs")).filter((f) => /^DEVPOST.*\.md$/.test(f)).map((f) => `docs/${f}`)];
+  const documents = ["README.md", ...fs.readdirSync(path.join(root, "docs")).filter((f) => /^DEVPOST.*\.md$/.test(f)).map((f) => `docs/${f}`), "docs/FRONTIER-UPLOAD-PACKET.md", "docs/frontier-paste.txt", "docs/genhacks-paste.txt"];
   const ui = ["messages/en.json", "messages/es.json"];
   const scan = (files: string[]) => files.flatMap((f) => scanText(fs.readFileSync(path.join(root, f), "utf8"), f, checks));
   const failures = scan(documents);

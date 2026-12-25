@@ -29,7 +29,7 @@ test("laptop 1440×900: the headline and search show without scrolling; the numb
   await page.setViewportSize({ width: 1440, height: 900 });
   await page.goto("/");
   const h1 = page.getByRole("heading", { level: 1 });
-  await expect(h1).toContainText("school handbooks print a rule that appears to conflict with state law.");
+  await expect(h1).toContainText("school documents print a rule that appears to conflict with state law.");
   await expect(h1).not.toContainText("?");
   for (const target of [h1, page.getByRole("searchbox")]) {
     const box = await target.boundingBox();
@@ -49,6 +49,26 @@ test("laptop 1440×900: the headline and search show without scrolling; the numb
   await expect(page.getByTestId("first-proof")).toContainText(
     "This is what the posted handbook says, not what the school does.",
   );
+});
+
+// The words changed length on Dec 25 and the Spanish line ran off a laptop screen. Sideways scroll can't show that (the hero
+// clips), so this measures the line itself, in both languages.
+test("the big first line fits the screen in English and Spanish: one line on wide screens, two on phones", async ({ page }) => {
+  for (const path of ["/", "/es"]) {
+    for (const width of [320, 375, 640, 768, 1024, 1440, 1920]) {
+      await page.setViewportSize({ width, height: 900 });
+      await page.goto(path);
+      await page.evaluate(() => document.fonts.ready);
+      const line = await page.getByTestId("home-hero-big").evaluate((el) => {
+        const text = document.createRange();
+        text.selectNodeContents(el);
+        const css = getComputedStyle(el);
+        return { right: text.getBoundingClientRect().right, rows: Math.round(el.getBoundingClientRect().height / parseFloat(css.lineHeight)) };
+      });
+      expect(line.right, `${path} at ${width}`).toBeLessThanOrEqual(width);
+      expect(line.rows, `${path} at ${width}`).toBe(width >= 768 ? 1 : 2);
+    }
+  }
 });
 
 test("phone: two-line headline, both numbers, the page, one line of law and a check-it-yourself button", async ({

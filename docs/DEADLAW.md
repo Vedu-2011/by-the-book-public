@@ -36,10 +36,10 @@ handbooks hit (English + Spanish, or two school years).
 Not wired into the site.
 
 ## Result (Nov 28, 2026)
-- California: **14 of 1,308 handbooks, used by 34 schools, still print Education Code § 44807.5.** 8 handbooks (30 schools)
+- California: **14 of 1,305 handbooks, used by 34 schools, still print Education Code § 44807.5.** 8 handbooks (30 schools)
   state the old rule itself. The rest list it as a legal reference. 11 of the 14 are books for a school year after the repeal.
 - Illinois: 0 of 376 handbooks print 105 ILCS 5/27-6.3.
 - The first draft of this section said 1,348 and 394. Those were counted before the Nov 28 rebuild that
   dropped device, volunteer and pre-K handbooks (docs/COUNTS.md). `deadlaw.json` and a rerun on Dec 17 both give
-  1,308 and 376, so those are the numbers.
+  1,308 and 376. On Dec 25 three spam pages were taken out of the California files (docs/COUNTS.md), so it is now 1,305.
 - Checked by Claude Code, an AI assistant: 14 / 14 real (`docs/HANDCHECK-deadlaw.md`).

@@ -3,9 +3,9 @@
 // is listed in the same result, and its rule card is switched on. That is why the row counts equal /api/v1/stats.
 import type { Finding, RuleCard, School, SchoolResult } from "@/lib/schema";
 
-export const DATASET_VERSION = "1.2.0";
+export const DATASET_VERSION = "1.2.2";
 /** The day this version was released. Bump it together with DATASET_VERSION; CITATION.cff and MANIFEST.json both take it from here. */
-export const RELEASE_DATE = "2026-12-24";
+export const RELEASE_DATE = "2026-12-25";
 export const SITE = "https://getbythebook.vercel.app";
 
 export type StateCode = "CA" | "IL" | "MN" | "OK";

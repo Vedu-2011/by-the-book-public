@@ -2,12 +2,12 @@
 Run from the repo root after any write-up change: python3 docs/gallery/genhacks-cover/make-paste.py"""
 import re, shutil
 
-TAGLINE = ("120 school handbooks print a rule that appears to conflict with state law. AI finds them for parents but "
+TAGLINE = ("120 school documents print a rule that appears to conflict with state law. AI finds them for parents but "
            "can't publish alone: code checks every quote, then drafts a note to the school.")
 assert len(TAGLINE) <= 200, len(TAGLINE)
 
 GALLERY = [
-    ("card-00-genhacks-cover.png", "120 of the 2,085 school handbooks I read print a rule that appears to conflict with state law."),
+    ("card-00-genhacks-cover.png", "I pulled the text from 2,082 school documents, most of them handbooks. 120 print a rule that appears to conflict with state law."),
     ("card-01.png", "Charles F. Brown Elementary, page 19, read from the school's own file, beside the exact words of California Education Code § 49056."),
     ("card-15-result.png", "Plain AI found 40 of 44 conflicts, By the Book 28. Flags right: 45 of 74 vs. 28 of 28, but By the Book's had already passed two AI readers."),
     ("card-16-bar.png", "Oklahoma: 7 of 7 right, not passed. The hidden test needs 10 calls both AI keys decided. Minnesota passed, just at the minimum."),
@@ -16,11 +16,11 @@ GALLERY = [
     ("card-05.png", "Paste any handbook link and it gets checked live in about a minute."),
     ("card-07.png", "Search picks passages, Claude Haiku fills a form, and code checks every answer. Can't tell is never a clear finding."),
     ("card-14.png", "How the AI works: every passage it decided is counted. CA and IL shown. Defiance got 8 of 8, below its 10-call minimum. See /judges."),
-    ("card-04.png", "Search 2,085 handbooks by school, district or city."),
+    ("card-04.png", "Search about 2,000 school documents by school, district or city."),
     ("card-06.png", "Ask in plain words, and the answer only quotes handbook text that was actually read."),
     ("card-09.png", "Written vs. real: of 45 CA schools whose handbook lists defiance suspension, 9 reported one. That doesn't prove the handbook caused it."),
     ("card-10.png", "Look through every finding or download the rows (872 findings at 572 schools, CSV)."),
-    ("card-11.png", "2,085 handbooks read in four states (CA 1,294 / 76, IL 388 / 30, MN 296 / 9, OK 107 / 5). Map shown: California."),
+    ("card-11.png", "Text pulled from 2,082 documents in four states (CA 1,291 / 76, IL 388 / 30, MN 296 / 9, OK 107 / 5). Map shown: California."),
     ("card-12.png", "Cassie Creswell, Illinois Families for Public Schools, quoted with her written permission (Nov 30, 2026)."),
 ]
 for _, cap in GALLERY:

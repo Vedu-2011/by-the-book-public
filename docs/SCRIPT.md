@@ -1,5 +1,8 @@
 # By the Book — demo video script (one video for Arbiter, FRONTIER//26 and GenHacks)
 
+> This is the record of the published video, so it keeps the number the video says. Since Dec 25, 2026 the right line is: the text of
+> 2,082 school documents, most of them handbooks (3 spam pages were taken out). The 120 did not change.
+
 Target: **2:30–2:45 spoken**, read at a normal pace (about 140 words a minute). Arbiter needs 2–3 minutes; GenHacks allows
 up to 3:00. Keep the cut between **2:05 and 2:55**. Vedhanth reads it in his own voice (ask before using an AI voice).
 Clips: `GenHacks/_video/clips/` (shot list: `docs/SHOTLIST.md`). Every number here is from the live

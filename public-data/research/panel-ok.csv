@@ -1,171 +1,171 @@
 dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,rule_id,law_citation,handbook_state,level,findings_clear,findings_possible,read_date
-1.2.0,OK,01-C019:105,PEAVINE PUBLIC SCHOOL,PEAVINE,ADAIR,Stilwell,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,06-I080:105,GEARY ES,GEARY,BLAINE,Geary,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,07-I072:105,WASHINGTON IRVING ES,DURANT,BRYAN,Durant,K,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,07-I072:115,NORTHWEST HEIGHTS ES,DURANT,BRYAN,Durant,K,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,07-I072:125,DURANT INTERMEDIATE ES,DURANT,BRYAN,Durant,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,07-I072:130,GEORGE WASHINGTON ES,DURANT,BRYAN,Durant,K,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,08-I064:105,CYRIL ES,CYRIL,CADDO,Cyril,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
-1.2.0,OK,09-I022:105,PIEDMONT ES,PIEDMONT,CANADIAN,Piedmont,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I022:115,STONE RIDGE ES,PIEDMONT,CANADIAN,Yukon,1,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I022:120,NORTHWOOD ES,PIEDMONT,CANADIAN,Piedmont,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I022:125,PIEDMONT INTERMEDIATE ES,PIEDMONT,CANADIAN,Piedmont,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I022:130,PIEDMONT EARLY CHILDHOOD CTR,PIEDMONT,CANADIAN,Yukon,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:105,MUSTANG ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:110,MUSTANG VALLEY ES,MUSTANG,CANADIAN,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:115,MUSTANG LAKEHOMA ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:120,MUSTANG TRAILS ES,MUSTANG,CANADIAN,Yukon,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:125,MUSTANG CREEK ES,MUSTANG,CANADIAN,Yukon,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:135,MUSTANG CENTENNIAL ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:140,MUSTANG HORIZON IES,MUSTANG,CANADIAN,Mustang,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:145,CANYON RIDGE IES,MUSTANG,CANADIAN,Oklahoma City,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:150,PRAIRIE VIEW ES,MUSTANG,CANADIAN,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:155,RIVERWOOD ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:160,MEADOW BROOK INTERMEDIATE ES,MUSTANG,CANADIAN,Yukon,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,09-I069:165,SUNSET HILL ES,MUSTANG,CANADIAN,Okc,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,10-I027:105,PLAINVIEW PRIMARY ES,PLAINVIEW,CARTER,Ardmore,PK,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,10-I027:110,PLAINVIEW INTERMEDIATE ES,PLAINVIEW,CARTER,Ardmore,3,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,11-C026:105,SHADY GROVE PUBLIC SCHOOL,SHADY GROVE,CHEROKEE,Hulbert,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:103,CENTRAL ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:107,FAIRVIEW ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:108,KELLEY ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:109,NORTHMOOR ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:110,SOUTHGATE-RIPPETOE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:112,PLAZA TOWERS ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:113,SKY RANCH ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:117,KINGSGATE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:120,HOUCHIN ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:125,WINDING CREEK ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:130,SANTA FE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:135,APPLE CREEK ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:140,RED OAK ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:145,BRIARWOOD ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:155,FISHER ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:160,SOONER ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:165,EARLYWINE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:170,BROADMOORE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:175,EASTLAKE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:180,BRYANT ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:181,WAYLAND BONDS ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:185,OAKRIDGE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:190,HERITAGE TRAILS ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:195,SOUTH LAKE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I002:196,TIMBER CREEK ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I040:105,KATHERINE I DAILY ES,NOBLE,CLEVELAND,Noble,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I040:110,PIONEER ES,NOBLE,CLEVELAND,Noble,4,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,14-I040:115,JOHN K HUBBARD ES,NOBLE,CLEVELAND,Noble,1,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,24-I001:105,WAUKOMIS ES,WAUKOMIS,GARFIELD,Waukomis,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,26-I099:105,VERDEN ES,VERDEN,GRADY,Verden,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,32-I035:120,ETHEL REED ES,HOLDENVILLE,HUGHES,Holdenville,PK,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,32-I035:130,THOMAS IES,HOLDENVILLE,HUGHES,Holdenville,4,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,39-I003:105,BUFFALO VALLEY ES,BUFFALO VALLEY,LATIMER,Talihina,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,40-C039:105,FANSHAWE PUBLIC SCHOOL,FANSHAWE,LE FLORE,Fanshawe,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,40-I020:115,PANAMA ES,PANAMA,LE FLORE,Panama,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,42-I014:105,COYLE ES,COYLE,LOGAN,Coyle,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,44-I001:105,RINGWOOD ES,RINGWOOD,MAJOR,Ringwood,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,1,2026-11-28
-1.2.0,OK,47-I001:105,NEWCASTLE ES,NEWCASTLE,MCCLAIN,Newcastle,2,5,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
-1.2.0,OK,47-I001:110,NEWCASTLE EARLY CHILDHOOD CTR,NEWCASTLE,MCCLAIN,Newcastle,PK,1,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
-1.2.0,OK,51-I002:110,MARY WHITE ES,HASKELL,MUSKOGEE,Haskell,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,51-I029:105,HILLDALE LOWER ES,HILLDALE,MUSKOGEE,Muskogee,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
-1.2.0,OK,55-E012:934,KIPP OKC ES,KIPP OKC COLLEGE PREP CHARTER,OKLAHOMA,Oklahoma City,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-E026:935,WESTERN GATEWAY ES,WESTERN GATEWAY CHARTER SCHOOL,OKLAHOMA,Oklahoma CIty,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G004:930,ASTEC CHARTER ES,ASTEC CHARTER SCHOOL,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G009:930,DOVE SCIENCE ACADEMY ES,DOVE SCHOOLS OF OKC,OKLAHOMA,Warr Acres,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G009:933,DOVE SCIENCE ACADEMY ES SOUTH,DOVE SCHOOLS OF OKC,OKLAHOMA,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G009:950,DOVE SCIENCE ACADEMY MS,DOVE SCHOOLS OF OKC,OKLAHOMA,Warr Acress,5,7,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G009:955,DOVE SCIENCE ACADEMY MS SOUTH,DOVE SCHOOLS OF OKC,OKLAHOMA,OKlahoma City,5,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:931,SANTA FE SOUTH ECC,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,1,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:932,SANTA FE SOUTH SPERO ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:933,SANTA FE SOUTH PENN ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,2,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:934,SANTA FE SOUTH HILLS ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:936,SANTA FE SOUTH TRINITY ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:938,SANTA FE SOUTH SHIDLER ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:939,SANTA FE SOUTH EL CAMINO ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,1,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-G021:984,SANTA FE SOUTH WEST MS,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,5,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I004:105,CHOCTAW ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I004:115,NICOMA PARK ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I004:120,NICOMA PARK INTERMEDIATE ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,3,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I004:126,L. W. WESTFALL ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I004:130,GRIFFITH MERIDIAN ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I006:105,DEER CREEK ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I006:110,PRAIRIE VALE ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I006:115,ROSE UNION ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I006:120,GROVE VALLEY ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I006:125,DEER CREEK INTERMEDIATE SCHOOL,DEER CREEK,OKLAHOMA,Edmond,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I006:130,SPRING CREEK ES,DEER CREEK,OKLAHOMA,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I006:140,KNIGHT RIDGE ES,DEER CREEK,OKLAHOMA,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:105,BARNES ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:110,CLEVELAND BAILEY ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:115,COUNTRY ESTATES ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:120,DEL CITY ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Del City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:130,EPPERLY HEIGHTS ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Del City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:135,PLEASANT HILL EC CTR,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:145,RIDGECREST ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:150,SOLDIER CREEK ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:165,TINKER ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:170,TOWNSEND ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Del City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:185,PARKVIEW ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:190,SCHWARTZ ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-I052:195,MIDWEST CITY ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-Z002:970,OKLA VIRTUAL CHARTER ACAD ES,OKLAHOMA VIRTUAL CHARTER ACADEMY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,55-Z006:970,E-SCHOOL VIRTUAL ES,E-SCHOOL VIRTUAL CHARTER ACADEMY,OKLAHOMA,Guthrie,K,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,56-I005:110,PRESTON ES,PRESTON,OKMULGEE,Preston,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,57-C052:105,ANDERSON PUBLIC SCHOOL,ANDERSON,OSAGE,Sand Springs,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
-1.2.0,OK,57-C077:105,MCCORD PUBLIC SCHOOL,MCCORD,OSAGE,Ponca City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,58-I023:120,ROOSEVELT ES,MIAMI,OTTAWA,Miami,1,3,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
-1.2.0,OK,58-I023:130,WASHINGTON ES,MIAMI,OTTAWA,Miami,1,3,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
-1.2.0,OK,58-I023:135,WILSON ES,MIAMI,OTTAWA,Miami,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
-1.2.0,OK,58-I023:140,NICHOLS UPPER ES,MIAMI,OTTAWA,Miami,4,6,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
-1.2.0,OK,60-I016:105,HIGHLAND PARK ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,60-I016:115,SANGRE RIDGE ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,60-I016:120,SKYLINE ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,60-I016:125,WESTWOOD ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,60-I016:130,WILL ROGERS ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,60-I016:135,RICHMOND ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,61-E020:972,CARLTON LANDING ACADEMY ES,CARLTON LANDING ACADEMY,PITTSBURG,Carlton Landing,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,61-I028:105,CROWDER ES,CROWDER,PITTSBURG,CROWDER,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,62-I019:105,ADA EC CTR,ADA,PONTOTOC,Ada,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,62-I019:110,HAYES ES,ADA,PONTOTOC,Ada,1,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,62-I019:125,ADA REDBUD ELEMENTARY ES,ADA,PONTOTOC,Ada,3,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,62-I019:130,WILLARD ES,ADA,PONTOTOC,Ada,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,63-C027:105,GROVE PUBLIC SCHOOL,GROVE,POTTAWATOMIE,Shawnee,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,63-I003:105,BETHEL ES,BETHEL,POTTAWATOMIE,Shawnee,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,63-I117:105,MAUD ES,MAUD,POTTAWATOMIE,Maud,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,66-C009:105,JUSTUS-TIAWAH PUBLIC SCHOOL,JUSTUS-TIAWAH,ROGERS,Claremore,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
-1.2.0,OK,66-I001:105,CLAREMONT ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,66-I001:110,ROOSA ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,66-I001:115,WESTSIDE ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,66-I001:135,CATALAYAH ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,66-I006:105,SEQUOYAH ES,SEQUOYAH,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,67-I003:105,BOWLEGS ES,BOWLEGS,SEMINOLE,Bowlegs,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,67-I006:110,NEW LIMA ES,NEW LIMA,SEMINOLE,Wewoka,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,67-I007:105,VARNUM ES,VARNUM,SEMINOLE,Seminole,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,67-I010:105,SASAKWA ES,SASAKWA,SEMINOLE,Sasakwa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,67-I014:105,STROTHER ES,STROTHER,SEMINOLE,Seminole,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,69-I001:110,EMERSON ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,69-I001:125,HORACE MANN ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,69-I001:135,MARK TWAIN ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,69-I001:140,WOODROW WILSON ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,69-I001:145,PLATO ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,70-C009:105,OPTIMA PUBLIC SCHOOL,OPTIMA,TEXAS,Optima,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,71-I249:105,GRANDFIELD ES,GRANDFIELD,TILLMAN,Grandfield,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-C015:105,KEYSTONE PUBLIC SCHOOL,KEYSTONE,TULSA,Sand Springs,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-E006:976,TULSA LEGACY ES,TULSA LEGACY CHARTER SCHOOL,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-E017:977,COLLEGE BOUND-EASTSIDE CAMPUS,COLLEGE BOUND ACADEMY of TULSA,TULSA,Tulsa,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-E017:979,COLLEGE BOUND-BROOKSIDE CAMPUS,COLLEGE BOUND ACADEMY of TULSA,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-E018:978,TULSA HONOR ES,TULSA HONOR CHARTER ACADEMY,TULSA,Tulsa,5,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-E022:972,UNDER THE CANOPY ES,UNDER THE CANOPY SCHOOL,TULSA,Tulsa,PK,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-G001:972,DEBORAH BROWN CHARTER ES,DEBORAH BROWN COMMUNITY CHARTER SCHOOL,TULSA,Tulsa,PK,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-G003:930,DOVE SCIENCE ACADEMY ES TULSA,DOVE SCHOOLS OF TULSA,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-G003:971,DOVE SCHOOL OF DISCOVERY ES TULSA,DOVE SCHOOLS OF TULSA,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-G004:974,SANKOFA MIDDLE SCHOOL,SANKOFA CHARTER SCHOOL,TULSA,Tulsa,3,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-G006:930,TULSA CLASSICAL ACADEMY ES,TULSA CLASSICAL CHARTER ACADEMY,TULSA,Tulsa,K,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-I002:104,ANGUS VALLEY ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-I002:105,NORTHWOODS FINE ARTS ACADEMY,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-I002:110,GARFIELD ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-I002:120,LIMESTONE ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-I002:123,PRATT ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,72-I008:105,SPERRY ES,SPERRY,TULSA,Sperry,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,74-I018:110,CANEY VALLEY ES,CANEY VALLEY,WASHINGTON,Ochelata,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,76-I006:105,FREEDOM ES,FREEDOM,WOODS,Freedom,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
-1.2.0,OK,77-I002:105,MOORELAND ES,MOORELAND,WOODWARD,Mooreland,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,01-C019:105,PEAVINE PUBLIC SCHOOL,PEAVINE,ADAIR,Stilwell,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,06-I080:105,GEARY ES,GEARY,BLAINE,Geary,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,07-I072:105,WASHINGTON IRVING ES,DURANT,BRYAN,Durant,K,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,07-I072:115,NORTHWEST HEIGHTS ES,DURANT,BRYAN,Durant,K,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,07-I072:125,DURANT INTERMEDIATE ES,DURANT,BRYAN,Durant,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,07-I072:130,GEORGE WASHINGTON ES,DURANT,BRYAN,Durant,K,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,08-I064:105,CYRIL ES,CYRIL,CADDO,Cyril,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
+1.2.2,OK,09-I022:105,PIEDMONT ES,PIEDMONT,CANADIAN,Piedmont,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I022:115,STONE RIDGE ES,PIEDMONT,CANADIAN,Yukon,1,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I022:120,NORTHWOOD ES,PIEDMONT,CANADIAN,Piedmont,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I022:125,PIEDMONT INTERMEDIATE ES,PIEDMONT,CANADIAN,Piedmont,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I022:130,PIEDMONT EARLY CHILDHOOD CTR,PIEDMONT,CANADIAN,Yukon,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:105,MUSTANG ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:110,MUSTANG VALLEY ES,MUSTANG,CANADIAN,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:115,MUSTANG LAKEHOMA ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:120,MUSTANG TRAILS ES,MUSTANG,CANADIAN,Yukon,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:125,MUSTANG CREEK ES,MUSTANG,CANADIAN,Yukon,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:135,MUSTANG CENTENNIAL ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:140,MUSTANG HORIZON IES,MUSTANG,CANADIAN,Mustang,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:145,CANYON RIDGE IES,MUSTANG,CANADIAN,Oklahoma City,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:150,PRAIRIE VIEW ES,MUSTANG,CANADIAN,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:155,RIVERWOOD ES,MUSTANG,CANADIAN,Mustang,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:160,MEADOW BROOK INTERMEDIATE ES,MUSTANG,CANADIAN,Yukon,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,09-I069:165,SUNSET HILL ES,MUSTANG,CANADIAN,Okc,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,10-I027:105,PLAINVIEW PRIMARY ES,PLAINVIEW,CARTER,Ardmore,PK,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,10-I027:110,PLAINVIEW INTERMEDIATE ES,PLAINVIEW,CARTER,Ardmore,3,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,11-C026:105,SHADY GROVE PUBLIC SCHOOL,SHADY GROVE,CHEROKEE,Hulbert,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:103,CENTRAL ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:107,FAIRVIEW ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:108,KELLEY ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:109,NORTHMOOR ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:110,SOUTHGATE-RIPPETOE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:112,PLAZA TOWERS ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:113,SKY RANCH ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:117,KINGSGATE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:120,HOUCHIN ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:125,WINDING CREEK ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:130,SANTA FE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:135,APPLE CREEK ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:140,RED OAK ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:145,BRIARWOOD ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:155,FISHER ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:160,SOONER ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:165,EARLYWINE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:170,BROADMOORE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:175,EASTLAKE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:180,BRYANT ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:181,WAYLAND BONDS ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:185,OAKRIDGE ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:190,HERITAGE TRAILS ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:195,SOUTH LAKE ES,MOORE,CLEVELAND,Oklahoma City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I002:196,TIMBER CREEK ES,MOORE,CLEVELAND,Moore,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I040:105,KATHERINE I DAILY ES,NOBLE,CLEVELAND,Noble,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I040:110,PIONEER ES,NOBLE,CLEVELAND,Noble,4,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,14-I040:115,JOHN K HUBBARD ES,NOBLE,CLEVELAND,Noble,1,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,24-I001:105,WAUKOMIS ES,WAUKOMIS,GARFIELD,Waukomis,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,26-I099:105,VERDEN ES,VERDEN,GRADY,Verden,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,32-I035:120,ETHEL REED ES,HOLDENVILLE,HUGHES,Holdenville,PK,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,32-I035:130,THOMAS IES,HOLDENVILLE,HUGHES,Holdenville,4,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,39-I003:105,BUFFALO VALLEY ES,BUFFALO VALLEY,LATIMER,Talihina,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,40-C039:105,FANSHAWE PUBLIC SCHOOL,FANSHAWE,LE FLORE,Fanshawe,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,40-I020:115,PANAMA ES,PANAMA,LE FLORE,Panama,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,42-I014:105,COYLE ES,COYLE,LOGAN,Coyle,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,44-I001:105,RINGWOOD ES,RINGWOOD,MAJOR,Ringwood,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,1,2026-11-28
+1.2.2,OK,47-I001:105,NEWCASTLE ES,NEWCASTLE,MCCLAIN,Newcastle,2,5,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
+1.2.2,OK,47-I001:110,NEWCASTLE EARLY CHILDHOOD CTR,NEWCASTLE,MCCLAIN,Newcastle,PK,1,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
+1.2.2,OK,51-I002:110,MARY WHITE ES,HASKELL,MUSKOGEE,Haskell,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,51-I029:105,HILLDALE LOWER ES,HILLDALE,MUSKOGEE,Muskogee,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
+1.2.2,OK,55-E012:934,KIPP OKC ES,KIPP OKC COLLEGE PREP CHARTER,OKLAHOMA,Oklahoma City,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-E026:935,WESTERN GATEWAY ES,WESTERN GATEWAY CHARTER SCHOOL,OKLAHOMA,Oklahoma CIty,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G004:930,ASTEC CHARTER ES,ASTEC CHARTER SCHOOL,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G009:930,DOVE SCIENCE ACADEMY ES,DOVE SCHOOLS OF OKC,OKLAHOMA,Warr Acres,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G009:933,DOVE SCIENCE ACADEMY ES SOUTH,DOVE SCHOOLS OF OKC,OKLAHOMA,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G009:950,DOVE SCIENCE ACADEMY MS,DOVE SCHOOLS OF OKC,OKLAHOMA,Warr Acress,5,7,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G009:955,DOVE SCIENCE ACADEMY MS SOUTH,DOVE SCHOOLS OF OKC,OKLAHOMA,OKlahoma City,5,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:931,SANTA FE SOUTH ECC,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,1,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:932,SANTA FE SOUTH SPERO ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:933,SANTA FE SOUTH PENN ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,2,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:934,SANTA FE SOUTH HILLS ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:936,SANTA FE SOUTH TRINITY ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:938,SANTA FE SOUTH SHIDLER ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:939,SANTA FE SOUTH EL CAMINO ES,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,PK,1,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-G021:984,SANTA FE SOUTH WEST MS,SANTA FE SOUTH CHARTER,OKLAHOMA,Oklahoma City,5,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I004:105,CHOCTAW ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I004:115,NICOMA PARK ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I004:120,NICOMA PARK INTERMEDIATE ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,3,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I004:126,L. W. WESTFALL ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I004:130,GRIFFITH MERIDIAN ES,CHOCTAW-NICOMA PARK,OKLAHOMA,Choctaw,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I006:105,DEER CREEK ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I006:110,PRAIRIE VALE ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I006:115,ROSE UNION ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I006:120,GROVE VALLEY ES,DEER CREEK,OKLAHOMA,Edmond,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I006:125,DEER CREEK INTERMEDIATE SCHOOL,DEER CREEK,OKLAHOMA,Edmond,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I006:130,SPRING CREEK ES,DEER CREEK,OKLAHOMA,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I006:140,KNIGHT RIDGE ES,DEER CREEK,OKLAHOMA,Oklahoma City,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:105,BARNES ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:110,CLEVELAND BAILEY ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:115,COUNTRY ESTATES ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:120,DEL CITY ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Del City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:130,EPPERLY HEIGHTS ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Del City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:135,PLEASANT HILL EC CTR,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:145,RIDGECREST ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:150,SOLDIER CREEK ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:165,TINKER ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:170,TOWNSEND ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Del City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:185,PARKVIEW ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:190,SCHWARTZ ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Oklahoma City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-I052:195,MIDWEST CITY ES,MIDWEST CITY-DEL CITY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-Z002:970,OKLA VIRTUAL CHARTER ACAD ES,OKLAHOMA VIRTUAL CHARTER ACADEMY,OKLAHOMA,Midwest City,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,55-Z006:970,E-SCHOOL VIRTUAL ES,E-SCHOOL VIRTUAL CHARTER ACADEMY,OKLAHOMA,Guthrie,K,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,56-I005:110,PRESTON ES,PRESTON,OKMULGEE,Preston,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,57-C052:105,ANDERSON PUBLIC SCHOOL,ANDERSON,OSAGE,Sand Springs,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
+1.2.2,OK,57-C077:105,MCCORD PUBLIC SCHOOL,MCCORD,OSAGE,Ponca City,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,58-I023:120,ROOSEVELT ES,MIAMI,OTTAWA,Miami,1,3,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
+1.2.2,OK,58-I023:130,WASHINGTON ES,MIAMI,OTTAWA,Miami,1,3,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
+1.2.2,OK,58-I023:135,WILSON ES,MIAMI,OTTAWA,Miami,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
+1.2.2,OK,58-I023:140,NICHOLS UPPER ES,MIAMI,OTTAWA,Miami,4,6,false,ok-recess,70 O.S. § 11-103.9(D),findings,possible,0,2,2026-11-28
+1.2.2,OK,60-I016:105,HIGHLAND PARK ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,60-I016:115,SANGRE RIDGE ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,60-I016:120,SKYLINE ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,60-I016:125,WESTWOOD ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,60-I016:130,WILL ROGERS ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,60-I016:135,RICHMOND ES,STILLWATER,PAYNE,Stillwater,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,61-E020:972,CARLTON LANDING ACADEMY ES,CARLTON LANDING ACADEMY,PITTSBURG,Carlton Landing,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,61-I028:105,CROWDER ES,CROWDER,PITTSBURG,CROWDER,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,62-I019:105,ADA EC CTR,ADA,PONTOTOC,Ada,PK,K,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,62-I019:110,HAYES ES,ADA,PONTOTOC,Ada,1,2,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,62-I019:125,ADA REDBUD ELEMENTARY ES,ADA,PONTOTOC,Ada,3,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,62-I019:130,WILLARD ES,ADA,PONTOTOC,Ada,5,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,63-C027:105,GROVE PUBLIC SCHOOL,GROVE,POTTAWATOMIE,Shawnee,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,63-I003:105,BETHEL ES,BETHEL,POTTAWATOMIE,Shawnee,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,63-I117:105,MAUD ES,MAUD,POTTAWATOMIE,Maud,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,66-C009:105,JUSTUS-TIAWAH PUBLIC SCHOOL,JUSTUS-TIAWAH,ROGERS,Claremore,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),findings,clear,1,0,2026-11-28
+1.2.2,OK,66-I001:105,CLAREMONT ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,66-I001:110,ROOSA ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,66-I001:115,WESTSIDE ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,66-I001:135,CATALAYAH ES,CLAREMORE,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,66-I006:105,SEQUOYAH ES,SEQUOYAH,ROGERS,Claremore,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,67-I003:105,BOWLEGS ES,BOWLEGS,SEMINOLE,Bowlegs,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,67-I006:110,NEW LIMA ES,NEW LIMA,SEMINOLE,Wewoka,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,67-I007:105,VARNUM ES,VARNUM,SEMINOLE,Seminole,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,67-I010:105,SASAKWA ES,SASAKWA,SEMINOLE,Sasakwa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,67-I014:105,STROTHER ES,STROTHER,SEMINOLE,Seminole,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,69-I001:110,EMERSON ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,69-I001:125,HORACE MANN ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,69-I001:135,MARK TWAIN ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,69-I001:140,WOODROW WILSON ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,69-I001:145,PLATO ES,DUNCAN,STEPHENS,Duncan,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,70-C009:105,OPTIMA PUBLIC SCHOOL,OPTIMA,TEXAS,Optima,PK,6,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,71-I249:105,GRANDFIELD ES,GRANDFIELD,TILLMAN,Grandfield,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-C015:105,KEYSTONE PUBLIC SCHOOL,KEYSTONE,TULSA,Sand Springs,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-E006:976,TULSA LEGACY ES,TULSA LEGACY CHARTER SCHOOL,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-E017:977,COLLEGE BOUND-EASTSIDE CAMPUS,COLLEGE BOUND ACADEMY of TULSA,TULSA,Tulsa,PK,4,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-E017:979,COLLEGE BOUND-BROOKSIDE CAMPUS,COLLEGE BOUND ACADEMY of TULSA,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-E018:978,TULSA HONOR ES,TULSA HONOR CHARTER ACADEMY,TULSA,Tulsa,5,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-E022:972,UNDER THE CANOPY ES,UNDER THE CANOPY SCHOOL,TULSA,Tulsa,PK,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-G001:972,DEBORAH BROWN CHARTER ES,DEBORAH BROWN COMMUNITY CHARTER SCHOOL,TULSA,Tulsa,PK,3,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-G003:930,DOVE SCIENCE ACADEMY ES TULSA,DOVE SCHOOLS OF TULSA,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-G003:971,DOVE SCHOOL OF DISCOVERY ES TULSA,DOVE SCHOOLS OF TULSA,TULSA,Tulsa,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-G004:974,SANKOFA MIDDLE SCHOOL,SANKOFA CHARTER SCHOOL,TULSA,Tulsa,3,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-G006:930,TULSA CLASSICAL ACADEMY ES,TULSA CLASSICAL CHARTER ACADEMY,TULSA,Tulsa,K,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-I002:104,ANGUS VALLEY ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-I002:105,NORTHWOODS FINE ARTS ACADEMY,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-I002:110,GARFIELD ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-I002:120,LIMESTONE ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-I002:123,PRATT ES,SAND SPRINGS,TULSA,Sand Springs,K,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,72-I008:105,SPERRY ES,SPERRY,TULSA,Sperry,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,74-I018:110,CANEY VALLEY ES,CANEY VALLEY,WASHINGTON,Ochelata,PK,5,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,76-I006:105,FREEDOM ES,FREEDOM,WOODS,Freedom,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28
+1.2.2,OK,77-I002:105,MOORELAND ES,MOORELAND,WOODWARD,Mooreland,PK,8,false,ok-recess,70 O.S. § 11-103.9(D),none_found,none,0,0,2026-11-28

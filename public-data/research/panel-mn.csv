@@ -1,357 +1,357 @@
 dataset_version,state,school_id,school_name,district,county,city,grade_low,grade_high,charter,rule_id,law_citation,handbook_state,level,findings_clear,findings_possible,read_date
-1.2.0,MN,00010100200000,Rippleside Elementary,Aitkin,Aitkin,Aitkin,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010310500000,Bancroft Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010310700000,Bethune Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010313200000,Howe Elementary,Minneapolis,Hennepin,Minneapolis,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010314000000,Loring Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010314400000,Lyndale Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010315100000,Jenny Lind Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010315500000,Pillsbury Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010315600000,Pratt Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010316100000,Las Estrellas Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010316500000,Waite Park Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010317900000,Ella Baker Elementary,Minneapolis,Hennepin,Minneapolis,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010319300000,Sullivan Elementary,Minneapolis,Hennepin,Minneapolis,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010321500000,Webster Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010321800000,Field Elementary,Minneapolis,Hennepin,Minneapolis,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010321900000,Lake Harriet Upper Elementary,Minneapolis,Hennepin,Minneapolis,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010322000000,Lake Nokomis Keewaydin Elementary,Minneapolis,Hennepin,Minneapolis,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010322100000,Seward Elementary,Minneapolis,Hennepin,Minneapolis,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010322200000,Folwell Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010322300000,Marcy Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010322400000,Hmong International Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010322500000,Anishinabe Academy Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010324900000,Bryn Mawr Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010325600000,Green Central Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010328200000,Lucy Laney Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010328700000,Hall Academy Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010328800000,Nellie Stone Johnson Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010328900000,Whittier Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00010329300000,Cityview Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00060373500000,Lincoln Center Elementary,South St. Paul,Dakota,South Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00060373700000,Kaposia Education Center Elementary,South St. Paul,Dakota,South Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00110140000000,Adams Elementary,Anoka-Hennepin,Anoka,Coon Rapids,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00110141800000,University Avenue Elementary,Anoka-Hennepin,Anoka,Blaine,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00110142100000,Evergreen Park Elementary,Anoka-Hennepin,Hennepin,Brooklyn Center,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00110143000000,Champlin/Brooklyn Park Academy,Anoka-Hennepin,Hennepin,Champlin,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00120151000000,Centennial Elementary,Centennial,Anoka,Circle Pines,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00120151200000,Golden Lake Elementary,Centennial,Anoka,Circle Pines,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00140154600000,Hayes Elementary,Fridley,Anoka,Fridley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00140155000000,Stevenson Elementary,Fridley,Anoka,Fridley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00160177400000,Woodcrest Elementary Spanish Immersion,Spring Lake Park,Anoka,Fridley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00160177500000,Park Terrace Elementary,Spring Lake Park,Anoka,Spring Lake Park,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00160177600000,Centerview Elementary,Spring Lake Park,Anoka,Blaine,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00160178700000,Elementary Lighthouse,Spring Lake Park,Anoka,Spring Lake Park,1,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00220101000000,Rossman Elementary,Detroit Lakes,Becker,Detroit Lakes,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00220106000000,Roosevelt Elementary,Detroit Lakes,Becker,Detroit Lakes,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00230101000000,Frazee Elementary,Frazee-Vergas,Becker,Frazee,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00250107000000,Pine Point Elementary,Pine Point,Becker,Ponsford,PK,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00770101000000,Kennedy Elementary,Mankato,Blue Earth,Mankato,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,00770109000000,Franklin Elementary,Mankato,Blue Earth,Mankato,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,00810101000000,Comfrey Elementary,Comfrey,Brown,Comfrey,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00840101000000,Sleepy Eye Elementary,Sleepy Eye,Brown,Sleepy Eye,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00850100200000,Springfield Elementary,Springfield,Brown,Springfield,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00950101000000,Cromwell-Wright Elementary,Cromwell-Wright,Carlton,Cromwell,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,00970102000000,Moose Lake Elementary,Moose Lake,Carlton,Moose Lake,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01100111000000,Southview Elementary,Waconia,Carver,Waconia,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01100112000000,Bayview Elementary,Waconia,Carver,Waconia,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01100113000000,Laketown Elementary,Waconia,Carver,Waconia,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01150101000000,Cass Lake-Bena Elementary,Cass Lake-Bena,Cass,Cass Lake,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01160101000000,Pillager Elementary,Pillager,Cass,Pillager,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,01180101000000,Northland Elementary,Northland Community,Cass,Remer,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01460101000000,Barnesville Elementary,Barnesville,Clay,Barnesville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910148200000,Gideon Pond Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910148300000,Edward Neill Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910148600000,Vista View Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910148700000,William Byrne Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910148800000,Rahn Elementary,Burnsville-Eagan-Savage,Dakota,Eagan,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910148900000,Sky Oaks Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910149000000,Hidden Valley Elementary,Burnsville-Eagan-Savage,Scott,Savage,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01910149100000,Harriet Bishop Elementary,Burnsville-Eagan-Savage,Scott,Savage,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01920104000000,North Trail Elementary,Farmington,Dakota,Farmington,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01920108000000,Meadowview Elementary,Farmington,Dakota,Farmington,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01920162100000,Akin Road Elementary,Farmington,Dakota,Farmington,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960170700000,Westview Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960170800000,Southview Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960170900000,Parkview Elementary,Rosemount-Apple Valley-Eagan,Dakota,Rosemount,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960171100000,Greenleaf Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960171200000,Cedar Park Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960171400000,Echo Park Elementary,Rosemount-Apple Valley-Eagan,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960172000000,Oak Ridge Elementary,Rosemount-Apple Valley-Eagan,Dakota,Eagan,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01960172100000,East Lake Elementary,Rosemount-Apple Valley-Eagan,Dakota,Lakeville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01970181500000,Moreland Art & Health Sciences Magnet,West St. Paul-Mendota Heights-Eagan,Dakota,West Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01970181600000,Mendota Elementary,West St. Paul-Mendota Heights-Eagan,Dakota,Mendota Heights,PK,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01970181900000,Somerset Elementary,West St. Paul-Mendota Heights-Eagan,Dakota,Mendota Heights,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01970182000000,Pilot Knob STEM Magnet School,West St. Paul-Mendota Heights-Eagan,Dakota,Eagan,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01990157400000,Atheneum Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01990157500000,Hilltop Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01990157700000,Pine Bend Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,01990157800000,Salem Hills Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02030100300000,Hayfield Elementary,Hayfield,Dodge,Hayfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02040101000000,Kasson-Mantorville Elementary,Kasson-Mantorville,Dodge,Kasson,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02060111000000,Carlos Elementary,Alexandria,Douglas,Carlos,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02060116000000,Voyager Elementary,Alexandria,Douglas,Alexandria,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02270100200000,Chatfield Elementary,Chatfield,Fillmore,Chatfield,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02560153700000,Burnside Elementary,Red Wing,Goodhue,Red Wing,2,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02610101000000,Ashby Elementary,Ashby,Grant,Ashby,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02700156100000,Alice Smith Elementary,Hopkins,Hennepin,Hopkins,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02700156300000,Glen Lake Elementary,Hopkins,Hennepin,Minnetonka,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02700156600000,Eisenhower Elementary,Hopkins,Hennepin,Hopkins,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02700156900000,Gatewood Elementary,Hopkins,Hennepin,Minnetonka,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02720188000000,Oak Point Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02720188100000,Prairie View Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02720188200000,Forest Hills Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02720188300000,Eden Lake Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02720188600000,Eagle Heights Spanish Immersion,Eden Prairie,Hennepin,Eden Prairie,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02720188700000,Cedar Ridge Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02730152700000,Cornelia Elementary,Edina,Hennepin,Edina,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02730153300000,Normandale Elementary,Edina,Hennepin,Edina,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790166500000,Woodland Elementary,Osseo,Hennepin,Brooklyn Park,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790166800000,Edinbrook Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790166900000,Rush Creek Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790167100000,Birch Grove School for the Arts,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790167300000,"Weaver Lake Science, Math & Tech",Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790167400000,Fair Oaks Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790167500000,Garden City Elementary,Osseo,Hennepin,Brooklyn Center,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790167800000,Palmer Lake Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790167900000,Park Brook Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,02790168100000,Zanewood Community,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790168200000,Cedar Island Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,02790168400000,Elm Creek Elementary,Osseo,Hennepin,Maple Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790168500000,Rice Lake Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790168900000,Fernbrook Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02790169600000,Oak View Elementary,Osseo,Hennepin,Maple Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02800103600000,Richfield STEM,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02800169500000,Centennial Elementary,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02800170100000,Sheridan Hills Elementary,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02800170500000,Richfield Dual Language,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,02810100400000,Forest Elementary,Robbinsdale,Hennepin,Crystal,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,02810100600000,Lakeview Elementary,Robbinsdale,Hennepin,Robbinsdale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,02810101000000,Meadow Lake Elementary,Robbinsdale,Hennepin,New Hope,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,02810101100000,Neill Elementary,Robbinsdale,Hennepin,Crystal,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,02810101900000,Northport Elementary,Robbinsdale,Hennepin,Brooklyn Center,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,03060101000000,Laporte Elementary,Laporte,Hubbard,Laporte,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03080101000000,Nevis Elementary,Nevis,Hubbard,Nevis,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03090103000000,Park Rapids Area Century Elementary,Park Rapids,Hubbard,Park Rapids,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03140100200000,Braham Elementary,Braham,Isanti,Braham,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03180111500000,Bigfork Elementary,Grand Rapids,Itasca,Bigfork,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03180114000000,East Rapids Elementary,Grand Rapids,Itasca,Grand Rapids,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03180115500000,West Rapids Elementary,Grand Rapids,Itasca,Grand Rapids,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03190102000000,Keewatin-Nashwauk Elementary,Nashwauk-Keewatin,Itasca,Nashwauk,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03300101000000,Heron Lake-Okabena Elementary,Heron Lake-Okabena,Jackson,Heron Lake,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03450101000000,Prairie Woods Elementary,New London-Spicer,Kandiyohi,New London,PK,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03470110800000,Roosevelt Elementary,Willmar,Kandiyohi,Willmar,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03470110900000,Kennedy Elementary,Willmar,Kandiyohi,Willmar,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03470111000000,Lakeland Elementary,Willmar,Kandiyohi,Willmar,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03560101000000,Lancaster Elementary,Lancaster,Kittson,Lancaster,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03630108000000,Northome Elementary,South Koochiching,Koochiching,Northome,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03780101000000,Stevens Elementary,Dawson-Boyd,Lac qui Parle,Dawson,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03810103000000,William Kelley Elementary,Lake Superior,Lake,Silver Bay,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03810104000000,Minnehaha Elementary,Lake Superior,Lake,Two Harbors,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,03900122400000,Lake of the Woods Elementary,Lake of The Woods,Lake of the Woods,Baudette,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04020101000000,Hendricks Elementary,Hendricks,Lincoln,Hendricks,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,04040101000000,Lake Benton Elementary,Lake Benton,Lincoln,Lake Benton,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04140100100000,Minneota Elementary,Minneota,Lyon,Minneota,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,04150101000000,Lynd Elementary,Lynd,Lyon,Lynd,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04240101000000,Lester Prairie Elementary,Lester Prairie,McLeod,Lester Prairie,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04350101000000,Waubun Elementary,Waubun-Ogema-White Earth,Mahnomen,Waubun,4,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04350102000000,Ogema Elementary,Waubun-Ogema-White Earth,Becker,Ogema,EC,3,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04580101000000,Truman Elementary,Truman,Martin,Truman,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04730101000000,Isle Elementary,Isle,Mille Lacs,Isle,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04820111000000,Lincoln Elementary,Little Falls,Morrison,Little Falls,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04820112000000,Lindbergh Elementary,Little Falls,Morrison,Little Falls,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04920128000000,I.J. Holton Intermediate,Austin,Mower,Austin,5,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,04970101000000,Lyle Elementary,Lyle,Mower,Lyle,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,04990101500000,LeRoy Elementary,LeRoy-Ostrander,Mower,Le Roy,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05000103000000,Southland Elementary,Southland,Mower,Adams,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05310101000000,Byron Intermediate,Byron,Olmsted,Byron,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05530101000000,New York Mills Elementary,New York Mills,Otter Tail,New York Mills,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05810102000000,Edgerton Elementary,Edgerton,Pipestone,Edgerton,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05930108000000,Highland Elementary,Crookston,Polk,Crookston,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05950111000000,South Point Elementary,East Grand Forks,Polk,East Grand Forks,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05950112000000,New Heights Elementary,East Grand Forks,Polk,East Grand Forks,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,05990101000000,Fertile-Beltrami Elementary,Fertile-Beltrami,Polk,Fertile,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06000100100000,Fisher Elementary,Fisher,Polk,Fisher,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,06210102500000,Bel Air Elementary,Mounds View,Ramsey,New Brighton,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06210102600000,Island Lake Elementary,Mounds View,Ramsey,Shoreview,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06210103000000,Pinewood Elementary,Mounds View,Ramsey,Mounds View,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06210103400000,Sunnyside Elementary,Mounds View,Ramsey,New Brighton,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06210103500000,Turtle Lake Elementary,Mounds View,Ramsey,Shoreview,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06210103600000,Valentine Hills Elementary,Mounds View,Ramsey,Arden Hills,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06220102700000,Carver Elementary,North St. Paul-Maplewood Oakdale,Ramsey,Maplewood,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06220102800000,Castle Elementary,North St. Paul-Maplewood Oakdale,Washington,Oakdale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06220102900000,Cowern Elementary,North St. Paul-Maplewood Oakdale,Ramsey,North Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06220103000000,Eagle Point Elementary,North St. Paul-Maplewood Oakdale,Washington,Oakdale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06220103200000,Justice Alan Page Elementary School,North St. Paul-Maplewood Oakdale,Ramsey,Maplewood,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06220103400000,Richardson Elementary,North St. Paul-Maplewood Oakdale,Ramsey,North Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06220103500000,Weaver Elementary,North St. Paul-Maplewood Oakdale,Ramsey,Maplewood,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06230152500000,Harambee Elementary,Roseville,Ramsey,Maplewood,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250141000000,Adams Magnet Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250142200000,Battle Creek Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250142400000,Benjamin E Mays IB World School,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250142500000,Chelsea Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250142800000,Cherokee Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250143100000,Como Park Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250143300000,Daytons Bluff Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250143500000,EXPO for Excellence Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250144200000,East African Magnet School,Saint Paul,Ramsey,Saint Paul,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250144900000,Bruce F Vento Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250145200000,Eastern Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250145800000,Farnsworth Aerospace Lower,Saint Paul,Ramsey,Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250146000000,Four Seasons Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250146400000,Frost Lake Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250146500000,Crossroads Montessori,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250146600000,Crossroads Science,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250147600000,Groveland Park Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250148200000,Hamline Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250148800000,The Heights Community School,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250148900000,Hazel Park Preparatory Academy,Saint Paul,Ramsey,Saint Paul,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250149100000,Highland Park Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250149300000,Barack and Michelle Obama Montessori,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250149400000,Capitol Hill Magnet/Rondo,Saint Paul,Ramsey,Saint Paul,1,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250149600000,Highwood Hills Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250151000000,Global Arts Plus Lower,Saint Paul,Ramsey,Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250151800000,Horace Mann Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250152400000,Maxfield Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250152700000,Mississippi Creative Arts Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250152800000,Global Arts Plus Upper,Saint Paul,Ramsey,Saint Paul,5,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250153300000,Nokomis Montessori North,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250153400000,Nokomis Montessori South,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250154100000,Txuj Ci HMong Language and Culture Lower,Saint Paul,Ramsey,Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250154500000,Randolph Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250155100000,Riverview Spanish/English Dual Immersion,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250155200000,Paul & Sheila Wellstone Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250155800000,Saint Paul Music Academy,Saint Paul,Ramsey,Saint Paul,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06250157900000,American Indian Magnet,Saint Paul,Ramsey,Saint Paul,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06300101000000,J.A. Hughes Elementary,Red Lake Falls,Red Lake,Red Lake Falls,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,2,2026-11-28
-1.2.0,MN,06560103000000,Jefferson Elementary,Faribault,Rice,Faribault,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06560104000000,Lincoln Elementary,Faribault,Rice,Faribault,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06590100300000,Greenvale Park Elementary,Northfield,Rice,Northfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06590100800000,Spring Creek Elementary,Northfield,Rice,Northfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,06760101000000,Badger Elementary,Badger,Roseau,Badger,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07010131000000,Lincoln Middle,Hibbing,St. Louis,Hibbing,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07070100100000,Nett Lake Elementary,Nett Lake,St. Louis,Orr,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07090143500000,Congdon Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07090147500000,Homecroft Elementary,Duluth,St. Louis,Duluth,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07090151000000,Lester Park Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07090152000000,Lowell Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07090152500000,Laura MacArthur Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07090154000000,Myers-Wilkins Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07090155000000,Piedmont Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07090156500000,Stowe Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,07120100100000,Merritt Elementary,Mountain Iron-Buhl,St. Louis,Mountain Iron,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,07160101000000,Chatfield Elementary,Belle Plaine,Scott,Belle Plaine,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07160101100000,Oak Crest Elementary,Belle Plaine,Scott,Belle Plaine,3,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07170163700000,Jordan Elementary,Jordan,Scott,Jordan,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07190100600000,SAGE Academy at WestWood,Prior Lake-Savage,Scott,Prior Lake,5,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07190101700000,Jeffers Pond Elementary,Prior Lake-Savage,Scott,Prior Lake,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07200186400000,Red Oak Elementary,Shakopee,Scott,Shakopee,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07380100100000,Holdingford Elementary,Holdingford,Stearns,Holdingford,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07420102500000,Kennedy Community School,St. Cloud,Stearns,Saint Joseph,PK,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07420103100000,Madison Elementary,St. Cloud,Stearns,Saint Cloud,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07420103500000,Discovery Community Elementary,St. Cloud,Stearns,Waite Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07420103600000,Talahi Community Elementary,St. Cloud,Sherburne,Saint Cloud,EC,3,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07420104000000,Westwood Elementary,St. Cloud,Stearns,Saint Cloud,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07420105100000,Oak Hill Community Elementary,St. Cloud,Stearns,Saint Cloud,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07480104000000,Pine Meadow Primary,Sartell-St. Stephen,Stearns,Sartell,1,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07480109000000,Riverview Intermediate School,Sartell-St. Stephen,Stearns,Sartell,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07630101000000,Medford Elementary,Medford,Steele,Medford,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07680101000000,Hancock Elementary,Hancock,Stevens,Hancock,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,07750103000000,Murdock Elementary,Kerkhoven-Murdock-Sunburg,Swift,Murdock,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07770110300000,Northside Elementary,Benson,Swift,Benson,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,07860101000000,Bertha Elementary,Bertha-Hewitt,Todd,Bertha,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08010101000000,Browns Valley Elementary,Browns Valley,Traverse,Browns Valley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,08030100100000,Pearson Elementary,Wheaton,Traverse,Wheaton,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08110103000000,Wabasha-Kellogg Elementary,Wabasha-Kellogg,Wabasha,Wabasha,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08130101000000,Bluff View Elementary,Lake City,Wabasha,Lake City,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08310163000000,Scandia Elementary,Forest Lake,Washington,Scandia,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330103000000,Armstrong Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330103200000,Crestview Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330103600000,Hillside Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330103700000,Cottage Grove Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330103800000,Newport Elementary,South Washington County,Washington,Newport,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330104100000,Liberty Ridge Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330104200000,Pullman Elementary,South Washington County,Washington,Saint Paul Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330104400000,Royal Oaks Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330104500000,Gordon Bailey Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330104600000,Woodbury Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08330107500000,Valley Crossing Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340178500000,Afton-Lakeland Elementary,Stillwater,Washington,Lakeland,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340178600000,Bayport Elementary,Stillwater,Washington,Bayport,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340178700000,Lake Elmo Elementary,Stillwater,Washington,Lake Elmo,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340178800000,Lily Lake Elementary,Stillwater,Washington,Stillwater,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340179300000,Stonebridge Elementary,Stillwater,Washington,Stillwater,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340179700000,Brookview Elementary,Stillwater,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340179800000,Gate 4/5,Stillwater,Washington,Bayport,4,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08340180400000,Rutherford Elementary,Stillwater,Washington,Stillwater,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08370101000000,Madelia Elementary,Madelia,Watonwan,Madelia,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08570101000000,Lewiston-Altura Elementary,Lewiston-Altura,Winona,Lewiston,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08610100200000,Jefferson Elementary,Winona,Winona,Winona,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08770101000000,Parkside Elementary,Buffalo-Hanover-Montrose,Wright,Buffalo,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08820101000000,Pinewood Elementary,Monticello,Wright,Monticello,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08820105000000,Little Mountain Elementary,Monticello,Wright,Monticello,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08820106200000,Monticello Nature Based Education,Monticello,Wright,Monticello,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08830100200000,Rockford Elementary Arts Magnet School,Rockford,Hennepin,Rockford,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08850104000000,St. Michael Elementary,St. Michael-Albertville,Wright,Saint Michael,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08850106000000,Big Woods Elementary,St. Michael-Albertville,Wright,Saint Michael,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,08850107000000,Fieldstone Elementary,St. Michael-Albertville,Wright,Saint Michael,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21420101000000,Babbitt Elementary,St. Louis County,St. Louis,Babbitt,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,21420102000000,Tower-Soudan Elementary,St. Louis County,St. Louis,Tower,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,21420104000000,South Ridge Elementary,St. Louis County,St. Louis,Culver,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,21420105000000,North Woods Elementary,St. Louis County,St. Louis,Cook,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,21420109600000,Cherry Elementary,St. Louis County,St. Louis,Iron,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,21440100100000,Chisago Lakes Elementary,Chisago Lakes,Chisago,Chisago City,EC,1,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21440100200000,Lakeside Elementary,Chisago Lakes,Chisago,Chisago City,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21490107000000,Minnewaska Area Elementary,Minnewaska,Pope,Glenwood,EC,3,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21650101000000,Hinckley Elementary,Hinckley-Finlayson,Pine,Hinckley,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21650103000000,Finlayson Elementary,Hinckley-Finlayson,Pine,Finlayson,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21670101000000,Lakeview Elementary,Lakeview,Lyon,Cottonwood,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21680101000000,NRHEG Elementary,NRHEG,Steele,Ellendale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21690101000000,West Elementary,Murray County Central,Murray,Slayton,2,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21690106000000,Murray County Central Elementary,Murray County Central,Murray,Slayton,EC,1,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21700103000000,Staples-Motley Elementary,Staples-Motley,Todd,Staples,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21760101000000,Warren Elementary,Warren-Alvarado-Oslo,Marshall,Warren,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21800108000000,MACCRAY Elementary,MACCRAY,Chippewa,Clara City,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,21900101000000,Bert Raney Elementary,Yellow Medicine East,Yellow Medicine,Granite Falls,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,23100101000000,Sibley East-Gaylord Elementary,Sibley East,Sibley,Gaylord,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,23110101000000,Clearbrook-Gonvick Elementary,Clearbrook-Gonvick,Clearwater,Clearbrook,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,23580101000000,Karlstad Elementary,Tri-County,Kittson,Karlstad,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,25800101000000,East Central Elementary,East Central,Pine,Finlayson,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
-1.2.0,MN,26090101000000,Win-E-Mac Elementary,Win-E-Mac,Polk,Erskine,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,26830101000000,Greenbush Elementary,Greenbush-Middle River,Roseau,Greenbush,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,26870100300000,Humphrey Elementary,Howard Lake-Waverly-Winsted,Wright,Waverly,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,27110101000000,Mesabi East Elementary,Mesabi East,St. Louis,Aurora,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,27520105000000,Fairmont Elementary,Fairmont,Martin,Fairmont,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,27540100100000,Cedar Mountain Elementary,Cedar Mountain,Renville,Franklin,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,28350101000000,Janesville-Waldorf-Pemberton Elementary,Janesville-Waldorf-Pemberton,Waseca,Janesville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,28860110000000,Glenville-Emmons Elementary,Glenville-Emmons,Freeborn,Glenville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,28900100100000,Renville County West Elementary,Renville County West,Renville,Renville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,28980101500000,Walnut Grove Elementary,Westbrook-Walnut Grove,Redwood,Walnut Grove,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,29020110000000,RTR Elementary,RTR,Lincoln,Tyler,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,29030101000000,Knoll Elementary,Ortonville,Big Stone,Ortonville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,29090103000000,North Star Elementary,Rock Ridge,St. Louis,Virginia,3,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,29090103200000,Laurentian Elementary,Rock Ridge,St. Louis,Eveleth,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,29090111200000,Parkview Elementary,Rock Ridge,St. Louis,Virginia,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,40160701000000,World Learner Charter School,World Learner Charter School,Carver,Chaska,1,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,40200701000000,North Star Academy,North Star Academy,St. Louis,Duluth,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,40200704000000,Raleigh Primary/Elem Academy,Raleigh Primary/Elem Academy,St. Louis,Duluth,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,40380701000000,Sojourner Truth Academy,Sojourner Truth Academy,Hennepin,Minneapolis,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,40840701000000,North Shore Community,North Shore Community,St. Louis,Duluth,PK,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,40880701000000,Urban Academy,Urban Academy,Ramsey,Saint Paul,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41030703000000,Hmong College Prep Academy ES,Hmong College Prep Academy ES,Ramsey,Saint Paul,PK,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
-1.2.0,MN,41050702000000,Great River Elementary School,Great River Elementary School,Ramsey,Saint Paul,1,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41160701000000,Lakes International Language Academy,Lakes International Language Academy,Washington,Forest Lake,1,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41370701000000,Swan River Montessori Charter,Swan River Montessori Charter,Wright,Monticello,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,3,1,2026-11-28
-1.2.0,MN,41610701000000,New Discoveries Montessori Academy,New Discoveries Montessori Academy,McLeod,Hutchinson,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41670701000000,International Spanish Language Academy,International Spanish Language Academy,Hennepin,Edina,EC,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41680701000000,Glacial Hills Elementary,Glacial Hills Elementary,Pope,Starbuck,PK,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41690701000000,Stonebridge World School,Stonebridge World School,Hennepin,Minneapolis,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41810701000000,Community School Of Excellence Elementary,Community School Of Excellence Elementary,Ramsey,Saint Paul,EC,4,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,41980701000000,Discovery Woods Montessori,Discovery Woods Montessori,Crow Wing,Brainerd,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,42080701000000,Nasha Shkola Charter School,Nasha Shkola Charter School,Hennepin,Brooklyn Park,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,42150701000000,Sejong Academy Elementary,Sejong Academy Elementary,Ramsey,Maplewood,EC,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,42250701000000,Universal Academy Elementary,Universal Academy Elementary,Hennepin,Minneapolis,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,42250703000000,Universal Academy South Elementary,Universal Academy South Elementary,Dakota,Burnsville,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,42300701000000,Minnesota Excellence in Learning Academy,Minnesota Excellence in Learning Academy,Hennepin,Maple Grove,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,42730701000000,Modern Montessori Charter School,Modern Montessori Charter School,Hennepin,Champlin,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
-1.2.0,MN,42890701000000,Oak Hill Montessori Community School,Oak Hill Montessori Community School,Ramsey,Shoreview,PK,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,00010100200000,Rippleside Elementary,Aitkin,Aitkin,Aitkin,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010310500000,Bancroft Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010310700000,Bethune Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010313200000,Howe Elementary,Minneapolis,Hennepin,Minneapolis,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010314000000,Loring Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010314400000,Lyndale Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010315100000,Jenny Lind Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010315500000,Pillsbury Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010315600000,Pratt Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010316100000,Las Estrellas Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010316500000,Waite Park Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010317900000,Ella Baker Elementary,Minneapolis,Hennepin,Minneapolis,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010319300000,Sullivan Elementary,Minneapolis,Hennepin,Minneapolis,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010321500000,Webster Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010321800000,Field Elementary,Minneapolis,Hennepin,Minneapolis,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010321900000,Lake Harriet Upper Elementary,Minneapolis,Hennepin,Minneapolis,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010322000000,Lake Nokomis Keewaydin Elementary,Minneapolis,Hennepin,Minneapolis,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010322100000,Seward Elementary,Minneapolis,Hennepin,Minneapolis,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010322200000,Folwell Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010322300000,Marcy Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010322400000,Hmong International Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010322500000,Anishinabe Academy Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010324900000,Bryn Mawr Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010325600000,Green Central Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010328200000,Lucy Laney Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010328700000,Hall Academy Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010328800000,Nellie Stone Johnson Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010328900000,Whittier Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00010329300000,Cityview Elementary,Minneapolis,Hennepin,Minneapolis,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00060373500000,Lincoln Center Elementary,South St. Paul,Dakota,South Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00060373700000,Kaposia Education Center Elementary,South St. Paul,Dakota,South Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00110140000000,Adams Elementary,Anoka-Hennepin,Anoka,Coon Rapids,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00110141800000,University Avenue Elementary,Anoka-Hennepin,Anoka,Blaine,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00110142100000,Evergreen Park Elementary,Anoka-Hennepin,Hennepin,Brooklyn Center,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00110143000000,Champlin/Brooklyn Park Academy,Anoka-Hennepin,Hennepin,Champlin,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00120151000000,Centennial Elementary,Centennial,Anoka,Circle Pines,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00120151200000,Golden Lake Elementary,Centennial,Anoka,Circle Pines,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00140154600000,Hayes Elementary,Fridley,Anoka,Fridley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00140155000000,Stevenson Elementary,Fridley,Anoka,Fridley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00160177400000,Woodcrest Elementary Spanish Immersion,Spring Lake Park,Anoka,Fridley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00160177500000,Park Terrace Elementary,Spring Lake Park,Anoka,Spring Lake Park,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00160177600000,Centerview Elementary,Spring Lake Park,Anoka,Blaine,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00160178700000,Elementary Lighthouse,Spring Lake Park,Anoka,Spring Lake Park,1,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00220101000000,Rossman Elementary,Detroit Lakes,Becker,Detroit Lakes,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00220106000000,Roosevelt Elementary,Detroit Lakes,Becker,Detroit Lakes,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00230101000000,Frazee Elementary,Frazee-Vergas,Becker,Frazee,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00250107000000,Pine Point Elementary,Pine Point,Becker,Ponsford,PK,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00770101000000,Kennedy Elementary,Mankato,Blue Earth,Mankato,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,00770109000000,Franklin Elementary,Mankato,Blue Earth,Mankato,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,00810101000000,Comfrey Elementary,Comfrey,Brown,Comfrey,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00840101000000,Sleepy Eye Elementary,Sleepy Eye,Brown,Sleepy Eye,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00850100200000,Springfield Elementary,Springfield,Brown,Springfield,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00950101000000,Cromwell-Wright Elementary,Cromwell-Wright,Carlton,Cromwell,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,00970102000000,Moose Lake Elementary,Moose Lake,Carlton,Moose Lake,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01100111000000,Southview Elementary,Waconia,Carver,Waconia,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01100112000000,Bayview Elementary,Waconia,Carver,Waconia,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01100113000000,Laketown Elementary,Waconia,Carver,Waconia,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01150101000000,Cass Lake-Bena Elementary,Cass Lake-Bena,Cass,Cass Lake,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01160101000000,Pillager Elementary,Pillager,Cass,Pillager,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,01180101000000,Northland Elementary,Northland Community,Cass,Remer,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01460101000000,Barnesville Elementary,Barnesville,Clay,Barnesville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910148200000,Gideon Pond Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910148300000,Edward Neill Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910148600000,Vista View Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910148700000,William Byrne Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910148800000,Rahn Elementary,Burnsville-Eagan-Savage,Dakota,Eagan,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910148900000,Sky Oaks Elementary,Burnsville-Eagan-Savage,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910149000000,Hidden Valley Elementary,Burnsville-Eagan-Savage,Scott,Savage,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01910149100000,Harriet Bishop Elementary,Burnsville-Eagan-Savage,Scott,Savage,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01920104000000,North Trail Elementary,Farmington,Dakota,Farmington,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01920108000000,Meadowview Elementary,Farmington,Dakota,Farmington,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01920162100000,Akin Road Elementary,Farmington,Dakota,Farmington,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960170700000,Westview Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960170800000,Southview Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960170900000,Parkview Elementary,Rosemount-Apple Valley-Eagan,Dakota,Rosemount,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960171100000,Greenleaf Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960171200000,Cedar Park Elementary,Rosemount-Apple Valley-Eagan,Dakota,Apple Valley,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960171400000,Echo Park Elementary,Rosemount-Apple Valley-Eagan,Dakota,Burnsville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960172000000,Oak Ridge Elementary,Rosemount-Apple Valley-Eagan,Dakota,Eagan,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01960172100000,East Lake Elementary,Rosemount-Apple Valley-Eagan,Dakota,Lakeville,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01970181500000,Moreland Art & Health Sciences Magnet,West St. Paul-Mendota Heights-Eagan,Dakota,West Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01970181600000,Mendota Elementary,West St. Paul-Mendota Heights-Eagan,Dakota,Mendota Heights,PK,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01970181900000,Somerset Elementary,West St. Paul-Mendota Heights-Eagan,Dakota,Mendota Heights,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01970182000000,Pilot Knob STEM Magnet School,West St. Paul-Mendota Heights-Eagan,Dakota,Eagan,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01990157400000,Atheneum Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01990157500000,Hilltop Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01990157700000,Pine Bend Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,01990157800000,Salem Hills Elementary,Inver Grove Heights,Dakota,Inver Grove Heights,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02030100300000,Hayfield Elementary,Hayfield,Dodge,Hayfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02040101000000,Kasson-Mantorville Elementary,Kasson-Mantorville,Dodge,Kasson,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02060111000000,Carlos Elementary,Alexandria,Douglas,Carlos,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02060116000000,Voyager Elementary,Alexandria,Douglas,Alexandria,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02270100200000,Chatfield Elementary,Chatfield,Fillmore,Chatfield,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02560153700000,Burnside Elementary,Red Wing,Goodhue,Red Wing,2,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02610101000000,Ashby Elementary,Ashby,Grant,Ashby,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02700156100000,Alice Smith Elementary,Hopkins,Hennepin,Hopkins,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02700156300000,Glen Lake Elementary,Hopkins,Hennepin,Minnetonka,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02700156600000,Eisenhower Elementary,Hopkins,Hennepin,Hopkins,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02700156900000,Gatewood Elementary,Hopkins,Hennepin,Minnetonka,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02720188000000,Oak Point Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02720188100000,Prairie View Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02720188200000,Forest Hills Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02720188300000,Eden Lake Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02720188600000,Eagle Heights Spanish Immersion,Eden Prairie,Hennepin,Eden Prairie,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02720188700000,Cedar Ridge Elementary,Eden Prairie,Hennepin,Eden Prairie,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02730152700000,Cornelia Elementary,Edina,Hennepin,Edina,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02730153300000,Normandale Elementary,Edina,Hennepin,Edina,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790166500000,Woodland Elementary,Osseo,Hennepin,Brooklyn Park,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790166800000,Edinbrook Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790166900000,Rush Creek Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790167100000,Birch Grove School for the Arts,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790167300000,"Weaver Lake Science, Math & Tech",Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790167400000,Fair Oaks Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790167500000,Garden City Elementary,Osseo,Hennepin,Brooklyn Center,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790167800000,Palmer Lake Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790167900000,Park Brook Elementary,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,02790168100000,Zanewood Community,Osseo,Hennepin,Brooklyn Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790168200000,Cedar Island Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,02790168400000,Elm Creek Elementary,Osseo,Hennepin,Maple Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790168500000,Rice Lake Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790168900000,Fernbrook Elementary,Osseo,Hennepin,Maple Grove,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02790169600000,Oak View Elementary,Osseo,Hennepin,Maple Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02800103600000,Richfield STEM,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02800169500000,Centennial Elementary,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02800170100000,Sheridan Hills Elementary,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02800170500000,Richfield Dual Language,Richfield,Hennepin,Richfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,02810100400000,Forest Elementary,Robbinsdale,Hennepin,Crystal,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,02810100600000,Lakeview Elementary,Robbinsdale,Hennepin,Robbinsdale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,02810101000000,Meadow Lake Elementary,Robbinsdale,Hennepin,New Hope,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,02810101100000,Neill Elementary,Robbinsdale,Hennepin,Crystal,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,02810101900000,Northport Elementary,Robbinsdale,Hennepin,Brooklyn Center,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,03060101000000,Laporte Elementary,Laporte,Hubbard,Laporte,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03080101000000,Nevis Elementary,Nevis,Hubbard,Nevis,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03090103000000,Park Rapids Area Century Elementary,Park Rapids,Hubbard,Park Rapids,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03140100200000,Braham Elementary,Braham,Isanti,Braham,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03180111500000,Bigfork Elementary,Grand Rapids,Itasca,Bigfork,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03180114000000,East Rapids Elementary,Grand Rapids,Itasca,Grand Rapids,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03180115500000,West Rapids Elementary,Grand Rapids,Itasca,Grand Rapids,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03190102000000,Keewatin-Nashwauk Elementary,Nashwauk-Keewatin,Itasca,Nashwauk,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03300101000000,Heron Lake-Okabena Elementary,Heron Lake-Okabena,Jackson,Heron Lake,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03450101000000,Prairie Woods Elementary,New London-Spicer,Kandiyohi,New London,PK,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03470110800000,Roosevelt Elementary,Willmar,Kandiyohi,Willmar,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03470110900000,Kennedy Elementary,Willmar,Kandiyohi,Willmar,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03470111000000,Lakeland Elementary,Willmar,Kandiyohi,Willmar,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03560101000000,Lancaster Elementary,Lancaster,Kittson,Lancaster,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03630108000000,Northome Elementary,South Koochiching,Koochiching,Northome,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03780101000000,Stevens Elementary,Dawson-Boyd,Lac qui Parle,Dawson,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03810103000000,William Kelley Elementary,Lake Superior,Lake,Silver Bay,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03810104000000,Minnehaha Elementary,Lake Superior,Lake,Two Harbors,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,03900122400000,Lake of the Woods Elementary,Lake of The Woods,Lake of the Woods,Baudette,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04020101000000,Hendricks Elementary,Hendricks,Lincoln,Hendricks,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,04040101000000,Lake Benton Elementary,Lake Benton,Lincoln,Lake Benton,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04140100100000,Minneota Elementary,Minneota,Lyon,Minneota,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,04150101000000,Lynd Elementary,Lynd,Lyon,Lynd,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04240101000000,Lester Prairie Elementary,Lester Prairie,McLeod,Lester Prairie,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04350101000000,Waubun Elementary,Waubun-Ogema-White Earth,Mahnomen,Waubun,4,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04350102000000,Ogema Elementary,Waubun-Ogema-White Earth,Becker,Ogema,EC,3,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04580101000000,Truman Elementary,Truman,Martin,Truman,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04730101000000,Isle Elementary,Isle,Mille Lacs,Isle,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04820111000000,Lincoln Elementary,Little Falls,Morrison,Little Falls,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04820112000000,Lindbergh Elementary,Little Falls,Morrison,Little Falls,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04920128000000,I.J. Holton Intermediate,Austin,Mower,Austin,5,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,04970101000000,Lyle Elementary,Lyle,Mower,Lyle,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,04990101500000,LeRoy Elementary,LeRoy-Ostrander,Mower,Le Roy,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05000103000000,Southland Elementary,Southland,Mower,Adams,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05310101000000,Byron Intermediate,Byron,Olmsted,Byron,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05530101000000,New York Mills Elementary,New York Mills,Otter Tail,New York Mills,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05810102000000,Edgerton Elementary,Edgerton,Pipestone,Edgerton,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05930108000000,Highland Elementary,Crookston,Polk,Crookston,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05950111000000,South Point Elementary,East Grand Forks,Polk,East Grand Forks,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05950112000000,New Heights Elementary,East Grand Forks,Polk,East Grand Forks,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,05990101000000,Fertile-Beltrami Elementary,Fertile-Beltrami,Polk,Fertile,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06000100100000,Fisher Elementary,Fisher,Polk,Fisher,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,06210102500000,Bel Air Elementary,Mounds View,Ramsey,New Brighton,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06210102600000,Island Lake Elementary,Mounds View,Ramsey,Shoreview,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06210103000000,Pinewood Elementary,Mounds View,Ramsey,Mounds View,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06210103400000,Sunnyside Elementary,Mounds View,Ramsey,New Brighton,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06210103500000,Turtle Lake Elementary,Mounds View,Ramsey,Shoreview,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06210103600000,Valentine Hills Elementary,Mounds View,Ramsey,Arden Hills,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06220102700000,Carver Elementary,North St. Paul-Maplewood Oakdale,Ramsey,Maplewood,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06220102800000,Castle Elementary,North St. Paul-Maplewood Oakdale,Washington,Oakdale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06220102900000,Cowern Elementary,North St. Paul-Maplewood Oakdale,Ramsey,North Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06220103000000,Eagle Point Elementary,North St. Paul-Maplewood Oakdale,Washington,Oakdale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06220103200000,Justice Alan Page Elementary School,North St. Paul-Maplewood Oakdale,Ramsey,Maplewood,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06220103400000,Richardson Elementary,North St. Paul-Maplewood Oakdale,Ramsey,North Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06220103500000,Weaver Elementary,North St. Paul-Maplewood Oakdale,Ramsey,Maplewood,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06230152500000,Harambee Elementary,Roseville,Ramsey,Maplewood,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250141000000,Adams Magnet Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250142200000,Battle Creek Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250142400000,Benjamin E Mays IB World School,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250142500000,Chelsea Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250142800000,Cherokee Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250143100000,Como Park Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250143300000,Daytons Bluff Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250143500000,EXPO for Excellence Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250144200000,East African Magnet School,Saint Paul,Ramsey,Saint Paul,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250144900000,Bruce F Vento Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250145200000,Eastern Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250145800000,Farnsworth Aerospace Lower,Saint Paul,Ramsey,Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250146000000,Four Seasons Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250146400000,Frost Lake Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250146500000,Crossroads Montessori,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250146600000,Crossroads Science,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250147600000,Groveland Park Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250148200000,Hamline Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250148800000,The Heights Community School,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250148900000,Hazel Park Preparatory Academy,Saint Paul,Ramsey,Saint Paul,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250149100000,Highland Park Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250149300000,Barack and Michelle Obama Montessori,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250149400000,Capitol Hill Magnet/Rondo,Saint Paul,Ramsey,Saint Paul,1,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250149600000,Highwood Hills Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250151000000,Global Arts Plus Lower,Saint Paul,Ramsey,Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250151800000,Horace Mann Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250152400000,Maxfield Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250152700000,Mississippi Creative Arts Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250152800000,Global Arts Plus Upper,Saint Paul,Ramsey,Saint Paul,5,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250153300000,Nokomis Montessori North,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250153400000,Nokomis Montessori South,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250154100000,Txuj Ci HMong Language and Culture Lower,Saint Paul,Ramsey,Saint Paul,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250154500000,Randolph Heights Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250155100000,Riverview Spanish/English Dual Immersion,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250155200000,Paul & Sheila Wellstone Elementary,Saint Paul,Ramsey,Saint Paul,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250155800000,Saint Paul Music Academy,Saint Paul,Ramsey,Saint Paul,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06250157900000,American Indian Magnet,Saint Paul,Ramsey,Saint Paul,EC,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06300101000000,J.A. Hughes Elementary,Red Lake Falls,Red Lake,Red Lake Falls,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,2,2026-11-28
+1.2.2,MN,06560103000000,Jefferson Elementary,Faribault,Rice,Faribault,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06560104000000,Lincoln Elementary,Faribault,Rice,Faribault,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06590100300000,Greenvale Park Elementary,Northfield,Rice,Northfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06590100800000,Spring Creek Elementary,Northfield,Rice,Northfield,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,06760101000000,Badger Elementary,Badger,Roseau,Badger,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07010131000000,Lincoln Middle,Hibbing,St. Louis,Hibbing,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07070100100000,Nett Lake Elementary,Nett Lake,St. Louis,Orr,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07090143500000,Congdon Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07090147500000,Homecroft Elementary,Duluth,St. Louis,Duluth,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07090151000000,Lester Park Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07090152000000,Lowell Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07090152500000,Laura MacArthur Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07090154000000,Myers-Wilkins Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07090155000000,Piedmont Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07090156500000,Stowe Elementary,Duluth,St. Louis,Duluth,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,07120100100000,Merritt Elementary,Mountain Iron-Buhl,St. Louis,Mountain Iron,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,07160101000000,Chatfield Elementary,Belle Plaine,Scott,Belle Plaine,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07160101100000,Oak Crest Elementary,Belle Plaine,Scott,Belle Plaine,3,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07170163700000,Jordan Elementary,Jordan,Scott,Jordan,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07190100600000,SAGE Academy at WestWood,Prior Lake-Savage,Scott,Prior Lake,5,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07190101700000,Jeffers Pond Elementary,Prior Lake-Savage,Scott,Prior Lake,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07200186400000,Red Oak Elementary,Shakopee,Scott,Shakopee,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07380100100000,Holdingford Elementary,Holdingford,Stearns,Holdingford,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07420102500000,Kennedy Community School,St. Cloud,Stearns,Saint Joseph,PK,8,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07420103100000,Madison Elementary,St. Cloud,Stearns,Saint Cloud,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07420103500000,Discovery Community Elementary,St. Cloud,Stearns,Waite Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07420103600000,Talahi Community Elementary,St. Cloud,Sherburne,Saint Cloud,EC,3,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07420104000000,Westwood Elementary,St. Cloud,Stearns,Saint Cloud,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07420105100000,Oak Hill Community Elementary,St. Cloud,Stearns,Saint Cloud,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07480104000000,Pine Meadow Primary,Sartell-St. Stephen,Stearns,Sartell,1,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07480109000000,Riverview Intermediate School,Sartell-St. Stephen,Stearns,Sartell,3,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07630101000000,Medford Elementary,Medford,Steele,Medford,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07680101000000,Hancock Elementary,Hancock,Stevens,Hancock,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,07750103000000,Murdock Elementary,Kerkhoven-Murdock-Sunburg,Swift,Murdock,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07770110300000,Northside Elementary,Benson,Swift,Benson,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,07860101000000,Bertha Elementary,Bertha-Hewitt,Todd,Bertha,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08010101000000,Browns Valley Elementary,Browns Valley,Traverse,Browns Valley,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,08030100100000,Pearson Elementary,Wheaton,Traverse,Wheaton,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08110103000000,Wabasha-Kellogg Elementary,Wabasha-Kellogg,Wabasha,Wabasha,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08130101000000,Bluff View Elementary,Lake City,Wabasha,Lake City,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08310163000000,Scandia Elementary,Forest Lake,Washington,Scandia,PK,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330103000000,Armstrong Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330103200000,Crestview Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330103600000,Hillside Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330103700000,Cottage Grove Elementary,South Washington County,Washington,Cottage Grove,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330103800000,Newport Elementary,South Washington County,Washington,Newport,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330104100000,Liberty Ridge Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330104200000,Pullman Elementary,South Washington County,Washington,Saint Paul Park,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330104400000,Royal Oaks Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330104500000,Gordon Bailey Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330104600000,Woodbury Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08330107500000,Valley Crossing Elementary,South Washington County,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340178500000,Afton-Lakeland Elementary,Stillwater,Washington,Lakeland,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340178600000,Bayport Elementary,Stillwater,Washington,Bayport,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340178700000,Lake Elmo Elementary,Stillwater,Washington,Lake Elmo,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340178800000,Lily Lake Elementary,Stillwater,Washington,Stillwater,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340179300000,Stonebridge Elementary,Stillwater,Washington,Stillwater,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340179700000,Brookview Elementary,Stillwater,Washington,Woodbury,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340179800000,Gate 4/5,Stillwater,Washington,Bayport,4,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08340180400000,Rutherford Elementary,Stillwater,Washington,Stillwater,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08370101000000,Madelia Elementary,Madelia,Watonwan,Madelia,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08570101000000,Lewiston-Altura Elementary,Lewiston-Altura,Winona,Lewiston,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08610100200000,Jefferson Elementary,Winona,Winona,Winona,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08770101000000,Parkside Elementary,Buffalo-Hanover-Montrose,Wright,Buffalo,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08820101000000,Pinewood Elementary,Monticello,Wright,Monticello,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08820105000000,Little Mountain Elementary,Monticello,Wright,Monticello,1,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08820106200000,Monticello Nature Based Education,Monticello,Wright,Monticello,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08830100200000,Rockford Elementary Arts Magnet School,Rockford,Hennepin,Rockford,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08850104000000,St. Michael Elementary,St. Michael-Albertville,Wright,Saint Michael,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08850106000000,Big Woods Elementary,St. Michael-Albertville,Wright,Saint Michael,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,08850107000000,Fieldstone Elementary,St. Michael-Albertville,Wright,Saint Michael,1,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21420101000000,Babbitt Elementary,St. Louis County,St. Louis,Babbitt,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,21420102000000,Tower-Soudan Elementary,St. Louis County,St. Louis,Tower,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,21420104000000,South Ridge Elementary,St. Louis County,St. Louis,Culver,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,21420105000000,North Woods Elementary,St. Louis County,St. Louis,Cook,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,21420109600000,Cherry Elementary,St. Louis County,St. Louis,Iron,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,21440100100000,Chisago Lakes Elementary,Chisago Lakes,Chisago,Chisago City,EC,1,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21440100200000,Lakeside Elementary,Chisago Lakes,Chisago,Chisago City,2,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21490107000000,Minnewaska Area Elementary,Minnewaska,Pope,Glenwood,EC,3,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21650101000000,Hinckley Elementary,Hinckley-Finlayson,Pine,Hinckley,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21650103000000,Finlayson Elementary,Hinckley-Finlayson,Pine,Finlayson,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21670101000000,Lakeview Elementary,Lakeview,Lyon,Cottonwood,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21680101000000,NRHEG Elementary,NRHEG,Steele,Ellendale,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21690101000000,West Elementary,Murray County Central,Murray,Slayton,2,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21690106000000,Murray County Central Elementary,Murray County Central,Murray,Slayton,EC,1,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21700103000000,Staples-Motley Elementary,Staples-Motley,Todd,Staples,EC,4,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21760101000000,Warren Elementary,Warren-Alvarado-Oslo,Marshall,Warren,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21800108000000,MACCRAY Elementary,MACCRAY,Chippewa,Clara City,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,21900101000000,Bert Raney Elementary,Yellow Medicine East,Yellow Medicine,Granite Falls,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,23100101000000,Sibley East-Gaylord Elementary,Sibley East,Sibley,Gaylord,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,23110101000000,Clearbrook-Gonvick Elementary,Clearbrook-Gonvick,Clearwater,Clearbrook,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,23580101000000,Karlstad Elementary,Tri-County,Kittson,Karlstad,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,25800101000000,East Central Elementary,East Central,Pine,Finlayson,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,1,0,2026-11-28
+1.2.2,MN,26090101000000,Win-E-Mac Elementary,Win-E-Mac,Polk,Erskine,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,26830101000000,Greenbush Elementary,Greenbush-Middle River,Roseau,Greenbush,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,26870100300000,Humphrey Elementary,Howard Lake-Waverly-Winsted,Wright,Waverly,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,27110101000000,Mesabi East Elementary,Mesabi East,St. Louis,Aurora,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,27520105000000,Fairmont Elementary,Fairmont,Martin,Fairmont,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,27540100100000,Cedar Mountain Elementary,Cedar Mountain,Renville,Franklin,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,28350101000000,Janesville-Waldorf-Pemberton Elementary,Janesville-Waldorf-Pemberton,Waseca,Janesville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,28860110000000,Glenville-Emmons Elementary,Glenville-Emmons,Freeborn,Glenville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,28900100100000,Renville County West Elementary,Renville County West,Renville,Renville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,28980101500000,Walnut Grove Elementary,Westbrook-Walnut Grove,Redwood,Walnut Grove,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,29020110000000,RTR Elementary,RTR,Lincoln,Tyler,EC,5,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,29030101000000,Knoll Elementary,Ortonville,Big Stone,Ortonville,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,29090103000000,North Star Elementary,Rock Ridge,St. Louis,Virginia,3,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,29090103200000,Laurentian Elementary,Rock Ridge,St. Louis,Eveleth,EC,6,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,29090111200000,Parkview Elementary,Rock Ridge,St. Louis,Virginia,EC,2,false,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,40160701000000,World Learner Charter School,World Learner Charter School,Carver,Chaska,1,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,40200701000000,North Star Academy,North Star Academy,St. Louis,Duluth,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,40200704000000,Raleigh Primary/Elem Academy,Raleigh Primary/Elem Academy,St. Louis,Duluth,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,40380701000000,Sojourner Truth Academy,Sojourner Truth Academy,Hennepin,Minneapolis,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,40840701000000,North Shore Community,North Shore Community,St. Louis,Duluth,PK,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,40880701000000,Urban Academy,Urban Academy,Ramsey,Saint Paul,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41030703000000,Hmong College Prep Academy ES,Hmong College Prep Academy ES,Ramsey,Saint Paul,PK,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28
+1.2.2,MN,41050702000000,Great River Elementary School,Great River Elementary School,Ramsey,Saint Paul,1,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41160701000000,Lakes International Language Academy,Lakes International Language Academy,Washington,Forest Lake,1,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41370701000000,Swan River Montessori Charter,Swan River Montessori Charter,Wright,Monticello,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,clear,3,1,2026-11-28
+1.2.2,MN,41610701000000,New Discoveries Montessori Academy,New Discoveries Montessori Academy,McLeod,Hutchinson,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41670701000000,International Spanish Language Academy,International Spanish Language Academy,Hennepin,Edina,EC,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41680701000000,Glacial Hills Elementary,Glacial Hills Elementary,Pope,Starbuck,PK,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41690701000000,Stonebridge World School,Stonebridge World School,Hennepin,Minneapolis,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41810701000000,Community School Of Excellence Elementary,Community School Of Excellence Elementary,Ramsey,Saint Paul,EC,4,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,41980701000000,Discovery Woods Montessori,Discovery Woods Montessori,Crow Wing,Brainerd,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,42080701000000,Nasha Shkola Charter School,Nasha Shkola Charter School,Hennepin,Brooklyn Park,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,42150701000000,Sejong Academy Elementary,Sejong Academy Elementary,Ramsey,Maplewood,EC,5,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,42250701000000,Universal Academy Elementary,Universal Academy Elementary,Hennepin,Minneapolis,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,42250703000000,Universal Academy South Elementary,Universal Academy South Elementary,Dakota,Burnsville,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,42300701000000,Minnesota Excellence in Learning Academy,Minnesota Excellence in Learning Academy,Hennepin,Maple Grove,EC,6,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,42730701000000,Modern Montessori Charter School,Modern Montessori Charter School,Hennepin,Champlin,EC,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),none_found,none,0,0,2026-11-28
+1.2.2,MN,42890701000000,Oak Hill Montessori Community School,Oak Hill Montessori Community School,Ramsey,Shoreview,PK,8,true,mn-recess,Minnesota Statutes §121A.611(c)-(e),findings,possible,0,1,2026-11-28

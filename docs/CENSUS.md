@@ -88,7 +88,7 @@ reads `bench/census/live/to-label.csv`, `labels-claude.csv`, `labels-codex.csv` 
 - A clear finding whose census row did not get "conflict" from both readers is shown as **possible**, with the note
   "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe." (Spanish on /es). Its
   whole page becomes possible. Nothing is hidden.
-- A clear finding with no census row (a handbook read after Nov 29) stays as the engine decided; the build prints how
+- A clear finding with no census row (a document read after Nov 29) stays as the engine decided; the build prints how
   many there are (0 today).
 - With a key but a missing label file the build stops rather than publish unchecked findings. Without a key (a test
   folder) the step is skipped.

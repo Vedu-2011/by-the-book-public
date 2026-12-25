@@ -105,7 +105,7 @@ export default function JudgesPage() {
   const dataDates = dataDateLine();
   const summaries = stateSummaries();
   const total = totalHeadline(summaries);
-  // Each live state's own counts, for the "California 1,294 · Illinois 388 · …" line under each total.
+  // Each live state's own counts, for the "California 1,291 · Illinois 388 · …" line under each total.
   const live = summaries.filter((s) => s.live && s.counts);
   const byState = (pick: (c: NonNullable<(typeof live)[number]["counts"]>) => number) =>
     live.length > 1

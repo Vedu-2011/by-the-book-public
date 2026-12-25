@@ -2,6 +2,14 @@
 
 Newest first. Generated from `research/dataset/changelog.ts` by `research/dataset/build.ts`; the /data page shows the same list.
 
+## 1.2.2 — 2026-12-25
+
+- Words only: the codebook and methods now call the counts documents, not handbooks, because some of the files are not a general student or family handbook. No row, column or number changed.
+
+## 1.2.1 — 2026-12-25
+
+- Removed 3 rows from handbooks.csv, all for one school: they were spam ads, not handbooks. Handbook files went from 2,065 to 2,062, and the school's 2 rows left the California panel because no handbook was found for it. No finding changed.
+
 ## 1.2.0 — 2026-12-24
 
 - Added recess-withholding-states.csv: one row for each of the 50 states and DC, with the rule type (BAN, LIMIT, UNCLEAR, POLICY_ONLY or NONE), citation, official link, exact text where there is one, and the day it was checked. The codebook explains every column. It is also in the zip.

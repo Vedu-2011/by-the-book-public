@@ -123,7 +123,7 @@ describe("Illinois with its card switched on (fixture)", () => {
     expect(total.handbooksRead).toBe(ca.handbooksRead + IL_INDEX.counts.handbooksRead);
     expect(total.handbooksWithConflict).toBe(ca.handbooksWithConflict + IL_INDEX.counts.handbooksWithConflict);
     const html = renderToStaticMarkup(createElement(StateCounts, { states }));
-    expect(html).toContain("2 handbooks read");
+    expect(html).toContain("Text pulled from 2 documents");
     expect(html).toContain("1 appears to conflict");
   });
 

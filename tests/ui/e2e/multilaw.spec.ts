@@ -94,7 +94,7 @@ for (const route of ["/data", "/map"]) {
       byLaw.getByRole("link", { name: new RegExp(`^${(short ?? recess.title).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\s+— California$`) }),
     ).toHaveAttribute("href", "/rule/recess-punishment");
     const expected = recessHandbooks.toLocaleString("en-US");
-    await expect(byLaw).toContainText(`${expected} handbooks with a clear match`);
+    await expect(byLaw).toContainText(`${expected} documents with a clear match`);
     await noSeriousAxe(page);
   });
 }

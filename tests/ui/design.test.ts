@@ -93,7 +93,7 @@ describe("pasted handbook links in the school search", () => {
 describe("numbers with commas", () => {
   it("formats counts", () => {
     expect(formatNumber(1387)).toBe("1,387");
-    expect(tCount("home.read", 1387)).toBe("1,387 handbooks read.");
-    expect(tCount("home.read", 1)).toBe("1 handbook read.");
+    expect(tCount("home.read", 1387)).toBe("I pulled the text from 1,387 school documents.");
+    expect(tCount("home.read", 1)).toBe("I pulled the text from 1 school document.");
   });
 });

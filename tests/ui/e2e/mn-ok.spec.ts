@@ -44,7 +44,7 @@ for (const [code, name] of [
     const c = counts(STATE_FILES[code]);
     await page.goto(`/${lower}`);
     await expect(page.getByRole("heading", { level: 1, name })).toBeVisible();
-    await expect(page.getByTestId("state-counts")).toContainText(`I read ${fmt(c.handbooksRead)} ${name} handbooks.`);
+    await expect(page.getByTestId("state-counts")).toContainText(`I pulled the text from ${fmt(c.handbooksRead)} ${name} school documents.`);
     await expect(page.getByTestId("state-counts")).toContainText(`${fmt(c.handbooksWithConflict)} have a rule that appears to conflict with ${name} law.`);
     await expect(page.getByRole("heading", { name: `The ${name} law I check` })).toBeVisible();
     // Clear matches that both blind readers confirmed: the page says so, and never calls the same findings maybes.
@@ -57,7 +57,7 @@ for (const [code, name] of [
   test(`/es/${lower} is in Spanish with the same counts`, async ({ page }) => {
     const c = counts(STATE_FILES[code]);
     await page.goto(`/es/${lower}`);
-    await expect(page.getByTestId("state-counts")).toContainText(`Leí ${c.handbooksRead.toLocaleString("es-MX")} manuales de ${name}.`);
+    await expect(page.getByTestId("state-counts")).toContainText(`Saqué el texto de ${c.handbooksRead.toLocaleString("es-MX")} documentos escolares de ${name}.`);
     await expect(page.getByRole("heading", { name: `La ley de ${name} que reviso` })).toBeVisible();
     await expect(page.getByText("Un hallazgo solo sigue siendo claro si ambos lectores lo confirmaron.")).toBeVisible();
     await expect(page.locator("main")).not.toContainText("solo como posibilidades");
@@ -99,10 +99,10 @@ test("the home headline adds the four states and names them", async ({ page }) =
   await page.goto("/");
   const phone = (page.viewportSize()?.width ?? 1440) < 640;
   if (phone) {
-    await expect(page.getByTestId("home-phone-line")).toContainText(`${fmt(read)} handbooks read · ${fmt(conflict)} appear to conflict.`);
+    await expect(page.getByTestId("home-phone-line")).toContainText(`Text pulled from ${fmt(read)} documents · ${fmt(conflict)} appear to conflict.`);
   } else {
     await expect(page.getByTestId("home-subline")).toContainText(
-      `I read ${fmt(read)} handbooks from four states: California, Illinois, Minnesota, and Oklahoma.`,
+      `I pulled the text from ${fmt(read)} school documents in four states: California, Illinois, Minnesota, and Oklahoma`,
     );
   }
   await expect(page.locator("#headline")).toContainText(fmt(conflict));

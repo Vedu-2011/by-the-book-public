@@ -50,7 +50,7 @@ test.describe("card on", () => {
   test("/il: counts from the Illinois index, per-law count, law slip and county map", async ({ page }) => {
     await page.goto("/il");
     await expect(page.locator("#il-counts")).toContainText(
-      `I read ${IL_INDEX.counts.handbooksRead} Illinois handbooks.`,
+      `I pulled the text from ${IL_INDEX.counts.handbooksRead} Illinois school documents.`,
     );
     await expect(page.locator("#il-counts")).toContainText("1 has a rule that appears to conflict with Illinois law.");
     await expect(page.getByRole("heading", { name: "The Illinois law I check" })).toBeVisible();
@@ -63,10 +63,10 @@ test.describe("card on", () => {
   test("home: both states, and the headline adds them up", async ({ page }) => {
     await page.goto("/");
     const il = page.getByTestId("state-IL");
-    await expect(il).toContainText("2 handbooks read");
+    await expect(il).toContainText("Text pulled from 2 documents");
     await expect(il).toContainText("1 appears to conflict");
     const caRead = Number(
-      (await page.getByTestId("state-CA").innerText()).match(/([\d,]+) handbooks read/)?.[1].replace(/,/g, ""),
+      (await page.getByTestId("state-CA").innerText()).match(/Text pulled from ([\d,]+) documents/)?.[1].replace(/,/g, ""),
     );
     const headline = page.getByRole("heading", { level: 1 }).locator("..");
     await expect(headline).toContainText((caRead + IL_INDEX.counts.handbooksRead).toLocaleString("en-US"));
@@ -92,7 +92,7 @@ test.describe("card on", () => {
 
   test("the Illinois rule page counts Illinois handbooks and quotes subsection (e)", async ({ page }) => {
     await page.goto("/rule/il-recess");
-    await expect(page.locator("body")).toContainText("1 handbook has a clear match for this rule.");
+    await expect(page.locator("body")).toContainText("1 document has a clear match for this rule.");
     await expect(page.locator("body")).toContainText(
       "(e) All public schools shall prohibit the withholding of play time",
     );
@@ -104,7 +104,7 @@ test.describe("card on", () => {
   }) => {
     await page.goto("/story");
     const step = page.locator("section", { has: page.locator("#story-illinois") });
-    await expect(step).toContainText(`I read ${IL_INDEX.counts.handbooksRead} Illinois handbooks.`);
+    await expect(step).toContainText(`I pulled the text from ${IL_INDEX.counts.handbooksRead} Illinois school documents.`);
     await expect(step).toContainText("1 has a rule that appears to conflict with Illinois law.");
     await expect(step).toContainText(ilFixtureQuote());
     await expect(step).toContainText(card.law.cite);

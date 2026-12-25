@@ -2,7 +2,7 @@
 
 **Why I built this:** A sociologist who studies recess said in [a Slate article](https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html) this September that recess laws have no tracking systems. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
-**I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+**I pulled the text from 2,082 documents linked from school and district websites, most of them student or family handbooks. 120 of those documents print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
 Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
 
@@ -31,16 +31,16 @@ By the Book shows the exact quote, the page, a link to the school's own file, th
 
 **What it finds.** By the Book reads public school handbooks and finds sentences like that one.
 
-**So far:** it has read 2,085 handbooks across four states. 120 current handbooks print a rule that appears to conflict with state law:
+**So far:** I pulled the text from 2,082 documents linked from school and district websites in four states, most of them student or family handbooks. 120 of those documents print a rule that appears to conflict with state law:
 
-- California: 1,294 handbooks read, 76 handbooks with a clear finding
-- Illinois: 388 handbooks read, 30 handbooks with a clear finding
-- Minnesota: 296 handbooks read, 9 handbooks with a clear finding
-- Oklahoma: 107 handbooks read, 5 handbooks with a clear finding
+- California: text from 1,291 documents, 76 with a clear finding
+- Illinois: text from 388 documents, 30 with a clear finding
+- Minnesota: text from 296 documents, 9 with a clear finding
+- Oklahoma: text from 107 documents, 5 with a clear finding
 
 None are marked fixed yet. The laws it checks today: California recess (§ 49056), California willful-defiance suspensions (§§ 48900(k) and 48901.1), Illinois play time (105 ILCS 5/27-715(e)), Minnesota recess detention (§ 121A.611) and Oklahoma recess (70 O.S. § 11-103.9(D)). By rule, that is 59 California recess handbooks, 19 California defiance handbooks and 30 Illinois recess handbooks; two handbook families appear under both California laws, so the California total is 76.
 
-**A quieter problem.** It also finds this: 14 of 1,308 scanned California handbooks, used by 34 schools, still cite § 44807.5, a recess law the state repealed, and 8 of those (used by 30 schools) still state the former rule.
+**A quieter problem.** It also finds this: 14 of 1,305 scanned California handbooks, used by 34 schools, still cite § 44807.5, a recess law the state repealed, and 8 of those (used by 30 schools) still state the former rule.
 
 **What it never says.** It never says a school “broke the law.” It says the text “appears to conflict,” shows its evidence, and says when it can't tell. This is not legal advice, and a handbook sentence is not proof of what any school actually does.
 

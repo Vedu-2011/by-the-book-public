@@ -1,50 +1,7 @@
 {
   "cds": "29102980114330",
-  "state": "none_found",
+  "state": "no_handbook",
   "findings": [],
-  "docs": [
-    {
-      "id": "658a8b30835967c0",
-      "cds": "29102980114330",
-      "districtCds": "29102980000000",
-      "scope": "school",
-      "url": "https://ncsota.org/meritking-casino-handbook-a-practical-guide-for-turkish-players/",
-      "title": "Meritking Casino Handbook: A Practical Guide for Turkish Players – Nevada City School of The Arts",
-      "schoolYear": null,
-      "fetchedAt": "2026-11-26T03:21:03.809Z",
-      "kind": "html",
-      "pages": 6,
-      "textStatus": "ok",
-      "lang": "en"
-    },
-    {
-      "id": "24e01a2e561193ae",
-      "cds": "29102980114330",
-      "districtCds": "29102980000000",
-      "scope": "school",
-      "url": "https://ncsota.org/spin-bet-casino-nz-the-complete-handbook-for-kiwi-players/",
-      "title": "Spin Bet Casino NZ: The Complete Handbook for Kiwi Players – Nevada City School of The Arts",
-      "schoolYear": null,
-      "fetchedAt": "2026-11-26T03:21:04.395Z",
-      "kind": "html",
-      "pages": 7,
-      "textStatus": "ok",
-      "lang": "en"
-    },
-    {
-      "id": "efdf66595bb5d3be",
-      "cds": "29102980114330",
-      "districtCds": "29102980000000",
-      "scope": "school",
-      "url": "https://ncsota.org/the-complete-handbook-to-australian-real-funds-web-based-pokies-venues/",
-      "title": "The Complete Handbook to Australian Real Funds Web-based Pokies Venues – Nevada City School of The Arts",
-      "schoolYear": null,
-      "fetchedAt": "2026-11-26T03:21:04.655Z",
-      "kind": "html",
-      "pages": 3,
-      "textStatus": "ok",
-      "lang": "en"
-    }
-  ],
+  "docs": [],
   "checkedAt": "2026-11-30T04:45:19.990Z"
 }

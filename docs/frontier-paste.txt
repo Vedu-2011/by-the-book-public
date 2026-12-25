@@ -5,8 +5,8 @@ Source of the story: docs/DEVPOST-frontier.md (HTML comments and the title remov
 ===== PROJECT NAME =====
 By the Book
 
-===== TAGLINE / ELEVATOR PITCH (185 of 200 characters; new for FRONTIER: number first, one user, one problem) =====
-2,085 school handbooks read; 120 print a rule that appears to conflict with state law. A parent would have to read every page to find one, so By the Book shows the sentence and the law.
+===== TAGLINE / ELEVATOR PITCH (197 of 200 characters; new for FRONTIER: number first, one user, one problem) =====
+Text pulled from 2,082 school documents; 120 print a rule that appears to conflict with state law. A parent would have to read every page to find one, so By the Book shows the sentence and the law.
 
 ===== TRACK =====
 SHIP — Buildathon (pick only this one; the write-up names it in line 1)
@@ -32,7 +32,7 @@ CHECK the FRONTIER length cap on the page (blocked to bots). The story's Present
 ===== GALLERY (15 images; upload in this order; caption after the dash) =====
 Files: https://getbythebook.vercel.app/devpost-gallery/<file> (live after the Thu Dec 24 9 AM deploy).
 Same images as GenHacks: the number cover, then the copies with "n / 15" footers. Do NOT upload the old "n / 14" cards.
-1. card-00-genhacks-cover.png — 120 of 2,085 public school handbooks in CA, IL, MN and OK print a rule that appears to conflict with state law.
+1. card-00-genhacks-cover.png — I pulled the text from 2,082 school documents in CA, IL, MN and OK. 120 print a rule that appears to conflict with state law.
 2. genhacks/card-01.png — Charles F. Brown Elementary, page 19, read from the school's own file, beside the exact words of California Education Code § 49056.
 3. genhacks/card-15-result.png — Plain AI found 40 of 44 conflicts, By the Book 28. Flags right: 45 of 74 vs. 28 of 28, but By the Book's had already passed two AI readers.
 4. genhacks/card-02.png — Every finding shows the exact sentence, its page and the law, with a link to the school's own file and the day I read it.
@@ -41,11 +41,11 @@ Same images as GenHacks: the number cover, then the copies with "n / 15" footers
 7. genhacks/card-05.png — Paste any handbook link and it gets checked live in about a minute.
 8. genhacks/card-07.png — Search picks passages, Claude Haiku fills a form, and code checks every answer. Can't tell is never a clear finding.
 9. genhacks/card-14.png — How the AI works: every passage it decided is counted. CA and IL shown. Defiance got 8 of 8, below its 10-call minimum. See /judges.
-10. genhacks/card-04.png — Search 2,085 handbooks by school, district or city.
+10. genhacks/card-04.png — Search about 2,000 school documents by school, district or city.
 11. genhacks/card-06.png — Ask in plain words, and the answer only quotes handbook text that was actually read.
 12. genhacks/card-09.png — Written vs. real: of 45 CA schools whose handbook lists defiance suspension, 9 reported one. That doesn't prove the handbook caused it.
 13. genhacks/card-10.png — Look through every finding or download the rows (872 findings at 572 schools, CSV).
-14. genhacks/card-11.png — 2,085 handbooks read in four states (CA 1,294 / 76, IL 388 / 30, MN 296 / 9, OK 107 / 5). Map shown: California.
+14. genhacks/card-11.png — Text pulled from 2,082 documents in four states (CA 1,291 / 76, IL 388 / 30, MN 296 / 9, OK 107 / 5). Map shown: California.
 15. genhacks/card-12.png — Cassie Creswell, Illinois Families for Public Schools, quoted with her written permission (Nov 30, 2026).
 Cover / thumbnail (if asked): card-00-genhacks-cover.png (it names no event)
 
@@ -54,7 +54,7 @@ Cover / thumbnail (if asked): card-00-genhacks-cover.png (it names no event)
 
 **What it does:** By the Book reads public school handbooks, finds sentences that appear to conflict with state law, and shows the quote, the page, the school's own file and the law side by side.
 
-**I read 2,085 school handbooks. 120 of them print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+**I pulled the text from 2,082 documents linked from school and district websites, most of them student or family handbooks. 120 of those documents print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
 Charles F. Brown Elementary's 2025–26 handbook ([the school's own PDF](https://core-docs.s3.us-east-1.amazonaws.com/documents/asset/uploaded_file/2737/cbala/3305509/Charles_Brown_Handbook_25-26.pdf), read on Nov 25, 2026) says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
 
@@ -62,7 +62,7 @@ California Education Code § 49056 ([law text](https://leginfo.legislature.ca.go
 
 That handbook text appears to conflict with the law.
 
-**The result, next to plain AI:** On 100 whole handbooks that were not in my accuracy answer keys, plain AI, given the exact law text, found more of the recess conflicts: 40 of 44 to By the Book's 28. By the Book's flags were right 28 of 28 times and plain AI's 45 of 74, but By the Book's flags had already passed two AI readers, so that score is partly built in and does not show By the Book is more precise. The flags counted are the ones both answer keys could judge, out of 29 By the Book made and 147 plain AI made. The keys are two AIs, not a lawyer. I picked 23 handbooks where By the Book had a finding and 77 where it had none, which helps its score. Handbooks gotten right: 92 vs. 82 of 100, not a significant difference (McNemar p = 0.064).
+**The result, next to plain AI:** On 100 whole handbooks that were not in my accuracy answer keys, plain AI, given the exact law text, found more of the recess conflicts: 40 of 44 (95% range 79–96%) to By the Book's 28 (49–76%). By the Book's flags were right 28 of 28 times (88–100%) and plain AI's 45 of 74 (49–71%), but By the Book's flags had already passed two AI readers, so that score is partly built in and does not show By the Book is more precise. The flags counted are the ones both answer keys could judge, out of 29 By the Book made and 147 plain AI made. The keys are two AIs, not a lawyer. I picked 23 handbooks where By the Book had a finding and 77 where it had none, which helps its score. Handbooks gotten right: 92 vs. 82 of 100, not a significant difference (McNemar p = 0.064).
 
 **Team:** Vedhanth Mellamputi (solo): research, data pipeline, code, video
 
@@ -93,8 +93,8 @@ That handbook text appears to conflict with the law.
 
 | Measure | California | Illinois | Minnesota | Oklahoma | All |
 |---|---:|---:|---:|---:|---:|
-| Handbooks read | 1,294 | 388 | 296 | 107 | 2,085 |
-| Handbooks with a clear finding | 76 | 30 | 9 | 5 | 120 |
+| Documents I pulled text from | 1,291 | 388 | 296 | 107 | 2,082 |
+| Documents with a clear finding | 76 | 30 | 9 | 5 | 120 |
 | Clear calls right on the hidden test (two AI answer keys) | 20 of 21 · 18 of 20 | 22 of 22 · 21 of 22 | 12 of 12 · 10 of 10 | 7 of 7 · 6 of 6 (too few) | |
 | 95% range | 77–99% · 70–97% | 85–100% · 78–99% | 76–100% · 72–100% | 65–100% · 61–100% | |
 | Marked fixed | 0 | 0 | 0 | 0 | 0 |
@@ -113,7 +113,7 @@ Data from Nov 26 (CA, IL) and Nov 28 (MN, OK); one district handbook can serve s
 
 “No finding” also holds conflicts a code check dropped (like a quote not on the page) and a few passages with no saved answer; “can't tell” also holds answers in the wrong shape.
 
-**Plain AI vs. By the Book** (same hidden passages, same model, plain AI given the exact law text): California recess: By the Book 20 of 21 clear calls right, plain AI 24 of 25 (Claude key, not fully blind; on the blind Codex key, 18 of 20 vs. 20 of 24). Illinois recess: By the Book 22 of 22, plain AI 25 of 26. **On every law the 95% ranges overlap** ([table](https://getbythebook.vercel.app/judges)), so the test is too small to say By the Book is more accurate. What it adds: every quote is checked against its page, at about a quarter of the cost per handbook ($0.0017 vs. $0.0066; the two numbers come from different runs: plain AI's is from the round 3 test, 100 whole handbooks, recess law only; mine is my real reading bill, $2.86 for all 1,682 CA and IL handbooks, every law and re-ask, not counting the benchmark tests or the two blind readers). Round 1: I also ran both on 20 real, whole handbooks end to end. That was real use, but small. Plain AI judged all of § 49056 (including minutes), while By the Book checks only recess taken away, so its extra flags are a difference in scope. By the Book's 10 known handbooks came from its own findings ([BASELINE.md](https://github.com/Vedu-2011/by-the-book-public/blob/main/docs/BASELINE.md)).
+**Plain AI vs. By the Book** (same hidden passages, same model, plain AI given the exact law text): California recess: By the Book 20 of 21 clear calls right, plain AI 24 of 25 (Claude key, not fully blind; on the blind Codex key, 18 of 20 vs. 20 of 24). Illinois recess: By the Book 22 of 22, plain AI 25 of 26. **On every law the 95% ranges overlap** ([table](https://getbythebook.vercel.app/judges)), so the test is too small to say By the Book is more accurate. What it adds: every quote is checked against its page, at about a quarter of the cost per handbook ($0.0017 vs. $0.0066; the two numbers come from different runs: plain AI's is from the round 3 test, 100 whole handbooks, recess law only; mine is my real reading bill, $2.86 for all 1,679 CA and IL documents, every law and re-ask, not counting the benchmark tests or the two blind readers). Round 1: I also ran both on 20 real, whole handbooks end to end. That was real use, but small. Plain AI judged all of § 49056 (including minutes), while By the Book checks only recess taken away, so its extra flags are a difference in scope. By the Book's 10 known handbooks came from its own findings ([BASELINE.md](https://github.com/Vedu-2011/by-the-book-public/blob/main/docs/BASELINE.md)).
 
 **Round 3: a bigger whole-handbook test.** 100 whole handbooks that were not in my accuracy answer keys (73 California, 27 Illinois; 23 where By the Book had a clear finding, 77 it left clear; picked by a script with a fixed seed). Plain AI (claude-haiku-5-5), given the exact law text, read every page of each handbook. By the Book's published answers were used as they are, not re-run. Two blind AI answer keys (claude-sonnet-5-5 and claude-opus-5-5) marked every recess sentence; a sentence counts as a conflict only where both agree, and only recess taken away as punishment counts. Flags that were right (flags on other parts of the law, or on sentences the keys disagreed on, count as neither): By the Book 28 of 28 (95% range 88–100%), plain AI 45 of 74 (95% range 49–71%). Key conflicts caught: By the Book 28 of 44 (95% range 49–76%), plain AI 40 of 44 (95% range 79–96%). Handbooks with no conflict that got a wrong flag: By the Book 0 of 70 (95% range 0–5%), plain AI 17 of 70 (95% range 16–35%). Quotes on the page named: By the Book 29 of 29 (95% range 88–100%), plain AI 141 of 147 (95% range 91–98%). Handbooks gotten right: By the Book 92 of 100 (95% range 85–96%), plain AI 82 of 100 (95% range 73–88%); **the difference is not significant** (paired McNemar p = 0.064), so this test can't say one is better per handbook (key A alone p = 0.011, key B alone p = 0.087). On single conflicts, plain AI caught significantly more of the key's conflicts (p < 0.001). By the Book is careful, not complete. The script drew the 100 from a pool of 440: every handbook there that By the Book had flagged, but only 77 of the 417 where it had found nothing. Weighted back to the whole pool, By the Book caught about 22 of an estimated 61 handbooks with a conflict (36%, 95% range 25–56%) and plain AI about 60. That is a rough estimate, because it rests on 7 handbooks with a conflict in the group where it had found nothing. Limits: the keys are AI, not a lawyer; they disagreed on 116 sentences, which I listed for a person to check; the two groups came from By the Book's own findings, and every flag it made here had already passed two blind AI readers, so its 28 of 28 and 0 of 70 are partly built in and this test does not show it is more precise; conflicts from one handbook are not fully independent, so the conflicts-caught test is a bit too sure of itself; I did not change the engine after seeing this set. The run cost $5.87 ([table](https://getbythebook.vercel.app/judges); method and saved answers in data/bench/whole-handbook-v2 in the repo).
 

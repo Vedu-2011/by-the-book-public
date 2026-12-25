@@ -6,7 +6,7 @@ author: "By the Book contributors"
 
 ## Abstract
 
-By the Book reads public school and district handbooks and finds sentences that appear to conflict with a state law about student discipline or play time. This note describes release 1.0.0 of the dataset behind the site. It covers four states and five rules, and holds 872 findings (401 clear, 471 possible) and 6,658 school-by-law rows from 3,952 schools whose handbooks we could read. A language model proposes a reading of each short passage; code then decides, and a result is called "clear" only when code checks and two further independent readers agree. We report precision for clear results with 95% Wilson intervals (90% to 100% against the AI answer keys on frozen passages, 6 to 22 clear passages per key; an AI assistant's sample checks of some rules found lower precision (docs/HANDCHECK-*.md), so the AI keys may overstate it), agreement between the two readers (Cohen's kappa 0.69 on 550 California and Illinois passages), and the share of passages where a reader said "can't tell". We list what the data cannot show. A finding says a sentence appears to conflict with a law as we read it; it does not say what a school does, or that anyone is at fault. All files carry a SHA-256, and every number in this note is recomputed from files in the repository.
+By the Book reads public school and district handbooks and finds sentences that appear to conflict with a state law about student discipline or play time. This note describes release 1.0.0 of the dataset behind the site. It covers four states and five rules, and holds 872 findings (401 clear, 471 possible) and 6,656 school-by-law rows from 3,951 schools with at least one document we could read. A language model proposes a reading of each short passage; code then decides, and a result is called "clear" only when code checks and two further independent readers agree. We report precision for clear results with 95% Wilson intervals (90% to 100% against the AI answer keys on frozen passages, 6 to 22 clear passages per key; an AI assistant's sample checks of some rules found lower precision (docs/HANDCHECK-*.md), so the AI keys may overstate it), agreement between the two readers (Cohen's kappa 0.69 on 550 California and Illinois passages), and the share of passages where a reader said "can't tell". We list what the data cannot show. A finding says a sentence appears to conflict with a law as we read it; it does not say what a school does, or that anyone is at fault. All files carry a SHA-256, and every number in this note is recomputed from files in the repository.
 
 ## 1. Data
 
@@ -26,7 +26,7 @@ By the Book reads public school and district handbooks and finds sentences that 
 
 | State | Data date | Findings | Clear | Possible | Panel rows | Schools |
 |---|---|---:|---:|---:|---:|---:|
-| California | 2026-11-26 | 678 | 292 | 386 | 5,412 | 2,706 |
+| California | 2026-11-26 | 678 | 292 | 386 | 5,410 | 2,705 |
 | Illinois | 2026-11-26 | 136 | 89 | 47 | 720 | 720 |
 | Minnesota | 2026-11-28 | 43 | 14 | 29 | 356 | 356 |
 | Oklahoma | 2026-11-28 | 15 | 6 | 9 | 170 | 170 |

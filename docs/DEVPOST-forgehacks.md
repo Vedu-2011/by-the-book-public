@@ -31,7 +31,7 @@ By the Book existed before ForgeHacks. I started it on Nov 25, 2026. Most of wha
 
 **Why I built this:** A sociologist who studies recess said in [a Slate article](https://slate.com/technology/2026/09/recess-high-school-teenagers-learning.html) this September that recess laws have no tracking systems. I'm a high-school student in Fremont, California, so I built one piece of that tracker: software that reads the handbooks schools actually give families.
 
-**I read 2,085 school handbooks. 120 of 2,085 handbooks print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
+**I pulled the text from 2,082 documents linked from school and district websites, most of them student or family handbooks. 120 of those documents print a rule that appears to conflict with state law, and By the Book drafts a note you can send to the school.**
 
 Charles F. Brown Elementary's 2025–26 handbook says, on page 19: “Loss of recess may be issued by any staff member. Staff members may issue loss of a partial or entire recess when classroom interventions are not effective, or school rules are not being followed.”
 
@@ -39,7 +39,7 @@ California Education Code § 49056 says: “A public elementary school pupil sha
 
 That handbook text appears to conflict with the law. Nobody had to sue anyone to find it. It was sitting in a public PDF.
 
-<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school handbooks print a rule that appears to conflict with state law", 2,085 read, and the page-19 sentence beside the law. -->
+<!-- IMAGE: 1-home-first-screen.png — The home page: "120 school documents print a rule that appears to conflict with state law", text pulled from 2,082 documents, and the page-19 sentence beside the law. -->
 
 By the Book shows the exact quote, the page, a link to the school's own file, the date I read it, and the law text with its link. A parent can check it in a minute without a lawyer. It never sends anything: the note is yours to copy and send.
 
@@ -122,14 +122,14 @@ These measure precision on chosen sets, not every miss. Both answer keys were ma
 
 ## Real-world impact
 
-So far it has read 2,085 handbooks across four states. 120 current handbooks print a rule that appears to conflict with state law:
+So far I pulled the text from 2,082 documents linked from school and district websites in four states, most of them student or family handbooks. 120 of those documents print a rule that appears to conflict with state law:
 
-- California: 1,294 handbooks read, 76 handbooks with a clear finding
-- Illinois: 388 handbooks read, 30 handbooks with a clear finding
-- Minnesota: 296 handbooks read, 9 handbooks with a clear finding
-- Oklahoma: 107 handbooks read, 5 handbooks with a clear finding
+- California: text from 1,291 documents, 76 with a clear finding
+- Illinois: text from 388 documents, 30 with a clear finding
+- Minnesota: text from 296 documents, 9 with a clear finding
+- Oklahoma: text from 107 documents, 5 with a clear finding
 
-None are marked fixed yet. It also found 14 of 1,308 scanned California handbooks, used by 34 schools, that still cite § 44807.5, a recess law the state repealed; 8 of those (used by 30 schools) still state the former rule.
+None are marked fixed yet. It also found 14 of 1,305 scanned California handbooks, used by 34 schools, that still cite § 44807.5, a recess law the state repealed; 8 of those (used by 30 schools) still state the former rule.
 
 ### What experts told me, and what I changed
 

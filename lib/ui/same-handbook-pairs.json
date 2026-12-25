@@ -1,0 +1,61 @@
+{
+  "about": "Documents with a clear finding that are the same handbook as another one: a second copy of the same edition, or an older year. Found on Dec 25, 2026 by comparing the full text of all the documents with a clear finding and reading each close match. comparedSha256 is the fingerprint of the file ids that were compared (sorted, one \"STATE:id\" per line). If the documents change, /method stops showing the count: compare them again, then update documentsCompared, comparedSha256 and pairs.",
+  "documentsCompared": 120,
+  "comparedSha256": "ab35b4dda5b48b840d2f86ab160e10463feef4c1dfc65698b94f9b2b5659a3be",
+  "pairs": [
+    {
+      "state": "IL",
+      "kind": "same_edition",
+      "counted": "fef4571e5a816292",
+      "repeat": "e0cf4487d65646a0"
+    },
+    {
+      "state": "IL",
+      "kind": "same_edition",
+      "counted": "d4b97cab5e227dbc",
+      "repeat": "91bb89e625ef3523"
+    },
+    {
+      "state": "CA",
+      "kind": "same_edition",
+      "counted": "fe4ef56a54507bba",
+      "repeat": "3a281f5099871b09"
+    },
+    {
+      "state": "IL",
+      "kind": "older_year",
+      "counted": "ef764b4ae3de8259",
+      "repeat": "9b47accb12b4f04d"
+    },
+    {
+      "state": "CA",
+      "kind": "older_year",
+      "counted": "cf501e5d0e044ba2",
+      "repeat": "19092a8ca908530c"
+    },
+    {
+      "state": "CA",
+      "kind": "older_year",
+      "counted": "cee4b615a18b0b80",
+      "repeat": "58ba9bcac2c93cb3"
+    },
+    {
+      "state": "CA",
+      "kind": "older_year",
+      "counted": "bb7c8af4e1472fef",
+      "repeat": "4e3c9dccd3f38c98"
+    },
+    {
+      "state": "MN",
+      "kind": "older_year",
+      "counted": "a95bad04b05a37cf",
+      "repeat": "1005bb24fcc2c05a"
+    },
+    {
+      "state": "CA",
+      "kind": "older_year",
+      "counted": "3fffb261d4ba5395",
+      "repeat": "ee1de6430465204f"
+    }
+  ]
+}

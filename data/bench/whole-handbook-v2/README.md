@@ -58,6 +58,6 @@ A bigger test, on handbooks that were in none of my answer keys, of By the Book 
   it missed nothing in the sampled groups, and redrawing them would give a falsely narrow one.
 - This counts handbooks. The 28 of 44 above counts sentences, on the 100 handbooks as picked. Both are right; they answer
   different questions.
-- It is a rate for this pool, not for all 2,085 handbooks. The pool leaves out handbooks where By the Book found only a
+- It is a rate for this pool, not for all 2,082 documents I pulled the text from. The pool leaves out handbooks where By the Book found only a
   "possible" conflict, and handbooks that never use the word "recess". Earlier tests had already used most of the handbooks By the Book
   flags (67 of 90) and a smaller part of the ones it leaves clear, so flagged handbooks are scarcer here than overall.

@@ -86,7 +86,7 @@ test("a district row opens its page: the same counts and its schools", async ({ 
   await expect(page).toHaveURL(new RegExp(`/il/legislative/house/${n}$`));
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(`House District ${n}`);
   const counts = page.getByTestId("il-legislative-counts");
-  await expect(counts).toContainText(`${row.handbooksRead} handbook`);
+  await expect(counts).toContainText(`pulled from ${row.handbooksRead} document`);
   await expect(counts).toContainText(`${row.handbooksThatAppearToConflict} appear`);
   await expect(page.getByTestId("il-legislative-schools").locator("li")).toHaveCount(row.schoolIds.length);
   const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa"]).analyze();

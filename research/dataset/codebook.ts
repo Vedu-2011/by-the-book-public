@@ -115,7 +115,7 @@ export const KNOWN_LIMITS: readonly string[] = [
   "A sentence can be softened by a later page. The readers see one passage at a time.",
   "District handbooks repeat across schools, so rows are not independent. Cluster by `handbook_id` or district.",
   "Spanish and English copies of the same handbook are separate files.",
-  "The site's headline \"handbooks read\" counts each handbook once per title and owner, keeping the newest edition; handbooks.csv lists every readable file attached to a school, so its distinct `handbook_id` count differs from the headline (it can be higher or lower; MANIFEST.json gives both numbers per state).",
+  "The site's headline counts documents I pulled text from, most of them student or family handbooks: files for the same schools with the same title and file name count once. An older year or a copy counts on its own only if its name differs by more than the year or the language. handbooks.csv lists every readable file attached to a school, so its distinct `handbook_id` count differs from the headline (it can be higher or lower; MANIFEST.json gives both numbers per state).",
 ];
 
 export const WORDING_RULE = "Every row is a sentence that appears to conflict with a state law, found by an AI reader and checked by code. It is never a legal finding. Do not write \"illegal\", \"violation\" or \"broke the law\" about a school from this data. Not legal advice.";
