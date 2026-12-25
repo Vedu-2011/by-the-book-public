@@ -1,21 +1,32 @@
-import { handleMcpRequest, MCP_CORS_HEADERS, withMcpCors } from "@/lib/api/mcp";
+import { logFailure } from "@/lib/api/log";
+import { handleMcpRequest, MCP_CORS_HEADERS, readMcpMessage, withMcpCors } from "@/lib/api/mcp";
 import { rateLimitResponse } from "@/lib/api/rate-limit";
 
 export function OPTIONS(): Response {
   return new Response(null, { status: 204, headers: MCP_CORS_HEADERS });
 }
 
-async function handle(request: Request): Promise<Response> {
+function refuse(status: number, code: string, message: string, headers: Record<string, string> = {}): Response {
+  return withMcpCors(Response.json({ error: { code, message } }, { status, headers }));
+}
+
+export async function POST(request: Request): Promise<Response> {
   try {
     const limited = await rateLimitResponse(request);
     if (limited) return withMcpCors(limited);
-    return withMcpCors(await handleMcpRequest(request));
+    const message = await readMcpMessage(request);
+    if (!message.ok) return refuse(message.status, message.code, message.message);
+    return withMcpCors(await handleMcpRequest(request, message.body));
   } catch (error) {
-    console.error("[api/mcp] Request failed", error);
-    return Response.json({ error: { code: "internal_error", message: "The MCP request could not be completed." } }, { status: 500, headers: { ...MCP_CORS_HEADERS, "Cache-Control": "no-store" } });
+    logFailure("api/mcp", error);
+    return refuse(500, "internal_error", "The MCP request could not be completed.");
   }
 }
 
-export const GET = handle;
-export const POST = handle;
-export const DELETE = handle;
+// This server keeps no sessions, so there is no stream to open and none to close.
+function notAllowed(): Response {
+  return refuse(405, "method_not_allowed", "Send MCP messages with POST.", { Allow: "POST, OPTIONS" });
+}
+
+export const GET = notAllowed;
+export const DELETE = notAllowed;

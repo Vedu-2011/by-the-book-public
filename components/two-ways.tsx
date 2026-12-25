@@ -33,7 +33,7 @@ export function TwoWays({ rows, worse, consensus }: TwoWaysProps) {
       </div>
 
       <p className="mt-6 max-w-[62ch]">{t("twoWays.tableIntro")}</p>
-      <div className="mt-3 max-w-5xl overflow-x-auto" role="region" aria-label={t("twoWays.title")} tabIndex={0}>
+      <div className="mt-3 max-w-5xl overflow-x-auto" role="region" aria-label={t("site.tableOf", { title: t("twoWays.title") })} tabIndex={0}>
         <table className="w-full min-w-[40rem] border-collapse text-left text-[0.95rem]">
           <thead className="bg-ink text-paper">
             <tr>

@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 const mocks = vi.hoisted(() => ({
   dataSource: vi.fn(),
   loadAllResults: vi.fn(),
+  dataVersion: vi.fn(),
   loadRule: vi.fn(),
   getCheckEngine: vi.fn(),
   takeCheckSlot: vi.fn(),
@@ -12,6 +13,9 @@ const mocks = vi.hoisted(() => ({
 vi.mock("@/lib/ui/data", () => ({
   dataSource: mocks.dataSource,
   loadAllResults: mocks.loadAllResults,
+  loadResult: (cds: string) => (mocks.loadAllResults() as { cds: string }[]).find((r) => r.cds === cds) ?? null,
+  loadIndex: () => null,
+  publicRoot: () => `made-up-data-${mocks.dataVersion()}`,
   loadRule: mocks.loadRule,
 }));
 vi.mock("@/lib/ui/check-engine", () => ({ getCheckEngine: mocks.getCheckEngine }));
@@ -124,6 +128,7 @@ describe("POST /api/check published examples", () => {
   beforeEach(() => {
     vi.clearAllMocks();
     mocks.dataSource.mockReturnValue("live");
+    mocks.dataVersion.mockReturnValue(expect.getState().currentTestName);
     mocks.loadAllResults.mockReturnValue([publishedResult, duplicatePublishedResult]);
     mocks.loadRule.mockReturnValue(rule);
     mocks.visitorKey.mockReturnValue("fixture-visitor");

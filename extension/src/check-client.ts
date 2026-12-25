@@ -200,7 +200,7 @@ export const POPUP_TEXT = {
   openFile: "Open this page of the handbook",
   lawLink: "Read the law",
   notLegalAdvice: "This is not legal advice.",
-  privacy: "Only this tab's link is sent, once, when you click. Nothing about you is saved.",
+  privacy: "Only this tab's link is sent, once, when you click. The link isn't saved. To count the daily limit, the site keeps a scrambled code of your internet address for up to 2 days.",
   fullCheck: "Open the full check on By the Book",
   again: "Check again",
 } as const;

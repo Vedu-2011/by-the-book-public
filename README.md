@@ -6,7 +6,7 @@ Built from Nov 25, 2026; this public copy is updated in snapshots, so it has onl
 
 **What it does:** compares selected public school handbook sentences with the state law and shows the evidence.
 **For whom:** families, students, educators and judges who want to check a handbook statement themselves.
-**The number:** 2,085 handbooks read across four states. 120 current handbooks have a clear finding that appears to conflict with a law (California 76, Illinois 30, Minnesota 9, Oklahoma 5). Every one of the 120 was confirmed by two separate AI readers who did not see the engine's answer. 89 of them (59 California recess and 30 Illinois recess) come from rules whose accuracy benchmarks passed; Minnesota and Oklahoma have no separate benchmark yet. None are marked fixed.
+**The number:** 2,085 handbooks read across four states. 120 current handbooks have a clear finding that appears to conflict with a law (California 76, Illinois 30, Minnesota 9, Oklahoma 5). Every one of the 120 was confirmed by two separate AI readers who did not see the engine's answer. 98 of them (59 California recess, 30 Illinois recess and 9 Minnesota) are for laws that passed my hidden accuracy test. The other 22 are only for California defiance (17) or Oklahoma recess (5), which were tested but have not passed it. None are marked fixed.
 **Live link:** [getbythebook.vercel.app](https://getbythebook.vercel.app/)
 **Demo video:** https://youtu.be/6a_2_iqjd9c
 **Public code repository:** [Vedu-2011/by-the-book-public](https://github.com/Vedu-2011/by-the-book-public)

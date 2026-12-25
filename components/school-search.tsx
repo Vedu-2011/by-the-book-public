@@ -110,7 +110,7 @@ export function SchoolSearch({ text }: SchoolSearchProps) {
   else if (trimmed) message = results.length ? count : none;
 
   return (
-    <form role="search" onSubmit={onSubmit} className="relative w-full">
+    <form role="search" aria-label={text.label} onSubmit={onSubmit} className="relative w-full">
       {/* The visible label matches the box's name (voice control). Small on a phone so the example still fits. */}
       <label htmlFor={inputId} className="block text-[0.95rem] leading-none font-bold max-sm:mb-1.5 sm:text-[1.35rem] sm:leading-tight sm:tracking-[-0.01em]">
         {text.label}

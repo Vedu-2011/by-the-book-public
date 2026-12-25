@@ -24,7 +24,9 @@ Not on the Chrome Web Store yet: publishing needs Vedhanth's developer account.
 - Only the open tab's link is sent, once, and only when you press the button. Nothing is sent before that.
 - Permissions: `activeTab` (the tab you clicked on, at that moment) and one host, `getbythebook.vercel.app`. No content
   scripts, no background worker, no access to other sites.
-- Nothing is stored: no history, no storage, no cookies, no tracking. The site's check does not keep the link either.
+- The extension stores nothing: no history, no storage, no cookies, no tracking. The site's check does not keep the link
+  either; for its daily limit it keeps a scrambled code of the visitor's internet address for up to 2 days. The whole
+  policy is at https://getbythebook.vercel.app/privacy.
 
 ## What it checks
 

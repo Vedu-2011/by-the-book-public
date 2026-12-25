@@ -90,7 +90,16 @@ test("a finding shows the handbook sheet, the law slip and copies a plain summar
 
   await page.getByRole("button", { name: "Copy this result" }).click();
   await expect(page.getByRole("status").filter({ hasText: "Copied" })).toBeVisible();
-  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  // The site's headers let no page read the clipboard (it never needs to), so paste the text like a person would.
+  await page.evaluate(() => {
+    const box = Object.assign(document.createElement("textarea"), { id: "paste-here" });
+    document.body.append(box);
+    box.focus();
+  });
+  await page.keyboard.press("ControlOrMeta+V");
+  await expect(page.locator("#paste-here")).not.toHaveValue("");
+  const copied = await page.locator("#paste-here").inputValue();
+  await page.evaluate(() => document.getElementById("paste-here")?.remove());
   expect(copied).toContain(`“${finding.quote}”`);
   expect(copied).toContain("Page 31");
   expect(copied).toContain(`Handbook: ${LINK}`);

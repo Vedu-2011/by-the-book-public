@@ -1,6 +1,5 @@
 import { lookup as dnsLookup } from "node:dns/promises";
 import type { RequestOptions } from "node:http";
-import { request as httpRequest } from "node:http";
 import { request as httpsRequest } from "node:https";
 import { isIP } from "node:net";
 
@@ -27,10 +26,10 @@ function ipv4IsPublic(address: string): boolean {
   if (a === 100 && b >= 64 && b <= 127) return false;
   if (a === 169 && b === 254) return false;
   if (a === 172 && b >= 16 && b <= 31) return false;
-  if (a === 192 && (b === 0 || b === 168)) return false;
+  if (a === 192 && (b === 168 || (b === 0 && (c === 0 || c === 2)))) return false;
   if (a === 192 && ((b === 31 && c === 196) || (b === 52 && c === 193) || (b === 175 && c === 48))) return false;
   if (a === 192 && b === 88 && c === 99) return false;
-  if (a === 198 && (b === 18 || b === 19 || b === 51)) return false;
+  if (a === 198 && (b === 18 || b === 19 || (b === 51 && c === 100))) return false;
   if (a === 203 && b === 0 && c === 113) return false;
   return true;
 }
@@ -62,9 +61,23 @@ export function isPublicAddress(address: string): boolean {
   // Only global-unicast 2000::/3 is routable from this checker. Reject transition,
   // documentation, unique-local, link-local, multicast, loopback and unspecified ranges.
   if ((groups[0] & 0xe000) !== 0x2000) return false;
-  if (groups[0] === 0x2001 && (groups[1] === 0x0db8 || (groups[1] & 0xfff0) === 0x0010)) return false;
+  // 2001:0000–01ff is set aside for protocols (Teredo carries a hidden IPv4 address there); 3fff::/20 is for examples.
+  if (groups[0] === 0x2001 && (groups[1] === 0x0db8 || groups[1] < 0x0200)) return false;
+  if (groups[0] === 0x3fff && groups[1] < 0x1000) return false;
   if (groups[0] === 0x2002) return false;
   return true;
+}
+
+/**
+ * Every hop is fetched over https on the normal port. A pasted http link is asked for over https instead, so it still
+ * works on any site that has https. Returns null for anything else.
+ */
+export function httpsOnly(url: URL): URL | null {
+  if ((url.protocol !== "http:" && url.protocol !== "https:") || url.username || url.password || url.port) return null;
+  if (url.protocol === "https:") return url;
+  const secure = new URL(url.href);
+  secure.protocol = "https:";
+  return secure;
 }
 
 async function resolvePublicHost(host: string): Promise<ResolvedAddress[]> {
@@ -107,7 +120,6 @@ function requestPinned(url: URL, addresses: ResolvedAddress[], maxBytes: number,
       callback(null, first.address, first.family);
     }
   }) as NonNullable<RequestOptions["lookup"]>;
-  const request = url.protocol === "https:" ? httpsRequest : httpRequest;
   return new Promise((resolve, reject) => {
     let settled = false;
     const finish = (error?: Error, response?: NetworkResponse) => {
@@ -115,7 +127,7 @@ function requestPinned(url: URL, addresses: ResolvedAddress[], maxBytes: number,
       settled = true;
       if (error) reject(error); else if (response) resolve(response);
     };
-    const outgoing = request(url, {
+    const outgoing = httpsRequest(url, {
       method: "GET",
       headers: { accept: "application/pdf, text/html, application/xhtml+xml, application/vnd.openxmlformats-officedocument.wordprocessingml.document" },
       lookup: pinnedLookup,
@@ -126,7 +138,8 @@ function requestPinned(url: URL, addresses: ResolvedAddress[], maxBytes: number,
       const location = typeof incoming.headers.location === "string" ? incoming.headers.location : null;
       const contentType = typeof incoming.headers["content-type"] === "string" ? incoming.headers["content-type"].split(";", 1)[0].trim().toLowerCase() : null;
       if ([301, 302, 303, 307, 308].includes(status)) {
-        incoming.resume();
+        // The body of a redirect is never read: drop the connection instead of downloading it.
+        incoming.destroy();
         finish(undefined, { status, location, contentType, bytes: new Uint8Array() });
         return;
       }
@@ -168,9 +181,9 @@ export async function fetchPublicDocument(rawUrl: string, options: FetchOptions 
   let current: URL;
   try { current = new URL(rawUrl); } catch { throw new Error("Enter a valid public handbook URL."); }
   for (let redirects = 0; ; redirects += 1) {
-    if ((current.protocol !== "http:" && current.protocol !== "https:") || current.username || current.password) {
-      throw new Error("This link can't be checked. Use a public PDF, handbook page, or DOCX file.");
-    }
+    const secure = httpsOnly(current);
+    if (!secure) throw new Error("This link can't be checked. Use a public PDF, handbook page, or DOCX file.");
+    current = secure;
     const host = current.hostname.replace(/^\[|\]$/g, "").toLowerCase();
     const dnsRemaining = deadline - Date.now();
     if (dnsRemaining <= 0) throw new Error("The handbook site took too long to respond.");

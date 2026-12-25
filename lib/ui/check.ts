@@ -1,5 +1,6 @@
 // "Check your own handbook" (/check): input rules, daily limits, and the call to the engine.
 // The engine is injected: Codex's checkDocument (engine/check) once it is on `next`, or a fake for building the page.
+import { logFailure } from "@/lib/api/log";
 import type { Finding, RuleCard } from "@/lib/schema";
 import type { ReportStore } from "@/lib/ui/report";
 import type { LogicEvent, LogicSummaryEvent } from "@/engine/check/logic";
@@ -10,7 +11,7 @@ export const CHECKS_PER_VISITOR_PER_DAY = 3;
 export const CHECKS_PER_DAY_TOTAL = 100;
 export const MAX_UPLOAD_BYTES = 4 * 1024 * 1024; // Vercel functions take at most 4.5 MB per request
 export const MAX_URL_LENGTH = 2000;
-const LIMIT_TTL_SECONDS = 2 * 24 * 60 * 60;
+export const LIMIT_TTL_SECONDS = 2 * 24 * 60 * 60;
 
 export type CheckStage = "fetching" | "reading" | "shortlisting" | "checking" | "done";
 export interface CheckProgress {
@@ -178,7 +179,7 @@ export async function takeCheckSlot(visitor: string, store: CounterStore, now: D
     if (all > CHECKS_PER_DAY_TOTAL) return "limit";
     return null;
   } catch (error) {
-    console.error("[check] limit store failed:", error instanceof Error ? error.message : "unknown");
+    logFailure("check limit store", error);
     return "unavailable";
   }
 }

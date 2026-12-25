@@ -2,10 +2,10 @@
 import { describe, expect, it } from "vitest";
 import {
   REPORT_MAX_CHARS,
-  REPORTS_KEY,
   REPORTS_PER_DAY_TOTAL,
   hasPersonalData,
   reportStatus,
+  reportsKey,
   submitReport,
   type ReportStore,
 } from "@/lib/ui/report";
@@ -35,7 +35,7 @@ describe("report a mistake", () => {
     const out = await submitReport({ cds: CDS, findingId: "f-1", text: "  This rule was removed\nin the new handbook. " }, "visitor-a", store, NOW);
     expect(out).toEqual({ ok: true });
     expect(reportStatus(out)).toBe(201);
-    const saved = (lists.get(REPORTS_KEY) ?? []).map((s) => JSON.parse(s));
+    const saved = (lists.get(reportsKey(NOW)) ?? []).map((s) => JSON.parse(s));
     expect(saved).toEqual([{ cds: CDS, findingId: "f-1", text: "This rule was removed in the new handbook.", at: NOW.toISOString() }]);
     expect(Object.keys(saved[0]).sort()).toEqual(["at", "cds", "findingId", "text"]);
     expect(JSON.stringify(saved)).not.toContain("visitor-a");
@@ -73,7 +73,7 @@ describe("report a mistake", () => {
     expect(sixth).toEqual({ ok: false, error: "limit" });
     expect(reportStatus(sixth)).toBe(429);
     expect(await submitReport({ cds: CDS, text: "other" }, "visitor-b", store, NOW)).toEqual({ ok: true });
-    expect(lists.get(REPORTS_KEY)).toHaveLength(6);
+    expect(lists.get(reportsKey(NOW))).toHaveLength(6);
   });
 
   it("starts a new count the next day", async () => {

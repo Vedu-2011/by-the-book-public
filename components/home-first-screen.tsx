@@ -40,7 +40,7 @@ export function FirstProof({ finding, doc, school, rule, excerpt, picture, showW
     <section aria-labelledby="first-proof" className="flex flex-col gap-2" data-testid="first-proof">
       {/* On a phone the heading is read aloud only, so the example and its law fit on the first screen. */}
       <h2 id="first-proof" className="sr-only">
-        {t("home.proofEyebrow")}
+        {t("home.proofHeading")}
       </h2>
             <div className="proof-panel relative z-10" data-tilt>
       <HandbookPage
@@ -163,7 +163,7 @@ export function LiveCheckBox() {
       <h2 id="live-check" className="text-[1.25rem] font-bold sm:text-[1.4rem]">
         {t("home.checkTitle")}
       </h2>
-      <form action={href("/check")} method="get" className="mt-4 flex flex-col gap-3 sm:flex-row" role="search">
+      <form action={href("/check")} method="get" className="mt-4 flex flex-col gap-3 sm:flex-row" role="search" aria-labelledby="live-check">
         <label htmlFor="home-check-url" className="sr-only">
           {t("home.checkLabel")}
         </label>
@@ -276,7 +276,7 @@ export function RulesTable({ rows }: { rows: readonly RuleRow[] }) {
         {t("home.rulesTitle")}
       </h2>
       {live.length > 0 && (
-        <div className="mt-5 overflow-x-auto" tabIndex={0} role="region" aria-labelledby="rules">
+        <div className="mt-5 overflow-x-auto" tabIndex={0} role="region" aria-label={t("site.tableOf", { title: t("home.rulesTitle") })}>
           <RulesRows rows={live} />
         </div>
       )}

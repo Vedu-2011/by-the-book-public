@@ -114,6 +114,7 @@ export async function askHandbook(ctx: SchoolContext, question: string, deps: As
   if (candidates.length === 0) return remember(empty("not-found"));
 
   if (!deps.client) return empty("resting");
+  if (!(await store.allowToday(deps.visitor, deps.day))) return empty("resting");
   const messages = [{ role: "user" as const, content: askPrompt(q, candidates) }];
   let reserved = 0;
   try {

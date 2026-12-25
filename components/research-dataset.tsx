@@ -60,7 +60,7 @@ export function ResearchDataset({ manifest }: { manifest: Manifest }) {
         {t("data.release", { version: manifest.version, date: formatDate(manifest.released ?? "") })}
       </p>
       <DataTable
-        label={t("data.datasetTitle")}
+        label={t("site.tableOf", { title: t("data.datasetTitle") })}
         head={[t("data.colFile"), t("data.colRow"), t("data.colRows"), t("data.colDownload")]}
         rows={rows}
       />

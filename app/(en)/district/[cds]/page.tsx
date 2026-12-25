@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound, permanentRedirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { HandbookPage } from "@/components/handbook-page";
 import { SavedCopies } from "@/components/saved-copies";
 import { StatePractice } from "@/components/state-practice";
@@ -22,6 +22,7 @@ import { evidenceFor } from "@/lib/ui/evidence";
 import { EvidencePicture } from "@/components/evidence-picture";
 import { districtCode } from "@/lib/ui/district";
 import { formatDate, href, t, tCount } from "@/lib/ui/i18n";
+import { officialAddress } from "@/lib/ui/site-url";
 import { schoolStatus, type SchoolStatus } from "@/lib/ui/school-status";
 import { DocFile } from "@/components/doc-file";
 import { displayTitle } from "@/lib/ui/doc-title";
@@ -42,7 +43,7 @@ export async function generateMetadata({ params }: PageProps<"/district/[cds]">)
   const { cds } = await params;
   const district = loadDistrictSchools(cds)[0]?.district;
   if (!district) return { title: t("district.notFoundTitle") };
-  return { title: district, description: t("meta.district", { district }) };
+  return { title: district, description: t("meta.district", { district }), alternates: officialAddress(`/district/${districtCode(cds)}`) };
 }
 
 // Schools with something to read first, then the rest.
@@ -89,9 +90,6 @@ export default function DistrictPage({ params }: PageProps<"/district/[cds]">) {
 
 async function DistrictContent({ params }: { params: PageProps<"/district/[cds]">["params"] }) {
   const { cds } = await params;
-  // One URL per district: the 14-digit form moves to the 7-digit one.
-  const code = districtCode(cds);
-  if (code && code !== cds) permanentRedirect(href(`/district/${code}`));
   const schools = loadDistrictSchools(cds);
   if (schools.length === 0) notFound();
 

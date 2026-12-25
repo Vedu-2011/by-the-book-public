@@ -18,10 +18,12 @@
     "navCheckShort": "Check",
     "navLabel": "Main",
     "footerNavLabel": "More pages",
+    "tableOf": "Table: {title}",
     "langLabel": "Language",
     "langEn": "English",
     "langEs": "Español",
     "judgesLink": "For judges: 60 seconds",
+    "privacyLink": "Privacy",
     "researchLink": "For researchers"
   },
   "banner": {
@@ -84,6 +86,7 @@
     "restrictLine": "Here, “restrict” means cutting the time a student gets for recess.",
     "restrictLaw": "The law’s words for each student: “shall not be denied recess.”",
     "proofEyebrow": "One finding you can check yourself",
+    "proofHeading": "An example from a handbook, next to the law",
     "proofMeta": "{school}, {district} · page {page} · file read on {date}",
     "proofPosted": "This is what the posted handbook says, not what the school does.",
     "proofOpenPdf": "Open the school's PDF at page {page}",
@@ -579,7 +582,7 @@
     "urlLabel": "Link to the handbook",
     "fileLabel": "Or upload a PDF",
     "fileHelp": "PDF only, up to {mb} MB. For a bigger file, paste its link instead.",
-    "privacy": "What happens to your file: we read it once to check it, and we don't keep it or the link.",
+    "privacy": "What happens to your file: we read it once to check it, and we don't keep it or the link. Parts of its text go to the AI that does the reading.",
     "submit": "Check it",
     "running": "Checking…",
     "progressTitle": "Checking your handbook",
@@ -661,7 +664,7 @@
     "copy": "Copy this result",
     "copied": "Copied. Paste it into an email or a message.",
     "copyFailed": "Couldn’t copy. Select the text below and copy it yourself.",
-    "copyNothingKept": "Nothing about you or this check is saved on our side.",
+    "copyNothingKept": "This check isn't saved. To count the daily limit, we keep a scrambled code of your internet address for up to 2 days.",
     "errorTitles": {
       "bad_url": "That link didn’t work",
       "bad_file": "That file isn’t a PDF",
@@ -799,7 +802,8 @@
     "data": "Download every result as a spreadsheet or JSON: each school, each handbook read, and each sentence that appears to conflict with state law.",
     "school": "What the {school} handbook ({district}) says, compared with California law, with the exact quote and a link to the school’s own file.",
     "district": "Every {district} school handbook, compared with California law, with the exact quote and a link to each school’s own file.",
-    "explore": "Filter every handbook sentence we flagged by state, law, level, district and school level, then download exactly those rows."
+    "explore": "Filter every handbook sentence we flagged by state, law, level, district and school level, then download exactly those rows.",
+    "privacy": "What this site collects, why, where it goes and when it is deleted."
   },
   "docTitle": {
     "kind": {
@@ -1863,5 +1867,94 @@
     "step4": "Pin By the Book from the puzzle-piece menu, open a handbook, click the By the Book icon, then press “Check this handbook”. Only then is the tab's link sent.",
     "limits": "California laws only, English only, not on the Chrome Web Store yet.",
     "docLink": "Full install guide and privacy notes"
+  },
+  "privacy": {
+    "title": "Privacy",
+    "lead": "You can use this whole site without an account. I never ask for your name, your email or your age. There are no ads, no visitor-tracking tools and no cookies.",
+    "updated": "Last updated {date}. This covers the website, its data tools and the Chrome extension.",
+    "sections": {
+      "visit": {
+        "title": "When you open a page",
+        "points": [
+          "The site runs on Vercel. Each time you open a page, Vercel gets your internet (IP) address, the address of the page, the time and what kind of browser you use. Any web host gets these.",
+          "A school's page has its own address, so Vercel can see which school page was opened.",
+          "When you type a school's name in the search box, the search happens in your browser. The words are not sent.",
+        "If you use the data tools instead (the API, or an AI app connected to this site), your search words do go to the site's server. They can show up in Vercel's logs."
+        ]
+      },
+      "check": {
+        "title": "When you check a handbook",
+        "points": [
+          "If you paste a link, the site's server opens that link. The school's website sees the server, not you.",
+          "If you upload a PDF, it goes to the site's server and is read there.",
+          "Parts of the handbook's text go to Anthropic, the company whose AI does the reading. Your IP address is not sent to them.",
+          "I don't save the file, the link or the result.",
+          "If you paste the link on the home page, it becomes part of the next page's address, so it can show up in Vercel's logs.",
+          "Please only check handbooks that a school has posted for everyone, not private files."
+        ]
+      },
+      "ask": {
+        "title": "When you ask a handbook a question",
+        "points": [
+          "Your question and some passages from the saved handbook go to Anthropic. Your IP address is not sent to them.",
+          "I save the quotes that answered it for {cacheDays} days, so the same question doesn't have to be paid for twice. They are filed under a code made from the school and the question. The question's words are not saved.",
+          "I also keep a list of what each AI answer cost: the time, the school, and how long the question and answer were. It says nothing about who asked, and it has no end date."
+        ]
+      },
+      "report": {
+        "title": "When you report a mistake",
+        "points": [
+          "I save what you wrote, which school it is about, and the time, so I can fix the mistake. The form turns away email addresses and phone numbers.",
+          "Reports are not shown on the site. Each month's reports are deleted {reportDays} days after the last one that month.",
+          "Reports sent before I added that end date get the same one as soon as the next report comes in."
+        ]
+      },
+      "limits": {
+        "title": "How the daily limits count you",
+        "points": [
+          "The free tools have daily limits. To count, the site turns your IP address into a scrambled code that changes every day, and saves the code with a number next to it.",
+          "Those codes are deleted within {limitDays} days. I don't save the address itself."
+        ]
+      },
+      "device": {
+        "title": "What stays on your device",
+        "points": [
+          "The site sets no cookies and saves nothing in your browser's storage. Your browser may keep its own copies of pages so they open faster.",
+          "A note to a school is written in your browser. It is sent only if you send it yourself, from your own email."
+        ]
+      },
+      "extension": {
+        "title": "The Chrome extension",
+        "points": [
+          "It can see a tab only after you click its icon. When you press the check button, it sends that tab's full link to this site, once.",
+          "What happens next is the same as pasting a link: the link and the result are not saved.",
+        "If you go on to the full check from the extension, the link becomes part of that page's address, so it can show up in Vercel's logs.",
+          "It doesn't read the page, look at your other tabs or your history, or save anything on your computer.",
+          "Don't use it on a page whose link is private, like a shared file."
+        ]
+      },
+      "companies": {
+        "title": "Companies that help run the site",
+        "intro": "I don't sell anything about you. These companies get only what is listed here, and their own rules say how long they keep it.",
+        "vercel": "runs the site. It gets what is listed under “When you open a page”, and anything you send here (a link, a file, a question or a report) passes through its servers.",
+        "upstash": "holds the database: the scrambled codes, the saved quotes, the cost list and the reports.",
+        "anthropic": "runs the AI. It gets handbook text and questions."
+      },
+      "students": {
+        "title": "If you are a student",
+        "points": [
+          "You can use everything here without saying who you are. Please don't put your name, or anyone else's, in a question or a report.",
+          "If you are under 13, ask a parent or another grown-up you trust before you send a question, a file or a report."
+        ]
+      },
+      "remove": {
+        "title": "To get something removed, or to ask me something",
+        "points": [
+          "Reports have no name on them. To have one deleted, tell me which school it was about and roughly when you sent it.",
+          "Anyone can read what you write there, so please leave out private details."
+        ]
+      }
+    },
+    "contact": "Write to me on the project's public GitHub page"
   }
 }

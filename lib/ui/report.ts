@@ -1,11 +1,17 @@
 // "Report a mistake": rules for what we accept and store. Pure apart from the injected store, so it is easy to test.
 // Stored: the school code, the finding id (if any), the text and the time. Never a name, email, phone or IP address.
 import { z } from "zod";
+import { logFailure } from "@/lib/api/log";
 
 export const REPORT_MAX_CHARS = 500;
 export const REPORTS_PER_VISITOR_PER_DAY = 5;
 export const REPORTS_PER_DAY_TOTAL = 1000;
-export const REPORTS_KEY = "bythebook:reports";
+/** Reports are kept this long after the last report of their month, then the database removes them. */
+export const REPORT_KEEP_SECONDS = 180 * 24 * 60 * 60;
+/** Where every report went before Dec 24, 2026 (one list with no end date). */
+export const OLD_REPORTS_KEY = "bythebook:reports";
+/** One list a month: "bythebook:reports:2026-12". */
+export const reportsKey = (now: Date) => `${OLD_REPORTS_KEY}:${now.toISOString().slice(0, 7)}`;
 const LIMIT_TTL_SECONDS = 2 * 24 * 60 * 60;
 
 // The same idea as the engine's personal-data check: no email addresses or phone numbers.
@@ -37,7 +43,7 @@ export interface StoredReport {
 export interface ReportStore {
   /** Adds 1 to a counter that expires after ttlSeconds, and returns the new value. */
   increment(key: string, ttlSeconds: number): Promise<number>;
-  /** Adds an entry to a list. */
+  /** Adds an entry to a list that is removed REPORT_KEEP_SECONDS after its last entry. */
   append(key: string, value: string): Promise<void>;
 }
 
@@ -73,10 +79,11 @@ export async function submitReport(
     if (all > REPORTS_PER_DAY_TOTAL) return { ok: false, error: "limit" };
 
     const record: StoredReport = { cds: parsed.data.cds, findingId: parsed.data.findingId ?? null, text, at: now.toISOString() };
-    await store.append(REPORTS_KEY, JSON.stringify(record));
+    await store.append(reportsKey(now), JSON.stringify(record));
     return { ok: true };
   } catch (error) {
-    console.error("[report] store failed:", error instanceof Error ? error.message : error);
+    // The name only: the database's own error text repeats the command, and with it the report.
+    logFailure("report store", error);
     return { ok: false, error: "unavailable" };
   }
 }

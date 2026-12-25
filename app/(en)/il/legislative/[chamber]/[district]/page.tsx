@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { districtName, IlLegislativeDistrict } from "@/components/il-legislative";
 import { t } from "@/lib/ui/i18n";
-import { CHAMBERS, chamberDistricts, findDistrict, isChamber, loadIlLegislative } from "@/lib/ui/il-legislative";
+import { CHAMBERS, chamberDistricts, findDistrict, isChamber, legislativePath, loadIlLegislative } from "@/lib/ui/il-legislative";
+import { officialAddress } from "@/lib/ui/site-url";
 
 // Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
 // sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: PageProps<"/il/legislative/[c
   const file = loadIlLegislative();
   if (!file || !isChamber(chamber) || !findDistrict(file, chamber, district)) return { title: t("notFound.title") };
   const name = districtName(chamber, district);
-  return { title: name, description: t("il.legislative.metaDistrict", { district: name }) };
+  return { title: name, description: t("il.legislative.metaDistrict", { district: name }), alternates: officialAddress(legislativePath(chamber, district)) };
 }
 
 export default function IllinoisLegislativePage({ params }: PageProps<"/il/legislative/[chamber]/[district]">) {

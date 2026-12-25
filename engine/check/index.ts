@@ -3,12 +3,15 @@ import { createHash } from "node:crypto";
 import { mkdtemp, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { basename, join } from "node:path";
-import { DocSchema, RuleCardSchema, type Doc, type Finding, type Passage, type Reading, type School } from "@/lib/schema";
+import { DocSchema, RuleCardSchema, type Doc, type Finding, type Passage, type Reading, type RuleCard, type School } from "@/lib/schema";
 import { decide, dedupeFindings } from "@/engine/decide";
 import { shortlist } from "@/engine/retrieve";
 import { readPassage, type MessageClient } from "@/engine/reader";
 import { passageIdFor } from "@/engine/bench";
 import { fetchPublicDocument, MAX_DOCUMENT_BYTES, MAX_FETCH_MS, MAX_REDIRECTS } from "@/engine/check/network";
+import { htmlToText, LOGIN_MESSAGE } from "@/engine/check/html";
+import { extractPdfPages, TIME_LIMIT_MESSAGE, type PageText, type PdfText } from "@/engine/check/pdf";
+import { MAX_TEXT_CHARS, tidyText } from "@/engine/check/text";
 import { liveLogicEvent, type LogicEvent, type LogicSummaryEvent } from "@/engine/check/logic";
 
 /** Matches lib/ui/check.ts ENGINE_ERRORS → "unavailable". */
@@ -20,8 +23,9 @@ const AI_DOWN_TEXT = /credit balance|rate.?limit|overloaded|quota|billing|AI bud
 export function isAiUnavailable(error: unknown): boolean {
   const status = typeof error === "object" && error !== null ? (error as { status?: unknown }).status : undefined;
   if (typeof status === "number" && AI_DOWN_STATUS.has(status)) return true;
-  // The SDK's APIConnectionError / APIConnectionTimeoutError: the AI could not be reached at all.
-  if (error instanceof Anthropic.APIConnectionError) return true;
+  // The SDK's APIConnectionError / APIConnectionTimeoutError: the AI could not be reached at all. APIUserAbortError:
+  // withDeadline ended a request (or its retries) that got no answer in time.
+  if (error instanceof Anthropic.APIConnectionError || error instanceof Anthropic.APIUserAbortError) return true;
   return error instanceof Error && AI_DOWN_TEXT.test(error.message);
 }
 
@@ -67,12 +71,12 @@ export type CheckDocumentOptions = {
 const MAX_LOGIC_PASSAGES = 6;
 const LOGIC_MIN_MS_LEFT = 8_000;
 const Z3_TIMEOUT_MS = 8_000;
+const MAX_PASSAGES = 200;
 
-type PageText = { page: number; text: string };
 type Fetched = { bytes: Uint8Array; contentType: string | null; finalUrl: string };
 type CheckDependencies = {
   fetchDocument: typeof fetchPublicDocument;
-  extractPdf: (bytes: Uint8Array, maxPages: number, onPage: (done: number, total: number) => void, timeoutMs: number) => Promise<{ pages: PageText[]; totalPages: number }>;
+  extractPdf: (bytes: Uint8Array, maxPages: number, onPage: (done: number, total: number) => void, timeoutMs: number) => Promise<PdfText>;
   createClient: (apiKey: string) => MessageClient;
 };
 
@@ -84,80 +88,6 @@ function safeSourceUrl(url: string): string {
     return parsed.href;
   } catch {
     return "upload://temporary-handbook";
-  }
-}
-
-function decodeEntities(value: string): string {
-  return value.replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos|nbsp);/gi, (match, entity: string) => {
-    if (entity.startsWith("#x") || entity.startsWith("#")) {
-      const codePoint = Number.parseInt(entity.slice(entity.startsWith("#x") ? 2 : 1), entity.startsWith("#x") ? 16 : 10);
-      return Number.isSafeInteger(codePoint) && codePoint >= 0 && codePoint <= 0x10ffff ? String.fromCodePoint(codePoint) : "\uFFFD";
-    }
-    return ({ amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " } as Record<string, string>)[entity.toLowerCase()] ?? match;
-  });
-}
-
-function htmlToText(source: string, finalUrl: string): { text: string; title: string } {
-  const title = decodeEntities(source.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i)?.[1]?.replace(/<[^>]+>/g, " ") ?? "").replace(/\s+/g, " ").trim();
-  const hasPasswordField = /<input\b[^>]*\btype\s*=\s*["']?password\b/i.test(source);
-  const hasLoginForm = /<form\b[\s\S]{0,2500}(?:sign\s*in|log\s*in|login|password)[\s\S]{0,500}<\/form>/i.test(source);
-  let pathname = "";
-  try { pathname = new URL(finalUrl).pathname; } catch { /* use body signals only */ }
-  if (hasPasswordField || hasLoginForm || /\/(?:login|signin|sign-in)(?:\/|$)/i.test(pathname)) {
-    throw new Error("This page requires a login and can't be checked.");
-  }
-  const text = decodeEntities(source
-    .replace(/<!--[\s\S]*?-->/g, " ")
-    .replace(/<(script|style|noscript|svg|form|nav|header|footer)\b[^>]*>[\s\S]*?<\/\1>/gi, " ")
-    .replace(/<\/(?:p|div|li|h[1-6]|tr|td|section|article|blockquote|br|hr)\s*>/gi, "\n")
-    .replace(/<(?:br|hr)\b[^>]*>/gi, "\n")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/[\t\f\v ]+/g, " ")
-    .replace(/ *\n */g, "\n")
-    .replace(/\n{3,}/g, "\n\n")
-    .trim());
-  return { text, title };
-}
-
-async function extractPdfPages(bytes: Uint8Array, maxPages: number, onPage: (done: number, total: number) => void, timeoutMs: number): Promise<{ pages: PageText[]; totalPages: number }> {
-  const { getResolvedPDFJS } = await import("unpdf");
-  const pdfjs = await getResolvedPDFJS();
-  const task = pdfjs.getDocument({ data: bytes, maxImageSize: 16_777_216, useSystemFonts: true, useWasm: true });
-  let timedOut = false;
-  let rejectTimeout!: (error: Error) => void;
-  const timeout = new Promise<never>((_, reject) => { rejectTimeout = reject; });
-  const timer = setTimeout(() => {
-    timedOut = true;
-    void task.destroy().catch(() => undefined);
-    rejectTimeout(new Error("The check reached its time limit."));
-  }, Math.max(1, timeoutMs));
-  const extraction = (async () => {
-    const pdf = await task.promise;
-    const totalPages = pdf.numPages;
-    const readCount = Math.min(totalPages, maxPages);
-    const pages: PageText[] = [];
-    for (let pageNumber = 1; pageNumber <= readCount; pageNumber += 1) {
-      if (timedOut) throw new Error("The check reached its time limit.");
-      const page = await pdf.getPage(pageNumber);
-      const content = await page.getTextContent();
-      const text = content.items
-        .map((item) => "str" in item && typeof item.str === "string" ? `${item.str}${"hasEOL" in item && item.hasEOL ? "\n" : " "}` : "")
-        .join("")
-        .replace(/[\t\f\v ]+/g, " ")
-        .replace(/ *\n */g, "\n")
-        .replace(/\n{3,}/g, "\n\n")
-        .trim();
-      pages.push({ page: pageNumber, text });
-      page.cleanup();
-      onPage(pageNumber, readCount);
-    }
-    return { pages, totalPages };
-  })();
-  try {
-    return await Promise.race([extraction, timeout]);
-  } finally {
-    clearTimeout(timer);
-    if (!timedOut) await task.destroy().catch(() => undefined);
   }
 }
 
@@ -189,12 +119,22 @@ function extractYear(text: string): string | null {
 }
 
 function timed<T>(promise: Promise<T>, timeoutMs: number): Promise<T> {
-  if (timeoutMs <= 0) return Promise.reject(new Error("The check reached its time limit."));
+  if (timeoutMs <= 0) return Promise.reject(new Error(TIME_LIMIT_MESSAGE));
   let timer: ReturnType<typeof setTimeout> | undefined;
   return Promise.race([
     promise,
-    new Promise<T>((_, reject) => { timer = setTimeout(() => reject(new Error("The check reached its time limit.")), timeoutMs); }),
+    new Promise<T>((_, reject) => { timer = setTimeout(() => reject(new Error(TIME_LIMIT_MESSAGE)), timeoutMs); }),
   ]).finally(() => { if (timer) clearTimeout(timer); });
+}
+
+/** Passages in page order, at most MAX_PASSAGES (a check's cost limit stops it long before that many). */
+function shortlistPages(pages: Passage[], card: RuleCard): Passage[] {
+  const passages: Passage[] = [];
+  for (const page of pages) {
+    passages.push(...shortlist(page, card, MAX_PASSAGES - passages.length));
+    if (passages.length >= MAX_PASSAGES) break;
+  }
+  return passages;
 }
 
 const defaultDependencies: CheckDependencies = {
@@ -202,6 +142,22 @@ const defaultDependencies: CheckDependencies = {
   extractPdf: extractPdfPages,
   createClient: (apiKey) => new Anthropic({ apiKey }) as unknown as MessageClient,
 };
+
+type SdkOptions = { timeout?: number; signal?: AbortSignal };
+
+/** Every AI request of a check, retries included, ends when the check's own time is up. */
+export function withDeadline(client: MessageClient, deadline: number): MessageClient {
+  const limit = (): SdkOptions => {
+    const left = Math.max(1, deadline - Date.now());
+    return { timeout: left, signal: AbortSignal.timeout(left) };
+  };
+  return {
+    messages: {
+      countTokens: (input) => (client.messages.countTokens as (i: typeof input, o?: SdkOptions) => ReturnType<MessageClient["messages"]["countTokens"]>)(input, limit()),
+      create: (input) => (client.messages.create as (i: typeof input, o?: SdkOptions) => ReturnType<MessageClient["messages"]["create"]>)(input, limit()),
+    },
+  };
+}
 
 /** Reads one public handbook URL or one uploaded PDF. File bytes and recordings stay temporary. */
 export function createCheckDocument(dependencies: Partial<CheckDependencies> = {}) {
@@ -241,11 +197,12 @@ export function createCheckDocument(dependencies: Partial<CheckDependencies> = {
     if (kind === "html") {
       const html = Buffer.from(fetched.bytes).toString("utf8");
       const extracted = htmlToText(html, fetched.finalUrl);
-      if (!extracted.text) throw new Error("This page did not contain readable handbook text.");
-      if (/\b(sign in|log in|login required|authentication required|access denied)\b/i.test(`${extracted.title}\n${extracted.text}`) && /\b(password|account|credentials)\b/i.test(`${extracted.title}\n${extracted.text}`)) {
-        throw new Error("This page requires a login and can't be checked.");
+      const text = tidyText(extracted.text, MAX_TEXT_CHARS);
+      if (!text) throw new Error("This page did not contain readable handbook text.");
+      if (/\b(sign in|log in|login required|authentication required|access denied)\b/i.test(`${extracted.title}\n${text}`) && /\b(password|account|credentials)\b/i.test(`${extracted.title}\n${text}`)) {
+        throw new Error(LOGIN_MESSAGE);
       }
-      fetched = { ...fetched, bytes: Buffer.from(extracted.text), contentType: "text/plain" };
+      fetched = { ...fetched, bytes: Buffer.from(text), contentType: "text/plain" };
     }
 
     const hash = createHash("sha256").update(fetched.bytes).digest("hex");
@@ -276,7 +233,7 @@ export function createCheckDocument(dependencies: Partial<CheckDependencies> = {
     const card = RuleCardSchema.parse(JSON.parse(await readFile(join(CARDS_DIR, "recess-punishment.json"), "utf8")));
     if (card.status !== "on") throw new Error("The handbook check is not available right now.");
     progress({ stage: "shortlisting" });
-    const passages = cleanPages.flatMap((page) => shortlist(page, card));
+    const passages = shortlistPages(cleanPages, card);
     if (!passages.length) {
       notes.push("No likely recess-punishment passages were found.");
       progress({ stage: "checking", done: 0, total: 0 });
@@ -333,13 +290,16 @@ export function createCheckDocument(dependencies: Partial<CheckDependencies> = {
     const model = options.model ?? process.env.READER_MODEL;
     const apiKey = process.env.ANTHROPIC_API_KEY;
     if (mode === "live" && !options.client && !apiKey) throw new Error(AI_UNAVAILABLE_MESSAGE);
-    const client = options.client ?? (mode === "live" ? deps.createClient(apiKey!) : undefined);
+    const rawClient = options.client ?? (mode === "live" ? deps.createClient(apiKey!) : undefined);
+    const client = rawClient && withDeadline(rawClient, deadline);
     const tempDir = mode === "live" ? await mkdtemp(join(tmpdir(), "bythebook-check-")) : null;
     const recordingsDir = mode === "replay" ? options.recordingsDir ?? join(/*turbopackIgnore: true*/ process.cwd(), "tests/engine/recordings") : tempDir!;
     try {
       let aiAnswered = false;
       for (const [index, passage] of passages.entries()) {
         if (Date.now() >= deadline) {
+          // "Nothing found" would be wrong here: part of the handbook was never checked.
+          if (findings.length === 0) throw new Error(TIME_LIMIT_MESSAGE);
           notes.push("The time limit was reached before every passage could be checked.");
           break;
         }
@@ -365,6 +325,7 @@ export function createCheckDocument(dependencies: Partial<CheckDependencies> = {
           // The AI could not be reached before it answered once (no credit, rate limit, outage): say so instead of
           // showing "nothing found". Passages skipped without a call (e.g. contact details) don't count as answers.
           if (findings.length === 0 && !aiAnswered && isAiUnavailable(error)) throw new Error(AI_UNAVAILABLE_MESSAGE);
+          if (findings.length === 0 && Date.now() >= deadline) throw new Error(TIME_LIMIT_MESSAGE);
           notes.push("The check stopped before every passage was reviewed to stay within its time and cost limits.");
           break;
         }

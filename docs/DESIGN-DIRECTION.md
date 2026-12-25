@@ -28,7 +28,7 @@ hanging indent, a running head with the citation.
 Removed: `--chalk`, `--chalk-deep`, `--slip`, `--slip-deep`, `--brick`, `--brick-tint`, `--marker`, `--marker-soft`
 (the cream + brick "public record" palette) and the Literata + Archivo fonts.
 
-## Type (next/font/google, both assigned in section 6)
+## Type (next/font/local, Latin files in app/fonts, both assigned in section 6)
 - **Libre Caslon Text** (400, 700): words that come from a real document. Handbook quotes, the statute, and the
   wordmark "By the Book" (a law-book title).
 - **Public Sans** (variable): everything I write. Headlines at 800 with tight tracking, body at 400, labels at 600.

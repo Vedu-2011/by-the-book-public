@@ -2,11 +2,13 @@ import "server-only";
 import type { Finding, RuleCard, School, SchoolResult } from "@/lib/schema";
 import {
   dataSource,
+  engineRoot,
   loadAllResults,
   loadIndex,
   loadLawText,
   loadRules,
   loadSchools,
+  publicRoot,
 } from "@/lib/ui/data";
 import { isStateLive, loadStateIndex, loadStateLawText, loadStateResults, loadStateSchools } from "@/lib/ui/state-data";
 import { firstSentence, onLaws } from "@/lib/ui/laws";
@@ -98,7 +100,28 @@ function summaryFor(school: AnySchool, state: ApiState, result: SchoolResult | u
   });
 }
 
+/**
+ * A state's snapshot reads every results file, so one is kept for a short time: without this, a handful of searches
+ * at once kept the server busy for seconds. New data (another folder or index date) is read at once.
+ */
+const SNAPSHOT_MS = 60_000;
+const snapshots = new Map<ApiState, { version: string; until: number; value: Snapshot }>();
+
+function snapshotVersion(state: ApiState): string {
+  const index = state === "CA" ? loadIndex() : loadStateIndex(state);
+  return [publicRoot(), engineRoot(), dataSource(), index?.generatedAt ?? "none"].join("|");
+}
+
 function makeSnapshot(state: ApiState): Snapshot {
+  const version = snapshotVersion(state);
+  const kept = snapshots.get(state);
+  if (kept && kept.version === version && kept.until > Date.now()) return kept.value;
+  const value = readSnapshot(state);
+  snapshots.set(state, { version, until: Date.now() + SNAPSHOT_MS, value });
+  return value;
+}
+
+function readSnapshot(state: ApiState): Snapshot {
   requireLiveData();
   if (state === "CA") {
     const index = loadIndex();

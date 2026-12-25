@@ -1,6 +1,7 @@
 import { McpServer, WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/server";
 import { z } from "zod";
 import { ApiDataError, getLaws, getSchoolDetail, searchSchools, schoolStateForId, statsForTool } from "./data";
+import { readBodyLimited } from "@/lib/ui/read-body";
 import { ApiStateSchema, LawSchema, SchoolDetailSchema, SchoolSearchSchema, StateStatsSchema } from "./contracts";
 
 const SearchSchoolsInput = z.object({
@@ -81,7 +82,31 @@ export function createMcpServer(): McpServer {
   return server;
 }
 
-export async function handleMcpRequest(request: Request): Promise<Response> {
+/** The largest message a tool call needs is well under 1 KB. */
+const MAX_MCP_BODY_BYTES = 64 * 1024;
+/** Each message can be a full search of a state's schools, and a batch counts as one request on the daily limit. */
+const MAX_MCP_BATCH = 10;
+
+type McpMessage = { ok: true; body: string } | { ok: false; status: number; code: string; message: string };
+
+export async function readMcpMessage(request: Request): Promise<McpMessage> {
+  const body = await readBodyLimited(request, MAX_MCP_BODY_BYTES);
+  if (body === null) return { ok: false, status: 413, code: "too_big", message: "MCP messages can be at most 64 KB." };
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(body);
+  } catch {
+    return { ok: false, status: 400, code: "bad_json", message: "The message is not JSON." };
+  }
+  if (Array.isArray(parsed) && parsed.length > MAX_MCP_BATCH) {
+    return { ok: false, status: 400, code: "batch_too_big", message: `Send at most ${MAX_MCP_BATCH} messages at once.` };
+  }
+  return { ok: true, body };
+}
+
+export async function handleMcpRequest(original: Request, body: string): Promise<Response> {
+  // The body was read already (with a size limit), so the same request is passed on with that text.
+  const request = new Request(original.url, { method: "POST", headers: original.headers, body });
   const server = createMcpServer();
   const transport = new WebStandardStreamableHTTPServerTransport({
     sessionIdGenerator: undefined,
@@ -93,7 +118,7 @@ export async function handleMcpRequest(request: Request): Promise<Response> {
 
 export const MCP_CORS_HEADERS = {
   "Access-Control-Allow-Origin": "*",
-  "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
+  "Access-Control-Allow-Methods": "POST, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type, Accept, MCP-Protocol-Version, Last-Event-ID",
 };
 

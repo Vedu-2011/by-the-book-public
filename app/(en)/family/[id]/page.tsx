@@ -4,32 +4,23 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { loadAllResults, loadReuse } from "@/lib/ui/data";
-import { inBuild, loadOtherStateResults } from "@/lib/ui/state-data";
+import { loadReuse } from "@/lib/ui/data";
+import { publishedFamilies } from "@/lib/ui/published-families";
 import { formatNumber, href, t } from "@/lib/ui/i18n";
-import { familiesWithPages, maskContacts, markedWords, type FamilyMember, type SentenceFamily } from "@/lib/ui/reuse";
+import { maskContacts, markedWords, type FamilyMember, type SentenceFamily } from "@/lib/ui/reuse";
 
 // Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
 // sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
 export const instant = false;
 
-/** Families with a page. Read once during `next build` (~1,000 family pages, one data snapshot); a server reads fresh. */
-let familiesMemo: Map<string, SentenceFamily> | null = null;
-
-function families(): Map<string, SentenceFamily> {
-  if (inBuild() && familiesMemo) return familiesMemo;
-  const published = new Set([...loadAllResults(), ...loadOtherStateResults()].flatMap((r) => r.findings.map((f) => f.id)));
-  const map = new Map(familiesWithPages(loadReuse(), published).map((f) => [f.id, f]));
-  if (inBuild()) familiesMemo = map;
-  return map;
-}
-
 function familyById(id: string): SentenceFamily | null {
-  return families().get(id) ?? null;
+  // Finding the published families reads every school's results (seconds), so a made-up id stops at the short list.
+  if (!loadReuse()?.sentenceFamilies.some((f) => f.id === id)) return null;
+  return publishedFamilies().get(id) ?? null;
 }
 
 export function generateStaticParams() {
-  return [...families().keys()].map((id) => ({ id }));
+  return [...publishedFamilies().keys()].map((id) => ({ id }));
 }
 
 export async function generateMetadata({ params }: PageProps<"/family/[id]">): Promise<Metadata> {

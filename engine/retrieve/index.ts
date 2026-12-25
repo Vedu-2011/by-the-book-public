@@ -23,10 +23,10 @@ export type Pick = { passage: Passage; trigger: number; start: number; end: numb
 export const pageLines = (page: Passage) => page.text.split(/\r?\n/).map(tidy).filter(Boolean);
 
 /** Find small, reviewable windows, with the lines each one covers. It never fetches or calls a model. */
-export function shortlistLines(page: Passage, card: RuleCard): Pick[] {
+export function shortlistLines(page: Passage, card: RuleCard, maxPicks = Infinity): Pick[] {
   const lines = pageLines(page);
   const hits: Pick[] = [];
-  for (let i = 0; i < lines.length; i += 1) {
+  for (let i = 0; i < lines.length && hits.length < maxPicks; i += 1) {
     const line = lines[i];
     const mode = card.find.match ?? "substring";
     if (!card.find.must.every((term) => matchTerm(line, term, mode, true))) continue;
@@ -57,8 +57,8 @@ export function shortlistLines(page: Passage, card: RuleCard): Pick[] {
 }
 
 /** Find small, reviewable windows. It never fetches or calls a model. */
-export function shortlist(page: Passage, card: RuleCard): Passage[] {
-  return shortlistLines(page, card).map((pick) => pick.passage);
+export function shortlist(page: Passage, card: RuleCard, maxPicks = Infinity): Passage[] {
+  return shortlistLines(page, card, maxPicks).map((pick) => pick.passage);
 }
 
 export function shortlistText(docId: string, page: number, text: string, card: RuleCard): Passage[] {

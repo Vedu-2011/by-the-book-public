@@ -3,7 +3,7 @@
 // Limits: 3 checks per visitor per day and 100 per day in total (Upstash, keys start with "bythebook:").
 // Never logs the link or the file.
 import { MAX_CHECK_PAGES } from "@/engine/check";
-import { dataSource, loadAllResults, loadRule } from "@/lib/ui/data";
+import { loadRule } from "@/lib/ui/data";
 import {
   MAX_UPLOAD_BYTES,
   checkPdf,
@@ -20,69 +20,14 @@ import { savedLogicEvents } from "@/engine/check/logic";
 import type { Doc, Finding, RuleCard } from "@/lib/schema";
 import { getCheckEngine } from "@/lib/ui/check-engine";
 import { upstashReportStore } from "@/lib/ui/kv";
+import { publishedCheck } from "@/lib/ui/published-check";
 import { readBytesLimited } from "@/lib/ui/read-body";
+import { isFromAnotherSite } from "@/lib/ui/same-site";
 import { visitorKey } from "@/lib/ui/visitor";
 
 export const maxDuration = 90;
 
 const FORM_OVERHEAD_BYTES = 64 * 1024;
-
-function normalizedUrl(raw: string): string | null {
-  const checked = checkUrl(raw);
-  if (!checked) return null;
-  const url = new URL(checked);
-  url.hash = "";
-  return url.toString();
-}
-
-function normalizedSourceUrl(raw: string): string | null {
-  const checked = normalizedUrl(raw);
-  if (!checked) return null;
-  const url = new URL(checked);
-  url.search = "";
-  return url.toString();
-}
-
-function publishedCheck(rawUrl: string): { doc: Doc; findings: Finding[] } | null {
-  if (dataSource() !== "live") return null;
-  const wantedUrl = normalizedUrl(rawUrl);
-  if (!wantedUrl) return null;
-
-  const results = loadAllResults();
-  const matches = results.flatMap((result) =>
-    result.docs
-      .filter((doc) => normalizedUrl(doc.url) === wantedUrl)
-      .map((doc) => ({ result, doc })),
-  );
-  if (matches.length === 0) return null;
-
-  // The same district file can appear in many school results. Use its newest published document version.
-  const doc = matches
-    .map(({ doc }) => doc)
-    .sort((a, b) => b.fetchedAt.localeCompare(a.fetchedAt) || a.id.localeCompare(b.id))[0];
-  const findings = new Map<string, Finding>();
-  for (const { result, doc: match } of matches) {
-    if (match.id !== doc.id) continue;
-    const sourceUrl = normalizedSourceUrl(match.url);
-    for (const finding of result.findings) {
-      if (
-        finding.docId !== doc.id ||
-        finding.status === "hidden" ||
-        normalizedSourceUrl(finding.sourceUrl) !== sourceUrl
-      ) continue;
-      const key = `${finding.ruleId}:${finding.page}:${finding.quote}`;
-      const previous = findings.get(key);
-      if (
-        !previous ||
-        (previous.status !== "open" && finding.status === "open") ||
-        (previous.status === finding.status && previous.level !== "clear" && finding.level === "clear")
-      ) {
-        findings.set(key, finding);
-      }
-    }
-  }
-  return { doc, findings: [...findings.values()] };
-}
 
 function eventStream(run: (emit: (event: CheckStreamEvent) => void) => Promise<void>): Response {
   const encoder = new TextEncoder();
@@ -135,8 +80,8 @@ function publishedResponse(doc: Doc, findings: Finding[], logic: boolean): Respo
   });
 }
 
-function fail(error: CheckError): Response {
-  return Response.json({ type: "error", error } satisfies CheckEvent, { status: checkStatus(error) });
+function fail(error: CheckError, status = checkStatus(error)): Response {
+  return Response.json({ type: "error", error } satisfies CheckEvent, { status });
 }
 
 async function readInput(request: Request): Promise<CheckInput | CheckError> {
@@ -166,6 +111,7 @@ async function readInput(request: Request): Promise<CheckInput | CheckError> {
 }
 
 export async function POST(request: Request): Promise<Response> {
+  if (isFromAnotherSite(request)) return fail("failed", 403);
   const input = await readInput(request);
   if (typeof input === "string") return fail(input);
 

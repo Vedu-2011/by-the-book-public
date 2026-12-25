@@ -1,7 +1,7 @@
 // POST /api/ask — "Ask your handbook". Body: JSON { state, school, question, lang }.
 // Answers with JSON: exact handbook quotes (each proven word for word by code), the law beside each, and a verdict
 // that comes only from published findings and rule cards. Caps: $3 total, $0.50 a day, one question per visitor
-// every 10 s (Upstash, keys "bythebook:ask:"). When a cap is hit the answer is { status: "resting" }.
+// every 10 s and 20 new ones a day (Upstash, keys "bythebook:ask:"). When a cap is hit the answer is { status: "resting" }.
 // Never logs the question.
 import Anthropic from "@anthropic-ai/sdk";
 import { askHandbook, QUESTION_MAX, type AskResult } from "@/lib/ask/ask";
@@ -10,6 +10,7 @@ import type { AskResponse } from "@/lib/ask/response";
 import { askLaw, isAskState, loadAskSchool } from "@/lib/ask/school";
 import { serverAskStore } from "@/lib/ask/store";
 import { readBodyLimited } from "@/lib/ui/read-body";
+import { isFromAnotherSite } from "@/lib/ui/same-site";
 import { visitorKey } from "@/lib/ui/visitor";
 
 export const maxDuration = 45;
@@ -25,6 +26,7 @@ function pacificDay(now = new Date()): string {
 }
 
 export async function POST(request: Request): Promise<Response> {
+  if (isFromAnotherSite(request)) return bad(403);
   const raw = await readBodyLimited(request, MAX_BODY_BYTES);
   let body: unknown = null;
   try {

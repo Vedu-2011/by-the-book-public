@@ -1,6 +1,7 @@
 import { ZodError } from "zod";
 import { ApiStateSchema, type ApiState } from "./contracts";
 import { ApiDataError } from "./data";
+import { logFailure } from "./log";
 import { rateLimitResponse } from "./rate-limit";
 
 export const API_CACHE_CONTROL = "public, max-age=0, s-maxage=300, stale-while-revalidate=600";
@@ -36,10 +37,10 @@ export async function apiRoute<T>(handler: () => T | Promise<T>, validate: (valu
       return jsonResponse({ error: { code: error.code, message: error.message } }, { status: error.status, cacheControl: "no-store" });
     }
     if (error instanceof ZodError) {
-      console.error("[api/v1] A response did not match its schema", error);
+      logFailure("api/v1 response schema", error);
       return jsonResponse({ error: { code: "internal_error", message: "The request could not be completed." } }, { status: 500, cacheControl: "no-store" });
     }
-    console.error("[api/v1] Request failed", error);
+    logFailure("api/v1", error);
     return jsonResponse({ error: { code: "internal_error", message: "The request could not be completed." } }, { status: 500, cacheControl: "no-store" });
   }
 }

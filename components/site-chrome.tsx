@@ -79,11 +79,12 @@ export function SiteHeader() {
   );
 }
 
-// Footer only (not the top nav): the 60-second page for judges.
+// Footer only (not the top nav): data, research, the 60-second page for judges, and privacy.
 const FOOTER_ONLY = [
   { href: "/data", label: "site.navData" },
   { href: "/research", label: "site.researchLink" },
   { href: "/judges", label: "site.judgesLink" },
+  { href: "/privacy", label: "site.privacyLink" },
 ] as const;
 
 export function SiteFooter() {

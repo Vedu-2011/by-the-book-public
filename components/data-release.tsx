@@ -101,7 +101,7 @@ export function StateStatusTable({ rows, lawRows }: StatesProps) {
       </h2>
       <p className="max-w-[68ch]">{t("data.statesIntro")}</p>
       <DataTable
-        label={t("data.statesTitle")}
+        label={t("site.tableOf", { title: t("data.statesTitle") })}
         head={[t("data.colState"), t("data.colLawType"), t("data.colStatus"), t("data.colNote")]}
         rows={table}
         minWidth="min-w-[46rem]"

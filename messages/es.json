@@ -21,7 +21,9 @@
     "langEs": "Español",
     "navLabel": "Principal",
     "footerNavLabel": "Más páginas",
+    "tableOf": "Tabla: {title}",
     "judgesLink": "Para jueces: 60 segundos",
+    "privacyLink": "Privacidad",
     "researchLink": "Para investigadores"
   },
   "banner": {
@@ -84,6 +86,7 @@
     "restrictLine": "Aquí, “restringir” significa recortar el tiempo de recreo de un estudiante.",
     "restrictLaw": "Lo que dice la ley para cada alumno, en inglés: “shall not be denied recess” (no se le negará el recreo).",
     "proofEyebrow": "Un resultado que usted puede comprobar",
+    "proofHeading": "Un ejemplo de un manual, junto a la ley",
     "proofMeta": "{school}, {district} · página {page} · archivo leído el {date}",
     "proofPosted": "Esto es lo que dice el manual publicado, no lo que hace la escuela.",
     "proofOpenPdf": "Abra el PDF de la escuela en la página {page}",
@@ -579,7 +582,7 @@
     "urlLabel": "Enlace al manual",
     "fileLabel": "O suba un PDF",
     "fileHelp": "Solo PDF, hasta {mb} MB. Si el archivo es más grande, pegue el enlace.",
-    "privacy": "Qué pasa con su archivo: lo leemos una vez para revisarlo y no guardamos ni el archivo ni el enlace.",
+    "privacy": "Qué pasa con su archivo: lo leemos una vez para revisarlo y no guardamos ni el archivo ni el enlace. Partes de su texto van a la IA que hace la lectura.",
     "submit": "Revisar este manual",
     "running": "Revisando…",
     "progressTitle": "Revisando su manual",
@@ -673,7 +676,7 @@
     "copy": "Copiar este resultado",
     "copied": "Copiado. Péguelo en un correo o un mensaje.",
     "copyFailed": "No se pudo copiar. Seleccione el texto de abajo y cópielo.",
-    "copyNothingKept": "No guardamos información sobre usted ni sobre esta revisión.",
+    "copyNothingKept": "Esta revisión no se guarda. Para contar el límite diario, guardamos un código cifrado de su dirección de internet por un máximo de 2 días.",
     "share": {
       "head": "Revisión de By the Book, {date}",
       "link": "Manual: {url}",
@@ -727,7 +730,8 @@
     "data": "Descargue cada resultado como hoja de cálculo o JSON: cada escuela, cada manual leído y cada oración que parece estar en conflicto con la ley estatal.",
     "school": "Lo que dice el manual de {school} ({district}), comparado con la ley de California, con la cita exacta y un enlace al archivo de la escuela.",
     "district": "Todos los manuales escolares de {district}, comparados con la ley de California, con la cita exacta y un enlace al archivo de cada escuela.",
-    "explore": "Filtra cada frase de manual que marcamos por estado, ley, nivel, distrito y nivel escolar, y descarga exactamente esas filas."
+    "explore": "Filtra cada frase de manual que marcamos por estado, ley, nivel, distrito y nivel escolar, y descarga exactamente esas filas.",
+    "privacy": "Qué información recibe este sitio, para qué, a dónde va y cuándo se borra."
   },
   "story": {
     "title": "La historia",
@@ -1863,5 +1867,94 @@
     "step4": "Fija By the Book desde el menú de la pieza de rompecabezas, abre un manual, haz clic en el ícono de By the Book y presiona “Check this handbook”. Solo entonces se envía el enlace de la pestaña.",
     "limits": "Solo leyes de California, solo en inglés, todavía no está en Chrome Web Store.",
     "docLink": "Guía completa de instalación y privacidad (en inglés)"
+  },
+  "privacy": {
+    "title": "Privacidad",
+    "lead": "Puede usar todo este sitio sin crear una cuenta. Nunca le pido su nombre, su correo ni su edad. No hay anuncios, ni herramientas para rastrear visitantes, ni cookies.",
+    "updated": "Última actualización: {date}. Esto cubre el sitio web, sus herramientas de datos y la extensión de Chrome.",
+    "sections": {
+      "visit": {
+        "title": "Cuando abre una página",
+        "points": [
+          "El sitio funciona en Vercel. Cada vez que abre una página, Vercel recibe su dirección de internet (IP), la dirección de la página, la hora y el tipo de navegador que usa. Cualquier empresa que aloja sitios web recibe estos datos.",
+          "La página de cada escuela tiene su propia dirección, así que Vercel puede ver qué página de escuela se abrió.",
+          "Cuando escribe el nombre de una escuela en el buscador, la búsqueda se hace en su navegador. Las palabras no se envían.",
+        "Si en cambio usa las herramientas de datos (la API, o una aplicación de IA conectada a este sitio), las palabras de su búsqueda sí van al servidor del sitio. Pueden aparecer en los registros de Vercel."
+        ]
+      },
+      "check": {
+        "title": "Cuando revisa un manual",
+        "points": [
+          "Si pega un enlace, el servidor del sitio abre ese enlace. El sitio web de la escuela ve el servidor, no a usted.",
+          "Si sube un PDF, el archivo va al servidor del sitio y se lee allí.",
+          "Partes del texto del manual van a Anthropic, la empresa cuya IA hace la lectura. No se les envía su dirección IP.",
+          "No guardo el archivo, el enlace ni el resultado.",
+          "Si pega el enlace en la página de inicio, pasa a ser parte de la dirección de la página siguiente, así que puede aparecer en los registros de Vercel.",
+          "Por favor, revise solo manuales que una escuela haya publicado para todos, no archivos privados."
+        ]
+      },
+      "ask": {
+        "title": "Cuando le hace una pregunta a un manual",
+        "points": [
+          "Su pregunta y algunos fragmentos del manual guardado van a Anthropic. No se les envía su dirección IP.",
+          "Guardo las citas que la respondieron durante {cacheDays} días, para no pagar dos veces por la misma pregunta. Se archivan con un código hecho a partir de la escuela y la pregunta. Las palabras de la pregunta no se guardan.",
+          "También llevo una lista de lo que costó cada respuesta de la IA: la hora, la escuela y qué tan largas fueron la pregunta y la respuesta. No dice nada de quién preguntó y no tiene fecha de borrado."
+        ]
+      },
+      "report": {
+        "title": "Cuando avisa de un error",
+        "points": [
+          "Guardo lo que escribió, de qué escuela se trata y la hora, para poder corregir el error. El formulario rechaza correos electrónicos y números de teléfono.",
+          "Los avisos no se muestran en el sitio. Los avisos de cada mes se borran {reportDays} días después del último de ese mes.",
+          "Los avisos enviados antes de que yo pusiera esa fecha de borrado reciben la misma en cuanto llega el siguiente aviso."
+        ]
+      },
+      "limits": {
+        "title": "Cómo cuentan los límites diarios",
+        "points": [
+          "Las herramientas gratuitas tienen límites diarios. Para contar, el sitio convierte su dirección IP en un código cifrado que cambia cada día, y guarda ese código con un número al lado.",
+          "Esos códigos se borran en un plazo de {limitDays} días. No guardo la dirección misma."
+        ]
+      },
+      "device": {
+        "title": "Lo que se queda en su dispositivo",
+        "points": [
+          "El sitio no usa cookies y no guarda nada en el almacenamiento de su navegador. Su navegador puede guardar sus propias copias de las páginas para abrirlas más rápido.",
+          "La nota para una escuela se escribe en su navegador. Solo se envía si usted la envía desde su propio correo."
+        ]
+      },
+      "extension": {
+        "title": "La extensión de Chrome",
+        "points": [
+          "Solo puede ver una pestaña después de que usted hace clic en su icono. Cuando presiona el botón de revisar, envía el enlace completo de esa pestaña a este sitio, una vez.",
+          "Lo que pasa después es igual que pegar un enlace: el enlace y el resultado no se guardan.",
+        "Si desde la extensión pasa a la revisión completa, el enlace se vuelve parte de la dirección de esa página, así que puede aparecer en los registros de Vercel.",
+          "No lee la página, no mira sus otras pestañas ni su historial, y no guarda nada en su computadora.",
+          "No la use en una página cuyo enlace sea privado, como un archivo compartido."
+        ]
+      },
+      "companies": {
+        "title": "Empresas que ayudan a que el sitio funcione",
+        "intro": "No vendo nada sobre usted. Estas empresas reciben solo lo que aparece aquí, y sus propias reglas dicen cuánto tiempo lo guardan.",
+        "vercel": "hace funcionar el sitio. Recibe lo que aparece en “Cuando abre una página”, y todo lo que usted envía aquí (un enlace, un archivo, una pregunta o un aviso) pasa por sus servidores.",
+        "upstash": "tiene la base de datos: los códigos cifrados, las citas guardadas, la lista de costos y los avisos.",
+        "anthropic": "hace funcionar la IA. Recibe texto de los manuales y preguntas."
+      },
+      "students": {
+        "title": "Si es estudiante",
+        "points": [
+          "Puede usar todo aquí sin decir quién es. Por favor, no ponga su nombre, ni el de nadie más, en una pregunta o un aviso.",
+          "Si tiene menos de 13 años, pregunte a su mamá, su papá u otro adulto de confianza antes de enviar una pregunta, un archivo o un aviso."
+        ]
+      },
+      "remove": {
+        "title": "Para pedir que se borre algo, o para preguntarme algo",
+        "points": [
+          "Los avisos no llevan nombre. Para borrar uno, dígame de qué escuela era y más o menos cuándo lo envió.",
+          "Cualquiera puede leer lo que escriba allí, así que por favor no incluya datos privados."
+        ]
+      }
+    },
+    "contact": "Escríbame en la página pública del proyecto en GitHub"
   }
 }
