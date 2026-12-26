@@ -9,7 +9,7 @@ Card 1 is the Devpost cover. Every screenshot is the live site (getbythebook.ver
 7. AI reads. Code decides. Search picks passages, Claude Haiku fills a form, code checks every answer. Can't tell is never a clear finding.
 8. Tested on hidden answer keys: 20 of 21, 18 of 20 (California recess), 22 of 22, 21 of 22 (Illinois play time).
 9. Written vs. real: of 45 California schools whose handbook lists willful-defiance suspension, 9 reported one. That doesn't prove the handbook caused it.
-10. Explore every finding. Download the rows (872 findings at 572 schools, CSV).
+10. Explore every finding. Download the rows (861 findings at 561 schools, CSV).
 11. Text pulled from 2,082 documents in four states (CA 1,291 / 76, IL 388 / 30, MN 296 / 9, OK 107 / 5). Map shown: California.
 12. Cassie Creswell, Illinois Families for Public Schools, quoted with her written permission (Nov 30, 2026). Prof. Derek Black suggested Written vs. real.
 13. The companion: a Chrome extension checks the handbook open in your tab, shows the passage, page and law, and drafts the note.
@@ -34,7 +34,7 @@ Old PNGs kept in _before-078/.
 - card-04.png — Type your school. See its handbook. Search about 2,000 school documents by school, district or city.
 - card-06.png — Ask in plain words. Get the sentence. The answer only quotes handbook text that was actually read.
 - card-09.png — Written vs. real: of 45 CA schools whose handbook lists defiance suspension, 9 reported one. That doesn't prove the handbook caused it.
-- card-10.png — Explore every finding. Download the rows (872 findings at 572 schools, CSV).
+- card-10.png — Explore every finding. Download the rows (861 findings at 561 schools, CSV).
 - card-11.png — Text pulled from 2,082 documents in four states (CA 1,291 / 76, IL 388 / 30, MN 296 / 9, OK 107 / 5). Map shown: California.
 - card-12.png — Cassie Creswell, Illinois Families for Public Schools, quoted with her written permission (Nov 30, 2026).
 

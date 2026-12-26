@@ -10,9 +10,10 @@ import { EvidencePicture } from "@/components/evidence-picture";
 import { ChatbotStrip, FirstProof, RulesTable } from "@/components/home-first-screen";
 import { chatbotStrip, formatUsdSmall } from "@/lib/ui/baseline";
 import { keyMakers } from "@/lib/ui/bench";
-import { loadAllResults, loadBaseline, loadBench, loadEvidence, loadRule, loadSchool } from "@/lib/ui/data";
+import { loadAllResults, loadBaseline, loadBench, loadEvidence, loadRule, loadSchool, loadWholeV2 } from "@/lib/ui/data";
 import { EvidenceIndexSchema, evidenceFor, pdfAtPage } from "@/lib/ui/evidence";
 import { partialGrades } from "@/lib/ui/laws";
+import { newerTest } from "@/lib/ui/whole-v2";
 import en from "@/messages/en.json";
 import es from "@/messages/es.json";
 
@@ -23,6 +24,7 @@ const BANNED = /illegal|violat|broke the law|breaks the law|ilegal|viola\b|infri
 describe("baseline.json → the chatbot strip and the quotes tile", () => {
   const file = loadBaseline();
   const strip = chatbotStrip(file);
+  const newer = newerTest(loadWholeV2()!)!;
 
   it("reads both systems from the same 20-handbook test, no number typed", () => {
     expect(strip).not.toBeNull();
@@ -40,12 +42,30 @@ describe("baseline.json → the chatbot strip and the quotes tile", () => {
   });
 
   it("shows both numbers on every row, the chatbot's own found count included", () => {
-    const html = renderToStaticMarkup(createElement(ChatbotStrip, { strip: strip! }));
+    const html = renderToStaticMarkup(createElement(ChatbotStrip, { strip: strip!, newer }));
     expect(html).toContain(`${strip!.chatbot.foundKnown} of ${strip!.chatbot.ofKnown}`);
     expect(html).toContain(`${strip!.btb.flagsOnClean} of ${strip!.btb.ofClean}`);
     expect(html).toContain(`${strip!.chatbot.flagsOnClean} of ${strip!.chatbot.ofClean}`);
     expect(html).toContain(formatUsdSmall(strip!.btb.usdPerHandbook));
     expect(html).toContain('href="/method#baseline"');
+  });
+
+  // setLang only works inside a server render, so the Spanish page is checked in e2e/honesty-115.spec.ts.
+  it("puts the newer 100-handbook test first, with plain AI's higher count and why right flags are built in", () => {
+    const html = renderToStaticMarkup(createElement(ChatbotStrip, { strip: strip!, newer }));
+    const agreed = loadWholeV2()!.keys.find((k) => k.key === "agreed")!;
+    // Each row's cells in order: plain AI first, then By the Book, so swapped columns fail here.
+    const cells = (label: string) => {
+      const row = html.split("<tr").find((r) => r.includes(`>${label}</th>`))!;
+      return [...row.matchAll(/<td[^>]*>([^<]*)<\/td>/g)].map((m) => m[1]);
+    };
+    const pair = (m: "recall" | "precision") => [agreed.plainAi, agreed.byTheBook].map((s) => `${s[m].right} of ${s[m].of}`);
+    expect(cells(en.home.stripCaught)).toEqual(pair("recall"));
+    expect(cells(en.home.stripRight)).toEqual(pair("precision"));
+    expect(cells(en.home.stripCost)).toEqual([loadWholeV2()!.plainUsdPerHandbook, strip!.btb.usdPerHandbook].map(formatUsdSmall));
+    expect(html.indexOf('data-testid="strip-newer"')).toBeLessThan(html.indexOf('data-testid="strip-older"'));
+    expect(html).toContain("partly built in");
+    expect(html).toContain('href="/judges#whole-v2"');
   });
 
   it("writes a small cost with two significant digits", () => {

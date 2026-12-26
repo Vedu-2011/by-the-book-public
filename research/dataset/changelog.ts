@@ -12,6 +12,16 @@ export interface ChangeLogEntry {
 
 export const DATA_CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    version: "1.2.3",
+    date: "2026-12-25",
+    en: [
+      "Removed 11 rows from findings.csv. They were one possible finding, shown at 11 schools in one California district. The sentence is in the booklet for the district's child-care program, not in a school handbook. Findings went from 872 to 861. The finding counts in handbooks.csv, and the finding count, level and handbook_state columns in the California panel, changed to match. No clear finding changed.",
+    ],
+    es: [
+      "Se quitaron 11 filas de findings.csv. Eran un solo hallazgo posible, mostrado en 11 escuelas de un distrito de California. La frase está en el folleto del programa de cuidado infantil del distrito, no en un manual escolar. Los hallazgos pasaron de 872 a 861. Los conteos de hallazgos en handbooks.csv, y las columnas de conteo de hallazgos, level y handbook_state en el panel de California, cambiaron para coincidir. Ningún hallazgo claro cambió.",
+    ],
+  },
+  {
     version: "1.2.2",
     date: "2026-12-25",
     en: [

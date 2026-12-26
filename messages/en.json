@@ -102,16 +102,23 @@
     "checkTry": "Try a sample:",
     "checkSampleClear": "A handbook with a match",
     "checkSampleClean": "A clean handbook",
-    "stripTitle": "A plain chatbot next to By the Book",
+    "stripTitle": "Plain AI next to By the Book",
     "stripUs": "By the Book",
-    "stripChatbot": "Plain chatbot, given the law",
+    "stripChatbot": "Plain AI, given the law",
+    "stripNewHead": "Newer test: {n} whole handbooks",
+    "stripCaught": "Recess conflicts found",
+    "stripRight": "Flags that were right",
+    "stripNewNote": "I picked the newer test's handbooks from By the Book's own results: {known} where it had a finding and {clean} where it had none, which helps its score. Two AIs made the answer keys, not a lawyer. The right flags are counted out of the ones both keys could judge; plain AI made {plainFlags} flags in all and By the Book {btbFlags}. By the Book's flags had already passed two AI readers, so that score is partly built in and does not show it is more precise.",
+    "stripNewMore": "See the newer test",
+    "stripOldHead": "Older, smaller test: {n} handbooks",
+    "stripCostHead": "Cost, measured in different ways",
     "stripFound": "Found the known sentence",
-    "stripFlags": "Clean handbooks flagged by mistake",
+    "stripFlags": "Flagged where By the Book found nothing",
     "stripQuotes": "Quotes found word for word",
     "stripCost": "AI cost per handbook",
-    "stripNote": "The first three rows use the same {n} handbooks for both: {known} with a known recess sentence and {clean} without one. Recess law only. The costs come from different tests: the chatbot's is its average on those {n} handbooks for one law; By the Book's is its whole AI bill, when this was measured, divided by every California and Illinois document it pulled text from, every law.",
-    "stripLine": "A chatbot can find the sentence too. It also flags clean schools. I only show what anyone can check on the school's own page.",
-    "stripMore": "See the full test",
+    "stripNote": "The older test's handbooks came from By the Book's own results too: {known} where it had found a recess sentence and {clean} where it had found none. So its scores there are built in. Most of plain AI's extra flags there are about recess minutes, which By the Book does not check, so they are not a count of mistakes. Both tests cover recess law only. Plain AI's cost is its average in the newer test, for one law. By the Book's is its AI bill when this was measured, for every law, divided by every California and Illinois document it pulled text from, not counting the two AI readers that double-check its flags.",
+    "stripLine": "Plain AI found more of the conflicts, and By the Book misses some. What I do show, anyone can check on the school's own page.",
+    "stripMore": "See the older test",
     "rulesTitle": "The rules I check",
     "rulesRule": "Rule",
     "rulesCite": "Law",
@@ -190,6 +197,7 @@
     "fixedCardLabel": "The old rule",
     "noneTitle": "Nothing found",
     "noneBody": "We read this school's handbook and found no rule that appears to conflict with the laws we check so far.",
+    "noneCaveat": "That doesn't mean the handbook is fine. My tool misses some rules.",
     "noHandbookTitle": "No handbook found",
     "noHandbookBody": "We couldn't find a handbook on this school's or district's website. It may be posted under another name.",
     "unreadableTitle": "Can't read this handbook yet",
@@ -438,7 +446,56 @@
     "none_found": "Nothing found",
     "no_handbook": "No handbook found",
     "unreadable": "Can't read yet",
-    "not_checked": "Not checked yet"
+    "not_checked": "Not checked yet",
+    "other_document": "Handbook not read",
+    "unconfirmed": "Handbook not confirmed"
+  },
+  "docKind": {
+    "otherTitle": {
+      "we": "We haven't read this school's handbook",
+      "i": "I haven't read this school's handbook"
+    },
+    "otherBody": {
+      "we": {
+        "school": "We read a document from this school's website, not its handbook. We found nothing in it that appears to conflict with the laws we check, but the handbook may have rules we haven't seen.",
+        "district": "We read a document from this school's district website, not a school handbook. We found nothing in it that appears to conflict with the laws we check, but the handbook may have rules we haven't seen."
+      },
+      "i": {
+        "school": "I read a document from this school's website, not its handbook. I found nothing in it that appears to conflict with the state law I check, but the handbook may have rules I haven't seen.",
+        "district": "I read a document from this school's district website, not a school handbook. I found nothing in it that appears to conflict with the state law I check, but the handbook may have rules I haven't seen."
+      }
+    },
+    "unconfirmedTitle": {
+      "we": "We couldn't confirm this school's handbook",
+      "i": "I couldn't confirm this school's handbook"
+    },
+    "unconfirmedBody": {
+      "we": "We found a file, but we can't tell if it is this school's handbook. So we can't say anything about this school's rules.",
+      "i": "I found a file, but I can't tell if it is this school's handbook. So I can't say anything about this school's rules."
+    },
+    "metaOther": {
+      "school": "What a document from the {school} website ({district}) says, compared with state law. It is not the school's handbook.",
+      "district": "What a document from the {district} website says, compared with state law. It is not the {school} handbook."
+    },
+    "metaUnconfirmed": "{school} ({district}): no handbook confirmed for this school yet.",
+    "metaDistrict": "{district} schools and the documents read from their websites, compared with state law. No handbook has been read here yet.",
+    "docsLabel": "Documents checked",
+    "line": {
+      "school": "From the school's website, not its handbook.",
+      "district": "From the {district} website, not a school handbook."
+    },
+    "lineUnconfirmed": {
+      "we": "We can't tell if this file is a handbook.",
+      "i": "I can't tell if this file is a handbook."
+    },
+    "districtLine": {
+      "school": "One school's document, not its handbook",
+      "district": "District document, not a school handbook"
+    },
+    "lawsIntro": {
+      "we": "We looked for each law below in that document, not in a handbook. Laws marked coming soon are still being tested, so we don't show what they find yet.",
+      "i": "I looked for each law below in that document, not in a handbook. Laws marked coming soon are still being tested, so I don't show what they find yet."
+    }
   },
   "data": {
     "title": "Download the data",
@@ -605,6 +662,7 @@
     },
     "noneTitle": "Nothing found for the laws we check",
     "noneBody": "That doesn’t prove the handbook follows every law: we only check these rules so far.",
+    "noneBodyFile": "This file doesn’t look like a school handbook, so this says nothing about the handbook’s own rules. We only check these laws so far.",
     "pagesRead": {
       "one": "We read {n} page.",
       "other": "We read {n} pages."
@@ -661,6 +719,7 @@
     "scannedTitle": "We couldn’t read the words in this file",
     "scannedBody": "It looks like a scanned picture of the pages, so there was no text to check. If the school has a text version (a PDF where you can select the words, or a web page), paste that link instead.",
     "pageLimit": "We read the first {n} pages of this handbook.",
+    "pageLimitFile": "We read the first {n} pages of this file.",
     "again": "Check another handbook",
     "copy": "Copy this result",
     "copied": "Copied. Paste it into an email or a message.",
@@ -681,11 +740,13 @@
     "share": {
       "head": "By the Book check, {date}",
       "link": "Handbook: {url}",
+      "linkFile": "File: {url}",
       "pages": {
         "one": "Pages read: {n}",
         "other": "Pages read: {n}"
       },
       "none": "Nothing found that appears to conflict with the laws checked ({laws}). That doesn’t prove the handbook follows every law.",
+      "noneFile": "Nothing found in this file that appears to conflict with the laws checked ({laws}). It doesn’t look like a school handbook, so this says nothing about the handbook’s own rules.",
       "page": "Page {page}",
       "maybe": "This is a possible match, not a clear one.",
       "law": "This handbook text appears to conflict with {cite}: {url}",
@@ -702,10 +763,10 @@
     "schoolMaybe": "{school} has handbook text that might conflict with state law.",
     "statusFooter": "{status}. California school handbooks, checked against state law.",
     "altHome": "By the Book: public school handbooks, checked against state law.",
-    "altSchool": "A school handbook, checked against California law.",
+    "altSchool": "What By the Book found for one California school.",
     "altCalifornia": "By the Book: California school handbooks, checked against California law.",
     "altIllinois": "By the Book: Illinois school handbooks, checked against Illinois law.",
-    "altIllinoisSchool": "An Illinois school handbook, checked against Illinois law.",
+    "altIllinoisSchool": "What By the Book found for one Illinois school.",
     "ilFooter": "Illinois school handbooks, checked against Illinois law.",
     "ilStatusFooter": "{status}. Illinois school handbooks, checked against Illinois law."
   },
@@ -814,7 +875,8 @@
       "parentStudent": "Parent and Student Handbook",
       "parent": "Parent Handbook",
       "student": "Student Handbook",
-      "handbook": "School Handbook"
+      "handbook": "School Handbook",
+      "document": "Document"
     },
     "withYear": "{year} {kind}",
     "spanish": "{title} (Spanish)",

@@ -29,6 +29,7 @@ type View =
       rules: Record<string, RuleCard>;
       scanned?: boolean;
       pageLimit?: number | null;
+      notHandbook?: boolean;
       /** When the result came back = when the file was read. */
       checkedAt: string;
       link: string | null;
@@ -151,6 +152,7 @@ export function CheckForm({ examples, laws }: CheckFormProps) {
             rules: e.rules,
             scanned: e.scanned,
             pageLimit: e.pageLimit,
+            notHandbook: e.notHandbook,
             // A saved example is an answer from the statewide read: its date is the day that file was read, not today.
             checkedAt: example?.doc?.fetchedAt ?? new Date().toISOString(),
             link: upload ? null : link.trim(),
@@ -353,6 +355,7 @@ export function CheckForm({ examples, laws }: CheckFormProps) {
             pagesRead={view.pagesRead}
             scanned={view.scanned ?? false}
             pageLimit={view.pageLimit ?? null}
+            notHandbook={view.notHandbook ?? false}
             checkedAt={view.checkedAt}
             laws={laws}
             link={view.link}

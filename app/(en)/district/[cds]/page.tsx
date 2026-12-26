@@ -23,6 +23,7 @@ import { EvidencePicture } from "@/components/evidence-picture";
 import { districtCode } from "@/lib/ui/district";
 import { formatDate, href, t, tCount } from "@/lib/ui/i18n";
 import { officialAddress } from "@/lib/ui/site-url";
+import { districtDocumentLine, onlyOtherDocuments } from "@/lib/ui/document-words";
 import { schoolStatus, type SchoolStatus } from "@/lib/ui/school-status";
 import { DocFile } from "@/components/doc-file";
 import { displayTitle } from "@/lib/ui/doc-title";
@@ -43,7 +44,12 @@ export async function generateMetadata({ params }: PageProps<"/district/[cds]">)
   const { cds } = await params;
   const district = loadDistrictSchools(cds)[0]?.district;
   if (!district) return { title: t("district.notFoundTitle") };
-  return { title: district, description: t("meta.district", { district }), alternates: officialAddress(`/district/${districtCode(cds)}`) };
+  const noHandbook = onlyOtherDocuments(loadDistrictSchools(cds).map((s) => loadResult(s.cds)));
+  return {
+    title: district,
+    description: t(noHandbook ? "docKind.metaDistrict" : "meta.district", { district }),
+    alternates: officialAddress(`/district/${districtCode(cds)}`),
+  };
 }
 
 // Schools with something to read first, then the rest.
@@ -52,6 +58,8 @@ const STATUS_ORDER: SchoolStatus[] = [
   "possible",
   "fixed",
   "none_found",
+  "other_document",
+  "unconfirmed",
   "unreadable",
   "no_handbook",
   "not_checked",
@@ -78,6 +86,8 @@ const STATUS_STYLE: Record<SchoolStatus, string> = {
   possible: "bg-pen-wash text-ink",
   fixed: "bg-fixed-soft text-fixed",
   none_found: "bg-desk text-ink",
+  other_document: "bg-desk text-ink-soft",
+  unconfirmed: "bg-desk text-ink-soft",
   no_handbook: "bg-desk text-ink-soft",
   unreadable: "bg-desk text-ink-soft",
   not_checked: "bg-desk text-ink-soft",
@@ -97,6 +107,7 @@ async function DistrictContent({ params }: { params: PageProps<"/district/[cds]"
     const result = loadResult(school.cds);
     return { school, result, status: schoolStatus(result) };
   });
+  const results = rows.map((r) => r.result);
   // Each handbook once, even when a district file applies to many schools (or was saved twice from one link).
   const docs = new Map<string, Doc>();
   for (const { result } of rows) for (const doc of result?.docs ?? []) docs.set(doc.id, doc);
@@ -257,7 +268,7 @@ async function DistrictContent({ params }: { params: PageProps<"/district/[cds]"
                 </a>
                 <DocFile doc={doc} />
                 <span className="block text-[0.95rem] text-ink-soft">
-                  {doc.scope === "district" ? t("district.scopeDistrict") : t("district.scopeSchool")}.{" "}
+                  {districtDocumentLine(doc, results)}.{" "}
                   {t("school.checkedOn", { date: formatDate(doc.fetchedAt) })}
                   {doc.textStatus === "scanned" && <>. {t("school.docScanned")}</>}
                 </span>

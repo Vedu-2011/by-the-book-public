@@ -3,6 +3,7 @@
 // names ("Campbell Union School District", "PowerPoint Presentation"). Those get a plain title built from the school
 // year and the kind of document ("2018-19 Parent Handbook"), and the real file name moves to a small "File:" line.
 // Display only: the saved data and the link to the school's own file never change.
+import { documentClaim } from "@/lib/ui/document-kind";
 import { getLang, translator, type Lang } from "@/lib/ui/i18n";
 
 const APP_PREFIX = /^Microsoft (Word|PowerPoint|Excel) - /i;
@@ -16,6 +17,8 @@ const PLACEHOLDER =
   /^(powerpoint presentation|scanned image|in english|in spanish|untitled|document\d*|cover)$|opens in a new tab/i;
 
 export interface TitleSource {
+  /** The saved file's id: a file known not to be a handbook is never given a handbook's name. */
+  id?: string;
   title: string;
   url?: string;
   schoolYear?: string | null;
@@ -30,7 +33,7 @@ export interface HandbookTitle {
   file: string | null;
 }
 
-type Kind = "annualNotice" | "conduct" | "family" | "parentStudent" | "parent" | "student" | "handbook";
+type Kind = "document" | "annualNotice" | "conduct" | "family" | "parentStudent" | "parent" | "student" | "handbook";
 
 function kindOf(text: string): Kind {
   const s = text.toLowerCase().replace(/[_\-./]+/g, " ");
@@ -94,7 +97,8 @@ export function handbookTitle(doc: TitleSource | null | undefined, lang: Lang = 
   if (stripped && readable(stripped)) {
     return { title: tidy(stripped.replace(EXTENSION, "")), file: looksLikeFile ? file : null };
   }
-  const kind = t(`docTitle.kind.${kindOf(`${raw} ${safeDecode(doc.url ?? "")}`)}`);
+  const isHandbook = !doc.id || documentClaim(doc.id) === "handbook";
+  const kind = t(`docTitle.kind.${isHandbook ? kindOf(`${raw} ${safeDecode(doc.url ?? "")}`) : "document"}`);
   const year = doc.schoolYear ?? yearIn(raw) ?? yearIn(doc.url ?? "");
   const named = year ? t("docTitle.withYear", { year, kind }) : kind;
   return { title: doc.lang === "es" ? t("docTitle.spanish", { title: named }) : named, file };

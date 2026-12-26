@@ -3,7 +3,7 @@
 **DRAFT for discussion. Not peer reviewed. Not legal advice.**
 Authors: TBD with collaborators. Draft by Vedhanth, December 23, 2026 (high school student, builder of By the Book).
 Version 2 of the draft: adds a test on 100 new whole handbooks (Section 4), recess-only shares and a table by district
-locale and size (Section 5), and dataset version 1.2.2 (Section 8).
+locale and size (Section 5), and dataset version 1.2.3 (Section 8).
 Every number in this draft has a source line in Appendix A (file → value). Citations marked [VERIFY] have not been
 checked against the original yet.
 
@@ -33,7 +33,7 @@ the two AI readers, so both figures probably flatter it. Minnesota passed a smal
 The hand reread and the hidden test measure different things (whole-file context versus single passages), so the 6 of 8 and 12 of 12 for Minnesota can both hold.
 The California and Illinois shares are probably too low; for Oklahoma I cannot say yet. These are
 written rules, not what happens on the playground, and every finding
-says only that a sentence "appears to conflict" with a law. The data, codebook and checksums are open (version 1.2.2)
+says only that a sentence "appears to conflict" with a law. The data, codebook and checksums are open (version 1.2.3)
 [N40].
 
 ## 1. Background
@@ -288,11 +288,11 @@ documents I pulled the text from, including those no law was checked against [N1
 | **All four** | **2,082** | **120** | **5.8%** | **4.8–6.8%** |
 
 **Findings in the release.** One row is one flagged sentence at one school, so a district handbook used by 12 schools
-gives 12 rows. There are 872 rows [N31–N35]. The last two columns count each sentence once per file and page [N66].
+gives 12 rows. There are 861 rows [N31–N35]. The last two columns count each sentence once per file and page [N66].
 
 | State | Rows | Clear | Possible | Distinct clear sentences | Distinct possible |
 |---|---:|---:|---:|---:|---:|
-| California | 678 | 292 | 386 | 98 | 120 |
+| California | 667 | 292 | 375 | 98 | 119 |
 | Illinois | 136 | 89 | 47 | 44 | 25 |
 | Minnesota | 43 | 14 | 29 | 10 | 17 |
 | Oklahoma | 15 | 6 | 9 | 5 | 3 |
@@ -400,16 +400,18 @@ number § 27-6.3 [N37].
 ## 8. Data and code availability
 
 The dataset (findings, a school × handbook table as the denominator, a school × law panel, the 51-row state law list,
-codebook, `MANIFEST.json` and SHA-256 sums) is version **1.2.2**, with a release date of December 25, 2026 [N40]. Its home
+codebook, `MANIFEST.json` and SHA-256 sums) is version **1.2.3**, with a release date of December 25, 2026 [N40]. Its home
 is **https://getbythebook.vercel.app/data**. 1.2.0 added
 the state law list. 1.2.1 took out 3 spam ads that had been counted as one school's handbooks (2,065 files became
-2,062); no finding changed. 1.2.2 changed words only, and every count in this draft is from 1.2.2 [N61].
+2,062); no finding changed. 1.2.2 changed words only. 1.2.3 took out one possible finding,
+shown at 11 schools, that came from a child-care program booklet and not a school handbook. Every count in this draft is
+from 1.2.3 [N61].
 
 **Cite as:** By the Book contributors. *By the Book research dataset: public school handbook sentences that appear to
-conflict with state law (California, Illinois, Minnesota, Oklahoma)*, version 1.2.2, December 25, 2026.
+conflict with state law (California, Illinois, Minnesota, Oklahoma)*, version 1.2.3, December 25, 2026.
 https://getbythebook.vercel.app/data. License: CC BY 4.0 [N61]. Please also give the read dates you used.
 
-Two things used in this draft are not inside the 1.2.2 zip: the district table (`data/derived/district-demographics.csv`,
+Two things used in this draft are not inside the 1.2.3 zip: the district table (`data/derived/district-demographics.csv`,
 an add-on file for the same page) and the 100-handbook test (`data/bench/whole-handbook-v2/`: picks, prompts, scores and the
 key disagreements). Both are in the project repository; on December 23, 2026 neither was in the public copy yet.
 
@@ -456,8 +458,8 @@ All paths are in the By the Book repository. Values read on December 23, 2026 fr
 | N28 | 15 eval passages; 240 agreed hidden passages: 212 right, 18 missed, 1 false alarm, 9 to a person | `docs/EVAL.md`; `npm run eval` last line; `docs/CLAIMS.md` row 22 |
 | N29 | Per-passage table (803/152/32/89/530 … 57/10/0/3/44) | `public-data/live/calls.json` → `laws[]` |
 | N30 | Law types BAN 6, LIMIT 9, POLICY_ONLY 14, NONE 21, UNCLEAR 1 (51 rows) | `data/laws/recess-withholding-states.csv` → `type`; `docs/LAWS-RECESS-ALL-STATES.md` → Counts |
-| N31 | 872 findings in releases 1.2.0, 1.2.1 and 1.2.2 (1.1.0 had 1,011; 139 were removed after a hand read) | `public-data/research/MANIFEST.json` → `findings.csv` rows |
-| N32 | CA 678 findings (292 clear, 386 possible) | `MANIFEST.json` → `findings-ca.csv` rows; `docs/METHODS.md` data table |
+| N31 | 861 findings in release 1.2.3 (1.1.0 had 1,011; 139 were removed after a hand read; 1.2.0 to 1.2.2 had 872; 11 more were removed because the file is a child-care booklet) | `public-data/research/MANIFEST.json` → `findings.csv` rows |
+| N32 | CA 667 findings (292 clear, 375 possible) | `MANIFEST.json` → `findings-ca.csv` rows; `docs/METHODS.md` data table |
 | N33 | IL 136 (89, 47) | same → `findings-il.csv`; `docs/METHODS.md` data table |
 | N34 | MN 43 (14, 29) | same → `findings-mn.csv`; `docs/METHODS.md` data table |
 | N35 | OK 15 (6, 9) | same → `findings-ok.csv`; `docs/METHODS.md` data table |
@@ -465,7 +467,7 @@ All paths are in the By the Book repository. Values read on December 23, 2026 fr
 | N37 | 0 of 376 IL handbooks cite § 27-6.3 | `deadlaw.json` → IL total (`handbooks` 0, `handbooksScanned` 376) |
 | N38 | 0 marked fixed, all states | the four index files → `counts.handbooksFixed` |
 | N39 | Oldest saved copy with a flagged recess sentence: 2024-09-14 | `public-data/live/history/*recess*.json` → earliest `firstSeen` (`ca_a937ce54dce6ba5c_recess-punishment_p13_499bf89221.json`) |
-| N40 | Version 1.2.2, release date 2026-12-25 | `public-data/research/MANIFEST.json` → `version`, `released` |
+| N40 | Version 1.2.3, release date 2026-12-25 | `public-data/research/MANIFEST.json` → `version`, `released` |
 | N41 | NCES ids from the CDE file; none for Oklahoma | `research/dataset/ca-nces.ts`; `public-data/research/CODEBOOK.md` → `nces_school_id` |
 | N42 | Distinct handbook files 1,305 / 376 / 283 / 98 (2,062) | `public-data/research/handbooks.csv` → distinct `handbook_id` per `state` |
 | N43 | School × handbook rows 5,397 / 1,246 / 645 / 253 (7,541) | `handbooks.csv` → rows per `state`; `MANIFEST.json` (7,541) |
@@ -486,10 +488,10 @@ All paths are in the By the Book repository. Values read on December 23, 2026 fr
 | N58 | 815 of 816 districts matched (381/381, 209/209, 159/159, 66/67) | `docs/data/district-demographics-codebook.md` → "Join rate per state", "Unmatched districts" |
 | N59 | Pooled locale and size table | `docs/data/district-demographics-descriptive.md` → "All live states pooled"; total 97/815 (9.9–14.3%) from `data/derived/district-demographics.csv` → `in_handbook_dataset`, `handbooks_with_clear_finding` > 0 |
 | N60 | State × locale table | same file → "By state" |
-| N61 | What changed in 1.2.0, 1.2.1 and 1.2.2; citation and license | `docs/DATA-CHANGELOG.md` → 1.2.0, 1.2.1, 1.2.2; `public-data/research/CITATION.cff`; `MANIFEST.json` → `license` |
+| N61 | What changed in 1.2.0 to 1.2.3; citation and license | `docs/DATA-CHANGELOG.md` → 1.2.0, 1.2.1, 1.2.2, 1.2.3; `public-data/research/CITATION.cff`; `MANIFEST.json` → `license` |
 | N62 | Recess files checked 1,200 / 370 / 276 / 68 (1,914), clear 60 / 30 / 9 / 5 (104); defiance 20 of 1,200; 2 files with both | `public-data/research/handbooks.csv` → distinct `handbook_id` whose `laws_checked` lists the law; `findings.csv` → distinct `handbook_id` with `decision` = clear, by `rule_id`; Wilson |
-| N63 | No finding checked by a person | `findings.csv` → `checked_by_person` (`false` in all 872 rows) |
+| N63 | No finding checked by a person | `findings.csv` → `checked_by_person` (`false` in all 861 rows) |
 | N64 | 10 of 10 and 0 of 10 by construction; most plain-AI flags on clean handbooks are about minutes | `docs/BASELINE.md` → round tables and the scope note |
 | N65 | All 29 flagged sentences are marked confirmed by both readers; 28 (in 22 of 23 known handbooks) match a two-reader passage word for word, both readers "conflict" on all 28 | `findings.csv` → `reader_agreement`; `data/bench/whole-handbook-v2/picked.json` → `docs[].known`, matched by quote to `bench/census/live/to-label.csv`; `labels-claude.csv`, `labels-codex.csv` (same folder) |
-| N66 | Distinct sentences: clear 98 / 44 / 10 / 5, possible 120 / 25 / 17 / 3 | `findings.csv` → distinct (`handbook_id`, `page`, `quote`) per `state` and `decision` |
+| N66 | Distinct sentences: clear 98 / 44 / 10 / 5, possible 119 / 25 / 17 / 3 | `findings.csv` → distinct (`handbook_id`, `page`, `quote`) per `state` and `decision` |
 | N67 | Close work: 1,178 of 1,207 Texas districts; about 15,000 handbooks; 802 charter schools | The ACLU of Texas, Brown University and Cambridge pages, opened Dec 23, 2026; links in `docs/SOURCES.md` → close work |

@@ -19,6 +19,7 @@ import {
 import { savedLogicEvents } from "@/engine/check/logic";
 import type { Doc, Finding, RuleCard } from "@/lib/schema";
 import { getCheckEngine } from "@/lib/ui/check-engine";
+import { documentClaim } from "@/lib/ui/document-kind";
 import { upstashReportStore } from "@/lib/ui/kv";
 import { publishedCheck } from "@/lib/ui/published-check";
 import { readBytesLimited } from "@/lib/ui/read-body";
@@ -74,6 +75,8 @@ function publishedResponse(doc: Doc, findings: Finding[], logic: boolean): Respo
       rules,
       scanned: doc.textStatus !== "ok",
       pageLimit: doc.pages > MAX_CHECK_PAGES ? MAX_CHECK_PAGES : null,
+      // A file with a finding on show keeps its wording until a person has looked, like its school pages.
+      notHandbook: visibleFindings.length === 0 && documentClaim(doc.id) !== "handbook",
     });
     // A published handbook: the logic check's saved files, no AI (only when the page asked for them).
     if (logic) for (const event of savedLogicEvents(doc.id, visibleFindings)) emit(event);

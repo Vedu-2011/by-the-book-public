@@ -11,3 +11,12 @@
 /pipeline/live/
 # Tests run on this computer, not on Vercel (some import the folders above, which would break Next's type check).
 /tests/
+# Notes and pictures the site never reads. Next's file tracing put them in every page's server function (about 35 MB
+# each), which pushed the functions past the size where Vercel splits them into more than 12.
+/docs/design-polish/
+/docs/gallery/
+/docs/site-qa/
+/docs/qa/
+/docs/mock-judge/
+/docs/devpost-inline/
+/docs/research/old-releases/

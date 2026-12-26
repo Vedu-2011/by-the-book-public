@@ -40,6 +40,12 @@ export function plainCatchesMoreButFlagsWorse(row: WholeV2Key): boolean {
   return row.plainAi.recall.right > row.byTheBook.recall.right && rate(row.byTheBook.precision) > rate(row.plainAi.precision);
 }
 
+/** The newer test for the home table: the /judges counts plus plain AI's cost there. Null when headlineCounts is. */
+export function newerTest(file: WholeV2File) {
+  const counts = headlineCounts(file);
+  return counts && { line: counts.line, note: counts.note, plainUsdPerHandbook: file.plainUsdPerHandbook };
+}
+
 /** The first-screen line (/judges and the Devpost drafts). Null unless the data says what the sentence says. */
 export function headlineCounts(file: WholeV2File) {
   const row = file.keys.find((k) => k.key === "agreed");

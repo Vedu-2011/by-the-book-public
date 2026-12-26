@@ -18,6 +18,8 @@ export interface CheckResultProps {
   pagesRead: number;
   scanned: boolean;
   pageLimit: number | null;
+  /** A saved file that isn't a school handbook: the answer says "this file" instead. */
+  notHandbook?: boolean;
   checkedAt: string;
   laws: CheckedLaw[];
   /** The link that was checked (null for an uploaded file). */
@@ -92,6 +94,7 @@ export function CheckResult({
   pagesRead,
   scanned,
   pageLimit,
+  notHandbook = false,
   checkedAt,
   laws,
   link,
@@ -116,6 +119,7 @@ export function CheckResult({
       rules,
       laws,
       pagesRead,
+      notHandbook,
       checkedOn: formatDate(checkedAt),
       siteUrl: typeof window === "undefined" ? href("/check") : `${window.location.origin}${href("/check")}`,
     },
@@ -131,7 +135,7 @@ export function CheckResult({
         {heading?.more && <p className="mt-2 font-semibold">{heading.more}</p>}
         <p className="mt-2 text-ink-soft">
           {/* A long file: one line, "We read the first 80 pages of this handbook." (never two lines saying it twice). */}
-          {pageLimit !== null ? t("check.pageLimit", { n: pageLimit }) : tCount("check.pagesRead", pagesRead)}
+          {pageLimit !== null ? t(notHandbook ? "check.pageLimitFile" : "check.pageLimit", { n: pageLimit }) : tCount("check.pagesRead", pagesRead)}
         </p>
         {savedDoc && (
           <p className="mt-1 font-semibold" data-testid="saved-read">
@@ -141,7 +145,7 @@ export function CheckResult({
         {scanned && findings.length === 0 && <p className="mt-3">{t("check.scannedBody")}</p>}
         {!scanned && findings.length === 0 && (
           <>
-            <p className="mt-3">{t("check.noneBody")}</p>
+            <p className="mt-3">{t(notHandbook ? "check.noneBodyFile" : "check.noneBody")}</p>
             {laws.length > 0 && <LawList laws={laws} />}
           </>
         )}

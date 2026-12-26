@@ -2,6 +2,10 @@
 
 Newest first. Generated from `research/dataset/changelog.ts` by `research/dataset/build.ts`; the /data page shows the same list.
 
+## 1.2.3 — 2026-12-25
+
+- Removed 11 rows from findings.csv. They were one possible finding, shown at 11 schools in one California district. The sentence is in the booklet for the district's child-care program, not in a school handbook. Findings went from 872 to 861. The finding counts in handbooks.csv, and the finding count, level and handbook_state columns in the California panel, changed to match. No clear finding changed.
+
 ## 1.2.2 — 2026-12-25
 
 - Words only: the codebook and methods now call the counts documents, not handbooks, because some of the files are not a general student or family handbook. No row, column or number changed.

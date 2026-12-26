@@ -13,7 +13,9 @@ import { LawSlip } from "@/components/handbook-page";
 import { LawCountList, LawHeading, LawsWeCheck } from "@/components/laws";
 import { mapCountyKeys, StateMap } from "@/components/state-map";
 import { loadDraftCards, loadEvidence, loadHistoryRow, loadLogicChecks, loadReuse, loadRules } from "@/lib/ui/data";
-import { displayTitle, whoseHandbook } from "@/lib/ui/doc-title";
+import { displayTitle } from "@/lib/ui/doc-title";
+import { schoolClaim } from "@/lib/ui/document-kind";
+import { docsHeading, nothingFoundWords, onlyOtherDocuments, schoolDescription, whoseDocument } from "@/lib/ui/document-words";
 import { evidenceFor } from "@/lib/ui/evidence";
 import ilGeo from "@/lib/ui/geo/il-counties.json";
 import { timeRow } from "@/lib/ui/history";
@@ -58,13 +60,16 @@ export function schoolParams(code: OtherState, cap: number, placeholder: string)
 export function stateSchoolMeta(code: OtherState, id: string): { title: string; description?: string } {
   const school = loadStateSchool(code, id);
   if (!school) return { title: t("school.notFoundTitle") };
-  return { title: school.name, description: t(`${msg(code)}.metaSchool`, { school: school.name, district: school.district }) };
+  const names = { school: school.name, district: school.district };
+  const result = isStateLive(code) ? loadStateResult(code, id) : null;
+  return { title: school.name, description: schoolDescription(result, names, t(`${msg(code)}.metaSchool`, names)) };
 }
 
 export function stateDistrictMeta(code: OtherState, id: string): { title: string; description?: string } {
   const district = loadStateDistrictSchools(code, id)[0]?.district;
   if (!district) return { title: t("district.notFoundTitle") };
-  return { title: district, description: t(`${msg(code)}.metaDistrict`, { district }) };
+  const results = isStateLive(code) ? loadStateDistrictSchools(code, id).map((s) => loadStateResult(code, s.cds)) : [];
+  return { title: district, description: t(onlyOtherDocuments(results) ? "docKind.metaDistrict" : `${msg(code)}.metaDistrict`, { district }) };
 }
 
 /** /il, /mn, /ok: the state's law, and once it is live its counts, counts per law and (Illinois) the county map. */
@@ -203,6 +208,7 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
   const open = findings.filter((f) => f.status === "open");
   const groups = groupByLaw(findings, stateLaws(code));
   const readHandbook = result?.state === "findings" || result?.state === "none_found";
+  const claim = schoolClaim(result);
   // "Is the sentence still there?" (history-fix covers California and Illinois only).
   const fixFile = (FIX_STATES as readonly string[]).includes(code) ? loadFixState(code as FixStateCode) : null;
 
@@ -212,7 +218,7 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
     panel = { title: t("school.noHandbookTitle"), body: t("school.noHandbookBody") };
   else if (result.state === "unreadable")
     panel = { title: t("school.unreadableTitle"), body: t("school.unreadableBody") };
-  else if (open.length === 0) panel = { title: t("school.noneTitle"), body: t(`${m}.noneBody`) };
+  else if (open.length === 0) panel = nothingFoundWords(result, `${t(`${m}.noneBody`)} ${t("school.noneCaveat")}`, "i");
 
   return (
     <div className="flex flex-col gap-14">
@@ -283,12 +289,14 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
         </section>
       ))}
 
-      {readHandbook && <LawsWeCheck laws={schoolLaws(school, open, loadRules(), loadDraftCards(), code)} />}
+      {readHandbook && claim !== "unconfirmed" && (
+        <LawsWeCheck laws={schoolLaws(school, open, loadRules(), loadDraftCards(), code)} claim={claim} voice="i" />
+      )}
 
-      {docs.length > 0 && (
+      {result && docs.length > 0 && (
         <section aria-labelledby="docs">
           <h2 id="docs" className="display text-[1.75rem] leading-tight">
-            {t("school.docsLabel")}
+            {docsHeading(result)}
           </h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {docs.map((doc) => (
@@ -298,7 +306,7 @@ export function StateSchool({ code, id }: { code: OtherState; id: string }) {
                 </a>
                 <DocFile doc={doc} />
                 <span className="text-[0.95rem] text-ink-soft">
-                  {t("school.checkedOn", { date: formatDate(doc.fetchedAt) })}. {whoseHandbook(doc, school.district)}
+                  {t("school.checkedOn", { date: formatDate(doc.fetchedAt) })}. {whoseDocument(doc, result, school.district, "i")}
                 </span>
               </li>
             ))}

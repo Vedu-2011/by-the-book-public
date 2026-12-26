@@ -152,6 +152,7 @@ describe("POST /api/check published examples", () => {
         rules: { [rule.id]: rule },
         scanned: false,
         pageLimit: 80,
+        notHandbook: false,
       },
     ]);
     expect(mocks.getCheckEngine).not.toHaveBeenCalled();

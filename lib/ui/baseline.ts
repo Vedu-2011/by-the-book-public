@@ -106,7 +106,7 @@ export function formatSeconds(seconds: number): string {
   return Number.isInteger(s) ? `${s} s` : `${s.toFixed(1)} s`;
 }
 
-/** One side of the home page strip "A plain chatbot next to By the Book" (whole-handbook test + cost at scale). */
+/** One side of the home page strip "Plain AI next to By the Book" (whole-handbook test + cost at scale). */
 export interface StripSide {
   foundKnown: number;
   ofKnown: number;

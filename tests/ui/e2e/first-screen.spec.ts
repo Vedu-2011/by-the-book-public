@@ -117,7 +117,7 @@ test("the chatbot strip says both numbers from baseline.json", async ({ page }) 
   await expect(strip).toContainText(`${bot.foundKnown} of ${bot.ofKnown}`);
   await expect(strip).toContainText(`${bot.flagsOnClean} of ${bot.ofClean}`);
   await expect(strip).toContainText(`${btb.flagsOnClean} of ${btb.ofClean}`);
-  await expect(strip).toContainText("I only show what anyone can check on the school's own page.");
+  await expect(strip).toContainText("What I do show, anyone can check on the school's own page.");
 });
 
 for (const route of ["/", "/judges", "/es", "/es/judges"]) {

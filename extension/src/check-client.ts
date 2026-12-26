@@ -67,6 +67,8 @@ export interface CheckResult {
   pagesRead: number;
   scanned: boolean;
   pageLimit: number | null;
+  /** A saved file that isn't a school handbook. */
+  notHandbook?: boolean;
 }
 
 export type CheckOutcome = { kind: "result"; result: CheckResult } | { kind: "error"; error: CheckError };
@@ -136,6 +138,7 @@ export async function runCheck(
           pagesRead: event.pagesRead,
           scanned: event.scanned === true,
           pageLimit: event.pageLimit ?? null,
+          notHandbook: event.notHandbook === true,
         },
       };
     }
@@ -260,12 +263,12 @@ export function toView(outcome: CheckOutcome, title: string, now: Date = new Dat
   if (result.scanned) return { kind: "cant_tell", title: checkText.scannedTitle, body: checkText.scannedBody };
 
   const pagesRead = plural(checkText.pagesRead, result.pagesRead);
-  const pageLimit = result.pageLimit ? fill(checkText.pageLimit, { n: result.pageLimit }) : null;
+  const pageLimit = result.pageLimit ? fill(result.notHandbook ? checkText.pageLimitFile : checkText.pageLimit, { n: result.pageLimit }) : null;
   const shown = result.findings
     .filter((f) => (f.level === "clear" || f.level === "possible") && result.rules[f.ruleId])
     .sort((a, b) => (a.level === b.level ? a.page - b.page : a.level === "clear" ? -1 : 1));
   if (shown.length === 0) {
-    return { kind: "none", title: checkText.noneTitle, body: `${checkText.noneBody} ${checkText.californiaLaw}`, pagesRead, pageLimit };
+    return { kind: "none", title: checkText.noneTitle, body: `${result.notHandbook ? checkText.noneBodyFile : checkText.noneBody} ${checkText.californiaLaw}`, pagesRead, pageLimit };
   }
 
   const clear = shown.filter((f) => f.level === "clear").length;

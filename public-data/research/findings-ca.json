@@ -1,5 +1,5 @@
 {
- "dataset_version": "1.2.2",
+ "dataset_version": "1.2.3",
  "state": "CA",
  "data_date": "2026-11-26",
  "built_from": "2026-11-30T04:45:19.990Z",
@@ -37,7 +37,7 @@
  ],
  "rows": [
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01100176002000",
    "school_name": "Lazear Charter Academy",
@@ -69,7 +69,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01100176002000",
    "school_name": "Lazear Charter Academy",
@@ -101,7 +101,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01316170131763",
    "school_name": "California School for the Deaf-Fremont",
@@ -133,7 +133,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611196090039",
    "school_name": "Franklin Elementary",
@@ -165,7 +165,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611430141655",
    "school_name": "Berkeley Independent Study K-8",
@@ -197,7 +197,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436056857",
    "school_name": "Martin Luther King Middle",
@@ -229,7 +229,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436056865",
    "school_name": "Willard Middle",
@@ -261,7 +261,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090187",
    "school_name": "Rosa Parks Environmental Science",
@@ -293,7 +293,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090195",
    "school_name": "Cragmont Elementary",
@@ -325,7 +325,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090211",
    "school_name": "Emerson Elementary",
@@ -357,7 +357,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090252",
    "school_name": "Ruth Acty Elementary",
@@ -389,7 +389,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090278",
    "school_name": "Sylvia Mendez Elementary",
@@ -421,7 +421,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090286",
    "school_name": "Malcolm X Elementary",
@@ -453,7 +453,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090294",
    "school_name": "Longfellow Arts and Technology Middle",
@@ -485,7 +485,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090302",
    "school_name": "Oxford Elementary at West Campus",
@@ -517,7 +517,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090310",
    "school_name": "Thousand Oaks Elementary",
@@ -549,7 +549,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436090328",
    "school_name": "Washington Elementary",
@@ -581,7 +581,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436097729",
    "school_name": "Berkeley Arts Magnet at Whittier",
@@ -613,7 +613,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01611436105316",
    "school_name": "John Muir Elementary",
@@ -645,7 +645,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01612006071906",
    "school_name": "Arroyo Seco Elementary",
@@ -677,7 +677,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01612006071906",
    "school_name": "Arroyo Seco Elementary",
@@ -709,7 +709,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01612596118608",
    "school_name": "ASCEND",
@@ -741,7 +741,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "01612596118608",
    "school_name": "ASCEND",
@@ -773,7 +773,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04100410139493",
    "school_name": "BASES Learning Center",
@@ -805,7 +805,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04100416069256",
    "school_name": "Butte County Special Education",
@@ -837,7 +837,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04614240118042",
    "school_name": "Forest Ranch Charter",
@@ -869,7 +869,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04614240121475",
    "school_name": "Sherwood Montessori",
@@ -901,7 +901,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04614996003198",
    "school_name": "Manzanita Elementary",
@@ -933,7 +933,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04615230110510",
    "school_name": "Golden Hills Elementary",
@@ -965,7 +965,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04615316113765",
    "school_name": "Children's Community Charter",
@@ -997,7 +997,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "04755076003156",
    "school_name": "McKinley Elementary",
@@ -1029,7 +1029,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "06615986057152",
    "school_name": "George T. Egling Middle",
@@ -1061,7 +1061,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "06615986057152",
    "school_name": "George T. Egling Middle",
@@ -1093,7 +1093,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07100740114470",
    "school_name": "Making Waves Academy",
@@ -1125,7 +1125,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07616550102376",
    "school_name": "Pioneer Elementary",
@@ -1157,7 +1157,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617136003768",
    "school_name": "M. H. Stanley Middle",
@@ -1189,7 +1189,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617136003792",
    "school_name": "Springhill Elementary",
@@ -1221,7 +1221,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617396003842",
    "school_name": "Las Juntas Elementary",
@@ -1253,7 +1253,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617546003958",
    "school_name": "Ayers Elementary",
@@ -1285,7 +1285,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617546004048",
    "school_name": "El Monte Elementary",
@@ -1317,7 +1317,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617880116863",
    "school_name": "Marina Vista Elementary",
@@ -1349,7 +1349,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617880125435",
    "school_name": "Martin Luther King Jr. Junior High",
@@ -1381,7 +1381,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886004527",
    "school_name": "Heights Elementary",
@@ -1413,7 +1413,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886004535",
    "school_name": "Highlands Elementary",
@@ -1445,7 +1445,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886004543",
    "school_name": "Los Medanos Elementary",
@@ -1477,7 +1477,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886004568",
    "school_name": "Parkside Elementary",
@@ -1509,7 +1509,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886004576",
    "school_name": "Willow Cove Elementary",
@@ -1541,7 +1541,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886061162",
    "school_name": "Hillview Junior High",
@@ -1573,7 +1573,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886084966",
    "school_name": "Rancho Medanos Junior High",
@@ -1605,7 +1605,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886098578",
    "school_name": "Foothill Elementary",
@@ -1637,7 +1637,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617886109383",
    "school_name": "Stoneman Elementary",
@@ -1669,7 +1669,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617960135434",
    "school_name": "West County Mandarin",
@@ -1701,7 +1701,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617960135434",
    "school_name": "West County Mandarin",
@@ -1733,7 +1733,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617960730325",
    "school_name": "Vista Independent Study / Virtual Academy",
@@ -1765,7 +1765,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617960730325",
    "school_name": "Vista Independent Study / Virtual Academy",
@@ -1797,7 +1797,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004600",
    "school_name": "Bayview Elementary",
@@ -1829,7 +1829,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004600",
    "school_name": "Bayview Elementary",
@@ -1861,7 +1861,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004659",
    "school_name": "Collins Elementary",
@@ -1893,7 +1893,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004659",
    "school_name": "Collins Elementary",
@@ -1925,7 +1925,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004667",
    "school_name": "Coronado Elementary",
@@ -1957,7 +1957,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004667",
    "school_name": "Coronado Elementary",
@@ -1989,7 +1989,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004691",
    "school_name": "Dover Elementary",
@@ -2021,7 +2021,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004691",
    "school_name": "Dover Elementary",
@@ -2053,7 +2053,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004733",
    "school_name": "Ellerhorst Elementary",
@@ -2085,7 +2085,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004733",
    "school_name": "Ellerhorst Elementary",
@@ -2117,7 +2117,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004741",
    "school_name": "Highland Elementary",
@@ -2149,7 +2149,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004741",
    "school_name": "Highland Elementary",
@@ -2181,7 +2181,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004758",
    "school_name": "Fairmont Elementary",
@@ -2213,7 +2213,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004758",
    "school_name": "Fairmont Elementary",
@@ -2245,7 +2245,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004766",
    "school_name": "Ford Elementary",
@@ -2277,7 +2277,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004766",
    "school_name": "Ford Elementary",
@@ -2309,7 +2309,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004774",
    "school_name": "Grant Elementary",
@@ -2341,7 +2341,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004774",
    "school_name": "Grant Elementary",
@@ -2373,7 +2373,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004782",
    "school_name": "Harding Elementary",
@@ -2405,7 +2405,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004782",
    "school_name": "Harding Elementary",
@@ -2437,7 +2437,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004808",
    "school_name": "Kensington Elementary",
@@ -2469,7 +2469,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004808",
    "school_name": "Kensington Elementary",
@@ -2501,7 +2501,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004824",
    "school_name": "Lake Elementary",
@@ -2533,7 +2533,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004824",
    "school_name": "Lake Elementary",
@@ -2565,7 +2565,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004832",
    "school_name": "Lincoln Elementary",
@@ -2597,7 +2597,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004832",
    "school_name": "Lincoln Elementary",
@@ -2629,7 +2629,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004840",
    "school_name": "Madera Elementary",
@@ -2661,7 +2661,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004840",
    "school_name": "Madera Elementary",
@@ -2693,7 +2693,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004857",
    "school_name": "Mira Vista Elementary",
@@ -2725,7 +2725,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004857",
    "school_name": "Mira Vista Elementary",
@@ -2757,7 +2757,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004865",
    "school_name": "Montalvin Manor Elementary",
@@ -2789,7 +2789,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004865",
    "school_name": "Montalvin Manor Elementary",
@@ -2821,7 +2821,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004873",
    "school_name": "Murphy Elementary",
@@ -2853,7 +2853,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004873",
    "school_name": "Murphy Elementary",
@@ -2885,7 +2885,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004881",
    "school_name": "Nystrom Elementary",
@@ -2917,7 +2917,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004881",
    "school_name": "Nystrom Elementary",
@@ -2949,7 +2949,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004899",
    "school_name": "Olinda Elementary",
@@ -2981,7 +2981,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004899",
    "school_name": "Olinda Elementary",
@@ -3013,7 +3013,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004907",
    "school_name": "Peres Elementary",
@@ -3045,7 +3045,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004907",
    "school_name": "Peres Elementary",
@@ -3077,7 +3077,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004915",
    "school_name": "Martin Luther King, Jr. Elementary",
@@ -3109,7 +3109,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004915",
    "school_name": "Martin Luther King, Jr. Elementary",
@@ -3141,7 +3141,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004931",
    "school_name": "Riverside Elementary",
@@ -3173,7 +3173,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004931",
    "school_name": "Riverside Elementary",
@@ -3205,7 +3205,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004956",
    "school_name": "Shannon Elementary",
@@ -3237,7 +3237,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004956",
    "school_name": "Shannon Elementary",
@@ -3269,7 +3269,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004964",
    "school_name": "Sheldon Elementary",
@@ -3301,7 +3301,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004964",
    "school_name": "Sheldon Elementary",
@@ -3333,7 +3333,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004972",
    "school_name": "Stege Elementary",
@@ -3365,7 +3365,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004972",
    "school_name": "Stege Elementary",
@@ -3397,7 +3397,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004980",
    "school_name": "Stewart Elementary",
@@ -3429,7 +3429,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004980",
    "school_name": "Stewart Elementary",
@@ -3461,7 +3461,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004998",
    "school_name": "Tara Hills Elementary",
@@ -3493,7 +3493,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966004998",
    "school_name": "Tara Hills Elementary",
@@ -3525,7 +3525,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005003",
    "school_name": "Valley View Elementary",
@@ -3557,7 +3557,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005003",
    "school_name": "Valley View Elementary",
@@ -3589,7 +3589,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005011",
    "school_name": "Verde Elementary",
@@ -3621,7 +3621,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005011",
    "school_name": "Verde Elementary",
@@ -3653,7 +3653,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005037",
    "school_name": "Washington Elementary",
@@ -3685,7 +3685,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005037",
    "school_name": "Washington Elementary",
@@ -3717,7 +3717,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005045",
    "school_name": "Michelle Obama Elementary",
@@ -3749,7 +3749,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966005045",
    "school_name": "Michelle Obama Elementary",
@@ -3781,7 +3781,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966057210",
    "school_name": "Edward M. Downer Elementary",
@@ -3813,7 +3813,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966057210",
    "school_name": "Edward M. Downer Elementary",
@@ -3845,7 +3845,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966061170",
    "school_name": "Betty Reid Soskin Middle",
@@ -3877,7 +3877,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966061170",
    "school_name": "Betty Reid Soskin Middle",
@@ -3909,7 +3909,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966097141",
    "school_name": "Lupine Hills Elementary",
@@ -3941,7 +3941,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966097141",
    "school_name": "Lupine Hills Elementary",
@@ -3973,7 +3973,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966099717",
    "school_name": "Ohlone Elementary",
@@ -4005,7 +4005,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966099717",
    "school_name": "Ohlone Elementary",
@@ -4037,7 +4037,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966112015",
    "school_name": "Hanna Ranch Elementary",
@@ -4069,7 +4069,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966112015",
    "school_name": "Hanna Ranch Elementary",
@@ -4101,7 +4101,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966114086",
    "school_name": "Harbour Way Elementary Community Day",
@@ -4133,7 +4133,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966114086",
    "school_name": "Harbour Way Elementary Community Day",
@@ -4165,7 +4165,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966114094",
    "school_name": "Cesar E. Chavez Elementary",
@@ -4197,7 +4197,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966114094",
    "school_name": "Cesar E. Chavez Elementary",
@@ -4229,7 +4229,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966119515",
    "school_name": "Hercules Middle",
@@ -4261,7 +4261,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07617966119515",
    "school_name": "Hercules Middle",
@@ -4293,7 +4293,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618040102566",
    "school_name": "Hidden Hills Elementary",
@@ -4325,7 +4325,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618040108324",
    "school_name": "Windemere Ranch Middle",
@@ -4357,7 +4357,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618040109173",
    "school_name": "Quail Run Elementary",
@@ -4389,7 +4389,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618040113589",
    "school_name": "Live Oak Elementary",
@@ -4421,7 +4421,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618040116541",
    "school_name": "Gale Ranch Middle",
@@ -4453,7 +4453,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618040119032",
    "school_name": "Creekside Elementary",
@@ -4485,7 +4485,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618040132902",
    "school_name": "Bella Vista Elementary",
@@ -4517,7 +4517,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005060",
    "school_name": "Alamo Elementary",
@@ -4549,7 +4549,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005078",
    "school_name": "Charlotte Wood Middle",
@@ -4581,7 +4581,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005086",
    "school_name": "Country Club Elementary",
@@ -4613,7 +4613,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005094",
    "school_name": "Green Valley Elementary",
@@ -4645,7 +4645,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005102",
    "school_name": "John Baldwin Elementary",
@@ -4677,7 +4677,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005110",
    "school_name": "Los Cerros Middle",
@@ -4709,7 +4709,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005128",
    "school_name": "Montair Elementary",
@@ -4741,7 +4741,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005136",
    "school_name": "Rancho Romero Elementary",
@@ -4773,7 +4773,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005144",
    "school_name": "Stone Valley Middle",
@@ -4805,7 +4805,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046005151",
    "school_name": "Vista Grande Elementary",
@@ -4837,7 +4837,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046066591",
    "school_name": "Neil A. Armstrong Elementary",
@@ -4869,7 +4869,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046071039",
    "school_name": "Walt Disney Elementary",
@@ -4901,7 +4901,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046089130",
    "school_name": "Twin Creeks Elementary",
@@ -4933,7 +4933,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046096036",
    "school_name": "Greenbrook Elementary",
@@ -4965,7 +4965,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046097158",
    "school_name": "Montevideo Elementary",
@@ -4997,7 +4997,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046097166",
    "school_name": "Pine Valley Middle",
@@ -5029,7 +5029,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046100952",
    "school_name": "Bollinger Canyon Elementary",
@@ -5061,7 +5061,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046108161",
    "school_name": "Golden View Elementary",
@@ -5093,7 +5093,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046110449",
    "school_name": "Sycamore Valley Elementary",
@@ -5125,7 +5125,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046110449",
    "school_name": "Sycamore Valley Elementary",
@@ -5157,7 +5157,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046110449",
    "school_name": "Sycamore Valley Elementary",
@@ -5189,7 +5189,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046113336",
    "school_name": "Iron Horse Middle",
@@ -5221,7 +5221,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046114326",
    "school_name": "Tassajara Hills Elementary",
@@ -5253,7 +5253,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046117451",
    "school_name": "Diablo Vista Middle",
@@ -5285,7 +5285,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "07618046117485",
    "school_name": "Coyote Creek Elementary",
@@ -5317,7 +5317,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "09619296005599",
    "school_name": "Charles F. Brown Elementary",
@@ -5349,7 +5349,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "09737836005623",
    "school_name": "Northside Elementary",
@@ -5381,7 +5381,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10622400113142",
    "school_name": "Ronald W. Reagan Elementary",
@@ -5413,7 +5413,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10622400114587",
    "school_name": "Island Community Day",
@@ -5445,7 +5445,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10622406006704",
    "school_name": "Lincoln Elementary",
@@ -5477,7 +5477,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10622406006712",
    "school_name": "Roosevelt Elementary",
@@ -5509,7 +5509,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10622406006720",
    "school_name": "Washington Elementary",
@@ -5541,7 +5541,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10622406114805",
    "school_name": "Central Valley Home",
@@ -5573,7 +5573,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10767781030774",
    "school_name": "W.E.B. DuBois Public Charter",
@@ -5605,7 +5605,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10767786005748",
    "school_name": "American Union Elementary",
@@ -5637,7 +5637,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10767786006605",
    "school_name": "West Fresno Elementary",
@@ -5669,7 +5669,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "10767786006613",
    "school_name": "West Fresno Middle",
@@ -5701,7 +5701,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "12626870124263",
    "school_name": "Laurel Tree Charter",
@@ -5733,7 +5733,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "15633886104772",
    "school_name": "Piute Mountain Elementary",
@@ -5765,7 +5765,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "15636696009781",
    "school_name": "Midway Elementary",
@@ -5797,7 +5797,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639586010482",
    "school_name": "Kit Carson Elementary",
@@ -5829,7 +5829,7 @@
    "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639586113120",
    "school_name": "Mid Valley Alternative Charter",
@@ -5861,7 +5861,7 @@
    "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639900116699",
    "school_name": "Frontier Elementary",
@@ -5893,7 +5893,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639900116699",
    "school_name": "Frontier Elementary",
@@ -5925,7 +5925,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639900116699",
    "school_name": "Frontier Elementary",
@@ -5957,7 +5957,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639906010557",
    "school_name": "Pioneer Elementary",
@@ -5989,7 +5989,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639906010557",
    "school_name": "Pioneer Elementary",
@@ -6021,7 +6021,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639906010557",
    "school_name": "Pioneer Elementary",
@@ -6053,7 +6053,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639906110233",
    "school_name": "Pioneer Middle",
@@ -6085,7 +6085,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639906110233",
    "school_name": "Pioneer Middle",
@@ -6117,7 +6117,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "16639906110233",
    "school_name": "Pioneer Middle",
@@ -6149,7 +6149,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "18641136010748",
    "school_name": "Johnstonville Elementary",
@@ -6181,7 +6181,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19101990128025",
    "school_name": "Lashon Academy",
@@ -6213,7 +6213,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19101990128025",
    "school_name": "Lashon Academy",
@@ -6245,7 +6245,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19101990139170",
    "school_name": "Lashon Academy City",
@@ -6277,7 +6277,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19101990139170",
    "school_name": "Lashon Academy City",
@@ -6309,7 +6309,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19642126010953",
    "school_name": "Burbank (Luther) Elementary",
@@ -6341,7 +6341,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19644366012595",
    "school_name": "Sierra Vista Middle",
@@ -6373,7 +6373,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647330111518",
    "school_name": "Alliance Jack H. Skirball Middle",
@@ -6405,7 +6405,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647330121079",
    "school_name": "Ararat Charter",
@@ -6437,7 +6437,7 @@
    "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647330121079",
    "school_name": "Ararat Charter",
@@ -6469,7 +6469,7 @@
    "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647336120471",
    "school_name": "Puente Charter",
@@ -6501,7 +6501,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647336120471",
    "school_name": "Puente Charter",
@@ -6533,7 +6533,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647336120471",
    "school_name": "Puente Charter",
@@ -6565,7 +6565,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647336120471",
    "school_name": "Puente Charter",
@@ -6597,7 +6597,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647336120471",
    "school_name": "Puente Charter",
@@ -6629,7 +6629,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19647336120471",
    "school_name": "Puente Charter",
@@ -6661,7 +6661,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19649646022529",
    "school_name": "Valentine Elementary",
@@ -6693,7 +6693,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19650946023527",
    "school_name": "San Jose Charter Academy",
@@ -6725,7 +6725,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734370141648",
    "school_name": "Compton Virtual Academy",
@@ -6757,7 +6757,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734370141648",
    "school_name": "Compton Virtual Academy",
@@ -6789,7 +6789,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734371996057",
    "school_name": "Thurgood Marshall",
@@ -6821,7 +6821,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734371996057",
    "school_name": "Thurgood Marshall",
@@ -6853,7 +6853,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012231",
    "school_name": "Bursch Elementary",
@@ -6885,7 +6885,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012231",
    "school_name": "Bursch Elementary",
@@ -6917,7 +6917,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012256",
    "school_name": "Dickison Elementary",
@@ -6949,7 +6949,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012256",
    "school_name": "Dickison Elementary",
@@ -6981,7 +6981,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012264",
    "school_name": "Ronald E. McNair Elementary",
@@ -7013,7 +7013,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012264",
    "school_name": "Ronald E. McNair Elementary",
@@ -7045,7 +7045,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012272",
    "school_name": "Emerson Elementary",
@@ -7077,7 +7077,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012272",
    "school_name": "Emerson Elementary",
@@ -7109,7 +7109,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012280",
    "school_name": "Foster Elementary",
@@ -7141,7 +7141,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012280",
    "school_name": "Foster Elementary",
@@ -7173,7 +7173,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012298",
    "school_name": "Jefferson Elementary",
@@ -7205,7 +7205,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012298",
    "school_name": "Jefferson Elementary",
@@ -7237,7 +7237,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012306",
    "school_name": "Kelly Elementary",
@@ -7269,7 +7269,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012306",
    "school_name": "Kelly Elementary",
@@ -7301,7 +7301,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012314",
    "school_name": "Robert F. Kennedy Elementary",
@@ -7333,7 +7333,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012314",
    "school_name": "Robert F. Kennedy Elementary",
@@ -7365,7 +7365,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012322",
    "school_name": "Laurel Street Elementary",
@@ -7397,7 +7397,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012322",
    "school_name": "Laurel Street Elementary",
@@ -7429,7 +7429,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012348",
    "school_name": "Longfellow Elementary",
@@ -7461,7 +7461,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012348",
    "school_name": "Longfellow Elementary",
@@ -7493,7 +7493,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012355",
    "school_name": "Mayo Elementary",
@@ -7525,7 +7525,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012355",
    "school_name": "Mayo Elementary",
@@ -7557,7 +7557,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012389",
    "school_name": "Roosevelt Elementary",
@@ -7589,7 +7589,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012389",
    "school_name": "Roosevelt Elementary",
@@ -7621,7 +7621,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012397",
    "school_name": "Rosecrans Elementary",
@@ -7653,7 +7653,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012397",
    "school_name": "Rosecrans Elementary",
@@ -7685,7 +7685,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012405",
    "school_name": "Tibby Elementary",
@@ -7717,7 +7717,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012405",
    "school_name": "Tibby Elementary",
@@ -7749,7 +7749,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012413",
    "school_name": "Washington Elementary",
@@ -7781,7 +7781,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376012413",
    "school_name": "Washington Elementary",
@@ -7813,7 +7813,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376013478",
    "school_name": "McKinley Elementary",
@@ -7845,7 +7845,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376013478",
    "school_name": "McKinley Elementary",
@@ -7877,7 +7877,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376013494",
    "school_name": "Ralph Bunche Elementary",
@@ -7909,7 +7909,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376013494",
    "school_name": "Ralph Bunche Elementary",
@@ -7941,7 +7941,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376023741",
    "school_name": "Anderson Elementary",
@@ -7973,7 +7973,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376023741",
    "school_name": "Anderson Elementary",
@@ -8005,7 +8005,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376023758",
    "school_name": "Carver Elementary",
@@ -8037,7 +8037,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376023758",
    "school_name": "Carver Elementary",
@@ -8069,7 +8069,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376023782",
    "school_name": "Martin Luther King Elementary",
@@ -8101,7 +8101,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376023782",
    "school_name": "Martin Luther King Elementary",
@@ -8133,7 +8133,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376057558",
    "school_name": "Bunche Middle",
@@ -8165,7 +8165,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376057558",
    "school_name": "Bunche Middle",
@@ -8197,7 +8197,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376057582",
    "school_name": "Whaley Middle",
@@ -8229,7 +8229,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376057582",
    "school_name": "Whaley Middle",
@@ -8261,7 +8261,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376057590",
    "school_name": "Early College Middle",
@@ -8293,7 +8293,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376057590",
    "school_name": "Early College Middle",
@@ -8325,7 +8325,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376066732",
    "school_name": "Davis Middle",
@@ -8357,7 +8357,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376066732",
    "school_name": "Davis Middle",
@@ -8389,7 +8389,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376114441",
    "school_name": "Compton Community Day Middle",
@@ -8421,7 +8421,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376114441",
    "school_name": "Compton Community Day Middle",
@@ -8453,7 +8453,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376120877",
    "school_name": "Clinton, William Jefferson",
@@ -8485,7 +8485,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734376120877",
    "school_name": "Clinton, William Jefferson",
@@ -8517,7 +8517,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "19734456014369",
    "school_name": "Sparks Elementary",
@@ -8549,7 +8549,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "21654336024673",
    "school_name": "Ross Elementary",
@@ -8581,7 +8581,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "21654586058622",
    "school_name": "James B. Davidson Middle",
@@ -8613,7 +8613,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "21654586058622",
    "school_name": "James B. Davidson Middle",
@@ -8645,7 +8645,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "21654586058622",
    "school_name": "James B. Davidson Middle",
@@ -8677,7 +8677,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "22655320125823",
    "school_name": "Sierra Foothill Charter",
@@ -8709,7 +8709,7 @@
    "note": "The sentence sets a general standard for when a suspension may be given, not a list of reasons that names disruption or defiance; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24102492430148",
    "school_name": "Valley Merced Community",
@@ -8741,7 +8741,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24102492430163",
    "school_name": "Valley Los Banos Community",
@@ -8773,7 +8773,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24102492430171",
    "school_name": "Valley Atwater Community",
@@ -8805,7 +8805,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24657556025530",
    "school_name": "Charleston Elementary",
@@ -8837,7 +8837,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24657556025530",
    "school_name": "Charleston Elementary",
@@ -8869,7 +8869,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24657556025530",
    "school_name": "Charleston Elementary",
@@ -8901,7 +8901,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24657716105647",
    "school_name": "Allan Peterson Elementary",
@@ -8933,7 +8933,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "24658396025795",
    "school_name": "Snelling-Merced Falls Elementary",
@@ -8965,7 +8965,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27661346026496",
    "school_name": "Robert Down Elementary",
@@ -8997,7 +8997,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27661346026496",
    "school_name": "Robert Down Elementary",
@@ -9029,7 +9029,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27662336026702",
    "school_name": "San Benancio Middle",
@@ -9061,7 +9061,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27662336026702",
    "school_name": "San Benancio Middle",
@@ -9093,7 +9093,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27662336026710",
    "school_name": "Washington Elementary",
@@ -9125,7 +9125,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27662336026710",
    "school_name": "Washington Elementary",
@@ -9157,7 +9157,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27662336092688",
    "school_name": "Toro Park Elementary",
@@ -9189,7 +9189,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "27662336092688",
    "school_name": "Toro Park Elementary",
@@ -9221,7 +9221,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028211",
    "school_name": "A. G. Cook Elementary",
@@ -9253,7 +9253,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028229",
    "school_name": "Agnes Ware Stanley Elementary",
@@ -9285,7 +9285,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028252",
    "school_name": "Brookhurst Elementary",
@@ -9317,7 +9317,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028260",
    "school_name": "Bryant Elementary",
@@ -9349,7 +9349,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028278",
    "school_name": "C. C. Violette Elementary",
@@ -9381,7 +9381,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028294",
    "school_name": "Clinton Elementary",
@@ -9413,7 +9413,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028310",
    "school_name": "Dwight D. Eisenhower Elementary",
@@ -9445,7 +9445,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028328",
    "school_name": "Earl Warren Elementary",
@@ -9477,7 +9477,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028336",
    "school_name": "Edward Russell Elementary",
@@ -9509,7 +9509,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028344",
    "school_name": "Ernest O. Lawrence Elementary",
@@ -9541,7 +9541,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028369",
    "school_name": "Ethan B. Allen Elementary",
@@ -9573,7 +9573,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028377",
    "school_name": "Ethel M. Evans Elementary",
@@ -9605,7 +9605,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028385",
    "school_name": "Excelsior Elementary",
@@ -9637,7 +9637,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028393",
    "school_name": "Faylane Elementary",
@@ -9669,7 +9669,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028401",
    "school_name": "Garden Park Elementary",
@@ -9701,7 +9701,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028419",
    "school_name": "Genevieve M. Crosby Elementary",
@@ -9733,7 +9733,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028427",
    "school_name": "Patton Elementary",
@@ -9765,7 +9765,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028435",
    "school_name": "Gilbert Elementary",
@@ -9797,7 +9797,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028443",
    "school_name": "Heritage Elementary",
@@ -9829,7 +9829,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028484",
    "school_name": "James Monroe Elementary",
@@ -9861,7 +9861,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028500",
    "school_name": "Enders Elementary",
@@ -9893,7 +9893,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028518",
    "school_name": "John Marshall Elementary",
@@ -9925,7 +9925,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028526",
    "school_name": "John Murdy Elementary",
@@ -9957,7 +9957,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028542",
    "school_name": "Leo Carrillo Elementary",
@@ -9989,7 +9989,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028575",
    "school_name": "Linton T. Simmons Elementary",
@@ -10021,7 +10021,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028583",
    "school_name": "Louis G. Zeyen Elementary",
@@ -10053,7 +10053,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028609",
    "school_name": "Loyal Barker Elementary",
@@ -10085,7 +10085,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028633",
    "school_name": "Mark Twain Special Center",
@@ -10117,7 +10117,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028641",
    "school_name": "Merton E. Hill Elementary",
@@ -10149,7 +10149,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028658",
    "school_name": "Mitchell Elementary",
@@ -10181,7 +10181,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028666",
    "school_name": "Morningside Elementary",
@@ -10213,7 +10213,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028674",
    "school_name": "Newhope Elementary",
@@ -10245,7 +10245,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028682",
    "school_name": "Ocia A. Peters Elementary",
@@ -10277,7 +10277,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028690",
    "school_name": "Parkview Elementary",
@@ -10309,7 +10309,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028708",
    "school_name": "Post Elementary",
@@ -10341,7 +10341,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028716",
    "school_name": "R. F. Hazard Elementary",
@@ -10373,7 +10373,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028724",
    "school_name": "Riverdale Elementary",
@@ -10405,7 +10405,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028732",
    "school_name": "Frank and Irene Palomino Elementary",
@@ -10437,7 +10437,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028765",
    "school_name": "Stanford Elementary",
@@ -10469,7 +10469,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028781",
    "school_name": "Sunnyside Elementary",
@@ -10501,7 +10501,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028799",
    "school_name": "Susan B. Anthony Elementary",
@@ -10533,7 +10533,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028807",
    "school_name": "Thomas Paine Elementary",
@@ -10565,7 +10565,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028815",
    "school_name": "Wakeham Elementary",
@@ -10597,7 +10597,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226028823",
    "school_name": "Woodbury Elementary",
@@ -10629,7 +10629,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665226085294",
    "school_name": "Mamie L. Northcutt Elementary",
@@ -10661,7 +10661,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30665300134221",
    "school_name": "Kinetic Academy",
@@ -10693,7 +10693,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30666216097364",
    "school_name": "Anaheim Hills Elementary",
@@ -10725,7 +10725,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30736503030467",
    "school_name": "Alternative Education-San Joaquin High",
@@ -10757,7 +10757,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30736503030467",
    "school_name": "Alternative Education-San Joaquin High",
@@ -10789,7 +10789,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "30736503030467",
    "school_name": "Alternative Education-San Joaquin High",
@@ -10821,7 +10821,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "31669106111959",
    "school_name": "Vencil Brown Elementary",
@@ -10853,7 +10853,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "31669106111959",
    "school_name": "Vencil Brown Elementary",
@@ -10885,7 +10885,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "33103300162792",
    "school_name": "Vista Lago Global Academy",
@@ -10917,7 +10917,7 @@
    "note": "The sentence is about conduct on the school bus, so \"suspension\" may mean suspension from riding the bus, not from school; a person needs to read it. Treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "33670820102780",
    "school_name": "Diamond Valley Middle",
@@ -10949,7 +10949,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "33670820135251",
    "school_name": "Hemet Elementary",
@@ -10981,7 +10981,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "33670826106728",
    "school_name": "Valle Vista Elementary",
@@ -11013,7 +11013,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "33672070101170",
    "school_name": "California Military Institute",
@@ -11045,7 +11045,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34674390106898",
    "school_name": "The Language Academy of Sacramento",
@@ -11077,7 +11077,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34674390121665",
    "school_name": "Yav Pem Suab Academy - Preparing for the Future Charter",
@@ -11109,7 +11109,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34674390121665",
    "school_name": "Yav Pem Suab Academy - Preparing for the Future Charter",
@@ -11141,7 +11141,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34752830102277",
    "school_name": "Witter Ranch Elementary",
@@ -11173,7 +11173,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34752830135194",
    "school_name": "Paso Verde",
@@ -11205,7 +11205,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765050106450",
    "school_name": "Regency Park Elementary",
@@ -11237,7 +11237,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765050106450",
    "school_name": "Regency Park Elementary",
@@ -11269,7 +11269,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765050108795",
    "school_name": "Creative Connections Arts Academy",
@@ -11301,7 +11301,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765050108795",
    "school_name": "Creative Connections Arts Academy",
@@ -11333,7 +11333,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765050142380",
    "school_name": "Northlake TK-8",
@@ -11365,7 +11365,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765050142380",
    "school_name": "Northlake TK-8",
@@ -11397,7 +11397,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765053430634",
    "school_name": "Keema School for Independent Study",
@@ -11429,7 +11429,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765053430634",
    "school_name": "Keema School for Independent Study",
@@ -11461,7 +11461,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056032932",
    "school_name": "Del Paso Heights Elementary",
@@ -11493,7 +11493,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056032932",
    "school_name": "Del Paso Heights Elementary",
@@ -11525,7 +11525,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056032940",
    "school_name": "Fairbanks Elementary",
@@ -11557,7 +11557,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056032940",
    "school_name": "Fairbanks Elementary",
@@ -11589,7 +11589,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056032957",
    "school_name": "Garden Valley Elementary",
@@ -11621,7 +11621,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056032957",
    "school_name": "Garden Valley Elementary",
@@ -11653,7 +11653,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033336",
    "school_name": "Smythe Academy of Arts and Sciences",
@@ -11685,7 +11685,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033336",
    "school_name": "Smythe Academy of Arts and Sciences",
@@ -11717,7 +11717,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033351",
    "school_name": "D. W. Babcock Elementary",
@@ -11749,7 +11749,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033351",
    "school_name": "D. W. Babcock Elementary",
@@ -11781,7 +11781,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033385",
    "school_name": "Hagginwood Elementary",
@@ -11813,7 +11813,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033385",
    "school_name": "Hagginwood Elementary",
@@ -11845,7 +11845,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033419",
    "school_name": "Hazel Strauch Elementary",
@@ -11877,7 +11877,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033419",
    "school_name": "Hazel Strauch Elementary",
@@ -11909,7 +11909,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033419",
    "school_name": "Hazel Strauch Elementary",
@@ -11941,7 +11941,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033419",
    "school_name": "Hazel Strauch Elementary",
@@ -11973,7 +11973,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033419",
    "school_name": "Hazel Strauch Elementary",
@@ -12005,7 +12005,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033419",
    "school_name": "Hazel Strauch Elementary",
@@ -12037,7 +12037,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033427",
    "school_name": "Michael J. Castori Elementary",
@@ -12069,7 +12069,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033427",
    "school_name": "Michael J. Castori Elementary",
@@ -12101,7 +12101,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033435",
    "school_name": "Las Palmas Elementary",
@@ -12133,7 +12133,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033435",
    "school_name": "Las Palmas Elementary",
@@ -12165,7 +12165,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033443",
    "school_name": "Northwood Elementary",
@@ -12197,7 +12197,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033443",
    "school_name": "Northwood Elementary",
@@ -12229,7 +12229,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033450",
    "school_name": "Woodlake Elementary",
@@ -12261,7 +12261,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033450",
    "school_name": "Woodlake Elementary",
@@ -12293,7 +12293,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033476",
    "school_name": "Warren A. Allison Elementary",
@@ -12325,7 +12325,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033476",
    "school_name": "Warren A. Allison Elementary",
@@ -12357,7 +12357,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033484",
    "school_name": "Dry Creek Elementary",
@@ -12389,7 +12389,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033484",
    "school_name": "Dry Creek Elementary",
@@ -12421,7 +12421,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033492",
    "school_name": "Frontier Elementary",
@@ -12453,7 +12453,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033492",
    "school_name": "Frontier Elementary",
@@ -12485,7 +12485,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033500",
    "school_name": "F. C. Joyce TK-8",
@@ -12517,7 +12517,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033500",
    "school_name": "F. C. Joyce TK-8",
@@ -12549,7 +12549,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033518",
    "school_name": "Hillsdale Elementary",
@@ -12581,7 +12581,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033518",
    "school_name": "Hillsdale Elementary",
@@ -12613,7 +12613,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033526",
    "school_name": "Kohler TK-8",
@@ -12645,7 +12645,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033526",
    "school_name": "Kohler TK-8",
@@ -12677,7 +12677,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033542",
    "school_name": "Madison Elementary",
@@ -12709,7 +12709,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033542",
    "school_name": "Madison Elementary",
@@ -12741,7 +12741,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033559",
    "school_name": "Oakdale TK-8",
@@ -12773,7 +12773,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033559",
    "school_name": "Oakdale TK-8",
@@ -12805,7 +12805,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033575",
    "school_name": "Orchard Elementary",
@@ -12837,7 +12837,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033575",
    "school_name": "Orchard Elementary",
@@ -12869,7 +12869,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033583",
    "school_name": "Pioneer TK-8",
@@ -12901,7 +12901,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033583",
    "school_name": "Pioneer TK-8",
@@ -12933,7 +12933,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033609",
    "school_name": "Sierra View Elementary",
@@ -12965,7 +12965,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033609",
    "school_name": "Sierra View Elementary",
@@ -12997,7 +12997,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033617",
    "school_name": "Village TK-8",
@@ -13029,7 +13029,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033617",
    "school_name": "Village TK-8",
@@ -13061,7 +13061,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033633",
    "school_name": "Westside Elementary",
@@ -13093,7 +13093,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056033633",
    "school_name": "Westside Elementary",
@@ -13125,7 +13125,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056066682",
    "school_name": "Woodridge Elementary",
@@ -13157,7 +13157,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056066682",
    "school_name": "Woodridge Elementary",
@@ -13189,7 +13189,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056105985",
    "school_name": "Ridgepoint TK-8",
@@ -13221,7 +13221,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056105985",
    "school_name": "Ridgepoint TK-8",
@@ -13253,7 +13253,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056112064",
    "school_name": "Foothill Oaks Elementary",
@@ -13285,7 +13285,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "34765056112064",
    "school_name": "Foothill Oaks Elementary",
@@ -13317,7 +13317,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36678436036552",
    "school_name": "McKinley Elementary",
@@ -13349,7 +13349,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36678436036586",
    "school_name": "Smiley Elementary",
@@ -13381,7 +13381,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36678436067060",
    "school_name": "Kingsbury Elementary",
@@ -13413,7 +13413,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36678436108179",
    "school_name": "Arroyo Verde Elementary",
@@ -13445,7 +13445,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36678760137935",
    "school_name": "Savant Preparatory Academy of Business",
@@ -13477,7 +13477,7 @@
    "note": "The suspension is for behavior “posing a serious disruption”, which may describe other acts rather than disruption or defiance itself; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750690141606",
    "school_name": "Upland Flex Academy",
@@ -13509,7 +13509,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037204",
    "school_name": "Baldy View Elementary",
@@ -13541,7 +13541,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037204",
    "school_name": "Baldy View Elementary",
@@ -13573,7 +13573,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037204",
    "school_name": "Baldy View Elementary",
@@ -13605,7 +13605,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037212",
    "school_name": "Cabrillo Elementary",
@@ -13637,7 +13637,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037220",
    "school_name": "Citrus Elementary",
@@ -13669,7 +13669,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037238",
    "school_name": "Foothill Knolls Academy of Innovation",
@@ -13701,7 +13701,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037246",
    "school_name": "Magnolia Elementary",
@@ -13733,7 +13733,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037246",
    "school_name": "Magnolia Elementary",
@@ -13765,7 +13765,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037261",
    "school_name": "Sierra Vista Elementary",
@@ -13797,7 +13797,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037279",
    "school_name": "Sycamore Elementary",
@@ -13829,7 +13829,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037279",
    "school_name": "Sycamore Elementary",
@@ -13861,7 +13861,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037287",
    "school_name": "Upland Elementary",
@@ -13893,7 +13893,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037295",
    "school_name": "Upland Academy of the Arts",
@@ -13925,7 +13925,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696037311",
    "school_name": "Valencia Elementary",
@@ -13957,7 +13957,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696109573",
    "school_name": "Pepper Tree Elementary",
@@ -13989,7 +13989,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696109573",
    "school_name": "Pepper Tree Elementary",
@@ -14021,7 +14021,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "36750696109573",
    "school_name": "Pepper Tree Elementary",
@@ -14053,7 +14053,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37103716119119",
    "school_name": "Literacy First Charter",
@@ -14085,7 +14085,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37103716119119",
    "school_name": "Literacy First Charter",
@@ -14117,7 +14117,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37680230105957",
    "school_name": "Liberty Elementary",
@@ -14149,7 +14149,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37680230138073",
    "school_name": "Learning Choice Academy - Chula Vista",
@@ -14181,7 +14181,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37680236037881",
    "school_name": "Cook (Hazel Goes) Elementary",
@@ -14213,7 +14213,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37680236037881",
    "school_name": "Cook (Hazel Goes) Elementary",
@@ -14245,7 +14245,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37680236115646",
    "school_name": "Casillas (Joseph) Elementary",
@@ -14277,7 +14277,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37680236116396",
    "school_name": "Marshall (Thurgood) Elementary",
@@ -14309,7 +14309,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37681146096515",
    "school_name": "San Onofre Elementary",
@@ -14341,7 +14341,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37681300139063",
    "school_name": "The Learning Choice Academy - East County",
@@ -14373,7 +14373,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37682960102822",
    "school_name": "Stone Ranch Elementary",
@@ -14405,7 +14405,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683380106799",
    "school_name": "Learning Choice Academy",
@@ -14437,7 +14437,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386039259",
    "school_name": "Birney Elementary",
@@ -14469,7 +14469,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386039259",
    "school_name": "Birney Elementary",
@@ -14501,7 +14501,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386039259",
    "school_name": "Birney Elementary",
@@ -14533,7 +14533,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386039283",
    "school_name": "Burbank Elementary",
@@ -14565,7 +14565,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386039655",
    "school_name": "Garfield Elementary",
@@ -14597,7 +14597,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386039812",
    "school_name": "Keiller Leadership Academy",
@@ -14629,7 +14629,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386039978",
    "school_name": "McKinley Elementary",
@@ -14661,7 +14661,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386040166",
    "school_name": "Silver Gate Elementary",
@@ -14693,7 +14693,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37683386096879",
    "school_name": "Dailard Elementary",
@@ -14725,7 +14725,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37684520128223",
    "school_name": "Bella Mente Montessori Academy",
@@ -14757,7 +14757,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37684523730942",
    "school_name": "Guajome Park Academy Charter",
@@ -14789,7 +14789,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "37684526108708",
    "school_name": "Empresa Elementary",
@@ -14821,7 +14821,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39103973930476",
    "school_name": "Venture Academy",
@@ -14853,7 +14853,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850100560",
    "school_name": "Lois E. Borchardt Elementary",
@@ -14885,7 +14885,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850102632",
    "school_name": "Ansel Adams",
@@ -14917,7 +14917,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850108209",
    "school_name": "Ellerth E. Larson Elementary",
@@ -14949,7 +14949,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850108217",
    "school_name": "Manlio Silva Elementary",
@@ -14981,7 +14981,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850111286",
    "school_name": "George Lincoln Mosher",
@@ -15013,7 +15013,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850111419",
    "school_name": "Woodbridge",
@@ -15045,7 +15045,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850116608",
    "school_name": "Podesta Ranch Elementary",
@@ -15077,7 +15077,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850125369",
    "school_name": "Turner Academy",
@@ -15109,7 +15109,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685850139261",
    "school_name": "Valley Robotics Academy",
@@ -15141,7 +15141,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685853930344",
    "school_name": "Independence",
@@ -15173,7 +15173,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042055",
    "school_name": "Davis Elementary",
@@ -15205,7 +15205,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042063",
    "school_name": "Elkhorn",
@@ -15237,7 +15237,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042071",
    "school_name": "Erma B. Reese Elementary",
@@ -15269,7 +15269,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042097",
    "school_name": "George Washington Elementary",
@@ -15301,7 +15301,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042121",
    "school_name": "Houston",
@@ -15333,7 +15333,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042139",
    "school_name": "Lakewood Elementary",
@@ -15365,7 +15365,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042147",
    "school_name": "Lawrence Elementary",
@@ -15397,7 +15397,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042154",
    "school_name": "Leroy Nichols Elementary",
@@ -15429,7 +15429,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042170",
    "school_name": "Live Oak Elementary",
@@ -15461,7 +15461,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042188",
    "school_name": "Lockeford Elementary",
@@ -15493,7 +15493,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042204",
    "school_name": "Clyde W. Needham Elementary",
@@ -15525,7 +15525,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856042295",
    "school_name": "Vinewood Elementary",
@@ -15557,7 +15557,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856097760",
    "school_name": "Heritage Elementary",
@@ -15589,7 +15589,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856098057",
    "school_name": "Victor Elementary",
@@ -15621,7 +15621,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856100341",
    "school_name": "Oakwood Elementary",
@@ -15653,7 +15653,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856100366",
    "school_name": "Parklane Elementary",
@@ -15685,7 +15685,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856104038",
    "school_name": "Creekside Elementary",
@@ -15717,7 +15717,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856104426",
    "school_name": "Clairmont Elementary",
@@ -15749,7 +15749,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856108807",
    "school_name": "Wagner-Holt Elementary",
@@ -15781,7 +15781,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856108856",
    "school_name": "Beckman Elementary",
@@ -15813,7 +15813,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856109839",
    "school_name": "Westwood Elementary",
@@ -15845,7 +15845,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856110944",
    "school_name": "Sutherland Elementary",
@@ -15877,7 +15877,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856111983",
    "school_name": "John Muir Elementary",
@@ -15909,7 +15909,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856117675",
    "school_name": "Joe Serna Jr. Charter",
@@ -15941,7 +15941,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39685856120059",
    "school_name": "Julia Morgan Elementary",
@@ -15973,7 +15973,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39754990139949",
    "school_name": "Tracy Independent Study Charter",
@@ -16005,7 +16005,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "39754990139949",
    "school_name": "Tracy Independent Study Charter",
@@ -16037,7 +16037,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "41690056044424",
    "school_name": "Clifford Elementary",
@@ -16069,7 +16069,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "41690056044432",
    "school_name": "Roy Cloud Elementary",
@@ -16101,7 +16101,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "41690056044556",
    "school_name": "McKinley Institute of Technology",
@@ -16133,7 +16133,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "41690056044556",
    "school_name": "McKinley Institute of Technology",
@@ -16165,7 +16165,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "42691126045264",
    "school_name": "Benjamin Foxen Elementary",
@@ -16197,7 +16197,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "42691796118434",
    "school_name": "Santa Ynez Valley Charter",
@@ -16229,7 +16229,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "42691796118434",
    "school_name": "Santa Ynez Valley Charter",
@@ -16261,7 +16261,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "42691796118434",
    "school_name": "Santa Ynez Valley Charter",
@@ -16293,7 +16293,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693690107748",
    "school_name": "Learning in an Urban Community with High Achievement (L.U.C.H.A.)",
@@ -16325,7 +16325,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693690114900",
    "school_name": "Russo/McEntee Academy",
@@ -16357,7 +16357,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693690126284",
    "school_name": "Renaissance at Mathson",
@@ -16389,7 +16389,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693690135749",
    "school_name": "Adelante Dual Language Academy",
@@ -16421,7 +16421,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046122",
    "school_name": "Ben Painter Elementary",
@@ -16453,7 +16453,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046213",
    "school_name": "Linda Vista Elementary",
@@ -16485,7 +16485,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046221",
    "school_name": "Lyndale Elementary",
@@ -16517,7 +16517,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046247",
    "school_name": "Aptitud Community Academy at Goss",
@@ -16549,7 +16549,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046254",
    "school_name": "Millard McCollam Elementary",
@@ -16581,7 +16581,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046270",
    "school_name": "O. S. Hubbard Elementary",
@@ -16613,7 +16613,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046304",
    "school_name": "San Antonio Elementary",
@@ -16645,7 +16645,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046320",
    "school_name": "Thomas P. Ryan Elementary",
@@ -16677,7 +16677,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696046338",
    "school_name": "William Sheppard Middle",
@@ -16709,7 +16709,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693696089270",
    "school_name": "Ocala Middle",
@@ -16741,7 +16741,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693930106005",
    "school_name": "Village",
@@ -16773,7 +16773,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693930106005",
    "school_name": "Village",
@@ -16805,7 +16805,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693930106005",
    "school_name": "Village",
@@ -16837,7 +16837,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693930137273",
    "school_name": "Campbell School of Innovation",
@@ -16869,7 +16869,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693930137273",
    "school_name": "Campbell School of Innovation",
@@ -16901,7 +16901,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693930137273",
    "school_name": "Campbell School of Innovation",
@@ -16933,7 +16933,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046510",
    "school_name": "Blackford Elementary",
@@ -16965,7 +16965,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046510",
    "school_name": "Blackford Elementary",
@@ -16997,7 +16997,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046510",
    "school_name": "Blackford Elementary",
@@ -17029,7 +17029,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046536",
    "school_name": "Capri Elementary",
@@ -17061,7 +17061,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046536",
    "school_name": "Capri Elementary",
@@ -17093,7 +17093,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046536",
    "school_name": "Capri Elementary",
@@ -17125,7 +17125,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046544",
    "school_name": "Castlemont Elementary",
@@ -17157,7 +17157,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046544",
    "school_name": "Castlemont Elementary",
@@ -17189,7 +17189,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046544",
    "school_name": "Castlemont Elementary",
@@ -17221,7 +17221,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046577",
    "school_name": "Forest Hill Elementary",
@@ -17253,7 +17253,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046577",
    "school_name": "Forest Hill Elementary",
@@ -17285,7 +17285,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046577",
    "school_name": "Forest Hill Elementary",
@@ -17317,7 +17317,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046601",
    "school_name": "Lynhaven Elementary",
@@ -17349,7 +17349,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046601",
    "school_name": "Lynhaven Elementary",
@@ -17381,7 +17381,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046601",
    "school_name": "Lynhaven Elementary",
@@ -17413,7 +17413,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046619",
    "school_name": "Marshall Lane Elementary",
@@ -17445,7 +17445,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046619",
    "school_name": "Marshall Lane Elementary",
@@ -17477,7 +17477,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046619",
    "school_name": "Marshall Lane Elementary",
@@ -17509,7 +17509,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046627",
    "school_name": "Monroe Middle",
@@ -17541,7 +17541,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046627",
    "school_name": "Monroe Middle",
@@ -17573,7 +17573,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046627",
    "school_name": "Monroe Middle",
@@ -17605,7 +17605,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046668",
    "school_name": "Rolling Hills Middle",
@@ -17637,7 +17637,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046668",
    "school_name": "Rolling Hills Middle",
@@ -17669,7 +17669,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046668",
    "school_name": "Rolling Hills Middle",
@@ -17701,7 +17701,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046676",
    "school_name": "Rosemary",
@@ -17733,7 +17733,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046676",
    "school_name": "Rosemary",
@@ -17765,7 +17765,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046676",
    "school_name": "Rosemary",
@@ -17797,7 +17797,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046692",
    "school_name": "Sherman Oaks Elementary",
@@ -17829,7 +17829,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046692",
    "school_name": "Sherman Oaks Elementary",
@@ -17861,7 +17861,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43693936046692",
    "school_name": "Sherman Oaks Elementary",
@@ -17893,7 +17893,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43695186047377",
    "school_name": "Almond Elementary",
@@ -17925,7 +17925,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43695186047377",
    "school_name": "Almond Elementary",
@@ -17957,7 +17957,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43695266047542",
    "school_name": "Louise Van Meter Elementary",
@@ -17989,7 +17989,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696176048037",
    "school_name": "August Boeger Middle",
@@ -18021,7 +18021,7 @@
    "note": "Grade 6 is the only grade at this school that the law covers. Education Code § 49056(c)(2)(C) leaves out grade 6 at a middle school, or at a school with only some of grades 6 to 12, when those sixth graders get physical education under Education Code § 51222. The handbook does not say which; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696176048045",
    "school_name": "Ida Jew Academies",
@@ -18053,7 +18053,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696176048060",
    "school_name": "Mt. Pleasant Elementary",
@@ -18085,7 +18085,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696176048078",
    "school_name": "Robert Sanders Elementary",
@@ -18117,7 +18117,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696176067227",
    "school_name": "Valle Vista Elementary",
@@ -18149,7 +18149,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696250140590",
    "school_name": "Indigo",
@@ -18181,7 +18181,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696250140590",
    "school_name": "Indigo",
@@ -18213,7 +18213,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696250140590",
    "school_name": "Indigo",
@@ -18245,7 +18245,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048086",
    "school_name": "Anderson (Alex) Elementary",
@@ -18277,7 +18277,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048086",
    "school_name": "Anderson (Alex) Elementary",
@@ -18309,7 +18309,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048086",
    "school_name": "Anderson (Alex) Elementary",
@@ -18341,7 +18341,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048102",
    "school_name": "Christopher Elementary",
@@ -18373,7 +18373,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048102",
    "school_name": "Christopher Elementary",
@@ -18405,7 +18405,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048102",
    "school_name": "Christopher Elementary",
@@ -18437,7 +18437,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048110",
    "school_name": "Frost (Earl) Elementary",
@@ -18469,7 +18469,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048110",
    "school_name": "Frost (Earl) Elementary",
@@ -18501,7 +18501,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048110",
    "school_name": "Frost (Earl) Elementary",
@@ -18533,7 +18533,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048128",
    "school_name": "Edenvale Elementary",
@@ -18565,7 +18565,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048128",
    "school_name": "Edenvale Elementary",
@@ -18597,7 +18597,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048128",
    "school_name": "Edenvale Elementary",
@@ -18629,7 +18629,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048177",
    "school_name": "Stipe (Samuel) Elementary",
@@ -18661,7 +18661,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048177",
    "school_name": "Stipe (Samuel) Elementary",
@@ -18693,7 +18693,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256048177",
    "school_name": "Stipe (Samuel) Elementary",
@@ -18725,7 +18725,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256067243",
    "school_name": "Santa Teresa Elementary",
@@ -18757,7 +18757,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256067243",
    "school_name": "Santa Teresa Elementary",
@@ -18789,7 +18789,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256067243",
    "school_name": "Santa Teresa Elementary",
@@ -18821,7 +18821,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256068167",
    "school_name": "Herman (Leonard) Intermediate",
@@ -18853,7 +18853,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256068167",
    "school_name": "Herman (Leonard) Intermediate",
@@ -18885,7 +18885,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256068167",
    "school_name": "Herman (Leonard) Intermediate",
@@ -18917,7 +18917,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256072144",
    "school_name": "Sakamoto Elementary",
@@ -18949,7 +18949,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256072144",
    "school_name": "Sakamoto Elementary",
@@ -18981,7 +18981,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256072144",
    "school_name": "Sakamoto Elementary",
@@ -19013,7 +19013,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256072151",
    "school_name": "Del Roble Elementary",
@@ -19045,7 +19045,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256072151",
    "school_name": "Del Roble Elementary",
@@ -19077,7 +19077,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256072151",
    "school_name": "Del Roble Elementary",
@@ -19109,7 +19109,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256088306",
    "school_name": "Oak Ridge Elementary",
@@ -19141,7 +19141,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256088306",
    "school_name": "Oak Ridge Elementary",
@@ -19173,7 +19173,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256088306",
    "school_name": "Oak Ridge Elementary",
@@ -19205,7 +19205,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256093066",
    "school_name": "Parkview Elementary",
@@ -19237,7 +19237,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256093066",
    "school_name": "Parkview Elementary",
@@ -19269,7 +19269,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256093066",
    "school_name": "Parkview Elementary",
@@ -19301,7 +19301,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256095400",
    "school_name": "Baldwin (Julia) Elementary",
@@ -19333,7 +19333,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256095400",
    "school_name": "Baldwin (Julia) Elementary",
@@ -19365,7 +19365,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256095400",
    "school_name": "Baldwin (Julia) Elementary",
@@ -19397,7 +19397,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256097430",
    "school_name": "Taylor (Bertha) Elementary",
@@ -19429,7 +19429,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256097430",
    "school_name": "Taylor (Bertha) Elementary",
@@ -19461,7 +19461,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256097430",
    "school_name": "Taylor (Bertha) Elementary",
@@ -19493,7 +19493,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256099451",
    "school_name": "Hayes Elementary",
@@ -19525,7 +19525,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256099451",
    "school_name": "Hayes Elementary",
@@ -19557,7 +19557,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256099451",
    "school_name": "Hayes Elementary",
@@ -19589,7 +19589,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256116081",
    "school_name": "Ledesma (Rita) Elementary",
@@ -19621,7 +19621,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256116081",
    "school_name": "Ledesma (Rita) Elementary",
@@ -19653,7 +19653,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696256116081",
    "school_name": "Ledesma (Rita) Elementary",
@@ -19685,7 +19685,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696336048185",
    "school_name": "Orchard Elementary",
@@ -19717,7 +19717,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43696746048821",
    "school_name": "Briarwood Elementary",
@@ -19749,7 +19749,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "43697086049415",
    "school_name": "Oster Elementary",
@@ -19781,7 +19781,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "44697576049571",
    "school_name": "Happy Valley Elementary",
@@ -19813,7 +19813,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "45701360106013",
    "school_name": "University Preparatory",
@@ -19845,7 +19845,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "45752670110221",
    "school_name": "Shasta Lake Middle",
@@ -19877,7 +19877,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "47704176050876",
    "school_name": "Montague Elementary",
@@ -19909,7 +19909,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "47704176050876",
    "school_name": "Montague Elementary",
@@ -19941,7 +19941,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "47704176050876",
    "school_name": "Montague Elementary",
@@ -19973,7 +19973,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "47704820118166",
    "school_name": "Wyeka Vista Community Day",
@@ -20005,7 +20005,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "47704820118166",
    "school_name": "Wyeka Vista Community Day",
@@ -20037,7 +20037,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "47704826050942",
    "school_name": "Weed Elementary",
@@ -20069,7 +20069,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "47704826050942",
    "school_name": "Weed Elementary",
@@ -20101,7 +20101,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "48705320122267",
    "school_name": "Dixon Montessori Charter",
@@ -20133,7 +20133,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49104964930079",
    "school_name": "Sonoma County Court",
@@ -20165,7 +20165,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49104964930343",
    "school_name": "Sonoma County Alternative Education Programs",
@@ -20197,7 +20197,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49104966069413",
    "school_name": "Sonoma County Special Education",
@@ -20229,7 +20229,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49709126116958",
    "school_name": "Kid Street Charter",
@@ -20261,7 +20261,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49709530105866",
    "school_name": "Woodland Star Charter",
@@ -20293,7 +20293,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49709530168054",
    "school_name": "MacArthur Park Charter",
@@ -20325,7 +20325,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49709530168054",
    "school_name": "MacArthur Park Charter",
@@ -20357,7 +20357,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "49709796052310",
    "school_name": "Two Rock Elementary",
@@ -20389,7 +20389,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "51714156053300",
    "school_name": "Meridian Elementary",
@@ -20421,7 +20421,7 @@
    "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "51714156053300",
    "school_name": "Meridian Elementary",
@@ -20453,7 +20453,7 @@
    "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "51714156053300",
    "school_name": "Meridian Elementary",
@@ -20485,7 +20485,7 @@
    "note": "The handbook takes away recess for \"unsafe behavior\", which is broader than the law's exception for an immediate threat to safety; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "51714236053318",
    "school_name": "Nuestro Elementary",
@@ -20517,7 +20517,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "51714236053318",
    "school_name": "Nuestro Elementary",
@@ -20549,7 +20549,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "51714316053326",
    "school_name": "Pleasant Grove",
@@ -20581,7 +20581,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52715306053524",
    "school_name": "Flournoy Elementary",
@@ -20613,7 +20613,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52715306053524",
    "school_name": "Flournoy Elementary",
@@ -20645,7 +20645,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52715306053524",
    "school_name": "Flournoy Elementary",
@@ -20677,7 +20677,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52716476053664",
    "school_name": "Reeds Creek Elementary",
@@ -20709,7 +20709,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52716476053664",
    "school_name": "Reeds Creek Elementary",
@@ -20741,7 +20741,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52716546053672",
    "school_name": "Richfield Elementary",
@@ -20773,7 +20773,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52716546053672",
    "school_name": "Richfield Elementary",
@@ -20805,7 +20805,7 @@
    "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "52716546053672",
    "school_name": "Richfield Elementary",
@@ -20837,7 +20837,7 @@
    "note": "This consequence sits in the handbook's grade 8 discipline policy. At a school with grades above 6, Education Code § 49056(c)(2)(B) covers only kindergarten to grade 6 recess; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "54719446054092",
    "school_name": "Hope Elementary",
@@ -20869,7 +20869,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "54719446054092",
    "school_name": "Hope Elementary",
@@ -20901,7 +20901,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "54720096054167",
    "school_name": "Monson-Sultana Elementary",
@@ -20933,7 +20933,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "54721166054340",
    "school_name": "Sequoia Elementary Charter",
@@ -20965,7 +20965,7 @@
    "note": "The suspension is named before the defiance or disruption row with nothing linking them, as in a flattened table where it may belong to another row; treat this as a maybe."
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "54722986054779",
    "school_name": "Woodville Elementary",
@@ -20997,7 +20997,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "54722986054779",
    "school_name": "Woodville Elementary",
@@ -21029,7 +21029,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "56105610121756",
    "school_name": "BRIDGES Charter",
@@ -21061,7 +21061,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "56724706055123",
    "school_name": "Mesa Elementary",
@@ -21093,7 +21093,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "56724706055123",
    "school_name": "Mesa Elementary",
@@ -21125,7 +21125,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "56724706055123",
    "school_name": "Mesa Elementary",
@@ -21157,7 +21157,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "56724706055123",
    "school_name": "Mesa Elementary",
@@ -21189,359 +21189,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725530101378",
-   "school_name": "Las Colinas Middle",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "6",
-   "grade_high": "8",
-   "charter": false,
-   "finding_id": "56725530101378:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725530101378",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725530110502",
-   "school_name": "Rancho Rosal Elementary",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "K",
-   "grade_high": "5",
-   "charter": false,
-   "finding_id": "56725530110502:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725530110502",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536055396",
-   "school_name": "Camarillo Heights STEM Academy",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "K",
-   "grade_high": "5",
-   "charter": false,
-   "finding_id": "56725536055396:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536055396",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536055404",
-   "school_name": "Dos Caminos Elementary",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "TK",
-   "grade_high": "5",
-   "charter": false,
-   "finding_id": "56725536055404:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536055404",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536055412",
-   "school_name": "Pleasant Valley School of Engineering and Arts",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "TK",
-   "grade_high": "8",
-   "charter": false,
-   "finding_id": "56725536055412:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536055412",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536055438",
-   "school_name": "Las Posas Elementary",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "TK",
-   "grade_high": "5",
-   "charter": false,
-   "finding_id": "56725536055438:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536055438",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536055461",
-   "school_name": "Monte Vista Middle",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "6",
-   "grade_high": "8",
-   "charter": false,
-   "finding_id": "56725536055461:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536055461",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536055990",
-   "school_name": "Santa Rosa Technology Magnet",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "K",
-   "grade_high": "8",
-   "charter": false,
-   "finding_id": "56725536055990:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536055990",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536096838",
-   "school_name": "Los Primeros School of Sciences & Arts",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "K",
-   "grade_high": "8",
-   "charter": false,
-   "finding_id": "56725536096838:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536096838",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536112171",
-   "school_name": "Tierra Linda Elementary",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "K",
-   "grade_high": "5",
-   "charter": false,
-   "finding_id": "56725536112171:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536112171",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
-   "state": "CA",
-   "school_id": "56725536120117",
-   "school_name": "La Mariposa",
-   "district": "Pleasant Valley",
-   "county": "Ventura",
-   "city": "Camarillo",
-   "grade_low": "K",
-   "grade_high": "5",
-   "charter": false,
-   "finding_id": "56725536120117:51aa2246df6189c2:defiance-suspension:p4",
-   "rule_id": "defiance-suspension",
-   "law_citation": "California Education Code §§ 48900(k) and 48901.1",
-   "law_url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=48900.&lawCode=EDC",
-   "level": "possible",
-   "status": "open",
-   "reader_agreement": "readers_disagreed",
-   "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-   "page": 4,
-   "handbook_url": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-   "handbook_title": "Microsoft Word - Parent Handbook 18-19",
-   "handbook_year": "2026-27",
-   "handbook_scope": "district",
-   "saved_copy_id": "51aa2246df6189c2",
-   "read_date": "2026-11-28",
-   "first_seen": "2026-11-29",
-   "last_seen": "2026-11-29",
-   "checked_by_person": false,
-   "proof_page_url": "https://getbythebook.vercel.app/school/56725536120117",
-   "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe."
-  },
-  {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "56738746107528",
    "school_name": "Oak Hills Elementary",
@@ -21573,7 +21221,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "57726780111401",
    "school_name": "Fred T. Korematsu Elementary at Mace Ranch",
@@ -21605,7 +21253,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "57726780111401",
    "school_name": "Fred T. Korematsu Elementary at Mace Ranch",
@@ -21637,7 +21285,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "57726786056303",
    "school_name": "Robert E. Willett Elementary",
@@ -21669,7 +21317,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "57726786056303",
    "school_name": "Robert E. Willett Elementary",
@@ -21701,7 +21349,7 @@
    "note": ""
   },
   {
-   "dataset_version": "1.2.2",
+   "dataset_version": "1.2.3",
    "state": "CA",
    "school_id": "58105870117242",
    "school_name": "Yuba Environmental Science Charter Academy",

@@ -21,6 +21,7 @@ import {
   loadRule,
   loadRules,
   loadSchool,
+  loadWholeV2,
 } from "@/lib/ui/data";
 import { caRepealTotal } from "@/lib/ui/deadlaw";
 import { evidenceFor } from "@/lib/ui/evidence";
@@ -38,6 +39,7 @@ import { HeroPage } from "@/components/home/hero-page";
 import type { SignaturePage } from "@/components/home/signature-page-3d";
 import { displayTitle } from "@/lib/ui/doc-title";
 import { prefetchFor } from "@/lib/ui/prefetch";
+import { newerTest } from "@/lib/ui/whole-v2";
 import { HOME_EXAMPLE_CDS } from "@/lib/ui/home-example";
 
 /** Each word in its own mask, so the headline can rise word by word from the first frame (pure CSS, app/home.css
@@ -137,6 +139,9 @@ export default function HomePage() {
       : null;
   const baseline = loadBaseline();
   const strip = chatbotStrip(baseline);
+  // The newer, harder test must sit beside the older one: without it the whole table stays off the page.
+  const wholeV2 = loadWholeV2();
+  const newer = wholeV2 && newerTest(wholeV2);
   // Home covers every state: California's laws counted on California results, then each state's on its own results.
   const rules = loadRules();
   const byLaw = [
@@ -343,7 +348,7 @@ export default function HomePage() {
 
       <RulesTable rows={ruleRows(byLaw)} />
       {/* Below the search and the laws: the 15-second readers called this table "for techies" (ui-4 step 2). */}
-      {strip && <ChatbotStrip strip={strip} />}
+      {strip && newer && <ChatbotStrip strip={strip} newer={newer} />}
 
       <section aria-labelledby="how" className="rule-top">
         <h2 id="how" className="display section-title">

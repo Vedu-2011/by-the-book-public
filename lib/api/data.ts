@@ -11,6 +11,7 @@ import {
   publicRoot,
 } from "@/lib/ui/data";
 import { isStateLive, loadStateIndex, loadStateLawText, loadStateResults, loadStateSchools } from "@/lib/ui/state-data";
+import { schoolClaim } from "@/lib/ui/document-kind";
 import { firstSentence, onLaws } from "@/lib/ui/laws";
 import { OTHER_STATES, SCHOOL_ID, type OtherState } from "@/lib/ui/states";
 import {
@@ -256,6 +257,13 @@ export function resolveSchoolState(id: string, requested?: ApiState): ApiState {
   return shaped[0]; // found nowhere: the lookup below answers 404 school_not_found
 }
 
+/** The saved state, except that "none_found" is only said when a handbook was read. */
+function handbookStatus(result: SchoolResult | undefined): SchoolDetail["handbookStatus"] {
+  if (!result) return "not_checked";
+  const claim = schoolClaim(result);
+  return result.state === "none_found" && claim !== "handbook" ? claim : result.state;
+}
+
 export function getSchoolDetail(id: string, requestedState?: ApiState): SchoolDetail {
   const snapshot = makeSnapshot(resolveSchoolState(id, requestedState));
   const school = snapshot.schools.find((candidate) => candidate.cds === id);
@@ -264,7 +272,7 @@ export function getSchoolDetail(id: string, requestedState?: ApiState): SchoolDe
   const rules = new Map(snapshot.rules.map((rule) => [rule.id, rule]));
   return SchoolDetailSchema.parse({
     school: summaryFor(school, snapshot.state, result, rules),
-    handbookStatus: result?.state ?? "not_checked",
+    handbookStatus: handbookStatus(result),
     checkedAt: result?.checkedAt ?? null,
     findings: proofsFor(result, rules),
   });

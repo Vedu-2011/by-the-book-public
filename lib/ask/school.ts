@@ -4,6 +4,7 @@ import "server-only";
 import type { RuleCard } from "@/lib/schema";
 import { lawExcerptFor } from "@/app/_lib/law";
 import { loadResult, loadRule, loadRules, loadSchool } from "@/lib/ui/data";
+import { docsWithFindings, documentClaim } from "@/lib/ui/document-kind";
 import { lawCoversSchool, onLaws } from "@/lib/ui/laws";
 import { loadStateResult, loadStateSchool } from "@/lib/ui/state-data";
 import { schoolPath, type StateCode } from "@/lib/ui/states";
@@ -30,8 +31,10 @@ export function loadAskSchool(state: AskState, id: string): AskSchool | null {
   const school = code === "CA" ? loadSchool(id) : loadStateSchool(code, id);
   const result = code === "CA" ? loadResult(id) : loadStateResult(code, id);
   if (!school || !result) return null;
+  const withFinding = docsWithFindings(result.findings);
   const docs = result.docs
-    .filter((d) => d.textStatus === "ok")
+    // Ask says "the handbook": a file that isn't one is left out, unless a published finding points at it.
+    .filter((d) => d.textStatus === "ok" && (documentClaim(d.id) === "handbook" || withFinding.has(d.id)))
     .map((d) => ({ id: d.id, title: d.title, url: d.url, schoolYear: d.schoolYear ?? null }));
   const cards = onLaws(loadRules(), code).filter((r) => lawCoversSchool(r, school));
   return {

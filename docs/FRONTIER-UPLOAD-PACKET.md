@@ -245,7 +245,7 @@ place, same caption. If the older one is already uploaded, swap it.
 | 10 | `public/devpost-gallery/genhacks/card-04.png` | Search about 2,000 school documents by school, district or city. | 64 |
 | 11 | `public/devpost-gallery/genhacks/card-06.png` | Ask in plain words, and the answer only quotes handbook text that was actually read. | 84 |
 | 12 | `public/devpost-gallery/genhacks/card-09.png` | Written vs. real: of 45 CA schools whose handbook lists defiance suspension, 9 reported one. That doesn't prove the handbook caused it. | 135 |
-| 13 | `public/devpost-gallery/genhacks/card-10.png` | Look through every finding or download the rows (872 findings at 572 schools, CSV). | 83 |
+| 13 | `public/devpost-gallery/genhacks/card-10.png` | Look through every finding or download the rows (861 findings at 561 schools, CSV). | 83 |
 | 14 | `public/devpost-gallery/genhacks/card-11.png` | Text pulled from 2,082 documents in four states (CA 1,291 / 76, IL 388 / 30, MN 296 / 9, OK 107 / 5). Map shown: California. | 124 |
 | 15 | `public/devpost-gallery/genhacks/card-12.png` | Cassie Creswell, Illinois Families for Public Schools, quoted with her written permission (Nov 30, 2026). | 105 |
 

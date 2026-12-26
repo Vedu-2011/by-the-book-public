@@ -102,16 +102,23 @@
     "checkTry": "Pruebe un ejemplo:",
     "checkSampleClear": "Un manual con un resultado",
     "checkSampleClean": "Un manual sin resultados",
-    "stripTitle": "Un chatbot común junto a By the Book",
+    "stripTitle": "La IA sola junto a By the Book",
     "stripUs": "By the Book",
-    "stripChatbot": "Chatbot común, con el texto de la ley",
+    "stripChatbot": "IA sola, con el texto de la ley",
+    "stripNewHead": "Prueba más reciente: {n} manuales completos",
+    "stripCaught": "Conflictos sobre el recreo encontrados",
+    "stripRight": "Marcas correctas",
+    "stripNewNote": "Elegí los manuales de la prueba más reciente a partir de los propios resultados de By the Book: {known} donde tenía un hallazgo y {clean} donde no tenía ninguno, lo que favorece su resultado. Las claves de respuestas las hicieron dos IA, no un abogado. Las marcas correctas se cuentan entre las que ambas claves pudieron juzgar; en total, la IA sola hizo {plainFlags} marcas y By the Book {btbFlags}. Las de By the Book ya habían pasado por dos lectores de IA, así que ese resultado viene en parte dado de antemano y no demuestra que sea más preciso.",
+    "stripNewMore": "Vea la prueba más reciente",
+    "stripOldHead": "Prueba anterior, más pequeña: {n} manuales",
+    "stripCostHead": "Costo, medido de formas distintas",
     "stripFound": "Encontró la frase conocida",
-    "stripFlags": "Manuales sin problema marcados por error",
+    "stripFlags": "Marcados donde By the Book no encontró nada",
     "stripQuotes": "Citas encontradas palabra por palabra",
     "stripCost": "Costo de IA por manual",
-    "stripNote": "Las tres primeras filas usan los mismos {n} manuales para ambos: {known} con una frase conocida sobre el recreo y {clean} sin ella. Solo la ley del recreo. Los costos vienen de pruebas distintas: el del chatbot es su promedio en esos {n} manuales para una sola ley; el de By the Book es todo su gasto de IA, cuando se midió, dividido entre todos los documentos de California e Illinois de los que sacó texto, todas las leyes.",
-    "stripLine": "Un chatbot también puede encontrar la frase. Pero también marca escuelas sin problema. Yo solo muestro lo que cualquiera puede comprobar en la página de la propia escuela.",
-    "stripMore": "Vea la prueba completa",
+    "stripNote": "Los manuales de la prueba anterior también salieron de los propios resultados de By the Book: {known} donde había encontrado una frase sobre el recreo y {clean} donde no había encontrado ninguna. Así que sus resultados ahí vienen dados de antemano. La mayoría de las marcas extra de la IA sola en esa prueba son sobre los minutos de recreo, que By the Book no revisa, así que no son un conteo de errores. Las dos pruebas son solo sobre la ley del recreo. El costo de la IA sola es su promedio en la prueba más reciente, para una sola ley. El de By the Book es su gasto de IA cuando se midió, para todas las leyes, dividido entre todos los documentos de California e Illinois de los que sacó texto, sin contar los dos lectores de IA que vuelven a revisar sus marcas.",
+    "stripLine": "La IA sola encontró más conflictos, y a By the Book se le escapan algunos. Lo que sí muestro, cualquiera puede comprobarlo en la página de la propia escuela.",
+    "stripMore": "Vea la prueba anterior",
     "rulesTitle": "Las reglas que reviso",
     "rulesRule": "Regla",
     "rulesCite": "Ley",
@@ -196,6 +203,7 @@
     "fixedCardLabel": "La regla anterior",
     "noneTitle": "No encontramos nada",
     "noneBody": "Leímos el manual de esta escuela y no encontramos ninguna regla que parezca estar en conflicto con las leyes que revisamos hasta ahora.",
+    "noneCaveat": "Eso no significa que el manual esté bien. A mi herramienta se le escapan algunas reglas.",
     "noHandbookTitle": "No encontramos un manual",
     "noHandbookBody": "No encontramos un manual en el sitio web de esta escuela o de su distrito. Quizás esté publicado con otro nombre.",
     "unreadableTitle": "Aún no podemos leer este manual",
@@ -438,7 +446,56 @@
     "none_found": "No encontramos nada",
     "no_handbook": "No encontramos un manual",
     "unreadable": "Aún no se puede leer",
-    "not_checked": "Aún no se ha revisado"
+    "not_checked": "Aún no se ha revisado",
+    "other_document": "Manual no leído",
+    "unconfirmed": "Manual sin confirmar"
+  },
+  "docKind": {
+    "otherTitle": {
+      "we": "No hemos leído el manual de esta escuela",
+      "i": "No he leído el manual de esta escuela"
+    },
+    "otherBody": {
+      "we": {
+        "school": "Leímos un documento del sitio web de esta escuela, no su manual. No encontramos en él nada que parezca estar en conflicto con las leyes que revisamos, pero el manual puede tener reglas que no hemos visto.",
+        "district": "Leímos un documento del sitio web del distrito de esta escuela, no un manual escolar. No encontramos en él nada que parezca estar en conflicto con las leyes que revisamos, pero el manual puede tener reglas que no hemos visto."
+      },
+      "i": {
+        "school": "Leí un documento del sitio web de esta escuela, no su manual. No encontré en él nada que parezca estar en conflicto con la ley estatal que reviso, pero el manual puede tener reglas que no he visto.",
+        "district": "Leí un documento del sitio web del distrito de esta escuela, no un manual escolar. No encontré en él nada que parezca estar en conflicto con la ley estatal que reviso, pero el manual puede tener reglas que no he visto."
+      }
+    },
+    "unconfirmedTitle": {
+      "we": "No pudimos confirmar el manual de esta escuela",
+      "i": "No pude confirmar el manual de esta escuela"
+    },
+    "unconfirmedBody": {
+      "we": "Encontramos un archivo, pero no sabemos si es el manual de esta escuela. Por eso no podemos decir nada sobre las reglas de esta escuela.",
+      "i": "Encontré un archivo, pero no sé si es el manual de esta escuela. Por eso no puedo decir nada sobre las reglas de esta escuela."
+    },
+    "metaOther": {
+      "school": "Lo que dice un documento del sitio web de {school} ({district}), comparado con la ley estatal. No es el manual de la escuela.",
+      "district": "Lo que dice un documento del sitio web de {district}, comparado con la ley estatal. No es el manual de {school}."
+    },
+    "metaUnconfirmed": "{school} ({district}): todavía no hay un manual confirmado para esta escuela.",
+    "metaDistrict": "Las escuelas de {district} y los documentos leídos en sus sitios web, comparados con la ley estatal. Aún no se ha leído ningún manual aquí.",
+    "docsLabel": "Documentos revisados",
+    "line": {
+      "school": "Del sitio web de la escuela; no es su manual.",
+      "district": "Del sitio web de {district}; no es un manual escolar."
+    },
+    "lineUnconfirmed": {
+      "we": "No sabemos si este archivo es un manual.",
+      "i": "No sé si este archivo es un manual."
+    },
+    "districtLine": {
+      "school": "Documento de una escuela, no su manual",
+      "district": "Documento del distrito, no un manual escolar"
+    },
+    "lawsIntro": {
+      "we": "Buscamos cada ley de abajo en ese documento, no en un manual. Las leyes que dicen «Próximamente» aún están en fase de prueba, así que todavía no mostramos sus resultados.",
+      "i": "Busqué cada ley de abajo en ese documento, no en un manual. Las leyes que dicen «Próximamente» aún están en fase de prueba, así que todavía no muestro sus resultados."
+    }
   },
   "data": {
     "title": "Descargar los datos",
@@ -605,6 +662,7 @@
     },
     "noneTitle": "No encontramos nada de las leyes que revisamos",
     "noneBody": "Eso no demuestra que el manual cumpla todas las leyes: por ahora solo revisamos estas reglas.",
+    "noneBodyFile": "Este archivo no parece ser un manual escolar, así que esto no dice nada sobre las reglas del manual. Por ahora solo revisamos estas leyes.",
     "pagesRead": {
       "one": "Leímos {n} página.",
       "other": "Leímos {n} páginas."
@@ -673,6 +731,7 @@
     "scannedTitle": "No pudimos leer el texto de este archivo",
     "scannedBody": "Parece una imagen escaneada de las páginas, así que no había texto que revisar. Si la escuela tiene una versión de texto (un PDF donde se puedan seleccionar las palabras, o una página web), pegue ese enlace.",
     "pageLimit": "Leímos las primeras {n} páginas de este manual.",
+    "pageLimitFile": "Leímos las primeras {n} páginas de este archivo.",
     "again": "Revisar otro manual",
     "copy": "Copiar este resultado",
     "copied": "Copiado. Péguelo en un correo o un mensaje.",
@@ -681,11 +740,13 @@
     "share": {
       "head": "Revisión de By the Book, {date}",
       "link": "Manual: {url}",
+      "linkFile": "Archivo: {url}",
       "pages": {
         "one": "Páginas leídas: {n}",
         "other": "Páginas leídas: {n}"
       },
       "none": "No encontramos nada que parezca estar en conflicto con las leyes revisadas ({laws}). Eso no demuestra que el manual cumpla todas las leyes.",
+      "noneFile": "No encontramos nada en este archivo que parezca estar en conflicto con las leyes revisadas ({laws}). No parece ser un manual escolar, así que esto no dice nada sobre las reglas del manual.",
       "page": "Página {page}",
       "maybe": "Es un posible conflicto, no uno claro.",
       "law": "Este texto del manual parece estar en conflicto con {cite}: {url}",
@@ -799,10 +860,10 @@
     "schoolMaybe": "El manual de {school} contiene un texto que podría estar en conflicto con la ley estatal.",
     "statusFooter": "{status}. Manuales escolares de California, comparados con la ley estatal.",
     "altHome": "By the Book: manuales de escuelas públicas, comparados con la ley estatal.",
-    "altSchool": "Un manual escolar, comparado con la ley de California.",
+    "altSchool": "Lo que By the Book encontró sobre una escuela de California.",
     "altCalifornia": "By the Book: manuales escolares de California, comparados con la ley de California.",
     "altIllinois": "By the Book: manuales escolares de Illinois, comparados con la ley de Illinois.",
-    "altIllinoisSchool": "Un manual escolar de Illinois, comparado con la ley de Illinois.",
+    "altIllinoisSchool": "Lo que By the Book encontró sobre una escuela de Illinois.",
     "ilFooter": "Manuales escolares de Illinois, comparados con la ley de Illinois.",
     "ilStatusFooter": "{status}. Manuales escolares de Illinois, comparados con la ley de Illinois."
   },
@@ -814,7 +875,8 @@
       "parentStudent": "Manual para padres y estudiantes",
       "parent": "Manual para padres",
       "student": "Manual del estudiante",
-      "handbook": "Manual escolar"
+      "handbook": "Manual escolar",
+      "document": "Documento"
     },
     "withYear": "{kind} {year}",
     "spanish": "{title} (en español)",

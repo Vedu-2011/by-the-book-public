@@ -2,6 +2,8 @@
 // per-law handbook counts on home, /data and /map. Server components; the numbers come from lib/ui/laws.ts.
 import Link from "next/link";
 import type { RuleCard } from "@/lib/schema";
+import type { DocumentClaim } from "@/lib/ui/document-kind";
+import type { Voice } from "@/lib/ui/document-words";
 import { cardText, getLang, hasMessage, href, type Lang, t, tCount } from "@/lib/ui/i18n";
 import { firstSentence, partialGrades, type LawCount, type LawState, type SchoolLaw, type UpcomingLaw } from "@/lib/ui/laws";
 
@@ -68,15 +70,22 @@ function stateText(law: SchoolLaw): string {
   return law.state === "found" ? tCount("laws.groupCount", law.count) : t(`laws.state.${law.state}`);
 }
 
+interface LawsWeCheckProps {
+  laws: readonly SchoolLaw[];
+  /** What was read: the school's handbook, or another document. */
+  claim?: DocumentClaim;
+  voice?: Voice;
+}
+
 /** Every law: what we found at this school, nothing, not this school's grades, or coming soon (never any quotes). */
-export function LawsWeCheck({ laws }: { laws: readonly SchoolLaw[] }) {
+export function LawsWeCheck({ laws, claim = "handbook", voice = "we" }: LawsWeCheckProps) {
   if (laws.length === 0) return null;
   return (
     <section aria-labelledby="laws-checked" className="rule-top">
       <h2 id="laws-checked" className="display text-[1.75rem] leading-tight">
         {t("laws.checkTitle")}
       </h2>
-      <p className="mt-2 max-w-[60ch] text-ink-soft">{t("laws.checkIntro")}</p>
+      <p className="mt-2 max-w-[60ch] text-ink-soft">{t(claim === "handbook" ? "laws.checkIntro" : `docKind.lawsIntro.${voice}`)}</p>
       <ul className="mt-5 flex flex-col">
         {laws.map((law) => (
           <li

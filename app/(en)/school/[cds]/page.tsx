@@ -41,7 +41,9 @@ import { evidenceFor } from "@/lib/ui/evidence";
 import { groupByLaw, mergeRepeats, schoolLaws } from "@/lib/ui/laws";
 import { cardText, formatDate, getLang, href, t, keepShortEnding } from "@/lib/ui/i18n";
 import { DocFile } from "@/components/doc-file";
-import { displayTitle, whoseHandbook } from "@/lib/ui/doc-title";
+import { displayTitle } from "@/lib/ui/doc-title";
+import { schoolClaim } from "@/lib/ui/document-kind";
+import { docsHeading, nothingFoundWords, schoolDescription, whoseDocument } from "@/lib/ui/document-words";
 
 // Allowed to block (Next 16 "instant" config): a page not built ahead of time waits for its params and data, then
 // sends the whole page or a 404, as before. Without this, hosts that prerender it on first visit (Netlify) gave 500 (job 101).
@@ -66,7 +68,8 @@ export async function generateMetadata({ params }: PageProps<"/school/[cds]">): 
   const { cds } = await params;
   const school = loadSchool(cds);
   if (!school) return { title: t("school.notFoundTitle") };
-  return { title: school.name, description: t("meta.school", { school: school.name, district: school.district }) };
+  const names = { school: school.name, district: school.district };
+  return { title: school.name, description: schoolDescription(loadResult(cds), names, t("meta.school", names)) };
 }
 
 type Panel = { title: string; body: string; tone: "plain" | "fixed" };
@@ -79,7 +82,7 @@ function statePanel(result: SchoolResult | null): Panel | null {
     return { title: t("school.unreadableTitle"), body: t("school.unreadableBody"), tone: "plain" };
   }
   if (result.state === "none_found") {
-    return { title: t("school.noneTitle"), body: t("school.noneBody"), tone: "plain" };
+    return { ...nothingFoundWords(result, `${t("school.noneBody")} ${t("school.noneCaveat")}`), tone: "plain" };
   }
   const visible = result.findings.filter((f) => f.status !== "hidden");
   const fixed = visible.filter((f) => f.status === "fixed");
@@ -104,7 +107,7 @@ function statePanel(result: SchoolResult | null): Panel | null {
     };
   }
   if (visible.length === 0) {
-    return { title: t("school.noneTitle"), body: t("school.noneBody"), tone: "plain" };
+    return { ...nothingFoundWords(result, `${t("school.noneBody")} ${t("school.noneCaveat")}`), tone: "plain" };
   }
   return null;
 }
@@ -138,6 +141,7 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
   const groups = groupByLaw(findings, rules);
   const findingNumber = new Map(groups.flatMap((g) => g.findings).map((f, i) => [f.id, i]));
   const readHandbook = result?.state === "findings" || result?.state === "none_found";
+  const claim = schoolClaim(result);
   const laws = schoolLaws(school, open, rules, loadDraftCards());
   const clearCount = open.filter((f) => f.level === "clear").length;
   // The state's own defiance-only counts, beside this school's clear defiance sentence (side by side only).
@@ -282,12 +286,12 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
         />
       )}
 
-      {readHandbook && <LawsWeCheck laws={laws} />}
+      {readHandbook && claim !== "unconfirmed" && <LawsWeCheck laws={laws} claim={claim} />}
 
-      {docs.length > 0 && (
+      {result && docs.length > 0 && (
         <section aria-labelledby="docs">
           <h2 id="docs" className="rule-top display text-[1.75rem] leading-tight">
-            {t("school.docsLabel")}
+            {docsHeading(result)}
           </h2>
           <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {docs.map((doc) => (
@@ -297,7 +301,7 @@ async function SchoolContent({ params }: { params: PageProps<"/school/[cds]">["p
                 </a>
                 <DocFile doc={doc} />
                 <span className="text-[0.95rem] text-ink-soft">
-                  {t("school.checkedOn", { date: formatDate(doc.fetchedAt) })}. {whoseHandbook(doc, school.district)}
+                  {t("school.checkedOn", { date: formatDate(doc.fetchedAt) })}. {whoseDocument(doc, result, school.district)}
                   {doc.textStatus === "scanned" && <> {t("school.docScanned")}.</>}
                 </span>
               </li>

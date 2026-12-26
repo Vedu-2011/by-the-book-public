@@ -71,7 +71,7 @@ export interface AskDeps {
 const empty = (status: AskStatus): AskResult => ({ status, answers: [], dropped: 0, cached: false });
 
 export function cacheKey(ctx: Pick<SchoolContext, "state" | "schoolId">, question: string): string {
-  return createHash("sha256").update(`v2|${ctx.state}|${ctx.schoolId}|${normalizeQuestion(question)}`).digest("hex").slice(0, 40);
+  return createHash("sha256").update(`v3|${ctx.state}|${ctx.schoolId}|${normalizeQuestion(question)}`).digest("hex").slice(0, 40);
 }
 
 function loadPages(ctx: SchoolContext, root?: string): AskPage[] {

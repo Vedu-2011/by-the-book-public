@@ -1,37 +1,7 @@
 {
   "cds": "56725530101378",
-  "state": "findings",
-  "findings": [
-    {
-      "id": "56725530101378:51aa2246df6189c2:defiance-suspension:p4",
-      "cds": "56725530101378",
-      "docId": "51aa2246df6189c2",
-      "ruleId": "defiance-suspension",
-      "level": "possible",
-      "quote": "if a child exhibits disruptive behavior on a continuous basis, alternative actions such as a behavior contract, written warnings or suspensions may occur.",
-      "page": 4,
-      "sourceUrl": "https://resources.finalsite.net/images/v1790701088/pleasantvalleysdorg/nioadf09uq6tg6lf0iis/26-27ChildCareParentHandbookEng.pdf",
-      "schoolYear": "2026-27",
-      "checks": {
-        "quoteInText": true,
-        "scopeOk": true,
-        "yearOk": true,
-        "noOverride": true,
-        "noPersonalData": true
-      },
-      "humanChecked": false,
-      "firstSeen": "2026-11-29T09:00:24.938Z",
-      "lastSeen": "2026-11-29T09:00:24.938Z",
-      "status": "open",
-      "note": "Two separate readers did not both agree this conflicts with the law. Treat it as a maybe.",
-      "handbookYear": "2026-27",
-      "newerVersionUnread": false,
-      "formerIds": [
-        "51aa2246df6189c2:defiance-suspension:4:if a child exhibits disruptive b"
-      ],
-      "lastChecked": "2026-11-28T00:47:28.651Z"
-    }
-  ],
+  "state": "none_found",
+  "findings": [],
   "docs": [
     {
       "id": "51aa2246df6189c2",

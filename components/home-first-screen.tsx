@@ -13,6 +13,7 @@ import { yearLine } from "@/components/finding-card";
 import { pdfAtPage, type EvidenceRow } from "@/lib/ui/evidence";
 import { formatDate, formatNumber, href, t } from "@/lib/ui/i18n";
 import { prefetchFor } from "@/lib/ui/prefetch";
+import type { newerTest } from "@/lib/ui/whole-v2";
 
 const BUTTON_DARK = "btn";
 const BUTTON_LIGHT = "btn-quiet";
@@ -198,14 +199,39 @@ export function LiveCheckBox() {
 
 type Strip = NonNullable<ReturnType<typeof chatbotStrip>>;
 
-/** "A plain chatbot next to By the Book", from the 20-handbook test in baseline.json. */
-export function ChatbotStrip({ strip }: { strip: Strip }) {
+type NewerTest = NonNullable<ReturnType<typeof newerTest>>;
+
+/**
+ * "Plain AI next to By the Book": first the newer 100-handbook test (whole-v2.json, the same counts as /judges), where
+ * plain AI found more, then the older 20-handbook test in baseline.json, then the costs.
+ */
+export function ChatbotStrip({ strip, newer }: { strip: Strip; newer: NewerTest }) {
   const of = (a: number, b: number) => t("home.ofN", { a: formatNumber(a), b: formatNumber(b) });
-  const rows = [
-    { label: t("home.stripFound"), us: of(strip.btb.foundKnown, strip.btb.ofKnown), bot: of(strip.chatbot.foundKnown, strip.chatbot.ofKnown) },
-    { label: t("home.stripFlags"), us: of(strip.btb.flagsOnClean, strip.btb.ofClean), bot: of(strip.chatbot.flagsOnClean, strip.chatbot.ofClean) },
-    { label: t("home.stripQuotes"), us: of(strip.btb.quoteOnPage, strip.btb.quotesGiven), bot: of(strip.chatbot.quoteOnPage, strip.chatbot.quotesGiven) },
-    { label: t("home.stripCost"), us: formatUsdSmall(strip.btb.usdPerHandbook), bot: formatUsdSmall(strip.chatbot.usdPerHandbook) },
+  const { btb, chatbot } = strip;
+  const { line, note, plainUsdPerHandbook } = newer;
+  const groups = [
+    {
+      id: "newer",
+      heading: t("home.stripNewHead", { n: formatNumber(line.n) }),
+      rows: [
+        { label: t("home.stripCaught"), us: of(line.btbCaught, line.of), bot: of(line.plainCaught, line.of) },
+        { label: t("home.stripRight"), us: of(line.btbRight, line.btbOf), bot: of(line.plainRight, line.plainOf) },
+      ],
+    },
+    {
+      id: "older",
+      heading: t("home.stripOldHead", { n: formatNumber(strip.handbooks) }),
+      rows: [
+        { label: t("home.stripFound"), us: of(btb.foundKnown, btb.ofKnown), bot: of(chatbot.foundKnown, chatbot.ofKnown) },
+        { label: t("home.stripFlags"), us: of(btb.flagsOnClean, btb.ofClean), bot: of(chatbot.flagsOnClean, chatbot.ofClean) },
+        { label: t("home.stripQuotes"), us: of(btb.quoteOnPage, btb.quotesGiven), bot: of(chatbot.quoteOnPage, chatbot.quotesGiven) },
+      ],
+    },
+    {
+      id: "cost",
+      heading: t("home.stripCostHead"),
+      rows: [{ label: t("home.stripCost"), us: formatUsdSmall(btb.usdPerHandbook), bot: formatUsdSmall(plainUsdPerHandbook) }],
+    },
   ];
   return (
     <section aria-labelledby="chatbot-strip" data-testid="chatbot-strip">
@@ -227,22 +253,40 @@ export function ChatbotStrip({ strip }: { strip: Strip }) {
               </th>
             </tr>
           </thead>
-          <tbody data-rows>
-            {rows.map((row) => (
-              <tr key={row.label} className="home-row">
-                <th scope="row" className="py-3 pr-2 pl-3 font-semibold sm:pr-4 sm:pl-4">
-                  {row.label}
+          {groups.map((group) => (
+            <tbody key={group.id} data-rows data-testid={`strip-${group.id}`}>
+              <tr>
+                <th scope="rowgroup" colSpan={3} className="pt-5 pb-1 pl-3 font-bold sm:pl-4">
+                  {group.heading}
                 </th>
-                <td className="px-2 py-3 tnum text-ink-soft sm:px-4">{row.bot}</td>
-                <td className="px-2 py-3 font-bold tnum sm:px-4">{row.us}</td>
               </tr>
-            ))}
-          </tbody>
+              {group.rows.map((row) => (
+                <tr key={row.label} className="home-row">
+                  <th scope="row" className="py-3 pr-2 pl-3 font-semibold sm:pr-4 sm:pl-4">
+                    {row.label}
+                  </th>
+                  <td className="px-2 py-3 tnum text-ink-soft sm:px-4">{row.bot}</td>
+                  <td className="px-2 py-3 font-bold tnum sm:px-4">{row.us}</td>
+                </tr>
+              ))}
+            </tbody>
+          ))}
         </table>
       </div>
+      <p className="mt-5 max-w-[70ch] text-[1.08rem] font-semibold">{t("home.stripLine")}</p>
+      <p className="mt-3 text-[0.95rem] text-ink-soft" data-testid="strip-new-note">
+        {t("home.stripNewNote", {
+          known: formatNumber(note.known),
+          clean: formatNumber(note.clean),
+          plainFlags: formatNumber(note.plainFlags),
+          btbFlags: formatNumber(note.btbFlags),
+        })}{" "}
+        <Link href={href("/judges#whole-v2")} className="font-semibold text-ink underline">
+          {t("home.stripNewMore")}
+        </Link>
+      </p>
       <p className="mt-3 text-[0.95rem] text-ink-soft">
         {t("home.stripNote", {
-          n: formatNumber(strip.handbooks),
           known: formatNumber(strip.btb.ofKnown),
           clean: formatNumber(strip.btb.ofClean),
         })}{" "}
@@ -250,7 +294,6 @@ export function ChatbotStrip({ strip }: { strip: Strip }) {
           {t("home.stripMore")}
         </Link>
       </p>
-      <p className="mt-3 max-w-[70ch] text-[1.08rem] font-semibold">{t("home.stripLine")}</p>
     </section>
   );
 }

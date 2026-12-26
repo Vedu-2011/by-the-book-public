@@ -131,7 +131,7 @@ describe("runCheck", () => {
 });
 
 describe("toView", () => {
-  const ok = (findings: Finding[], extra: Partial<{ scanned: boolean; pageLimit: number | null }> = {}): CheckOutcome => ({
+  const ok = (findings: Finding[], extra: Partial<{ scanned: boolean; pageLimit: number | null; notHandbook: boolean }> = {}): CheckOutcome => ({
     kind: "result",
     result: { findings, rules: { [rule.id]: rule }, pagesRead: 21, scanned: false, pageLimit: null, ...extra },
   });
@@ -163,6 +163,11 @@ describe("toView", () => {
     const view = toView(ok([]), "H");
     expect(view).toMatchObject({ kind: "none", title: en.check.noneTitle });
     expect(view.kind === "none" && view.body).toContain(en.check.californiaLaw);
+  });
+
+  it("nothing found in a saved file that isn't a handbook: never calls it one", () => {
+    const view = toView(ok([], { notHandbook: true, pageLimit: 80 }), "H");
+    expect(view).toMatchObject({ kind: "none", body: `${en.check.noneBodyFile} ${en.check.californiaLaw}`, pageLimit: "We read the first 80 pages of this file." });
   });
 
   it("a scan or any error is 'Can't tell', in the site's own words", () => {

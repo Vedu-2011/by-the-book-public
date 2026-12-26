@@ -3,6 +3,7 @@
 import { pickProof } from "@/app/_lib/proof";
 import type { Doc, Finding, RuleCard, School, SchoolResult } from "@/lib/schema";
 import type { CheckStage } from "@/lib/ui/check";
+import { documentClaim, schoolClaim } from "@/lib/ui/document-kind";
 import { HOME_EXAMPLE_CDS } from "@/lib/ui/home-example";
 import { i18n, type Translator } from "@/lib/ui/i18n";
 import { onLaws } from "@/lib/ui/laws";
@@ -46,9 +47,9 @@ export function pickExamples(
 
   let clean: CheckExample | null = null;
   for (const r of sorted) {
-    if (r.state !== "none_found") continue;
+    if (r.state !== "none_found" || schoolClaim(r) !== "handbook") continue;
     const doc = r.docs.find(
-      (d) => d.kind === "pdf" && d.textStatus !== "scanned" && isWebLink(d.url) && !used.has(d.url),
+      (d) => documentClaim(d.id) === "handbook" && d.kind === "pdf" && d.textStatus !== "scanned" && isWebLink(d.url) && !used.has(d.url),
     );
     clean = doc ? make("clean", r.cds, doc.url, doc) : null;
     if (clean) break;
@@ -179,6 +180,8 @@ export interface ShareInput {
   rules: Record<string, RuleCard>;
   laws: readonly CheckedLaw[];
   pagesRead: number;
+  /** A saved file that isn't a school handbook. */
+  notHandbook?: boolean;
   checkedOn: string;
   siteUrl: string;
 }
@@ -186,10 +189,10 @@ export interface ShareInput {
 /** A short plain-text summary someone can paste into an email or a message. Wording rule: "appears to conflict". */
 export function shareText(s: ShareInput, { t, tCount }: Translator = i18n()): string {
   const lines = [t("check.share.head", { date: s.checkedOn })];
-  if (s.link) lines.push(t("check.share.link", { url: s.link }));
+  if (s.link) lines.push(t(s.notHandbook ? "check.share.linkFile" : "check.share.link", { url: s.link }));
   lines.push(tCount("check.share.pages", s.pagesRead), "");
   if (s.findings.length === 0) {
-    lines.push(t("check.share.none", { laws: s.laws.map((l) => l.cite).join("; ") }));
+    lines.push(t(s.notHandbook ? "check.share.noneFile" : "check.share.none", { laws: s.laws.map((l) => l.cite).join("; ") }));
   } else {
     const heading = resultTitle(s.findings)!;
     lines.push(`${heading.title}.`);

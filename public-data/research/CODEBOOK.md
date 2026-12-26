@@ -1,4 +1,4 @@
-# By the Book research dataset — codebook (version 1.2.2)
+# By the Book research dataset — codebook (version 1.2.3)
 
 Made by `npx tsx --conditions=react-server research/dataset/build.ts` from the published data in `public-data/live/`.
 No AI runs in that step. `MANIFEST.json` lists every file with its row count, size and SHA-256; `SHA256SUMS.txt` is

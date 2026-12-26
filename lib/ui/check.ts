@@ -75,6 +75,8 @@ export type CheckEvent =
       scanned?: boolean;
       /** Only the first N pages were read. */
       pageLimit?: number | null;
+      /** A saved file that isn't a school handbook (lib/ui/document-kind.ts), so the answer must not call it one. */
+      notHandbook?: boolean;
     }
   | { type: "error"; error: CheckError };
 

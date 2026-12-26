@@ -40,7 +40,7 @@ export type FindingProof = z.infer<typeof FindingProofSchema>;
 
 export const SchoolDetailSchema = z.object({
   school: SchoolSummarySchema,
-  handbookStatus: z.enum(["findings", "none_found", "no_handbook", "unreadable", "not_checked"]),
+  handbookStatus: z.enum(["findings", "none_found", "other_document", "unconfirmed", "no_handbook", "unreadable", "not_checked"]),
   checkedAt: z.string().nullable(),
   findings: z.array(FindingProofSchema),
 }).strict();
