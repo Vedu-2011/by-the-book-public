@@ -13,7 +13,7 @@ export const STATE_LAW_TYPES = ["BAN", "LIMIT", "UNCLEAR", "POLICY_ONLY", "NONE"
 export type StateLawType = (typeof STATE_LAW_TYPES)[number];
 
 /** Same words as the note on /data (messages: data.aiNoteList + data.aiNoteLink); a test keeps them equal. */
-export const STATE_LAW_NOTE = "An AI (Claude) sorted this list and re-checked it on December 28, 2026, but it can be wrong: two states' official pages could not be opened, and some state rules were read on public copies or not read at all. Check the official link in each row before you rely on it. Found a mistake? Open an issue on the public GitHub repository.";
+export const STATE_LAW_NOTE = "An AI (Claude) sorted this list and re-checked it on December 28, 2026, but it can be wrong: some state rules were read on public copies or not read at all. Check the official link in each row before you rely on it. Found a mistake? Open an issue on the public GitHub repository.";
 
 const NEVER = "Never empty.";
 

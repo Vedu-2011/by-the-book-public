@@ -2,6 +2,11 @@
 
 Newest first. Generated from `research/dataset/changelog.ts` by `research/dataset/build.ts`; the /data page shows the same list.
 
+## 1.2.5 — 2026-12-28
+
+- In recess-withholding-states.csv, North Carolina changed from UNCLEAR to BAN. AI read State Board of Education Policy SHLT-000 in a browser, and the row now has its exact text. It is a Board policy, not a statute, and how it is enforced on districts is a question for an expert. No handbooks are checked in North Carolina.
+- California's quote was matched word for word with the official page, opened in a browser. Its checked date is now December 28, 2026, and its grades are more exact. No other state's row changed, and no finding, handbook or panel number changed.
+
 ## 1.2.4 — 2026-12-28
 
 - In recess-withholding-states.csv, AI went through all 51 rows again; the official text could not be opened for California and North Carolina, so their checked dates did not move. Alabama changed from NONE to UNCLEAR: the State Board's 2019 physical education course of study calls withholding recess for behavior an inappropriate practice, and it is not settled whether that binds schools. No other state's type changed.

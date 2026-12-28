@@ -188,13 +188,15 @@ describe("research tables for /data", () => {
     expect(read("CITATION.cff")).toContain("license: CC-BY-4.0");
   });
 
-  it("the 1.2.3 zip people may have linked is served beside the new one, byte for byte, and in the build output", async () => {
-    // The SHA-256 the live 1.2.3 manifest gave. Researchers may hold this link, so the file must never change.
-    const released = "a586507b39abf90135983b1e4008eaeae005cef5f5ae90727158a0c888234769";
-    expect(manifest.earlier.map((e) => [e.file, e.sha256])).toEqual([["by-the-book-data-1.2.3.zip", released]]);
+  it("the 1.2.3 and 1.2.4 zips people may have linked are served beside the new one, byte for byte, and in the build output", async () => {
+    // The SHA-256 each live manifest gave. Researchers may hold these links, so the files must never change.
+    expect(manifest.earlier.map((e) => [e.file, e.sha256])).toEqual([
+      ["by-the-book-data-1.2.3.zip", "a586507b39abf90135983b1e4008eaeae005cef5f5ae90727158a0c888234769"],
+      ["by-the-book-data-1.2.4.zip", "f58e5bd1c32eafa781f7d230dbfa3598323637ad8ebb5a76e3c78c8e2b0bf2e4"],
+    ]);
     const current = manifest.files.find((f) => f.format === "zip")!;
-    const both = [...manifest.earlier, current];
-    for (const { file, sha256 } of both) {
+    const served = [...manifest.earlier, current];
+    for (const { file, sha256 } of served) {
       const res = await getFile(new Request(`https://example.test/data/files/${file}`), { params: Promise.resolve({ file }) });
       expect(res.status, file).toBe(200);
       expect(createHash("sha256").update(Buffer.from(await res.arrayBuffer())).digest("hex"), file).toBe(sha256);
@@ -207,18 +209,21 @@ describe("research tables for /data", () => {
 
   // The function's own file list, written by `next build`: a zip missing here answers 500 on the live site.
   const TRACE = path.join(process.cwd(), ".next/server/app/(en)/data/files/[file]/route.js.nft.json");
-  it.runIf(existsSync(TRACE))("both zips are in the build output of /data/files", () => {
+  it.runIf(existsSync(TRACE))("every served zip is in the build output of /data/files", () => {
     const traced = (JSON.parse(readFileSync(TRACE, "utf8")) as { files: string[] }).files.map((f) => path.basename(f));
-    for (const file of ["by-the-book-data-1.2.3.zip", `by-the-book-data-${manifest.version}.zip`]) expect(traced, file).toContain(file);
+    for (const file of ["by-the-book-data-1.2.3.zip", "by-the-book-data-1.2.4.zip", `by-the-book-data-${manifest.version}.zip`]) expect(traced, file).toContain(file);
   });
 
-  it("/data lists the older zip under Earlier versions, with its date", () => {
-    for (const [lang, label, line] of [["en", "Earlier versions:", "1.2.3, released Dec 25, 2026 (zip)"], ["es", "Versiones anteriores:", "1.2.3, publicada el 25 dic 2026 (zip)"]] as const) {
+  it("/data lists the older zips under Earlier versions, with their dates", () => {
+    for (const [lang, label, ...lines] of [
+      ["en", "Earlier versions:", "1.2.3, released Dec 25, 2026 (zip)", "1.2.4, released Dec 28, 2026 (zip)"],
+      ["es", "Versiones anteriores:", "1.2.3, publicada el 25 dic 2026 (zip)", "1.2.4, publicada el 28 dic 2026 (zip)"],
+    ] as const) {
       setLang(lang);
       const html = renderToStaticMarkup(DataPage());
       expect(html).toContain(label);
-      expect(html).toContain("/data/files/by-the-book-data-1.2.3.zip");
-      expect(html, lang).toContain(line);
+      for (const v of ["1.2.3", "1.2.4"]) expect(html).toContain(`/data/files/by-the-book-data-${v}.zip`);
+      for (const line of lines) expect(html, lang).toContain(line);
     }
     setLang("en");
   });
@@ -229,10 +234,28 @@ describe("research tables for /data", () => {
     const [head, ...body] = parseCsv(copy.toString("utf8").replace(/\r\n/g, "\n")).filter((r) => r[0]);
     expect(head).toEqual([...STATE_LAW_COLUMNS]);
     expect(body).toHaveLength(51);
+    // An unquoted comma would shift every column after it.
+    for (const r of body) expect(r, r[0]).toHaveLength(head.length);
     expect(new Set(body.map((r) => r[0])).size).toBe(51);
     expect(body.map((r) => r[0])).toContain("DC");
     const typeAt = head.indexOf("type");
     for (const r of body) expect(STATE_LAW_TYPES as readonly string[], r[0]).toContain(r[typeAt]);
+    // The counts written in docs/LAWS-RECESS-ALL-STATES.md and the research note.
+    const counts = Object.fromEntries(STATE_LAW_TYPES.map((t) => [t, body.filter((r) => r[typeAt] === t).length]));
+    expect(counts).toEqual({ BAN: 7, LIMIT: 9, UNCLEAR: 1, POLICY_ONLY: 14, NONE: 20 });
+    const line = `BAN ${counts.BAN} · LIMIT ${counts.LIMIT} · UNCLEAR ${counts.UNCLEAR} · POLICY_ONLY ${counts.POLICY_ONLY} · NONE ${counts.NONE}`;
+    expect(readFileSync(path.join(process.cwd(), "docs/LAWS-RECESS-ALL-STATES.md"), "utf8")).toContain(line);
+  });
+
+  it("the California and North Carolina rows say what the official pages said in a browser on Dec 28, 2026", () => {
+    const [head, ...body] = parseCsv(read(STATE_LAW_FILE).replace(/\r\n/g, "\n")).filter((r) => r[0]);
+    const row = (state: string) => Object.fromEntries(head.map((h, i) => [h, body.find((r) => r[0] === state)![i]]));
+    expect(row("CA")).toMatchObject({ type: "LIMIT", checked_date: "2026-12-28" });
+    expect(row("NC")).toMatchObject({
+      type: "BAN", checked_date: "2026-12-28", grades: "K-8",
+      exact_text: "Recess and physical activity shall not be taken away from students as a form of punishment; furthermore, exercise shall not be assigned for use as a form of punishment for students.",
+    });
+    expect(row("NC").notes).toContain("not a statute");
   });
 
   it.runIf(Boolean(DUCKDB))("the Parquet copies have the same rows as the CSVs", () => {

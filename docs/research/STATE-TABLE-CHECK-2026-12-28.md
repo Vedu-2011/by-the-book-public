@@ -1,9 +1,9 @@
 # State table check, 2026-12-28
 
-AI checked all 51 rows of `data/laws/recess-withholding-states.csv`, against official sources where they would open. No lawyer and no person has read these rows for this check.
+AI checked all 51 rows of `data/laws/recess-withholding-states.csv`, against official sources where they would open. No lawyer and no person has read these rows for this check. California's and North Carolina's official pages block scripts, so AI opened those two in a browser later the same day.
 
-- Confirmed: 48. Changed type: 1 (Alabama). Could not confirm: 2 (California's page would not open; North Carolina's policy text would not open).
-- Types now: BAN 6, LIMIT 9, UNCLEAR 2, POLICY_ONLY 14, NONE 20.
+- Confirmed: 49. Changed type: 2 (Alabama and North Carolina). Could not confirm: 0.
+- Types now: BAN 7, LIMIT 9, UNCLEAR 1 (Alabama), POLICY_ONLY 14, NONE 20.
 - "Confirmed" for a NONE state means AI read or searched the rules named on its line, plus one web search, and found no rule on taking recess away. It does not prove that no rule exists.
 - Where the official copy of a regulation would not open, AI read a public copy (Cornell or oregon.public.law) and the line says so.
 
@@ -13,7 +13,7 @@ AI checked all 51 rows of `data/laws/recess-withholding-states.csv`, against off
 | AK | confirmed | POLICY_ONLY. No text on withholding on the official page. |
 | AZ | confirmed | POLICY_ONLY. No text on withholding on the official page. |
 | AR | confirmed | POLICY_ONLY. No text on withholding on the official page (6 CAR 157-106; the "punishment" line is about food rewards). |
-| CA | could not confirm | Could not reopen the official page (blocked to scripts, as is the CDE letter). LIMIT kept: the quote matches the browser-saved official page from 2026-11-28. Checked date left at 2026-12-21. |
+| CA | confirmed | LIMIT. Quote found word for word on the official page, opened in a browser because the page blocks scripts. Grades made exact: K-6, but not grade 6 in a middle school or a school with only grades 6-12, if those pupils get PE under Section 51222. |
 | CO | confirmed | POLICY_ONLY. No text on withholding on the official page (2024 edition). |
 | CT | confirmed | LIMIT. Quote found word for word on the official page. |
 | DE | confirmed | NONE. 14 DE Admin. Code 503, 601 and 851 read, no recess text. |
@@ -42,7 +42,7 @@ AI checked all 51 rows of `data/laws/recess-withholding-states.csv`, against off
 | NJ | confirmed | LIMIT. Quote matches the enacted reading of the marked-up chaptered law. |
 | NM | confirmed | POLICY_ONLY. No text on withholding on the official page. |
 | NY | confirmed | NONE. 8 NYCRR 135.4 read on the Cornell copy (official link was 404): no recess text. |
-| NC | could not confirm | Stays UNCLEAR. Current policy text is behind a bot wall. A 2014 copy on a district site reads like a ban. Official link replaced, because the old one opened an error page. Checked date left at 2026-12-21. |
+| NC | changed | UNCLEAR to BAN. State Board Policy SHLT-000 (last revised 2024-07-11), opened in a browser, says recess and physical activity "shall not be taken away from students as a form of punishment". It is Board policy, not a statute; it counts as BAN here because the list's BAN includes binding state rules and department policies, as with Hawaii. Official link replaced, because the old one opened an error page. |
 | ND | confirmed | NONE. N.D. Admin. Code 67-19-01 and N.D.C.C. 15.1-06 and 15.1-19 searched: no text on withholding recess. |
 | OH | confirmed | NONE. Ohio Admin. Code 3301-35 searched: no recess text. R.C. 3313.48 only counts recess as school time. |
 | OK | confirmed | BAN. Quote matches the enrolled bill; approval date and July 1, 2026 effective date confirmed on the official bill page and in the bill. |
@@ -64,7 +64,7 @@ AI checked all 51 rows of `data/laws/recess-withholding-states.csv`, against off
 ## For the experts
 
 - Alabama: is the course of study's "inappropriate practice" line binding on schools?
-- North Carolina: someone has to open SHLT-000 in a browser and copy the recess line.
+- North Carolina: whether and how is the State Board's Policy SHLT-000 enforced on districts?
 - Washington and Rhode Island are LIMIT, but the wording is soft ("discourage", "good-faith effort").
 - Maryland protects PE class from being withheld as punishment (COMAR 13A.04.13.01). It is NONE here because the rule does not cover recess.
 - Kentucky: a news report describes 2016 state guidance that recess counted as instruction cannot be withheld. The guidance itself was not found.

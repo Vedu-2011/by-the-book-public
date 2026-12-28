@@ -1,4 +1,4 @@
-# By the Book research dataset — codebook (version 1.2.4)
+# By the Book research dataset — codebook (version 1.2.5)
 
 Made by `npx tsx --conditions=react-server research/dataset/build.ts` from the published data in `public-data/live/`.
 No AI runs in that step. `MANIFEST.json` lists every file with its row count, size and SHA-256; `SHA256SUMS.txt` is
@@ -115,7 +115,7 @@ One law the engine checks (a switched-on rule card), with its accuracy test.
 
 One state (or DC): whether its law or state policy lets schools take recess away as punishment, with the official text and link. Added in version 1.2.0. Only California, Illinois, Minnesota and Oklahoma are checked against handbooks.
 
-**Notes.** An AI (Claude) sorted this list and re-checked it on December 28, 2026, but it can be wrong: two states' official pages could not be opened, and some state rules were read on public copies or not read at all. Check the official link in each row before you rely on it. Found a mistake? Open an issue on the public GitHub repository.
+**Notes.** An AI (Claude) sorted this list and re-checked it on December 28, 2026, but it can be wrong: some state rules were read on public copies or not read at all. Check the official link in each row before you rely on it. Found a mistake? Open an issue on the public GitHub repository.
 
 | Column | Type | Meaning | Allowed values | Missing |
 |---|---|---|---|---|

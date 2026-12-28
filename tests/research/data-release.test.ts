@@ -93,7 +93,7 @@ describe("States table", () => {
     const status = Object.fromEntries(rows.map((r) => [r.state, r.status]));
     expect(status).toMatchObject({
       CT: "failed_accuracy", TN: "too_few", ME: "too_few", NJ: "collecting", SC: "collecting",
-      WV: "law_checked", HI: "law_checked", TX: "law_checked", NC: "blocked", RI: "not_tested", WA: "not_tested", DC: "not_tested",
+      WV: "law_checked", HI: "law_checked", TX: "law_checked", NC: "law_checked", RI: "not_tested", WA: "not_tested", DC: "not_tested",
     });
   });
 
@@ -104,7 +104,7 @@ describe("States table", () => {
       expect(`${r.note} ${r.noteEs}`, r.state).not.toMatch(/illegal|violat|broke the law|ilegal|infring/i);
     }
     expect(rows.find((r) => r.state === "TX")?.lawType).toBe("LIMIT");
-    expect(rows.find((r) => r.state === "NC")?.lawType).toBe("UNCLEAR");
+    expect(rows.find((r) => r.state === "NC")?.lawType).toBe("BAN");
   });
 
   it("shows the same type on the page as in the 50-state list, state by state", () => {

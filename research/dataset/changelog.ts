@@ -12,6 +12,18 @@ export interface ChangeLogEntry {
 
 export const DATA_CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    version: "1.2.5",
+    date: "2026-12-28",
+    en: [
+      "In recess-withholding-states.csv, North Carolina changed from UNCLEAR to BAN. AI read State Board of Education Policy SHLT-000 in a browser, and the row now has its exact text. It is a Board policy, not a statute, and how it is enforced on districts is a question for an expert. No handbooks are checked in North Carolina.",
+      "California's quote was matched word for word with the official page, opened in a browser. Its checked date is now December 28, 2026, and its grades are more exact. No other state's row changed, and no finding, handbook or panel number changed.",
+    ],
+    es: [
+      "En recess-withholding-states.csv, Carolina del Norte pasó de UNCLEAR a BAN. La IA leyó en un navegador la Política SHLT-000 de la Junta Estatal de Educación, y la fila ahora tiene su texto exacto. Es una política de la Junta, no una ley, y cómo se aplica a los distritos es una pregunta para un experto. No se revisan manuales en Carolina del Norte.",
+      "La cita de California coincide palabra por palabra con la página oficial, abierta en un navegador. Su fecha de revisión ahora es el 28 de diciembre de 2026, y sus grados son más exactos. No cambió la fila de ningún otro estado, ni ningún hallazgo, manual o número del panel.",
+    ],
+  },
+  {
     version: "1.2.4",
     date: "2026-12-28",
     en: [
