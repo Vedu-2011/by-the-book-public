@@ -2,7 +2,7 @@
 // /data/codebook page renders the same object, so the two can never drift apart. Pure data, safe anywhere.
 import { FINDING_COLUMNS, PANEL_COLUMNS } from "./rows";
 import { ALL_FINDING_COLUMNS, HANDBOOK_COLUMNS, LAW_COLUMNS, READER_MODEL } from "./tables";
-import { STATE_LAW_COLUMNS, STATE_LAW_DOCS, STATE_LAW_FILE } from "./state-laws";
+import { STATE_LAW_COLUMNS, STATE_LAW_DOCS, STATE_LAW_FILE, STATE_LAW_NOTE } from "./state-laws";
 
 export type ColumnType = "string" | "integer" | "decimal" | "boolean" | "date";
 
@@ -76,7 +76,7 @@ export const COLUMNS: Record<string, ColumnDoc> = {
   grades: { type: "string", meaning: "Grades the law covers, as the rule card reads it.", allowed: "For example `K-5`, `K-8`, `PK-12`.", missing: NEVER },
   charters: { type: "boolean", meaning: "The law covers charter schools.", allowed: "`true`, `false`.", missing: NEVER },
   type: { type: "string", meaning: "What the engine checks: `conflict` = flags handbook text that appears to conflict with the law.", allowed: "`conflict`.", missing: NEVER },
-  recess_law_type: { type: "string", meaning: "For recess laws, the kind of law in the official 50-state list (data/laws/recess-withholding-states.csv): BAN = may not take recess away as punishment (with listed exceptions); LIMIT = allowed only within limits; POLICY_ONLY = districts must adopt a policy; NONE = no state rule.", allowed: "`BAN`, `LIMIT`, `POLICY_ONLY`, `NONE`.", missing: "Empty for laws that are not about recess (defiance-suspension)." },
+  recess_law_type: { type: "string", meaning: "For recess laws, the kind of law in the 50-state list (data/laws/recess-withholding-states.csv): BAN = may not take recess away as punishment (with listed exceptions); LIMIT = allowed only within limits, or schools must discourage it; POLICY_ONLY = the state requires recess or a district policy, but does not limit taking recess away; NONE = no state rule.", allowed: "`BAN`, `LIMIT`, `POLICY_ONLY`, `NONE`.", missing: "Empty for laws that are not about recess (defiance-suspension)." },
   accuracy_test_set: { type: "string", meaning: "Which passages the key columns are scored on. `hidden` = a frozen set the engine was never tuned on.", allowed: "`hidden`.", missing: "Empty when the law has no accuracy test yet." },
   accuracy_test_passed: { type: "boolean", meaning: "The law passed the site's bar: precision of `clear` ≥ 0.9 against both AI keys on the hidden set, with at least 10 clear calls both keys decided.", allowed: "`true`, `false`.", missing: "Empty when the law has no accuracy test yet." },
   ...KEY_DOC(1),
@@ -90,6 +90,8 @@ export interface TableDoc {
   columns: readonly string[];
   /** Column docs for this file only, when its column names mean something else here than in COLUMNS. */
   docs?: Readonly<Record<string, ColumnDoc>>;
+  /** A caution to read before using the file, shown above its columns. */
+  notes?: string;
 }
 
 /** The doc for one column of one table: the table's own doc first, then the shared COLUMNS. */
@@ -101,7 +103,7 @@ export const TABLES: readonly TableDoc[] = [
   { file: "handbooks.csv", title: "Handbooks", row: "One school × one handbook file we could read (text found), with or without findings. This is the denominator for rates. For one law, keep only rows whose `laws_checked` lists that `rule_id` (a law is checked only when it covers the school's grades and the handbook's school year); other rows were not checked for that law and are not negatives. Count flagged rows in the same unit: rows of that subset with a finding for that law in findings.csv (join on `state`, `state_school_id`, `handbook_id`).", columns: HANDBOOK_COLUMNS },
   { file: "findings.csv", title: "Findings", row: "One visible finding: a quote on one page of one handbook that appears to conflict with one law, at one school.", columns: ALL_FINDING_COLUMNS },
   { file: "laws.csv", title: "Laws", row: "One law the engine checks (a switched-on rule card), with its accuracy test.", columns: LAW_COLUMNS },
-  { file: STATE_LAW_FILE, title: "Recess laws in all 50 states and DC", row: "One state (or DC): whether its law or state policy lets schools take recess away as punishment, with the official text and link. Added in version 1.2.0. Only California, Illinois, Minnesota and Oklahoma are checked against handbooks.", columns: STATE_LAW_COLUMNS, docs: STATE_LAW_DOCS },
+  { file: STATE_LAW_FILE, title: "Recess laws in all 50 states and DC", row: "One state (or DC): whether its law or state policy lets schools take recess away as punishment, with the official text and link. Added in version 1.2.0. Only California, Illinois, Minnesota and Oklahoma are checked against handbooks.", columns: STATE_LAW_COLUMNS, docs: STATE_LAW_DOCS, notes: STATE_LAW_NOTE },
   { file: "findings-<st>.csv / .json", title: "Per-state findings (v1.0 layout)", row: "One visible finding, one file per state.", columns: FINDING_COLUMNS },
   { file: "panel-<st>.csv / .json", title: "Per-state school × law panel (v1.0 layout)", row: "One school whose handbook we could read × one law switched on for that state.", columns: PANEL_COLUMNS },
 ];
@@ -148,7 +150,7 @@ export function codebookMarkdown(version: string): string {
     "Row counts of the findings tables equal `clearFindings + possibleFindings` from `GET /api/v1/stats` (checked by a test on every build).",
   ];
   for (const table of TABLES) {
-    out.push("", `## ${table.title} — \`${table.file}\``, "", table.row, "", "| Column | Type | Meaning | Allowed values | Missing |", "|---|---|---|---|---|");
+    out.push("", `## ${table.title} — \`${table.file}\``, "", table.row, ...(table.notes ? ["", `**Notes.** ${table.notes}`] : []), "", "| Column | Type | Meaning | Allowed values | Missing |", "|---|---|---|---|---|");
     for (const name of table.columns) {
       const doc = columnDoc(table, name)!;
       out.push(`| \`${name}\` | ${doc.type} | ${cell(doc.meaning)} | ${cell(doc.allowed)} | ${cell(doc.missing)} |`);

@@ -1,6 +1,7 @@
 // /data release blocks: the citable version line, the change log, and the States table with the 50-state law list.
 import Link from "next/link";
 import { DataTable } from "@/components/data-table";
+import { REPORT_URL } from "@/components/research-dataset";
 import { formatDate, formatNumber, getLang, href, t } from "@/lib/ui/i18n";
 import type { Manifest } from "@/lib/ui/research";
 import type { StateStatus, StateStatusRow } from "@/lib/ui/state-status";
@@ -75,6 +76,18 @@ export function DataChangelog({ entries, unreleased = [] }: ChangelogProps) {
   );
 }
 
+/** "An AI sorted this, it can be wrong", shown before the States table and before the law list download. */
+function AiSortedNote({ text, testId }: { text: string; testId: string }) {
+  return (
+    <p className="max-w-[68ch] rounded-md bg-pen-wash px-4 py-3 font-semibold" data-testid={testId}>
+      {text}{" "}
+      <a href={REPORT_URL} className="text-ink underline" rel="noopener noreferrer" target="_blank">
+        {t("data.aiNoteLink")}
+      </a>
+    </p>
+  );
+}
+
 interface StatesProps {
   rows: readonly StateStatusRow[];
   lawRows: number;
@@ -100,6 +113,7 @@ export function StateStatusTable({ rows, lawRows }: StatesProps) {
         {t("data.statesTitle")}
       </h2>
       <p className="max-w-[68ch]">{t("data.statesIntro")}</p>
+      <AiSortedNote text={t("data.aiNoteStates")} testId="ai-note-states" />
       <DataTable
         label={t("site.tableOf", { title: t("data.statesTitle") })}
         head={[t("data.colState"), t("data.colLawType"), t("data.colStatus"), t("data.colNote")]}
@@ -110,6 +124,7 @@ export function StateStatusTable({ rows, lawRows }: StatesProps) {
 
       <h3 className="mt-4 text-[1.25rem] font-bold">{t("data.stateLawTitle")}</h3>
       <p className="max-w-[68ch]">{t("data.stateLawBody", { rows: formatNumber(lawRows) })}</p>
+      <AiSortedNote text={t("data.aiNoteList")} testId="ai-note-list" />
       <p className="flex flex-wrap items-center gap-x-6 gap-y-2">
         <a href={`/data/files/${STATE_LAW_FILE}`} download className="btn-quiet">
           {t("data.stateLawCsv")}

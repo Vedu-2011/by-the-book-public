@@ -1,12 +1,12 @@
 # Recess-withholding laws in all 50 states + DC
 
-Checked December 21, 2026 by Claude Code, an AI assistant and not a person (job btbx1 062). Open questions for TX, WV, NC, HI and TN re-checked December 22, 2026 (job btbx1 082); see "Card-ready after job 082" at the end. Data file: `data/laws/recess-withholding-states.csv` (same rows, plus exact text and school directory notes).
+Checked December 21, 2026 by Claude Code, an AI assistant and not a person (job btbx1 062). Open questions for TX, WV, NC, HI and TN re-checked December 22, 2026 (job btbx1 082); see "Card-ready after job 082" at the end. All 51 rows checked again by AI December 28, 2026 (job btbx1 070): results per state in `docs/research/STATE-TABLE-CHECK-2026-12-28.md`. Data file: `data/laws/recess-withholding-states.csv` (same rows, plus exact text and school directory notes).
 
 **What this answers:** does a state statute or binding state rule stop a public school from taking away recess (or play time / physical activity) as a punishment? Only official sources count: the legislature's code site, the official administrative code, or the state Department of Education. SHAPE America, NASBE, the Johns Hopkins recess fact sheets and news stories were used only to find where to look. Every quote in the BAN and LIMIT rows was matched word for word against the official page on Dec 21, 2026 (California's page blocks scripts, so it was matched against our saved browser copy from Nov 28, 2026). HI, TN, TX and WV quotes were re-matched Dec 22, 2026 (job 082); West Virginia's grades 3-5 line was read by eye on the official scanned rule.
 
 **Types:** BAN = the law, or a binding state rule or department policy, says no (Hawaii is department policy only; see its row) (a rule card can say a handbook "appears to conflict"). LIMIT = allowed only in limited cases (a card may flag only text that goes past the limit). POLICY_ONLY = the law requires recess or a district policy but does not restrict taking it away (no conflict check). NONE = no state law found. UNCLEAR = could not confirm from the official text.
 
-**Counts:** BAN 6 · LIMIT 9 · UNCLEAR 1 · POLICY_ONLY 14 · NONE 21 · total 51 (after job 082, Dec 22: Texas BAN→LIMIT, Hawaii UNCLEAR→BAN as department policy, West Virginia stays BAN but now rests on a Board rule)
+**Counts:** BAN 6 · LIMIT 9 · UNCLEAR 2 · POLICY_ONLY 14 · NONE 20 · total 51 (after job 070, Dec 28: Alabama NONE→UNCLEAR; after job 082, Dec 22: Texas BAN→LIMIT, Hawaii UNCLEAR→BAN as department policy, West Virginia stays BAN but now rests on a Board rule)
 
 **Not legal advice.** "NONE" means I found no statute or enacted bill after the searches listed. It does not prove no rule exists. Where a state's regulations were not searched, the paragraph says so.
 
@@ -29,7 +29,8 @@ Checked December 21, 2026 by Claude Code, an AI assistant and not a person (job 
 | Rhode Island | LIMIT | R.I. Gen. Laws 16-22-4.2 |
 | South Carolina | LIMIT | S.C. Code 59-10-10(A)(4) (Act 202 of 2026) |
 | Washington | LIMIT | RCW 28A.210.368(1)(b)(v) and (2) |
-| North Carolina | UNCLEAR | NC State Board of Education Policy SHLT-000 (reported) |
+| Alabama | UNCLEAR | Alabama Course of Study: Physical Education (2019), p. 13; not settled whether it binds schools (job 070) |
+| North Carolina | UNCLEAR | NC State Board of Education Policy SHLT-000 (text not read) |
 
 ## BAN
 
@@ -64,7 +65,7 @@ Checked December 21, 2026 by Claude Code, an AI assistant and not a person (job 
 
   School directory (for the crawler): TEA AskTED https://tealprod.tea.state.tx.us/Tea.AskTed.Web/ (NCES IDs not verified); NCES Common Core of Data school file (has NCES ID + state school ID) is the bridge.
 
-**California** (Cal. Educ. Code 49056(a)(4)(A)). Allows it only in limited cases. Official text: "A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers." Grades: elementary (incl. charter). Exceptions: immediate physical-safety threat only. In effect: 2024-25 school year (SB 291, 2023; amended by SB 153, 2024). Already live in By the Book. Safety-only exception, so in practice the checker treats it like a ban. Official page is behind Cloudflare for scripts (403 today); quote checked against the repo's browser-saved copy engine/laws/edc-49056.md (read 2026-11-28). Source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49056
+**California** (Cal. Educ. Code 49056(a)(4)(A)). Allows it only in limited cases. Official text: "A public elementary school pupil shall not be denied recess by a member of the school’s staff unless the pupil’s participation poses an immediate threat to the physical safety of the pupil or to the physical safety of one or more of the pupil’s peers." Grades: elementary (incl. charter). Exceptions: immediate physical-safety threat only. In effect: 2024-25 school year (SB 291, 2023; amended by SB 153, 2024). Already live in By the Book. Safety-only exception, so in practice the checker treats it like a ban. Official page is behind Cloudflare for scripts (403 today); quote checked against the repo's browser-saved copy engine/laws/edc-49056.md (read 2026-11-28). Tried again 2026-12-28: still blocked, and so is the CDE letter on SB 291, so the checked date was not moved. Source: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=EDC&sectionNum=49056
 
   School directory (for the crawler): CDE Public Schools and Districts file https://www.cde.ca.gov/ds/si/ds/pubschls.asp (has NCESDist; school-level NCES ID not confirmed today); NCES Common Core of Data school file (has NCES ID + state school ID) is the bridge.
 
@@ -99,7 +100,9 @@ Checked December 21, 2026 by Claude Code, an AI assistant and not a person (job 
 ## UNCLEAR
 
 
-**North Carolina** (NC State Board of Education Policy SHLT-000 (reported)). Could not confirm from the official text. Grades: K-8 (reported). Official policy site blocks automated access (bot wall). A district page quotes it as a ban on taking away recess as punishment, but that is not verified from the official text. G.S. 115C has no restriction. Needs a human browser check. **Job 082 (Dec 22):** still blocked. The official page (simbli.eboardsolutions.com) returned an Incapsula "Request unsuccessful" wall to the script browser AND to the Mac's own Chrome (opened through AppleScript; Chrome's "Allow JavaScript from Apple Events" is off, so the page could not be read either way). NC DPI's Healthy Active Children FAQ link now returns 404, and the Internet Archive was offline. NC DPI's NC Healthy Schools policy page lists "Healthy Active Children Policy - SHLT-000" but does not quote it. Stays UNCLEAR: a person must open the policy and copy the recess line. Source: https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=10399
+**Alabama** (Alabama Course of Study: Physical Education (2019), p. 13). Could not settle from the official text. Official text: "It is an inappropriate practice for a classroom teacher to withhold recess as a behavioral management technique, and physical activity cannot be used as a form of punishment." The State Board's course of study calls withholding recess for behavior "an inappropriate practice". It is not settled whether that sentence binds schools. For: the document says the state's program of education has "the coercive effect of law" (Mitchell v. McCall) and that its minimum required content must be taught (Code of Alabama 16-40-1). Against: the line sits in guidance on recess and breaks, not in the required content, and does not say "may not". Ala. Admin. Code 290-3-1-.02 says nothing on withholding recess. Changed from NONE to UNCLEAR on 2026-12-28. Source: https://www.alabamaachieves.org/wp-content/uploads/2021/03/2019-Alabama-Course-of-Study-Physical-Education.pdf
+
+**North Carolina** (NC State Board of Education Policy SHLT-000 (reported)). Could not confirm from the official text. Grades: K-8 (reported). Official policy site blocks automated access (bot wall). A district page quotes it as a ban on taking away recess as punishment, but that is not verified from the official text. G.S. 115C has no restriction. Needs a human browser check. **Job 082 (Dec 22):** still blocked. The official page (simbli.eboardsolutions.com) returned an Incapsula "Request unsuccessful" wall to the script browser AND to the Mac's own Chrome (opened through AppleScript; Chrome's "Allow JavaScript from Apple Events" is off, so the page could not be read either way). NC DPI's Healthy Active Children FAQ link now returns 404, and the Internet Archive was offline. NC DPI's NC Healthy Schools policy page lists "Healthy Active Children Policy - SHLT-000" but does not quote it. Stays UNCLEAR: a person must open the policy and copy the recess line. Source: https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=10399 **Job 070 (Dec 28):** The state education department page linked here lists the policy by name and number, but the policy text sits on a site that blocks automated access, so its current wording was not read. A district-hosted copy of the June 5, 2014 version (then numbered HRS-E-000) says "Recess and physical activity shall not be taken away from students", which points to BAN. Needs a person to open the current policy in a browser. G.S. 115C has no restriction. Link changed 2026-12-28: the old one opened an error page. The checked date was not moved, because the policy text was not read. Link now: https://www.dpi.nc.gov/districts-schools/classroom-resources/office-teaching-and-learning/programs-and-initiatives/nc-healthy-schools/policylegislation
 
 ## POLICY_ONLY
 
@@ -117,7 +120,7 @@ Checked December 21, 2026 by Claude Code, an AI assistant and not a person (job 
 
 **Indiana** (IC 20-30-5-7.5). Requires recess or a policy, but does not stop schools from taking recess away. Grades: elementary. In effect: 2006-07. Daily physical activity required; 'may include the use of recess'. Nothing on withholding. Source: https://iga.in.gov/ic/2026/Title_20.pdf
 
-**Kentucky** (KRS 160.345(11)). Requires recess or a policy, but does not stop schools from taking recess away. Grades: K-5. In effect: 2025-06-27. Wellness policy with daily physical activity; nothing on withholding. SB 111 (2026) ban died in committee. KAR not searched. Source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56270
+**Kentucky** (KRS 160.345(11)). Requires recess or a policy, but does not stop schools from taking recess away. Grades: K-5. In effect: 2025-06-27. Wellness policy with daily physical activity; nothing on withholding. SB 111 (2026) ban died in committee. 704 KAR 4:010 and 702 KAR 6:090 read 2026-12-28: no recess text. Source: https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56270
 
 **Louisiana** (La. R.S. 17:17.7; 17:17.1). Requires recess or a policy, but does not stop schools from taking recess away. Grades: K-5 15 min recess. In effect: Acts 2023, No. 219. Requires recess; neither section mentions withholding. BESE Bulletin 741 not checked. Source: https://legis.la.gov/legis/Law.aspx?d=1337913
 
@@ -129,57 +132,55 @@ Checked December 21, 2026 by Claude Code, an AI assistant and not a person (job 
 
 **Pennsylvania** (24 P.S. 15-1512.2 (HB 1505, Act 20 of 2026)). Requires recess or a policy, but does not stop schools from taking recess away. Official text: "NOTHING IN THIS SUBSECTION SHALL BE CONSTRUED TO LIMIT THE ABILITY OF A SCHOOL ENTITY OR ITS EMPLOYES TO WITHHOLD, IN WHOLE OR IN PART, RECESS AS A DISCIPLINARY MEASURE FOR VIOLATIONS OF THE SCHOOL ENTITY'S CODE OF STUDENT CONDUCT ESTABLISHED UNDER 22 PA. CODE § 12.3(C) (RELATING TO SCHOOL RULES) OR OTHER SCHOOL ENTITY POLICIES OR CLASSROOM RULES." Grades: K-5 (30 min); half-day K (15 min). In effect: 2027-07-01. Requires recess but expressly keeps withholding it as discipline. Do NOT build a conflict check for PA. Source: https://www.palegis.us/legislation/bills/text/PDF/2025/0/HB1505/PN3764
 
-**Virginia** (Va. Code 22.1-200.2(B); 8VAC20-132-150). Requires recess or a policy, but does not stop schools from taking recess away. Grades: elementary. In effect: 2018, cc. 784, 785. Recess ('unstructured recreational time') may count toward instructional time, capped at 15%. No withholding text in either section (I read both today). Full Code not searched. Source: https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-200.2/
+**Virginia** (Va. Code 22.1-200.2(B); 8VAC20-132-150). Requires recess or a policy, but does not stop schools from taking recess away. Grades: elementary. In effect: 2018, cc. 784, 785. Recess ('unstructured recreational time') may count toward instructional time, capped at 15%. No withholding text in either section (AI read both). Full Code not searched. Source: https://law.lis.virginia.gov/vacode/title22.1/chapter13/section22.1-200.2/
 
 ## NONE
 
-**Alabama** (no citation). No state law found on taking recess away.  Ala. Admin. Code 290-3-1-.02 only bars restraint as discipline and keeps recess out of the school-day minimum. No recess-withholding text found. A 2016 SHAPE America summary claims otherwise; not traced to any official text. Source: https://admincode.legislature.state.al.us/api/rule/290-3-1-.02
+**Delaware** (no citation). No state law found on taking recess away.  No K-12 provision found in Del. Code or Admin. Code. Bans in 14 DE Admin. Code 933/938 cover child care and youth camps only. HB 10 (2017) died. Checked again 2026-12-28: 14 DE Admin. Code 503, 601 and 851 read, no recess text. Source: https://delcode.delaware.gov/
 
-**Delaware** (no citation). No state law found on taking recess away.  No K-12 provision found in Del. Code or Admin. Code. Bans in 14 DE Admin. Code 933/938 cover child care and youth camps only. HB 10 (2017) died. Source: https://delcode.delaware.gov/
+**Idaho** (no citation). No state law found on taking recess away.  2026 bills H 833 (failed House) and H 915 (held in Senate Education 2026-03-25) would have banned it. Idaho Code 33-512 only excludes recess from instructional hours. Checked again 2026-12-28: IDAPA 08.02.02 and 08.02.03 and Idaho Code 33-512 read, no text on withholding recess. Source: https://legislature.idaho.gov/sessioninfo/2026/legislation/H0915/
 
-**Idaho** (no citation). No state law found on taking recess away.  2026 bills H 833 (failed House) and H 915 (held in Senate Education 2026-03-25) would have banned it. Idaho Code 33-512 only excludes recess from instructional hours. Source: https://legislature.idaho.gov/sessioninfo/2026/legislation/H0915/
+**Iowa** (Iowa Code 256.11(6)(b); 281 IAC 12.5(18)). No state law found on taking recess away. Grades: K-12 physical activity minutes. Physical activity required, recess not; no limit on withholding. Code chs. 279/280/282 searched. Checked again 2026-12-28: 281 IAC chs. 12, 58 and 103 and Iowa Code 279 and 280 read. Recess may count toward the physical-activity minutes; no text on withholding it. Source: https://www.legis.iowa.gov/docs/code/256.pdf
 
-**Iowa** (Iowa Code 256.11(6)(b); 281 IAC 12.5(18)). No state law found on taking recess away. Grades: K-12 physical activity minutes. Physical activity required, recess not; no limit on withholding. Code chs. 279/280/282 searched. Source: https://www.legis.iowa.gov/docs/code/256.pdf
+**Kansas** (no citation). No state law found on taking recess away.  HB 2763 (2026) would have banned withholding recess for discipline; vetoed, no override. Checked again 2026-12-28: Veto message of 2026-04-27 read: the State Board recommends 30 minutes of recess a day. No State Board rule on withholding found; K.A.R. 91-31 full text not read. Source: https://www.kslegislature.gov/li/b2025_26/measures/hb2763/
 
-**Kansas** (no citation). No state law found on taking recess away.  HB 2763 (2026) would have banned withholding recess for discipline; vetoed, no override. Source: https://www.kslegislature.gov/li/b2025_26/measures/hb2763/
+**Maryland** (no citation). No state law found on taking recess away.  HB 989 (2022) died; no recess bill in 2024-2026 indexes. Checked again 2026-12-28: COMAR 13A.08.01.11 and 13A.04.13.01 read on the Cornell copy (official link was 404): no recess text. 13A.04.13.01(G)(2) bars keeping a student out of the physical education program as a punishment or to do classwork; that is PE class, not recess. Source: https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0989?ys=2022RS
 
-**Maryland** (no citation). No state law found on taking recess away.  HB 989 (2022) died; no recess bill in 2024-2026 indexes. COMAR not searched. Source: https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0989?ys=2022RS
+**Massachusetts** (no citation). No state law found on taking recess away.  No General Laws hit. S.417 (194th) sent to study 2025-12-04. Checked again 2026-12-28: 603 CMR 27 and 53, 105 CMR 215 and G.L. c.71 s.3 read (603 CMR 53.07 and 105 CMR 215 partly on Cornell copies): recess only as time that does not count as learning time. Source: https://malegislature.gov/Laws/Search?searchTerms=recess
 
-**Massachusetts** (no citation). No state law found on taking recess away.  No General Laws hit. S.417 (194th) sent to study 2025-12-04. Source: https://malegislature.gov/Laws/Search?searchTerms=recess
+**Michigan** (no citation). No state law found on taking recess away.  'Recess' appears zero times in the Revised School Code or School Aid Act. HB 5794 (2026) in committee. Checked again 2026-12-28: Revised School Code searched again and HB 5794 (would ban it, still in committee) read. Department rules not read. Source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-451-of-1976.pdf
 
-**Michigan** (no citation). No state law found on taking recess away.  'Recess' appears zero times in the Revised School Code or School Aid Act. HB 5794 (2026) in committee. Source: https://www.legislature.mi.gov/documents/mcl/pdf/mcl-Act-451-of-1976.pdf
+**Mississippi** (no citation). No state law found on taking recess away.  No statute found; SB 2521 (2026) recess bill dead. Official code text not reached, so lower confidence. Checked again 2026-12-28: State Board health and physical education rule (sos.ms.gov ACCode 382) searched: recess only in sample schedules. SB 2521 died in committee 2026-02-03. Source: https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2521.xml
 
-**Mississippi** (no citation). No state law found on taking recess away.  No statute found; SB 2521 (2026) recess bill dead. Official code/admin code text not reached, so lower confidence. Source: https://billstatus.ls.state.ms.us/2026/pdf/history/SB/SB2521.xml
+**Montana** (no citation). No state law found on taking recess away.  Only teacher authority 'during intermission or recess' (MCA 20-4-302, 20-5-201). Checked again 2026-12-28: ARM 10.55.801 and 10.55.901 read on the Cornell copy (official file was 404): no recess text. The rest of ARM 10.55 not read. Source: https://mca.legmt.gov/
 
-**Montana** (no citation). No state law found on taking recess away.  Only teacher authority 'during intermission or recess' (MCA 20-4-302, 20-5-201). ARM 10.55 not checked; lower confidence. Source: https://mca.legmt.gov/
+**Nebraska** (no citation). No state law found on taking recess away.  No Chapter 79 hit for 'recess'. Checked again 2026-12-28: NDE Rule 10 (92 NAC 10) and the 2026-27 Rule 10 checklist searched: no recess text. Source: https://nebraskalegislature.gov/laws/search_keyword.php
 
-**Nebraska** (no citation). No state law found on taking recess away.  No Chapter 79 hit for 'recess'. NDE Rule 10 not checked. Source: https://nebraskalegislature.gov/laws/search_keyword.php
+**Nevada** (no citation). No state law found on taking recess away.  NRS 385A-393 and NAC 387-392 searched; recess only in minute counts and testing. Checked again 2026-12-28: NAC 387, 388, 389 and 392 and NRS 392 searched: recess only in minutes of the school day and special education. Source: https://www.leg.state.nv.us/NRS/NRS-388.html
 
-**Nevada** (no citation). No state law found on taking recess away.  NRS 385A-393 and NAC 387-392 searched; recess only in minute counts and testing. Source: https://www.leg.state.nv.us/NRS/NRS-388.html
+**New York** (no citation). No state law found on taking recess away.  No recess mandate or withholding rule found. Checked again 2026-12-28: 8 NYCRR 135.4 read on the Cornell copy (official link was 404): no recess text. Source: https://nysed.gov/standards-instruction/physical-education-faq
 
-**New York** (no citation). No state law found on taking recess away.  No recess mandate or withholding rule found; 8 NYCRR 135.4 full text not fetched. Source: https://nysed.gov/standards-instruction/physical-education-faq
+**North Dakota** (no citation). No state law found on taking recess away.  Title 15.1 searched; recess only in the definition of instructional time. Checked again 2026-12-28: N.D. Admin. Code 67-19-01 and N.D.C.C. 15.1-06 and 15.1-19 searched: no text on withholding recess. Source: https://ndlegis.gov/cencode/t15-1.html
 
-**North Dakota** (no citation). No state law found on taking recess away.  Title 15.1 searched; recess only in the definition of instructional time. Admin code not checked. Source: https://ndlegis.gov/cencode/t15-1.html
+**Ohio** (no citation). No state law found on taking recess away.  Recess only counts as instructional time (3313.48). Pending HB 304 has no discipline language. Checked again 2026-12-28: Ohio Admin. Code 3301-35 searched: no recess text. R.C. 3313.48 only counts recess as school time. Source: https://codes.ohio.gov/ohio-revised-code/chapter-3313
 
-**Ohio** (no citation). No state law found on taking recess away.  Recess only counts as instructional time (3313.48). Pending HB 304 has no discipline language. Source: https://codes.ohio.gov/ohio-revised-code/chapter-3313
+**Oregon** (no citation). No state law found on taking recess away.  ORS 327/329/336/338/339 searched. SB 1126 (2025) ban died in committee. Checked again 2026-12-28: OAR 581-022-2263 and 581-022-2320 read on the oregon.public.law copy (official-text host refused): recess only counts toward instruction hours. Source: https://www.oregonlegislature.gov/bills_laws/ors/ors339.html
 
-**Oregon** (no citation). No state law found on taking recess away.  ORS 327/329/336/338/339 searched. SB 1126 (2025) ban died in committee. OAR 581 not checked. Source: https://www.oregonlegislature.gov/bills_laws/ors/ors339.html
+**South Dakota** (no citation). No state law found on taking recess away.  SDCL Title 13 full text searched. Checked again 2026-12-28: ARSD 24:43 searched: no recess text. Source: https://sdlegislature.gov/api/Statutes/13.html?all=true
 
-**South Dakota** (no citation). No state law found on taking recess away.  SDCL Title 13 full text searched. ARSD not checked. Source: https://sdlegislature.gov/api/Statutes/13.html?all=true
+**Utah** (no citation). No state law found on taking recess away.  HB 440 (2026) ban failed in the Senate. R277-609 does not mention recess. Checked again 2026-12-28: The state's full R277 rule book (February 2025) searched: no school-recess text. Source: https://le.utah.gov/data/2026GS/HB0440.json
 
-**Utah** (no citation). No state law found on taking recess away.  HB 440 (2026) ban failed in the Senate. R277-609 does not mention recess. Source: https://le.utah.gov/data/2026GS/HB0440.json
+**Vermont** (no citation). No state law found on taking recess away.  16 V.S.A. 1 only defines physical activity to include recess. Checked again 2026-12-28: State Board Rule 2000 searched: physical activity may include recess; no text on withholding it. Source: https://legislature.vermont.gov/statutes/fullchapter/16/001
 
-**Vermont** (no citation). No state law found on taking recess away.  16 V.S.A. 1 only defines physical activity to include recess. AOE Rule 2000 not checked. Source: https://legislature.vermont.gov/statutes/fullchapter/16/001
+**Wisconsin** (no citation). No state law found on taking recess away.  Chs. 118/120/121 searched. AB 810/SB 805 (2025-26) ban failed 2026-03-23. Checked again 2026-12-28: Wis. Admin. Code PI 8 searched: recess only counts toward school hours. Source: https://docs.legis.wisconsin.gov/statutes/statutes/118.pdf
 
-**Wisconsin** (no citation). No state law found on taking recess away.  Chs. 118/120/121 searched. AB 810/SB 805 (2025-26) ban failed 2026-03-23. Source: https://docs.legis.wisconsin.gov/statutes/statutes/118.pdf
-
-**Wyoming** (no citation). No state law found on taking recess away.  Title 21 searched; 21-4-308 leaves discipline to local boards. Source: https://wyoleg.gov/statutes/compress/title21.pdf
+**Wyoming** (no citation). No state law found on taking recess away.  Title 21 searched; 21-4-308 leaves discipline to local boards. Checked again 2026-12-28: Education rules ch. 6 (accreditation) searched, partly on the Cornell copy: no recess text. Ch. 10 not read. Source: https://wyoleg.gov/statutes/compress/title21.pdf
 
 ## For the crawler (Step B)
 
 - NCES IDs: only Illinois's state directory says it carries the NCES ID. Oklahoma's site list has none. The others were not verified (several block scripts). Use the NCES Common Core of Data (CCD) school file for every state: it has both the NCES school ID and the state's own school ID, so it is the clean bridge.
 - Strongest new candidates for a rule card: Maine (flat "may not be withheld", grade 5 and below), Tennessee (flat; Public Chapter text confirmed Dec 22), DC (physical activity, so the card must say "physical activity"), New Jersey and South Carolina (count-based limits: flag only text allowing denial more than twice a week, or for non-conduct reasons in NJ), Connecticut (once a week, shorter period only).
-- Needs a legal read before a card: Washington and Rhode Island ("discourage" / "good-faith effort" are soft), North Carolina (official text blocked). Texas, West Virginia and Hawaii were settled by job 082 (below).
+- Needs a legal read before a card: Washington and Rhode Island ("discourage" / "good-faith effort" are soft), North Carolina (official text blocked), Alabama (course-of-study guidance, not clearly binding). Texas, West Virginia and Hawaii were settled by job 082 (below).
 - Do not build a check for Pennsylvania: its 2026 law expressly allows withholding recess as discipline.
 
 ## Card-ready after job 082 (Dec 22, 2026)

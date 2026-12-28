@@ -1,4 +1,4 @@
-# By the Book research dataset — codebook (version 1.2.3)
+# By the Book research dataset — codebook (version 1.2.4)
 
 Made by `npx tsx --conditions=react-server research/dataset/build.ts` from the published data in `public-data/live/`.
 No AI runs in that step. `MANIFEST.json` lists every file with its row count, size and SHA-256; `SHA256SUMS.txt` is
@@ -97,7 +97,7 @@ One law the engine checks (a switched-on rule card), with its accuracy test.
 | `grades` | string | Grades the law covers, as the rule card reads it. | For example `K-5`, `K-8`, `PK-12`. | Never empty. |
 | `charters` | boolean | The law covers charter schools. | `true`, `false`. | Never empty. |
 | `type` | string | What the engine checks: `conflict` = flags handbook text that appears to conflict with the law. | `conflict`. | Never empty. |
-| `recess_law_type` | string | For recess laws, the kind of law in the official 50-state list (data/laws/recess-withholding-states.csv): BAN = may not take recess away as punishment (with listed exceptions); LIMIT = allowed only within limits; POLICY_ONLY = districts must adopt a policy; NONE = no state rule. | `BAN`, `LIMIT`, `POLICY_ONLY`, `NONE`. | Empty for laws that are not about recess (defiance-suspension). |
+| `recess_law_type` | string | For recess laws, the kind of law in the 50-state list (data/laws/recess-withholding-states.csv): BAN = may not take recess away as punishment (with listed exceptions); LIMIT = allowed only within limits, or schools must discourage it; POLICY_ONLY = the state requires recess or a district policy, but does not limit taking recess away; NONE = no state rule. | `BAN`, `LIMIT`, `POLICY_ONLY`, `NONE`. | Empty for laws that are not about recess (defiance-suspension). |
 | `accuracy_test_set` | string | Which passages the key columns are scored on. `hidden` = a frozen set the engine was never tuned on. | `hidden`. | Empty when the law has no accuracy test yet. |
 | `accuracy_test_passed` | boolean | The law passed the site's bar: precision of `clear` ≥ 0.9 against both AI keys on the hidden set, with at least 10 clear calls both keys decided. | `true`, `false`. | Empty when the law has no accuracy test yet. |
 | `key1_id` | string | Name of AI answer key 1 used in the law's accuracy test (labelled the same passages the engine read). | For example `planner`, `codex`, `claude`. | Empty when the law has no accuracy test yet. |
@@ -115,6 +115,8 @@ One law the engine checks (a switched-on rule card), with its accuracy test.
 
 One state (or DC): whether its law or state policy lets schools take recess away as punishment, with the official text and link. Added in version 1.2.0. Only California, Illinois, Minnesota and Oklahoma are checked against handbooks.
 
+**Notes.** An AI (Claude) sorted this list and re-checked it on December 28, 2026, but it can be wrong: two states' official pages could not be opened, and some state rules were read on public copies or not read at all. Check the official link in each row before you rely on it. Found a mistake? Open an issue on the public GitHub repository.
+
 | Column | Type | Meaning | Allowed values | Missing |
 |---|---|---|---|---|
 | `state` | string | State, or DC (two-letter code). One row each. | 51 codes: the 50 states and `DC`. | Never empty. |
@@ -124,7 +126,7 @@ One state (or DC): whether its law or state policy lets schools take recess away
 | `effective_date` | string | When the rule took effect, as the source gives it: a day, a year or a school year, sometimes with the bill. | Free text, e.g. `2024-25 school year`. | Empty when the source does not say or there is no rule. |
 | `grades` | string | Grades the rule covers, in the source's own words. | For example `K-5`, `elementary`. | Empty when the source does not say or there is no rule. |
 | `exceptions` | string | Cases where the rule lets a school keep a student in, separated by `;`. | Text. | Empty when the source lists none. |
-| `type` | string | What kind of rule it is. BAN = recess (or physical activity) may not be taken away as punishment, with any listed exceptions. LIMIT = allowed only within limits. UNCLEAR = we could not settle it from official text. POLICY_ONLY = districts must adopt a recess or activity policy, nothing on withholding. NONE = no state rule found. | `BAN`, `LIMIT`, `UNCLEAR`, `POLICY_ONLY`, `NONE`. | Never empty. |
+| `type` | string | What kind of rule it is. BAN = recess (or physical activity) may not be taken away as punishment, with any listed exceptions. LIMIT = allowed only within limits, or schools must discourage it (Washington, Rhode Island). UNCLEAR = we could not settle it from official text. POLICY_ONLY = the state requires recess or a district recess or activity policy, but does not limit taking recess away. NONE = no state rule found. | `BAN`, `LIMIT`, `UNCLEAR`, `POLICY_ONLY`, `NONE`. | Never empty. |
 | `notes` | string | Plain-words notes: scope, how binding the source is, and anything we could not check. | Text. | Empty when there is nothing to add. |
 | `school_directory` | string | The state's official school list we would use to find handbooks, with its link. | Text with a URL. | Empty when we have not looked for one. |
 | `checked_date` | date | Day we last checked the row against the official source. | `YYYY-MM-DD`. | Never empty. |

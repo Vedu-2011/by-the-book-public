@@ -24,6 +24,26 @@ test("/data lists the research tables with rows from the manifest, and each file
   await expect(page.getByRole("heading", { level: 1, name: "Codebook" })).toBeVisible();
 });
 
+for (const [path, words] of [["/data", "An AI (Claude) sorted this list and re-checked it on December 28, 2026"], ["/es/data", "Una IA (Claude) clasificó esta lista y la volvió a revisar el 28 de diciembre de 2026"]] as const) {
+  test(`${path} says an AI sorted the law list, right above the States table and the list download`, async ({ page }) => {
+    await page.goto(path);
+    const section = page.getByTestId("state-status");
+    const pairs = [
+      [section.getByTestId("ai-note-states"), section.getByRole("region")],
+      [section.getByTestId("ai-note-list"), section.locator('a[href="/data/files/recess-withholding-states.csv"]')],
+    ] as const;
+    for (const [note, below] of pairs) {
+      await expect(note).toBeVisible();
+      await expect(note).toContainText(words);
+      await expect(note.getByRole("link")).toHaveAttribute("href", /by-the-book-public\/issues/);
+      const [n, b] = [(await note.boundingBox())!, (await below.boundingBox())!];
+      const gap = b.y - (n.y + n.height);
+      expect(gap).toBeGreaterThanOrEqual(0);
+      expect(gap).toBeLessThan(60);
+    }
+  });
+}
+
 for (const path of ["/data", "/es/data", "/data/codebook", "/es/data/codebook"]) {
   test(`${path} passes axe and fits the screen`, async ({ page }) => {
     await page.goto(path);

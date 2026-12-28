@@ -188,6 +188,41 @@ describe("research tables for /data", () => {
     expect(read("CITATION.cff")).toContain("license: CC-BY-4.0");
   });
 
+  it("the 1.2.3 zip people may have linked is served beside the new one, byte for byte, and in the build output", async () => {
+    // The SHA-256 the live 1.2.3 manifest gave. Researchers may hold this link, so the file must never change.
+    const released = "a586507b39abf90135983b1e4008eaeae005cef5f5ae90727158a0c888234769";
+    expect(manifest.earlier.map((e) => [e.file, e.sha256])).toEqual([["by-the-book-data-1.2.3.zip", released]]);
+    const current = manifest.files.find((f) => f.format === "zip")!;
+    const both = [...manifest.earlier, current];
+    for (const { file, sha256 } of both) {
+      const res = await getFile(new Request(`https://example.test/data/files/${file}`), { params: Promise.resolve({ file }) });
+      expect(res.status, file).toBe(200);
+      expect(createHash("sha256").update(Buffer.from(await res.arrayBuffer())).digest("hex"), file).toBe(sha256);
+      expect(read("SHA256SUMS.txt")).toContain(`${sha256}  ${file}`);
+    }
+    // 1.1.0 to 1.2.2 are not served.
+    const old = await getFile(new Request("https://example.test/x"), { params: Promise.resolve({ file: "by-the-book-data-1.2.2.zip" }) });
+    expect(old.status).toBe(404);
+  });
+
+  // The function's own file list, written by `next build`: a zip missing here answers 500 on the live site.
+  const TRACE = path.join(process.cwd(), ".next/server/app/(en)/data/files/[file]/route.js.nft.json");
+  it.runIf(existsSync(TRACE))("both zips are in the build output of /data/files", () => {
+    const traced = (JSON.parse(readFileSync(TRACE, "utf8")) as { files: string[] }).files.map((f) => path.basename(f));
+    for (const file of ["by-the-book-data-1.2.3.zip", `by-the-book-data-${manifest.version}.zip`]) expect(traced, file).toContain(file);
+  });
+
+  it("/data lists the older zip under Earlier versions, with its date", () => {
+    for (const [lang, label, line] of [["en", "Earlier versions:", "1.2.3, released Dec 25, 2026 (zip)"], ["es", "Versiones anteriores:", "1.2.3, publicada el 25 dic 2026 (zip)"]] as const) {
+      setLang(lang);
+      const html = renderToStaticMarkup(DataPage());
+      expect(html).toContain(label);
+      expect(html).toContain("/data/files/by-the-book-data-1.2.3.zip");
+      expect(html, lang).toContain(line);
+    }
+    setLang("en");
+  });
+
   it("the 50-state law list is the source file byte for byte, 51 rows (50 states + DC), with the documented columns", () => {
     const copy = readFileSync(path.join(dir, STATE_LAW_FILE));
     expect(copy.equals(readFileSync(STATE_LAW_SOURCE)), "rerun research/dataset/build.ts").toBe(true);

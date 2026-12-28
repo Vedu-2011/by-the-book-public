@@ -3,9 +3,13 @@
 // is listed in the same result, and its rule card is switched on. That is why the row counts equal /api/v1/stats.
 import type { Finding, RuleCard, School, SchoolResult } from "@/lib/schema";
 
-export const DATASET_VERSION = "1.2.3";
+export const DATASET_VERSION = "1.2.4";
 /** The day this version was released. Bump it together with DATASET_VERSION; CITATION.cff and MANIFEST.json both take it from here. */
-export const RELEASE_DATE = "2026-12-25";
+export const RELEASE_DATE = "2026-12-28";
+/** Older zips the site still serves, so a link someone saved keeps giving the same bytes. Never rebuilt: the SHA-256 is pinned here. */
+export const EARLIER_ZIPS = [
+  { version: "1.2.3", released: "2026-12-25", sha256: "a586507b39abf90135983b1e4008eaeae005cef5f5ae90727158a0c888234769" },
+] as const;
 export const SITE = "https://getbythebook.vercel.app";
 
 export type StateCode = "CA" | "IL" | "MN" | "OK";

@@ -12,6 +12,9 @@ export const STATE_LAW_COLUMNS = [
 export const STATE_LAW_TYPES = ["BAN", "LIMIT", "UNCLEAR", "POLICY_ONLY", "NONE"] as const;
 export type StateLawType = (typeof STATE_LAW_TYPES)[number];
 
+/** Same words as the note on /data (messages: data.aiNoteList + data.aiNoteLink); a test keeps them equal. */
+export const STATE_LAW_NOTE = "An AI (Claude) sorted this list and re-checked it on December 28, 2026, but it can be wrong: two states' official pages could not be opened, and some state rules were read on public copies or not read at all. Check the official link in each row before you rely on it. Found a mistake? Open an issue on the public GitHub repository.";
+
 const NEVER = "Never empty.";
 
 /** Column docs for this one file. Some names (state, type, grades) mean something different here than in laws.csv. */
@@ -23,7 +26,7 @@ export const STATE_LAW_DOCS: Record<(typeof STATE_LAW_COLUMNS)[number], ColumnDo
   effective_date: { type: "string", meaning: "When the rule took effect, as the source gives it: a day, a year or a school year, sometimes with the bill.", allowed: "Free text, e.g. `2024-25 school year`.", missing: "Empty when the source does not say or there is no rule." },
   grades: { type: "string", meaning: "Grades the rule covers, in the source's own words.", allowed: "For example `K-5`, `elementary`.", missing: "Empty when the source does not say or there is no rule." },
   exceptions: { type: "string", meaning: "Cases where the rule lets a school keep a student in, separated by `;`.", allowed: "Text.", missing: "Empty when the source lists none." },
-  type: { type: "string", meaning: "What kind of rule it is. BAN = recess (or physical activity) may not be taken away as punishment, with any listed exceptions. LIMIT = allowed only within limits. UNCLEAR = we could not settle it from official text. POLICY_ONLY = districts must adopt a recess or activity policy, nothing on withholding. NONE = no state rule found.", allowed: "`BAN`, `LIMIT`, `UNCLEAR`, `POLICY_ONLY`, `NONE`.", missing: NEVER },
+  type: { type: "string", meaning: "What kind of rule it is. BAN = recess (or physical activity) may not be taken away as punishment, with any listed exceptions. LIMIT = allowed only within limits, or schools must discourage it (Washington, Rhode Island). UNCLEAR = we could not settle it from official text. POLICY_ONLY = the state requires recess or a district recess or activity policy, but does not limit taking recess away. NONE = no state rule found.", allowed: "`BAN`, `LIMIT`, `UNCLEAR`, `POLICY_ONLY`, `NONE`.", missing: NEVER },
   notes: { type: "string", meaning: "Plain-words notes: scope, how binding the source is, and anything we could not check.", allowed: "Text.", missing: "Empty when there is nothing to add." },
   school_directory: { type: "string", meaning: "The state's official school list we would use to find handbooks, with its link.", allowed: "Text with a URL.", missing: "Empty when we have not looked for one." },
   checked_date: { type: "date", meaning: "Day we last checked the row against the official source.", allowed: "`YYYY-MM-DD`.", missing: NEVER },

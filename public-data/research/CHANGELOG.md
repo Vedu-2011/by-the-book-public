@@ -2,6 +2,12 @@
 
 Newest first. Generated from `research/dataset/changelog.ts` by `research/dataset/build.ts`; the /data page shows the same list.
 
+## 1.2.4 — 2026-12-28
+
+- In recess-withholding-states.csv, AI went through all 51 rows again; the official text could not be opened for California and North Carolina, so their checked dates did not move. Alabama changed from NONE to UNCLEAR: the State Board's 2019 physical education course of study calls withholding recess for behavior an inappropriate practice, and it is not settled whether that binds schools. No other state's type changed.
+- North Carolina has a new official link, because the old one opened an error page. Notes now say what was searched for each NONE state.
+- The codebook now says an AI sorted the state-law list, and says more exactly what LIMIT and POLICY_ONLY mean. No finding, handbook or panel number changed.
+
 ## 1.2.3 — 2026-12-25
 
 - Removed 11 rows from findings.csv. They were one possible finding, shown at 11 schools in one California district. The sentence is in the booklet for the district's child-care program, not in a school handbook. Findings went from 872 to 861. The finding counts in handbooks.csv, and the finding count, level and handbook_state columns in the California panel, changed to match. No clear finding changed.

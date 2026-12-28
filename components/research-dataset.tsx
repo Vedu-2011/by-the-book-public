@@ -79,6 +79,19 @@ export function ResearchDataset({ manifest }: { manifest: Manifest }) {
           <a href={`${FILE_BASE}${zip.file}`} download className="btn">
             {t("data.zipLink")}
           </a>
+          {manifest.earlier.length > 0 && (
+            <p className="text-[0.95rem] text-ink-soft" data-testid="earlier-versions">
+              {t("data.earlierVersions")}{" "}
+              {manifest.earlier.map((e, i) => (
+                <span key={e.file}>
+                  {i > 0 && " · "}
+                  <a href={`${FILE_BASE}${e.file}`} download className="font-semibold text-ink underline">
+                    {t("data.earlierZip", { version: e.version, date: formatDate(e.released) })}
+                  </a>
+                </span>
+              ))}
+            </p>
+          )}
         </div>
       )}
       <ul className="flex flex-col gap-1">

@@ -12,6 +12,20 @@ export interface ChangeLogEntry {
 
 export const DATA_CHANGELOG: readonly ChangeLogEntry[] = [
   {
+    version: "1.2.4",
+    date: "2026-12-28",
+    en: [
+      "In recess-withholding-states.csv, AI went through all 51 rows again; the official text could not be opened for California and North Carolina, so their checked dates did not move. Alabama changed from NONE to UNCLEAR: the State Board's 2019 physical education course of study calls withholding recess for behavior an inappropriate practice, and it is not settled whether that binds schools. No other state's type changed.",
+      "North Carolina has a new official link, because the old one opened an error page. Notes now say what was searched for each NONE state.",
+      "The codebook now says an AI sorted the state-law list, and says more exactly what LIMIT and POLICY_ONLY mean. No finding, handbook or panel number changed.",
+    ],
+    es: [
+      "En recess-withholding-states.csv, la IA repasó otra vez las 51 filas; no se pudo abrir el texto oficial de California ni de Carolina del Norte, así que sus fechas de revisión no cambiaron. Alabama pasó de NONE a UNCLEAR: el programa de educación física de 2019 de la Junta Estatal llama práctica inapropiada a quitar el recreo por conducta, y no está resuelto si eso obliga a las escuelas. El tipo de ningún otro estado cambió.",
+      "Carolina del Norte tiene un nuevo enlace oficial, porque el anterior abría una página de error. Las notas ahora dicen qué se buscó en cada estado NONE.",
+      "El diccionario de datos ahora dice que una IA clasificó la lista de leyes estatales, y explica con más exactitud qué significan LIMIT y POLICY_ONLY. No cambió ningún hallazgo, manual ni número del panel.",
+    ],
+  },
+  {
     version: "1.2.3",
     date: "2026-12-25",
     en: [

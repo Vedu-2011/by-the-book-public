@@ -27,6 +27,10 @@ export interface ManifestState {
   /** Distinct readable handbook files attached to a school (the handbooks.csv denominator). */
   handbookFiles?: number;
 }
+export interface EarlierZip extends ManifestFile {
+  version: string;
+  released: string;
+}
 export interface Manifest {
   name: string;
   version: string;
@@ -35,6 +39,8 @@ export interface Manifest {
   states: ManifestState[];
   files: ManifestFile[];
   extras: ManifestFile[];
+  /** Older release zips still served at their old links. */
+  earlier: EarlierZip[];
 }
 
 export interface EngineRow {
@@ -83,10 +89,10 @@ const read = <T,>(name: string): T => JSON.parse(readFileSync(path.join(RESEARCH
 export const loadManifest = (): Manifest => read<Manifest>("MANIFEST.json");
 export const loadValidation = (): Validation => read<Validation>("validation.json");
 
-/** Every file the release lists (data files + extras) plus the manifest and checksum list themselves. */
+/** Every file the release lists (data files + extras + the older zips still served) plus the manifest and checksum list themselves. */
 export function releaseFileNames(): string[] {
   const m = loadManifest();
-  return [...m.files, ...m.extras].map((f) => f.file).concat(["MANIFEST.json", "SHA256SUMS.txt"]);
+  return [...m.files, ...m.extras, ...m.earlier].map((f) => f.file).concat(["MANIFEST.json", "SHA256SUMS.txt"]);
 }
 
 export function hasFile(name: string): boolean {

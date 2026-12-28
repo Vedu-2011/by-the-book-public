@@ -7,6 +7,7 @@ function codebookStrings(): string[] {
   for (const table of TABLES) {
     all.add(table.title);
     all.add(table.row);
+    if (table.notes) all.add(table.notes);
     for (const col of table.columns) {
       const doc = columnDoc(table, col);
       if (doc) [doc.meaning, doc.allowed, doc.missing].forEach((text) => all.add(text));

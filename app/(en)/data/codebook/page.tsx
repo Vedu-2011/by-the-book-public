@@ -68,6 +68,11 @@ export default function CodebookPage() {
           <p className="max-w-[68ch]">
             <strong>{t("codebook.oneRow")}</strong> <span lang={langOf(table.row)}>{withCode(say(table.row))}</span>
           </p>
+          {table.notes && (
+            <p className="max-w-[68ch] rounded-md bg-pen-wash px-4 py-3 font-semibold" lang={langOf(table.notes)} data-testid="codebook-table-notes">
+              {say(table.notes)}
+            </p>
+          )}
           <DataTable
             label={say(table.title)}
             head={head}

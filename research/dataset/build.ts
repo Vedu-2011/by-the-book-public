@@ -7,7 +7,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import {
-  DATASET_VERSION, RELEASE_DATE, FINDING_COLUMNS, PANEL_COLUMNS, findingRows, panelRows, parseCsv, toCsv,
+  DATASET_VERSION, EARLIER_ZIPS, RELEASE_DATE, FINDING_COLUMNS, PANEL_COLUMNS, findingRows, panelRows, parseCsv, toCsv,
   type StateCode,
 } from "./rows";
 import { ALL_FINDING_COLUMNS, HANDBOOK_COLUMNS, LAW_COLUMNS } from "./tables";
@@ -93,11 +93,19 @@ function main(): void {
     const bytes = readFileSync(path.join(OUT, file));
     extras.push({ file, bytes: bytes.length, sha256: createHash("sha256").update(bytes).digest("hex") });
   }
+  // Older zips that stay on the site: only hashed and listed, and refused if a byte changed.
+  const earlier = EARLIER_ZIPS.map(({ version, released, sha256: pinned }) => {
+    const file = `by-the-book-data-${version}.zip`;
+    const bytes = readFileSync(path.join(OUT, file));
+    const sha = createHash("sha256").update(bytes).digest("hex");
+    if (sha !== pinned) throw new Error(`${file} changed: it must stay the released file`);
+    return { file, version, released, bytes: bytes.length, sha256: sha };
+  });
   const handbookFiles = (code: StateCode) => new Set(tableInputs.filter((t) => t.state === code).flatMap((t) => t.results.flatMap((r) => r.docs.filter((d) => d.textStatus === "ok").map((d) => d.id)))).size;
   const statesOut = states.map((s) => ({ ...s, handbooksRead: loaded.find((l) => l.input.state === s.state)!.handbooksRead, handbookFiles: handbookFiles(s.state) }));
-  const manifest = { name: "By the Book research dataset", version: DATASET_VERSION, released: RELEASE_DATE, license: "CC-BY-4.0", states: statesOut, files, extras };
+  const manifest = { name: "By the Book research dataset", version: DATASET_VERSION, released: RELEASE_DATE, license: "CC-BY-4.0", states: statesOut, files, extras, earlier };
   writeFileSync(path.join(OUT, "MANIFEST.json"), `${JSON.stringify(manifest, null, 1)}\n`);
-  const sums = [...files, ...extras].map((f) => `${f.sha256}  ${f.file}`);
+  const sums = [...files, ...extras, ...earlier].map((f) => `${f.sha256}  ${f.file}`);
   writeFileSync(path.join(OUT, "SHA256SUMS.txt"), `${sums.join("\n")}\n`);
   console.log(`handbooks.csv ${tables.handbooks.rows} rows · findings.csv ${tables.findings.rows} rows · laws.csv ${tables.laws.rows} rows · ${STATE_LAW_FILE} ${stateLawRows} rows`);
   for (const s of states) console.log(`${s.state}: ${s.findings} findings (${s.clear} clear, ${s.possible} possible), ${s.panelRows} panel rows over ${s.schoolsRead} schools`);

@@ -17,11 +17,11 @@ const check = (text: string, verdict: Reading["verdict"]) => {
 };
 
 describe("West Virginia recess draft", () => {
-  it("loads as a draft with official WVDE policy source", () => {
+  it("loads as a draft with the official state rule", () => {
     expect(card.status).toBe(cardPath.includes("/drafts/") ? "draft" : "on");
     expect(card.id).toBe("wv-recess");
     expect(card.jurisdiction).toBe("WV");
-    expect(card.law.url).toContain("wveis.k12.wv.us");
+    expect(card.law.url).toContain("apps.sos.wv.gov");
   });
   it("flags discipline and assignment exclusions", () => {
     expect(check("Students may lose recess as a disciplinary action.", "conflict")).toContain("clear");

@@ -6,13 +6,13 @@
   "jurisdiction": "WV",
   "kind": "conflict",
   "law": {
-    "cite": "WVBE Policy 2520.5, as summarized in Policy 2510",
-    "url": "https://wveis.k12.wv.us/wvboe/policies/policy.php?p=2520.5",
+    "cite": "W. Va. Board of Education Policy 2510, 126CSR42 4.1.b-4.1.c",
+    "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=57197&Format=PDF",
     "textFile": "docs/states/wv.md",
-    "fetchedAt": "2026-11-29"
+    "fetchedAt": "2026-12-28"
   },
   "appliesFrom": "2025-26",
-  "scope": { "gradeLow": "PK", "gradeHigh": "12", "charters": true },
+  "scope": { "gradeLow": "1", "gradeHigh": "5", "charters": true },
   "find": {
     "must": ["recess"],
     "near": ["withhold", "withheld", "deny", "denied", "exclude", "excluded", "remove", "removed", "sit out", "loss", "lose", "miss", "discipline", "disciplinary", "punishment", "punish", "assignment", "homework", "work", "consequence"],
@@ -22,9 +22,9 @@
   "needsPunishment": false,
   "overrides": [],
   "ignore": [],
-  "question": "Does this handbook passage say that recess or informal physical activity may be withheld as discipline or to complete assignments? The cited West Virginia policy summary says these grounds are prohibited. Do not treat weather relocation, illness, student choice, or redirection during continued participation as withholding. The direct current Policy 2520.5 text and exact filing date still need confirmation before any finding is called clear. Do not call a school illegal; describe only whether handbook wording appears to conflict with the cited policy.",
-  "plain": { "en": "West Virginia policy provides at least 30 minutes daily of recess or informal physical activity for all students. That time may not be withheld for discipline or to complete assignments.", "es": "" },
-  "whatToDo": { "en": "Ask the school to review the quoted handbook rule under WVBE Policy 2520.5, including the policy text and effective date.", "es": "" },
+  "question": "Does this handbook passage say that recess or informal physical activity may be withheld as discipline or to complete assignments? West Virginia Policy 2510 (126CSR42), for grades 1 to 5, says these grounds are not allowed. Do not treat weather relocation, illness, student choice, or redirection during continued participation as withholding. Do not call a school illegal; describe only whether handbook wording appears to conflict with the cited policy.",
+  "plain": { "en": "West Virginia policy provides at least 30 minutes daily of recess or informal physical activity in grades 1 to 5. That time may not be withheld for discipline or to complete assignments.", "es": "" },
+  "whatToDo": { "en": "Ask the school to review the quoted handbook rule under West Virginia Policy 2510 (126CSR42), including the policy text and effective date.", "es": "" },
   "effectiveDate": null,
   "sunsetDate": null,
   "tests": {
